@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abercrombie &amp; Fitch (ANF): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Abercrombie &amp; Fitch (ANF) · Tiêu dùng &amp; Bán lẻ</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>ABERCROMBIE &amp; FITCH (NYQ: ANF): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Cú lột xác thương hiệu ấn tượng đưa doanh thu TTM lên 5,49 tỷ USD và ROE 42,7%, nhưng giá cổ phiếu gần đỉnh 52 tuần ($178,20) đối mặt rủi ro đỉnh chu kỳ thời trang, áp lực giảm giá 41% toàn ngành và thuế quan nhập khẩu.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="anf">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: ANF)</div>
+      <div class="mpb-v"><span id="mpb-price">$179,46</span><span id="mpb-chg" class="mpb-pill neg">-$7,66 / -4,09%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $187,11</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:13 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:13 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$69,68 - $193,48</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:15 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$178,20 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,7% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">ANF: $178,20 · Vốn hóa $7,56B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Bán lẻ thời trang chuyên biệt đa kênh (Specialty Apparel Omnichannel - A&amp;F &amp; Hollister)</span> <span class="chip">8 Huyền thoại: 6,6/10</span> <span class="chip">EV Trọng số: $183,00 (+2,7%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $178,20 / $7,56 tỷ</span> <span class="chip">P/E Trailing / Forward: 13,69x / 13,29x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $5,49 tỷ / +11,2% YoY</span> <span class="chip">Dòng tiền tự do (FCF): $416,02 triệu (TTM) / $378,37 triệu (FY26)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Abercrombie &amp; Fitch Co. (ANF) vận hành hệ sinh thái bán lẻ thời trang chuyên biệt đa kênh (cửa hàng vật lý kết hợp thương mại điện tử và nhượng quyền quốc tế) tại Châu Mỹ, EMEA và Châu Á - Thái Bình Dương thông qua hai trụ cột chính là Abercrombie &amp; Fitch (bao gồm abercrombie kids, Your Personal Best) và Hollister (bao gồm Gilly Hicks). Từ vùng đáy lợi nhuận năm tài chính kết thúc 31/01/2023 (doanh thu 3,70 tỷ USD, biên hoạt động chỉ 2,5%, lợi nhuận ròng 2,82 triệu USD), ban lãnh đạo đã tái định vị thành công sang tệp khách hàng Millennials trẻ và Gen Z với chiến lược hàng tồn kho linh hoạt &#x27;read-and-react&#x27;. Nhờ đó, doanh thu tăng lên 4,95 tỷ USD (FY25, kết thúc 01/2025) và 5,27 tỷ USD (FY26, kết thúc 01/2026), đưa doanh thu trượt 12 tháng (TTM) đạt 5,49 tỷ USD (+11,2% YoY) cùng lợi nhuận ròng FY26 đạt 506,92 triệu USD. Riêng quý gần nhất kết thúc ngày 31/07/2026 ghi nhận doanh thu 1,27 tỷ USD (+4,8% YoY), lợi nhuận hoạt động 252,70 triệu USD và tồn kho giữ chặt ở mức 591,66 triệu USD (-0,2% YoY).</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: ANF tạo ra 885,87 triệu USD dòng tiền hoạt động (OCF) và 416,02 triệu USD dòng tiền tự do (FCF) trong 12 tháng qua, giúp doanh nghiệp tự tài trợ mở rộng cửa hàng và mua lại cổ phiếu mà không trả cổ tức tiền mặt. Tuy nhiên, sau nhịp hồi phục hơn 155% từ đáy 52 tuần ($69,68 lên $178,20), cổ phiếu đang giao dịch sát giá mục tiêu trung bình của Phố Wall ($189,64). Mức định giá P/E trượt 13,69x và EV/EBITDA 10,18x thoạt nhìn không quá đắt, nhưng phản ánh đúng nỗi lo cố hữu của ngành thời trang: tăng trưởng doanh thu đang hạ nhiệt từ mức +15,6% (FY25) xuống +6,4% (FY26) và +4,8% YoY ở quý kết thúc 07/2026, trong khi biên độ chiết khấu mùa lễ hội tại Mỹ lên tới 41% và rủi ro thuế quan có thể kéo biên lợi nhuận từ vùng đỉnh lịch sử về mức trung bình chu kỳ.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Tiêu dùng &amp; Bán lẻ</strong> · Sub-sector: <strong>Bán lẻ thời trang chuyên biệt đa kênh (Specialty Apparel Omnichannel - A&amp;F &amp; Hollister)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $189,64, High: $220,00, Low: $165,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tăng trưởng doanh thu &amp; Doanh số cửa hàng hiện hữu (Comps)</strong></td><td>+11,2% (TTM) / +4,8% YoY (Q2 07/2026)</td><td>+5% đến +8% cho tăng trưởng bền vững giữa Abercrombie &amp; Hollister</td><td class="text-warn">Đà tăng trưởng đang giảm tốc tự nhiên từ giai đoạn bứt phá +15,6% (FY25) xuống +6,4% (FY26). Cần theo dõi chặt sự phân hóa giữa tăng trưởng comps của thương hiệu Abercrombie (đã ở nền cao tại Châu Mỹ) và động lực bù đắp từ Hollister cùng thị trường quốc tế.</td></tr><tr><td><strong>Biên lợi nhuận gộp &amp; Áp lực giảm giá (Markdowns)</strong></td><td>62,11% (TTM) / 61,5% (FY26) vs đỉnh 64,2% (FY25)</td><td>&gt; 60,0% (Bán hàng nguyên giá thấp khuyến mãi)</td><td class="text-pos">Biên gộp duy trì trên 61% là minh chứng cho sức mạnh thương hiệu và kiểm soát tồn kho, nhưng đã có dấu hiệu chững lại nhẹ so với đỉnh FY25 trong bối cảnh mức giảm giá bình quân ngành thời trang Mỹ mùa lễ hội chạm 41% (tin 02/12/2026).</td></tr><tr><td><strong>Số ngày tồn kho (DIO) &amp; Kiểm soát vốn lưu động</strong></td><td>~104 ngày (Tồn kho $591,66 triệu, -0,2% YoY)</td><td>&lt; 115 ngày và tăng trưởng tồn kho &lt;= tăng trưởng doanh thu</td><td class="text-pos">Kỷ luật hàng tồn kho xuất sắc: tồn kho cuối quý 07/2026 đi ngang (-0,2% YoY) trong khi doanh thu quý tăng +4,8% YoY, giúp ANF tránh bẫy xả hàng giá rẻ từng tàn phá biên lợi nhuận năm FY23.</td></tr><tr><td><strong>Biên lợi nhuận hoạt động (EBIT Margin) &amp; Đòn bẩy thuê mặt bằng</strong></td><td>12,05% (TTM) / 13,3% (FY26) vs đáy 2,5% (FY23)</td><td>10% - 14% trong điều kiện bình thường</td><td class="text-warn">Độ nhạy đòn bẩy hoạt động rất cao do chi phí thuê cửa hàng cố định (nợ gồm nghĩa vụ thuê tài sản 1,26 tỷ USD). Khi comps dương, biên EBIT mở rộng mạnh; nếu comps đảo chiều âm, biên lợi nhuận có thể sụt giảm nhanh chóng.</td></tr><tr><td><strong>Rủi ro chuỗi cung ứng, giá bông &amp; Thuế quan nhập khẩu</strong></td><td>Phụ thuộc nguồn gia công Châu Á (Việt Nam, Campuchia, Ấn Độ, Trung Quốc)</td><td>Đa dạng hóa nguồn cung &amp; khả năng chuyển giá (pass-through) &gt; 50%</td><td class="text-neg">Áp lực thuế quan mới của Mỹ và biến động chi phí bông/cước tàu biển là biến số vĩ mô trực tiếp đe dọa 150-250 bps biên lợi nhuận gộp nếu người tiêu dùng trẻ nhạy cảm về giá từ chối tăng giá bán lẻ.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Bán lẻ thời trang chuyên biệt đa kênh (Specialty Apparel Omnichannel), giá trị nội tại không nằm ở tổng số lượng cửa hàng mà ở vòng quay hàng tồn kho, tỷ lệ bán nguyên giá (full-price sell-through) và khả năng duy trì độ nóng của hai thương hiệu song hành là Abercrombie &amp; Fitch và Hollister trên cả thị trường Châu Mỹ lẫn Quốc tế (EMEA, APAC). Khác với đồ thể thao kỹ thuật hay hàng xa xỉ di sản, thời trang phổ thông cho giới trẻ có rào cản gia nhập thấp và chi phí chuyển đổi của khách hàng gần như bằng không. Thành công giai đoạn FY24-FY26 của ANF bắt nguồn từ mô hình đặt hàng theo lô nhỏ, thử nghiệm thị trường nhanh (&#x27;chase and test&#x27;) giúp giữ tồn kho quanh 592 triệu USD (~104 ngày DIO) và kéo biên gộp lên vùng 62% thay vì 56,9% ở đáy FY23. Tuy nhiên, lịch sử ngành bán lẻ thời trang Mỹ cho thấy rất ít thương hiệu duy trì được chu kỳ &#x27;siêu chu kỳ&#x27; biên EBIT 13%-15% quá 3-4 năm liên tiếp mà không phải đối mặt với sự bão hòa phong cách tại Châu Mỹ, cạnh tranh gay gắt từ Zara, Aritzia, Urban Outfitters hay các nền tảng siêu nhanh như Shein, cùng áp lực khuyến mãi toàn ngành (mức giảm giá trung bình tại Mỹ đã vọt lên 41% vào đầu tháng 12/2026). Ngoài ra, rủi ro thuế quan đối với hàng may mặc nhập khẩu và biến động giá bông nguyên liệu khiến khả năng giữ biên gộp &gt;60% trong 2027 trở thành bài kiểm tra sống còn.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>13,7x / 13,3x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>10,2x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>5,27x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>42,7%</strong><span>ROA: 11,3%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$733,9M</strong><span>Nợ: $1,26B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>87,4%</strong><span>Current Ratio: 1,36x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Theo báo cáo tài chính gần nhất kết thúc ngày 31/07/2026 và số liệu TTM trên raw_yf, ANF nắm giữ 733,93 triệu USD tiền mặt (quý 07/2026 là 627,72 triệu USD) so với tổng nợ 1.262,51 triệu USD (phần lớn là nghĩa vụ thuê cửa hàng dài hạn theo chuẩn ASC 842, đẩy Debt/Equity lên 87,40%). Nợ ròng ở mức 528,58 triệu USD, tức chỉ khoảng 0,64x EBITDA TTM (830,47 triệu USD) - một mức đòn bẩy kiểm soát tốt về mặt thanh toán. Tuy nhiên, hệ số thanh toán hiện hành (Current Ratio) chỉ đạt 1,36x và thanh toán nhanh (Quick Ratio) đạt 0,69x (do phần lớn tài sản ngắn hạn nằm ở 591,66 triệu USD hàng tồn kho). Với vốn chủ sở hữu 1,35 tỷ USD (P/B 5,27x), ANF không có lớp đệm tài sản ròng giá rẻ kiểu Benjamin Graham (NCAV âm), nên khả năng sinh tồn phụ thuộc hoàn toàn vào vòng quay tiền mặt của hàng tồn kho.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng dòng tiền của ANF tích cực hơn hẳn giai đoạn FY23: dòng tiền hoạt động TTM đạt 885,87 triệu USD, vượt xa lợi nhuận ròng FY26 (506,92 triệu USD), và dòng tiền tự do TTM đạt 416,02 triệu USD (FY26 đạt 378,37 triệu USD sau 240,77 triệu USD CapEx). Khoản phải thu cuối quý 07/2026 là 190,35 triệu USD (chỉ chiếm ~15% doanh thu quý, tăng nhẹ theo mùa vụ trước tựu trường so với 146,04 triệu USD quý 04/2026), không có dấu hiệu đẩy hàng ghi nhận doanh thu ảo cho kênh bán buôn. Tồn kho được giữ phẳng 591,66 triệu USD so với 592,97 triệu USD cùng kỳ năm trước. Dù vậy, cần lưu ý mức biên gộp bất thường cao 71,1% (900,58 triệu USD / 1.266,69 triệu USD) trong riêng quý 07/2026 so với mức nền 62,11% TTM, cho thấy nhà đầu tư nên dùng mức biên chuẩn hóa 60%-62% thay vì ngoại suy quý đơn lẻ.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình dòng tiền chiết khấu (DCF) của ANF cực kỳ nhạy cảm với 2 biến số: biên lợi nhuận hoạt động (EBIT Margin) và tăng trưởng doanh thu sau giai đoạn hồi phục. Ở mức WACC 10,0% và tăng trưởng dài hạn 2,5%, chỉ cần biên EBIT trượt 300 bps từ 12,2% xuống 9,2% do phải tăng khuyến mãi giải phóng hàng hoặc gánh thêm thuế quan nhập khẩu (trong khi doanh thu đi ngang +2%), giá trị hợp lý mỗi cổ phiếu sẽ giảm hơn 28%-32% từ vùng $180 xuống dưới $125. Ngược lại, đòn bẩy vận hành giúp mỗi 1% tăng trưởng comps vượt kỳ vọng tạo thêm khoảng 4%-5% tăng trưởng EPS.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>07/2025</strong></td><td>$1,21B</td><td>62,6%</td><td>$206,7M (17,1%)</td><td class="text-pos">$141,4M</td><td>$116,9M</td><td>$50,7M</td></tr><tr><td><strong>10/2025</strong></td><td>$1,29B</td><td>62,5%</td><td>$155,0M (12,0%)</td><td class="text-pos">$113,0M</td><td>$200,1M</td><td>$131,8M</td></tr><tr><td><strong>01/2026</strong></td><td>$1,67B</td><td>59,5%</td><td>$235,9M (14,1%)</td><td class="text-pos">$172,1M</td><td>$306,1M</td><td>$250,6M</td></tr><tr><td><strong>04/2026</strong></td><td>$1,11B</td><td>62,8%</td><td>$88,8M (8,0%)</td><td class="text-pos">$67,1M</td><td>$44,3M</td><td>-$17,1M</td></tr><tr><td><strong>07/2026</strong></td><td>$1,27B</td><td>71,1%</td><td>$252,7M (19,9%)</td><td class="text-pos">$183,7M</td><td>$269,1M</td><td>$201,1M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','anf-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','anf-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2023</strong></td><td>$3,70B</td><td>$92,6M</td><td>$2,8M</td><td>-$166,9M</td><td>$517,6M / $1,22B</td><td>$694,8M</td></tr><tr><td><strong>FY 2024</strong></td><td>$4,28B</td><td>$484,7M</td><td>$328,1M</td><td>$495,6M</td><td>$900,9M / $1,05B</td><td>$1,04B</td></tr><tr><td><strong>FY 2025</strong></td><td>$4,95B</td><td>$740,8M</td><td>$566,2M</td><td>$527,5M</td><td>$772,7M / $951,6M</td><td>$1,34B</td></tr><tr><td><strong>FY 2026</strong></td><td>$5,27B</td><td>$699,1M</td><td>$506,9M</td><td>$378,4M</td><td>$759,5M / $1,17B</td><td>$1,40B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','anf-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','anf-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Ở góc nhìn bộ lọc kép của Warren Buffett, ANF là doanh nghiệp được quản trị tốt với ROE kế toán ấn tượng 42,72%, nhưng con hào kinh tế thực chất chỉ ở mức hẹp (Narrow Moat) và mang tính chu kỳ. Khách hàng thời trang Gen Z/Millennials có chi phí chuyển đổi gần như bằng không; quyền định giá hiện tại đến từ việc thiết kế trúng thị hiếu và vận hành tinh gọn hơn là vị thế độc quyền không thể thay thế. Việc biên EBIT từng rơi xuống 2,5% vào năm FY23 cho thấy lợi thế thương hiệu trong ngành may mặc hoàn toàn có thể xói mòn nhanh nếu bộ sưu tập sai nhịp thời trang. Điểm cộng lớn về phân bổ vốn của ban điều hành là kỷ luật không M&amp;A dàn trải, ưu tiên tối ưu mạng lưới cửa hàng, giữ tiền mặt an toàn và giảm lượng cổ phiếu lưu hành xuống còn 42,43 triệu cổ phiếu.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Dù vừa trải qua cú lội ngược dòng ngoạn mục (Turnaround) trong 3 năm qua, ANF bản chất là cổ phiếu Chu kỳ (Cyclical) trong ngành bán lẻ tiêu dùng không thiết yếu. Dư địa tăng trưởng vẫn còn tại Châu Âu và Châu Á - Thái Bình Dương cũng như sự trẻ hóa của Hollister, nhưng tốc độ tăng trưởng doanh thu năm đã chậm lại rõ rệt từ +15,6% (FY25) xuống +6,4% (FY26) và +4,8% YoY ở quý 07/2026. Theo kinh nghiệm của Peter Lynch, hệ số P/E 13,69x ở một công ty thời trang đang có biên lợi nhuận gần đỉnh chu kỳ lịch sử không phải là món hời &#x27;P/E thấp&#x27; thuần túy; rủi ro lớn nhất là mua ở lúc P/E trông có vẻ hợp lý ngay trước khi chu kỳ biên lợi nhuận đảo chiều.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Dưới sự dẫn dắt của CEO Fran Horowitz (61 tuổi) cùng đội ngũ ổn định gồm COO Scott Lipesky và Giám đốc Công nghệ &amp; Số hóa Samir Desai, ANF đã chứng minh năng lực thực thi chiến lược omnichannel vượt trội, chuyển đổi từ thương hiệu gắn mác &#x27;logo dày đặc&#x27; lỗi thời sang phong cách tối giản, thanh lịch cho cả môi trường công sở lẫn dạo phố. Đầu tư vào hệ thống dữ liệu số hóa giúp đội ngũ merchandising thử nghiệm mẫu mới nhanh và rút ngắn thời gian phản ứng chuỗi cung ứng. Dù vậy, tính bền vững 5-10 năm của chuỗi cửa hàng thời trang vẫn đòi hỏi liên tục làm mới đội ngũ sáng tạo để không lặp lại sự trì trệ của thập kỷ 2010.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Trong bức tranh vĩ mô cuối năm 2026, ANF chịu tác động trực tiếp từ ba lực đẩy đối nghịch: (1) Sức mua của người tiêu dùng trẻ Mỹ bắt đầu phân hóa dưới áp lực chi phí sinh hoạt và lãi suất neo cao, buộc nhiều hãng bán lẻ phải tăng khuyến mãi tới 41% trong mùa lễ hội; (2) Chính sách thuế quan thương mại của Mỹ nhắm vào chuỗi cung ứng dệt may Châu Á có thể làm tăng giá vốn hàng bán (COGS); và (3) Biến động tỷ giá USD ảnh hưởng tới quy đổi doanh thu quốc tế tại EMEA và APAC. Khả năng chống chịu của ANF phụ thuộc lớn vào việc người tiêu dùng có tiếp tục chấp nhận mức giá trung-cao của Abercrombie khi tín dụng tiêu dùng thắt chặt hay không.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Hệ số Beta 0,98 trên thống kê che giấu thực tế rằng cổ phiếu ANF có độ biến động tâm lý cực lớn, thể hiện qua biên độ 52 tuần từ $69,68 đến $193,48 (dao động gần gấp 3 lần trong một năm). Bảng cân đối với 733,93 triệu USD tiền mặt và FCF dương 416 triệu USD đủ giúp doanh nghiệp trụ vững qua một mùa mua sắm yếu mà không đối mặt nguy cơ phá sản, nhưng người nắm giữ cổ phiếu tại vùng $178 gần đỉnh 52 tuần có rất ít &#x27;khoảng trống cho sai số&#x27; (margin for error) về mặt tâm lý nếu một quý báo cáo chỉ cần chậm lại nhẹ gây ra nhịp điều chỉnh 25%-35%.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Đội ngũ điều hành cốt lõi của ANF có sự gắn kết và tính kế thừa cao: CEO Fran Horowitz (61 tuổi, tổng thù lao 2,84 triệu USD) là kiến trúc sư trưởng cho sự hồi sinh của tập đoàn, phối hợp cùng COO Scott D. Lipesky (50 tuổi, 1,31 triệu USD), CFO Robert J. Ball (45 tuổi, 680,9 nghìn USD), CDO Samir Desai (44 tuổi, 1,21 triệu USD) và CLO Gregory J. Henchel (57 tuổi, 929,0 nghìn USD). Mức lương thưởng tiền mặt này khá hợp lý so với quy mô vốn hóa 7,56 tỷ USD và lợi nhuận ròng hơn 500 triệu USD. Tỷ lệ sở hữu nội bộ đạt 2,11%, mức vừa phải cho một doanh nghiệp đại chúng lâu đời thành lập năm 1892. ANF không trả cổ tức tiền mặt (0%) mà tập trung tái đầu tư số hóa/cửa hàng và mua lại cổ phiếu quỹ khi có FCF dư thừa, song kỷ luật mua lại sẽ chỉ thực sự tạo giá trị dài hạn nếu ban lãnh đạo biết tiết chế ở vùng giá cao gần 5,3x P/B.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Ms. Fran  Horowitz</strong></td><td>CEO &amp; Director</td><td>61</td><td>$2,8M</td></tr><tr><td><strong>Mr. Robert J. Ball</strong></td><td>CFO &amp; Executive VP</td><td>45</td><td>$680,9K</td></tr><tr><td><strong>Mr. Scott D. Lipesky</strong></td><td>Executive VP &amp; COO</td><td>50</td><td>$1,3M</td></tr><tr><td><strong>Mr. Samir  Desai</strong></td><td>Executive VP and Chief Digital &amp; Technology Officer</td><td>44</td><td>$1,2M</td></tr><tr><td><strong>Mr. Gregory J. Henchel J.D.</strong></td><td>Executive VP, Chief Legal Officer &amp; Corporate Secretary</td><td>57</td><td>$929,0K</td></tr><tr><td><strong>Mr. Joseph  Frericks</strong></td><td>Group VP of Finance, Corporate Controller &amp; Principal Accounting Officer</td><td>47</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T14:39:00</strong> (Zacks): Can Old Navy&#x27;s Strategic Reset Revive GAP&#x27;s Growth Momentum?</li><li><strong>2026-12-03T14:07:00</strong> (Zacks): Here&#x27;s How Bloomingdale&#x27;s &amp; Bluemercury Strengthen Macy&#x27;s Growth Story</li><li><strong>2026-12-03T11:02:00</strong> (Zacks): Five Below Q3 Earnings Beat on Strong Comps, FY&#x27;26 Outlook Raised</li><li><strong>2026-12-02T16:36:00</strong> (Investor&#x27;s Business Daily): Pay Less For Exposure To Retailer Abercrombie &amp; Fitch With Long Call Options</li><li><strong>2026-12-02T13:00:05</strong> (Zacks): Abercrombie &amp; Fitch Company (ANF) is Attracting Investor Attention: Here is What You Should Know</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Định chế lớn nắm giữ áp đảo (&gt;100% do hoạt động bán khống/cho vay cổ phiếu) với dòng tiền định lượng và quỹ chủ động tích lũy chọn lọc.</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">112,9% (665 định chế)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">2,11%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock Inc. (14,20%, 6,02 triệu cp, -0,65% QoQ) và AQR Capital Management (5,87%, 2,49 triệu cp, +2,57% QoQ)</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>14,20%</strong></td><td>6,02M cp</td><td>$1,07B</td><td class="text-neg">-0,65% (2026-09-30)</td></tr><tr><td><strong>AQR Capital Management, LLC</strong></td><td><strong>5,87%</strong></td><td>2,49M cp</td><td>$443,8M</td><td class="text-pos">+2,57% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>5,79%</strong></td><td>2,46M cp</td><td>$438,0M</td><td class="text-pos">+0,25% (2026-09-30)</td></tr><tr><td><strong>American Century Companies Inc</strong></td><td><strong>5,18%</strong></td><td>2,20M cp</td><td>$391,8M</td><td class="text-pos">+8,99% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>4,72%</strong></td><td>2,00M cp</td><td>$357,3M</td><td class="text-neg">-0,49% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,24%</strong></td><td>1,80M cp</td><td>$320,5M</td><td class="text-neg">-1,31% (2026-09-30)</td></tr><tr><td><strong>Dimensional Fund Advisors LP</strong></td><td><strong>4,12%</strong></td><td>1,75M cp</td><td>$311,6M</td><td class="text-neg">-4,59% (2026-09-30)</td></tr><tr><td><strong>Arrowstreet Capital, Limited Partnership</strong></td><td><strong>3,37%</strong></td><td>1,43M cp</td><td>$255,2M</td><td class="text-pos">+3,71% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','anf-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','anf-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>American Century ETF Trust-Avantis U.S. Small Cap Value ETF:</strong> 4,20% (1,78M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P Mid-Cap ETF:</strong> 3,73% (1,58M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,35% (1,42M cp)</li><li><strong>iShares Trust-iShares Russell 2000 ETF:</strong> 2,75% (1,17M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund:</strong> 2,36% (999,4K cp)</li><li>Trong kỳ báo cáo 30/09/2026, các quỹ định lượng và tăng trưởng chủ động tăng tỷ trọng đáng chú ý: American Century tăng +8,99% (nắm 5,18%), Fuller &amp; Thaler Asset Management tăng gấp đôi vị thế (+100% lên 3,10% / 1,32 triệu cp), Arrowstreet Capital tăng +3,71% và AQR Capital tăng +2,57%.</li><li>Nhóm quỹ chỉ số thụ động lớn như BlackRock (-0,65%), State Street (-1,31%) và Dimensional Fund Advisors (-4,59%) chỉ tái cân bằng nhẹ, trong khi Vanguard Portfolio Management tăng nhẹ +0,25% (5,79%).</li><li>Ở khối quỹ tương hỗ, Avantis U.S. Small Cap Value ETF nắm 4,20% (giảm nhẹ -2,68%), iShares Core S&amp;P Mid-Cap ETF tăng +1,14% (nắm 3,73%) và FullerThaler Behavioral Small-Cap Growth Fund mua mới/tăng mạnh lên 1,46%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Tỷ lệ sở hữu tổ chức vượt 100% (112,93% tổng cổ phiếu và 115,37% float) cho thấy lượng cổ phiếu bị bán khống và cho vay giao dịch tương đối cao - yếu tố có thể khuếch đại biên độ giật tăng (short squeeze) khi tin tốt ra, nhưng cũng tạo áp lực bán tháo rất nhanh nếu kết quả kinh doanh hụt kỳ vọng.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá DCF 2 giai đoạn (WACC 10,0%, tăng trưởng dài hạn 2,5%, biên EBIT chuẩn hóa 12,2%) với hệ số mục tiêu P/E 13,5x cho doanh nghiệp bán lẻ thời trang chuyên biệt có cấu trúc tài sản nhẹ và rủi ro chu kỳ cao.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="20" step="0.1" value="5.49" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="5.49" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="12.2" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="12.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="24.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="24.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="13.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="13.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="6.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="6.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.0" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="21.2" max="63.6" step="1" value="42.4" /><input type="number" class="sim-num" id="num-sh" step="1" value="42.4" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -0,53B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$122,00</span><span class="scen-delta">-31,5% vs. $178,20</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Tăng trưởng doanh thu chững về 0%-2% khi thương hiệu Abercrombie bão hòa tại Châu Mỹ; khuyến mãi toàn ngành và thuế quan ép biên gộp giảm 250-300 bps về 59% và biên EBIT lùi về 8,5%-9,0%; thị trường định giá lại P/E xuống 10,5x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Mùa lễ hội cuối năm ghi nhận comps âm tại Mỹ hoặc hướng dẫn lợi nhuận FY27 thận trọng do thuế quan và chi phí marketing tăng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên gộp quý giảm dưới 59,5% hoặc tồn kho tăng &gt;10% nhanh hơn doanh thu.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$190,00</span><span class="scen-delta">+6,6% vs. $178,20</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Doanh thu tăng trưởng 5,5%-6,5%/năm nhờ Hollister và mở rộng EMEA/APAC bù đắp hạ nhiệt tại Mỹ; biên EBIT duy trì quanh 12,0%-12,5% và mua lại cổ phiếu giúp EPS tăng trưởng ổn định, neo tại P/E 13,5x-14,0x (khớp trung vị Phố Wall $190).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo các quý tới giữ ổn định biên gộp trên 61% và tồn kho tăng trưởng cân bằng với doanh thu.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Comps hợp nhất duy trì dương +3% đến +6% mà không cần mở rộng khuyến mãi.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$230,00</span><span class="scen-delta">+29,1% vs. $178,20</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Động lực song mã Abercrombie - Hollister bứt phá tại thị trường quốc tế giúp doanh thu tăng 9%-10%/năm, biên EBIT phục hồi lên 13,5%-14,0%, nâng mức định giá lên P/E 15,5x nhờ chứng minh được tính bền vững vượt chu kỳ.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Tăng trưởng doanh số quốc tế hai chữ số và mở rộng biên lợi nhuận nhờ đòn bẩy chi phí cố định.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Nâng dự báo cả năm (guidance raise) kèm biên gộp &gt;63% và FCF vượt 500 triệu USD.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">$183,00</strong>
+              <span>25% × $122,00 + 50% × $190,00 + 25% × $230,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $178,20</small>
+              <strong class="text-warn">+2,7%</strong>
+              <span>Base Upside: +6,6% | Bear Downside: -31,5%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,21x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$130 - $150 (Tương ứng ~10x-11,5x P/E chuẩn hóa, tạo biên an toàn &gt;20% trước rủi ro chu kỳ thời trang)</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$160 - $195 (Vùng giá hợp lý hiện tại nếu biên gộp vẫn giữ &gt;61% và tồn kho sạch)</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $210 (Vượt vùng mục tiêu lạc quan, tỷ lệ Rủi ro/Lợi nhuận nghiêng về bất lợi cho cổ phiếu chu kỳ)</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','anf-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','anf-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Abercrombie &amp; Fitch là một trong những câu chuyện hồi sinh vận hành xuất sắc nhất ngành bán lẻ Mỹ giai đoạn 2023-2026 nhờ chiến lược định vị lại thương hiệu A&amp;F/Hollister và kỷ luật tồn kho chặt chẽ (~104 ngày DIO). Tuy nhiên, ở mức giá $178,20 (sát đỉnh 52 tuần $193,48 và chỉ thấp hơn 2,6% so với giá trị kỳ vọng có trọng số $183,00), phần thưởng cho người mua mới đã thu hẹp đáng kể trong khi rủi ro giảm tốc comps và áp lực thuế quan/khuyến mãi đang tăng lên. Phù hợp nắm giữ theo dõi hơn là giải ngân đuổi giá; chỉ nên tích lũy mạnh khi thị trường chiết khấu về vùng biên an toàn $130-$150.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,6/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','anf-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','anf-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dòng tiền thực chất khỏe và tồn kho sạch, nhưng P/B 5,27x cùng 1,26 tỷ USD nợ/thuê mặt bằng khiến không có đệm tài sản hữu hình.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>OCF 886 triệu USD ấn tượng, song giá trị hiện tại nhạy cảm cực mạnh nếu biên EBIT trượt 200-300 bps từ vùng đỉnh.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>CEO Fran Horowitz và đội ngũ số hóa tái tạo thương hiệu xuất sắc, dù độ bền gu thẩm mỹ thời trang 10 năm luôn khó đoán.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>ROE 42,7% rất cao nhưng con hào kinh tế hẹp do chi phí chuyển đổi khách hàng gần bằng không trong ngành may mặc.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Kỷ luật tồn kho tốt; tuy nhiên tư duy đảo ngược cảnh báo rủi ro mua cổ phiếu chu kỳ gần đỉnh 52 tuần sau nhịp tăng +155%.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Cổ phiếu Cyclical đang giao dịch P/E 13,7x; bẫy phổ biến nhất là nhầm đỉnh biên lợi nhuận với tăng trưởng vĩnh viễn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Nhạy cảm trực tiếp với chu kỳ thắt chặt chi tiêu giới trẻ, mức giảm giá 41% toàn ngành và rủi ro thuế quan hàng nhập khẩu.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Đủ sức chịu đựng tài chính để tồn tại, nhưng biên độ 52 tuần $69,68 - $193,48 đòi hỏi tâm lý vững vàng trước các cú sụt 30%.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá cổ phiếu đóng cửa tham chiếu ở $178,20 (-4,76%), vốn hóa 7,56 tỷ USD, biên độ 52 tuần từ $69,68 đến $193,48.</li>
+<li>Doanh thu TTM đạt 5,49 tỷ USD (+11,2% YoY), biên gộp 62,11%, biên EBIT 12,05%, lợi nhuận ròng FY26 (kết thúc 31/01/2026) đạt 506,92 triệu USD.</li>
+<li>Quý gần nhất (kết thúc 31/07/2026) đạt doanh thu 1,27 tỷ USD (+4,8% YoY), OCF 269,15 triệu USD, FCF 201,13 triệu USD và tồn kho 591,66 triệu USD (-0,2% YoY).</li>
+<li>Tiền mặt đạt 733,93 triệu USD so với tổng nợ (gồm nghĩa vụ thuê tài sản) 1.262,51 triệu USD; nợ ròng 528,58 triệu USD; FCF TTM đạt 416,02 triệu USD.</li>
+<li>11 chuyên gia Phố Wall khuyến nghị Buy với giá mục tiêu trung bình $189,64 (trung vị $190,00, biên độ $165-$220).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Kịch bản cơ sở giả định tăng trưởng doanh thu chuẩn hóa 6,0%/năm giai đoạn tới nhờ mở rộng quốc tế và ổn định Hollister.</li>
+<li>Biên lợi nhuận hoạt động duy trì quanh 12,2% (thấp hơn đỉnh FY25 là 15,0% để dự phòng cho chi phí khuyến mãi và thuế quan nhẹ).</li>
+<li>Thuế suất hiệu dụng 24,0%, WACC 10,0% (phản ánh rủi ro chu kỳ tiêu dùng không thiết yếu) và P/E mục tiêu 13,5x.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định giá không còn rẻ so với rủi ro chu kỳ: cổ phiếu đã tăng hơn 155% từ đáy 52 tuần lên sát vùng mục tiêu Phố Wall ($189,64), tỷ suất sinh lời kỳ vọng chỉ còn +2,7%.</li>
+<li>Đà tăng trưởng doanh thu đang hạ nhiệt rõ rệt từ +15,6% (FY25) xuống +6,4% (FY26) và +4,8% YoY ở quý kết thúc 31/07/2026.</li>
+<li>Áp lực cạnh tranh và khuyến mãi toàn ngành tăng cao (giảm giá mùa lễ hội tại Mỹ bình quân 41%), dễ kéo biên gộp rời khỏi vùng đỉnh 62%-64%.</li>
+<li>Rủi ro thuế quan hàng dệt may nhập khẩu từ Châu Á và đòn bẩy chi phí thuê mặt bằng cố định có thể làm lợi nhuận co cụm nhanh nếu comps quay đầu giảm.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Doanh số cửa hàng hiện hữu (Comps) tại Châu Mỹ hoặc thương hiệu Abercrombie giảm xuống mức âm hai quý liên tiếp.</li>
+<li>Hàng tồn kho tăng trưởng nhanh hơn doanh thu từ +10 điểm phần trăm trở lên, báo hiệu hàng ế phải xả giảm giá mạnh.</li>
+<li>Biên lợi nhuận gộp TTM rơi xuống dưới 59,0% hoặc ban điều hành cắt giảm hướng dẫn lợi nhuận cả năm.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Tỷ lệ hàng bán nguyên giá (full-price) tại các cửa hàng Abercrombie &amp; Fitch và Hollister trong mùa thu-đông năm nay so với cùng kỳ năm ngoái biến động ra sao?</li>
+<li>Mức độ thâm nhập thực tế của dòng sản phẩm công sở/đời thường A&amp;F có đang bị cạnh tranh thị phần trực tiếp bởi Aritzia, Zara hay Alo Yoga ở phân khúc nữ trẻ hay không?</li>
+<li>Tỷ trọng nguồn cung từ các nước chịu rủi ro thuế quan cao chiếm bao nhiêu phần trăm giá vốn và khả năng đàm phán chia sẻ chi phí với nhà gia công Châu Á tới đâu?</li>
+<li>Hiệu quả mở mới cửa hàng tại EMEA và Châu Á - Thái Bình Dương (doanh thu trên mỗi mét vuông và thời gian hoàn vốn) có theo kịp kỳ vọng như tại Mỹ không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "anf", "symbol": "ANF", "currency": "USD", "finCurrency": "USD", "price": 178.1975, "quarters": [{"label": "07/2025", "rev": 1208560000.0, "oi": 206658000.0, "ni": 141383000.0, "ocf": 116893000.0, "fcf": 50714000.0}, {"label": "10/2025", "rev": 1290619000.0, "oi": 155021000.0, "ni": 112995000.0, "ocf": 200107000.0, "fcf": 131838000.0}, {"label": "01/2026", "rev": 1669802000.0, "oi": 235931000.0, "ni": 172130000.0, "ocf": 306142000.0, "fcf": 250580000.0}, {"label": "04/2026", "rev": 1113821000.0, "oi": 88797000.0, "ni": 67134000.0, "ocf": 44256000.0, "fcf": -17085000.0}, {"label": "07/2026", "rev": 1266689000.0, "oi": 252700000.0, "ni": 183720000.0, "ocf": 269145000.0, "fcf": 201129000.0}], "annuals": [{"label": "FY23", "rev": 3697751000.0, "fcf": -166909000.0, "cash": 517602000.0, "debt": 1224192000.0}, {"label": "FY24", "rev": 4280677000.0, "fcf": 495625000.0, "cash": 900884000.0, "debt": 1048368000.0}, {"label": "FY25", "rev": 4948587000.0, "fcf": 527473000.0, "cash": 772727000.0, "debt": 951613000.0}, {"label": "FY26", "rev": 5266292000.0, "fcf": 378368000.0, "cash": 759540000.0, "debt": 1168095000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 14.2, "chg": -0.65}, {"name": "AQR Capital Management, ", "pct": 5.87, "chg": 2.57}, {"name": "Vanguard Portfolio Manag", "pct": 5.79, "chg": 0.25}, {"name": "American Century Compani", "pct": 5.18, "chg": 8.99}, {"name": "Vanguard Capital Managem", "pct": 4.72, "chg": -0.49}, {"name": "State Street Corporation", "pct": 4.24, "chg": -1.31}], "instPctStr": "112,9% (665 định chế)", "insiderPctStr": "2,11%", "scenarios": {"price": 178.1975, "bear": {"price": 122.0, "prob": 25}, "base": {"price": 190.0, "prob": 50}, "bull": {"price": 230.0, "prob": 25}, "ev": 183.0, "upside": 2.7}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.6, "simDefaults": {"price": 178.2, "shares": 42.43, "rev": 5.49, "growth": 6.0, "ebit": 12.2, "tax": 24.0, "pe": 13.5, "wacc": 10.0, "termG": 2.5, "netCash": -0.53, "fxToTrade": 1.0, "bearPrice": 122.0, "basePrice": 190.0, "bullPrice": 230.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "anf", "fetchedAtCET": "03/12/2026 20:15 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "anf", "ticker": "ANF", "symbol": "ANF", "exchange": "NYSE", "currency": "USD", "price": 179.455, "prevClose": 187.11, "changeAbs": -7.655, "changePct": -4.09, "quoteEpoch": 1796325235, "quoteTimeCET": "03/12/2026 20:13 CET", "quoteTimeLocal": "03/12/2026 14:13 EST", "quoteHourLocal": "14:13 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 69.68, "week52High": 193.48, "basePrice": 178.1975, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.71}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
