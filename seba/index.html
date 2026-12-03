@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Skandinaviska Enskilda Banken A (SEBa): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Skandinaviska Enskilda Banken A (SEBa) · Tài chính &amp; Ngân hàng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>SKANDINAVISKA ENSKILDA BANKEN A (STO: SEBa): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Ngân hàng doanh nghiệp và đầu tư đầu bảng Bắc Âu thuộc hệ sinh thái Wallenberg/Investor AB sở hữu biên hoạt động 52,91%, ROE 13,54% và cổ tức 4,02%, giao dịch hợp lý tại 211,00 SEK (13,36x Forward P/E, 1,75x P/B) khi thu nhập lãi ròng chuẩn hóa từ đỉnh và đối diện dư chấn án phạt tuân thủ 33 triệu USD tại New York.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="seba">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: SEBa)</div>
+      <div class="mpb-v"><span id="mpb-price">211,00 SEK</span><span id="mpb-chg" class="mpb-pill neg">-0,20 SEK / -0,09%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 211,20 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">168,20 SEK - 238,50 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:52 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">211,00 SEK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">SEBa: 211,00 SEK · Vốn hóa 410,19B SEK</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Ngân hàng Doanh nghiệp, Đầu tư &amp; Quản lý Tài sản Bắc Âu (Nordic Corporate, Investment &amp; Private Banking)</span> <span class="chip">8 Huyền thoại: 7,3/10</span> <span class="chip">EV Trọng số: 218,75 SEK (+3,7%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 211,00 SEK / 410,19 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 13,48x / 13,36x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 74,52 tỷ SEK / -0,1% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 13,54% / 0,73%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Skandinaviska Enskilda Banken AB (SEB), thành lập năm 1856 và là định chế tài chính trụ cột trong hệ sinh thái công nghiệp Wallenberg/Investor AB, dẫn đầu phân khúc ngân hàng doanh nghiệp lớn, ngân hàng đầu tư (IB), dịch vụ tài trợ thương mại, quản lý gia sản tư nhân và vận hành mạng lưới bán lẻ mạnh tại Thụy Điển cùng ba nước Baltic (Estonia, Latvia, Lithuania). Doanh thu TTM đạt 74,52 tỷ SEK (-0,1% YoY) với biên hoạt động ấn tượng 52,91% và biên lợi nhuận ròng 41,56%, cho thấy đòn bẩy chi phí vượt trội của mô hình chuyên phục vụ tập đoàn đa quốc gia và định chế tài chính (18.413 nhân sự). Sau giai đoạn đỉnh chu kỳ lãi suất năm 2023-2024 (lợi nhuận ròng đạt 38,12 tỷ SEK năm 2023 và 35,87 tỷ SEK năm 2024), kết quả kinh doanh đang đi vào quỹ đạo ổn định quanh 31 tỷ SEK/năm (FY2025 đạt 31,06 tỷ SEK; Q3/2026 đạt 7,50 tỷ SEK trên 18,62 tỷ SEK doanh thu).</p>
+<p>Định giá, tạo vốn và tỷ lệ Lợi nhuận/Rủi ro: Tại thị giá 211,00 SEK, SEB giao dịch ở mức 13,36x Forward P/E, 1,75x P/B và lợi suất cổ tức tiền mặt 4,02% (tỷ lệ chi trả 54,28%), tương đối cân bằng với ROE 13,54% và đồng thuận khuyến nghị Hold (giá mục tiêu trung bình 224,31 SEK từ 16 chuyên gia). Điểm tựa dài hạn nằm ở vị thế độc tôn trong tài trợ vốn cho quá trình chuyển dịch năng lượng, hạ tầng và trung tâm dữ liệu AI tại Bắc Âu, song rủi ro ngắn hạn gồm áp lực nén biên lãi ròng (NIM) theo lộ trình cắt giảm lãi suất của Riksbank, phơi nhiễm tín dụng bất động sản thương mại (CRE) Bắc Âu và án phạt 33 triệu USD từ cơ quan quản lý New York (tháng 10/2026) liên quan đến thiếu sót tuân thủ. Với Weighted EV 218,75 SEK (+3,7% cộng thêm 4,02% cổ tức), SEB là khoản nắm giữ phòng thủ chất lượng cao hơn là cơ hội tăng giá đột biến.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Tài chính &amp; Ngân hàng</strong> · Sub-sector: <strong>Ngân hàng Doanh nghiệp, Đầu tư &amp; Quản lý Tài sản Bắc Âu (Nordic Corporate, Investment &amp; Private Banking)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>HOLD</strong> (Target Mean: 224,31 SEK, High: 257,00 SEK, Low: 191,00 SEK).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên lãi ròng (NIM) &amp; Chuyển dịch Thu nhập Phí (Corporate/IB/Wealth)</strong></td><td>Doanh thu TTM 74,52 tỷ SEK (-0,1% YoY); Q3/26 18,62 tỷ SEK vs Q2/26 20,06 tỷ SEK</td><td>Thu nhập phí IB, quản lý quỹ &amp; FX bù đắp sự hạ nhiệt của NIM khi Riksbank hạ lãi suất</td><td class="text-pos">Sau khi đạt đỉnh 81,61 tỷ SEK năm 2024, doanh thu của SEB giữ nhịp rất ổn định quanh ~18,5 - 20,0 tỷ SEK/quý nhờ hoạt động tư vấn M&amp;A, phát hành trái phiếu doanh nghiệp, tài trợ trung tâm dữ liệu và dịch vụ lưu ký bù đắp phần giảm của thu nhập lãi.</td></tr><tr><td><strong>An toàn vốn CET1 &amp; Sức mạnh Chi trả Cổ tức</strong></td><td>Vốn CSH Q3/26 234,66 tỷ SEK | Cổ tức 4,02% | Payout Ratio 54,28% | P/B 1,75x</td><td>Hệ số CET1 duy trì đệm an toàn cao hơn 300 - 400 bps so với ngưỡng yêu cầu của Finansinspektionen</td><td class="text-pos">Kỷ luật vốn chặt chẽ giúp SEB duy trì ROE 13,54% (ROA 0,73%) trên nền vốn chủ mở rộng lên 234,66 tỷ SEK, vừa đảm bảo cổ tức &gt; 4% vừa có dư địa linh hoạt mua lại cổ phiếu quỹ.</td></tr><tr><td><strong>Tỷ lệ Chi phí / Thu nhập (Cost-to-Income Ratio)</strong></td><td>Biên hoạt động 52,91% (ngụ ý C/I vận hành vùng 45% - 47%) | 18.413 nhân sự</td><td>C/I &lt; 50% thuộc nhóm hiệu quả nhất hệ thống ngân hàng châu Âu</td><td class="text-pos">Doanh thu bình quân mỗi nhân sự đạt ~4,05 triệu SEK (~380 nghìn USD) nhờ tập trung vào khách hàng tập đoàn lớn, ngân hàng đầu tư và ngân hàng số hóa tại Thụy Điển/Baltic thay vì mạng lưới chi nhánh cồng kềnh.</td></tr><tr><td><strong>Chất lượng Tín dụng Doanh nghiệp &amp; BĐS Thương mại (CRE) Bắc Âu</strong></td><td>Lợi nhuận ròng Q3/26 ổn định tại 7,50 tỷ SEK (Q2/26 8,66 tỷ; Q1/26 7,50 tỷ)</td><td>Chi phí rủi ro tín dụng thấp và tỷ lệ bao phủ nợ xấu CRE được kiểm soát chặt</td><td class="text-warn">Thị trường BĐS thương mại (CRE) Thụy Điển từng chịu sức ép tái cấp vốn nặng nề khi lãi suất tăng; việc Riksbank hạ lãi suất giúp giảm áp lực lên khách hàng CRE của SEB, nhưng mức độ tập trung cho vay doanh nghiệp lớn vẫn cần giám sát khi tăng trưởng châu Âu chậm lại.</td></tr><tr><td><strong>Độ nhạy Phân khúc Baltic &amp; Rủi ro Tuân thủ Pháp lý (AML/Compliance)</strong></td><td>Án phạt 33 triệu USD tại New York (10/2026) về thiếu sót kiểm soát tuân thủ</td><td>Không tái diễn sai phạm AML/trừng phạt tại khu vực Baltic và hoạt động USD clearing</td><td class="text-neg">Mảng ngân hàng tại Estonia, Latvia và Lithuania đóng góp biên sinh lời cao nhờ cấu trúc thị trường tập trung, song đi kèm rủi ro địa chính trị sát Nga và gánh nặng chi phí tuân thủ xuyên biên giới như vụ phạt 33 triệu USD tại Mỹ tháng 10/2026.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Ngân hàng Doanh nghiệp, Đầu tư và Quản lý Tài sản Bắc Âu (Nordic Corporate &amp; IB) mang cấu trúc kinh tế hoàn toàn khác với ngân hàng bán lẻ đại chúng tại Mỹ hay Nam Âu. Là ngân hàng lõi của khối công nghiệp Wallenberg/Investor AB, SEB nắm giữ mối quan hệ ngân hàng chính (house bank) với hàng loạt tập đoàn công nghiệp toàn cầu của Thụy Điển và Bắc Âu. Điều này tạo ra nguồn thu nhập phí đa dạng (tư vấn M&amp;A, thị trường vốn nợ/cổ phần, ngoại hối FICC, tài trợ chuỗi cung ứng, dịch vụ lưu ký định chế và quản lý tài sản tư nhân) giúp ổn định tổng thu nhập khi chu kỳ lãi suất của Riksbank đảo chiều đi xuống. Tuy nhiên, theo khung kiểm toán Section 9, nhà đầu tư cần giám sát bốn biến số quyết định: (1) Độ trễ nén NIM khi tiền gửi doanh nghiệp và bán lẻ tái định giá theo lãi suất chính sách thấp hơn; (2) Chất lượng danh mục tài trợ Bất động sản Thương mại (CRE) Bắc Âu vốn có đòn bẩy cao; (3) Hiệu quả duy trì tỷ lệ Chi phí/Thu nhập (C/I) dưới ngưỡng 50% trong bối cảnh phải tăng chi tiêu công nghệ và tuân thủ; và (4) Cân bằng giữa tỷ suất sinh lời cao từ 3 nước Baltic với rủi ro địa chính trị và giám sát chống rửa tiền quốc tế.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>13,5x / 13,4x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>N/A</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,75x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>13,5%</strong><span>ROA: 0,7%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>906,86B SEK</strong><span>Nợ: 1,29T SEK</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>N/A</strong><span>Current Ratio: N/Ax</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, SEB ghi nhận vốn chủ sở hữu đạt 234,66 tỷ SEK (tăng từ 230,26 tỷ SEK cuối FY2025 và 204,14 tỷ SEK cuối FY2022), tổng tiền mặt và tiền gửi ngân hàng trung ương đạt 443,33 tỷ SEK (dữ liệu tổng hợp TTM là 906,86 tỷ SEK) đối ứng với tổng nợ vay/chứng khoán nợ phát hành 1.062,41 tỷ SEK (TTM 1.286,00 tỷ SEK). Theo quy chuẩn định giá ngân hàng, tiền gửi khách hàng là nguyên liệu kinh doanh nên valuation_model đặt net_cash_b = 0,0. Với vốn hóa 410,19 tỷ SEK, cổ phiếu đang giao dịch ở P/B 1,75x - mức định giá phản ánh khá đầy đủ ROE 13,54% và chất lượng tài sản vững vàng, nhưng không còn rẻ theo tiêu chí chiết khấu dưới giá trị sổ sách của Benjamin Graham.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu lợi nhuận của SEB thể hiện tính ổn định hiếm có trong ngành ngân hàng châu Âu: biên hoạt động TTM đạt 52,91% và biên ròng đạt 41,56%, tạo ra 31,06 tỷ SEK lãi ròng trong FY2025 và 23,66 tỷ SEK lũy kế 9 tháng đầu năm 2026 (Q1 7,50 tỷ; Q2 8,66 tỷ; Q3 7,50 tỷ). Mức lợi nhuận này thấp hơn đỉnh chu kỳ lãi suất cao FY2023 (38,12 tỷ SEK) và FY2024 (35,87 tỷ SEK) nhưng vẫn cao hơn +15,6% so với nền FY2022 (26,88 tỷ SEK). Giống mọi ngân hàng thương mại, dòng tiền hoạt động theo chuẩn kế toán (OCF TTM -96,93 tỷ SEK; Q3/2026 -84,40 tỷ SEK) biến động mạnh theo tăng giảm dư nợ cho vay và tiền gửi liên ngân hàng nên không dùng để tính FCF trực tiếp; chi phí CapEx hữu hình chỉ quanh 1,0 - 1,4 tỷ SEK/năm. Điểm trừ kế toán cần ghi nhận là khoản phạt 33 triệu USD từ cơ quan quản lý bang New York (tháng 10/2026) nhắc nhở về chi phí tuân thủ tiềm ẩn.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Tại thị giá 211,00 SEK (13,36x Forward P/E, 1,75x P/B), mô hình định giá SEB nhạy cảm nhất với ba tham số: (1) Mức đáy lãi suất chính sách của Riksbank và ECB quyết định điểm cân bằng mới của NIM; (2) Tỷ lệ dự phòng rủi ro tín dụng (credit loss level) đối với danh mục doanh nghiệp và CRE; và (3) Mức P/B mục tiêu gắn với ROE dài hạn (thay đổi +/- 0,25x P/B tương đương +/- 30 SEK/cổ phiếu). Nếu ROE trượt từ 13,5% về vùng 11,0% do NIM bị nén sâu hoặc nợ xấu CRE gia tăng, mức P/B hợp lý sẽ co lại về ~1,35x - 1,45x (vùng 165 - 178 SEK).
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">8,25B SEK</td><td>-4,65B SEK</td><td>-4,65B SEK</td></tr><tr><td><strong>09/2025</strong></td><td>18,66B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>18,89B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">7,31B SEK</td><td>-111,60B SEK</td><td>-112,96B SEK</td></tr><tr><td><strong>03/2026</strong></td><td>18,41B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">7,50B SEK</td><td>158,70B SEK</td><td>158,70B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>20,05B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">8,66B SEK</td><td>103,59B SEK</td><td>103,59B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>18,62B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">7,50B SEK</td><td>-84,40B SEK</td><td>-84,40B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (SEK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','seba-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','seba-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>64,47B SEK</td><td>N/A</td><td>26,88B SEK</td><td>-71,19B SEK</td><td>449,27B SEK / 830,98B SEK</td><td>204,14B SEK</td></tr><tr><td><strong>FY 2023</strong></td><td>79,96B SEK</td><td>N/A</td><td>38,12B SEK</td><td>-39,42B SEK</td><td>409,07B SEK / 904,98B SEK</td><td>221,78B SEK</td></tr><tr><td><strong>FY 2024</strong></td><td>81,61B SEK</td><td>N/A</td><td>35,87B SEK</td><td>-35,62B SEK</td><td>275,62B SEK / 953,91B SEK</td><td>231,15B SEK</td></tr><tr><td><strong>FY 2025</strong></td><td>77,06B SEK</td><td>N/A</td><td>31,06B SEK</td><td>33,37B SEK</td><td>299,86B SEK / 890,46B SEK</td><td>230,26B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','seba-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','seba-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của SEB bắt nguồn từ chi phí chuyển đổi cao và mạng lưới quan hệ lịch sử sâu rễ bền gốc với khối doanh nghiệp lớn Bắc Âu dưới sự bảo trợ cổ đông dài hạn của Investor AB (nhà Wallenberg). Các tập đoàn công nghiệp Thụy Điển phụ thuộc vào SEB từ quản lý dòng tiền đa tiền tệ, phòng ngừa rủi ro FX/hàng hóa đến thu xếp vốn thị trường nợ và M&amp;A. Lợi thế quy mô và cấu trúc khách hàng tập đoàn giúp SEB duy trì biên hoạt động 52,91% và ROE 13,54% - cao hơn đáng kể mặt bằng chung ngân hàng khu vực đồng Euro, đồng thời giữ tỷ lệ chi trả cổ tức đều đặn 54,28%.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>SEB là hình mẫu của cổ phiếu Stalwart chất lượng cao (vốn hóa 410,19 tỷ SEK, tăng trưởng doanh thu TTM -0,1% và lợi nhuận -0,5% YoY khi lãi suất hạ nhiệt). Sau giai đoạn tăng trưởng lợi nhuận mạnh năm 2022-2023 nhờ lãi suất đi lên, tăng trưởng hữu cơ dài hạn của SEB sẽ quay về mức 3% - 5%/năm. Do đó, nhà đầu tư không nên kỳ vọng câu chuyện tăng trưởng đột biến ở mức P/E 13,5x, mà nên nhìn tổng lợi suất (Total Shareholder Return) gồm ~4% cổ tức cộng với tăng trưởng giá trị sổ sách ~6%/năm sau cổ tức.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Đội ngũ điều hành có tính kế thừa nội bộ cao nhưng đang ở giai đoạn chuyển giao đáng chú ý: ông Jonas Arthur Ahlstrom (47 tuổi) hiện đảm nhiệm vị trí COO kiêm Quyền Chủ tịch &amp; CEO (Acting President &amp; CEO, thù lao 12,91 triệu SEK), cùng CFO Christoffer Malmer (50 tuổi), Giám đốc Công nghệ &amp; Bán lẻ Ainar Leppänen (53 tuổi), Giám đốc Tài chính Doanh nghiệp John Abrahamson (67 tuổi), CIO Henrik Magnusson và Giám đốc Tuân thủ Cecilia Wolrath Ekenback (44 tuổi). SEB tích cực đầu tư hạ tầng ngân hàng số và tham gia tài trợ các dự án hạ tầng xanh, trung tâm dữ liệu AI tại Bắc Âu, song án phạt 33 triệu USD tại New York đòi hỏi ban lãnh đạo chứng minh năng lực nâng cấp hệ thống kiểm soát rủi ro và sớm hoàn tất việc bổ nhiệm CEO chính thức.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta chỉ 0,443, SEB giao dịch ổn định hơn nhiều so với nhóm ngân hàng Mỹ hay cổ phiếu công nghệ, đóng vai trò tài sản phòng thủ chất lượng cao trong rổ cổ phiếu châu Âu. Tuy nhiên, thu nhập của SEB gắn chặt với chu kỳ lãi suất của Riksbank/ECB (lãi suất giảm làm dịu rủi ro vỡ nợ CRE nhưng thu hẹp biên lãi tiền gửi), sức khỏe xuất khẩu công nghiệp Thụy Điển trước các rào cản thuế quan toàn cầu và ổn định an ninh tại khu vực biển Baltic.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Lịch sử tồn tại 170 năm (từ 1856), nền vốn chủ 234,66 tỷ SEK, sự hậu thuẫn của cổ đông chiến lược dài hạn và hệ số Beta thấp 0,44 giúp SEB có khả năng trụ vững rất cao qua các chu kỳ suy thoái. Rủi ro lớn nhất không nằm ở khả năng mất thanh khoản, mà ở việc trả giá hơi cao (P/B 1,75x) khi lợi nhuận đang đi ngang sau đỉnh chu kỳ lãi suất, khiến biên lợi nhuận giá cổ phiếu ngắn hạn khá khiêm tốn.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Tín hiệu quản trị nổi bật là ghế lãnh đạo cao nhất hiện do ông Jonas Arthur Ahlstrom (47 tuổi, COO) tạm thời điều hành trên cương vị Acting President &amp; CEO (tổng thù lao ghi nhận 12,91 triệu SEK), phối hợp cùng CFO Christoffer Malmer (50 tuổi) và các lãnh đạo cấp cao lâu năm như John Abrahamson (67 tuổi) hay Hans Ragnhall (60 tuổi). Tuy cấu trúc cổ đông gắn với khối Investor AB/Wallenberg đảm bảo tầm nhìn dài hạn nhiều thập kỷ và kỷ luật cổ tức 54,28%, nhà đầu tư cần theo dõi tiến độ kiện toàn CEO chính thức cũng như việc khắc phục triệt để các lỗ hổng kiểm soát tuân thủ sau án phạt 33 triệu USD từ cơ quan quản lý bang New York tháng 10/2026.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Jonas Arthur Ahlstrom</strong></td><td>COO, Acting President &amp; CEO</td><td>47</td><td>12,9M SEK</td></tr><tr><td><strong>Mr. Christoffer  Malmer</strong></td><td>Chief Financial Officer</td><td>50</td><td>N/A</td></tr><tr><td><strong>Mr. Ainar  Leppänen</strong></td><td>Head of Retail &amp; Banking Technology and Member of Management Board</td><td>53</td><td>N/A</td></tr><tr><td><strong>Mr. John  Abrahamson</strong></td><td>Head of Corporate Finance Unit</td><td>67</td><td>N/A</td></tr><tr><td><strong>Mr. Henrik  Magnusson</strong></td><td>Head of Group Technology &amp; Group Chief Information Officer</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Pawel  Wyszynski</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-22T15:09:57</strong> (Simply Wall St.): 3 Large Cap Bank Stocks Built For Higher Interest Rates</li><li><strong>2026-10-30T03:19:02</strong> (Simply Wall St.): 3 Bank Stocks Riding The AI Data Center Financing Boom</li><li><strong>2026-10-16T11:54:02</strong> (Retail Banker International): SEB fined $33m by New York regulator over compliance deficiencies</li><li><strong>2026-10-09T01:16:37</strong> (Simply Wall St.): SEB (OM:SEB A) Stock Gets Fair Value Bump After Higher Analyst Price Targets</li><li><strong>2026-08-25T11:50:38</strong> (Rigzone.com): Analysts Examine Latest USA Measures Against Iran</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Cơ cấu cổ đông tập trung 73,06% tại các định chế (bao gồm cổ đông neo dài hạn tại Thụy Điển); các quỹ tương hỗ quốc tế cơ cấu giảm nhẹ tỷ trọng trong Q3/2026</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">73,06% (351 định chế)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,05%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Trong nhóm quỹ tương hỗ quốc tế được báo cáo, EuroPacific Growth Fund (1,45%, 28,45 triệu CP) và Vanguard Total Int&#x27;l Stock Index Fund (1,11%, 21,82 triệu CP) dẫn đầu, bên cạnh cổ đông chiến lược dài hạn trong nước (hệ sinh thái Wallenberg/Investor AB) nằm trong tổng khối sở hữu định chế 73,06%.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Giảm nhẹ</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Pacer Advisors, Inc.</strong></td><td><strong>0,00%</strong></td><td>11,8K cp</td><td>2,5M SEK</td><td class="text-neg">-4,73% (2026-06-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','seba-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','seba-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>EuroPacific Growth Fund-EUPAC Fund:</strong> 1,45% (28,45M cp)</li><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,11% (21,82M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 0,74% (14,44M cp)</li><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,56% (11,03M cp)</li><li><strong>HARDING LOEVNER Fd.S INC-Harding Loevner Intl Eqy. PORT.:</strong> 0,53% (10,32M cp)</li><li>Trong nhóm quỹ ngoại chủ động tại kỳ 30/09/2026, EuroPacific Growth Fund giảm -10,71% xuống 28,45 triệu CP (1,45%) và Capital Income Builder giảm -8,56% xuống 8,60 triệu CP (0,44%).</li><li>Nhóm quỹ chỉ số quốc tế có điều chỉnh nhẹ quanh cân bằng danh mục: Vanguard Total Int&#x27;l Stock Index (-1,24%), Vanguard Developed Markets (-0,41%), Fidelity Int&#x27;l Index (-1,76%) và iShares MSCI EAFE ETF (-3,06%), trong khi iShares Core MSCI EAFE ETF mua tăng nhẹ +1,18%.</li><li>Với 73,06% cổ phần nằm ở nhóm định chế và cổ đông neo chiến lược dài hạn (lượng cổ phiếu lưu hành tự do 1,46 tỷ CP trên tổng 1,92 tỷ CP), lực cầu giữ cổ phiếu phục vụ cổ tức vẫn rất ổn định.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Áp lực chốt lời nhẹ từ các quỹ tăng trưởng quốc tế như EuroPacific (-10,71%) sau nhịp hồi từ đáy 168,20 SEK phản ánh tâm lý chờ đợi điểm cân bằng NIM mới, nhưng sự hiện diện của cổ đông chiến lược Thụy Điển tạo sàn đỡ thanh khoản vững chắc cho cổ phiếu.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Định giá kết hợp P/B mục tiêu gắn với ROE (1,85x P/B cho ROE chuẩn hóa 13,5% ở kịch bản cơ sở) và bội số 14,0x P/E chuẩn hóa trên nền doanh thu TTM 74,52 tỷ SEK; tuân thủ quy chuẩn ngân hàng đặt valuation_model.net_cash_b = 0,0.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ SEK) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="223.6" step="0.1" value="74.52" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="74.52" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="52.9" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="52.9" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="21.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="21.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="14.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="14.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="3.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="959.9" max="2879.8" step="1" value="1919.9" /><input type="number" class="sim-num" id="num-sh" step="1" value="1919.9" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ SEK)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">172,00 SEK</span><span class="scen-delta">-18,5% vs. 211,00 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Riksbank cắt giảm lãi suất sâu hơn dự kiến làm NIM bị nén mạnh trong khi kinh tế châu Âu suy yếu khiến trích lập dự phòng doanh nghiệp/CRE tăng trở lại; thêm chi phí xử lý các yêu cầu tuân thủ sau án phạt tại Mỹ kéo ROE về vùng 11,0% và P/B co về ~1,40x (sát đáy 52 tuần 168,20 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Lợi nhuận quý giảm sâu &gt; -10% YoY hoặc phát sinh thêm chế tài pháp lý mới tại Mỹ/Baltic.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE rơi xuống dưới 11,5% hoặc doanh thu quý giảm về dưới 17,0 tỷ SEK.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">224,00 SEK</span><span class="scen-delta">+6,2% vs. 211,00 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>NIM tìm thấy điểm cân bằng trong nửa đầu 2027 nhờ tăng trưởng tín dụng doanh nghiệp/hạ tầng AI và thu nhập phí IB/quản lý tài sản tăng bù đắp; ROE duy trì quanh 13,5%, cổ phiếu giao dịch tại ~14,2x EPS (~1,85x P/B), khớp với mục tiêu trung bình của 16 chuyên gia Phố Wall (224,31 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Bổ nhiệm CEO chính thức tạo sự rõ ràng về quản trị và thu nhập phí IB/Wealth tiếp tục tăng trưởng dương.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu duy trì 18,5 - 20,0 tỷ SEK/quý và lợi nhuận ròng giữ ổn định &gt; 7,5 tỷ SEK/quý.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">255,00 SEK</span><span class="scen-delta">+20,9% vs. 211,00 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Làn sóng đầu tư hạ tầng năng lượng, quốc phòng và trung tâm dữ liệu AI tại Bắc Âu thúc đẩy tăng trưởng tín dụng doanh nghiệp và phí IB vượt kỳ vọng, giúp ROE phục hồi lên 14,5% - 15,0% và cổ phiếu bứt phá lên vùng 16,0x EPS (~2,10x P/B), sát đỉnh mục tiêu Phố Wall (257,00 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>M&amp;A và phát hành trái phiếu Bắc Âu sôi động trở lại kết hợp chương trình mua cổ phiếu quỹ mở rộng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu tăng trưởng trở lại &gt;= +5% YoY và ROE vượt 14,5%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">218,75 SEK</strong>
+              <span>25% × 172,00 SEK + 50% × 224,00 SEK + 25% × 255,00 SEK</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 211,00 SEK</small>
+              <strong class="text-warn">+3,7%</strong>
+              <span>Base Upside: +6,2% | Bear Downside: -18,5%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,33x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>178,00 - 195,00 SEK (tích lũy giá trị ở mức ~11,5x - 12,5x P/E và ~1,50x - 1,60x P/B với lợi suất cổ tức ~4,4% - 4,8% khi thị trường điều chỉnh).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>196,00 - 230,00 SEK (nắm giữ hưởng cổ tức 4,02%, theo dõi biên NIM, chất lượng tín dụng CRE và tiến độ bổ nhiệm CEO chính thức).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 242,00 SEK (vượt đỉnh 52 tuần 238,50 SEK, định giá tiệm cận &gt;= 2,0x P/B khiến biên an toàn thu hẹp).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','seba-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','seba-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Skandinaviska Enskilda Banken (SEBa) tại 211,00 SEK đạt Weighted EV 218,75 SEK (+3,7%, cộng thêm lợi suất cổ tức 4,02% cho tổng kỳ vọng ~7,7%) và điểm trung bình 7,31/10. Đây là ngân hàng doanh nghiệp và đầu tư chất lượng hàng đầu Bắc Âu với biên hoạt động 52,91%, ROE 13,54% và độ ổn định cao (Beta 0,44), song định giá hiện tại (1,75x P/B, 13,36x Forward P/E) đã phản ánh phần lớn chất lượng nền tảng trong bối cảnh NIM chuẩn hóa, án phạt 33 triệu USD tại New York và ghế CEO đang do quyền CEO đảm nhiệm; phù hợp nắm giữ hưởng cổ tức hoặc chờ tích lũy ở vùng 178 - 195 SEK.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,3/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','seba-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','seba-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Lợi suất cổ tức 4,02% (payout 54,28%) và vốn chủ 234,66 tỷ SEK tạo nền tảng vững, nhưng P/B 1,75x và P/E 13,48x chỉ mang lại biên an toàn vừa phải.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Dòng thu nhập khá đều quanh 31 tỷ SEK/năm sau đỉnh chu kỳ lãi suất 2023-2024, nhưng định giá vẫn nhạy cảm với điểm dừng lãi suất Riksbank và rủi ro dự phòng CRE.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Vị thế nhà băng dẫn đầu mảng doanh nghiệp/IB và tài trợ hạ tầng AI/năng lượng Bắc Âu rất tốt, song cần theo dõi việc bổ nhiệm CEO chính thức thay cho vị trí Acting CEO và khắc phục tuân thủ.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Con hào quan hệ ngân hàng doanh nghiệp gắn với khối Wallenberg giúp duy trì biên hoạt động 52,91% và ROE 13,54% bền vững qua nhiều chu kỳ.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Mô hình kinh doanh tinh gọn, tránh cạnh tranh giá rẻ vô nghĩa ở bán lẻ, nhưng bài học án phạt 33 triệu USD tại New York cho thấy không thể xem nhẹ chi phí tuân thủ xuyên biên giới.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Cổ phiếu Stalwart đúng nghĩa với Beta 0,44 và cổ tức &gt; 4%; tại 13,36x Forward P/E, thích hợp nắm giữ thu nhập ổn định hơn là kỳ vọng tăng giá bùng nổ.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Hệ số Beta rất thấp (0,44) bảo vệ danh mục tốt khi thị trường biến động, dù vẫn chịu tác động trực tiếp từ chu kỳ lãi suất Riksbank/ECB và địa chính trị vùng Baltic.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Lịch sử 170 năm, đệm vốn vững chắc và cơ cấu cổ đông chiến lược dài hạn mang lại khả năng sinh tồn cực cao và tâm lý nắm giữ êm ái cho cổ đông.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, SEB-A.ST giao dịch ở mức 211,00 SEK (vốn hóa 410,19 tỷ SEK; vùng 52 tuần 168,20 - 238,50 SEK), tương ứng Trailing P/E 13,48x, Forward P/E 13,36x, P/B 1,75x và lợi suất cổ tức 4,02%.</li>
+<li>Doanh thu TTM đạt 74,52 tỷ SEK (-0,1% YoY) với biên hoạt động 52,91%, biên ròng 41,56%, ROE 13,54% và ROA 0,73%; riêng Q3/2026 đạt 18,62 tỷ SEK doanh thu và 7,50 tỷ SEK lợi nhuận ròng.</li>
+<li>Vốn chủ sở hữu hợp nhất tại 30/09/2026 tăng lên 234,66 tỷ SEK (từ 230,26 tỷ SEK cuối FY2025), tổng tài sản tiền mặt đạt 443,33 tỷ SEK và tổng nợ 1.062,41 tỷ SEK.</li>
+<li>Tháng 10/2026, SEB bị cơ quan quản lý bang New York phạt 33 triệu USD do thiếu sót về tuân thủ; hiện ông Jonas Arthur Ahlstrom (47 tuổi) đang giữ chức COO kiêm Acting President &amp; CEO.</li>
+<li>Đồng thuận 16 chuyên gia Phố Wall khuyến nghị Hold với giá mục tiêu trung bình 224,31 SEK (biên độ 191,00 - 257,00 SEK).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Lãi suất chính sách tại Thụy Điển và Eurozone ổn định ở mặt bằng trung tính dương, giúp NIM của SEB không bị bào mòn thêm sâu từ nửa cuối 2027.</li>
+<li>Chất lượng tín dụng doanh nghiệp và bất động sản thương mại (CRE) Bắc Âu giữ được kiểm soát, không phát sinh cú sốc trích lập dự phòng lớn.</li>
+<li>Hoạt động tư vấn IB, tài trợ hạ tầng/trung tâm dữ liệu và quản lý tài sản duy trì tăng trưởng phí bù đắp nhịp chững lại của thu nhập lãi.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Biên lợi nhuận tăng giá ngắn hạn hạn chế: Tại 1,75x P/B và 13,36x Forward P/E, Weighted EV chỉ cao hơn thị giá +3,7%, đồng nghĩa không còn mức chiết khấu sâu cho nhà đầu tư giá trị thuần túy.</li>
+<li>Động lực tăng trưởng doanh thu và lợi nhuận TTM đi ngang (-0,1% và -0,5% YoY) do thu nhập lãi ròng hạ nhiệt từ mức đỉnh chu kỳ lãi suất năm 2023-2024.</li>
+<li>Rủi ro tuân thủ và địa chính trị Baltic: Án phạt 33 triệu USD tại New York tháng 10/2026 cho thấy điểm yếu kiểm soát tuân thủ xuyên biên giới trong khi mạng lưới Baltic nhạy cảm với căng thẳng khu vực.</li>
+<li>Tính bất định trong chuyển giao lãnh đạo: Vị trí CEO hiện do ông Jonas Arthur Ahlstrom kiêm nhiệm ở vai trò Acting CEO trong giai đoạn cần quyết đoán về chiến lược công nghệ và kiểm soát rủi ro.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>ROE trượt xuống dưới 11,5% trong hai quý liên tiếp do NIM nén mạnh hoặc chi phí dự phòng nợ xấu CRE/doanh nghiệp tăng đột biến.</li>
+<li>Phát sinh thêm các án phạt chống rửa tiền (AML) hoặc hạn chế kinh doanh USD clearing quy mô lớn tại Mỹ hoặc châu Âu.</li>
+<li>Tỷ lệ chi trả cổ tức 54,28% bị cắt giảm hoặc ban lãnh đạo phải dừng kế hoạch phân phối vốn do suy giảm đệm vốn CET1.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với CFO các tập đoàn công nghiệp Thụy Điển và chuyên gia tín dụng Bắc Âu: Mức độ cạnh tranh lãi suất cho vay hợp vốn và phí bảo lãnh phát hành giữa SEB, Nordea và Handelsbanken đang thay đổi ra sao trong các thương vụ tài trợ trung tâm dữ liệu AI?</li>
+<li>Khảo sát các quỹ đầu tư BĐS thương mại (CRE) tại Stockholm: Lượng trái phiếu đáo hạn năm 2027-2028 của nhóm chủ đầu tư có tỷ lệ đòn bẩy cao đang được tái cấp vốn thuận lợi hay có dấu hiệu căng thẳng thanh khoản trở lại?</li>
+<li>Đánh giá nội bộ về hệ thống kiểm soát tuân thủ sau án phạt 33 triệu USD ở New York: SEB phải tăng thêm bao nhiêu chi phí vận hành thường xuyên cho nhân sự và công nghệ giám sát giao dịch USD?</li>
+<li>Hỏi ý kiến giới quan sát quản trị doanh nghiệp tại Stockholm về lộ trình bổ nhiệm CEO chính thức của Hội đồng Quản trị SEB.</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "seba", "symbol": "SEBa", "currency": "SEK", "finCurrency": "SEK", "price": 211.0, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": 8253000000.0, "ocf": -4648000000.0, "fcf": -4648000000.0}, {"label": "09/2025", "rev": 18663000000.0, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 18894000000.0, "oi": null, "ni": 7308000000.0, "ocf": -111604000000.0, "fcf": -112956000000.0}, {"label": "03/2026", "rev": 18405000000.0, "oi": null, "ni": 7497000000.0, "ocf": 158698000000.0, "fcf": 158698000000.0}, {"label": "06/2026", "rev": 20055000000.0, "oi": null, "ni": 8664000000.0, "ocf": 103588000000.0, "fcf": 103588000000.0}, {"label": "09/2026", "rev": 18624000000.0, "oi": null, "ni": 7498000000.0, "ocf": -84400000000.0, "fcf": -84400000000.0}], "annuals": [{"label": "FY22", "rev": 64466000000.0, "fcf": -71192000000.0, "cash": 449269000000.0, "debt": 830984000000.0}, {"label": "FY23", "rev": 79960000000.0, "fcf": -39425000000.0, "cash": 409073000000.0, "debt": 904977000000.0}, {"label": "FY24", "rev": 81611000000.0, "fcf": -35622000000.0, "cash": 275619000000.0, "debt": 953911000000.0}, {"label": "FY25", "rev": 77063000000.0, "fcf": 33369000000.0, "cash": 299859000000.0, "debt": 890456000000.0}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": -4.73}], "instPctStr": "73,06% (351 định chế)", "insiderPctStr": "0,05%", "scenarios": {"price": 211.0, "bear": {"price": 172.0, "prob": 25}, "base": {"price": 224.0, "prob": 50}, "bull": {"price": 255.0, "prob": 25}, "ev": 218.75, "upside": 3.7}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 8.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 8.0}], "avgScore": 7.3, "simDefaults": {"price": 211.0, "shares": 1919.86, "rev": 74.52, "growth": 3.0, "ebit": 52.9, "tax": 21.0, "pe": 14.0, "wacc": 8.5, "termG": 2.5, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 172.0, "basePrice": 224.0, "bullPrice": 255.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "seba", "fetchedAtCET": "03/12/2026 19:52 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "seba", "ticker": "SEB-A.ST", "symbol": "SEBa", "exchange": "Nasdaq Stockholm", "currency": "SEK", "price": 211.0, "prevClose": 211.2, "changeAbs": -0.2, "changePct": -0.09, "quoteEpoch": 1796315379, "quoteTimeCET": "03/12/2026 17:29 CET", "quoteTimeLocal": "03/12/2026 17:29 CET", "quoteHourLocal": "17:29 CET", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 168.2, "week52High": 238.5, "basePrice": 211.0, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

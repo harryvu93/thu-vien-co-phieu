@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Avanza Bank Holding (AVANZ): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Avanza Bank Holding (AVANZ) · Tài chính &amp; Ngân hàng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>AVANZA BANK HOLDING (STO: AVANZ): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nền tảng tiết kiệm và môi giới số số 1 Thụy Điển sở hữu ROE 36,93%, biên ròng 53,59% và cổ tức 3,27%, nhưng thị giá 382,20 SEK sát đỉnh 52 tuần đang giao dịch tại Forward P/E 29,35x (8,12x P/B) khi đồng thuận dự báo EPS thu hẹp dưới áp lực Riksbank hạ lãi suất bào mòn NII.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="avanz">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: AVANZ)</div>
+      <div class="mpb-v"><span id="mpb-price">382,20 SEK</span><span id="mpb-chg" class="mpb-pill neg">-8,10 SEK / -2,08%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 390,30 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">318,40 SEK - 409,20 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:52 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">382,20 SEK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">AVANZ: 382,20 SEK · Vốn hóa 60,47B SEK</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Nền tảng Môi giới Chứng khoán &amp; Tiết kiệm Số (Digital Retail Brokerage &amp; Savings Platform)</span> <span class="chip">8 Huyền thoại: 6,9/10</span> <span class="chip">EV Trọng số: 381,25 SEK (-0,2%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 382,20 SEK / 60,47 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 20,28x / 29,35x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 5,53 tỷ SEK / +12,1% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 36,93% / 0,66%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Avanza Bank Holding là nền tảng đầu tư, hưu trí nghề nghiệp và tiết kiệm số dẫn đầu thị trường cá nhân tại Thụy Điển với chỉ 812 nhân viên nhưng tạo ra 5,53 tỷ SEK doanh thu TTM (+12,1% YoY) và biên lợi nhuận hoạt động kỷ lục 62,85% (biên ròng 53,59%). Doanh nghiệp vận hành hệ sinh thái tài sản nhẹ gồm tài khoản đầu tư miễn thuế ISK, bảo hiểm nhân thọ/hưu trí, môi giới chứng khoán, ngoại hối (FX), quỹ tương hỗ, cho vay ký quỹ (margin), thế chấp nhà xanh và truyền thông tài chính (Placera, Börsveckan). Tuy nhiên, báo cáo Q3/2026 (doanh thu giảm -3,4% QoQ về 1,31 tỷ SEK, lợi nhuận ròng đạt 790 triệu SEK so với 795 triệu SEK Q2/2026) đã không đạt kỳ vọng của giới phân tích khi thanh khoản giao dịch cá nhân hạ nhiệt làm lu mờ đà tăng của thu nhập phí quản lý quỹ.</p>
+<p>Định giá, tạo vốn và tỷ lệ Lợi nhuận/Rủi ro: Dù kết quả TTM tăng trưởng mạnh (doanh thu tăng liên tục từ 2,97 tỷ SEK năm 2022 lên 4,49 tỷ năm 2025 và 5,53 tỷ TTM), một nghịch lý định giá rất đáng chú ý đang hiện hữu: Trailing P/E chỉ 20,28x nhưng Forward P/E nhảy vọt lên 29,35x tại mức giá 382,20 SEK (chỉ thấp hơn đỉnh 52 tuần 409,20 SEK khoảng 6,6%). Nguyên nhân là thị trường và đồng thuận phân tích dự phóng lợi nhuận ròng tương lai sẽ thu hẹp khi chu kỳ hạ lãi suất của Riksbank trực tiếp nén thu nhập lãi ròng (NII) trên số dư tiền mặt khách hàng gửi tại nền tảng. Với P/B 8,12x, P/S 10,93x và Weighted EV đạt 381,25 SEK (-0,2%), Avanza đang ở vùng giá phản ánh trọn vẹn chất lượng tuyệt hảo, đòi hỏi kỷ luật chờ nhịp điều chỉnh thay vì mua đuổi.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Tài chính &amp; Ngân hàng</strong> · Sub-sector: <strong>Nền tảng Môi giới Chứng khoán &amp; Tiết kiệm Số (Digital Retail Brokerage &amp; Savings Platform)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>NONE</strong> (Target Mean: 410,06 SEK, High: 470,00 SEK, Low: 335,00 SEK).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Cơ cấu Doanh thu Brokerage + FX + NII trước chu kỳ hạ lãi suất Riksbank</strong></td><td>Doanh thu Q3/26 1,31 tỷ SEK (-3,4% QoQ); Forward P/E 29,35x vs Trailing P/E 20,28x</td><td>Phí quỹ/AUM tăng trưởng ổn định phải bù đắp được độ nhạy giảm của NII khi lãi suất giảm</td><td class="text-neg">Khoảng cách lớn giữa Forward P/E (29,35x) và Trailing P/E (20,28x) là tín hiệu cảnh báo trực tiếp rằng phần lợi nhuận siêu ngạch từ NII giai đoạn lãi suất cao đang rút dần, khiến thu nhập nhạy cảm trở lại với khối lượng giao dịch cổ phiếu và FX.</td></tr><tr><td><strong>Dòng tiền Nạp ròng (Net Inflows) &amp; Quy mô Vốn Tiết kiệm (Savings Capital AUM)</strong></td><td>Doanh thu TTM 5,53 tỷ SEK (+12,1% YoY); thu nhập từ quỹ tăng trưởng tốt trong Q3/26</td><td>Net Inflows duy trì tăng trưởng dương đều đặn &gt; 8% - 10% vốn tiết kiệm đầu kỳ mỗi năm</td><td class="text-pos">Động cơ tăng trưởng dài hạn cốt lõi của Avanza là hút dòng tiền tiết kiệm hưu trí và tài khoản ISK từ các ngân hàng truyền thống Thụy Điển, giúp phí quản lý quỹ lặp lại tăng bền vững ngay cả khi giao dịch lướt sóng chững lại.</td></tr><tr><td><strong>Tỷ lệ Chi phí / Vốn Tiết kiệm (Cost / Savings Capital Ratio)</strong></td><td>Biên hoạt động 62,85% | Biên ròng 53,59% | Chỉ 812 nhân viên</td><td>Duy trì chi phí trên tổng AUM ở vùng 11 - 14 bps, thấp hơn nhiều lần ngân hàng truyền thống</td><td class="text-pos">Hiệu suất vận hành 6,81 triệu SEK doanh thu/nhân sự biến Avanza thành một trong những nền tảng tài chính có biên lợi nhuận cao nhất châu Âu, tạo ra ROE 36,93% và cho phép chia cổ tức 69,18% lợi nhuận.</td></tr><tr><td><strong>Độ ổn định Hạ tầng Công nghệ (IT Stability) &amp; Chi phí Nâng cấp Cloud</strong></td><td>CapEx Q3/26 13 triệu SEK (FY2025 74 triệu SEK) dưới sự điều hành CTO Fredrik Broman</td><td>Uptime giao dịch đạt &gt;= 99,9% trong giờ mở cửa cao điểm không bị gián đoạn hệ thống</td><td class="text-warn">Với mô hình thuần số phục vụ hàng triệu nhà đầu tư cá nhân, bất kỳ sự cố sập hệ thống hay chậm lệnh nào trong các phiên biến động mạnh đều gây tổn hại uy tín trực tiếp và đòi hỏi chi phí OPEX công nghệ tăng thêm.</td></tr><tr><td><strong>Cạnh tranh từ Nordnet &amp; Rủi ro Mở rộng sang Đan Mạch / Thị trường mới</strong></td><td>Tin tức Q3/26 nhấn mạnh rủi ro mở rộng Đan Mạch và hụt kỳ vọng lợi nhuận do giao dịch yếu</td><td>Giữ thị phần tiết kiệm ròng #1 tại Thụy Điển mà không phải hy sinh tỷ suất sinh lời để mua thị phần ngoại</td><td class="text-warn">Nordnet bám đuổi quyết liệt ở phân khúc khách hàng giao dịch tích cực và có sẵn độ phủ toàn Bắc Âu, đặt ra bài toán khó cho Avanza về việc có nên chấp nhận rủi ro chi phí và biên lợi nhuận khi mở rộng ngoài Thụy Điển.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Nền tảng Môi giới Chứng khoán và Tiết kiệm Số (Digital Retail Brokerage &amp; Savings Platform) tại Bắc Âu là mô hình tài chính lai giữa công ty phần mềm/nền tảng có biên lợi nhuận cực cao và ngân hàng nhận tiền gửi chuyên biệt. Khác với ngân hàng thương mại truyền thống phải gánh rủi ro tín dụng doanh nghiệp nặng nề, Avanza tạo doanh thu từ ba trụ cột: (1) Phí môi giới chứng khoán và chênh lệch ngoại hối (Brokerage + FX) biến động theo tâm lý thị trường; (2) Phí phân phối/quản lý quỹ và sản phẩm hưu trí gắn trực tiếp với Tổng Vốn Tiết kiệm (Savings Capital AUM) và Dòng tiền Nạp ròng (Net Inflows); và (3) Thu nhập lãi ròng (NII) từ tiền mặt khách hàng gửi chưa giải ngân và cho vay ký quỹ/thế chấp rủi ro thấp. Theo khung kiểm toán Section 9, bẫy phân tích phổ biến nhất đối với Avanza là nhầm lẫn đỉnh lợi nhuận NII giai đoạn lãi suất cao (2023-2025) với khả năng sinh lời bền vững: khi Riksbank hạ lãi suất, NII co lại gần như ngay lập tức với chi phí biên gần bằng 0, giải thích vì sao Forward P/E lên tới 29,35x dù Trailing P/E chỉ 20,28x. Giá trị dài hạn của nền tảng phụ thuộc vào việc Net Inflows và tỷ lệ Chi phí/Savings Capital cực thấp có đủ sức bù đắp cạnh tranh từ Nordnet và chi phí đầu tư ổn định hạ tầng IT hay không.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>20,3x / 29,4x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>N/A</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>8,12x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>36,9%</strong><span>ROA: 0,7%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>2,62B SEK</strong><span>Nợ: 340,0M SEK</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>3,9%</strong><span>Current Ratio: 0,45x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, Avanza nắm giữ 2,62 tỷ SEK tiền mặt đối ứng chỉ 0,34 tỷ SEK nợ vay tài chính (tỷ lệ D/E chỉ 3,89%) trên nền vốn chủ sở hữu 8,75 tỷ SEK (tăng từ 7,93 tỷ SEK cuối FY2025 và 4,95 tỷ SEK cuối FY2022). Tuy nhiên, vì Avanza hoạt động dưới giấy phép ngân hàng (Avanza Bank AB) quản lý tiền gửi tiết kiệm và thanh toán của khách hàng trên bảng cân đối (ROA ở mức 0,66% tương tự ngân hàng, Current Ratio 0,45x phản ánh nghĩa vụ tiền gửi ngắn hạn của khách hàng), mô hình định giá chuẩn hóa đặt net_cash_b = 0,0. Theo tiêu chuẩn Benjamin Graham, bội số P/B 8,12x và P/S 10,93x hoàn toàn không có đệm tài sản hữu hình giá rẻ, đòi hỏi tăng trưởng lợi nhuận phải duy trì không vấp ngã.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng lợi nhuận cốt lõi của Avanza cực kỳ ấn tượng về tỷ suất sinh lời: biên lợi nhuận gộp 90,83%, biên hoạt động 62,85% và biên lợi nhuận ròng 53,59%, tạo ra ROE lên tới 36,93%. Doanh thu tăng liên tục từ 2,97 tỷ SEK (FY2022) lên 4,49 tỷ SEK (FY2025) và 5,53 tỷ SEK (TTM), còn lợi nhuận ròng tăng từ 1,67 tỷ SEK lên 2,63 tỷ SEK năm 2025. Tuy nhiên, nhịp giảm nhẹ doanh thu Q3/2026 (-3,4% QoQ xuống 1,31 tỷ SEK) và tín hiệu Forward P/E 29,35x cho thấy dòng thu nhập NII có biên ròng gần 100% đang bước vào pha bình thường hóa đi xuống. Lưu ý rằng dòng tiền OCF theo báo cáo ngân hàng (11,13 tỷ SEK TTM; Q3/2026 -3,54 tỷ SEK) bị chi phối bởi biến động tiền gửi khách hàng gửi vào/rút ra trong quý; nguồn tiền chia cổ tức thực chất đến từ lợi nhuận ròng với CapEx cực thấp (74 triệu SEK cả năm 2025; 13 triệu SEK trong Q3/2026).</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Tại mức giá 382,20 SEK (29,35x Forward P/E), giá trị hợp lý của Avanza đặc biệt nhạy cảm với ba biến số: (1) Tốc độ và điểm dừng cắt giảm lãi suất của Riksbank tác động trực tiếp lên NII; (2) Độ co giãn của doanh thu môi giới/FX khi thị trường chứng khoán toàn cầu tăng hoặc giảm biến động; và (3) Bội số P/E kết thúc giai đoạn dự phóng. Chỉ cần thị trường định giá lại P/E từ 29x về mức trung bình 22x trên nền EPS đã điều chỉnh do giảm NII, cổ phiếu hoàn toàn có thể lùi về vùng 285 - 315 SEK mà doanh nghiệp vẫn vận hành hoàn toàn bình thường.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>1,08B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">600,0M SEK</td><td>14,76B SEK</td><td>14,72B SEK</td></tr><tr><td><strong>09/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>1,15B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">626,0M SEK</td><td>8,16B SEK</td><td>8,14B SEK</td></tr><tr><td><strong>03/2026</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>06/2026</strong></td><td>1,35B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">795,0M SEK</td><td>-7,62B SEK</td><td>-7,64B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>1,31B SEK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">790,0M SEK</td><td>-3,54B SEK</td><td>-3,55B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (SEK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','avanz-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','avanz-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>2,97B SEK</td><td>N/A</td><td>1,67B SEK</td><td>7,61B SEK</td><td>4,92B SEK / 83,0M SEK</td><td>4,95B SEK</td></tr><tr><td><strong>FY 2023</strong></td><td>3,44B SEK</td><td>N/A</td><td>1,98B SEK</td><td>8,62B SEK</td><td>8,63B SEK / 92,0M SEK</td><td>5,83B SEK</td></tr><tr><td><strong>FY 2024</strong></td><td>3,90B SEK</td><td>N/A</td><td>2,25B SEK</td><td>3,95B SEK</td><td>8,19B SEK / 281,0M SEK</td><td>6,32B SEK</td></tr><tr><td><strong>FY 2025</strong></td><td>4,49B SEK</td><td>N/A</td><td>2,63B SEK</td><td>31,43B SEK</td><td>13,06B SEK / 356,0M SEK</td><td>7,93B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','avanz-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','avanz-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Avanza sở hữu con hào kinh tế thực sự vững chắc tại Thụy Điển nhờ hiệu ứng thương hiệu tiết kiệm quốc dân, chi phí chuyển đổi tâm lý/hành chính của tài khoản hưu trí &amp; ISK, cùng lợi thế chi phí cấu trúc (chỉ 812 nhân sự vận hành nền tảng số). Tỷ suất ROE 36,93% và biên hoạt động 62,85% là minh chứng rõ nét cho chất lượng mô hình ít thâm dụng vốn. Tuy vậy, con hào này mang tính địa phương cao (chủ yếu tập trung tại Thụy Điển) và chịu áp lực giữ phí cạnh tranh trước đối thủ trực tiếp Nordnet cũng như các ngân hàng truyền thống đẩy mạnh số hóa.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Dù từng là &#x27;Fast Grower&#x27; bùng nổ trong giai đoạn đại dịch và chu kỳ tăng lãi suất 2022-2024, ở quy mô doanh thu 5,53 tỷ SEK và thị phần bán lẻ nội địa đã rất cao, Avanza đang vận động theo dáng dấp của một &#x27;Stalwart&#x27; tăng trưởng chất lượng cao (~8% - 12%/năm xuyên chu kỳ) với tỷ lệ chia cổ tức 69,18% (lợi suất 3,27%). Bài học kinh điển của Peter Lynch cần áp dụng lúc này là tránh mua ở vùng giá gần đỉnh 52 tuần với Forward P/E 29,35x đúng lúc phần lợi nhuận lãi suất siêu chu kỳ đang hạ nhiệt.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Đội ngũ điều hành giàu kinh nghiệm gồm CEO Gustaf Unger (52 tuổi), CFO Jonas Svarling (47 tuổi), COO Jesper Bonnivier (51 tuổi), CTO Fredrik Broman (54 tuổi) và thế hệ kế cận trẻ như Jacob Smith (35 tuổi, phụ trách Private &amp; Investment Banking) đang tập trung củng cố trải nghiệm người dùng, mảng khách hàng giàu có (Private Banking), hưu trí doanh nghiệp và nâng cấp ổn định hạ tầng IT. Tuy nhiên, chiến lược mở rộng sang thị trường mới như Đan Mạch (được giới phân tích lưu ý trong báo cáo Q3/2026) là phép thử thực sự cho khả năng phân bổ vốn mà không làm loãng hiệu suất chi phí.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Mối quan hệ của Avanza với chu kỳ vĩ mô mang tính hai mặt: khi Riksbank cắt giảm lãi suất để kích thích kinh tế Thụy Điển, hoạt động kinh tế và giá tài sản (AUM chứng khoán) thường được hỗ trợ, nhưng biên lãi NII trên tiền gửi khách hàng lại giảm nhanh. Ngược lại, trong môi trường thị trường chứng khoán giảm sâu kéo dài, cả doanh thu môi giới lẫn phí AUM (tính theo % giá trị tài sản) đều chịu áp lực kép dù Beta lịch sử của cổ phiếu chỉ ở mức 0,646.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Doanh nghiệp Avanza gần như bất khả xâm phạm về thanh khoản nhờ nợ vay siêu thấp (0,34 tỷ SEK) và mô hình không gánh rủi ro tín dụng doanh nghiệp lớn. Tuy nhiên, &#x27;khoảng trống cho sai số&#x27; đối với cổ đông mua ở giá 382,20 SEK (P/B 8,12x, sát đỉnh 409,20 SEK) lại khá mỏng: bất kỳ sự thất vọng nào về doanh thu giao dịch quý hoặc chi phí IT/tuân thủ đều có thể kích hoạt nhịp điều chỉnh định giá -20% về vùng đáy 52 tuần (318,40 SEK) mà không cần doanh nghiệp gặp khủng hoảng.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Một điểm cộng quản trị nổi bật tại Avanza là tỷ lệ sở hữu nội bộ (insidersPercentHeld) lên tới 14,21%, phản ánh sự gắn kết lợi ích rất chặt chẽ giữa nhóm cổ đông sáng lập/nội bộ lâu năm với cổ đông thiểu số. Ban điều hành gồm CEO Gustaf Unger (52 tuổi), CFO Jonas Svarling (47 tuổi), COO Jesper Bonnivier (51 tuổi) và CTO Fredrik Broman (54 tuổi) duy trì kỷ luật phân phối vốn gọn nhẹ với tỷ lệ chi trả cổ tức 69,18% (lợi suất 3,27%) trên nền tài sản nhẹ. Nhà đầu tư cần giám sát kỹ kỷ luật kiểm soát rủi ro tuân thủ tài chính và tính hiệu quả của các khoản chi mở rộng công nghệ hoặc thị trường mới như Đan Mạch.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Gustaf  Unger</strong></td><td>Chief Executive Officer</td><td>52</td><td>N/A</td></tr><tr><td><strong>Mr. Jonas  Svarling</strong></td><td>Chief Financial Officer</td><td>47</td><td>N/A</td></tr><tr><td><strong>Mr. Jesper  Bonnivier</strong></td><td>Chief Operations Officer</td><td>51</td><td>N/A</td></tr><tr><td><strong>Jacob  Smith</strong></td><td>Head of Private &amp; Investment Banking</td><td>35</td><td>N/A</td></tr><tr><td><strong>Mr. Fredrik  Broman</strong></td><td>Chief Technology Officer</td><td>54</td><td>N/A</td></tr><tr><td><strong>Ms. Karolina  Johansson</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-12T16:14:47</strong> (Simply Wall St.): 3 Financial Stocks Retail Investors May Watch After Nvidia Stock Fell 10%</li><li><strong>2026-10-30T23:14:25</strong> (Simply Wall St.): 3 Financial Stocks Crypto Holders May Prefer to Binance After the Hack</li><li><strong>2026-10-16T23:16:21</strong> (Simply Wall St.): Avanza (OM:AZA) Q3 Results Spotlight Profit Strength And Denmark Risk</li><li><strong>2026-10-16T06:50:32</strong> (Investing.com): Avanza profit misses estimates as weaker trading offsets growth in fund income</li><li><strong>2026-10-13T08:11:35</strong> (Simply Wall St.): 3 Growth Stocks With Earnings Growth Up To 29%</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu nội bộ cao 14,21% kết hợp 59,99% định chế; các quỹ chỉ số quốc tế mua tăng nhẹ trong khi vài quỹ chủ động vốn hóa nhỏ cơ cấu lại</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">59,99% (158 định chế; 69,93% float)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">14,21%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Các quỹ tương hỗ quốc tế lớn nhất trong dữ liệu báo cáo gồm Vanguard Total Int&#x27;l Stock Index Fund (1,24%, 1,96 triệu CP) và Vanguard Developed Markets Index Fund (0,81%, 1,28 triệu CP), song hành cùng khối cổ đông nội bộ/chiến lược Thụy Điển nắm 14,21%.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Ổn định</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr><td colspan="5">Tổ chức ngoài Mỹ niêm yết sở hữu theo sổ cổ đông Euroclear / địa phương (Tổng định chế: 59,99% (158 định chế; 69,93% float); Nội bộ: 14,21%).</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','avanz-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','avanz-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,24% (1,96M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 0,81% (1,28M cp)</li><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,59% (940,7K cp)</li><li><strong>Victory Portfolios-Victory Trivalent International Small-Cap Fund:</strong> 0,41% (648,7K cp)</li><li><strong>American Century ETF Trust-Avantis International Equity ETF:</strong> 0,35% (547,7K cp)</li><li>Nhóm quỹ chỉ số ETF và quỹ thụ động toàn cầu tích lũy nhẹ đều đặn: Vanguard Total Int&#x27;l Stock Index (+2,04% tại 31/07/2026), Vanguard Developed Markets (+1,43%), iShares Core MSCI EAFE (+1,25% tại 30/09/2026) và Vanguard FTSE All-World ex-US Small-Cap (+2,37%).</li><li>Ở nhóm quỹ chủ động vốn hóa vừa và nhỏ, Victory Trivalent Int&#x27;l Small-Cap Fund giảm -3,46% xuống 648,70 nghìn CP (0,41%) và Old Westbury Small &amp; Mid Cap giảm -7,77% xuống 355,21 nghìn CP (0,22%).</li><li>Lượng cổ phiếu tự do (float) đạt 115,10 triệu CP trên tổng 158,20 triệu CP lưu hành do 14,21% bị khóa bởi cổ đông nội bộ dài hạn.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Lượng cổ phần nội bộ 14,21% kết hợp tỷ trọng 69,93% float trong tay 158 định chế tạo nên nguồn cung lưu hành thực tế khá cô đặc, giúp cổ phiếu giữ giá tốt quanh vùng đỉnh nhưng cũng khiến biên độ dao động sắc nét hơn khi kết quả quý lệch kỳ vọng.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá DCF chuẩn hóa hậu chu kỳ NII trên nền doanh thu 5,53 tỷ SEK (giả định tăng trưởng 6,0%/năm, biên EBIT bình thường hóa 56,0%, WACC 8,5%) và bội số P/E 25,0x trên thu nhập chuẩn hóa; đặt valuation_model.net_cash_b = 0,0 do đặc thù giấy phép ngân hàng quản lý tiền gửi khách hàng.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ SEK) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="20" step="0.1" value="5.53" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="5.53" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="56.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="56.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="20.6" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="20.6" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="25.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="25.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="6.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="6.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="79.1" max="237.3" step="1" value="158.2" /><input type="number" class="sim-num" id="num-sh" step="1" value="158.2" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ SEK)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 30%</span></div>
+            <div class="scen-price-row"><span class="scen-price">295,00 SEK</span><span class="scen-delta">-22,8% vs. 382,20 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Riksbank hạ lãi suất nhanh khiến thu nhập lãi NII giảm mạnh hơn dự báo, đồng thời thanh khoản giao dịch cá nhân trầm lắng và chi phí nâng cấp IT hoặc mở rộng Đan Mạch kéo biên EBIT trượt về ~52%; thị trường tái định giá cổ phiếu về ~22,5x EPS điều chỉnh (thấp hơn đáy 52 tuần 318,40 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Thêm một hoặc hai quý liên tiếp lợi nhuận không đạt kỳ vọng do giao dịch cổ phiếu/FX yếu và NIM ngân hàng co hẹp.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu quý rơi xuống dưới 1,15 tỷ SEK hoặc tỷ lệ Chi phí/Savings Capital tăng đáng kể.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 45%</span></div>
+            <div class="scen-price-row"><span class="scen-price">395,00 SEK</span><span class="scen-delta">+3,3% vs. 382,20 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Dòng tiền nạp ròng (Net Inflows) và phí quản lý quỹ/hưu trí tiếp tục tăng trưởng bền vững giúp bù đắp phần lớn áp lực nén NII từ việc cắt giảm lãi suất; biên hoạt động giữ quanh 55% - 57% và cổ phiếu giao dịch ổn định quanh ~30x Forward EPS năm chuyển tiếp (~23x EPS bình thường hóa), sát dưới mục tiêu trung bình Phố Wall (410,06 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Số liệu Net Inflows hàng tháng duy trì tích cực và chứng khoán Bắc Âu giao dịch khởi sắc trong năm 2027.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu quý ổn định quanh 1,25 - 1,40 tỷ SEK và ROE duy trì &gt; 30%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">460,00 SEK</span><span class="scen-delta">+20,4% vs. 382,20 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Thị trường cổ phiếu và giao dịch xuyên biên giới (FX) của nhà đầu tư cá nhân bùng nổ mạnh mẽ song hành cùng dòng tiền nạp ròng kỷ lục, giúp tăng trưởng phí giao dịch và quỹ vượt xa lực cản NII; cổ phiếu tiến lên vùng 460 SEK (gần đỉnh mục tiêu Phố Wall 470,00 SEK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Khối lượng giao dịch bán lẻ và số lượng khách hàng mới bứt phá mạnh mà hệ thống IT vận hành trơn tru không phát sinh chi phí bất thường.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu quý vượt mốc 1,50 tỷ SEK và biên lợi nhuận ròng giữ trên 54%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-neg">381,25 SEK</strong>
+              <span>30% × 295,00 SEK + 45% × 395,00 SEK + 25% × 460,00 SEK</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 382,20 SEK</small>
+              <strong class="text-neg">-0,2%</strong>
+              <span>Base Upside: +3,3% | Bear Downside: -22,8%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,15x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>305,00 - 340,00 SEK (chỉ tích lũy khi định giá chiết khấu về quanh vùng đáy 52 tuần 318,40 SEK và mục tiêu thấp nhất của Phố Wall 335,00 SEK, tương ứng ~23x - 25x Forward EPS với lợi suất cổ tức ~3,7% - 4,1%).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>345,00 - 415,00 SEK (nắm giữ nếu đã có vị thế giá vốn tốt, theo dõi sát Net Inflows hàng tháng, cơ cấu doanh thu NII vs Fund/Brokerage và sự ổn định của hệ thống IT).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 435,00 SEK (vượt vùng trung vị 420 SEK của Phố Wall và đẩy định giá Forward P/E lên &gt; 33x).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','avanz-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','avanz-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Avanza Bank Holding (AVANZ) là một cỗ máy tạo vốn đẳng cấp thế giới trong phân ngành môi giới và tiết kiệm số với ROE 36,93%, biên hoạt động 62,85% và sở hữu nội bộ 14,21%, xứng đáng điểm chất lượng rất cao từ Buffett và Philip Fisher (điểm trung bình 6,88/10). Tuy nhiên, tại thị giá 382,20 SEK sát đỉnh 52 tuần, cổ phiếu đang giao dịch tại Forward P/E 29,35x (so với Trailing P/E 20,28x) và P/B 8,12x đúng vào lúc chu kỳ hạ lãi suất Riksbank bắt đầu bào mòn thu nhập NII và kết quả Q3/2026 hụt kỳ vọng, đưa Weighted EV về 381,25 SEK (-0,2%). Nhà đầu tư nên đưa AVANZ vào danh sách theo dõi hạng nhất để tích lũy khi giá điều chỉnh về vùng 305 - 340 SEK.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,9/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','avanz-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','avanz-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Bảng cân đối ít nợ tài chính (0,34 tỷ SEK), nhưng giao dịch ở P/B 8,12x, P/S 10,93x và Forward P/E 29,35x không cung cấp biên an toàn giá trị cho nhà đầu tư phòng thủ.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Biên ròng 53,59% tạo dòng tiền chia cổ tức hào phóng, nhưng độ vênh giữa Trailing P/E 20,28x và Forward P/E 29,35x cho thấy mô hình định giá cực kỳ nhạy với chu kỳ giảm lãi suất Riksbank.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Nền tảng số hóa xuất sắc chỉ với 812 nhân sự chiếm vị thế #1 Thụy Điển; trọng tâm theo dõi là độ ổn định hạ tầng IT và tính kỷ luật khi cân nhắc mở rộng sang Đan Mạch.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Doanh nghiệp chất lượng tuyệt hảo với ROE 36,93%, biên hoạt động 62,85% và chi phí chuyển đổi tài khoản ISK/hưu trí cao, chỉ thiếu mức giá hấp dẫn ở thời điểm hiện tại.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Cảnh giác thiên kiến trả quá cao cho doanh nghiệp tốt ngay lúc thu nhập lãi ròng (NII) vừa qua đỉnh chu kỳ; giữ kỷ luật chờ mức giá có biên an toàn hơn.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Chuyển từ Fast Grower sang Stalwart xuất sắc, nhưng trả Forward P/E 29,35x khi lợi nhuận ngắn hạn đang đối mặt lực cản NII không mang lại PEG hấp dẫn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Beta thấp 0,65 mang lại sự ổn định tương đối, song thu nhập NII chịu tác động ngược chiều trực tiếp từ chu kỳ nới lỏng tiền tệ của Riksbank.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Mô hình ít nợ và cổ đông nội bộ 14,21% bảo đảm sức sống dài hạn, nhưng định giá 8,12x P/B để lại ít khoảng trống cho sai số nếu tăng trưởng giao dịch chậm lại.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, AZA.ST giao dịch ở mức 382,20 SEK (vốn hóa 60,47 tỷ SEK; vùng 52 tuần 318,40 - 409,20 SEK), tương ứng Trailing P/E 20,28x, Forward P/E 29,35x, P/B 8,12x, P/S 10,93x và lợi suất cổ tức 3,27% (payout 69,18%).</li>
+<li>Doanh thu TTM đạt 5,53 tỷ SEK (+12,1% YoY) với biên hoạt động 62,85%, biên lợi nhuận ròng 53,59% và ROE đạt 36,93% trên nền 812 nhân sự.</li>
+<li>Trong Q3/2026, doanh thu đạt 1,31 tỷ SEK (-3,4% QoQ so với 1,35 tỷ SEK Q2/2026) và lợi nhuận ròng đạt 790 triệu SEK, không đạt kỳ vọng của giới phân tích do giao dịch suy yếu bù trừ đà tăng thu nhập quỹ.</li>
+<li>Cổ đông nội bộ nắm 14,21% và 158 tổ chức nắm 59,99% (69,93% float); tổng nợ vay tài chính chỉ ở mức 340 triệu SEK trên vốn chủ 8,75 tỷ SEK.</li>
+<li>Mục tiêu giá của 16 chuyên gia Phố Wall đạt trung bình 410,06 SEK và trung vị 420,00 SEK (biên độ 335,00 - 470,00 SEK).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Dòng tiền nạp ròng (Net Inflows) và tốc độ tích lũy tài sản tiết kiệm (Savings Capital AUM) tiếp tục duy trì động lực tăng trưởng cơ cấu từ thị trường hưu trí và tài khoản ISK Thụy Điển.</li>
+<li>Tác động thu hẹp thu nhập lãi ròng (NII) từ các đợt cắt giảm lãi suất của Riksbank sẽ đạt đáy trong năm 2027 mà không gây suy giảm cấu trúc vào phí giao dịch cốt lõi.</li>
+<li>Avanza duy trì kỷ luật chi phí vận hành (Cost/Savings Capital) và tránh được các khoản đầu tư tốn kém hoặc sự cố gián đoạn IT quy mô lớn.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định giá đắt đỏ trước điểm uốn lợi nhuận: Forward P/E 29,35x (cao hơn hẳn Trailing P/E 20,28x) và P/B 8,12x sát đỉnh 52 tuần khiến tỷ suất lợi nhuận kỳ vọng tại 382,20 SEK gần như đi ngang (Weighted EV -0,2%).</li>
+<li>Độ nhạy cao với chu kỳ hạ lãi suất Riksbank: Thu nhập NII từ tiền mặt nhàn rỗi của khách hàng mang lại biên lợi nhuận gần 100%, nên khi lãi suất giảm sẽ bào mòn trực tiếp EPS tương lai.</li>
+<li>Áp lực cạnh tranh từ Nordnet và rủi ro mở rộng địa lý: Đối thủ Nordnet cạnh tranh gay gắt ở nhóm nhà đầu tư tích cực, trong khi kế hoạch mở rộng sang Đan Mạch tiềm ẩn rủi ro chi phí và thực thi.</li>
+<li>Rủi ro phụ thuộc thanh khoản thị trường bán lẻ và hạ tầng IT: Một giai đoạn chứng khoán đi ngang chán nản (như tín hiệu giao dịch yếu trong Q3/2026) hoặc sự cố gián đoạn hệ thống công nghệ đều tác động nhanh tới doanh thu phí.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Dòng tiền nạp ròng (Net Inflows) suy giảm kéo dài hoặc mất thị phần vốn tiết kiệm tại Thụy Điển về tay Nordnet hay các ngân hàng truyền thống.</li>
+<li>Tỷ lệ Chi phí/Vốn Tiết kiệm tăng vọt do chi phí công nghệ, tuân thủ hoặc lỗ từ các dự án mở rộng sang thị trường mới như Đan Mạch kéo biên hoạt động xuống dưới 50%.</li>
+<li>Xảy ra sự cố gián đoạn nền tảng giao dịch nghiêm trọng hoặc bị cơ quan giám sát tài chính Thụy Điển (Finansinspektionen) xử phạt làm suy giảm niềm tin người dùng.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Theo dõi báo cáo thống kê hàng tháng của Avanza: Tốc độ dòng tiền nạp ròng (Net Inflows) và số lượng khách hàng mới đang duy trì ra sao so với Nordnet trong nửa cuối 2026 và đầu 2027?</li>
+<li>Phỏng vấn nhà đầu tư cá nhân Thụy Điển sử dụng tài khoản ISK: Tỷ lệ tiền mặt nhàn rỗi chưa giải ngân trên nền tảng đang chuyển sang cổ phiếu/quỹ hay rút sang các tài khoản tiết kiệm lãi suất cao bên ngoài?</li>
+<li>Đánh giá từ kỹ sư công nghệ tài chính Bắc Âu: Tiến trình hiện đại hóa hạ tầng đám mây/core trading của Avanza dưới thời CTO Fredrik Broman có giúp giảm thiểu lỗi nghẽn lệnh trong các phiên biến động mạnh không?</li>
+<li>Trao đổi với chuyên gia phân tích Bắc Âu về chiến lược tại Đan Mạch: Mức vốn cam kết và thời gian hòa vốn dự kiến của mảng mở rộng ngoài Thụy Điển là bao lâu?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "avanz", "symbol": "AVANZ", "currency": "SEK", "finCurrency": "SEK", "price": 382.2, "quarters": [{"label": "06/2025", "rev": 1076000000.0, "oi": null, "ni": 600000000.0, "ocf": 14760000000.0, "fcf": 14719000000.0}, {"label": "09/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 1151000000.0, "oi": null, "ni": 626000000.0, "ocf": 8161000000.0, "fcf": 8141000000.0}, {"label": "03/2026", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "06/2026", "rev": 1353000000.0, "oi": null, "ni": 795000000.0, "ocf": -7623000000.0, "fcf": -7637000000.0}, {"label": "09/2026", "rev": 1307000000.0, "oi": null, "ni": 790000000.0, "ocf": -3540000000.0, "fcf": -3553000000.0}], "annuals": [{"label": "FY22", "rev": 2973000000.0, "fcf": 7605000000.0, "cash": 4915000000.0, "debt": 83000000.0}, {"label": "FY23", "rev": 3437000000.0, "fcf": 8620000000.0, "cash": 8630000000.0, "debt": 92000000.0}, {"label": "FY24", "rev": 3901000000.0, "fcf": 3951000000.0, "cash": 8194000000.0, "debt": 281000000.0}, {"label": "FY25", "rev": 4493000000.0, "fcf": 31427000000.0, "cash": 13061000000.0, "debt": 356000000.0}], "holders": [], "instPctStr": "59,99% (158 định chế; 69,93% float)", "insiderPctStr": "14,21%", "scenarios": {"price": 382.2, "bear": {"price": 295.0, "prob": 30}, "base": {"price": 395.0, "prob": 45}, "bull": {"price": 460.0, "prob": 25}, "ev": 381.25, "upside": -0.2}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 8.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.9, "simDefaults": {"price": 382.2, "shares": 158.2, "rev": 5.53, "growth": 6.0, "ebit": 56.0, "tax": 20.6, "pe": 25.0, "wacc": 8.5, "termG": 3.0, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 295.0, "basePrice": 395.0, "bullPrice": 460.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "avanz", "fetchedAtCET": "03/12/2026 19:52 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "avanz", "ticker": "AZA.ST", "symbol": "AVANZ", "exchange": "Nasdaq Stockholm", "currency": "SEK", "price": 382.2, "prevClose": 390.3, "changeAbs": -8.1, "changePct": -2.08, "quoteEpoch": 1796315395, "quoteTimeCET": "03/12/2026 17:29 CET", "quoteTimeLocal": "03/12/2026 17:29 CET", "quoteHourLocal": "17:29 CET", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 318.4, "week52High": 409.2, "basePrice": 382.2, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Danske Bank A/S (DANSKE): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Danske Bank A/S (DANSKE) · Tài chính &amp; Ngân hàng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>DANSKE BANK A/S (CPH: DANSKE): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Ngân hàng số một Đan Mạch đã khép lại hoàn toàn kỷ nguyên khủng hoảng AML Estonia để bứt phá lên mức biên hoạt động 55,64%, ROE 14,11% và cổ tức 4,54%; tuy nhiên, cổ phiếu đang neo sát đỉnh 52 tuần tại 370,70 DKK (1,74x P/B, Forward P/E 11,09x), khiến dư địa tái định giá ngắn hạn thu hẹp đáng kể.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="danske">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Copenhagen: DANSKE)</div>
+      <div class="mpb-v"><span id="mpb-price">370,70 DKK</span><span id="mpb-chg" class="mpb-pill neg">-2,60 DKK / -0,70%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 373,30 DKK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:59 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">16:59 CET · Đóng cửa Nasdaq Copenhagen</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">294,00 DKK - 383,70 DKK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:52 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">370,70 DKK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">DANSKE: 370,70 DKK · Vốn hóa 297,18B DKK</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Ngân hàng Đa năng Bắc Âu &amp; Tín dụng Thế chấp Trái phiếu Bảo đảm (Nordic Universal Bank &amp; Realkredit Covered Bond Mortgage)</span> <span class="chip">8 Huyền thoại: 7,7/10</span> <span class="chip">EV Trọng số: 390,00 DKK (+5,2%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 370,70 DKK / 297,18 tỷ DKK</span> <span class="chip">P/E Trailing / Forward: 12,27x / 11,09x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 58,99 tỷ DKK / +9,0% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 14,11% / 0,65%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Danske Bank A/S là định chế tài chính trụ cột của Đan Mạch và khu vực Bắc Âu (19.406 nhân viên), cung cấp đầy đủ dịch vụ ngân hàng bán lẻ, tài chính thế chấp nhà ở qua công ty con Realkredit Danmark, bảo hiểm và hưu trí (Danica Pension), quản lý tài sản và ngân hàng doanh nghiệp - định chế lớn (LC&amp;I) tại Đan Mạch, Thụy Điển, Thụy Sĩ/Phần Lan/Na Uy và các thị trường quốc tế. Sau khoản lỗ -4,58 tỷ DKK năm FY2022 do dàn xếp vụ bê bối rửa tiền Estonia AML với giới chức Mỹ và Đan Mạch, Danske Bank đã hồi phục ngoạn mục: lợi nhuận ròng đạt 21,26 tỷ DKK (FY2023), 23,63 tỷ DKK (FY2024) và 23,04 tỷ DKK (FY2025). Trong Q3/2026 (kết thúc 30/09/2026), doanh thu đạt 14,73 tỷ DKK (+7,6% YoY so với 13,70 tỷ DKK cùng kỳ) và lợi nhuận ròng tăng +15,8% YoY lên 6,39 tỷ DKK, nhờ động lực thu nhập phí vững vàng dù mặt bằng lãi suất dần bình thường hóa.</p>
+<p>Định giá, tạo vốn và tỷ lệ Lợi nhuận/Rủi ro: Cổ phiếu DANSKE đang giao dịch tại 370,70 DKK, chỉ cách đỉnh 52 tuần (383,70 DKK) khoảng -3,4% và đã tăng +26,1% từ đáy 52 tuần (294,00 DKK). Hệ số định giá hiện ở mức 1,74x P/B, 11,09x Forward P/E và lợi suất cổ tức hấp dẫn 4,54% (tỷ lệ chi trả 56,09%). Trong khi hiệu suất vận hành thuộc nhóm tinh hoa châu Âu (biên hoạt động 55,64%, biên ròng 41,68%, ROE 14,11%), mức P/B 1,74x đồng nghĩa thị trường đã chiết khấu phần lớn câu chuyện hồi phục hậu Estonia AML. Với Weighted EV đạt 390,00 DKK (+5,2% tăng giá vốn kết hợp cổ tức 4,54%), DANSKE hấp dẫn ở vai trò cổ phiếu thu nhập ổn định (Beta cực thấp 0,616) hơn là cơ hội định giá lại đột biến.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Tài chính &amp; Ngân hàng</strong> · Sub-sector: <strong>Ngân hàng Đa năng Bắc Âu &amp; Tín dụng Thế chấp Trái phiếu Bảo đảm (Nordic Universal Bank &amp; Realkredit Covered Bond Mortgage)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: 420,73 DKK, High: 465,00 DKK, Low: 320,00 DKK).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên lãi ròng (NIM) &amp; Độ nhạy Lãi suất DKK / ECB</strong></td><td>DT TTM 58,99 tỷ DKK (+9,0% YoY) | DT Q3/26 14,73 tỷ DKK (+7,6% YoY)</td><td>Tăng trưởng thu nhập phí (quản lý tài sản, giao dịch LC&amp;I) bù đắp độ trễ hạ nhiệt NII khi Danmarks Nationalbank hạ lãi suất theo ECB</td><td class="text-pos">Do đồng DKK neo tỷ giá cố định vào EUR, chính sách lãi suất của Đan Mạch bám sát ECB. Việc Danske Bank thu hẹp biên dự báo lợi nhuận 2026 theo hướng tích cực nhờ thu nhập phí mạnh cho thấy mô hình thu nhập đã đa dạng hóa tốt hơn so với chu kỳ thuần NII.</td></tr><tr><td><strong>An toàn vốn CET1 &amp; ROE so với Định giá P/B</strong></td><td>P/B 1,74x | ROE 14,11% | Vốn CSH Q3/26 171,38 tỷ DKK | Cổ tức 4,54%</td><td>CET1 duy trì đệm vốn cao hơn yêu cầu SREP của FSA Đan Mạch; ROE &gt;= 13% - 14% biện minh cho P/B 1,5x - 1,8x</td><td class="text-warn">Tỷ suất ROE 14,11% hoàn toàn xứng đáng với định giá trên giá trị sổ sách, nhưng ở 1,74x P/B dư địa mở rộng bội số không còn rộng như giai đoạn 0,8x - 1,1x trước đây. Cổ đông hiện chủ yếu hưởng lợi từ tăng trưởng BVPS và hoàn trả vốn (cổ tức 4,54% + buyback).</td></tr><tr><td><strong>Tỷ lệ Chi phí / Thu nhập (C/I Ratio) &amp; Thoái mảng Bán lẻ Na Uy</strong></td><td>Biên EBIT 55,64% | Biên LN ròng 41,68% | 19.406 nhân viên (~3,04 triệu DKK/nhân viên)</td><td>C/I Ratio thuộc nhóm hiệu quả nhất châu Âu (&lt; 48% - 50%) nhờ số hóa và tinh giản địa bàn</td><td class="text-pos">Quyết định thoái mảng khách hàng cá nhân ở Na Uy để tập trung vào Đan Mạch, Thụy Điển, Phần Lan và mảng doanh nghiệp lớn giúp tinh gọn bộ máy, nâng biên lợi nhuận hoạt động lên mức vượt trội 55,64%.</td></tr><tr><td><strong>Chất lượng Tín dụng Thế chấp Bắc Âu (Realkredit) &amp; NPL / Stage 3</strong></td><td>Phải thu Q3/26 8,81 tỷ DKK | Nợ vay hợp nhất 1.152,12 tỷ DKK (gồm trái phiếu thế chấp đối ứng)</td><td>Tỷ lệ nợ xấu Stage 3 thấp kỷ lục trong chu kỳ bình thường; LTV thế chấp nhà ở Đan Mạch bảo thủ (&lt; 60% - 70%)</td><td class="text-pos">Mô hình Realkredit Danmark sử dụng nguyên tắc cân bằng khớp kỳ hạn (balance principle) bằng trái phiếu bảo đảm (covered bonds) giúp loại bỏ rủi ro lệch kỳ hạn lãi suất cho ngân hàng, đồng thời luật phá sản cá nhân nghiêm ngặt tại Bắc Âu giữ tỷ lệ mất vốn thực tế cực thấp.</td></tr><tr><td><strong>Thanh khoản &amp; Đòn bẩy Tài trợ Trái phiếu Bảo đảm</strong></td><td>Tiền mặt Q3/26 244,27 tỷ DKK vs Nợ 1.152,12 tỷ DKK (TTM: 679,50 tỷ vs 1.589,72 tỷ DKK)</td><td>Tách biệt nợ trái phiếu thế chấp pass-through Realkredit khỏi nợ vay không bảo đảm thông thường</td><td class="text-pos">Con số nợ vay hơn 1.152 tỷ DKK nhìn rất lớn nếu áp dụng tư duy doanh nghiệp phi tài chính, nhưng thực chất phản ánh cấu trúc tài trợ thế chấp đặc thù của Đan Mạch nơi tài sản cho vay thế chấp được tài trợ trực tiếp bằng trái phiếu niêm yết thanh khoản cao.</td></tr><tr><td><strong>Dư chấn Pháp lý &amp; Giám sát Tuân thủ (AML / Tòa án Na Uy)</strong></td><td>Vụ Estonia AML đã dàn xếp xong từ FY2022 (-4,58 tỷ DKK); còn các vụ kiện dân sự/tòa án đơn lẻ tại Na Uy</td><td>Không phát sinh phạt mới trọng yếu từ DOJ/FSA và duy trì văn hóa kiểm soát rủi ro tài chính chặt chẽ</td><td class="text-warn">Dù vụ Estonia đã khép lại, tin tức cuối 10/2026 về vụ kiện tại Tòa án Tối cao Na Uy nhắc nhở rằng các rủi ro pháp lý tồn đọng hậu thoái vốn hoặc tranh chấp hợp đồng vẫn cần được theo dõi.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Danske Bank vận hành mô hình Ngân hàng Đa năng Bắc Âu kết hợp hệ thống Tín dụng Thế chấp Trái phiếu Bảo đảm (Danish Covered Bond / Realkredit System) đặc thù của Đan Mạch. Khác với ngân hàng lục địa châu Âu (như Deutsche Bank) vốn phải gánh chi phí mạng lưới chi nhánh cồng kềnh và mảng FICC biến động mạnh, thị trường ngân hàng Đan Mạch có độ tập trung cao, mức độ số hóa hàng đầu thế giới và cơ chế khớp dòng tiền thế chấp pass-through (Realkredit Danmark) giúp giảm thiểu rủi ro thanh khoản và kỳ hạn lãi suất. Nhờ đó, với chỉ 19.406 nhân viên, Danske đạt biên hoạt động 55,64%, biên ròng 41,68% và ROE 14,11%. Theo khung kiểm toán Section 9, thách thức lớn nhất hiện nay không còn là khả năng sống sót sau vụ Estonia AML mà là định giá 1,74x P/B: nhà đầu tư phải cân nhắc giữa chất lượng tài sản thế chấp Bắc Âu thượng hạng với rủi ro chu kỳ lãi suất hạ nhiệt và mức độ nhạy cảm của hộ gia đình Đan Mạch - Thụy Điển có tỷ lệ nợ trên thu nhập cao.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>12,3x / 11,1x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>N/A</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,74x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>14,1%</strong><span>ROA: 0,6%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>679,50B DKK</strong><span>Nợ: 1,59T DKK</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>N/A</strong><span>Current Ratio: N/Ax</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, vốn chủ sở hữu của Danske Bank đạt 171,38 tỷ DKK (giảm nhẹ so với 181,16 tỷ DKK cuối FY2025 do chính sách chi trả cổ tức cao 56,09% và mua lại cổ phiếu quỹ), tiền mặt và tương đương trên bảng quý đạt 244,27 tỷ DKK, khoản phải thu 8,81 tỷ DKK và tổng nợ vay ghi nhận 1.152,12 tỷ DKK. Phần lớn khối nợ trên bảng cân đối là trái phiếu thế chấp Realkredit phát hành đối ứng 1:1 với danh mục cho vay bất động sản có tài sản bảo đảm tại Đan Mạch. Tại vốn hóa 297,18 tỷ DKK, cổ phiếu giao dịch tại P/B 1,74x - không phải cổ phiếu rẻ kiểu tài sản ròng của Graham, mà là cổ phiếu chất lượng cao được định giá tương xứng với ROE 14,11%.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu lợi nhuận của Danske thể hiện cú lội ngược dòng ấn tượng: từ khoản lỗ ròng -4,58 tỷ DKK năm FY2022 (năm trích lập án phạt Estonia AML), lợi nhuận ròng phục hồi thẳng lên 21,26 tỷ DKK (FY2023), 23,63 tỷ DKK (FY2024) và 23,04 tỷ DKK (FY2025). Trong 9 tháng đầu năm 2026, lợi nhuận ròng tăng tốc liên tục qua các quý: Q1 đạt 5,69 tỷ DKK, Q2 đạt 6,20 tỷ DKK và Q3 đạt 6,39 tỷ DKK (+15,8% YoY so với 5,52 tỷ DKK của Q3/2025). Cộng cả 4 quý gần nhất, tổng doanh thu đạt 58,92 tỷ DKK (khớp TTM 58,99 tỷ DKK) và lợi nhuận ròng đạt 24,58 tỷ DKK (biên ròng 41,68%). Như thông lệ ngành ngân hàng, OCF theo GAAP (-32,48 tỷ DKK TTM; -21,19 tỷ DKK Q3/2026) biến động theo dòng tiền gửi và phát hành trái phiếu thế chấp, không đại diện cho dòng tiền chia cổ đông từ lợi nhuận ròng.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Ở vùng giá 370,70 DKK (1,74x P/B, 11,09x Forward P/E), biến số nhạy cảm nhất đối với định giá là sự đánh đổi giữa tốc độ hạ nhiệt của NII khi lãi suất châu Âu giảm với sức bật của thu nhập phí (wealth, bảo hiểm Danica và thị trường vốn) cùng chi phí dự phòng tín dụng. Nếu ROE duy trì vững ở 14% - 15% và phí tiếp tục bù đắp NII, cổ phiếu có thể tiến lên vùng 405 - 455 DKK (1,9x - 2,1x P/B). Ngược lại, nếu NII co hẹp nhanh hơn dự báo hoặc chi phí tín dụng quay lại mức bình thường 15 - 20 bps kéo ROE về 11,5% - 12,0%, P/B có thể nén về vùng 1,35x - 1,45x (quanh 290 - 310 DKK).
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (DKK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>13,70B DKK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">5,52B DKK</td><td>-35,97B DKK</td><td>-36,64B DKK</td></tr><tr><td><strong>12/2025</strong></td><td>15,29B DKK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">6,31B DKK</td><td>66,25B DKK</td><td>65,73B DKK</td></tr><tr><td><strong>03/2026</strong></td><td>13,97B DKK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">5,69B DKK</td><td>11,52B DKK</td><td>11,02B DKK</td></tr><tr><td><strong>06/2026</strong></td><td>14,93B DKK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">6,20B DKK</td><td>12,45B DKK</td><td>11,83B DKK</td></tr><tr><td><strong>09/2026</strong></td><td>14,73B DKK</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">6,39B DKK</td><td>-21,19B DKK</td><td>-21,69B DKK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (DKK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','danske-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','danske-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (DKK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>44,05B DKK</td><td>N/A</td><td>-4,58B DKK</td><td>-110,74B DKK</td><td>198,46B DKK / 1,05T DKK</td><td>160,28B DKK</td></tr><tr><td><strong>FY 2023</strong></td><td>53,09B DKK</td><td>N/A</td><td>21,26B DKK</td><td>140,12B DKK</td><td>277,85B DKK / 1,10T DKK</td><td>175,74B DKK</td></tr><tr><td><strong>FY 2024</strong></td><td>56,41B DKK</td><td>N/A</td><td>23,63B DKK</td><td>-94,73B DKK</td><td>189,02B DKK / 1,13T DKK</td><td>174,57B DKK</td></tr><tr><td><strong>FY 2025</strong></td><td>56,84B DKK</td><td>N/A</td><td>23,04B DKK</td><td>20,55B DKK</td><td>225,46B DKK / 1,14T DKK</td><td>181,16B DKK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','danske-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','danske-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Danske Bank sở hữu con hào kinh tế sâu rộng bậc nhất khu vực Bắc Âu: vị thế thống lĩnh tại thị trường ngân hàng và thế chấp nhà ở Đan Mạch (nơi Realkredit Danmark hưởng lợi thế quy mô và thanh khoản trái phiếu covered bond cực lớn), tích hợp hệ sinh thái MobilePay/ngân hàng số, bảo hiểm hưu trí Danica và ngân hàng doanh nghiệp LC&amp;I. Quyền định giá và lợi thế chi phí cấu trúc thể hiện qua biên hoạt động khổng lồ 55,64% và ROE 14,11%, cho phép ngân hàng duy trì cổ tức 4,54% (payout 56,09%) mà vẫn bảo đảm tăng trưởng vốn tự thân.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>DANSKE đã chuyển hóa thành công từ một cổ phiếu &#x27;Turnaround&#x27; hậu khủng hoảng rửa tiền Estonia giai đoạn 2018-2022 sang một &#x27;Stalwart&#x27; thu nhập chất lượng cao với Forward P/E 11,09x, tăng trưởng lợi nhuận TTM +17,9% và lợi suất cổ tức 4,54%. Tuy nhiên, ở mức giá sát đỉnh 52 tuần (370,70 DKK vs 383,70 DKK) và P/B 1,74x, pha tăng giá dễ dàng nhất của chu kỳ tái định giá đã đi qua; lợi nhuận kỳ vọng từ đây sẽ bám sát tăng trưởng EPS cộng cổ tức khoảng 8% - 11%/năm.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>CEO Carsten Rasch Egeriis (49 tuổi, tổng thu nhập 22,15 triệu DKK) và CFO Cecile Hillary (51 tuổi, 36,50 triệu DKK) đã dẫn dắt chiến lược Forward &#x27;28 rất kỷ luật: giải quyết dứt điểm di sản pháp lý, đầu tư mạnh vào hệ thống phòng chống tội phạm tài chính (do Christian M. Bornfeld, 49 tuổi phụ trách), thoái khỏi phân khúc bán lẻ kém hiệu quả tại Na Uy và tập trung nguồn lực vào phân khúc khách hàng gia sản, doanh nghiệp lớn (Carl Joachim Alpen, 58 tuổi) và doanh nghiệp vừa (Johanna Norberg, 54 tuổi). Đội ngũ quản trị rủi ro do CRO Magnus Thor Agustsson (52 tuổi) và COO Frans Woelders (60 tuổi) điều hành tạo độ tin cậy cao hơn nhiều so với thời kỳ trước 2019.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta chỉ 0,616 (thấp nhất trong nhóm ngân hàng châu Âu phổ biến), DANSKE hưởng lợi từ nền tảng vĩ mô ổn định hàng đầu thế giới của Đan Mạch (xếp hạng tín nhiệm AAA, nợ công thấp, đồng DKK neo cứng vào EUR giúp giảm rủi ro tỷ giá trong khu vực Eurozone). Tuy nhiên, hộ gia đình tại Đan Mạch và Thụy Điển có tỷ lệ nợ thế chấp trên thu nhập thuộc nhóm cao nhất OECD; nếu lạm phát tái bùng phát buộc lãi suất neo cao kéo dài hoặc thất nghiệp Bắc Âu tăng mạnh, khả năng chi tiêu tiêu dùng và thị trường nhà ở sẽ chịu áp lực.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Bài học đắt giá từ vụ bê bối Estonia AML đã buộc Danske Bank xây dựng bộ khung tuân thủ và bộ đệm vốn thận trọng bậc nhất ngành, giúp khả năng sống sót và chi trả cổ tức 4,54% rất vững chắc. Rủi ro tâm lý lớn nhất lúc này đối với nhà đầu tư mới là mua đuổi ở vùng 1,74x P/B sát đỉnh 52 tuần khi kỳ vọng của thị trường đã ở mức cao, khiến biên độ dao động giảm điểm trở nên nhạy cảm nếu có bất kỳ quý nào tăng trưởng NII chững lại.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Ban điều hành gồm 8 thành viên chủ chốt với CEO Carsten Rasch Egeriis (49 tuổi, 22,15 triệu DKK), Group CFO Cecile Hillary (51 tuổi, 36,50 triệu DKK), COO Frans Woelders (60 tuổi, 12,76 triệu DKK), CRO Magnus Thor Agustsson (52 tuổi, 12,70 triệu DKK), cùng các lãnh đạo khối kinh doanh và phòng chống tội phạm tài chính (Christian M. Bornfeld, Carl Joachim Alpen, Johanna Norberg, Karsten Breum). Điểm tựa quản trị đặc biệt của Danske Bank là tỷ lệ sở hữu chiến lược/nội bộ 21,53% (gắn với cổ đông mỏ neo truyền thống tại Đan Mạch là khối A.P. Moller Holding), giúp định hướng phân bổ vốn dài hạn và kỷ luật hoàn trả cổ tức 56,09% lợi nhuận.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Carsten Rasch Egeriis</strong></td><td>Chief Executive Officer</td><td>49</td><td>22,1M DKK</td></tr><tr><td><strong>Ms. Cecile  Hillary</strong></td><td>Group Chief Financial Officer</td><td>51</td><td>36,5M DKK</td></tr><tr><td><strong>Mr. Frans  Woelders</strong></td><td>COO &amp; Member of the Executive Leadership Team</td><td>60</td><td>12,8M DKK</td></tr><tr><td><strong>Mr. Karsten  Breum</strong></td><td>Chief People Officer &amp; Member of the Executive Leadership Team</td><td>53</td><td>10,8M DKK</td></tr><tr><td><strong>Mr. Magnus Thor Agustsson</strong></td><td>Chief Risk Officer, Head of Risk and Compliance &amp; Member of the Executive Board</td><td>52</td><td>12,7M DKK</td></tr><tr><td><strong>Mr. Christian M. Bornfeld</strong></td><td>Head of Personal Cus., Financial Crime Risk &amp; Prevention and Member of Executive Leadership Team</td><td>49</td><td>12,8M DKK</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-29T00:19:41</strong> (Simply Wall St.): Danske Bank (CPSE:DANSKE) Stock Fair Value Edges Higher After Analyst Target Changes</li><li><strong>2026-11-04T11:17:51</strong> (MT Newswires): US Investors to Monitor Impact of Midterm Election Results on Data Centre Buildout as Democrats Take Texas, Georgia, Ohio</li><li><strong>2026-10-30T14:10:55</strong> (Simply Wall St.): Earnings Beat Might Change The Case For Investing In Danske Bank (CPSE:DANSKE)</li><li><strong>2026-10-29T13:16:33</strong> (Simply Wall St.): What Is Danske Bank (CPSE:DANSKE) Facing In Norway&#x27;s Top Court?</li><li><strong>2026-10-29T09:10:59</strong> (Barrons.com): Dollar Rises as Traders Weigh Fed Decision</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu cô đặc với 21,53% khối cổ đông chiến lược/nội bộ và 34,74% định chế (44,28% free-float); lưu ký tập trung tại Đan Mạch (VP Securities/Euroclear) khiến dữ liệu 13F Mỹ chỉ phản ánh phần nhỏ quỹ ETF</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">34,74% (44,28% free-float, 407 tổ chức)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">21,53% (khối cổ đông mỏ neo chiến lược &amp; nội bộ)</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Hồ sơ đăng ký địa phương tại Copenhagen và Euroclear nắm phần lớn cổ phần châu Âu; trên thống kê quỹ tương hỗ quốc tế dẫn đầu là Vanguard Total International Stock Index (1,14%), Vanguard Developed Markets (0,75%) và iShares Core MSCI EAFE ETF (0,57%).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Ổn định</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Pacer Advisors, Inc.</strong></td><td><strong>0,00%</strong></td><td>5,1K cp</td><td>1,9M DKK</td><td class="text-neg">-4,70% (2026-06-30)</td></tr><tr><td><strong>Paradigm Asset Management Company, LLC</strong></td><td><strong>0,00%</strong></td><td>18,7K cp</td><td>6,9M DKK</td><td class="text-pos">+100,00% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','danske-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','danske-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,14% (9,27M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 0,75% (6,15M cp)</li><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,57% (4,66M cp)</li><li><strong>Capital World Growth &amp; Income Fund:</strong> 0,44% (3,61M cp)</li><li><strong>Artisan Partners Funds Inc.-Artisan International Fund:</strong> 0,33% (2,72M cp)</li><li>Do Danske Bank niêm yết chính tại Nasdaq Copenhagen (CPH) và lưu ký qua hệ thống Đan Mạch/Euroclear, báo cáo 13F tại Mỹ chỉ ghi nhận các vị thế nhỏ như Pacer Advisors (5.070 CP) và Paradigm Asset Management (18.700 CP).</li><li>Trong nhóm quỹ tương hỗ và ETF toàn cầu, dòng vốn thụ động giữ tỷ trọng rất ổn định và tăng nhẹ trong Q3/2026: iShares Core MSCI EAFE ETF tăng +1,34% (nắm 0,57%), Fidelity High Dividend ETF tăng +0,84% (nắm 0,29%) và Vanguard Total Intl Stock Index tăng +0,08% (nắm 1,14%).</li><li>Các quỹ chủ động dài hạn như Capital World Growth &amp; Income Fund (0,44%) và Artisan International Fund (0,33%) giữ nguyên vị thế không thay đổi trong kỳ báo cáo 30/09/2026.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Cơ cấu cổ đông gồm 21,53% khối cổ đông mỏ neo dài hạn kết hợp các quỹ cổ tức và quỹ chỉ số quốc tế giúp thu hẹp lượng cổ phiếu trôi nổi thực tế (float 632,72 triệu CP) và giữ hệ số Beta ở mức cực thấp 0,616.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá P/B mục tiêu gắn với ROE chuẩn hóa 14,0% (1,90x P/B cho kịch bản cơ sở) và bội số 12,1x Forward P/E trên doanh thu TTM 58,99 tỷ DKK; đặt valuation_model.net_cash_b = 0,0 do đặc thù bảng cân đối ngân hàng và cấu trúc trái phiếu thế chấp Realkredit.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ DKK) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="177.0" step="0.1" value="58.99" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="58.99" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="55.6" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="55.6" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="25.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="25.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="12.1" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="12.1" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="3.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="3.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.2" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="400.8" max="1202.5" step="1" value="801.7" /><input type="number" class="sim-num" id="num-sh" step="1" value="801.7" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ DKK)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">295,00 DKK</span><span class="scen-delta">-20,4% vs. 370,70 DKK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>ECB và Danmarks Nationalbank hạ lãi suất nhanh làm NII thu hẹp mạnh hơn kỳ vọng trong khi chi phí tín dụng quay lại mức bình thường hoặc phát sinh rủi ro pháp lý bất lợi từ các tranh chấp tại Na Uy. ROE lùi về vùng 11,5% - 12,0%, ép hệ số P/B từ 1,74x xuống ~1,38x (~9,2x Forward EPS), quay về vùng đáy 52 tuần.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo thu hẹp biên lãi ròng hoặc phán quyết bất lợi từ tòa án/cơ quan quản lý.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE rơi xuống dưới 12,0% hoặc tăng trưởng doanh thu quay về mức âm hai quý liên tiếp.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">405,00 DKK</span><span class="scen-delta">+9,3% vs. 370,70 DKK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chiến lược Forward &#x27;28 giữ ROE ổn định quanh 13,5% - 14,5%, tăng trưởng thu nhập phí (quản lý gia sản và LC&amp;I) bù đắp phần NII hạ nhiệt, chất lượng thế chấp Realkredit giữ nợ xấu cực thấp. Cổ phiếu giao dịch quanh 1,90x P/B (~12,1x Forward EPS), kết hợp cổ tức 4,54%.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Kết quả kinh doanh các quý tiếp theo duy trì biên ròng &gt; 40% và công bố thêm chương trình mua lại cổ phiếu quỹ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE giữ vững &gt;= 13,5% và doanh thu tiếp tục tăng trưởng dương +3% - +5% YoY.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">455,00 DKK</span><span class="scen-delta">+22,7% vs. 370,70 DKK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Thị trường nhà ở và doanh nghiệp Bắc Âu sôi động trở lại đẩy tăng trưởng tín dụng và phí giao dịch vượt kỳ vọng, đưa ROE vượt 15,0%. Dòng vốn tìm kiếm cổ tức an toàn châu Âu định giá lại DANSKE lên ~2,14x P/B (~13,6x Forward EPS), sát đỉnh mục tiêu 465 DKK của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Nâng dự báo lợi nhuận cả năm và mở rộng tỷ lệ hoàn trả vốn tổng hợp vượt 80% lợi nhuận ròng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE vượt 15,0% và thu nhập phí tăng trưởng hai chữ số bền vững.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">390,00 DKK</strong>
+              <span>25% × 295,00 DKK + 50% × 405,00 DKK + 25% × 455,00 DKK</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 370,70 DKK</small>
+              <strong class="text-warn">+5,2%</strong>
+              <span>Base Upside: +9,3% | Bear Downside: -20,4%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,45x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>315 - 345 DKK (tích lũy khi thị trường điều chỉnh đưa P/B về 1,45x - 1,60x và lợi suất cổ tức tiến lên vùng 4,9% - 5,3%, tạo biên an toàn tốt hơn so với vùng đỉnh 52 tuần hiện tại).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>350 - 410 DKK (nắm giữ hưởng cổ tức 4,54% và tăng trưởng giá trị sổ sách đều đặn nhờ ROE &gt; 14%).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 435 DKK (tiệm cận vùng &gt; 2,0x P/B và mục tiêu trung vị/cao của Phố Wall 430 - 465 DKK, nơi biên an toàn định giá thu hẹp).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','danske-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','danske-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Danske Bank tại 370,70 DKK (1,74x P/B, 11,09x Forward P/E, cổ tức 4,54%) đạt Weighted EV 390,00 DKK (+5,2% tăng giá cộng ~4,5% cổ tức) và điểm trung bình 7,69/10. Đây là một trong những ngân hàng có chất lượng vận hành và ROE (14,11%) xuất sắc nhất châu Âu hậu tái cấu trúc, nhưng mức giá hiện tại sát đỉnh 52 tuần đã phản ánh phần lớn tin tốt; nhà đầu tư giá trị nên ưu tiên giải ngân từng phần khi giá lùi về vùng 315 - 345 DKK.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,7/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','danske-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','danske-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Ở 1,74x P/B và 11,09x Forward P/E ngay sát đỉnh 52 tuần (383,70 DKK), biên an toàn trên tài sản sổ sách không còn dày, dù cổ tức 4,54% và chất lượng tài sản tốt giúp hạn chế rủi ro mất vốn gốc.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Dòng thu nhập sau năm bản lề 2022 tăng trưởng ổn định lên 23,04 tỷ DKK (FY2025) và 6,39 tỷ DKK trong Q3/2026 (+15,8% YoY) với biên ròng 41,68%, dù cần lưu ý độ nhạy trước chu kỳ hạ lãi suất.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Ban lãnh đạo Carsten Rasch Egeriis đã chứng minh năng lực cải tổ văn hóa tuân thủ, thoái mảng kém hiệu quả tại Na Uy và phát triển mạnh động cơ thu nhập phí quản lý gia sản.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Con hào ngân hàng bán lẻ và hệ thống thế chấp Realkredit thống trị tại Đan Mạch tạo ra ROE 14,11%, biên hoạt động 55,64% và dòng vốn hoàn trả cổ đông 56% lợi nhuận rất kỷ luật.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Chất lượng kinh doanh và sự hiện diện của cổ đông mỏ neo 21,53% rất đáng tin cậy, nhưng mua cổ phiếu ngân hàng ở 1,74x P/B tại vùng đỉnh chu kỳ đòi hỏi cảnh giác với sự hồi quy về trung bình của chi phí tín dụng.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Từ cổ phiếu Turnaround đã chuyển thành Stalwart đầu ngành với Forward P/E 11,09x, tăng trưởng lợi nhuận TTM +17,9% và cổ tức 4,54%, phù hợp nắm giữ hưởng lãi kép vừa phải.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Beta 0,616 phản ánh nền kinh tế Đan Mạch vững mạnh và cơ chế neo tỷ giá DKK/EUR ổn định, dù vẫn chịu rủi ro chu kỳ lãi suất ECB và đòn bẩy nợ hộ gia đình Bắc Âu.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Đã vượt qua bài kiểm tra sinh tồn khắc nghiệt nhất (vụ Estonia AML) để xây dựng lại niềm tin và bộ đệm vốn vững chắc; thách thức hiện tại chủ yếu là kiên nhẫn chờ vùng giá hấp dẫn hơn.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, Danske Bank giao dịch tại 370,70 DKK (vốn hóa 297,18 tỷ DKK), sát đỉnh 52 tuần (294,00 - 383,70 DKK), tương ứng P/B 1,74x, Forward P/E 11,09x và cổ tức 4,54% (payout 56,09%).</li>
+<li>Doanh thu TTM đạt 58,99 tỷ DKK (+9,0% YoY) với biên hoạt động vượt trội 55,64% và biên ròng 41,68%; ROE đạt 14,11% và ROA 0,65%.</li>
+<li>Trong Q3/2026, doanh thu đạt 14,73 tỷ DKK (+7,6% YoY) và lợi nhuận ròng đạt 6,39 tỷ DKK (+15,8% YoY), tiếp nối đà phục hồi mạnh sau năm 2022 lỗ -4,58 tỷ DKK do dàn xếp Estonia AML.</li>
+<li>Khối cổ đông chiến lược/nội bộ nắm giữ 21,53% và các định chế nắm 34,74% (407 tổ chức, lưu ký chủ yếu qua hệ thống Đan Mạch/Euroclear); mục tiêu trung bình của 15 chuyên gia là 420,73 DKK.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định tăng trưởng thu nhập phí từ quản lý tài sản, bảo hiểm và khối doanh nghiệp lớn tiếp tục bù đắp được phần sụt giảm tự nhiên của NII khi lãi suất châu Âu hạ nhiệt.</li>
+<li>Giả định chất lượng danh mục thế chấp Realkredit và tín dụng doanh nghiệp Bắc Âu không gặp cú sốc nợ xấu diện rộng trong giai đoạn 2027-2028.</li>
+<li>Giả định các tranh chấp pháp lý đơn lẻ còn lại (bao gồm vụ việc tại tòa án Na Uy) không gây tác động tài chính trọng yếu như cuộc khủng hoảng Estonia AML trước đây.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định giá không còn rẻ tại vùng đỉnh 52 tuần: Giao dịch ở 1,74x P/B và 370,70 DKK (cách đỉnh 383,70 DKK chỉ -3,4%), phần lớn câu chuyện hồi phục hậu AML đã được phản ánh vào giá.</li>
+<li>Chi phí tín dụng đang ở vùng thuận lợi bất thường: Nếu kinh tế Bắc Âu giảm tốc làm dự phòng nợ xấu quay về mức trung bình dài hạn, tốc độ tăng trưởng EPS +17,9% hiện tại sẽ chậm lại rõ rệt.</li>
+<li>Độ nhạy với chu kỳ cắt giảm lãi suất: Khi Danmarks Nationalbank điều chỉnh lãi suất theo ECB, biên lãi ròng trên tiền gửi không kỳ hạn sẽ chịu áp lực co hẹp.</li>
+<li>Rủi ro đòn bẩy hộ gia đình Bắc Âu: Tỷ lệ nợ thế chấp trên thu nhập của người dân Đan Mạch và Thụy Điển ở mức cao tạo rủi ro đuôi nếu thị trường bất động sản điều chỉnh sâu.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>ROE TTM giảm xuống dưới 12,0% trong hai quý liên tiếp do NII suy giảm nhanh hơn tốc độ tăng thu nhập phí hoặc chi phí tín dụng tăng vọt.</li>
+<li>Tỷ lệ nợ xấu Stage 3 trên danh mục thế chấp Realkredit hoặc tín dụng doanh nghiệp tăng mạnh kèm sự suy giảm rõ rệt của bộ đệm vốn CET1.</li>
+<li>Phát sinh án phạt tuân thủ mới hoặc phán quyết bất lợi từ cơ quan quản lý/tòa án làm gián đoạn chính sách cổ tức và mua lại cổ phiếu quỹ.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các chuyên gia môi giới bất động sản và ngân hàng bán lẻ tại Copenhagen: Tốc độ giao dịch nhà ở và nhu cầu tái cấp vốn trái phiếu thế chấp Realkredit đang tăng hay chững lại trong môi trường lãi suất mới?</li>
+<li>Khảo sát các khách hàng doanh nghiệp vừa tại Đan Mạch và Thụy Điển: Sau khi tái cơ cấu và thoái mảng cá nhân ở Na Uy, chất lượng phục vụ và thị phần tài trợ thương mại của Danske Bank có cải thiện so với Nordea và Handelsbanken không?</li>
+<li>Tham vấn các chuyên viên tư vấn đầu tư và quản lý gia sản tại Bắc Âu: Dòng tiền mới đổ vào quỹ đầu tư và bảo hiểm Danica Pension có đủ lớn để duy trì tăng trưởng thu nhập phí trên 5% - 7%/năm không?</li>
+<li>Theo dõi các chuyên gia pháp chế ngân hàng châu Âu về vụ việc của Danske Bank tại Tòa án Tối cao Na Uy: Phạm vi bồi thường hoặc rủi ro tiền lệ pháp lý của vụ kiện này ở mức cục bộ hay có khả năng lan rộng?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "danske", "symbol": "DANSKE", "currency": "DKK", "finCurrency": "DKK", "price": 370.7, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 13695000000.0, "oi": null, "ni": 5520000000.0, "ocf": -35972000000.0, "fcf": -36636000000.0}, {"label": "12/2025", "rev": 15290000000.0, "oi": null, "ni": 6307000000.0, "ocf": 66254000000.0, "fcf": 65726000000.0}, {"label": "03/2026", "rev": 13974000000.0, "oi": null, "ni": 5686000000.0, "ocf": 11519000000.0, "fcf": 11018000000.0}, {"label": "06/2026", "rev": 14925000000.0, "oi": null, "ni": 6201000000.0, "ocf": 12453000000.0, "fcf": 11834000000.0}, {"label": "09/2026", "rev": 14730000000.0, "oi": null, "ni": 6390000000.0, "ocf": -21193000000.0, "fcf": -21688000000.0}], "annuals": [{"label": "FY22", "rev": 44054000000.0, "fcf": -110743000000.0, "cash": 198459000000.0, "debt": 1053562000000.0}, {"label": "FY23", "rev": 53087000000.0, "fcf": 140119000000.0, "cash": 277853000000.0, "debt": 1102243000000.0}, {"label": "FY24", "rev": 56415000000.0, "fcf": -94729000000.0, "cash": 189023000000.0, "debt": 1126723000000.0}, {"label": "FY25", "rev": 56845000000.0, "fcf": 20550000000.0, "cash": 225455000000.0, "debt": 1136680000000.0}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": -4.7}, {"name": "Paradigm Asset Managemen", "pct": 0.0, "chg": 100.0}], "instPctStr": "34,74% (44,28% free-float, 407 tổ chức)", "insiderPctStr": "21,53% (khối cổ đông mỏ neo chiến lược & nội bộ)", "scenarios": {"price": 370.7, "bear": {"price": 295.0, "prob": 25}, "base": {"price": 405.0, "prob": 50}, "bull": {"price": 455.0, "prob": 25}, "ev": 390.0, "upside": 5.2}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 8.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 8.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.5}, {"name": "Housel", "full": "Morgan Housel", "score": 8.0}], "avgScore": 7.7, "simDefaults": {"price": 370.7, "shares": 801.68, "rev": 58.99, "growth": 3.5, "ebit": 55.6, "tax": 25.0, "pe": 12.1, "wacc": 8.5, "termG": 2.2, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 295.0, "basePrice": 405.0, "bullPrice": 455.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "danske", "fetchedAtCET": "03/12/2026 19:52 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "danske", "ticker": "DANSKE.CO", "symbol": "DANSKE", "exchange": "Nasdaq Copenhagen", "currency": "DKK", "price": 370.7, "prevClose": 373.3, "changeAbs": -2.6, "changePct": -0.7, "quoteEpoch": 1796313580, "quoteTimeCET": "03/12/2026 16:59 CET", "quoteTimeLocal": "03/12/2026 16:59 CET", "quoteHourLocal": "16:59 CET", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 294.0, "week52High": 383.7, "basePrice": 370.7, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
