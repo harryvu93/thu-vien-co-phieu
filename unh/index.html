@@ -340,6 +340,160 @@
       .layout { display: block; padding: 0; }
       .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
     }
+
+    /* SCENARIO ANALYSIS (.scen-*) */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-top-width: 4px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .scen-bear .scen-title { color: var(--error); }
+    .scen-base .scen-title { color: var(--primary); }
+    .scen-bull .scen-title { color: var(--success); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .scen-target {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--fg);
+      line-height: 1.2;
+    }
+    .scen-delta {
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-item {
+      font-size: 12.6px;
+      line-height: 1.48;
+      color: var(--fg);
+    }
+    .scen-item strong {
+      color: var(--muted);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin: 14px 0 18px;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 720px) {
+      .scen-ev-top { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-ev-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .scen-ev-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 3px;
+    }
+    .scen-ev-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 720px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .scen-zone-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 3px;
+    }
+    .scen-zone.zone-buy .scen-zone-tag { color: var(--success); }
+    .scen-zone.zone-hold .scen-zone-tag { color: var(--warning); }
+    .scen-zone.zone-trim .scen-zone-tag { color: var(--error); }
+    .scen-zone-range {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-bottom: 3px;
+    }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -449,6 +603,7 @@
         <li><a href="#sec-4">4. Lãnh đạo, Phân bổ Vốn &amp; DOJ</a></li>
         <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F Q3</a></li>
         <li><a href="#sec-6">6. Định giá &amp; Mô phỏng Tương tác</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại (7,2/10)</a></li>
       </ul>
     </aside>
@@ -463,23 +618,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (NYSE: UNH)</div>
-      <div class="mpb-v"><span id="mpb-price">$365,09</span><span id="mpb-chg" class="mpb-pill pos">+$5,84 / +1,62%</span></div>
+      <div class="mpb-v"><span id="mpb-price">$363,79</span><span id="mpb-chg" class="mpb-pill pos">+$4,54 / +1,26%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $359,25</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NYSE</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:09 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:09 EST · Trong phiên NYSE</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$255,97 - $461,62</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">$359,25 (03/12/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,6% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,3% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -903,6 +1058,197 @@
             </div>
           </div>
           <div id="sim-sensitivity-note" class="sim-note"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIO ANALYSIS & EXPECTED VALUE -->
+      <section id="sec-scenarios" class="section-card">
+        <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+        <p>
+          Đánh giá phân phối xác suất 12-18 tháng cho <code>UNH</code> so với <strong>thị giá tham chiếu live $365,09</strong> (cập nhật 03/12/2026 16:51 CET; đóng cửa nền trước đó $359,25). Khung kịch bản kết hợp cả biên độ tái định giá P/E lẫn rủi ro nhị phân từ điều tra DOJ, xu hướng chi phí y tế thương mại và quỹ đạo hoàn nhập dự phòng IBNR.
+        </p>
+
+        <div class="scen-grid">
+          <article class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-title">Bear Case (Rủi ro)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$285,00</span>
+              <span class="scen-delta">-21,9% vs. $365,09</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Án phạt/dàn xếp bất lợi từ DOJ &amp; kiểm toán RADV; chi phí y tế thương mại &gt;11% kéo dài làm chững đà phục hồi biên; đệm hoàn nhập dự phòng IBNR ($1,47B Q2-Q3) đảo chiều, nén định giá về ~13x-14x EPS.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Kết luận điều tra hình sự/dân sự DOJ bất lợi; Q4/2026 (đáy mùa vụ ~$2,20-$2,50 EPS) hụt kỳ vọng; khối lượng thủ thuật bùng phát sau cắt ~30% prior authorizations.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Adj EPS FY26 trượt dưới sàn $20,50; hoàn nhập IBNR đảo chiều thành trích lập thiếu hụt; Debt-to-Capital vượt lại 43%; hoặc mất gói 4+ sao CMS diện rộng.
+            </div>
+          </article>
+
+          <article class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-title">Base Case (Cơ sở)</span>
+              <span class="scen-prob">Xác suất: 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$445,00</span>
+              <span class="scen-delta">+21,9% vs. $365,09</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Hoàn thành sàn Guidance Adj EPS FY26 &gt;=$20,50; chiến lược "shrink-to-profit" (-935k hội viên MA) đưa EPS FY27 chuẩn hóa trở lại và tái định giá về ~19x-20x P/E (tiệm cận vùng mục tiêu $456,71-$473,69).
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Xác nhận đạt &gt;=$20,50 EPS FY26 và Guidance FY27 vững; Debt-to-Capital giảm về ~40%; OptumRx (&gt;50% external lives) duy trì tăng trưởng hai chữ số.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              MCR năm 2027 tái vượt 88,5% hoặc áp lực giá thuốc đặc trị ăn mòn biên OptumHealth kéo dài sang nửa cuối 2027.
+            </div>
+          </article>
+
+          <article class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-title">Bull Case (Lạc quan)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$520,00</span>
+              <span class="scen-delta">+42,4% vs. $365,09</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Biên Medicare Advantage chạm vùng đỉnh mục tiêu 2%-4% sớm hơn dự kiến; hiệu quả tích hợp AI &amp; OptumRx nén tỷ lệ chi phí vận hành xuống dưới 12,5%, mở khóa bội số &gt;22x P/E FY27.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Hồ sơ DOJ khép lại với án phạt hành chính nhẹ; cải thiện Star Ratings CMS; tái tăng tốc chương trình mua cổ phiếu quỹ khi đòn bẩy về mức mục tiêu.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Tăng trưởng hội viên thương mại chững lại do tăng phí bảo hiểm mạnh hoặc cạnh tranh PBM gay gắt làm giảm tốc OptumRx.
+            </div>
+          </article>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Giá trị Kỳ vọng Trọng số (EV)</div>
+              <div class="scen-ev-val text-pos">$423,75 (+16,1%)</div>
+              <div class="scen-ev-sub">25%($285) + 50%($445) + 25%($520) vs. $365,09</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Tỷ lệ Reward / Risk</div>
+              <div class="scen-ev-val">1,93x <span style="font-size:13px;font-weight:600;color:var(--muted)">(Bull/Bear)</span></div>
+              <div class="scen-ev-sub">Upside Bull +$154,91 vs. Downside Bear -$80,09 (Base/Bear: 1,00x)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Thị giá Tham chiếu Live</div>
+              <div class="scen-ev-val">$365,09</div>
+              <div class="scen-ev-sub">03/12/2026 16:51 CET · Nằm trong Vùng Nắm giữ (cận dưới)</div>
+            </div>
+          </div>
+
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <div class="scen-zone-tag">Vùng Tích lũy Mạnh</div>
+              <div class="scen-zone-range">&lt;= $345,00</div>
+              <div>Biên an toàn &gt;18% so với EV ($423,75); hấp dẫn để giải ngân từng phần khi thị trường hoảng loạn tin DOJ.</div>
+            </div>
+            <div class="scen-zone zone-hold">
+              <div class="scen-zone-tag">Vùng Nắm giữ / Theo dõi</div>
+              <div class="scen-zone-range">$345,00 - $435,00</div>
+              <div>Thị giá hiện tại ($365,09) nằm ở nửa dưới vùng này; ưu tiên nắm giữ và chờ xác nhận MCR Q4-Q1 trước khi tăng tỷ trọng.</div>
+            </div>
+            <div class="scen-zone zone-trim">
+              <div class="scen-zone-tag">Vùng Chốt lời / Giảm Tỷ trọng</div>
+              <div class="scen-zone-range">&gt;= $485,00</div>
+              <div>Vượt xa EV và tiệm cận đỉnh đồng thuận; tỷ lệ Reward/Risk thu hẹp đáng kể, phù hợp hạ dần tỷ trọng.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 5B / Phân phối Kịch bản Định giá &amp; Vùng Hành động (UNH)</div>
+              <h4 class="diagram-title">Biểu đồ Phân phối Bear / Base / Bull Case, Giá trị Kỳ vọng ($423,75) &amp; Dải Giải ngân</h4>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" stroke="var(--border)" stroke-width="1"/>
+              <text x="20" y="26" fill="var(--fg)" font-size="14" font-weight="700">PHÂN PHỐI KỊCH BẢN ĐỊNH GIÁ &amp; GIÁ TRỊ KỲ VỌNG (EV) - UNH</text>
+              <text x="20" y="44" fill="var(--muted)" font-size="11">Tham chiếu live: $365,09 (03/12 16:51 CET) · Weighted EV: $423,75 (+16,1%) · R/R (Bull/Bear): 1,93x</text>
+
+              <rect x="20" y="56" width="820" height="108" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+
+              <!-- Action zone bands along price axis ($260 -> $545 mapped to x=70..790) -->
+              <rect x="70" y="96" width="215" height="14" rx="3" fill="var(--success)" fill-opacity="0.22"/>
+              <rect x="285" y="96" width="227" height="14" fill="var(--warning)" fill-opacity="0.20"/>
+              <rect x="512" y="96" width="127" height="14" fill="var(--primary)" fill-opacity="0.14"/>
+              <rect x="639" y="96" width="151" height="14" rx="3" fill="var(--error)" fill-opacity="0.20"/>
+              <line x1="70" y1="103" x2="790" y2="103" stroke="var(--border)" stroke-width="1.5"/>
+
+              <!-- Bear $285 (x=133) ABOVE -->
+              <line x1="133" y1="84" x2="133" y2="112" stroke="var(--error)" stroke-width="2"/>
+              <circle cx="133" cy="103" r="6" fill="var(--error)"/>
+              <text x="133" y="72" text-anchor="middle" fill="var(--error)" font-size="11" font-weight="800">Bear 25%: $285,00</text>
+              <text x="133" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(-21,9% vs. Live)</text>
+
+              <!-- Live $365.09 (x=335) BELOW -->
+              <line x1="335" y1="92" x2="335" y2="122" stroke="var(--fg)" stroke-width="2" stroke-dasharray="3,2"/>
+              <polygon points="335,96 341,103 335,110 329,103" fill="var(--fg)"/>
+              <text x="335" y="135" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="800">Live Ref: $365,09</text>
+              <text x="335" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(03/12 16:51 CET)</text>
+
+              <!-- EV $423.75 (x=484) ABOVE -->
+              <line x1="484" y1="84" x2="484" y2="112" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="484" cy="103" r="6.5" fill="var(--primary)"/>
+              <text x="484" y="72" text-anchor="middle" fill="var(--primary)" font-size="11" font-weight="800">Weighted EV: $423,75</text>
+              <text x="484" y="83" text-anchor="middle" fill="var(--primary)" font-size="9.5">(+16,1% Kỳ vọng)</text>
+
+              <!-- Base $445 (x=537) BELOW -->
+              <line x1="537" y1="92" x2="537" y2="122" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="537" cy="103" r="6" fill="var(--bg-card)" stroke="var(--primary)" stroke-width="2.5"/>
+              <text x="537" y="135" text-anchor="middle" fill="var(--primary)" font-size="11" font-weight="800">Base 50%: $445,00</text>
+              <text x="537" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+21,9% · ~19-20x P/E)</text>
+
+              <!-- Bull $520 (x=727) ABOVE -->
+              <line x1="727" y1="84" x2="727" y2="112" stroke="var(--success)" stroke-width="2"/>
+              <circle cx="727" cy="103" r="6" fill="var(--success)"/>
+              <text x="727" y="72" text-anchor="middle" fill="var(--success)" font-size="11" font-weight="800">Bull 25%: $520,00</text>
+              <text x="727" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+42,4% vs. Live)</text>
+
+              <!-- Bottom 3 Action Zone Cards -->
+              <rect x="20" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="20" y="176" width="5" height="68" rx="2" fill="var(--success)"/>
+              <text x="34" y="196" fill="var(--success)" font-size="10.5" font-weight="800">VÙNG TÍCH LŨY MẠNH</text>
+              <text x="34" y="216" fill="var(--fg)" font-size="15" font-weight="800">&lt;= $345,00</text>
+              <text x="34" y="233" fill="var(--muted)" font-size="10">Biên an toàn &gt;18% so với EV $423,75</text>
+
+              <rect x="298" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="298" y="176" width="5" height="68" rx="2" fill="var(--warning)"/>
+              <text x="312" y="196" fill="var(--warning)" font-size="10.5" font-weight="800">VÙNG NẮM GIỮ / THEO DÕI</text>
+              <text x="312" y="216" fill="var(--fg)" font-size="15" font-weight="800">$345,00 - $435,00</text>
+              <text x="312" y="233" fill="var(--muted)" font-size="10">Live $365,09 đang ở nửa dưới vùng giữ</text>
+
+              <rect x="576" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="576" y="176" width="5" height="68" rx="2" fill="var(--error)"/>
+              <text x="590" y="196" fill="var(--error)" font-size="10.5" font-weight="800">VÙNG CHỐT LỜI / GIẢM TỶ TRỌNG</text>
+              <text x="590" y="216" fill="var(--fg)" font-size="15" font-weight="800">&gt;= $485,00</text>
+              <text x="590" y="233" fill="var(--muted)" font-size="10">Vượt EV, tiến sát vùng Bull &amp; đỉnh Phố Wall</text>
+            </svg>
+          </div>
         </div>
       </section>
 
@@ -1637,7 +1983,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"unh","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"unh","ticker":"UNH","symbol":"UNH","exchange":"NYSE","currency":"USD","price":365.085,"prevClose":359.25,"changeAbs":5.835,"changePct":1.62,"quoteEpoch":1796313102,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":255.97,"week52High":461.62,"basePrice":359.25,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.62},"googl":null,"abbn":null};
+  var fallback = {"key":"unh","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"unh","ticker":"UNH","symbol":"UNH","exchange":"NYSE","currency":"USD","price":363.785,"prevClose":359.25,"changeAbs":4.535,"changePct":1.26,"quoteEpoch":1796321392,"quoteTimeCET":"03/12/2026 19:09 CET","quoteTimeLocal":"03/12/2026 13:09 EST","quoteHourLocal":"13:09 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":255.97,"week52High":461.62,"basePrice":359.25,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.26},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

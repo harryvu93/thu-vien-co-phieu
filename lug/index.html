@@ -583,6 +583,220 @@
       .layout { grid-template-columns: 1fr; padding: 0; }
       .section-card, .hero { box-shadow: none; break-inside: avoid; }
     }
+
+    /* Ownership & Form 13F (.f13-*) */
+    .f13-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 900px) {
+      .f13-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 540px) {
+      .f13-grid { grid-template-columns: 1fr; }
+    }
+    .f13-kpi {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .f13-kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .f13-kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .f13-kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .f13-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .f13-badge-anchor { background: var(--primary-soft); color: var(--primary); }
+    .f13-badge-fund { background: var(--success-soft); color: var(--success); }
+    .f13-badge-us { background: var(--warning-soft); color: var(--warning); }
+    .f13-note {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 13.8px;
+      color: var(--muted);
+    }
+    .f13-munger {
+      background: var(--error-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--error);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0 18px;
+      font-size: 13.8px;
+      color: var(--fg);
+    }
+    .f13-chart-wrap, .scen-chart-wrap {
+      margin: 16px 0;
+      padding: 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+    }
+    .f13-chart-title, .scen-chart-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--fg);
+      margin: 0 0 10px;
+    }
+
+    /* Scenario Analysis & EV (.scen-*) */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 18px;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scen-bear { border-top: 4px solid var(--error); }
+    .scen-base { border-top: 4px solid var(--primary); }
+    .scen-bull { border-top: 4px solid var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-tag {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .scen-bear .scen-tag { color: var(--error); }
+    .scen-base .scen-tag { color: var(--primary); }
+    .scen-bull .scen-tag { color: var(--success); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .scen-price {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--fg);
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-delta {
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .scen-list li { margin-bottom: 6px; }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 720px) {
+      .scen-ev-top { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-ev-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .scen-ev-v {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 860px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .scen-zone strong { display: block; color: var(--fg); margin-bottom: 3px; }
+    .scen-zone-buy { border-left: 4px solid var(--success); }
+    .scen-zone-hold { border-left: 4px solid var(--primary); }
+    .scen-zone-sell { border-left: 4px solid var(--warning); }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -697,6 +911,8 @@
         <li><a href="#sec-4">4. Bonza Sur, LunR &amp; Thuế $154M</a></li>
         <li><a href="#sec-5">5. Định giá ~604 SEK &amp; Kịch bản 12T</a></li>
         <li><a href="#sec-6">6. 6 Rủi ro (R1-R6) &amp; So sánh SAAB</a></li>
+        <li><a href="#sec-13f">6A. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
       </ul>
       <div class="toc-meta">
@@ -723,23 +939,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: LUG)</div>
-      <div class="mpb-v"><span id="mpb-price">731,80 SEK</span><span id="mpb-chg" class="mpb-pill pos">+37,00 SEK / +5,33%</span></div>
+      <div class="mpb-v"><span id="mpb-price">728,60 SEK</span><span id="mpb-chg" class="mpb-pill pos">+33,80 SEK / +4,86%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 694,80 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-v"><span class="mpb-dot " id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa phiên Nasdaq Stockholm</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">501,20 SEK - 916,50 SEK</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">604,00 SEK (28/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +21,2% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +20,6% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -1406,6 +1622,307 @@
 
         <div class="callout good">
           <strong>Kết luận Dành cho Nhà đầu tư Sàn Thụy Điển:</strong> Tại <strong>~604 SEK (P/E ~15,8x, lợi suất cổ tức gộp ~7,7%, 0 nợ vay)</strong>, <strong>Lundin Gold (LUG)</strong> là mã cổ tức tiền mặt và phòng vệ lạm phát rất hấp dẫn trên sàn Stockholm - rẻ hơn đáng kể về bội số định giá so với SAAB B (Fwd 34,3x). Với ngày chốt quyền cổ tức <strong>08/12/2026</strong> ($1,14/cp ≈ 11,67 SEK gộp / 9,92 SEK ròng trả ngày 30/12), LUG phù hợp cho chiến lược thu nhập cổ tức kết hợp theo dõi sát diễn biến pháp lý của vụ truy thu thuế $154M tại Ecuador.
+        </div>
+      </section>
+
+      <!-- SECTION 6A: INSTITUTIONAL OWNERSHIP & FORM 13F -->
+      <section class="section-card" id="sec-13f">
+        <div class="section-header">
+          <h2>6A. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+          <span class="section-tag">TSX / Euroclear Sweden · 315 Tổ chức · Free Float Siết chặt</span>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ &amp; Neo Chiến lược</div>
+            <div class="f13-kpi-val">~58,5%</div>
+            <div class="f13-kpi-sub">Newmont (~31,91%) + Lundin Family (~26,28%) khóa ~58,2%</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Quỹ Tổ chức (315 Filers)</div>
+            <div class="f13-kpi-val">~24,9%</div>
+            <div class="f13-kpi-sub">Tương đương ~60,1% trên phần cổ phiếu lưu hành tự do</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Hồ sơ SEC Form 13F (Mỹ)</div>
+            <div class="f13-kpi-val">&lt;0,1%</div>
+            <div class="f13-kpi-sub">Chỉ phản ánh quỹ Mỹ báo cáo OTC/ADR (Confluence, Pacer, Ativo)</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Free Float Thực chất</div>
+            <div class="f13-kpi-val">~41,5%</div>
+            <div class="f13-kpi-sub">Cung trôi nổi rất hẹp làm khuếch đại biên độ biến động giá</div>
+          </div>
+        </div>
+
+        <div class="f13-note">
+          <strong>Lưu ý Cơ chế Lưu ký (TSX / Euroclear Sweden vs. SEC Form 13F):</strong> Lundin Gold niêm yết chính tại <strong>TSX (Canada)</strong> và giao dịch chứng chỉ lưu ký SDR trên <strong>Nasdaq Stockholm qua Euroclear Sweden</strong>. Hồ sơ <strong>SEC Form 13F Q3/2026</strong> tại Mỹ chỉ ghi nhận chưa tới <strong>0,1%</strong> cổ phần (qua một số đơn vị như Confluence Investment Management, Pacer Advisors, Ativo Capital) do phần lớn cổ đông tổ chức nắm giữ trực tiếp cổ phiếu phổ thông tại Canada hoặc SDR tại Thụy Điển chứ không thông qua chứng khoán báo cáo 13F của Mỹ.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cổ đông / Quỹ Tổ chức</th>
+                <th class="num">Tỷ lệ Sở hữu</th>
+                <th>Phân loại</th>
+                <th>Vai trò &amp; Ghi chú Phân tích</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>Newmont Corporation</strong></td>
+                <td class="num">~31,91%</td>
+                <td><span class="f13-badge f13-badge-anchor">Neo Chiến lược</span></td>
+                <td>Tập đoàn vàng lớn nhất thế giới; giữ cổ phần neo dài hạn tại Fruta del Norte</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Nemesia S.a.r.l. / Lundin Family Trust</strong></td>
+                <td class="num">~26,28%</td>
+                <td><span class="f13-badge f13-badge-anchor">Gia tộc Sáng lập</span></td>
+                <td>Cùng Newmont khóa chặt ~58,2% tổng cổ phần, ổn định quản trị dài hạn</td>
+              </tr>
+              <tr>
+                <td><strong>BlackRock</strong></td>
+                <td class="num">~4,93%</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Toàn cầu</span></td>
+                <td>Quỹ tổ chức lớn nhất ngoài hai cổ đông neo; nắm qua các quỹ chủ động &amp; chỉ số</td>
+              </tr>
+              <tr>
+                <td><strong>Van Eck Associates</strong></td>
+                <td class="num">~3,48%</td>
+                <td><span class="f13-badge f13-badge-fund">ETF Vàng</span></td>
+                <td>Gồm VanEck Gold Miners ETF (GDX: 1,75%) + Junior Gold Miners ETF (GDXJ: 1,02%)</td>
+              </tr>
+              <tr>
+                <td><strong>American Funds Global Balanced (Capital Group)</strong></td>
+                <td class="num">0,93%</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Chủ động</span></td>
+                <td>Quỹ đa tài sản lớn của Mỹ nắm giữ trực tiếp cổ phiếu niêm yết TSX</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Total International Stock Index</strong></td>
+                <td class="num">~0,61%+</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Chỉ số</span></td>
+                <td>Phân bổ thụ động theo rổ cổ phiếu vốn hóa trung bình - lớn ngoài Mỹ</td>
+              </tr>
+              <tr>
+                <td><strong>Nhóm SEC Form 13F Mỹ (Confluence, Pacer, Ativo)</strong></td>
+                <td class="num">&lt;0,10%</td>
+                <td><span class="f13-badge f13-badge-us">Hồ sơ 13F Mỹ</span></td>
+                <td>Chỉ phản ánh tỷ trọng nhỏ qua kênh báo cáo SEC; không đại diện dòng vốn tổ chức thực</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="f13-munger">
+          <strong>Cảnh báo Tư duy Đảo ngược (Munger Concentration Warning):</strong> Hai cổ đông neo là Newmont (~31,91%) và Gia tộc Lundin (~26,28%) nắm tới <strong>~58,2%</strong>, trong khi các tổ chức còn lại chiếm thêm <strong>~24,9% (~60,1% free float)</strong>. Lượng cổ phiếu trôi nổi thực tế cực kỳ cô đặc giúp giá bứt phá rất nhanh khi dòng tiền vào (nhịp tăng vọt <strong>+21,2%</strong> từ 604 SEK lên 731,80 SEK), nhưng cũng tạo rủi ro trượt giá thanh khoản mạnh nếu dòng vốn ETF vàng (GDX/GDXJ) rút ròng đồng loạt hoặc tranh chấp thuế Ecuador $154M diễn biến bất lợi.
+        </div>
+
+        <div class="f13-chart-wrap">
+          <div class="f13-chart-title">Sơ đồ Cấu trúc Sở hữu Tổ chức, Neo Chiến lược &amp; Mức độ Đại diện của Hồ sơ SEC 13F - LUG</div>
+          <svg id="svg-13f" viewBox="0 0 860 360" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif" role="img" aria-label="Sơ đồ sở hữu tổ chức Lundin Gold">
+            <rect x="0" y="0" width="860" height="360" rx="10" fill="var(--bg-card)" stroke="var(--border)"/>
+            <text x="24" y="29" fill="var(--fg)" font-size="14.5" font-weight="800">CO CAU SO HUU TO CHUC &amp; HO SO FORM 13F Q3/2026 - LUNDIN GOLD (LUG)</text>
+            <text x="24" y="47" fill="var(--muted)" font-size="11.5">San chinh TSX / Euroclear Sweden (~58,2% khoa boi Newmont + Lundin) | SEC 13F chi chiem &lt;0,1%</text>
+
+            <rect x="24" y="64" width="276" height="274" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+            <text x="38" y="85" fill="var(--fg)" font-size="12.5" font-weight="700">1. Phan bo Von Co phan (100%)</text>
+
+            <rect x="38" y="97" width="145" height="22" rx="3" fill="var(--primary)"/>
+            <rect x="183" y="97" width="62" height="22" fill="var(--success)"/>
+            <rect x="245" y="97" width="41" height="22" rx="3" fill="var(--muted)"/>
+
+            <rect x="38" y="132" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="146" width="10" height="10" rx="2" fill="var(--primary)"/>
+            <text x="64" y="152" fill="var(--fg)" font-size="11.5" font-weight="700">Noi bo &amp; Neo Chien luoc: ~58,5%</text>
+            <text x="64" y="167" fill="var(--muted)" font-size="10">Newmont 31,91% + Nemesia/Lundin 26,28%</text>
+
+            <rect x="38" y="184" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="198" width="10" height="10" rx="2" fill="var(--success)"/>
+            <text x="64" y="204" fill="var(--fg)" font-size="11.5" font-weight="700">Quy To chuc (315 filers): ~24,9%</text>
+            <text x="64" y="219" fill="var(--muted)" font-size="10">Tuong duong ~60,1% tren phan Free Float</text>
+
+            <rect x="38" y="236" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="250" width="10" height="10" rx="2" fill="var(--muted)"/>
+            <text x="64" y="256" fill="var(--fg)" font-size="11.5" font-weight="700">Ca nhan &amp; Khac: ~16,6%</text>
+            <text x="64" y="271" fill="var(--muted)" font-size="10">Free float thuc te hep (~41,5% tong cp)</text>
+
+            <rect x="38" y="288" width="248" height="38" rx="6" fill="var(--bg-card)" stroke="var(--warning)"/>
+            <text x="48" y="304" fill="var(--warning)" font-size="10.5" font-weight="800">SEC Form 13F My: &lt;0,10% tong cp</text>
+            <text x="48" y="319" fill="var(--muted)" font-size="9.8">Chi tinh quy My (Confluence, Pacer, Ativo)</text>
+
+            <rect x="314" y="64" width="522" height="274" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+            <text x="330" y="85" fill="var(--fg)" font-size="12.5" font-weight="700">2. Top Co dong Lon nhat (% Tong Co phan)</text>
+
+            <text x="330" y="114" fill="var(--fg)" font-size="11" font-weight="700">Newmont Corporation</text>
+            <rect x="526" y="101" width="201" height="17" rx="3" fill="var(--primary)"/>
+            <text x="734" y="114" fill="var(--fg)" font-size="10.5" font-weight="700">31,91% (Neo)</text>
+
+            <text x="330" y="147" fill="var(--fg)" font-size="11" font-weight="700">Nemesia / Lundin Trust</text>
+            <rect x="526" y="134" width="165" height="17" rx="3" fill="var(--primary)"/>
+            <text x="698" y="147" fill="var(--fg)" font-size="10.5" font-weight="700">26,28% (Gia toc)</text>
+
+            <text x="330" y="180" fill="var(--fg)" font-size="11" font-weight="600">BlackRock</text>
+            <rect x="526" y="167" width="31" height="17" rx="3" fill="var(--success)"/>
+            <text x="564" y="180" fill="var(--muted)" font-size="10.5" font-weight="700">4,93% (Quy toan cau)</text>
+
+            <text x="330" y="213" fill="var(--fg)" font-size="11" font-weight="600">Van Eck (GDX + GDXJ)</text>
+            <rect x="526" y="200" width="22" height="17" rx="3" fill="var(--success)"/>
+            <text x="555" y="213" fill="var(--muted)" font-size="10.5" font-weight="700">3,48% (1,75% + 1,02%)</text>
+
+            <text x="330" y="246" fill="var(--fg)" font-size="11" font-weight="600">American Funds Global Bal.</text>
+            <rect x="526" y="233" width="6" height="17" rx="2" fill="var(--success)"/>
+            <text x="539" y="246" fill="var(--muted)" font-size="10.5">0,93% (Capital Group)</text>
+
+            <text x="330" y="279" fill="var(--fg)" font-size="11" font-weight="600">Vanguard Total Intl</text>
+            <rect x="526" y="266" width="4" height="17" rx="2" fill="var(--success)"/>
+            <text x="537" y="279" fill="var(--muted)" font-size="10.5">~0,61%+ (Chi so quoc te)</text>
+
+            <text x="330" y="312" fill="var(--warning)" font-size="11" font-weight="700">SEC 13F My truc tiep</text>
+            <rect x="526" y="299" width="2" height="17" rx="1" fill="var(--warning)"/>
+            <text x="535" y="312" fill="var(--warning)" font-size="10.5" font-weight="700">&lt;0,10% (Confluence/Pacer/Ativo)</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIOS, EV & ACTION ZONES -->
+      <section class="section-card" id="sec-scenarios">
+        <div class="section-header">
+          <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+          <span class="section-tag">Tham chiếu Live: 731,80 SEK (03/12 16:51 CET) · +21,2% vs. 604 SEK</span>
+        </div>
+
+        <p>
+          Từ nền báo cáo 28/11/2026 (<strong>604,00 SEK</strong>), cổ phiếu <strong>LUG</strong> đã bứt phá nóng <strong>+21,2%</strong> lên <strong>731,80 SEK</strong> (03/12/2026 16:51 CET). Do thị giá hiện tại đã vượt nhẹ Giá trị Kỳ vọng theo xác suất (Weighted EV), kỷ luật định giá đòi hỏi <strong>không mua đuổi</strong> mà chờ nhịp kiểm định lại vùng hỗ trợ.
+        </p>
+
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-tag">Bear Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">520,00 SEK</span>
+              <span class="scen-delta">-28,9% vs. 731,80</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Giá vàng lùi dưới <strong>$3.400/oz</strong>; hàm lượng quặng FDN hạ khiến AISC tăng lên vùng $1.250/oz.</li>
+              <li><strong>Chất xúc tác giảm:</strong> Tòa án / SRI Ecuador ra phán quyết bất lợi buộc trích lập vụ thuế <strong>$154M</strong>.</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> Cổ tức biến đổi ($0,84/Q) bị cắt mạnh hoặc SRI mở rộng truy thu sang 2024-2026.</li>
+            </ul>
+          </div>
+
+          <div class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-tag">Base Case</span>
+              <span class="scen-prob">Xác suất 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">720,00 SEK</span>
+              <span class="scen-delta">-1,6% vs. 731,80</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Giá vàng tích lũy quanh <strong>~$4.000/oz</strong>; sản lượng duy trì ~500.000 oz/năm.</li>
+              <li><strong>Chất xúc tác:</strong> Dự án nâng công suất 6.500-7.000 tpd đúng tiến độ; dòng cổ tức <strong>~7%/năm</strong> ổn định (theo nền 604 SEK).</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> Đồng SEK tăng mạnh kéo USD/SEK xuống dưới 9,30 làm xói mòn cổ tức quy đổi SEK.</li>
+            </ul>
+          </div>
+
+          <div class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-tag">Bull Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">880,00 SEK</span>
+              <span class="scen-delta">+20,3% vs. 731,80</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Giá vàng vượt <strong>&gt;$4.600/oz</strong> giữ biên AISC siêu cao &gt;75% và FCF vượt $1,3B/năm.</li>
+              <li><strong>Chất xúc tác:</strong> Nâng trữ lượng mạnh tại <strong>Bonza Sur (242,6 g/t)</strong> &amp; Quebrada Dorada; dàn xếp êm vụ thuế SRI.</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> Đảo chiều nếu chi phí CapEx mở rộng đội mạnh hoặc lưới điện Ecuador gián đoạn kéo dài.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Giá trị Kỳ vọng (Weighted EV)</div>
+              <div class="scen-ev-v">710,00 SEK</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Chênh lệch vs. Giá Live (731,80 SEK)</div>
+              <div class="scen-ev-v" style="color:var(--error)">-3,0% (Không đuổi giá)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Tỷ lệ Reward / Risk (Bull / Bear)</div>
+              <div class="scen-ev-v">0,70x (+20,3% / -28,9%)</div>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone scen-zone-buy">
+              <strong>Vùng Tích lũy mạnh: &lt;= 610 SEK</strong>
+              Tương đương nền báo cáo 28/11 (~604 SEK); biên an toàn +16% dưới Weighted EV và lợi suất cổ tức gộp ~7,7%.
+            </div>
+            <div class="scen-zone scen-zone-hold">
+              <strong>Vùng Nắm giữ: 610 - 735 SEK</strong>
+              Giá hiện tại (731,80 SEK) ở rìa trên vùng Nắm giữ sau nhịp tăng +21%; giữ cổ phiếu hưởng cổ tức, không mua đuổi.
+            </div>
+            <div class="scen-zone scen-zone-sell">
+              <strong>Vùng Chốt lời: &gt;= 820 SEK</strong>
+              Tiến sát vùng Bull Case (880 SEK); chốt từng phần khi định giá P/E và kỳ vọng vàng phản ánh quá mức.
+            </div>
+          </div>
+        </div>
+
+        <div class="scen-chart-wrap">
+          <div class="scen-chart-title">Sơ đồ Phân phối Kịch bản, Giá trị Kỳ vọng (EV) &amp; Vùng Hành động - LUG (SEK)</div>
+          <svg id="svg-scenarios" viewBox="0 0 860 260" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif" role="img" aria-label="Sơ đồ kịch bản giá LUG">
+            <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" stroke="var(--border)"/>
+            <text x="24" y="28" fill="var(--fg)" font-size="14" font-weight="800">KICH BAN 12 THANG &amp; GIA TRI KY VONG (EV) - LUNDIN GOLD (LUG)</text>
+            <text x="24" y="45" fill="var(--muted)" font-size="11">Tham chieu Live 03/12/2026: 731,80 SEK (+21,2% tu 604 SEK) | EV = 710,00 SEK (-3,0%)</text>
+
+            <text x="24" y="77" fill="var(--error)" font-size="11.5" font-weight="700">Bear Case (25%)</text>
+            <rect x="195" y="64" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="64" width="276" height="16" rx="3" fill="var(--error)"/>
+            <text x="479" y="76" fill="var(--error)" font-size="11" font-weight="700">520,00 SEK (-28,9%)</text>
+
+            <text x="24" y="101" fill="var(--warning)" font-size="11.5" font-weight="700">Weighted EV (100%)</text>
+            <rect x="195" y="88" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="88" width="376" height="16" rx="3" fill="var(--warning)"/>
+            <text x="579" y="100" fill="var(--warning)" font-size="11" font-weight="700">710,00 SEK (-3,0% | Khong duoi)</text>
+
+            <text x="24" y="125" fill="var(--primary)" font-size="11.5" font-weight="700">Base Case (50%)</text>
+            <rect x="195" y="112" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="112" width="382" height="16" rx="3" fill="var(--primary)"/>
+            <text x="585" y="124" fill="var(--primary)" font-size="11" font-weight="700">720,00 SEK (-1,6%)</text>
+
+            <text x="24" y="149" fill="var(--fg)" font-size="11.5" font-weight="800">Gia Live (03/12)</text>
+            <rect x="195" y="136" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="136" width="388" height="16" rx="3" fill="var(--fg)"/>
+            <text x="591" y="148" fill="var(--fg)" font-size="11" font-weight="800">731,80 SEK (+21,2% vs 28/11)</text>
+
+            <text x="24" y="173" fill="var(--success)" font-size="11.5" font-weight="700">Bull Case (25%)</text>
+            <rect x="195" y="160" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="160" width="466" height="16" rx="3" fill="var(--success)"/>
+            <text x="669" y="172" fill="var(--success)" font-size="11" font-weight="700">880,00 SEK (+20,3%)</text>
+
+            <rect x="24" y="196" width="268" height="48" rx="6" fill="var(--success-soft)" stroke="var(--success)"/>
+            <text x="158" y="216" text-anchor="middle" fill="var(--success)" font-size="11.5" font-weight="800">TICH LUY MANH: &lt;= 610 SEK</text>
+            <text x="158" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">Bien an toan tot (~16% duoi EV)</text>
+
+            <rect x="298" y="196" width="268" height="48" rx="6" fill="var(--primary-soft)" stroke="var(--primary)"/>
+            <text x="432" y="216" text-anchor="middle" fill="var(--primary)" font-size="11.5" font-weight="800">NAM GIU: 610 - 735 SEK</text>
+            <text x="432" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">Gia Live 731,80 o mep tren (Khong duoi)</text>
+
+            <rect x="572" y="196" width="264" height="48" rx="6" fill="var(--warning-soft)" stroke="var(--warning)"/>
+            <text x="704" y="216" text-anchor="middle" fill="var(--warning)" font-size="11.5" font-weight="800">CHOT LOI: &gt;= 820 SEK</text>
+            <text x="704" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">R/R thu hep, sat muc tieu Bull 880 SEK</text>
+          </svg>
         </div>
       </section>
 
@@ -2449,7 +2966,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"lug","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"lug","ticker":"LUG","symbol":"LUG.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":731.8,"prevClose":694.8,"changeAbs":37,"changePct":5.33,"quoteEpoch":1796313110,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":501.2,"week52High":916.5,"basePrice":604,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":21.16},"googl":null,"abbn":null};
+  var fallback = {"key":"lug","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"lug","ticker":"LUG","symbol":"LUG.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":728.6,"prevClose":694.8,"changeAbs":33.8,"changePct":4.86,"quoteEpoch":1796315375,"quoteTimeCET":"03/12/2026 17:29 CET","quoteTimeLocal":"03/12/2026 17:29 CET","quoteHourLocal":"17:29 CET","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":501.2,"week52High":916.5,"basePrice":604,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":20.63},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

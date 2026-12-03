@@ -356,6 +356,135 @@
       .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
     }
   
+    /* 13F & SCENARIO ANALYSIS SECTIONS */
+    .f13-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 18px;
+    }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 10px;
+      padding: 15px 16px;
+    }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 18px;
+    }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-top: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob {
+      font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px;
+      background: var(--primary-soft); color: var(--primary);
+    }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 14px 0 18px;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 11px 13px;
+    }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-top: 3px solid var(--primary);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
       margin: 14px 0 12px;
@@ -472,6 +601,8 @@
         <li><a href="#sec-4-3" class="toc-sub">4.3. Kỹ thuật &amp; Định giá 12T</a></li>
         <li><a href="#sec-5">5. Rủi ro &amp; Vấn đề Tồn đọng</a></li>
         <li><a href="#sec-6">6. Đánh giá Tổng quan</a></li>
+        <li><a href="#sec-13f">6A. Sở hữu Tổ chức &amp; Form 13F Q3/26</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
       </ul>
     </aside>
@@ -486,23 +617,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (NASDAQ: GOOG)</div>
-      <div class="mpb-v"><span id="mpb-price">$287,21</span><span id="mpb-chg" class="mpb-pill neg">-$1,28 / -0,44%</span></div>
-      <div class="mpb-sub" id="mpb-prev">GOOGL: $290,67 (-0,33%) · Trước: $288,49</div>
+      <div class="mpb-v"><span id="mpb-price">$287,31</span><span id="mpb-chg" class="mpb-pill neg">-$1,18 / -0,41%</span></div>
+      <div class="mpb-sub" id="mpb-prev">GOOGL: $290,82 (-0,28%) · Trước: $288,49</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NASDAQ</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:09 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:09 EST · Trong phiên NASDAQ</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$260,69 - $404,47</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">$272,44 (27/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +5,4% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +5,5% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -930,6 +1061,339 @@
         <p>
           Đối với chiến lược đầu tư trung - dài hạn và giải ngân từng phần (DCA), vùng giá quá bán quanh <strong>$268 - $280</strong> mang lại biên an toàn hấp dẫn nếu doanh nghiệp kiểm soát được lộ trình CapEx 2027 và duy trì biên Cloud trên 32%+. Hai sự kiện bản lề tại báo cáo Q4/2026 sẽ quyết định xu hướng tiếp theo là khoản lãi đánh giá lại từ IPO Anthropic và con số hướng dẫn CapEx 2027 chính thức. Các mốc kỹ thuật cần theo dõi chặt chẽ gồm vùng chốt chặn đáy 52 tuần (<strong>$263 - $268</strong>) ở chiều phòng thủ và ngưỡng kháng cự <strong>$290</strong> để xác nhận đảo chiều xu hướng trung hạn.
         </p>
+      </section>
+
+      <!-- SECTION 6A: INSTITUTIONAL OWNERSHIP & FORM 13F Q3/2026 -->
+      <section id="sec-13f" class="section-card">
+        <h2>6A. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>
+          Theo dữ liệu tổng hợp từ hồ sơ <strong>SEC Form 13F chốt kỳ Q3/2026 (30/09/2026, nộp công khai ngày 16/11/2026)</strong>, cấu trúc cổ đông tổ chức của Alphabet phân tách rõ giữa hai hạng cổ phiếu: <code>GOOGL</code> (có quyền biểu quyết) đạt tỷ lệ sở hữu tổ chức <strong>~80,8%</strong> với <strong>7.484 định chế</strong>, trong khi <code>GOOG</code> (không có quyền biểu quyết) đạt <strong>~61,6%</strong> với <strong>6.449 định chế</strong>.
+        </p>
+
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tổ chức nắm GOOGL</div>
+            <div class="f13-kpi-val">~80,8%</div>
+            <div class="f13-kpi-sub">7.484 định chế kê khai (Class A có biểu quyết)</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tổ chức nắm GOOG</div>
+            <div class="f13-kpi-val">~61,6%</div>
+            <div class="f13-kpi-sub">6.449 định chế kê khai (Class C không biểu quyết)</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Berkshire Hathaway (Buffett)</div>
+            <div class="f13-kpi-val">105,98M cp</div>
+            <div class="f13-kpi-sub">~$36,37B (~12% danh mục, Top-3) · Giữ nguyên</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Superinvestors</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tập trung lớn</span></div>
+            <div class="f13-kpi-sub">Lone Pine +901%; Tepper, Druckenmiller &amp; Klarman hạ tỷ trọng</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Định chế / Quỹ (Form 13F Q3/2026)</th>
+                <th>Tỷ lệ &amp; Khối lượng (GOOGL)</th>
+                <th>Tỷ lệ Sở hữu (GOOG)</th>
+                <th>Ghi chú Vị thế</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>BlackRock, Inc.</strong></td>
+                <td><strong>7,80%</strong> (459,0M cp)</td>
+                <td><strong>6,56%</strong></td>
+                <td>Cổ đông định chế lớn nhất ở cả hai hạng cổ phiếu</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Capital Management</strong></td>
+                <td><strong>6,54%</strong> (384,8M cp)</td>
+                <td><strong>5,53%</strong></td>
+                <td>Định chế quỹ chỉ số và hưu trí lớn thứ 2</td>
+              </tr>
+              <tr>
+                <td><strong>FMR LLC (Fidelity)</strong></td>
+                <td><strong>4,21%</strong> (247,7M cp)</td>
+                <td><strong>2,09%</strong></td>
+                <td>Nhóm quỹ chủ động có tỷ trọng nghiêng mạnh về GOOGL</td>
+              </tr>
+              <tr>
+                <td><strong>State Street Corporation</strong></td>
+                <td><strong>4,11%</strong> (242,3M cp)</td>
+                <td><strong>3,47%</strong></td>
+                <td>Nắm giữ qua các rổ ETF S&amp;P 500 &amp; truyền thông</td>
+              </tr>
+              <tr>
+                <td><strong>Geode Capital &amp; Morgan Stanley</strong></td>
+                <td><strong>2,58%</strong> &amp; <strong>2,11%</strong></td>
+                <td>JPMorgan <strong>2,47%</strong> (GOOG)</td>
+                <td>Nhóm định chế định lượng và quản lý tài sản lớn</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Superinvestors Q3/2026 (Hồ sơ nộp 16/11/2026)</h4>
+            <ul>
+              <li><strong>Berkshire Hathaway (Warren Buffett):</strong> Giữ nguyên toàn bộ (<em>UNCHANGED</em>) vị thế khổng lồ <strong>105,98M cổ phiếu hợp nhất</strong> trị giá <strong>$36,37 tỷ USD</strong> (~12% danh mục cổ phiếu, vị thế Top-3!), bao gồm <strong>78,79M GOOGL ($27,11B)</strong> và <strong>27,19M GOOG ($9,26B)</strong>.</li>
+              <li><strong>Lone Pine Capital (Stephen Mandel):</strong> Mua ròng đột biến, tăng vị thế GOOGL thêm <strong>+901%</strong> lên <strong>&gt;2,15M cổ phiếu (~$743M)</strong>.</li>
+              <li><strong>Nhóm chốt lời / cơ cấu lại:</strong> <strong>David Tepper</strong> (Appaloosa), <strong>Stanley Druckenmiller</strong> (Duquesne) và <strong>Seth Klarman</strong> (Baupost) đều thực hiện chốt lời hoặc giảm một phần tỷ trọng trong Q3.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Cảnh báo Charlie Munger: Độ trễ 45 ngày của Form 13F &amp; Thiên kiến</h4>
+            <ul>
+              <li><strong>Độ trễ dữ liệu (45-Day Lag):</strong> Dù hồ sơ nộp ngày 16/11/2026, toàn bộ số liệu chỉ phản ánh danh mục chốt ngày <strong>30/09/2026</strong>. Diễn biến bán tháo cổ phiếu do nỗi lo CapEx FY27 tăng vọt xảy ra cuối tháng 10 - tháng 11 không được thể hiện trong kỳ 13F này.</li>
+              <li><strong>Thiên kiến bắt chước (Social Proof Bias):</strong> Berkshire sở hữu tầm nhìn thập kỷ và giá vốn khác hoàn toàn nhà đầu tư mua mới; trong khi những nhà giao dịch linh hoạt như Druckenmiller hay Tepper có thể thay đổi vị thế chỉ trong vài tuần sau ngày chốt sổ 30/09.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 13F / Cơ cấu Cổ đông &amp; Top Định chế GOOGL / GOOG (Q3/2026)</div>
+              <h4 class="diagram-title">So sánh Tỷ lệ Tổ chức GOOGL (80,8%) vs GOOG (61,6%), Top Định chế &amp; Superinvestors</h4>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-13f" viewBox="0 0 860 360" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="360" rx="12" fill="var(--bg-card)" stroke="var(--border)" stroke-width="1.2"/>
+              <text x="24" y="30" fill="var(--fg)" font-size="15" font-weight="700">SỞ HỮU TỔ CHỨC &amp; HỒ SƠ FORM 13F Q3/2026 (GOOGL / GOOG · 30/09/2026)</text>
+              <text x="24" y="49" fill="var(--muted)" font-size="11.5">GOOGL: Tổ chức ~80,8% (7.484 filers) · GOOG: ~61,6% (6.449 filers) · Berkshire Top-3 ($36,37B)</text>
+
+              <rect x="24" y="68" width="488" height="270" rx="10" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+              <text x="40" y="92" fill="var(--fg)" font-size="13" font-weight="700">Top Định chế Sở hữu GOOGL theo Form 13F (% Cổ phần)</text>
+
+              <text x="40" y="128" fill="var(--fg)" font-size="12" font-weight="600">BlackRock, Inc.</text>
+              <rect x="204" y="112" width="164" height="22" rx="4" fill="var(--primary)"/>
+              <text x="376" y="128" fill="var(--fg)" font-size="11.2" font-weight="700">7,80% (459,0M | GOOG 6,56%)</text>
+
+              <text x="40" y="168" fill="var(--fg)" font-size="12" font-weight="600">Vanguard Capital</text>
+              <rect x="204" y="152" width="137" height="22" rx="4" fill="var(--success)"/>
+              <text x="349" y="168" fill="var(--fg)" font-size="11.2" font-weight="700">6,54% (384,8M | GOOG 5,53%)</text>
+
+              <text x="40" y="208" fill="var(--fg)" font-size="12" font-weight="600">FMR LLC (Fidelity)</text>
+              <rect x="204" y="192" width="88" height="22" rx="4" fill="var(--warning)"/>
+              <text x="300" y="208" fill="var(--fg)" font-size="11.2" font-weight="700">4,21% (247,7M | GOOG 2,09%)</text>
+
+              <text x="40" y="248" fill="var(--fg)" font-size="12" font-weight="600">State Street Corp.</text>
+              <rect x="204" y="232" width="86" height="22" rx="4" fill="var(--primary)" fill-opacity="0.72"/>
+              <text x="298" y="248" fill="var(--fg)" font-size="11.2" font-weight="700">4,11% (242,3M | GOOG 3,47%)</text>
+
+              <text x="40" y="288" fill="var(--fg)" font-size="12" font-weight="600">Geode Capital</text>
+              <rect x="204" y="272" width="54" height="22" rx="4" fill="var(--primary)" fill-opacity="0.52"/>
+              <text x="266" y="288" fill="var(--fg)" font-size="11.2" font-weight="700">2,58% (Morgan Stanley 2,11%)</text>
+
+              <text x="40" y="322" fill="var(--muted)" font-size="10.8">Tại GOOG: BlackRock 6,56% · Vanguard 5,53% · State Street 3,47% · JPMorgan 2,47% · FMR 2,09%.</text>
+
+              <rect x="526" y="68" width="310" height="122" rx="10" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+              <text x="542" y="92" fill="var(--fg)" font-size="13" font-weight="700">Tỷ trọng Tổ chức: GOOGL vs. GOOG</text>
+              <text x="542" y="114" fill="var(--fg)" font-size="11" font-weight="600">GOOGL (80,8%)</text>
+              <rect x="630" y="102" width="152" height="16" rx="3" fill="var(--primary)"/>
+              <rect x="783" y="102" width="36" height="16" rx="3" fill="var(--muted)" fill-opacity="0.3"/>
+              <text x="542" y="146" fill="var(--fg)" font-size="11" font-weight="600">GOOG (61,6%)</text>
+              <rect x="630" y="134" width="116" height="16" rx="3" fill="var(--success)"/>
+              <rect x="747" y="134" width="72" height="16" rx="3" fill="var(--muted)" fill-opacity="0.3"/>
+              <text x="542" y="174" fill="var(--muted)" font-size="10.5">Hồ sơ 13F Q3/26 nộp chính thức ngày 16/11/2026.</text>
+
+              <rect x="526" y="202" width="310" height="136" rx="10" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+              <text x="542" y="226" fill="var(--fg)" font-size="13" font-weight="700">Động thái Superinvestors Q3/26</text>
+              <text x="542" y="250" fill="var(--primary)" font-size="11.2" font-weight="700">• Berkshire (Buffett - Giữ nguyên):</text>
+              <text x="550" y="266" fill="var(--fg)" font-size="10.6">105,98M cp ($36,37B, ~12% DM): 78,79M GOOGL + 27,19M GOOG.</text>
+              <text x="542" y="290" fill="var(--success)" font-size="11.2" font-weight="700">• Lone Pine (Mandel): +901% GOOGL (&gt;2,15M | ~$743M)</text>
+              <text x="542" y="314" fill="var(--error)" font-size="11.2" font-weight="700">• Chốt lời / Hạ tỷ trọng: Tepper, Druckenmiller, Klarman</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIO ANALYSIS & EXPECTED VALUE -->
+      <section id="sec-scenarios" class="section-card">
+        <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+        <p>
+          Hiệu chỉnh theo thị giá tham chiếu trực tiếp <strong>GOOG $287,21</strong> (cập nhật 03/12/2026 16:51 CET), mô hình 3 kịch bản định giá 12 tháng đo lường sự cân bằng giữa đà tăng trưởng biên lợi nhuận Google Cloud với áp lực siêu chu kỳ CapEx $195B-$205B và rủi ro chống độc quyền DOJ.
+        </p>
+
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head">
+              <h4 class="scen-title">Bear Case (Bi quan)</h4>
+              <span class="scen-prob">Xác suất 20%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">$245,00</span>
+              <span class="scen-delta">-14,7% vs. $287,21</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định cốt lõi</strong>
+              Siêu chu kỳ <strong>CapEx $195B-$205B</strong> tiếp tục nén FCF về âm trong năm 2027, kết hợp biện pháp khắc phục bất lợi từ vụ <strong>DOJ antitrust</strong> buộc chia sẻ dữ liệu Search diện rộng.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Hướng dẫn CapEx 2027 vượt $260B-$300B tại BCTC Q4 và EU DMA áp thêm mức phạt tái phạm.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng phá vỡ (Break Trigger)</strong>
+              Biên EBIT hợp nhất lùi xuống dưới 30% hoặc doanh thu Search tăng trưởng chậm về dưới +6% YoY.
+            </div>
+          </div>
+
+          <div class="scen-card scen-base">
+            <div class="scen-head">
+              <h4 class="scen-title">Base Case (Cơ sở)</h4>
+              <span class="scen-prob">Xác suất 55%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">$390,00</span>
+              <span class="scen-delta">+35,8% vs. $287,21</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định cốt lõi</strong>
+              <strong>Google Cloud giữ biên lợi nhuận &gt;30%</strong> trên đà backlog $561B-$567,7B và mảng <strong>Search tăng trưởng bền vững</strong> nhờ kiếm tiền AI Mode, đưa bội số về vùng trung bình lịch sử.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Đánh giá lại cổ phần 13,7% Anthropic khi IPO và lộ trình CapEx 2027 đạt đỉnh tương đối so với dòng tiền hoạt động.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng phá vỡ (Break Trigger)</strong>
+              Biên Google Cloud rơi dưới 26% hoặc tỷ lệ chuyển đổi backlog 24 tháng giảm tốc mạnh.
+            </div>
+          </div>
+
+          <div class="scen-card scen-bull">
+            <div class="scen-head">
+              <h4 class="scen-title">Bull Case (Tích cực)</h4>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">$460,00</span>
+              <span class="scen-delta">+60,2% vs. $287,21</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định cốt lõi</strong>
+              Tăng trưởng <strong>Cloud duy trì &gt;32% YoY</strong>, thương mại hóa hiệu quả hệ thống <strong>TPU Gen 8</strong> (qua TorchTPU) và quy mô tác nhân <strong>Gemini agent</strong> mở rộng mạnh trên toàn hệ sinh thái.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Phán quyết phúc thẩm DOJ nhẹ hơn lo ngại; Waymo mở rộng thương mại hóa và tái kích hoạt quỹ mua lại cổ phiếu.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng phá vỡ (Break Trigger)</strong>
+              Nút thắt điện Data Center buộc cắt giảm &gt;30% công suất TPU hoặc mất thị phần quảng cáo vào tay AI đối thủ.
+            </div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$378,50</strong>
+              <span>20% × $245,00 + 55% × $390,00 + 25% × $460,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $287,21</small>
+              <strong class="text-pos">+31,8%</strong>
+              <span>Khoảng giá $245,00 - $460,00 (Chênh lệch $215,00)</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (Reward / Risk)</small>
+              <strong>2,44x (Base) | 4,10x (Bull)</strong>
+              <span>EV/Bear = 2,16x · Bất đối xứng nghiêng mạnh về chiều tăng</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <strong class="text-pos">Vùng Tích lũy Mạnh: &lt;= $285,00</strong>
+              Chiết khấu &gt;24% so với Weighted EV ($378,50); vùng tối ưu giải ngân từng phần (DCA) trung - dài hạn.
+            </div>
+            <div class="scen-zone zone-hold">
+              <strong style="color:var(--primary)">Vùng Nắm giữ: $285,00 - $380,00</strong>
+              Nắm giữ theo đà phục hồi từ vùng quá bán và chờ kiểm chứng hướng dẫn CapEx 2027 tại BCTC Q4.
+            </div>
+            <div class="scen-zone zone-trim">
+              <strong class="text-warn">Vùng Chốt lời / Giảm tỷ trọng: &gt;= $435,00</strong>
+              Vượt đỉnh 52W ($404,47) tiến vào vùng Bull Case ($460,00); ưu tiên tái cân bằng danh mục.
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ Kịch bản / Bear · Base · Bull &amp; Weighted EV (GOOG)</div>
+              <h4 class="diagram-title">Bản đồ Giá mục tiêu 3 Kịch bản, Giá trị Kỳ vọng ($378,50) &amp; 3 Vùng Hành động</h4>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="12" fill="var(--bg-card)" stroke="var(--border)" stroke-width="1.2"/>
+              <text x="24" y="28" fill="var(--fg)" font-size="14.5" font-weight="700">PHỔ KỊCH BẢN BEAR / BASE / BULL &amp; GIÁ TRỊ KỲ VỌNG (GOOG)</text>
+              <text x="24" y="46" fill="var(--muted)" font-size="11.2">Tham chiếu Live GOOG: $287,21 (03/12/2026) · Weighted EV: $378,50 (+31,8%) · Thước đo $220 - $480</text>
+
+              <rect x="50" y="84" width="190" height="44" rx="4" fill="var(--success)" fill-opacity="0.14"/>
+              <rect x="240" y="84" width="278" height="44" fill="var(--primary)" fill-opacity="0.12"/>
+              <rect x="518" y="84" width="160" height="44" fill="var(--bg-subtle)"/>
+              <rect x="678" y="84" width="132" height="44" rx="4" fill="var(--warning)" fill-opacity="0.16"/>
+
+              <text x="145" y="102" text-anchor="middle" fill="var(--success)" font-size="10.5" font-weight="700">TÍCH LŨY (&lt;=$285)</text>
+              <text x="379" y="102" text-anchor="middle" fill="var(--primary)" font-size="10.5" font-weight="700">NẮM GIỮ ($285-$380)</text>
+              <text x="744" y="102" text-anchor="middle" fill="var(--warning)" font-size="10.5" font-weight="700">CHỐT LỜI (&gt;=$435)</text>
+
+              <line x1="50" y1="128" x2="810" y2="128" stroke="var(--border)" stroke-width="2"/>
+
+              <line x1="246" y1="68" x2="246" y2="138" stroke="var(--fg)" stroke-width="1.6" stroke-dasharray="4,3"/>
+              <rect x="191" y="54" width="110" height="19" rx="9" fill="var(--fg)"/>
+              <text x="246" y="67" text-anchor="middle" fill="var(--bg-card)" font-size="10.5" font-weight="700">Ref: $287,21</text>
+
+              <line x1="513" y1="68" x2="513" y2="128" stroke="var(--warning)" stroke-width="1.8"/>
+              <rect x="452" y="54" width="122" height="19" rx="9" fill="var(--warning)"/>
+              <text x="513" y="67" text-anchor="middle" fill="var(--bg-card)" font-size="10.5" font-weight="700">EV: $378,50 (+31,8%)</text>
+              <polygon points="513,120 520,128 513,136 506,128" fill="var(--warning)"/>
+
+              <circle cx="123" cy="128" r="6.5" fill="var(--error)" stroke="var(--bg-card)" stroke-width="2"/>
+              <text x="123" y="150" text-anchor="middle" fill="var(--error)" font-size="11.5" font-weight="700">Bear $245,00</text>
+              <text x="123" y="164" text-anchor="middle" fill="var(--muted)" font-size="10">20% (-14,7%)</text>
+
+              <circle cx="547" cy="128" r="7" fill="var(--primary)" stroke="var(--bg-card)" stroke-width="2"/>
+              <text x="547" y="150" text-anchor="middle" fill="var(--primary)" font-size="11.5" font-weight="700">Base $390,00</text>
+              <text x="547" y="164" text-anchor="middle" fill="var(--muted)" font-size="10">55% (+35,8%)</text>
+
+              <circle cx="752" cy="128" r="6.5" fill="var(--success)" stroke="var(--bg-card)" stroke-width="2"/>
+              <text x="752" y="150" text-anchor="middle" fill="var(--success)" font-size="11.5" font-weight="700">Bull $460,00</text>
+              <text x="752" y="164" text-anchor="middle" fill="var(--muted)" font-size="10">25% (+60,2%)</text>
+
+              <rect x="24" y="182" width="194" height="62" rx="8" fill="var(--bg-subtle)" stroke="var(--error)" stroke-width="1.2"/>
+              <text x="36" y="201" fill="var(--error)" font-size="11" font-weight="700">BEAR CASE · 20%</text>
+              <text x="36" y="220" fill="var(--fg)" font-size="14" font-weight="800">$245,00 (-14,7%)</text>
+              <text x="36" y="235" fill="var(--muted)" font-size="10">CapEx $195B-$205B &amp; DOJ remedy</text>
+
+              <rect x="228" y="182" width="194" height="62" rx="8" fill="var(--bg-subtle)" stroke="var(--primary)" stroke-width="1.2"/>
+              <text x="240" y="201" fill="var(--primary)" font-size="11" font-weight="700">BASE CASE · 55%</text>
+              <text x="240" y="220" fill="var(--fg)" font-size="14" font-weight="800">$390,00 (+35,8%)</text>
+              <text x="240" y="235" fill="var(--muted)" font-size="10">Cloud &gt;30% margin &amp; Search vững</text>
+
+              <rect x="432" y="182" width="194" height="62" rx="8" fill="var(--bg-subtle)" stroke="var(--success)" stroke-width="1.2"/>
+              <text x="444" y="201" fill="var(--success)" font-size="11" font-weight="700">BULL CASE · 25%</text>
+              <text x="444" y="220" fill="var(--fg)" font-size="14" font-weight="800">$460,00 (+60,2%)</text>
+              <text x="444" y="235" fill="var(--muted)" font-size="10">Cloud &gt;32%, TPU Gen 8 &amp; Gemini</text>
+
+              <rect x="636" y="182" width="200" height="62" rx="8" fill="var(--bg-subtle)" stroke="var(--warning)" stroke-width="1.4"/>
+              <text x="648" y="201" fill="var(--warning)" font-size="11" font-weight="700">WEIGHTED EV · 100%</text>
+              <text x="648" y="220" fill="var(--fg)" font-size="14" font-weight="800">$378,50 (+31,8%)</text>
+              <text x="648" y="235" fill="var(--muted)" font-size="10">R/R: 2,44x Base | 4,10x Bull</text>
+            </svg>
+          </div>
+        </div>
       </section>
 
       <!-- SECTION 7: 8-LEGEND VALUE INVESTING & SUB-SECTOR AUDIT -->
@@ -1854,7 +2318,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"goog","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"goog","ticker":"GOOG","symbol":"GOOG","exchange":"NASDAQ","currency":"USD","price":287.21,"prevClose":288.49,"changeAbs":-1.28,"changePct":-0.44,"quoteEpoch":1796313111,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":260.69,"week52High":404.47,"basePrice":272.44,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.42},"googl":{"key":"googl","ticker":"GOOGL","symbol":"GOOGL","exchange":"NASDAQ","currency":"USD","price":290.67,"prevClose":291.63,"changeAbs":-0.96,"changePct":-0.33,"quoteEpoch":1796313111,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":262.73,"week52High":408.61,"basePrice":274.88,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.74},"abbn":null};
+  var fallback = {"key":"goog","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"goog","ticker":"GOOG","symbol":"GOOG","exchange":"NASDAQ","currency":"USD","price":287.31,"prevClose":288.49,"changeAbs":-1.18,"changePct":-0.41,"quoteEpoch":1796321396,"quoteTimeCET":"03/12/2026 19:09 CET","quoteTimeLocal":"03/12/2026 13:09 EST","quoteHourLocal":"13:09 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":260.69,"week52High":404.47,"basePrice":272.44,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.46},"googl":{"key":"googl","ticker":"GOOGL","symbol":"GOOGL","exchange":"NASDAQ","currency":"USD","price":290.82,"prevClose":291.63,"changeAbs":-0.81,"changePct":-0.28,"quoteEpoch":1796321394,"quoteTimeCET":"03/12/2026 19:09 CET","quoteTimeLocal":"03/12/2026 13:09 EST","quoteHourLocal":"13:09 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":262.73,"week52High":408.61,"basePrice":274.88,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.8},"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

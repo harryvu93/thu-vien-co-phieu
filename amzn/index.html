@@ -619,6 +619,155 @@
       .layout { grid-template-columns: 1fr; padding: 0; }
       .section-card, .hero { box-shadow: none; break-inside: avoid; }
     }
+
+    /* Section 13F & Institutional Ownership */
+    .f13-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 11px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 900px) { .f13-kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .f13-kpi-row { grid-template-columns: 1fr; } }
+    .f13-kpi {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .f13-kpi-val { font-size: 19px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 12px; color: var(--muted); }
+    .f13-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+    .f13-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .f13-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .f13-card-title { font-size: 14.5px; font-weight: 800; color: var(--fg); }
+    .f13-tag {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .f13-tag.pos { background: var(--success-soft); color: var(--success); }
+    .f13-tag.neg { background: var(--error-soft); color: var(--error); }
+    .f13-tag.warn { background: var(--warning-soft); color: var(--warning); }
+    .f13-tag.info { background: var(--primary-soft); color: var(--primary-ink); }
+    .f13-card p { margin: 0; font-size: 13.3px; color: var(--muted); line-height: 1.52; }
+
+    /* Scenario Matrix & EV Action Zones */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-top-width: 4px;
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); border-left: 3px solid var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); border-left: 3px solid var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); border-left: 3px solid var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-name { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: var(--fg); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .scen-target { font-size: 23px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--fg); }
+    .scen-delta { font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .scen-block { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .scen-block strong { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--soft); margin-bottom: 2px; }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 16px 18px;
+      margin: 16px 0 18px;
+    }
+    .scen-ev-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 860px) {
+      .scen-ev-metrics { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .scen-ev-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .scen-ev-v { font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-s { font-size: 12px; color: var(--muted); }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 860px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left-width: 4px;
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-zone.zone-buy { border-left-color: var(--success); }
+    .scen-zone.zone-hold { border-left-color: var(--primary); }
+    .scen-zone.zone-sell { border-left-color: var(--error); }
+    .scen-zone-title { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: var(--soft); }
+    .scen-zone-range { font-size: 15.5px; font-weight: 800; color: var(--fg); margin: 3px 0; font-variant-numeric: tabular-nums; }
+    .scen-zone-desc { font-size: 12.2px; color: var(--muted); line-height: 1.45; }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -735,7 +884,9 @@
         <li><a href="#sec-5">5. Anthropic, Trainium3 &amp; Leo</a></li>
         <li><a href="#sec-6">6. Định giá &amp; Kịch bản 12 Tháng</a></li>
         <li><a href="#sec-7">7. 6 Rủi ro (R1-R6) &amp; So sánh Big Tech</a></li>
-        <li><a href="#legend-audit">8. Kiểm toán 8 Huyền thoại &amp; Ngành</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F Q3/2026</a></li>
+        <li><a href="#sec-scenarios">9. Kịch bản Bear/Base/Bull, EV &amp; Giải ngân</a></li>
+        <li><a href="#legend-audit">10. Kiểm toán 8 Huyền thoại &amp; Ngành</a></li>
       </ul>
       <div class="toc-meta">
         <strong>Đóng cửa 27/11/2026:</strong> $254,12 (+3,96%)<br />
@@ -760,23 +911,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (NASDAQ: AMZN)</div>
-      <div class="mpb-v"><span id="mpb-price">$257,90</span><span id="mpb-chg" class="mpb-pill neg">-$4,57 / -1,74%</span></div>
+      <div class="mpb-v"><span id="mpb-price">$260,30</span><span id="mpb-chg" class="mpb-pill neg">-$2,17 / -0,83%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $262,47</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NASDAQ</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:09 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:09 EST · Trong phiên NASDAQ</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$196,00 - $287,20</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">$254,12 (27/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,5% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +2,4% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -1687,10 +1838,412 @@
         </div>
       </section>
 
-      <!-- SECTION 8: 8-LEGEND VALUE INVESTING & SUB-SECTOR AUDIT -->
+      <!-- SECTION 8: INSTITUTIONAL OWNERSHIP & FORM 13F Q3/2026 -->
+      <section class="section-card" id="sec-13f">
+        <div class="section-header">
+          <h2>8. Sở Hữu Tổ Chức, Quỹ Lớn &amp; Hồ Sơ Form 13F Q3/2026</h2>
+          <span class="section-tag">SEC Form 13F Chốt 30/09/2026 · Nộp Tháng 11/2026</span>
+        </div>
+
+        <p>
+          Dữ liệu sở hữu tổ chức trích xuất từ báo cáo <strong>SEC Form 13F</strong> kỳ Q3/2026 (chốt sổ ngày <strong>30/09/2026</strong>, công bố tháng 11/2026) cho thấy mức độ tập trung dòng vốn tổ chức rất cao tại Amazon, đan xen sự phân hóa rõ rệt giữa các siêu nhà đầu tư (Superinvestors) trước siêu chu kỳ CapEx $220 tỷ USD.
+        </p>
+
+        <div class="f13-kpi-row">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức (Tổng CP)</div>
+            <div class="f13-kpi-val">~69,1%</div>
+            <div class="f13-kpi-sub">7.999 tổ chức kê khai Form 13F</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tỷ lệ trên Free-Float</div>
+            <div class="f13-kpi-val">~75,8%</div>
+            <div class="f13-kpi-sub">Thanh khoản tổ chức rất đậm đặc</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Nội bộ (Insiders)</div>
+            <div class="f13-kpi-val">~8,86%</div>
+            <div class="f13-kpi-sub">Trọng tâm là cổ phần Jeff Bezos</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nhóm Top 6 Quỹ 13F</div>
+            <div class="f13-kpi-val">23,43%</div>
+            <div class="f13-kpi-sub">BlackRock dẫn đầu với 6,92%</div>
+          </div>
+        </div>
+
+        <h3>A. Top Tổ Chức Nắm Giữ Lớn Nhất (Form 13F Q3/2026)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tổ chức / Định chế</th>
+                <th class="num">Tỷ lệ Sở hữu</th>
+                <th class="num">Số lượng Cổ phiếu (13F)</th>
+                <th>Đặc điểm Dòng vốn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>BlackRock, Inc.</strong></td>
+                <td class="num"><strong>6,92%</strong></td>
+                <td class="num">747,9M cp</td>
+                <td>Quỹ chỉ số thụ động &amp; ETF cốt lõi (iShares)</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Capital / Group</strong></td>
+                <td class="num"><strong>5,91%</strong></td>
+                <td class="num">638,9M cp</td>
+                <td>Phân bổ dài hạn theo rổ S&amp;P 500 &amp; Nasdaq</td>
+              </tr>
+              <tr>
+                <td><strong>State Street Corporation</strong></td>
+                <td class="num"><strong>3,70%</strong></td>
+                <td class="num">400,5M cp</td>
+                <td>Quản lý thụ động SPDR &amp; định chế hưu trí</td>
+              </tr>
+              <tr>
+                <td><strong>FMR LLC (Fidelity)</strong></td>
+                <td class="num"><strong>2,98%</strong></td>
+                <td class="num">322,6M cp</td>
+                <td>Kết hợp quỹ chủ động tăng trưởng &amp; quỹ chỉ số</td>
+              </tr>
+              <tr>
+                <td><strong>Geode Capital Management</strong></td>
+                <td class="num"><strong>2,19%</strong></td>
+                <td class="num">236,4M cp</td>
+                <td>Tổ chức quản lý danh mục định lượng / chỉ số</td>
+              </tr>
+              <tr>
+                <td><strong>Morgan Stanley</strong></td>
+                <td class="num"><strong>1,73%</strong></td>
+                <td class="num">N/A (13F tổng hợp)</td>
+                <td>Khối quản lý gia sản (Wealth Management) &amp; định chế</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>B. Động Thái Đáng Chú Ý Của Các Superinvestors (Q3/2026 - Công Bố 11/2026)</h3>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <div class="f13-card-head">
+              <span class="f13-card-title">Pershing Square (Bill Ackman)</span>
+              <span class="f13-tag pos">~$2,12B · ~10,3% Danh mục</span>
+            </div>
+            <p>
+              Duy trì vị thế tập trung tỷ trọng lớn (~10,3% danh mục), đặt cược trực tiếp vào đà tăng tốc của AWS và khả năng mở rộng hiệu suất biên lợi nhuận vận hành nhờ AI.
+            </p>
+          </div>
+          <div class="f13-card">
+            <div class="f13-card-head">
+              <span class="f13-card-title">Appaloosa (David Tepper)</span>
+              <span class="f13-tag warn">Tỉa -10,5% → ~$1,11B</span>
+            </div>
+            <p>
+              Hạ nhẹ tỷ trọng <strong>-10,5%</strong> trong Q3 xuống còn <strong>~$1,11 tỷ USD</strong> (chiếm <strong>14,7% danh mục</strong>), lùi xuống vị thế lớn thứ #2 sau Micron Technology (MU).
+            </p>
+          </div>
+          <div class="f13-card">
+            <div class="f13-card-head">
+              <span class="f13-card-title">Berkshire Hathaway</span>
+              <span class="f13-tag neg">0 Cổ phiếu (Đã thoái sạch)</span>
+            </div>
+            <p>
+              Không nắm giữ cổ phiếu AMZN nào sau khi đã thoái hoàn toàn toàn bộ vị thế từ Q1/2026, phản ánh sự thận trọng với mức CapEx $220B và FCF âm.
+            </p>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ Sở hữu Tổ chức / Form 13F Q3 FY26</div>
+              <div class="diagram-title">Cơ Cấu Cổ Đông Amazon (AMZN) &amp; Vị Thế Superinvestors (Chốt 30/09/2026)</div>
+              <div class="diagram-sub">Trái: Phân bổ sở hữu &amp; Top 6 tổ chức Form 13F (% cổ phần). Phải: Động thái của 3 quỹ biểu tượng công bố tháng 11/2026.</div>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-13f" viewBox="0 0 860 360" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="360" rx="10" fill="var(--bg-card)" />
+              <text x="24" y="28" fill="var(--fg)" font-size="14.5" font-weight="800">SO HUU TO CHUC AMZN (FORM 13F Q3/2026 - 7.999 FILERS)</text>
+              <text x="24" y="46" fill="var(--muted)" font-size="11.5">To chuc: ~69,1% tong CP (~75,8% float) | Noi bo: ~8,86% (Jeff Bezos) | Khac: ~22,04%</text>
+
+              <!-- Stacked Ownership Bar -->
+              <text x="24" y="72" fill="var(--muted)" font-size="11" font-weight="700">CAU TRUC SO HUU TONG THE (100%)</text>
+              <rect x="24" y="80" width="304" height="24" rx="4" fill="var(--primary)" />
+              <text x="176" y="96" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">To chuc 69,1%</text>
+              <rect x="330" y="80" width="39" height="24" rx="3" fill="var(--success)" />
+              <text x="349" y="96" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">8,9%</text>
+              <rect x="371" y="80" width="97" height="24" rx="4" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="419" y="96" text-anchor="middle" fill="var(--fg)" font-size="10.5" font-weight="700">Khac 22,0%</text>
+
+              <!-- Top 6 Holders Bars -->
+              <text x="24" y="130" fill="var(--fg)" font-size="12" font-weight="800">TOP 6 TO CHUC NAM GIU LON NHAT (FORM 13F)</text>
+
+              <text x="24" y="158" fill="var(--fg)" font-size="11.5" font-weight="700">BlackRock, Inc.</text>
+              <rect x="180" y="145" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="145" width="186" height="18" rx="4" fill="var(--primary)" />
+              <text x="403" y="158" fill="var(--fg)" font-size="11" font-weight="700">6,92% (747,9M)</text>
+
+              <text x="24" y="191" fill="var(--fg)" font-size="11.5" font-weight="700">Vanguard Capital</text>
+              <rect x="180" y="178" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="178" width="159" height="18" rx="4" fill="var(--primary)" fill-opacity="0.88" />
+              <text x="403" y="191" fill="var(--fg)" font-size="11" font-weight="700">5,91% (638,9M)</text>
+
+              <text x="24" y="224" fill="var(--fg)" font-size="11.5" font-weight="700">State Street Corp</text>
+              <rect x="180" y="211" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="211" width="99" height="18" rx="4" fill="var(--primary)" fill-opacity="0.76" />
+              <text x="403" y="224" fill="var(--fg)" font-size="11" font-weight="700">3,70% (400,5M)</text>
+
+              <text x="24" y="257" fill="var(--fg)" font-size="11.5" font-weight="700">FMR LLC (Fidelity)</text>
+              <rect x="180" y="244" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="244" width="80" height="18" rx="4" fill="var(--warning)" />
+              <text x="403" y="257" fill="var(--fg)" font-size="11" font-weight="700">2,98% (322,6M)</text>
+
+              <text x="24" y="290" fill="var(--fg)" font-size="11.5" font-weight="700">Geode Capital</text>
+              <rect x="180" y="277" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="277" width="59" height="18" rx="4" fill="var(--warning)" fill-opacity="0.85" />
+              <text x="403" y="290" fill="var(--fg)" font-size="11" font-weight="700">2,19% (236,4M)</text>
+
+              <text x="24" y="323" fill="var(--fg)" font-size="11.5" font-weight="700">Morgan Stanley</text>
+              <rect x="180" y="310" width="215" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="180" y="310" width="46" height="18" rx="4" fill="var(--muted)" />
+              <text x="403" y="323" fill="var(--fg)" font-size="11" font-weight="700">1,73% (13F)</text>
+
+              <!-- Right Panel: Superinvestors -->
+              <rect x="504" y="66" width="332" height="274" rx="10" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="522" y="90" fill="var(--fg)" font-size="12.5" font-weight="800">DONG THAI SUPERINVESTORS (Q3/26)</text>
+
+              <rect x="518" y="104" width="304" height="66" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="518" y="104" width="5" height="66" rx="2" fill="var(--success)" />
+              <text x="534" y="124" fill="var(--fg)" font-size="12" font-weight="800">Pershing Square (Bill Ackman)</text>
+              <text x="808" y="124" text-anchor="end" fill="var(--success)" font-size="11.5" font-weight="800">~$2,12B (10,3% DM)</text>
+              <text x="534" y="144" fill="var(--muted)" font-size="10.8">Cuoc AWS tang toc &amp; hieu suat bien AI</text>
+              <text x="534" y="159" fill="var(--muted)" font-size="10.2">Giu vi the loi dai han trong danh muc tap trung</text>
+
+              <rect x="518" y="182" width="304" height="66" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="518" y="182" width="5" height="66" rx="2" fill="var(--warning)" />
+              <text x="534" y="202" fill="var(--fg)" font-size="12" font-weight="800">Appaloosa (David Tepper)</text>
+              <text x="808" y="202" text-anchor="end" fill="var(--warning)" font-size="11.5" font-weight="800">Tia -10,5% → ~$1,11B</text>
+              <text x="534" y="222" fill="var(--muted)" font-size="10.8">Chiem 14,7% DM, vi the #2 (sau MU)</text>
+              <text x="534" y="237" fill="var(--muted)" font-size="10.2">Chot bot ty trong chuyen von sang ban dan AI</text>
+
+              <rect x="518" y="260" width="304" height="66" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="518" y="260" width="5" height="66" rx="2" fill="var(--error)" />
+              <text x="534" y="280" fill="var(--fg)" font-size="12" font-weight="800">Berkshire Hathaway</text>
+              <text x="808" y="280" text-anchor="end" fill="var(--error)" font-size="11.5" font-weight="800">0 CP (Thoai sach)</text>
+              <text x="534" y="300" fill="var(--muted)" font-size="10.8">Da thoat hoan toan vi the tu Q1/2026</text>
+              <text x="534" y="315" fill="var(--muted)" font-size="10.2">Than trong voi chu ky dot tien CapEx $220B</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="callout warn-b">
+          <strong>Cảnh báo Thiên kiến &amp; Độ trễ Hồ sơ 13F (Charlie Munger):</strong> Form 13F Q3/2026 phản ánh danh mục tại ngày <strong>30/09/2026</strong> và có độ trễ công bố tối đa <strong>45 ngày</strong> (tới giữa tháng 11/2026), đồng thời chỉ kê khai vị thế <em>Long</em> cổ phiếu Mỹ (không hiện giao dịch phái sinh phòng hộ, vị thế Short hoặc điều chỉnh sau IPO Anthropic ngày 19/11/2026). Tránh rơi vào thiên kiến <strong>Social Proof (Bằng chứng xã hội)</strong> khi sao chép Pershing Square hay tỷ lệ tổ chức 75,8% float mà bỏ qua thực tế dòng tiền FCF âm -42,4 tỷ USD.
+        </div>
+      </section>
+
+      <!-- SECTION 9: SCENARIO ANALYSIS, EV & ACTION ZONES -->
+      <section class="section-card" id="sec-scenarios">
+        <div class="section-header">
+          <h2>9. Phân Tích Kịch Bản Bear / Base / Bull Case, Giá Trị Kỳ Vọng (EV) &amp; Vùng Giải Ngân</h2>
+          <span class="section-tag">Tham chiếu Live: $257,90 (03/12/2026 16:51 CET)</span>
+        </div>
+
+        <p>
+          Hiệu chỉnh ma trận định giá 12 tháng theo thị giá tham chiếu trực tiếp <strong>$257,90</strong> (cập nhật lúc 03/12/2026 16:51 CET), tích hợp xác suất kịch bản có trọng số (Expected Value) và các vùng hành động giải ngân kỷ luật.
+        </p>
+
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-name">Bear Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$215,00</span>
+              <span class="scen-delta neg">-16,6% vs. $257,90</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Siêu CapEx $220B kéo dài sang 2027 làm FCF âm sâu hơn; áp lực FX từ nợ đa tiền tệ $180,9B và chi tiêu bán lẻ Bắc Mỹ giảm tốc dưới ảnh hưởng thuế quan.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Hướng dẫn CapEx 2027 vượt $240B-$260B tại kỳ BCTC Q4; biến động bất lợi từ tỷ giá EUR/GBP và lỗ đánh giá lại Anthropic.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Tăng trưởng AWS tụt dưới 30% hoặc biên EBIT hợp nhất lùi dưới 12,0% trong 2 quý liên tiếp.
+            </div>
+          </div>
+
+          <div class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-name">Base Case</span>
+              <span class="scen-prob">Xác suất 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$325,00</span>
+              <span class="scen-delta pos">+26,0% vs. $257,90</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Sát mục tiêu đồng thuận Phố Wall (~$326,34); AWS duy trì tốc độ tăng trưởng cao nhờ chuyển hóa Backlog $578B và giữ biên EBIT hợp nhất quanh đỉnh 13,9%.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Doanh số Q4 đạt vùng hướng dẫn $240B-$247B; mảng Quảng cáo hồi phục về vùng high-teens và ban lãnh đạo xác nhận lộ trình ổn định CapEx 2027.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Biên bán lẻ Bắc Mỹ rơi dưới 6,0% hoặc doanh thu Q4 hụt ngưỡng $240B do sức ép FX vượt -60 bps.
+            </div>
+          </div>
+
+          <div class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-name">Bull Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$405,00</span>
+              <span class="scen-delta pos">+57,0% vs. $257,90</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Cú hích định giá lại từ cổ phần Anthropic (IPO 19/11/2026) kết hợp biên EBIT AWS vượt 40% nhờ thương mại hóa chip Trainium3 và hệ sinh thái AI.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Ký hợp đồng bán rack Trainium3 ra bên ngoài AWS thành công; FCF tạo đáy sớm hơn dự kiến từ nửa cuối 2027 và giảm đòn bẩy nợ ròng.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Trễ tiến độ thương mại hóa Trainium3 hoặc thị giá Anthropic (ANT) điều chỉnh mạnh kéo GAAP EPS Q4 giảm sốc.
+            </div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-metrics">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Giá trị Kỳ vọng Có trọng số (EV)</div>
+              <div class="scen-ev-v pos">$317,50</div>
+              <div class="scen-ev-s">25%($215) + 50%($325) + 25%($405)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Upside Kỳ vọng vs. $257,90</div>
+              <div class="scen-ev-v pos">+23,1% (+$59,60)</div>
+              <div class="scen-ev-s">Biên an toàn dương ở vùng giá hiện tại</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Tỷ lệ Reward / Risk (vs. $257,90)</div>
+              <div class="scen-ev-v">3,43x (Bull/Bear)</div>
+              <div class="scen-ev-s">Base/Bear: 1,56x | EV/Bear: 1,39x (-$42,90 rủi ro)</div>
+            </div>
+          </div>
+
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <div class="scen-zone-title">Vùng Tích lũy Mạnh</div>
+              <div class="scen-zone-range">&lt;= $250,00</div>
+              <div class="scen-zone-desc">Giải ngân chủ động khi chiết khấu &gt;=21% so với EV ($317,50) và gần vùng đáy hỗ trợ nền.</div>
+            </div>
+            <div class="scen-zone zone-hold">
+              <div class="scen-zone-title">Vùng Nắm giữ</div>
+              <div class="scen-zone-range">$250,00 - $320,00</div>
+              <div class="scen-zone-desc">Giá live ($257,90) nằm sát rìa dưới vùng nắm giữ; ưu tiên giữ vị thế và chờ kiểm chứng CapEx Q4.</div>
+            </div>
+            <div class="scen-zone zone-sell">
+              <div class="scen-zone-title">Vùng Chốt lời</div>
+              <div class="scen-zone-range">&gt;= $380,00</div>
+              <div class="scen-zone-desc">Thu hẹp tỷ trọng khi giá tiệm cận kịch bản Bull Case ($405) và định giá phản ánh hết kỳ vọng AWS/ANT.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ Kịch bản Định giá &amp; Vùng Hành động</div>
+              <div class="diagram-title">Bản Đồ Giá Kỳ Vọng (EV $317,50) &amp; 3 Vùng Giải Ngân AMZN</div>
+              <div class="diagram-sub">Trục giá từ $180 đến $430 đối chiếu Bear ($215), Tham chiếu Live ($257,90), EV ($317,50), Base ($325) và Bull ($405).</div>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" />
+              <text x="24" y="26" fill="var(--fg)" font-size="14" font-weight="800">MA TRAN KICH BAN AMZN &amp; VUNG HANH DONG (LIVE REF: $257,90)</text>
+              <text x="24" y="44" fill="var(--muted)" font-size="11">Weighted EV = $317,50 (+23,1%) | Reward/Risk = 3,43x (Bull/Bear) | Base Case = $325,00 (50%)</text>
+
+              <!-- Action Zone Bands ($180..$430 -> x=60..800, 2.96px/$) -->
+              <rect x="60" y="74" width="207" height="32" rx="4" fill="var(--success)" fill-opacity="0.16" stroke="var(--success)" stroke-opacity="0.4" />
+              <text x="163" y="94" text-anchor="middle" fill="var(--success)" font-size="10.5" font-weight="800">TICH LUY &lt;=$250</text>
+
+              <rect x="267" y="74" width="207" height="32" fill="var(--primary)" fill-opacity="0.14" stroke="var(--primary)" stroke-opacity="0.35" />
+              <text x="370" y="94" text-anchor="middle" fill="var(--primary)" font-size="10.5" font-weight="800">NAM GIU $250-$320</text>
+
+              <rect x="474" y="74" width="178" height="32" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="563" y="94" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-weight="700">VUNG DEM $320-$380</text>
+
+              <rect x="652" y="74" width="148" height="32" rx="4" fill="var(--error)" fill-opacity="0.16" stroke="var(--error)" stroke-opacity="0.4" />
+              <text x="726" y="94" text-anchor="middle" fill="var(--error)" font-size="10.5" font-weight="800">CHOT LOI &gt;=$380</text>
+
+              <!-- Axis Line -->
+              <line x1="60" y1="136" x2="800" y2="136" stroke="var(--border)" stroke-width="3" />
+
+              <!-- Bear Marker ($215 -> x=164) -->
+              <line x1="164" y1="106" x2="164" y2="152" stroke="var(--error)" stroke-width="2" />
+              <circle cx="164" cy="136" r="6" fill="var(--error)" />
+              <text x="164" y="168" text-anchor="middle" fill="var(--error)" font-size="11" font-weight="800">Bear $215 (25%)</text>
+
+              <!-- Live Ref Marker ($257.90 -> x=291) -->
+              <line x1="291" y1="62" x2="291" y2="136" stroke="var(--fg)" stroke-width="2" stroke-dasharray="4,3" />
+              <circle cx="291" cy="136" r="6" fill="var(--fg)" />
+              <text x="291" y="58" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="800">Live $257,90</text>
+
+              <!-- EV Marker ($317.50 -> x=467) -->
+              <line x1="467" y1="62" x2="467" y2="136" stroke="var(--warning)" stroke-width="2" />
+              <polygon points="467,128 475,136 467,144 459,136" fill="var(--warning)" />
+              <text x="462" y="58" text-anchor="end" fill="var(--warning)" font-size="11" font-weight="800">EV $317,50 (+23,1%)</text>
+
+              <!-- Base Marker ($325 -> x=489) -->
+              <line x1="489" y1="106" x2="489" y2="152" stroke="var(--primary)" stroke-width="2" />
+              <circle cx="489" cy="136" r="6" fill="var(--primary)" />
+              <text x="492" y="168" text-anchor="start" fill="var(--primary)" font-size="11" font-weight="800">Base $325 (50%)</text>
+
+              <!-- Bull Marker ($405 -> x=726) -->
+              <line x1="726" y1="106" x2="726" y2="152" stroke="var(--success)" stroke-width="2" />
+              <circle cx="726" cy="136" r="6" fill="var(--success)" />
+              <text x="726" y="168" text-anchor="middle" fill="var(--success)" font-size="11" font-weight="800">Bull $405 (25%)</text>
+
+              <!-- Bottom Summary Pills -->
+              <rect x="24" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="36" y="212" fill="var(--muted)" font-size="10" font-weight="700">BEAR CASE (25%)</text>
+              <text x="36" y="232" fill="var(--error)" font-size="13.5" font-weight="800">$215,00 (-16,6%)</text>
+
+              <rect x="230" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="242" y="212" fill="var(--muted)" font-size="10" font-weight="700">BASE CASE (50%)</text>
+              <text x="242" y="232" fill="var(--primary)" font-size="13.5" font-weight="800">$325,00 (+26,0%)</text>
+
+              <rect x="436" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="448" y="212" fill="var(--muted)" font-size="10" font-weight="700">BULL CASE (25%)</text>
+              <text x="448" y="232" fill="var(--success)" font-size="13.5" font-weight="800">$405,00 (+57,0%)</text>
+
+              <rect x="642" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--warning)" />
+              <text x="654" y="212" fill="var(--muted)" font-size="10" font-weight="700">WEIGHTED EV &amp; R/R</text>
+              <text x="654" y="232" fill="var(--warning)" font-size="13.5" font-weight="800">$317,50 (+23,1%)</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 10: 8-LEGEND VALUE INVESTING & SUB-SECTOR AUDIT -->
       <section class="section-card" id="legend-audit">
         <div class="section-header">
-          <h2>8. Kiểm Toán 8 Huyền Thoại &amp; Đặc Thù Ngành (Legend Equity Audit)</h2>
+          <h2>10. Kiểm Toán 8 Huyền Thoại &amp; Đặc Thù Ngành (Legend Equity Audit)</h2>
           <span class="section-tag">Graham · I. Fisher · P. Fisher · Buffett · Munger · Lynch · Dalio · Housel</span>
         </div>
 
@@ -2862,7 +3415,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"amzn","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"amzn","ticker":"AMZN","symbol":"AMZN","exchange":"NASDAQ","currency":"USD","price":257.9,"prevClose":262.47,"changeAbs":-4.57,"changePct":-1.74,"quoteEpoch":1796313101,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":196,"week52High":287.2,"basePrice":254.12,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":1.49},"googl":null,"abbn":null};
+  var fallback = {"key":"amzn","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"amzn","ticker":"AMZN","symbol":"AMZN","exchange":"NASDAQ","currency":"USD","price":260.3,"prevClose":262.47,"changeAbs":-2.17,"changePct":-0.83,"quoteEpoch":1796321398,"quoteTimeCET":"03/12/2026 19:09 CET","quoteTimeLocal":"03/12/2026 13:09 EST","quoteHourLocal":"13:09 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":196,"week52High":287.2,"basePrice":254.12,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":2.43},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

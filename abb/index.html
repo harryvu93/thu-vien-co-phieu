@@ -339,6 +339,161 @@
       .layout { display: block; padding: 0; }
       .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
     }
+
+    /* SCENARIO ANALYSIS (.scen-*) */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-top-width: 4px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .scen-bear .scen-title { color: var(--error); }
+    .scen-base .scen-title { color: var(--primary); }
+    .scen-bull .scen-title { color: var(--success); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .scen-target {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--fg);
+      line-height: 1.2;
+    }
+    .scen-delta {
+      font-size: 12.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-item {
+      font-size: 12.6px;
+      line-height: 1.48;
+      color: var(--fg);
+    }
+    .scen-item strong {
+      color: var(--muted);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin: 14px 0 18px;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 720px) {
+      .scen-ev-top { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-ev-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .scen-ev-val {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 3px;
+    }
+    .scen-ev-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 720px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .scen-zone-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 3px;
+    }
+    .scen-zone.zone-buy .scen-zone-tag { color: var(--success); }
+    .scen-zone.zone-hold .scen-zone-tag { color: var(--warning); }
+    .scen-zone.zone-trim .scen-zone-tag { color: var(--error); }
+    .scen-zone-range {
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-bottom: 3px;
+    }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -448,6 +603,7 @@
         <li><a href="#sec-4">4. Lãnh đạo, ABB Way &amp; Vốn</a></li>
         <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
         <li><a href="#sec-6">6. Định giá &amp; Bộ Mô phỏng JS</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
       </ul>
     </aside>
@@ -462,23 +618,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: ABB)</div>
-      <div class="mpb-v"><span id="mpb-price">874,20 SEK</span><span id="mpb-chg" class="mpb-pill pos">+16,20 SEK / +1,89%</span></div>
-      <div class="mpb-sub" id="mpb-prev">ABBN (SIX): 71,66 CHF (+1,91%) · Trước: 858,00 SEK</div>
+      <div class="mpb-v"><span id="mpb-price">872,00 SEK</span><span id="mpb-chg" class="mpb-pill pos">+14,00 SEK / +1,63%</span></div>
+      <div class="mpb-sub" id="mpb-prev">ABBN (SIX): 71,58 CHF (+1,79%) · Trước: 858,00 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-v"><span class="mpb-dot " id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa phiên Nasdaq Stockholm</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">665,00 SEK - 1.058,50 SEK</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">869,40 SEK (03/12/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,6% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,3% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -887,6 +1043,197 @@
           </div>
 
           <div id="sim-verdict" class="sim-note"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIO ANALYSIS & EXPECTED VALUE -->
+      <section id="sec-scenarios" class="section-card">
+        <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+        <p>
+          Đánh giá phân phối xác suất 12-18 tháng cho <code>ABB.ST</code> / <code>ABBN.SW</code> so với <strong>thị giá tham chiếu live 874,20 SEK / 71,66 CHF</strong> (cập nhật 03/12/2026 16:51 CET; giá nền đóng cửa trước đó 869,40 SEK / 71,00 CHF). Khung kịch bản kết hợp khả năng thực thi lượng backlog kỷ lục $32,3B, giải pháp xử lý mảng Robotics sau lệnh chặn của Trung Quốc với SoftBank và tác động tích hợp thương vụ Rotork (~$5,5B).
+        </p>
+
+        <div class="scen-grid">
+          <article class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-title">Bear Case (Rủi ro)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">690,00 SEK / 56,50 CHF</span>
+              <span class="scen-delta">-21,1%</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Thương vụ Robotics - SoftBank đổ vỡ hoàn toàn mà không thu hồi được giá trị hợp lý; chu kỳ CapEx Data Center chững lại để tiêu hóa hàng tồn; chi phí tích hợp Rotork và FX hedge kéo giảm biên lợi nhuận, nén EV/EBITA về ~15x-16x.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Đàm phán carve-out Trung Quốc bế tắc; Book-to-Bill Electrification tụt dưới 1,0x từ nền +70%; ROCE giảm mạnh từ đỉnh 29,9%.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Mất &gt;35% giá trị thu hồi Robotics (&lt;$3,2B); biên Op EBITA hợp nhất rơi dưới 18,5%; hoặc Net Debt/EBITDA vượt 1,5x sau chốt Rotork.
+            </div>
+          </article>
+
+          <article class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-title">Base Case (Cơ sở)</span>
+              <span class="scen-prob">Xác suất: 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">995,00 SEK / 81,50 CHF</span>
+              <span class="scen-delta">+13,8%</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Thực thi trơn tru $32,3B backlog với biên Op EBITA duy trì quanh 20,8%; giải quyết êm đẹp carve-out hoặc spin-off Robotics bảo toàn giá trị; thị giá tiến sát đồng thuận Phố Wall 81,0-82,6 CHF.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Bàn giao đơn hàng lưới điện &amp; Data Center đúng tiến độ; liên doanh Mitsubishi Electric (51%) vận hành hiệu quả; hoàn tất Rotork không làm pha loãng FCF.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Chậm giải ngân backlog sang 2027 hoặc chi phí tái cấu trúc Rotork vượt xa dự toán.
+            </div>
+          </article>
+
+          <article class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-title">Bull Case (Lạc quan)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">1.180,00 SEK / 96,50 CHF</span>
+              <span class="scen-delta">+35,0%</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Giải pháp nguồn điện Data Center Infinitus mở rộng quy mô thần tốc thúc đẩy biên Electrification vượt 26%; tách/spin-off Robotics sạch sẽ mở khóa định giá độc lập, hướng tới đỉnh Phố Wall 99 CHF.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Ký thêm siêu hợp đồng cấp nguồn AI Data Center 800V DC; công bố spin-off/bán lại Robotics ở mức &gt;=$5,0B; nâng triển vọng tăng trưởng hữu cơ 2027.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Hyperscaler đồng loạt cắt giảm CapEx hạ tầng điện hoặc căng thẳng thương mại Mỹ-Trung lan sang thiết bị điện công nghiệp.
+            </div>
+          </article>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Giá trị Kỳ vọng Trọng số (EV)</div>
+              <div class="scen-ev-val text-pos">965,00 SEK / 79,00 CHF (+10,4%)</div>
+              <div class="scen-ev-sub">25%(690) + 50%(995) + 25%(1.180) vs. 874,20 SEK</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Tỷ lệ Reward / Risk</div>
+              <div class="scen-ev-val">1,66x <span style="font-size:13px;font-weight:600;color:var(--muted)">(Bull/Bear)</span></div>
+              <div class="scen-ev-sub">Upside Bull +305,80 SEK vs. Downside Bear -184,20 SEK (Base/Bear: 0,66x)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Thị giá Tham chiếu Live</div>
+              <div class="scen-ev-val">874,20 SEK / 71,66 CHF</div>
+              <div class="scen-ev-sub">03/12/2026 16:51 CET · Nằm trong Vùng Nắm giữ (nửa dưới)</div>
+            </div>
+          </div>
+
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <div class="scen-zone-tag">Vùng Tích lũy Mạnh</div>
+              <div class="scen-zone-range">&lt;= 800,00 SEK (65,50 CHF)</div>
+              <div>Biên an toàn &gt;17% so với EV (965 SEK); phù hợp giải ngân tích lũy nếu tin Robotics Trung Quốc gây rung lắc ngắn hạn.</div>
+            </div>
+            <div class="scen-zone zone-hold">
+              <div class="scen-zone-tag">Vùng Nắm giữ / Theo dõi</div>
+              <div class="scen-zone-range">800,00 - 980,00 SEK (65,5 - 80 CHF)</div>
+              <div>Thị giá live (874,20 SEK / 71,66 CHF) nằm ở nửa dưới vùng này; ưu tiên nắm giữ chờ tiến triển carve-out Robotics &amp; Rotork.</div>
+            </div>
+            <div class="scen-zone zone-trim">
+              <div class="scen-zone-tag">Vùng Chốt lời / Giảm Tỷ trọng</div>
+              <div class="scen-zone-range">&gt;= 1.100,00 SEK (90,00 CHF)</div>
+              <div>Vượt EV 965 SEK và tiến sát đỉnh đồng thuận 99 CHF; tỷ lệ Reward/Risk thu hẹp đáng kể, phù hợp chốt lời dần.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 5B / Phân phối Kịch bản Định giá &amp; Vùng Hành động (ABB)</div>
+              <h4 class="diagram-title">Biểu đồ Phân phối Bear / Base / Bull Case, Giá trị Kỳ vọng (965,00 SEK / 79,00 CHF) &amp; Dải Giải ngân</h4>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" stroke="var(--border)" stroke-width="1"/>
+              <text x="20" y="26" fill="var(--fg)" font-size="14" font-weight="700">PHÂN PHỐI KỊCH BẢN ĐỊNH GIÁ &amp; GIÁ TRỊ KỲ VỌNG (EV) - ABB (ABB.ST / ABBN.SW)</text>
+              <text x="20" y="44" fill="var(--muted)" font-size="11">Tham chiếu live: 874,20 SEK / 71,66 CHF (03/12 16:51 CET) · Weighted EV: 965,00 SEK / 79,00 CHF (+10,4%) · R/R: 1,66x</text>
+
+              <rect x="20" y="56" width="820" height="108" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+
+              <!-- Action zone bands along price axis (640 -> 1230 SEK mapped to x=70..790) -->
+              <rect x="70" y="96" width="195" height="14" rx="3" fill="var(--success)" fill-opacity="0.22"/>
+              <rect x="265" y="96" width="220" height="14" fill="var(--warning)" fill-opacity="0.20"/>
+              <rect x="485" y="96" width="146" height="14" fill="var(--primary)" fill-opacity="0.14"/>
+              <rect x="631" y="96" width="159" height="14" rx="3" fill="var(--error)" fill-opacity="0.20"/>
+              <line x1="70" y1="103" x2="790" y2="103" stroke="var(--border)" stroke-width="1.5"/>
+
+              <!-- Bear 690 SEK / 56.50 CHF (x=131) ABOVE -->
+              <line x1="131" y1="84" x2="131" y2="112" stroke="var(--error)" stroke-width="2"/>
+              <circle cx="131" cy="103" r="6" fill="var(--error)"/>
+              <text x="131" y="72" text-anchor="middle" fill="var(--error)" font-size="10.8" font-weight="800">Bear 25%: 690 SEK (56,5 CHF)</text>
+              <text x="131" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(-21,1% vs. Live)</text>
+
+              <!-- Live 874.20 SEK / 71.66 CHF (x=356) BELOW -->
+              <line x1="356" y1="92" x2="356" y2="122" stroke="var(--fg)" stroke-width="2" stroke-dasharray="3,2"/>
+              <polygon points="356,96 362,103 356,110 350,103" fill="var(--fg)"/>
+              <text x="356" y="135" text-anchor="middle" fill="var(--fg)" font-size="10.8" font-weight="800">Live: 874,20 SEK</text>
+              <text x="356" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(71,66 CHF · 03/12 16:51)</text>
+
+              <!-- EV 965 SEK / 79.00 CHF (x=467) ABOVE -->
+              <line x1="467" y1="84" x2="467" y2="112" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="467" cy="103" r="6.5" fill="var(--primary)"/>
+              <text x="467" y="72" text-anchor="middle" fill="var(--primary)" font-size="10.8" font-weight="800">EV: 965 SEK (79,0 CHF)</text>
+              <text x="467" y="83" text-anchor="middle" fill="var(--primary)" font-size="9.5">(+10,4% Kỳ vọng)</text>
+
+              <!-- Base 995 SEK / 81.50 CHF (x=503) BELOW -->
+              <line x1="503" y1="92" x2="503" y2="122" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="503" cy="103" r="6" fill="var(--bg-card)" stroke="var(--primary)" stroke-width="2.5"/>
+              <text x="503" y="135" text-anchor="middle" fill="var(--primary)" font-size="10.8" font-weight="800">Base 50%: 995 SEK (81,5 CHF)</text>
+              <text x="503" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+13,8% · $32,3B Backlog)</text>
+
+              <!-- Bull 1180 SEK / 96.50 CHF (x=729) ABOVE -->
+              <line x1="729" y1="84" x2="729" y2="112" stroke="var(--success)" stroke-width="2"/>
+              <circle cx="729" cy="103" r="6" fill="var(--success)"/>
+              <text x="729" y="72" text-anchor="middle" fill="var(--success)" font-size="10.8" font-weight="800">Bull 25%: 1.180 SEK (96,5 CHF)</text>
+              <text x="729" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+35,0% vs. Live)</text>
+
+              <!-- Bottom 3 Action Zone Cards -->
+              <rect x="20" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="20" y="176" width="5" height="68" rx="2" fill="var(--success)"/>
+              <text x="34" y="196" fill="var(--success)" font-size="10.5" font-weight="800">VÙNG TÍCH LŨY MẠNH</text>
+              <text x="34" y="216" fill="var(--fg)" font-size="14" font-weight="800">&lt;= 800 SEK (65,5 CHF)</text>
+              <text x="34" y="233" fill="var(--muted)" font-size="10">Biên an toàn &gt;17% so với EV 965 SEK</text>
+
+              <rect x="298" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="298" y="176" width="5" height="68" rx="2" fill="var(--warning)"/>
+              <text x="312" y="196" fill="var(--warning)" font-size="10.5" font-weight="800">VÙNG NẮM GIỮ / THEO DÕI</text>
+              <text x="312" y="216" fill="var(--fg)" font-size="14" font-weight="800">800 - 980 SEK</text>
+              <text x="312" y="233" fill="var(--muted)" font-size="10">Live 874,20 SEK (71,66 CHF) ở nửa dưới</text>
+
+              <rect x="576" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="576" y="176" width="5" height="68" rx="2" fill="var(--error)"/>
+              <text x="590" y="196" fill="var(--error)" font-size="10.5" font-weight="800">VÙNG CHỐT LỜI / GIẢM TỶ TRỌNG</text>
+              <text x="590" y="216" fill="var(--fg)" font-size="14" font-weight="800">&gt;= 1.100 SEK (90,0 CHF)</text>
+              <text x="590" y="233" fill="var(--muted)" font-size="10">Vượt EV, tiến sát đỉnh Phố Wall 99 CHF</text>
+            </svg>
+          </div>
         </div>
       </section>
 
@@ -1601,7 +1948,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"abb","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"abb","ticker":"ABB","symbol":"ABB.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":874.2,"prevClose":858,"changeAbs":16.2,"changePct":1.89,"quoteEpoch":1796313078,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":665,"week52High":1058.5,"basePrice":869.4,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.55},"googl":null,"abbn":{"key":"abbn","ticker":"ABBN","symbol":"ABBN.SW","exchange":"SIX Swiss","currency":"CHF","price":71.66,"prevClose":70.32,"changeAbs":1.34,"changePct":1.91,"quoteEpoch":1796312200,"quoteTimeCET":"03/12/2026 16:36 CET","quoteTimeLocal":"03/12/2026 16:36 CET","quoteHourLocal":"16:36 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":57,"week52High":89.14,"basePrice":71,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.93}};
+  var fallback = {"key":"abb","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"abb","ticker":"ABB","symbol":"ABB.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":872,"prevClose":858,"changeAbs":14,"changePct":1.63,"quoteEpoch":1796315397,"quoteTimeCET":"03/12/2026 17:29 CET","quoteTimeLocal":"03/12/2026 17:29 CET","quoteHourLocal":"17:29 CET","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":665,"week52High":1058.5,"basePrice":869.4,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.3},"googl":null,"abbn":{"key":"abbn","ticker":"ABBN","symbol":"ABBN.SW","exchange":"SIX Swiss","currency":"CHF","price":71.58,"prevClose":70.32,"changeAbs":1.26,"changePct":1.79,"quoteEpoch":1796315455,"quoteTimeCET":"03/12/2026 17:30 CET","quoteTimeLocal":"03/12/2026 17:30 CET","quoteHourLocal":"17:30 CET","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":57,"week52High":89.14,"basePrice":71,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.82}};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

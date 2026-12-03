@@ -583,6 +583,155 @@
       .layout { grid-template-columns: 1fr; padding: 0; }
       .section-card, .hero { box-shadow: none; break-inside: avoid; }
     }
+
+    /* Section 13F & Institutional Ownership */
+    .f13-kpi-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 11px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 900px) { .f13-kpi-row { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .f13-kpi-row { grid-template-columns: 1fr; } }
+    .f13-kpi {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .f13-kpi-val { font-size: 19px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 12px; color: var(--muted); }
+    .f13-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 14px;
+      margin: 14px 0 18px;
+    }
+    .f13-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 16px;
+    }
+    .f13-card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+    .f13-card-title { font-size: 14.5px; font-weight: 800; color: var(--fg); }
+    .f13-tag {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 999px;
+      white-space: nowrap;
+    }
+    .f13-tag.pos { background: var(--success-soft); color: var(--success); }
+    .f13-tag.neg { background: var(--error-soft); color: var(--error); }
+    .f13-tag.warn { background: var(--warning-soft); color: var(--warning); }
+    .f13-tag.info { background: var(--primary-soft); color: var(--primary-ink); }
+    .f13-card p { margin: 0; font-size: 13.3px; color: var(--muted); line-height: 1.52; }
+
+    /* Scenario Matrix & EV Action Zones */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-top-width: 4px;
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); border-left: 3px solid var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); border-left: 3px solid var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); border-left: 3px solid var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-name { font-size: 14px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: var(--fg); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .scen-target { font-size: 23px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--fg); }
+    .scen-delta { font-size: 13px; font-weight: 800; font-variant-numeric: tabular-nums; }
+    .scen-block { font-size: 13px; color: var(--muted); line-height: 1.5; }
+    .scen-block strong { display: block; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.03em; color: var(--soft); margin-bottom: 2px; }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 16px 18px;
+      margin: 16px 0 18px;
+    }
+    .scen-ev-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 860px) {
+      .scen-ev-metrics { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .scen-ev-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .scen-ev-v { font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-s { font-size: 12px; color: var(--muted); }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 860px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-left-width: 4px;
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-zone.zone-buy { border-left-color: var(--success); }
+    .scen-zone.zone-hold { border-left-color: var(--primary); }
+    .scen-zone.zone-sell { border-left-color: var(--error); }
+    .scen-zone-title { font-size: 11.5px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.03em; color: var(--soft); }
+    .scen-zone-range { font-size: 15.5px; font-weight: 800; color: var(--fg); margin: 3px 0; font-variant-numeric: tabular-nums; }
+    .scen-zone-desc { font-size: 12.2px; color: var(--muted); line-height: 1.45; }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -697,7 +846,9 @@
         <li><a href="#sec-4">4. Đơn hàng NATO Tháng 10-11/2026</a></li>
         <li><a href="#sec-5">5. Định giá &amp; Kịch bản 12 Tháng</a></li>
         <li><a href="#sec-6">6. 6 Rủi ro (R1-R6) &amp; So sánh Big Tech</a></li>
-        <li><a href="#legend-audit">7. Kiểm toán 8 Huyền thoại &amp; Ngành</a></li>
+        <li><a href="#sec-13f">7. Sở hữu Tổ chức, Wallenberg &amp; Euroclear</a></li>
+        <li><a href="#sec-scenarios">8. Kịch bản Bear/Base/Bull, EV &amp; Giải ngân</a></li>
+        <li><a href="#legend-audit">9. Kiểm toán 8 Huyền thoại &amp; Ngành</a></li>
       </ul>
       <div class="toc-meta">
         <strong>Sàn niêm yết:</strong> Nasdaq Stockholm<br />
@@ -723,23 +874,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: SAAB B)</div>
-      <div class="mpb-v"><span id="mpb-price">677,00 SEK</span><span id="mpb-chg" class="mpb-pill pos">+14,30 SEK / +2,16%</span></div>
+      <div class="mpb-v"><span id="mpb-price">676,40 SEK</span><span id="mpb-chg" class="mpb-pill pos">+13,70 SEK / +2,07%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 662,70 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-v"><span class="mpb-dot " id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa phiên Nasdaq Stockholm</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">469,85 SEK - 748,80 SEK</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">643,10 SEK (28/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +5,3% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +5,2% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -1490,10 +1641,404 @@
         </div>
       </section>
 
-      <!-- SECTION 7: 8-LEGEND VALUE INVESTING & SUB-SECTOR AUDIT -->
+      <!-- SECTION 7: INSTITUTIONAL OWNERSHIP, WALLENBERG ANCHOR & EUROCLEAR SWEDEN -->
+      <section class="section-card" id="sec-13f">
+        <div class="section-header">
+          <h2>7. Sở Hữu Tổ Chức, Khối Wallenberg &amp; Hồ Sơ Cổ Đông Q3/2026</h2>
+          <span class="section-tag">Euroclear Sweden Registry &amp; Làm rõ Phạm vi SEC Form 13F</span>
+        </div>
+
+        <div class="callout info">
+          <strong>Lưu ý Chuẩn Nguồn Dữ Liệu (SEC Form 13F vs. Euroclear Sweden):</strong> Vì <strong>SAAB B</strong> niêm yết chính tại <strong>Nasdaq Stockholm</strong>, báo cáo <strong>SEC Form 13F</strong> của Mỹ chỉ ghi nhận phần giao dịch rất nhỏ qua chứng chỉ lưu ký <strong>ADR (SAABY)</strong> (chẳng hạn Pacer Advisors). Bức tranh sở hữu tổ chức chuẩn xác của Saab AB được tổng hợp từ <strong>Sổ đăng ký cổ đông Euroclear Sweden</strong> cùng dữ liệu các quỹ toàn cầu và Bắc Âu kỳ Q3/2026.
+        </div>
+
+        <div class="f13-kpi-row">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức Toàn cầu</div>
+            <div class="f13-kpi-val">~68,8%</div>
+            <div class="f13-kpi-sub">356 tổ chức &amp; định chế nắm giữ</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Khối Wallenberg (% Vốn)</div>
+            <div class="f13-kpi-val">~38,87%</div>
+            <div class="f13-kpi-sub">Investor AB + Wallenberg Investments</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Quyền Biểu quyết Wallenberg</div>
+            <div class="f13-kpi-val">~47,45%</div>
+            <div class="f13-kpi-sub">Nhờ cổ phiếu hạng A (10 quyền/cp)</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Phạm vi SEC 13F (SAABY)</div>
+            <div class="f13-kpi-val">ADR Nhỏ</div>
+            <div class="f13-kpi-sub">Chỉ phản ánh lát cắt quỹ ETF Mỹ</div>
+          </div>
+        </div>
+
+        <h3>A. Cấu Trúc Cổ Đông Mỏ Neo Wallenberg &amp; Các Quỹ Toàn Cầu / Bắc Âu</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cổ đông / Tổ chức</th>
+                <th class="num">% Vốn Cổ phần</th>
+                <th class="num">% Quyền Biểu quyết</th>
+                <th>Vai trò &amp; Đặc điểm Sở hữu</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>Investor AB (Khối Wallenberg)</strong></td>
+                <td class="num"><strong>~30,16%</strong></td>
+                <td class="num"><strong>~39,89%</strong></td>
+                <td>Cổ đông mỏ neo nắm cổ phiếu hạng A (10 votes) không niêm yết</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Wallenberg Investments AB</strong></td>
+                <td class="num"><strong>~8,71%</strong></td>
+                <td class="num"><strong>~7,56%</strong></td>
+                <td>Cấu phần bổ trợ nâng tổng kiểm soát Wallenberg lên ~47,45% votes</td>
+              </tr>
+              <tr>
+                <td><strong>BlackRock, Inc.</strong></td>
+                <td class="num"><strong>~4,11%</strong></td>
+                <td class="num">3,57%</td>
+                <td>Quỹ chỉ số toàn cầu &amp; ETF quốc phòng châu Âu</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Group</strong></td>
+                <td class="num"><strong>~2,55%</strong></td>
+                <td class="num">2,21%</td>
+                <td>Định chế thụ động dài hạn quốc tế</td>
+              </tr>
+              <tr>
+                <td><strong>Swedbank Robur Fonder</strong></td>
+                <td class="num"><strong>~2,21%</strong></td>
+                <td class="num">1,92%</td>
+                <td>Quỹ nội địa Bắc Âu lớn nhất tại Thụy Điển</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Total Intl Stock Index</strong></td>
+                <td class="num"><strong>~0,85%</strong></td>
+                <td class="num">N/A</td>
+                <td>Quỹ chỉ số cổ phiếu ngoài nước Mỹ</td>
+              </tr>
+              <tr>
+                <td><strong>Global X Defense Tech ETF</strong></td>
+                <td class="num"><strong>~0,71%</strong></td>
+                <td class="num">N/A</td>
+                <td>ETF chuyên đề công nghệ quốc phòng toàn cầu</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>B. Ý Nghĩa Cấu Trúc Quyền Biểu Quyết &amp; Dòng Vốn Quốc Phòng</h3>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <div class="f13-card-head">
+              <span class="f13-card-title">Lá chắn Quản trị Wallenberg Sphere</span>
+              <span class="f13-tag pos">~38,87% Vốn · ~47,45% Votes</span>
+            </div>
+            <p>
+              Sự kết hợp giữa <strong>Investor AB</strong> và <strong>Wallenberg Investments AB</strong> bảo đảm tầm nhìn chiến lược hàng thập kỷ cho các chương trình vũ khí chủ lực (Gripen E, GlobalEye, tàu ngầm Kockums) mà không bị áp lực ngắn hạn hóa lợi nhuận theo quý.
+            </p>
+          </div>
+          <div class="f13-card">
+            <div class="f13-card-head">
+              <span class="f13-card-title">Dòng vốn ETF Quốc phòng &amp; Bắc Âu</span>
+              <span class="f13-tag info">356 Tổ chức (~68,8%)</span>
+            </div>
+            <p>
+              Sự hiện diện của BlackRock (~4,11%), Swedbank Robur (~2,21%) và Global X Defense Tech ETF (~0,71%) phản ánh lực cầu cấu trúc từ làn sóng tái vũ trang NATO, nhưng cũng tăng độ nhạy với dòng tiền thụ động.
+            </p>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ Sở hữu Tổ chức / Euroclear Sweden Q3/2026</div>
+              <div class="diagram-title">Cấu Trúc Kiểm Soát Wallenberg &amp; Top Quỹ Nắm Giữ SAAB B</div>
+              <div class="diagram-sub">Trái: Phân bổ sở hữu &amp; Top tổ chức theo % vốn cổ phần. Phải: Cơ chế quyền biểu quyết cổ phiếu hạng A và lưu ý SEC 13F.</div>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-13f" viewBox="0 0 860 360" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="360" rx="10" fill="var(--bg-card)" />
+              <text x="24" y="28" fill="var(--fg)" font-size="14.5" font-weight="800">SO HUU TO CHUC SAAB B (EUROCLEAR SWEDEN Q3/2026 - 356 FILERS)</text>
+              <text x="24" y="46" fill="var(--muted)" font-size="11.5">Tong To chuc: ~68,8% (Wallenberg ~38,87% + Quy khac ~29,93%) | Co dong khac: ~31,2%</text>
+
+              <!-- Stacked Ownership Bar -->
+              <text x="24" y="72" fill="var(--muted)" font-size="11" font-weight="700">CAU TRUC VON CO PHAN (100% CAPITAL)</text>
+              <rect x="24" y="80" width="171" height="24" rx="4" fill="var(--primary)" />
+              <text x="109" y="96" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">Wallenberg 38,9%</text>
+              <rect x="197" y="80" width="131" height="24" rx="3" fill="var(--success)" />
+              <text x="262" y="96" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">Quy khac 29,9%</text>
+              <rect x="330" y="80" width="138" height="24" rx="4" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="399" y="96" text-anchor="middle" fill="var(--fg)" font-size="10.5" font-weight="700">Khac 31,2%</text>
+
+              <!-- Top Holders Bars (max 35%) -->
+              <text x="24" y="130" fill="var(--fg)" font-size="12" font-weight="800">CO DONG NEO &amp; CAC QUY TIEU BIEU (% VON CO PHAN)</text>
+
+              <text x="24" y="158" fill="var(--fg)" font-size="11.5" font-weight="700">Investor AB (A/B)</text>
+              <rect x="176" y="145" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="145" width="177" height="18" rx="4" fill="var(--primary)" />
+              <text x="389" y="158" fill="var(--fg)" font-size="10.8" font-weight="700">30,16% (39,89% votes)</text>
+
+              <text x="24" y="191" fill="var(--fg)" font-size="11.5" font-weight="700">Wallenberg Inv. AB</text>
+              <rect x="176" y="178" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="178" width="51" height="18" rx="4" fill="var(--primary)" fill-opacity="0.82" />
+              <text x="389" y="191" fill="var(--fg)" font-size="10.8" font-weight="700">8,71% (7,56% votes)</text>
+
+              <text x="24" y="224" fill="var(--fg)" font-size="11.5" font-weight="700">BlackRock, Inc.</text>
+              <rect x="176" y="211" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="211" width="24" height="18" rx="4" fill="var(--success)" />
+              <text x="389" y="224" fill="var(--fg)" font-size="10.8" font-weight="700">4,11% (3,57% votes)</text>
+
+              <text x="24" y="257" fill="var(--fg)" font-size="11.5" font-weight="700">Vanguard Group</text>
+              <rect x="176" y="244" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="244" width="15" height="18" rx="4" fill="var(--warning)" />
+              <text x="389" y="257" fill="var(--fg)" font-size="10.8" font-weight="700">2,55% (2,21% votes)</text>
+
+              <text x="24" y="290" fill="var(--fg)" font-size="11.5" font-weight="700">Swedbank Robur</text>
+              <rect x="176" y="277" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="277" width="13" height="18" rx="4" fill="var(--warning)" fill-opacity="0.85" />
+              <text x="389" y="290" fill="var(--fg)" font-size="10.8" font-weight="700">2,21% (1,92% votes)</text>
+
+              <text x="24" y="323" fill="var(--fg)" font-size="11.5" font-weight="700">Vanguard Intl / GlbX</text>
+              <rect x="176" y="310" width="205" height="18" rx="4" fill="var(--bg-subtle)" />
+              <rect x="176" y="310" width="8" height="18" rx="4" fill="var(--muted)" />
+              <text x="389" y="323" fill="var(--fg)" font-size="10.8" font-weight="700">0,85% / 0,71% von</text>
+
+              <!-- Right Panel: Anchor and 13F Clarifications -->
+              <rect x="514" y="66" width="322" height="274" rx="10" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="530" y="90" fill="var(--fg)" font-size="12.5" font-weight="800">CO CHE KIEM SOAT &amp; LUU Y 13F</text>
+
+              <rect x="528" y="104" width="294" height="68" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="528" y="104" width="5" height="68" rx="2" fill="var(--primary)" />
+              <text x="544" y="124" fill="var(--fg)" font-size="12" font-weight="800">Wallenberg Anchor Control</text>
+              <text x="808" y="124" text-anchor="end" fill="var(--primary)" font-size="11.2" font-weight="800">~47,45% Votes</text>
+              <text x="544" y="144" fill="var(--muted)" font-size="10.5">Investor AB (39,89%) + Wallenberg Inv (7,56%)</text>
+              <text x="544" y="160" fill="var(--muted)" font-size="10">Co phieu hang A (10x votes) giu quyen phu quyet</text>
+
+              <rect x="528" y="182" width="294" height="68" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="528" y="182" width="5" height="68" rx="2" fill="var(--warning)" />
+              <text x="544" y="202" fill="var(--fg)" font-size="12" font-weight="800">Pham vi SEC Form 13F</text>
+              <text x="808" y="202" text-anchor="end" fill="var(--warning)" font-size="11.2" font-weight="800">Chi ADR (SAABY)</text>
+              <text x="544" y="222" fill="var(--muted)" font-size="10.5">Vi du Pacer Advisors tren ADR tai My</text>
+              <text x="544" y="238" fill="var(--muted)" font-size="10">So lieu chuan nam tai Euroclear Sweden</text>
+
+              <rect x="528" y="260" width="294" height="68" rx="8" fill="var(--bg-card)" stroke="var(--border)" />
+              <rect x="528" y="260" width="5" height="68" rx="2" fill="var(--error)" />
+              <text x="544" y="280" fill="var(--fg)" font-size="12" font-weight="800">Rui ro ETF &amp; Dinh gia 34,3x</text>
+              <text x="808" y="280" text-anchor="end" fill="var(--error)" font-size="11.2" font-weight="800">Crowding Risk</text>
+              <text x="544" y="300" fill="var(--muted)" font-size="10.5">Global X Defense &amp; quy Bac Au cung chieu</text>
+              <text x="544" y="316" fill="var(--muted)" font-size="10">De rut von nhanh neu co tin dinh chien NATO</text>
+            </svg>
+          </div>
+        </div>
+
+        <div class="callout warn-b">
+          <strong>Cảnh báo Thiên kiến &amp; Cấu trúc Quản trị (Charlie Munger):</strong> Tuyệt đối không dùng dữ liệu <strong>SEC Form 13F của ADR SAABY</strong> làm đại diện cho dòng tiền tổ chức tại Saab vì quy mô ADR rất nhỏ so với sàn gốc Nasdaq Stockholm (Euroclear Sweden). Bên cạnh đó, nhà đầu tư mua SAAB B cần nhận thức rõ <strong>Dual-class Share Risk</strong>: khối Wallenberg nắm ~47,45% quyền biểu quyết qua cổ phiếu hạng A nên cổ đông phổ thông hạng B không có tiếng nói chi phối trong phân bổ vốn, đồng thời sự tập trung của các quỹ ETF quốc phòng khiến cổ phiếu rất nhạy cảm trước tin tức hạ nhiệt địa chính trị ở mức Forward P/E ~34,3x.
+        </div>
+      </section>
+
+      <!-- SECTION 8: SCENARIO ANALYSIS, EV & ACTION ZONES -->
+      <section class="section-card" id="sec-scenarios">
+        <div class="section-header">
+          <h2>8. Phân Tích Kịch Bản Bear / Base / Bull Case, Giá Trị Kỳ Vọng (EV) &amp; Vùng Giải Ngân</h2>
+          <span class="section-tag">Tham chiếu Live: 677,00 SEK (03/12/2026 16:51 CET)</span>
+        </div>
+
+        <p>
+          Hiệu chỉnh ma trận định giá 12 tháng theo thị giá tham chiếu trực tiếp <strong>677,00 SEK</strong> (03/12/2026 16:51 CET). Sau nhịp tăng +5,3% từ giá nền 643,10 SEK, cấu trúc lợi nhuận/rủi ro tại vùng giá hiện tại đã trở nên đối xứng và phản ánh phần lớn kỳ vọng tăng trưởng ngắn hạn.
+        </p>
+
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-name">Bear Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">560,00 SEK</span>
+              <span class="scen-delta neg">-17,3% vs. 677,00</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Tái định giá giảm (de-rating) do tiến trình ngừng bắn / hòa bình Đông Âu, cộng hưởng đồng SEK tăng giá ép biên FX và co thắt bội số P/E ngành quốc phòng.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Thỏa thuận đình chiến đột ngột khiến dòng tiền ETF quốc phòng xoay trục; đồng SEK mạnh lên >5%-7% khi các hợp đồng kỳ hạn đáo hạn.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Tăng trưởng hữu cơ lùi dưới 18% hoặc Forward P/E bị nén về vùng 25x-28x.
+            </div>
+          </div>
+
+          <div class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-name">Base Case</span>
+              <span class="scen-prob">Xác suất 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">685,00 SEK</span>
+              <span class="scen-delta pos">+1,2% vs. 677,00</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Khớp vùng đồng thuận Hold của Phố Wall (656-690 SEK), thực thi đều đặn kỷ lục Backlog 364,2 tỷ SEK với tỷ lệ chuyển đổi tiền mặt duy trì trên 60%.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Bàn giao đúng tiến độ hợp đồng GlobalEye, Gripen E và tàu ngầm Kockums theo lộ trình CAGR ~22% (2023-2027).
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Nút thắt chuỗi cung ứng hoặc thiếu hụt kỹ sư làm chậm bàn giao, kéo chuyển đổi tiền mặt xuống dưới 60%.
+            </div>
+          </div>
+
+          <div class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-name">Bull Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">810,00 SEK</span>
+              <span class="scen-delta pos">+19,6% vs. 677,00</span>
+            </div>
+            <div class="scen-block">
+              <strong>Giả định Cốt lõi</strong>
+              Làn sóng nâng ngân sách quốc phòng NATO lên mức >=3% GDP kích hoạt đơn hàng mới vượt kỳ vọng, kết hợp mở rộng mạnh biên EBIT mảng Surveillance.
+            </div>
+            <div class="scen-block">
+              <strong>Chất xúc tác</strong>
+              Chính thức chốt các gói đơn hàng Gripen E và phòng không châu Âu quy mô lớn trong năm 2027; biên Dynamics hồi phục từ 14,3% lên >17%.
+            </div>
+            <div class="scen-block">
+              <strong>Ngưỡng Phá vỡ (Break Trigger)</strong>
+              Cắt giảm ngân sách tài khóa quốc phòng châu Âu hoặc phát sinh đội chi phí trên hợp đồng giá cố định.
+            </div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-metrics">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Giá trị Kỳ vọng Có trọng số (EV)</div>
+              <div class="scen-ev-v">685,00 SEK</div>
+              <div class="scen-ev-s">25%(560) + 50%(685) + 25%(810)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Upside Kỳ vọng vs. 677,00 SEK</div>
+              <div class="scen-ev-v pos">+1,2% (+8,00 SEK)</div>
+              <div class="scen-ev-s">Đối xứng &amp; định giá đầy đủ sau nhịp tăng từ 643 SEK</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Tỷ lệ Reward / Risk (vs. 677,00 SEK)</div>
+              <div class="scen-ev-v">1,14x (Bull/Bear)</div>
+              <div class="scen-ev-s">EV/Bear: 0,07x (-117,00 SEK rủi ro); biên an toàn mỏng</div>
+            </div>
+          </div>
+
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <div class="scen-zone-title">Vùng Tích lũy Mạnh</div>
+              <div class="scen-zone-range">&lt;= 615,00 SEK</div>
+              <div class="scen-zone-desc">Giải ngân khi thị trường điều chỉnh kỹ thuật, mở lại biên an toàn &gt;=10% so với EV (685 SEK).</div>
+            </div>
+            <div class="scen-zone zone-hold">
+              <div class="scen-zone-title">Vùng Nắm giữ</div>
+              <div class="scen-zone-range">615,00 - 710,00 SEK</div>
+              <div class="scen-zone-desc">Giá live (677,00 SEK) nằm giữa vùng nắm giữ với EV chỉ +1,2%; ưu tiên giữ theo Backlog, không mua đuổi.</div>
+            </div>
+            <div class="scen-zone zone-sell">
+              <div class="scen-zone-title">Vùng Chốt lời</div>
+              <div class="scen-zone-range">&gt;= 775,00 SEK</div>
+              <div class="scen-zone-desc">Chốt lời từng phần khi giá vượt đỉnh 52W (748,80 SEK) và tiến sát kịch bản Bull Case (810 SEK).</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ Kịch bản Định giá &amp; Vùng Hành động</div>
+              <div class="diagram-title">Bản Đồ Giá Kỳ Vọng (EV 685,00 SEK) &amp; 3 Vùng Giải Ngân SAAB B</div>
+              <div class="diagram-sub">Trục giá từ 500 đến 860 SEK đối chiếu Bear (560), Tham chiếu Live (677), Base &amp; EV (685) và Bull (810).</div>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" />
+              <text x="24" y="26" fill="var(--fg)" font-size="14" font-weight="800">MA TRAN KICH BAN SAAB B &amp; VUNG HANH DONG (LIVE REF: 677,00 SEK)</text>
+              <text x="24" y="44" fill="var(--muted)" font-size="11">Weighted EV = 685,00 SEK (+1,2%) | Bull/Bear R/R = 1,14x | Doi xung sau nhip tang tu 643 SEK</text>
+
+              <!-- Action Zone Bands (500..860 -> x=60..800, 2.0556px/SEK) -->
+              <rect x="60" y="74" width="236" height="32" rx="4" fill="var(--success)" fill-opacity="0.16" stroke="var(--success)" stroke-opacity="0.4" />
+              <text x="178" y="94" text-anchor="middle" fill="var(--success)" font-size="10.5" font-weight="800">TICH LUY &lt;=615 SEK</text>
+
+              <rect x="296" y="74" width="196" height="32" fill="var(--primary)" fill-opacity="0.14" stroke="var(--primary)" stroke-opacity="0.35" />
+              <text x="394" y="94" text-anchor="middle" fill="var(--primary)" font-size="10.5" font-weight="800">NAM GIU 615-710</text>
+
+              <rect x="492" y="74" width="133" height="32" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="558" y="94" text-anchor="middle" fill="var(--muted)" font-size="10.5" font-weight="700">DEM 710-775</text>
+
+              <rect x="625" y="74" width="175" height="32" rx="4" fill="var(--error)" fill-opacity="0.16" stroke="var(--error)" stroke-opacity="0.4" />
+              <text x="712" y="94" text-anchor="middle" fill="var(--error)" font-size="10.5" font-weight="800">CHOT LOI &gt;=775 SEK</text>
+
+              <!-- Axis Line -->
+              <line x1="60" y1="136" x2="800" y2="136" stroke="var(--border)" stroke-width="3" />
+
+              <!-- Bear Marker (560 -> x=183) -->
+              <line x1="183" y1="106" x2="183" y2="152" stroke="var(--error)" stroke-width="2" />
+              <circle cx="183" cy="136" r="6" fill="var(--error)" />
+              <text x="183" y="168" text-anchor="middle" fill="var(--error)" font-size="11" font-weight="800">Bear 560 (25%)</text>
+
+              <!-- Live Ref Marker (677 -> x=424) -->
+              <line x1="424" y1="62" x2="424" y2="136" stroke="var(--fg)" stroke-width="2" stroke-dasharray="4,3" />
+              <circle cx="424" cy="136" r="6" fill="var(--fg)" />
+              <text x="424" y="58" text-anchor="end" fill="var(--fg)" font-size="11" font-weight="800">Live 677,00 SEK</text>
+
+              <!-- Base and EV Marker (685 -> x=440) -->
+              <line x1="440" y1="106" x2="440" y2="152" stroke="var(--warning)" stroke-width="2" />
+              <polygon points="440,128 448,136 440,144 432,136" fill="var(--warning)" />
+              <text x="440" y="168" text-anchor="start" fill="var(--warning)" font-size="11" font-weight="800">Base &amp; EV 685 SEK (+1,2%)</text>
+
+              <!-- Bull Marker (810 -> x=697) -->
+              <line x1="697" y1="106" x2="697" y2="152" stroke="var(--success)" stroke-width="2" />
+              <circle cx="697" cy="136" r="6" fill="var(--success)" />
+              <text x="697" y="168" text-anchor="middle" fill="var(--success)" font-size="11" font-weight="800">Bull 810 (25%)</text>
+
+              <!-- Bottom Summary Pills -->
+              <rect x="24" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="36" y="212" fill="var(--muted)" font-size="10" font-weight="700">BEAR CASE (25%)</text>
+              <text x="36" y="232" fill="var(--error)" font-size="13.5" font-weight="800">560,00 SEK (-17,3%)</text>
+
+              <rect x="230" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="242" y="212" fill="var(--muted)" font-size="10" font-weight="700">BASE CASE (50%)</text>
+              <text x="242" y="232" fill="var(--primary)" font-size="13.5" font-weight="800">685,00 SEK (+1,2%)</text>
+
+              <rect x="436" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" />
+              <text x="448" y="212" fill="var(--muted)" font-size="10" font-weight="700">BULL CASE (25%)</text>
+              <text x="448" y="232" fill="var(--success)" font-size="13.5" font-weight="800">810,00 SEK (+19,6%)</text>
+
+              <rect x="642" y="192" width="194" height="52" rx="8" fill="var(--bg-subtle)" stroke="var(--warning)" />
+              <text x="654" y="212" fill="var(--muted)" font-size="10" font-weight="700">WEIGHTED EV &amp; R/R</text>
+              <text x="654" y="232" fill="var(--warning)" font-size="13.5" font-weight="800">685,00 SEK (+1,2%)</text>
+            </svg>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 9: 8-LEGEND VALUE INVESTING & SUB-SECTOR AUDIT -->
       <section class="section-card" id="legend-audit">
         <div class="section-header">
-          <h2>7. Kiểm Toán 8 Huyền Thoại &amp; Đặc Thù Ngành (Legend Equity Audit)</h2>
+          <h2>9. Kiểm Toán 8 Huyền Thoại &amp; Đặc Thù Ngành (Legend Equity Audit)</h2>
           <span class="section-tag">Graham · I. Fisher · P. Fisher · Buffett · Munger · Lynch · Dalio · Housel</span>
         </div>
 
@@ -2613,7 +3158,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"saab","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"saab","ticker":"SAAB B","symbol":"SAAB-B.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":677,"prevClose":662.7,"changeAbs":14.3,"changePct":2.16,"quoteEpoch":1796313103,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":469.85,"week52High":748.8,"basePrice":643.1,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":5.27},"googl":null,"abbn":null};
+  var fallback = {"key":"saab","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"saab","ticker":"SAAB B","symbol":"SAAB-B.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":676.4,"prevClose":662.7,"changeAbs":13.7,"changePct":2.07,"quoteEpoch":1796315383,"quoteTimeCET":"03/12/2026 17:29 CET","quoteTimeLocal":"03/12/2026 17:29 CET","quoteHourLocal":"17:29 CET","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":469.85,"week52High":748.8,"basePrice":643.1,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":5.18},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

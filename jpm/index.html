@@ -360,6 +360,160 @@
       .layout { display: block; padding: 0; }
       .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
     }
+
+    /* SCENARIO ANALYSIS (.scen-*) */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      border-top-width: 4px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-title {
+      font-size: 13.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+    }
+    .scen-bear .scen-title { color: var(--error); }
+    .scen-base .scen-title { color: var(--primary); }
+    .scen-bull .scen-title { color: var(--success); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed var(--border-strong);
+    }
+    .scen-target {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--fg);
+      line-height: 1.2;
+    }
+    .scen-delta {
+      font-size: 13px;
+      font-weight: 700;
+    }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-item {
+      font-size: 12.6px;
+      line-height: 1.48;
+      color: var(--fg);
+    }
+    .scen-item strong {
+      color: var(--muted);
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+      display: block;
+      margin-bottom: 2px;
+    }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 15px 16px;
+      margin: 14px 0 18px;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    @media (max-width: 720px) {
+      .scen-ev-top { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-ev-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .scen-ev-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 3px;
+    }
+    .scen-ev-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 720px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 12.5px;
+    }
+    .scen-zone-tag {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      margin-bottom: 3px;
+    }
+    .scen-zone.zone-buy .scen-zone-tag { color: var(--success); }
+    .scen-zone.zone-hold .scen-zone-tag { color: var(--warning); }
+    .scen-zone.zone-trim .scen-zone-tag { color: var(--error); }
+    .scen-zone-range {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-bottom: 3px;
+    }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -470,6 +624,7 @@
         <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
         <li><a href="#sec-6">6. Định giá &amp; Bộ Mô phỏng P/TBV</a></li>
         <li><a href="#sim-jpm" class="toc-sub">6.2. Mô phỏng Justified P/TBV</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
       </ul>
     </aside>
@@ -484,23 +639,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (NYSE: JPM)</div>
-      <div class="mpb-v"><span id="mpb-price">$319,66</span><span id="mpb-chg" class="mpb-pill neg">-$5,44 / -1,67%</span></div>
+      <div class="mpb-v"><span id="mpb-price">$321,67</span><span id="mpb-chg" class="mpb-pill neg">-$3,44 / -1,06%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $325,10</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NYSE</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:09 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:09 EST · Trong phiên NYSE</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$279,10 - $366,50</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">$325,10 (03/12/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -1,7% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -1,1% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -894,6 +1049,197 @@
                 </tbody>
               </table>
             </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIO ANALYSIS & EXPECTED VALUE -->
+      <section id="sec-scenarios" class="section-card">
+        <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+        <p>
+          Đánh giá phân phối xác suất 12-18 tháng cho <code>JPM</code> so với <strong>thị giá tham chiếu live $319,66</strong> (cập nhật 03/12/2026 16:51 CET; giá nền đóng cửa trước đó $325,10, TBVPS $112,64 tương đương ~2,84x P/TBV). Khung kịch bản kết hợp độ nhạy NII theo chu kỳ lãi suất, chi phí tín dụng và quá trình chuyển giao lãnh đạo kế nhiệm.
+        </p>
+
+        <div class="scen-grid">
+          <article class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-title">Bear Case (Rủi ro)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$255,00</span>
+              <span class="scen-delta">-20,2% vs. $319,66</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Chu kỳ tín dụng đảo chiều (nợ xấu CRE văn phòng &amp; xóa sổ thẻ tín dụng NCO tăng vọt); Fed cắt lãi suất sâu làm thu hẹp NII; bội số P/TBV điều chỉnh từ ~2,84x về vùng ~2,1x khi ROTCE lùi về ~15%-16%.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Phải trích lập bổ sung mạnh dự phòng ACL (hiện $11,49B) ăn thẳng vào EPS; doanh thu mảng CIB hạ nhiệt sau đỉnh Equities +49%.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Tỷ lệ NCO vượt &gt;0,8%-1,0%; NPL vượt 0,6% tổng dư nợ; hoặc ROTCE trượt xuống dưới ngưỡng 15%.
+            </div>
+          </article>
+
+          <article class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-title">Base Case (Cơ sở)</span>
+              <span class="scen-prob">Xác suất: 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$360,00</span>
+              <span class="scen-delta">+12,6% vs. $319,66</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              NII năm 2027 giữ vùng ~$107B; ROTCE duy trì ổn định 19%-20%; quá trình chuyển giao kế nhiệm (Troy Rohrbaugh &amp; Doug Petno) diễn ra trơn tru, giữ P/TBV quanh ~3,0x-3,1x.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Tăng trưởng dư nợ (+10% YoY) &amp; tiền gửi CASA ($655,1B) bù đắp hạ lãi suất; kiểm soát tốc độ tăng chi phí ngoài lãi (hiện +12% YoY).
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Chi phí ngoài lãi tiếp tục phình &gt;12%/năm mà không chuyển hóa thành doanh thu; hoặc tỷ lệ CET1 rơi xuống dưới 13,0%.
+            </div>
+          </article>
+
+          <article class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-title">Bull Case (Lạc quan)</span>
+              <span class="scen-prob">Xác suất: 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-target">$420,00</span>
+              <span class="scen-delta">+31,4% vs. $319,66</span>
+            </div>
+            <div class="scen-item">
+              <strong>Giả định Cốt lõi</strong>
+              Bùng nổ giao dịch Cổ phiếu (Equities) &amp; Ngân hàng Đầu tư (IB/M&amp;A) kéo ROTCE vượt &gt;21%; nới lỏng quy định vốn Basel III Endgame giúp tái tăng tốc buybacks, hướng tới đỉnh mục tiêu Phố Wall $420.
+            </div>
+            <div class="scen-item">
+              <strong>Chất xúc tác (Catalysts)</strong>
+              Làn sóng IPO &amp; M&amp;A doanh nghiệp hồi phục mạnh; đường cong lợi suất dốc lên thuận lợi; nâng cổ tức vượt $6,60/năm.
+            </div>
+            <div class="scen-item">
+              <strong>Ngưỡng Phá vỡ (Break Triggers)</strong>
+              Sốc thanh khoản hệ thống tài chính hoặc rào cản pháp lý mới giới hạn quy mô tăng trưởng G-SIB.
+            </div>
+          </article>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Giá trị Kỳ vọng Trọng số (EV)</div>
+              <div class="scen-ev-val text-pos">$348,75 (+9,1%)</div>
+              <div class="scen-ev-sub">25%($255) + 50%($360) + 25%($420) vs. $319,66</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Tỷ lệ Reward / Risk</div>
+              <div class="scen-ev-val">1,55x <span style="font-size:13px;font-weight:600;color:var(--muted)">(Bull/Bear)</span></div>
+              <div class="scen-ev-sub">Upside Bull +$100,34 vs. Downside Bear -$64,66 (Base/Bear: 0,62x)</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-label">Thị giá Tham chiếu Live</div>
+              <div class="scen-ev-val">$319,66</div>
+              <div class="scen-ev-sub">03/12/2026 16:51 CET · Nằm trong Vùng Nắm giữ (biên độ 2,84x P/TBV)</div>
+            </div>
+          </div>
+
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy">
+              <div class="scen-zone-tag">Vùng Tích lũy Mạnh</div>
+              <div class="scen-zone-range">&lt;= $295,00</div>
+              <div>Tương ứng ~2,6x P/TBV (biên an toàn &gt;15% so với EV $348,75); phù hợp giải ngân tích lũy chất lượng G-SIB.</div>
+            </div>
+            <div class="scen-zone zone-hold">
+              <div class="scen-zone-tag">Vùng Nắm giữ / Theo dõi</div>
+              <div class="scen-zone-range">$295,00 - $365,00</div>
+              <div>Thị giá hiện tại ($319,66) nằm ở nửa dưới vùng giữ; phù hợp nắm giữ hưởng cổ tức ~2,06% và chờ nhịp điều chỉnh nếu mua thêm.</div>
+            </div>
+            <div class="scen-zone zone-trim">
+              <div class="scen-zone-tag">Vùng Chốt lời / Giảm Tỷ trọng</div>
+              <div class="scen-zone-range">&gt;= $400,00</div>
+              <div>Vùng P/TBV &gt;3,5x sát đỉnh mục tiêu Phố Wall; dư địa an toàn thu hẹp, ưu tiên chốt lời từng phần.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 6B / Phân phối Kịch bản Định giá &amp; Vùng Hành động (JPM)</div>
+              <h4 class="diagram-title">Biểu đồ Phân phối Bear / Base / Bull Case, Giá trị Kỳ vọng ($348,75) &amp; Dải Giải ngân</h4>
+            </div>
+          </div>
+          <div class="svg-container">
+            <svg id="svg-scenarios" viewBox="0 0 860 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif">
+              <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" stroke="var(--border)" stroke-width="1"/>
+              <text x="20" y="26" fill="var(--fg)" font-size="14" font-weight="700">PHÂN PHỐI KỊCH BẢN ĐỊNH GIÁ &amp; GIÁ TRỊ KỲ VỌNG (EV) - JPM</text>
+              <text x="20" y="44" fill="var(--muted)" font-size="11">Tham chiếu live: $319,66 (03/12 16:51 CET · 2,84x P/TBV) · Weighted EV: $348,75 (+9,1%) · R/R (Bull/Bear): 1,55x</text>
+
+              <rect x="20" y="56" width="820" height="108" rx="8" fill="var(--bg-subtle)" stroke="var(--border)" stroke-width="1"/>
+
+              <!-- Action zone bands along price axis ($235 -> $440 mapped to x=70..790) -->
+              <rect x="70" y="96" width="211" height="14" rx="3" fill="var(--success)" fill-opacity="0.22"/>
+              <rect x="281" y="96" width="246" height="14" fill="var(--warning)" fill-opacity="0.20"/>
+              <rect x="527" y="96" width="123" height="14" fill="var(--primary)" fill-opacity="0.14"/>
+              <rect x="650" y="96" width="140" height="14" rx="3" fill="var(--error)" fill-opacity="0.20"/>
+              <line x1="70" y1="103" x2="790" y2="103" stroke="var(--border)" stroke-width="1.5"/>
+
+              <!-- Bear $255 (x=140) ABOVE -->
+              <line x1="140" y1="84" x2="140" y2="112" stroke="var(--error)" stroke-width="2"/>
+              <circle cx="140" cy="103" r="6" fill="var(--error)"/>
+              <text x="140" y="72" text-anchor="middle" fill="var(--error)" font-size="11" font-weight="800">Bear 25%: $255,00</text>
+              <text x="140" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(-20,2% · ~2,1x P/TBV)</text>
+
+              <!-- Live $319.66 (x=367) BELOW -->
+              <line x1="367" y1="92" x2="367" y2="122" stroke="var(--fg)" stroke-width="2" stroke-dasharray="3,2"/>
+              <polygon points="367,96 373,103 367,110 361,103" fill="var(--fg)"/>
+              <text x="367" y="135" text-anchor="middle" fill="var(--fg)" font-size="11" font-weight="800">Live Ref: $319,66</text>
+              <text x="367" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(2,84x P/TBV)</text>
+
+              <!-- EV $348.75 (x=469) ABOVE -->
+              <line x1="469" y1="84" x2="469" y2="112" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="469" cy="103" r="6.5" fill="var(--primary)"/>
+              <text x="469" y="72" text-anchor="middle" fill="var(--primary)" font-size="11" font-weight="800">Weighted EV: $348,75</text>
+              <text x="469" y="83" text-anchor="middle" fill="var(--primary)" font-size="9.5">(+9,1% Kỳ vọng)</text>
+
+              <!-- Base $360 (x=509) BELOW -->
+              <line x1="509" y1="92" x2="509" y2="122" stroke="var(--primary)" stroke-width="2"/>
+              <circle cx="509" cy="103" r="6" fill="var(--bg-card)" stroke="var(--primary)" stroke-width="2.5"/>
+              <text x="509" y="135" text-anchor="middle" fill="var(--primary)" font-size="11" font-weight="800">Base 50%: $360,00</text>
+              <text x="509" y="148" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+12,6% · NII ~$107B)</text>
+
+              <!-- Bull $420 (x=720) ABOVE -->
+              <line x1="720" y1="84" x2="720" y2="112" stroke="var(--success)" stroke-width="2"/>
+              <circle cx="720" cy="103" r="6" fill="var(--success)"/>
+              <text x="720" y="72" text-anchor="middle" fill="var(--success)" font-size="11" font-weight="800">Bull 25%: $420,00</text>
+              <text x="720" y="83" text-anchor="middle" fill="var(--muted)" font-size="9.5">(+31,4% · ROTCE &gt;21%)</text>
+
+              <!-- Bottom 3 Action Zone Cards -->
+              <rect x="20" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="20" y="176" width="5" height="68" rx="2" fill="var(--success)"/>
+              <text x="34" y="196" fill="var(--success)" font-size="10.5" font-weight="800">VÙNG TÍCH LŨY MẠNH</text>
+              <text x="34" y="216" fill="var(--fg)" font-size="15" font-weight="800">&lt;= $295,00</text>
+              <text x="34" y="233" fill="var(--muted)" font-size="10">Biên an toàn &gt;15% vs. EV · ~2,6x P/TBV</text>
+
+              <rect x="298" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="298" y="176" width="5" height="68" rx="2" fill="var(--warning)"/>
+              <text x="312" y="196" fill="var(--warning)" font-size="10.5" font-weight="800">VÙNG NẮM GIỮ / THEO DÕI</text>
+              <text x="312" y="216" fill="var(--fg)" font-size="15" font-weight="800">$295,00 - $365,00</text>
+              <text x="312" y="233" fill="var(--muted)" font-size="10">Live $319,66 đang ở nửa dưới vùng giữ</text>
+
+              <rect x="576" y="176" width="264" height="68" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+              <rect x="576" y="176" width="5" height="68" rx="2" fill="var(--error)"/>
+              <text x="590" y="196" fill="var(--error)" font-size="10.5" font-weight="800">VÙNG CHỐT LỜI / GIẢM TỶ TRỌNG</text>
+              <text x="590" y="216" fill="var(--fg)" font-size="15" font-weight="800">&gt;= $400,00</text>
+              <text x="590" y="233" fill="var(--muted)" font-size="10">Sát đỉnh Phố Wall $420 · R/R thu hẹp</text>
+            </svg>
           </div>
         </div>
       </section>
@@ -1675,7 +2021,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"jpm","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"jpm","ticker":"JPM","symbol":"JPM","exchange":"NYSE","currency":"USD","price":319.66,"prevClose":325.1,"changeAbs":-5.44,"changePct":-1.67,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":279.1,"week52High":366.5,"basePrice":325.1,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":-1.67},"googl":null,"abbn":null};
+  var fallback = {"key":"jpm","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"jpm","ticker":"JPM","symbol":"JPM","exchange":"NYSE","currency":"USD","price":321.665,"prevClose":325.1,"changeAbs":-3.435,"changePct":-1.06,"quoteEpoch":1796321392,"quoteTimeCET":"03/12/2026 19:09 CET","quoteTimeLocal":"03/12/2026 13:09 EST","quoteHourLocal":"13:09 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":279.1,"week52High":366.5,"basePrice":325.1,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":-1.06},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

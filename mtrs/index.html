@@ -310,6 +310,220 @@
       .layout { display: block; padding: 0; }
       .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
     }
+
+    /* Ownership & Form 13F (.f13-*) */
+    .f13-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 900px) {
+      .f13-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 540px) {
+      .f13-grid { grid-template-columns: 1fr; }
+    }
+    .f13-kpi {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .f13-kpi-label {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--muted);
+    }
+    .f13-kpi-val {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .f13-kpi-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.4;
+    }
+    .f13-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .f13-badge-anchor { background: var(--primary-soft); color: var(--primary); }
+    .f13-badge-fund { background: var(--success-soft); color: var(--success); }
+    .f13-badge-us { background: var(--warning-soft); color: var(--warning); }
+    .f13-note {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0;
+      font-size: 13.8px;
+      color: var(--muted);
+    }
+    .f13-munger {
+      background: var(--error-soft);
+      border: 1px solid var(--border);
+      border-left: 4px solid var(--error);
+      border-radius: 0 10px 10px 0;
+      padding: 12px 16px;
+      margin: 14px 0 18px;
+      font-size: 13.8px;
+      color: var(--fg);
+    }
+    .f13-chart-wrap, .scen-chart-wrap {
+      margin: 16px 0;
+      padding: 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+    }
+    .f13-chart-title, .scen-chart-title {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--fg);
+      margin: 0 0 10px;
+    }
+
+    /* Scenario Analysis & EV (.scen-*) */
+    .scen-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin: 16px 0 18px;
+    }
+    @media (max-width: 860px) {
+      .scen-grid { grid-template-columns: 1fr; }
+    }
+    .scen-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 15px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .scen-bear { border-top: 4px solid var(--error); }
+    .scen-base { border-top: 4px solid var(--primary); }
+    .scen-bull { border-top: 4px solid var(--success); }
+    .scen-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .scen-tag {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .scen-bear .scen-tag { color: var(--error); }
+    .scen-base .scen-tag { color: var(--primary); }
+    .scen-bull .scen-tag { color: var(--success); }
+    .scen-prob {
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 2px 9px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      color: var(--fg);
+    }
+    .scen-price-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    .scen-price {
+      font-size: 22px;
+      font-weight: 800;
+      color: var(--fg);
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-delta {
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-list {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .scen-list li { margin-bottom: 6px; }
+    .scen-ev-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-left: 4px solid var(--primary);
+      border-radius: 12px;
+      padding: 16px 18px;
+      margin: 16px 0;
+    }
+    .scen-ev-top {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    @media (max-width: 720px) {
+      .scen-ev-top { grid-template-columns: 1fr; }
+    }
+    .scen-ev-metric {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .scen-ev-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--muted);
+    }
+    .scen-ev-v {
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--fg);
+      margin-top: 3px;
+      font-variant-numeric: tabular-nums;
+    }
+    .scen-zones {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 860px) {
+      .scen-zones { grid-template-columns: 1fr; }
+    }
+    .scen-zone {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .scen-zone strong { display: block; color: var(--fg); margin-bottom: 3px; }
+    .scen-zone-buy { border-left: 4px solid var(--success); }
+    .scen-zone-hold { border-left: 4px solid var(--primary); }
+    .scen-zone-sell { border-left: 4px solid var(--warning); }
   
 <!-- MARKET_PRICE_CSS_START -->
     .market-price-bar {
@@ -421,6 +635,8 @@
         <li><a href="#sim-mtrs" class="toc-sub">4.3. Bộ Mô phỏng Biên DCT &amp; Nợ</a></li>
         <li><a href="#sec-5">5. Ma trận 6 Rủi ro Trọng yếu</a></li>
         <li><a href="#sec-6">6. Bình luận Độc lập &amp; Đọc Offline</a></li>
+        <li><a href="#sec-13f">6A. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6B. Kịch bản Bear/Base/Bull &amp; EV</a></li>
         <li><a href="#legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
       </ul>
     </aside>
@@ -435,23 +651,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: MTRS)</div>
-      <div class="mpb-v"><span id="mpb-price">136,85 SEK</span><span id="mpb-chg" class="mpb-pill pos">+0,85 SEK / +0,62%</span></div>
+      <div class="mpb-v"><span id="mpb-price">136,95 SEK</span><span id="mpb-chg" class="mpb-pill pos">+0,95 SEK / +0,70%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 136,00 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-v"><span class="mpb-dot " id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa phiên Nasdaq Stockholm</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">123,65 SEK - 212,40 SEK</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:09 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">133,60 SEK (29/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +2,4% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +2,5% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -833,6 +1049,303 @@
 
         <div class="callout callout-ok">
           <strong>Hướng dẫn Đọc Dự phòng khi Netlify gặp Sự cố (100% Offline):</strong> Toàn bộ giao diện, số liệu, 7 sơ đồ SVG và Bộ Mô phỏng của trang này được đóng gói nội tuyến trong 1 tệp duy nhất (không phụ thuộc máy chủ bên ngoài). Nếu liên kết Netlify tạm gián đoạn, bạn có thể: (1) mở thẳng tệp <code>index.html</code> trong thư mục dự án cục bộ bằng bất kỳ trình duyệt nào (Chrome/Edge), (2) đọc tệp báo cáo Markdown <code>munters_q3_fy26_report.md</code> trong thư mục Artifact, hoặc (3) bấm nút <strong>"In / Lưu PDF"</strong> ngay trên thanh công cụ để lưu bản PDF ngoại tuyến.
+        </div>
+      </section>
+
+      <!-- SECTION 6A: INSTITUTIONAL OWNERSHIP & FORM 13F -->
+      <section id="sec-13f" class="section-card">
+        <h2>6A. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>
+          Cơ cấu cổ đông của <strong>Munters Group AB (MTRS)</strong> mang đậm dấu ấn công nghiệp Bắc Âu với tỷ lệ nắm giữ tổ chức lên tới <strong>~79,5%</strong> trên hệ thống lưu ký Thụy Điển, đứng đầu là quỹ đầu tư công nghiệp của gia tộc Wallenberg.
+        </p>
+
+        <div class="f13-grid">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tổng Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">~79,5%</div>
+            <div class="f13-kpi-sub">159 tổ chức nắm giữ tập trung tại Stockholm</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Neo Công nghiệp Wallenberg</div>
+            <div class="f13-kpi-val">~28,57%</div>
+            <div class="f13-kpi-sub">FAM AB nắm cả vốn &amp; quyền biểu quyết dài hạn</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Quỹ Hưu trí &amp; Nội địa SE</div>
+            <div class="f13-kpi-val">~12,09%</div>
+            <div class="f13-kpi-sub">AP4 (~7,01%) + Swedbank Robur (~5,08%)</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Hồ sơ SEC Form 13F (Mỹ)</div>
+            <div class="f13-kpi-val">~0,01%</div>
+            <div class="f13-kpi-sub">Chỉ ghi nhận Pacer Advisors; lưu ký chính tại Euroclear SE</div>
+          </div>
+        </div>
+
+        <div class="f13-note">
+          <strong>Lưu ý Cơ chế Lưu ký (Euroclear Sweden vs. SEC Form 13F):</strong> Munters niêm yết độc lập bằng đồng SEK trên sàn <strong>Nasdaq Stockholm qua Euroclear Sweden</strong> (không niêm yết chéo hay ADR cấp I phổ thông tại sàn Mỹ). Vì vậy, hồ sơ <strong>SEC Form 13F Q3/2026</strong> chỉ ghi nhận vỏn vẹn <strong>~0,01%</strong> (ví dụ Pacer Advisors), trong khi gần như toàn bộ <strong>~79,5%</strong> sở hữu tổ chức (gồm các quỹ lớn của Mỹ như Vanguard hay T. Rowe Price) được nắm giữ qua cổ phiếu nội địa Thụy Điển chứ không thuộc phạm vi báo cáo 13F của Mỹ.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cổ đông / Quỹ Tổ chức</th>
+                <th class="num">Tỷ lệ Sở hữu</th>
+                <th>Phân loại</th>
+                <th>Vai trò &amp; Ghi chú Phân tích</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>FAM AB (Wallenberg Foundations)</strong></td>
+                <td class="num">~28,57%</td>
+                <td><span class="f13-badge f13-badge-anchor">Neo Công nghiệp</span></td>
+                <td>Nắm 28,57% vốn &amp; quyền biểu quyết; bảo trợ chiến lược &amp; tái cơ cấu dài hạn</td>
+              </tr>
+              <tr>
+                <td><strong>Fourth Swedish National Pension Fund (AP4)</strong></td>
+                <td class="num">~7,01%</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Hưu trí SE</span></td>
+                <td>Quỹ hưu trí quốc gia Thụy Điển; cổ đông nội địa dài hạn lớn thứ hai</td>
+              </tr>
+              <tr>
+                <td><strong>Swedbank Robur Fonder</strong></td>
+                <td class="num">~5,08%</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Nội địa SE</span></td>
+                <td>Nhà quản lý quỹ lớn hàng đầu Bắc Âu bám sát câu chuyện AI Data Center</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Total International Stock Index</strong></td>
+                <td class="num">~1,03%+</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Chỉ số</span></td>
+                <td>Nắm trực tiếp cổ phiếu MTRS tại Stockholm theo rổ thị trường phát triển ngoài Mỹ</td>
+              </tr>
+              <tr>
+                <td><strong>T. Rowe Price International Discovery Fund</strong></td>
+                <td class="num">~0,69%</td>
+                <td><span class="f13-badge f13-badge-fund">Quỹ Tăng trưởng</span></td>
+                <td>Quỹ cổ phiếu vốn hóa vừa quốc tế chuyên tìm kiếm động lực tăng trưởng dài hạn</td>
+              </tr>
+              <tr>
+                <td><strong>iShares Core MSCI EAFE ETF</strong></td>
+                <td class="num">~0,55%</td>
+                <td><span class="f13-badge f13-badge-fund">ETF Quốc tế</span></td>
+                <td>Phân bổ thụ động theo rổ MSCI EAFE của BlackRock</td>
+              </tr>
+              <tr>
+                <td><strong>Nhóm SEC Form 13F Mỹ (Pacer Advisors v.v.)</strong></td>
+                <td class="num">~0,01%</td>
+                <td><span class="f13-badge f13-badge-us">Hồ sơ 13F Mỹ</span></td>
+                <td>Phạm vi báo cáo SEC cực nhỏ; dữ liệu Euroclear Sweden mới phản ánh đúng sở hữu thực</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="f13-munger">
+          <strong>Cảnh báo Tư duy Đảo ngược (Munger Concentration Warning):</strong> Tỷ lệ sở hữu tổ chức đạt tới <strong>~79,5%</strong> (riêng nhóm 3 cổ đông Nordic đầu bảng FAM AB + AP4 + Swedbank Robur đã giữ <strong>~40,66%</strong>) tạo bộ đệm quản trị rất tốt nhờ FAM AB, nhưng đồng thời hàm ý <strong>mức độ tập trung đám đông (institutional crowding)</strong> cao. Nếu nhà máy Virginia tiếp tục trễ sang 2027 hoặc đòn bẩy vượt 3,5x-3,8x EBITDA, áp lực cơ cấu danh mục đồng loạt từ khối quỹ chủ động có thể gây biến động giá mạnh trước khi dòng tiền hồi phục.
+        </div>
+
+        <div class="f13-chart-wrap">
+          <div class="f13-chart-title">Sơ đồ Sở hữu Tổ chức Bắc Âu, Quỹ Toàn cầu &amp; Phạm vi SEC 13F - MTRS</div>
+          <svg id="svg-13f" viewBox="0 0 860 360" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif" role="img" aria-label="Sơ đồ sở hữu tổ chức Munters Group">
+            <rect x="0" y="0" width="860" height="360" rx="10" fill="var(--bg-card)" stroke="var(--border)"/>
+            <text x="24" y="29" fill="var(--fg)" font-size="14.5" font-weight="800">SO HUU TO CHUC, QUY LON &amp; HO SO FORM 13F Q3/2026 - MUNTERS (MTRS)</text>
+            <text x="24" y="47" fill="var(--muted)" font-size="11.5">Luu ky chinh Euroclear Sweden (~79,5% to chuc | 159 filers) vs. SEC Form 13F My (~0,01%)</text>
+
+            <rect x="24" y="64" width="276" height="274" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+            <text x="38" y="85" fill="var(--fg)" font-size="12.5" font-weight="700">1. Phan bo Von Co phan (100%)</text>
+
+            <rect x="38" y="97" width="71" height="22" rx="3" fill="var(--primary)"/>
+            <rect x="109" y="97" width="126" height="22" fill="var(--success)"/>
+            <rect x="235" y="97" width="51" height="22" rx="3" fill="var(--muted)"/>
+
+            <rect x="38" y="132" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="146" width="10" height="10" rx="2" fill="var(--primary)"/>
+            <text x="64" y="152" fill="var(--fg)" font-size="11.5" font-weight="700">FAM AB (Wallenberg): ~28,57%</text>
+            <text x="64" y="167" fill="var(--muted)" font-size="10">Co dong neo cong nghiep dai han (von &amp; vote)</text>
+
+            <rect x="38" y="184" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="198" width="10" height="10" rx="2" fill="var(--success)"/>
+            <text x="64" y="204" fill="var(--fg)" font-size="11.5" font-weight="700">Quy To chuc Khac: ~50,93%</text>
+            <text x="64" y="219" fill="var(--muted)" font-size="10">Tong khoi to chuc dat ~79,5% (159 filers)</text>
+
+            <rect x="38" y="236" width="248" height="44" rx="6" fill="var(--bg-card)" stroke="var(--border)"/>
+            <rect x="48" y="250" width="10" height="10" rx="2" fill="var(--muted)"/>
+            <text x="64" y="256" fill="var(--fg)" font-size="11.5" font-weight="700">Ca nhan &amp; Khac: ~20,5%</text>
+            <text x="64" y="271" fill="var(--muted)" font-size="10">Thanh khoan troi noi giao dich tai Stockholm</text>
+
+            <rect x="38" y="288" width="248" height="38" rx="6" fill="var(--bg-card)" stroke="var(--warning)"/>
+            <text x="48" y="304" fill="var(--warning)" font-size="10.5" font-weight="800">SEC Form 13F My: ~0,01% tong cp</text>
+            <text x="48" y="319" fill="var(--muted)" font-size="9.8">Chi ghi nhan Pacer Advisors; khong bao gom Euroclear SE</text>
+
+            <rect x="314" y="64" width="522" height="274" rx="8" fill="var(--bg-subtle)" stroke="var(--border)"/>
+            <text x="330" y="85" fill="var(--fg)" font-size="12.5" font-weight="700">2. Top Co dong Lon nhat (% Tong Co phan)</text>
+
+            <text x="330" y="114" fill="var(--fg)" font-size="11" font-weight="700">FAM AB (Wallenberg)</text>
+            <rect x="526" y="101" width="196" height="17" rx="3" fill="var(--primary)"/>
+            <text x="729" y="114" fill="var(--fg)" font-size="10.5" font-weight="700">28,57% (Neo)</text>
+
+            <text x="330" y="147" fill="var(--fg)" font-size="11" font-weight="600">AP4 (Huu tri Thuy Dien)</text>
+            <rect x="526" y="134" width="48" height="17" rx="3" fill="var(--success)"/>
+            <text x="581" y="147" fill="var(--fg)" font-size="10.5" font-weight="700">7,01% (Nordic)</text>
+
+            <text x="330" y="180" fill="var(--fg)" font-size="11" font-weight="600">Swedbank Robur Fonder</text>
+            <rect x="526" y="167" width="35" height="17" rx="3" fill="var(--success)"/>
+            <text x="568" y="180" fill="var(--muted)" font-size="10.5" font-weight="700">5,08% (Noi dia SE)</text>
+
+            <text x="330" y="213" fill="var(--fg)" font-size="11" font-weight="600">Vanguard Intl Stock Index</text>
+            <rect x="526" y="200" width="7" height="17" rx="2" fill="var(--success)"/>
+            <text x="540" y="213" fill="var(--muted)" font-size="10.5">1,03%+ (Chi so quoc te)</text>
+
+            <text x="330" y="246" fill="var(--fg)" font-size="11" font-weight="600">T. Rowe Price Intl Disc.</text>
+            <rect x="526" y="233" width="5" height="17" rx="2" fill="var(--success)"/>
+            <text x="538" y="246" fill="var(--muted)" font-size="10.5">0,69% (Tang truong)</text>
+
+            <text x="330" y="279" fill="var(--fg)" font-size="11" font-weight="600">iShares Core MSCI EAFE</text>
+            <rect x="526" y="266" width="4" height="17" rx="2" fill="var(--success)"/>
+            <text x="537" y="279" fill="var(--muted)" font-size="10.5">0,55% (ETF quoc te)</text>
+
+            <text x="330" y="312" fill="var(--warning)" font-size="11" font-weight="700">SEC 13F My (Pacer v.v.)</text>
+            <rect x="526" y="299" width="2" height="17" rx="1" fill="var(--warning)"/>
+            <text x="535" y="312" fill="var(--warning)" font-size="10.5" font-weight="700">~0,01% (Luu ky Euroclear SE)</text>
+          </svg>
+        </div>
+      </section>
+
+      <!-- SECTION 6B: SCENARIOS, EV & ACTION ZONES -->
+      <section id="sec-scenarios" class="section-card">
+        <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+        <p>
+          Hiệu chỉnh định giá 12 tháng đối với <strong>Munters (MTRS)</strong> trên tham chiếu thị giá mới nhất <strong>136,85 SEK</strong> (03/12/2026 16:51 CET), cân đối giữa dư địa chuyển hóa tồn đọng kỷ lục 27,85 tỷ SEK và rủi ro thực thi nhà máy tại Mỹ kèm đòn bẩy 3,4x.
+        </p>
+
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head">
+              <span class="scen-tag">Bear Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">105,00 SEK</span>
+              <span class="scen-delta">-23,3% vs. 136,85</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Trễ tiến độ nhà máy chiller Virginia kéo dài sang H1/2027; thuế quan ép biên Adj. EBITA DCT dưới <strong>9%</strong>.</li>
+              <li><strong>Chất xúc tác giảm:</strong> Tồn kho kẹt làm OCF tiếp tục âm, đòn bẩy <strong>3,4x ND/EBITDA</strong> gây áp lực tái cấp vốn.</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> ND/EBITDA vượt 3,5x-3,8x hoặc doanh thu quý dưới 4,8 tỷ SEK trong H1/2027.</li>
+            </ul>
+          </div>
+
+          <div class="scen-card scen-base">
+            <div class="scen-head">
+              <span class="scen-tag">Base Case</span>
+              <span class="scen-prob">Xác suất 50%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">180,00 SEK</span>
+              <span class="scen-delta">+31,5% vs. 136,85</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Backlog <strong>27,85 tỷ SEK</strong> chuyển hóa đều đặn trong 2027; biên DCT phục hồi lên vùng 13%-15%.</li>
+              <li><strong>Chất xúc tác:</strong> Đi đúng lộ trình CMD với <strong>Adjusted ROCE &gt;15%</strong>, OCF dương giúp giảm nợ ròng dưới <strong>2,5x</strong>.</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> Khách hàng AI Data Center giãn lịch nhận hàng CDU/CRAH sang năm 2028.</li>
+            </ul>
+          </div>
+
+          <div class="scen-card scen-bull">
+            <div class="scen-head">
+              <span class="scen-tag">Bull Case</span>
+              <span class="scen-prob">Xác suất 25%</span>
+            </div>
+            <div class="scen-price-row">
+              <span class="scen-price">225,00 SEK</span>
+              <span class="scen-delta">+64,4% vs. 136,85</span>
+            </div>
+            <ul class="scen-list">
+              <li><strong>Giả định lõi:</strong> Giải pháp làm mát chất lỏng cho AI Data Center tăng tốc, biên DCT vượt 16%-17%.</li>
+              <li><strong>Chất xúc tác:</strong> Liên doanh Lordan &amp; nhà máy Ý vận hành vượt công suất, tái định giá vượt mục tiêu đồng thuận <strong>~199 SEK</strong>.</li>
+              <li><strong>Ngưỡng gãy (Break):</strong> Thuế quan mới tại Mỹ hoặc cạnh tranh giá gay gắt từ Vertiv/Modine làm hẹp biên gộp.</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Giá trị Kỳ vọng (Weighted EV)</div>
+              <div class="scen-ev-v">172,50 SEK</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Dư địa vs. Giá Live (136,85 SEK)</div>
+              <div class="scen-ev-v" style="color:var(--success)">+26,1% Upside</div>
+            </div>
+            <div class="scen-ev-metric">
+              <div class="scen-ev-k">Tỷ lệ Reward / Risk (Bull / Bear)</div>
+              <div class="scen-ev-v">2,77x (Base/Bear: 1,35x)</div>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone scen-zone-buy">
+              <strong>Vùng Tích lũy mạnh: &lt;= 135 SEK</strong>
+              Sát vùng tham chiếu ban đầu (133,60 SEK) và đáy 52W (123,65 SEK); chia lệnh từng phần trước khi BCTC Q4 xác nhận OCF dương.
+            </div>
+            <div class="scen-zone scen-zone-hold">
+              <strong>Vùng Nắm giữ: 135 - 180 SEK</strong>
+              Thị giá hiện tại (136,85 SEK) ngay rìa dưới vùng Nắm giữ; nắm giữ chờ chuyển hóa backlog 27,85 tỷ SEK và giảm nợ &lt;3,0x.
+            </div>
+            <div class="scen-zone scen-zone-sell">
+              <strong>Vùng Chốt lời: &gt;= 205 SEK</strong>
+              Vượt đồng thuận ~199 SEK và tiệm cận Bull Case (225 SEK); hạ dần tỷ trọng nếu Book-to-Bill hạ nhiệt về dưới 1,1x.
+            </div>
+          </div>
+        </div>
+
+        <div class="scen-chart-wrap">
+          <div class="scen-chart-title">Sơ đồ Phân phối Kịch bản, Giá trị Kỳ vọng (EV) &amp; Vùng Hành động - MTRS (SEK)</div>
+          <svg id="svg-scenarios" viewBox="0 0 860 260" style="width:100%;height:auto;display:block;font-family:system-ui,-apple-system,sans-serif" role="img" aria-label="Sơ đồ kịch bản giá MTRS">
+            <rect x="0" y="0" width="860" height="260" rx="10" fill="var(--bg-card)" stroke="var(--border)"/>
+            <text x="24" y="28" fill="var(--fg)" font-size="14" font-weight="800">KICH BAN 12 THANG &amp; GIA TRI KY VONG (EV) - MUNTERS (MTRS)</text>
+            <text x="24" y="45" fill="var(--muted)" font-size="11">Tham chieu Live 03/12/2026: 136,85 SEK | Weighted EV = 172,50 SEK (+26,1%)</text>
+
+            <text x="24" y="77" fill="var(--error)" font-size="11.5" font-weight="700">Bear Case (25%)</text>
+            <rect x="195" y="64" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="64" width="223" height="16" rx="3" fill="var(--error)"/>
+            <text x="426" y="76" fill="var(--error)" font-size="11" font-weight="700">105,00 SEK (-23,3%)</text>
+
+            <text x="24" y="101" fill="var(--fg)" font-size="11.5" font-weight="800">Gia Live (03/12)</text>
+            <rect x="195" y="88" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="88" width="290" height="16" rx="3" fill="var(--fg)"/>
+            <text x="493" y="100" fill="var(--fg)" font-size="11" font-weight="800">136,85 SEK (+2,4% vs 29/11)</text>
+
+            <text x="24" y="125" fill="var(--warning)" font-size="11.5" font-weight="700">Weighted EV (100%)</text>
+            <rect x="195" y="112" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="112" width="366" height="16" rx="3" fill="var(--warning)"/>
+            <text x="569" y="124" fill="var(--warning)" font-size="11" font-weight="700">172,50 SEK (+26,1%)</text>
+
+            <text x="24" y="149" fill="var(--primary)" font-size="11.5" font-weight="700">Base Case (50%)</text>
+            <rect x="195" y="136" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="136" width="382" height="16" rx="3" fill="var(--primary)"/>
+            <text x="585" y="148" fill="var(--primary)" font-size="11" font-weight="700">180,00 SEK (+31,5%)</text>
+
+            <text x="24" y="173" fill="var(--success)" font-size="11.5" font-weight="700">Bull Case (25%)</text>
+            <rect x="195" y="160" width="530" height="16" rx="3" fill="var(--bg-subtle)"/>
+            <rect x="195" y="160" width="477" height="16" rx="3" fill="var(--success)"/>
+            <text x="680" y="172" fill="var(--success)" font-size="11" font-weight="700">225,00 SEK (+64,4%)</text>
+
+            <rect x="24" y="196" width="268" height="48" rx="6" fill="var(--success-soft)" stroke="var(--success)"/>
+            <text x="158" y="216" text-anchor="middle" fill="var(--success)" font-size="11.5" font-weight="800">TICH LUY MANH: &lt;= 135 SEK</text>
+            <text x="158" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">Giai ngan tung phan quanh day 52W</text>
+
+            <rect x="298" y="196" width="268" height="48" rx="6" fill="var(--primary-soft)" stroke="var(--primary)"/>
+            <text x="432" y="216" text-anchor="middle" fill="var(--primary)" font-size="11.5" font-weight="800">NAM GIU: 135 - 180 SEK</text>
+            <text x="432" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">Gia Live 136,85 o mep duoi (+26,1% EV)</text>
+
+            <rect x="572" y="196" width="264" height="48" rx="6" fill="var(--warning-soft)" stroke="var(--warning)"/>
+            <text x="704" y="216" text-anchor="middle" fill="var(--warning)" font-size="11.5" font-weight="800">CHOT LOI: &gt;= 205 SEK</text>
+            <text x="704" y="233" text-anchor="middle" fill="var(--muted)" font-size="10">Vuot dong thuan ~199 SEK, sat Bull 225</text>
+          </svg>
         </div>
       </section>
 
@@ -1635,7 +2148,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"mtrs","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"mtrs","ticker":"MTRS","symbol":"MTRS.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":136.85,"prevClose":136,"changeAbs":0.85,"changePct":0.62,"quoteEpoch":1796313070,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":123.65,"week52High":212.4,"basePrice":133.6,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":2.43},"googl":null,"abbn":null};
+  var fallback = {"key":"mtrs","fetchedAtCET":"03/12/2026 19:09 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"mtrs","ticker":"MTRS","symbol":"MTRS.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":136.95,"prevClose":136,"changeAbs":0.95,"changePct":0.7,"quoteEpoch":1796315378,"quoteTimeCET":"03/12/2026 17:29 CET","quoteTimeLocal":"03/12/2026 17:29 CET","quoteHourLocal":"17:29 CET","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":123.65,"week52High":212.4,"basePrice":133.6,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":2.51},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
