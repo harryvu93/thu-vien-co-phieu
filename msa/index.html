@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mineros S.A. (MSA): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Mineros S.A. (MSA) · Khai khoáng &amp; Kim loại</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>MINEROS S.A. (TOR: MSA): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nhà sản xuất vàng Mỹ Latinh có lịch sử từ năm 1974 đang giao dịch tại 7,72 CAD (P/E Trailing 6,95x, EV/EBITDA 5,28x) với doanh thu TTM tăng +42,5% lên 1,10 tỷ USD, nhưng dòng tiền tự do TTM bất ngờ âm -89,35 triệu USD do hàng tồn kho phình to lên 322,19 triệu USD và nợ vay nhảy vọt lên 127,74 triệu USD giữa rủi ro địa chính trị Colombia - Nicaragua.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="msa">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (TSX: MSA)</div>
+      <div class="mpb-v"><span id="mpb-price">7,70 CAD</span><span id="mpb-chg" class="mpb-pill pos">+0,24 CAD / +3,22%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 7,46 CAD</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:11 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:11 EST · Trong phiên TSX</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">4,38 CAD - 10,52 CAD</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:11 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">7,72 CAD (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,3% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">MSA: 7,72 CAD · Vốn hóa 2,28B CAD</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Khai thác Vàng Mỹ Latinh - Phù sa &amp; Hợp tác Khai thác Thủ công (Latin American Gold Mining - Alluvial &amp; Artisanal-Integrated)</span> <span class="chip">8 Huyền thoại: 6,0/10</span> <span class="chip">EV Trọng số: 8,70 CAD (+12,7%)</span> <span class="chip">Giá hiện tại / Vốn hóa (TSX): 7,72 CAD / 2,28 tỷ CAD</span> <span class="chip">Định giá (Trailing vs Forward): P/E 6,95x / Fwd P/E 8,27x</span> <span class="chip">Quy mô &amp; Biên Lợi nhuận (TTM): DT 1,10 tỷ USD / EBITDA 423,25 triệu USD</span> <span class="chip">Sinh lời &amp; Nghịch lý Dòng tiền (TTM): ROE 38,96% / FCF -89,35 triệu USD</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Thành lập năm 1974, đặt trụ sở tại Medellin (Colombia) và hoạt động như công ty con dưới quyền chi phối của Sun Valley Investments AG, Mineros S.A. (TSX: MSA) là doanh nghiệp khai thác vàng quy mô trung bình tại Trung và Nam Mỹ. Tài sản cốt lõi của công ty gồm hai trụ cột vận hành khác biệt: (1) Mỏ vàng phù sa Nechi (473 km2 tại Lower Cauca, Antioquia, Colombia) khai thác vàng tự do bằng tàu hút và gầu ngoạm trên ao khép kín kết hợp tuyển trọng lực hoàn toàn không sử dụng thủy ngân hay xyanua, đồng thời tự chủ nguồn thủy điện; và (2) Mỏ Hemco (2.270 ha tại Bonanza, Nicaragua) kết hợp khai thác công nghiệp với mô hình đối tác thu mua và chế biến quặng từ thợ mỏ thủ công (Bonanza Model). Ngoài ra, Mineros đang phát triển dự án Porvenir tại Nicaragua (vừa công bố nghiên cứu tiền khả thi PFS cập nhật cuối tháng 3/2026), dự án La Pepa tại Chile và quyền chọn thăm dò 100% tại Tolima, Colombia. Nhờ chu kỳ giá vàng thuận lợi và sản lượng mở rộng, doanh thu TTM nhảy vọt +42,5% YoY lên 1.098,74 triệu USD, biên hoạt động đạt 34,18% và ROE đạt 38,96%.</p>
+<p>Định giá, dòng tiền và tỷ lệ Lợi nhuận/Rủi ro: Trên bề mặt bảng giá tại TSX (7,72 CAD, vốn hóa 2,28 tỷ CAD), MSA trông giống một món hời giá trị sâu với P/E Trailing 6,95x, EV/EBITDA 5,28x và giá mục tiêu trung bình của 2 chuyên gia ở 12,76 CAD (+65%). Tuy nhiên, kiểm toán dòng tiền cho thấy tín hiệu cảnh báo nghiêm trọng: trong khi FY2024 và FY2025 tạo dòng tiền tự do (FCF) dương lần lượt +84,36 triệu USD và +70,18 triệu USD, thì sang 9 tháng đầu năm 2026, dòng tiền hoạt động TTM đảo chiều sang âm -2,71 triệu USD và FCF TTM âm -89,35 triệu USD bất chấp lợi nhuận ròng kế toán cao kỷ lục. Nguyên nhân trực tiếp nằm ở hàng tồn kho phình to +658% từ 42,50 triệu USD (Q4/2025) lên 322,19 triệu USD (Q3/2026), kéo nợ vay từ 15,40 triệu USD lên 127,74 triệu USD trước khi công ty ký thêm hạn mức tín dụng 250 triệu USD cuối tháng 11/2026. Kết hợp với rủi ro chính trị tại Nicaragua - Colombia và lượng cổ phiếu trôi nổi nhỏ (29,7%), kịch bản cơ sở cho Weighted EV ở 8,70 CAD (+12,7% kỳ vọng tăng giá), đòi hỏi giải ngân thận trọng và chỉ tăng tỷ trọng khi tồn kho giải phóng thành tiền mặt thực.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Khai khoáng &amp; Kim loại</strong> · Sub-sector: <strong>Khai thác Vàng Mỹ Latinh - Phù sa &amp; Hợp tác Khai thác Thủ công (Latin American Gold Mining - Alluvial &amp; Artisanal-Integrated)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>NONE</strong> (Target Mean: 12,76 CAD, High: 13,51 CAD, Low: 12,01 CAD).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Giá thành Duy trì Toàn phần (Gold AISC - $/oz) &amp; Chi phí Quặng Thủ công</strong></td><td>Biên gộp TTM 43,36% | Biên EBIT 34,18% (tăng mạnh so với 28,03% FY24)</td><td>Trung bình ngành khai thác vàng trung cấp Mỹ Latinh dao động AISC quanh 1.250 - 1.550 USD/oz; mô hình thu mua quặng thủ công tại Hemco biến động theo giá vàng</td><td class="text-warn">Khi giá vàng tăng mạnh trong năm 2026, biên gộp của MSA nới rộng lên 43,36%, nhưng đặc thù thu mua quặng từ thợ mỏ thủ công tại Nicaragua khiến giá đầu vào tự động neo theo giá vàng thế giới, làm giảm đòn bẩy biên lợi nhuận nếu giá vàng hạ nhiệt.</td></tr><tr><td><strong>Chuyển hóa Dòng tiền (OCF/FCF) &amp; Vòng quay Hàng tồn kho</strong></td><td>OCF TTM -2,71 triệu USD | FCF TTM -89,35 triệu USD | Tồn kho Q3/26 322,19 triệu USD</td><td>Doanh nghiệp khai thác vàng lành mạnh ở đỉnh giá vàng phải chuyển hóa tối thiểu 60% - 80% EBITDA thành OCF và giữ tồn kho ổn định dưới 10% doanh thu năm</td><td class="text-neg">Tồn kho tăng vọt gấp 7,6 lần trong 9 tháng (từ 42,50 triệu lên 322,19 triệu USD, tương đương ~29% doanh thu TTM) và phải thu tăng lên 81,51 triệu USD đã hút cạn dòng tiền hoạt động, biến năm 2026 từ cỗ máy in tiền thành năm thâm hụt tiền mặt.</td></tr><tr><td><strong>Rủi ro Pháp lý, Thuế &amp; Địa chính trị (Colombia &amp; Nicaragua)</strong></td><td>Tài sản sản xuất chính tập trung tại Antioquia (Colombia) &amp; Bonanza (Nicaragua)</td><td>Đa dạng hóa địa bàn tại các khu vực pháp lý xếp hạng Fraser Institute ổn định (Canada, Úc, Mỹ) thường được trả P/E 12x - 16x; Mỹ Latinh chịu chiết khấu 30% - 50%</td><td class="text-neg">Nicaragua đối mặt rủi ro trừng phạt quốc tế và thay đổi tiền bản quyền/giấy phép mỏ, trong khi vùng Lower Cauca (Colombia) tiềm ẩn rủi ro an ninh và khai thác trái phép lấn chiếm khu vực mỏ.</td></tr><tr><td><strong>Đòn bẩy Dự án Tăng trưởng (Porvenir, La Pepa) &amp; Thanh khoản Tín dụng</strong></td><td>Nợ vay Q3/26 127,74 triệu USD (tăng từ 15,40 triệu FY25) | Hạn mức tín dụng mới 250 triệu USD (11/2026)</td><td>Duy trì Net Cash hoặc Net Debt/EBITDA &lt; 0,5x trước chu kỳ xây dựng mỏ mới để tránh rủi ro pha loãng khi giá vàng điều chỉnh</td><td class="text-warn">Công ty đã đảo chiều từ Net Cash +92,61 triệu USD cuối 2025 sang Net Debt -66,28 triệu USD (TTM) và vừa thu xếp 250 triệu USD tín dụng để tài trợ dự án, làm tăng độ nhạy với lãi suất và tiến độ thương mại hóa Porvenir.</td></tr><tr><td><strong>Thực hành ESG &amp; Lợi thế Năng lượng Sạch tại Nechi</strong></td><td>Tuyển trọng lực 100% không thủy ngân/xyanua tại Nechi | Sở hữu thủy điện tự cung</td><td>Giảm thiểu rủi ro sự cố hồ thải hóa chất và ổn định chi phí điện năng giúp hạn chế gián đoạn giấy phép môi trường</td><td class="text-pos">Công nghệ tàu hút kết hợp tuyển trọng lực không hóa chất độc hại cùng hạ tầng thủy điện nội bộ tại Colombia tạo lợi thế chi phí cấu trúc và hồ sơ ESG tốt hơn hẳn các mỏ lộ thiên dùng xyanua truyền thống.</td></tr><tr><td><strong>Chiết khấu Định giá Chu kỳ vs Rủi ro Thanh khoản Cổ phiếu</strong></td><td>EV/EBITDA 5,28x | Forward P/E 8,27x &gt; Trailing 6,95x | Float 87,90 triệu CP (29,7%)</td><td>Các nhà sản xuất vàng nhỏ ở vùng rủi ro cao thường bị chiết khấu bội số sâu và dễ kẹt thanh khoản khi dòng tiền ETF đảo chiều</td><td class="text-warn">Forward P/E cao hơn Trailing P/E cho thấy thị trường dự phóng lợi nhuận có xu hướng chuẩn hóa giảm từ đỉnh 2026, trong khi lượng float hạn chế do Sun Valley kiểm soát khuếch đại biên độ giảm khi thị trường bán tháo.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Khai thác Vàng Mỹ Latinh mang những đặc thù kinh tế và rủi ro hoàn toàn khác biệt so với các mỏ vàng Bắc Mỹ hay Úc. Theo kỷ luật Section 9, nhà đầu tư không thể chỉ nhìn vào chi phí khai thác bề nổi hay P/E kế toán mà phải bóc tách ba tầng giá trị: (1) Cấu trúc AISC ($/oz) thực tế theo từng loại hình mỏ: Mỏ phù sa Nechi (Colombia) vận hành bằng tàu hút và tuyển trọng lực không dùng thủy ngân hay xyanua, lại có thủy điện tự chủ giúp chi phí tiền mặt rất cạnh tranh và ổn định; ngược lại, khu phức hợp Hemco (Nicaragua) phụ thuộc đáng kể vào mô hình thu mua quặng từ thợ mỏ thủ công (artisanal mining partnership), khiến chi phí mua quặng đầu vào biến động đồng pha với giá vàng thế giới và tạo độ trễ/đọng vốn lưu động rất lớn khi tích trữ quặng chế biến. (2) Rủi ro pháp lý và chính trị địa bàn (Jurisdictional Discount): Hoạt động song song tại Nicaragua (rủi ro trừng phạt địa chính trị và chính sách thuế/tiền bản quyền khai khoáng) và Lower Cauca, Colombia (rủi ro an ninh nông thôn, khai thác lậu và cải cách thuế) là lý do cấu trúc khiến cổ phiếu luôn bị thị trường TSX chiết khấu bội số sâu so với các nhà sản xuất cùng quy mô ở Canada. (3) Chu kỳ tái đầu tư thay thế trữ lượng: Các dự án như Porvenir (Nicaragua), La Pepa (Chile) và Tolima (Colombia) đòi hỏi dòng vốn CapEx lớn và kéo dài nhiều năm, do đó kiểm soát vốn lưu động để bảo vệ FCF là điều kiện sống còn trước khi bước vào chu kỳ vay nợ xây mỏ mới.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>7,0x / 8,3x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>5,3x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>2,33x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>39,0%</strong><span>ROA: 24,7%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$61,5M</strong><span>Nợ: $127,7M</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>18,6%</strong><span>Current Ratio: 1,66x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại thời điểm kết thúc Q3/2026 (30/09/2026), bảng cân đối kế toán của Mineros S.A. ghi nhận sự dịch chuyển cấu trúc rất đáng lưu ý bằng đồng USD (đồng tiền báo cáo tài chính, khác với đồng CAD giao dịch trên TSX): tiền mặt giảm một nửa từ 108,01 triệu USD cuối FY2025 xuống còn 54,03 triệu USD (số liệu TTM gần nhất phục hồi nhẹ lên 61,45 triệu USD), trong khi tổng nợ vay tăng gấp 8,3 lần từ 15,40 triệu USD cuối FY2025 lên 127,74 triệu USD. Theo đó, doanh nghiệp đã chuyển từ vị thế tiền mặt ròng (Net Cash) +92,61 triệu USD cuối năm 2025 sang nợ ròng (Net Debt) -73,70 triệu USD tại Q3/2026 (hoặc -66,28 triệu USD theo số liệu tiền mặt TTM). Tổng vốn chủ sở hữu đạt 685,82 triệu USD (D/E 18,63%), tỷ lệ thanh toán hiện hành Current Ratio đạt 1,662x nhưng tỷ lệ thanh toán nhanh Quick Ratio chỉ còn 0,593x. Nguyên nhân khiến Quick Ratio xuống thấp dưới ngưỡng an toàn 1,0x của Graham là vì tới 322,19 triệu USD tài sản ngắn hạn đang nằm kẹt ở hàng tồn kho (tăng +658% từ mức 42,50 triệu USD cuối FY2025) và 81,51 triệu USD ở khoản phải thu. Thêm vào đó, tin tức ngày 26/11/2026 xác nhận Mineros vừa thu xếp hạn mức tín dụng 250 triệu USD để tài trợ các dự án khai thác vàng, cho thấy nhu cầu vốn ngoại sinh đang tăng tốc mạnh.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Bức tranh kết quả kinh doanh và dòng tiền cho thấy sự phân kỳ cực lớn cần kiểm toán kỹ theo nguyên tắc Graham. Về mặt doanh thu và lợi nhuận kế toán, tăng trưởng rất ấn tượng: doanh thu từ 414,94 triệu USD (FY22) lên 447,29 triệu USD (FY23), 538,57 triệu USD (FY24), 799,67 triệu USD (FY25) và bứt phá lên 1.098,74 triệu USD trong TTM gần nhất (+42,5% YoY). Biên hoạt động đạt 34,18%, EBITDA TTM đạt 423,25 triệu USD và tổng lợi nhuận ròng 3 quý đầu năm 2026 đạt 222,29 triệu USD (TTM đạt 231,70 triệu USD). Thế nhưng dòng máu tiền mặt lại đi ngược chiều hoàn toàn: sau khi tạo FCF dương +84,36 triệu USD (FY24) và +70,18 triệu USD (FY25, dù CapEx đã tăng lên -128,28 triệu USD), bước sang năm 2026 dòng tiền hoạt động TTM rơi xuống mức âm -2,71 triệu USD và FCF TTM âm -89,35 triệu USD (Q1/26 FCF -70,18 triệu; Q2/26 +14,33 triệu; Q3/26 -39,80 triệu USD). Toàn bộ lợi nhuận kế toán năm 2026 về thực chất đã bị hút vào mở rộng vốn lưu động (+279,69 triệu USD hàng tồn kho và +48,30 triệu USD phải thu trong 9 tháng). Nhà đầu tư cần làm rõ lượng tồn kho 322,19 triệu USD này là vàng thỏi/quặng chưa xuất bán, quặng thu mua từ thợ thủ công tại Hemco đang tích trữ, hay thay đổi phân loại tài sản dự án.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền của Mineros đặc biệt nhạy cảm với ba biến số đầu vào: (1) Biên lợi nhuận hoạt động chuẩn hóa qua chu kỳ giá vàng (nếu dùng mức đỉnh TTM 34,18% thay vì mức chuẩn hóa dài hạn 26,0%, giá trị định giá sẽ bị thổi phồng quá mức vì doanh thu năm 2022-2024 trước đó chỉ đạt biên EBIT 24% - 28%); (2) Suất chiết khấu WACC phản ánh rủi ro quốc gia Colombia và Nicaragua (10,5% so với 8% - 9% ở Bắc Mỹ); và (3) Tốc độ giải phóng 322,19 triệu USD hàng tồn kho thành dòng tiền tự do thực tế. Khi giả định doanh thu nền 1,10 tỷ USD, tăng trưởng 4,0%/năm, biên EBIT chuẩn hóa 26,0%, thuế suất hiệu dụng Mỹ Latinh 32,0%, WACC 10,5% và P/E mục tiêu thận trọng 9,0x (trừ nợ ròng 0,066 tỷ USD trên 295,78 triệu cổ phiếu), mỗi mức giảm 300 bps của biên EBIT hoặc mỗi mức tăng 1% của WACC sẽ kéo giá trị hợp lý giảm 12% - 18%, dễ dàng đẩy cổ phiếu về vùng 5,00 - 5,50 CAD nếu giá vàng đảo chiều.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>$182,4M</td><td>41,1%</td><td>$67,4M (37,0%)</td><td class="text-pos">$43,5M</td><td>N/A</td><td>$38,8M</td></tr><tr><td><strong>09/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>$260,7M</td><td>40,5%</td><td>$42,3M (16,2%)</td><td class="text-pos">$9,4M</td><td>N/A</td><td>$15,9M</td></tr><tr><td><strong>03/2026</strong></td><td>$291,8M</td><td>48,9%</td><td>$135,2M (46,3%)</td><td class="text-pos">$87,7M</td><td>N/A</td><td>-$70,2M</td></tr><tr><td><strong>06/2026</strong></td><td>$267,0M</td><td>36,4%</td><td>$86,5M (32,4%)</td><td class="text-pos">$45,1M</td><td>N/A</td><td>$14,3M</td></tr><tr><td><strong>09/2026</strong></td><td>$279,2M</td><td>48,0%</td><td>$125,3M (44,9%)</td><td class="text-pos">$89,5M</td><td>N/A</td><td>-$39,8M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','msa-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','msa-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$414,9M</td><td>$100,8M</td><td>$4,5M</td><td>$16,2M</td><td>$49,8M / $47,0M</td><td>$346,6M</td></tr><tr><td><strong>FY 2023</strong></td><td>$447,3M</td><td>$117,3M</td><td>$17,2M</td><td>$38,7M</td><td>$57,1M / $32,8M</td><td>$345,6M</td></tr><tr><td><strong>FY 2024</strong></td><td>$538,6M</td><td>$151,0M</td><td>$86,6M</td><td>$84,4M</td><td>$96,4M / $25,9M</td><td>$408,6M</td></tr><tr><td><strong>FY 2025</strong></td><td>$799,7M</td><td>$242,9M</td><td>$145,0M</td><td>$70,2M</td><td>$108,0M / $15,4M</td><td>$513,9M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','msa-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','msa-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Theo khung lọc kép của Warren Buffett, Mineros sở hữu một lợi thế chi phí cục bộ đáng chú ý tại mỏ phù sa Nechi (Colombia): khai thác bằng tàu hút trên vùng trầm tích rộng 473 km2 không cần nổ mìn hầm lò tốn kém hay sử dụng hóa chất xyanua/thủy ngân, đồng thời sở hữu nguồn thủy điện nội bộ giúp giữ chi phí năng lượng thấp và độc lập lưới điện. Dù vậy, trên tổng thể tập đoàn, con hào kinh tế chỉ ở mức hẹp do hai rào cản cấu trúc: thứ nhất, vàng là hàng hóa đồng nhất hoàn toàn không có quyền định giá bán đầu ra; thứ hai, mảng Hemco tại Nicaragua phụ thuộc vào nguồn quặng mua từ thợ mỏ thủ công khiến chi phí đầu vào tăng theo giá vàng. Tỷ suất ROE TTM 38,96% và ROA 24,66% mang tính chu kỳ cao theo cơn sốt giá vàng năm 2026 và cần được chiết khấu khi tính toán công suất tạo lợi nhuận bền vững dài hạn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Mineros là đại diện điển hình của nhóm Cổ phiếu Chu kỳ (Cyclical) trong phân loại của Peter Lynch. Tỷ số P/E Trailing 6,95x cùng tăng trưởng doanh thu +42,5% dễ tạo cám dỗ đây là cổ phiếu tăng trưởng nhanh giá siêu rẻ. Tuy nhiên, chi tiết Forward P/E đạt 8,27x (cao hơn P/E quá khứ 6,95x) là dấu hiệu kinh điển mà Lynch luôn cảnh báo ở nhóm tài nguyên: thị trường và giới phân tích đang chiết khấu trước kịch bản lợi nhuận lập đỉnh chu kỳ hoặc chịu áp lực chi phí/lãi vay khi mở rộng dự án mới. Dư địa tăng trưởng sản lượng dài hạn phụ thuộc vào khả năng chuyển hóa dự án Porvenir (Nicaragua), Tolima (Colombia) và La Pepa (Chile) thành các mỏ sinh lời thực sự mà không làm phình nợ vay quá mức.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Dưới sự dẫn dắt của CEO Daniel Henao Villamil, CFO Natalia Correa Martinez và Cố vấn Kỹ thuật trưởng Michael Doyle sau khi Sun Valley Investments AG trở thành cổ đông kiểm soát, ban lãnh đạo đã thúc đẩy mạnh mẽ chiến lược mở rộng trữ lượng và tối ưu hóa vận hành: công bố cập nhật PFS dự án Porvenir tại Nicaragua (03/2026), hợp tác với Trung tâm Vikram Sodhi về khai thác ứng dụng AI (04/2026) và thu xếp gói tín dụng 250 triệu USD (11/2026) cho chu kỳ phát triển tiếp theo. Điểm trừ theo chuẩn Philip Fisher là mức độ minh bạch thông tin quản trị trên dữ liệu công khai còn hạn chế (thù lao và độ tuổi phần lớn ban điều hành chưa công bố đầy đủ trong bộ dữ liệu TSX), đồng thời ban lãnh đạo cần giải trình rõ ràng hơn với cổ đông thiểu số về nguyên nhân khiến hàng tồn kho nhảy vọt lên 322,19 triệu USD và OCF âm trong năm 2026.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Mineros chịu tác động giao thoa mạnh mẽ từ chu kỳ vĩ mô và chính sách toàn cầu: (1) Lãi suất thực tại Mỹ và tâm lý trú ẩn quyết định chu kỳ giá vàng giao ngay - động lực chính đằng sau doanh thu 1,10 tỷ USD hiện tại; (2) Rủi ro tỷ giá kép khi báo cáo tài chính bằng USD, chi phí nội địa phát sinh một phần bằng Peso Colombia (COP) và Cordoba Nicaragua, còn cổ phiếu niêm yết bằng CAD trên sàn Toronto (Beta 1,235); và (3) Rủi ro chế độ và địa chính trị tại Nicaragua (nơi các lệnh trừng phạt phương Tây hoặc thay đổi chính sách thuế khai khoáng có thể ảnh hưởng trực tiếp tới khả năng tài trợ vốn và xuất khẩu vàng) cùng các quy định thuế môi trường tại Colombia.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Lịch sử tồn tại liên tục từ năm 1974 (hơn 5 thập kỷ tại vùng mỏ Colombia) chứng tỏ Mineros có bản lĩnh vận hành vượt qua nhiều chu kỳ suy thoái giá hàng hóa và bất ổn khu vực. Chính sách cổ tức khiêm tốn (tỷ suất 1,91%, tỷ lệ chi trả chỉ 12,5% lợi nhuận) giúp doanh nghiệp giữ lại phần lớn thặng dư để tái đầu tư. Tuy nhiên, việc chuyển từ Net Cash +92,61 triệu USD cuối 2025 sang Net Debt -66,28 triệu USD cùng hạn mức nợ mới 250 triệu USD đã thu hẹp đáng kể khoảng trống cho sai số. Biên độ dao động giá 52 tuần từ 4,38 đến 10,52 CAD nhắc nhở rằng cổ phiếu vàng vốn hóa trung bình với lượng float nhỏ có thể sụt giảm 30% - 40% rất nhanh khi tâm lý thị trường đảo chiều.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Đội ngũ điều hành cốt lõi của Mineros S.A. hiện gồm CEO &amp; President Daniel Henao Villamil, CFO Natalia Correa Martinez, Cố vấn Kỹ thuật trưởng Michael Doyle M.Sc., Phó Chủ tịch Quan hệ Nhà đầu tư Elizabeth Ann Wilkinson (59 tuổi), Phó Chủ tịch Pháp chế Martha Socha Penaloza, Phó Chủ tịch Nhân sự &amp; Truyền thông Luis Felipe Ramirez, Phó Chủ tịch Thăm dò Carlos David Rios Restrepo và Phó Chủ tịch Phát triển Bền vững Marcela Castillo (bộ dữ liệu chưa ghi nhận chi tiết thù lao bằng tiền mặt cho các vị trí này). Đặc điểm quản trị chi phối toàn bộ luận điểm đầu tư là Mineros hoạt động như công ty con của Sun Valley Investments AG, khiến tỷ lệ trôi nổi (free float) chỉ còn 87,90 triệu trên tổng số 295,78 triệu cổ phiếu (tương đương 29,7%). Cấu trúc cổ đông cô đặc giúp cổ đông lớn định hướng chiến lược phát triển mỏ dài hạn và thực hiện các thương vụ tài trợ vốn lớn (như hạn mức tín dụng 250 triệu USD), nhưng đồng thời tạo ra rủi ro bất cân xứng quyền lợi cho cổ đông nhỏ lẻ và tính thanh khoản mỏng trên sàn TSX.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Daniel Henao Villamil</strong></td><td>CEO &amp; President</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Natalia Correa Martínez</strong></td><td>Chief Financial Officer</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Michael  Doyle M.Sc.</strong></td><td>Chief Technical Advisor</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Elizabeth Ann Wilkinson</strong></td><td>Vice President of Investor Relations</td><td>59</td><td>N/A</td></tr><tr><td><strong>Ms. Martha Socha Penaloza</strong></td><td>Vice President of Legal</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Luis Felipe Rami´rez</strong></td><td>Vice President of Human Resources &amp; Communications</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-26T13:38:33</strong> (Mining Technology): Mineros secures $250m in credit to fund gold mining projects</li><li><strong>2026-04-28T10:26:47</strong> (MT Newswires): Mineros Partners with Vikram Sodhi Center for AI-Enabled Mining</li><li><strong>2026-03-31T13:03:48</strong> (MT Newswires): Mineros Provides Results of Updated Prefeasibility Study for Porvenir Project in Nicaragua</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu định chế/chiến lược chiếm 74,82% tổng cổ phần (80,50% lượng free-float qua 39 tổ chức) và nội bộ nắm 7,05%, phản ánh cơ cấu cô đặc dưới sự kiểm soát của Sun Valley Investments AG</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">74,82% (80,50% free-float, 39 tổ chức)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">7,05%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Cổ đông công ty mẹ Sun Valley Investments AG giữ quyền kiểm soát chi phối; trong nhóm quỹ tương hỗ và ETF báo cáo đến Q3/2026, hai vị thế lớn nhất là U.S. Global Investors Gold and Precious Metals Fund (0,83%, 2,50 triệu CP) và VanEck Junior Gold Miners ETF (0,80%, 2,40 triệu CP).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr><td colspan="5">Tổ chức ngoài Mỹ niêm yết sở hữu theo sổ cổ đông Euroclear / địa phương (Tổng định chế: 74,82% (80,50% free-float, 39 tổ chức); Nội bộ: 7,05%).</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','msa-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','msa-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>U.S. GLOBAL INVESTORS FUNDS-USGI Gold and Precious Metals Fund:</strong> 0,83% (2,50M cp)</li><li><strong>VanEck ETF Trust-VanEck Junior Gold Miners ETF:</strong> 0,80% (2,40M cp)</li><li><strong>American Century Quantitative Equity Funds, Inc.-GLOBAL GOLD FUND:</strong> 0,34% (1,02M cp)</li><li><strong>iShares, Inc.-iShares Core MSCI Emerging Markets ETF:</strong> 0,31% (914,7K cp)</li><li><strong>GLOBAL X FUNDS-Global X MSCI Colombia ETF:</strong> 0,29% (867,1K cp)</li><li>Do Mineros S.A. niêm yết chính tại sàn Toronto (TSX: MSA.TO) dưới quyền chi phối của Sun Valley Investments AG, bảng thống kê 13F thuần Mỹ trống và dòng vốn tổ chức quốc tế thể hiện rõ nhất qua các quỹ ETF vàng và thị trường mới nổi.</li><li>Chiều mua ròng ghi nhận sự gia tăng mạnh mẽ từ các quỹ ETF chỉ số ngành vàng và EM trong Q3/2026: VanEck Junior Gold Miners ETF tăng +100% lên 2,40 triệu CP (0,80%), Sprott Junior Gold Miners ETF tăng +100% lên 883.000 CP (0,29%) và iShares Core MSCI Emerging Markets ETF tăng vọt lên 914.733 CP (0,31%), trong khi USGI Gold and Precious Metals Fund giữ nguyên 2,50 triệu CP (0,83%).</li><li>Ở chiều ngược lại, một số quỹ chủ động và giá trị lại thực hiện chốt lời hoặc hạ tỷ trọng: Cambria Global Value ETF giảm mạnh -65,40% (còn 760.742 CP tại 31/10/2026), American Century Global Gold Fund giảm -22,15% (còn 1,02 triệu CP) và Global X MSCI Colombia ETF giảm -5,77% (còn 867.138 CP).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Lượng cổ phiếu tự do chuyển nhượng thực tế chỉ khoảng 87,90 triệu cổ phiếu và phần lớn đã bị các quỹ ETF chỉ số vàng/EM khóa giữ, tạo lực đỡ kỹ thuật khi dòng tiền ETF hút vốn vào nhóm Junior Gold Miners nhưng cũng khiến biến động giá giật cục mạnh nếu các quỹ chủ động tiếp tục bán ra.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá DCF/P/E chuẩn hóa chu kỳ bằng USD quy đổi sang CAD (doanh thu nền 1,10 tỷ USD, biên EBIT chuẩn hóa 26,0%, thuế suất 32,0%, WACC 10,5% cho rủi ro Mỹ Latinh, P/E mục tiêu 9,0x, trừ nợ ròng 66,28 triệu USD trên 295,78 triệu cổ phiếu), đối chiếu với bội số EV/EBITDA ngành vàng Mỹ Latinh (4,5x - 6,5x).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="20" step="0.1" value="1.1" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="1.1" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="26.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="26.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="32.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="32.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="9.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="9.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="4.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="4.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="147.9" max="443.7" step="1" value="295.8" /><input type="number" class="sim-num" id="num-sh" step="1" value="295.8" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -0,07B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">5,20 CAD</span><span class="scen-delta">-32,6% vs. 7,72 CAD</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá vàng hạ nhiệt rõ rệt từ vùng đỉnh 2026 trong khi chi phí thu mua quặng thủ công tại Hemco giữ ở mức cao, biên EBIT co hẹp về dưới 20%. Lượng tồn kho 322,19 triệu USD chậm chuyển hóa thành tiền mặt buộc doanh nghiệp rút sâu hạn mức tín dụng 250 triệu USD ở lãi suất cao, hoặc Nicaragua/Colombia siết chặt thuế và giấy phép khai khoáng. Bội số bị chiết khấu về vùng ~6x lợi nhuận chuẩn hóa (tiệm cận đáy 52 tuần 4,38 CAD).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo các quý tiếp theo tiếp tục ghi nhận OCF/FCF âm, nợ ròng vượt 150 triệu USD hoặc xuất hiện gián đoạn vận hành/trừng phạt mới tại Nicaragua.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá vàng giảm sâu hơn 15% - 20% kèm hàng tồn kho vẫn neo trên 300 triệu USD qua hai quý liên tiếp.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">8,80 CAD</span><span class="scen-delta">+14,0% vs. 7,72 CAD</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá vàng duy trì mặt bằng hỗ trợ giúp Nechi và Hemco giữ sản lượng ổn định, biên EBIT chuẩn hóa về vùng hợp lý 25% - 26% (thấp hơn đỉnh TTM 34,18%). Quan trọng nhất, lượng tồn kho 322,19 triệu USD từng bước được thương mại hóa đưa OCF và FCF năm 2027 quay lại vùng dương (+100 đến +150 triệu USD), đủ tài trợ tiến độ Porvenir và duy trì tỷ lệ nợ lành mạnh. Cổ phiếu được định giá lại lên vùng ~9,5x lợi nhuận chuẩn hóa (vẫn chiết khấu lớn so với mục tiêu 12,76 CAD của 2 chuyên gia do rủi ro địa bàn).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Giải phóng rõ rệt tồn kho và khoản phải thu trong các quý tới, đưa FCF dương trở lại cùng tiến độ kỹ thuật khả quan tại Porvenir và Tolima.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>OCF chuyển dương liên tiếp 2 quý và tỷ lệ Tồn kho/Doanh thu lùi về dưới 15%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">12,00 CAD</span><span class="scen-delta">+55,4% vs. 7,72 CAD</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chu kỳ giá vàng neo cao kéo dài trong khi ban lãnh đạo giải phóng toàn bộ hàng tồn kho dư thừa tạo bùng nổ FCF vượt 200 triệu USD/năm, nhanh chóng xóa nợ ròng và tài trợ phát triển Porvenir không cần đòn bẩy nặng. Cải thiện thanh khoản cổ phiếu hoặc nâng cổ tức giúp thị trường thu hẹp mức chiết khấu Mỹ Latinh, đưa MSA tiến sát vùng mục tiêu thấp của Phố Wall (12,01 - 13,51 CAD).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố dòng tiền tự do kỷ lục khi xả tồn kho giá cao, phê duyệt đầu tư chính thức dự án Porvenir với IRR vượt trội hoặc nới lỏng lo ngại pháp lý khu vực.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>FCF hồi phục vượt 150 triệu USD/năm và công ty quay lại vị thế Net Cash dù đang mở rộng công suất.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">8,70 CAD</strong>
+              <span>25% × 5,20 CAD + 50% × 8,80 CAD + 25% × 12,00 CAD</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 7,72 CAD</small>
+              <strong class="text-pos">+12,7%</strong>
+              <span>Base Upside: +14,0% | Bear Downside: -32,6%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,43x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>6,00 - 6,90 CAD (chỉ tích lũy thăm dò với tỷ trọng nhỏ khi biên an toàn bù đắp được rủi ro địa bàn Nicaragua/Colombia và chỉ tăng tỷ trọng sau khi xác nhận tồn kho 322 triệu USD đang hạ xuống).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>6,90 - 9,20 CAD (nắm giữ vị thế hiện có, theo dõi chặt chẽ OCF quý và tiến độ giải ngân gói tín dụng 250 triệu USD).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 10,80 CAD (khi giá vượt đỉnh 52 tuần 10,52 CAD và tiệm cận vùng mục tiêu 12,01 - 13,51 CAD của giới phân tích trong bối cảnh biên lợi nhuận đã phản ánh nhiều kỳ vọng vàng cao).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','msa-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','msa-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Mineros S.A. tại mức giá 7,72 CAD (TSX) đạt Weighted EV 8,70 CAD (+12,7% kỳ vọng tăng giá vốn cộng 1,91% cổ tức) và điểm bình quân 8 huyền thoại ở mức 6,00/10. Dù bội số bề mặt rất hấp dẫn (P/E 6,95x, EV/EBITDA 5,28x) nhờ mỏ phù sa Nechi chi phí thấp và chu kỳ giá vàng thuận lợi, nghịch lý FCF TTM âm -89,35 triệu USD do hàng tồn kho vọt lên 322,19 triệu USD cùng gói tín dụng mới 250 triệu USD đòi hỏi nhà đầu tư giữ kỷ luật phòng thủ cao, chỉ xem xét giải ngân từng phần ở vùng chiết khấu sâu 6,00 - 6,90 CAD khi có tín hiệu giải phóng vốn lưu động.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,0/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','msa-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','msa-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>P/E Trailing 6,95x và EV/EBITDA 5,28x mang dáng dấp cổ phiếu giá trị sâu, nhưng OCF TTM âm -2,71 triệu USD, tồn kho phình lên 322,19 triệu USD (Quick Ratio 0,59x) và cú đảo chiều sang nợ ròng -66,28 triệu USD bào mòn đáng kể biên an toàn.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Dòng tiền tự do bị bóp méo cực mạnh (-89,35 triệu USD TTM dù lãi ròng trên 231 triệu USD) khiến mọi bảng tính DCF dựa trên số liệu năm 2026 đều rủi ro cao trước biến động giá vàng, AISC và vòng quay vốn lưu động.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Ban lãnh đạo tích cực tái đầu tư mở rộng trữ lượng tại Porvenir (PFS 03/2026), La Pepa, Tolima và ứng dụng AI vào khai khoáng, nhưng cần chứng minh tính minh bạch trong quản trị vốn lưu động và hiệu quả sử dụng gói nợ 250 triệu USD.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Mỏ phù sa Nechi với công nghệ tuyển trọng lực không hóa chất và thủy điện tự chủ là tài sản chất lượng, nhưng bản chất giá bán phụ thuộc giá vàng, chi phí quặng thủ công tại Hemco và rủi ro chính trị khiến con hào chỉ ở mức hẹp.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Cổ đông kiểm soát Sun Valley Investments AG để lại lượng float rất mỏng (29,7%) dễ gây lệch pha thanh khoản; tư duy đảo ngược cảnh báo nguy cơ bẫy giá trị nếu tồn kho 322 triệu USD kém thanh khoản khi giá vàng quay đầu.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Cổ phiếu chu kỳ điển hình với P/E Trailing 6,95x thấp hơn Forward P/E 8,27x; không được nhầm lẫn biên lợi nhuận đỉnh chu kỳ giá vàng với tốc độ tăng trưởng kép bền vững khi FCF đang âm.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Phơi nhiễm đa tầng trước chu kỳ lãi suất thực toàn cầu, giá vàng, lạm phát chi phí khai khoáng, biến động tỷ giá USD/CAD/COP và đặc biệt là rủi ro trừng phạt hay thay đổi thuế tại Nicaragua và Colombia.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Lịch sử hơn 50 năm từ 1974 và cổ tức khiêm tốn 12,5% lợi nhuận cho thấy sức bền vận hành, nhưng việc đảo chiều sang nợ ròng cộng thêm gói vay 250 triệu USD làm hẹp dư địa sai số và tạo biến động giá khắc nghiệt.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, MSA.TO giao dịch ở 7,72 CAD (vốn hóa 2,28 tỷ CAD; biên độ 52 tuần 4,38 - 10,52 CAD; Beta 1,235), tương ứng P/E Trailing 6,95x, Forward P/E 8,27x, EV/EBITDA 5,28x và cổ tức 1,91%.</li>
+<li>Doanh thu TTM đạt 1.098,74 triệu USD (+42,5% YoY), EBITDA đạt 423,25 triệu USD (biên 38,52%) và ROE đạt 38,96%; tuy nhiên OCF TTM âm -2,71 triệu USD và FCF TTM âm -89,35 triệu USD.</li>
+<li>Trong 9 tháng đầu năm 2026 (đến 30/09/2026), hàng tồn kho tăng vọt từ 42,50 triệu USD lên 322,19 triệu USD (+658%), tiền mặt giảm từ 108,01 triệu USD xuống 54,03 triệu USD (61,45 triệu USD theo số liệu TTM) và tổng nợ vay tăng từ 15,40 triệu USD lên 127,74 triệu USD.</li>
+<li>Ngày 26/11/2026, Mineros thu xếp hạn mức tín dụng 250 triệu USD để tài trợ các dự án khai thác vàng; cơ cấu cổ đông do Sun Valley Investments AG chi phối với lượng free float chỉ 87,90 triệu trên 295,78 triệu cổ phiếu (29,7%).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định giá vàng giữ được mặt bằng trung bình đủ cao trong giai đoạn 2027 - 2028 để Mineros duy trì biên EBIT chuẩn hóa quanh 25% - 26% (giảm từ mức đỉnh TTM 34,18%).</li>
+<li>Giả định khối hàng tồn kho 322,19 triệu USD là vàng thành phẩm/quặng hợp lệ sẽ được thương mại hóa dần trong các quý tới mà không phải trích lập giảm giá trị lớn.</li>
+<li>Giả định không xảy ra biến cố trừng phạt quốc tế nặng nề tại Nicaragua hay đình chỉ giấy phép/bất ổn an ninh nghiêm trọng tại mỏ Nechi (Colombia).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Phân kỳ nghiêm trọng giữa lợi nhuận và dòng tiền: Lợi nhuận ròng 9 tháng 2026 đạt 222,29 triệu USD nhưng OCF TTM âm -2,71 triệu USD và FCF TTM âm -89,35 triệu USD do tồn kho phình to lên 322,19 triệu USD.</li>
+<li>Rủi ro đòn bẩy tăng nhanh: Chỉ trong 9 tháng, Mineros chuyển từ Net Cash +92,61 triệu USD sang Net Debt -66,28 triệu USD (TTM) và vừa mở thêm hạn mức tín dụng 250 triệu USD ngay vùng đỉnh chu kỳ giá vàng.</li>
+<li>Rủi ro địa bàn kép ở mức cao: Tài sản cốt lõi phụ thuộc vào hai quốc gia có rủi ro chính trị, thuế khóa, an ninh nông thôn và chế tài quốc tế cao là Nicaragua (Hemco, Porvenir) và Colombia (Nechi, Tolima).</li>
+<li>Cổ đông kiểm soát chi phối và thanh khoản thấp: Sun Valley Investments AG kiểm soát công ty khiến lượng float chỉ còn 29,7% (87,90 triệu CP), khuếch đại rủi ro trượt giá khi dòng tiền ETF rút ra.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>OCF và FCF tiếp tục âm trong 2 quý kế tiếp dù giá vàng vẫn ở vùng cao, đi kèm hàng tồn kho vượt 350 triệu USD hoặc phải trích lập giảm giá trị tồn kho/khoản phải thu.</li>
+<li>Nợ vay ròng vượt mốc 200 triệu USD do rút vốn ồ ạt từ hạn mức 250 triệu USD mà dự án Porvenir hoặc Tolima bị đội vốn, chậm tiến độ thương mại.</li>
+<li>Chính phủ Nicaragua hoặc Colombia ban hành biện pháp tăng mạnh thuế/tiền bản quyền khai thác, quốc hữu hóa một phần hoặc áp đặt hạn chế xuất khẩu ảnh hưởng trực tiếp đến Nechi hoặc Hemco.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với chuyên viên ngành khai khoáng tại Medellin và Toronto: Cấu phần thực chất của 322,19 triệu USD hàng tồn kho tại Q3/2026 gồm bao nhiêu phần trăm là vàng doré/tồn kho thương mại chờ bán và bao nhiêu là quặng thu mua tích trữ từ thợ thủ công tại Hemco?</li>
+<li>Khảo sát chuỗi cung ứng khai thác thủ công tại Bonanza (Nicaragua): Tỷ lệ chia sẻ doanh thu và giá mua quặng từ các hợp tác xã thợ mỏ thủ công đang co giãn thế nào theo biến động giá vàng, và nguồn cung quặng này có bền vững qua mùa mưa không?</li>
+<li>Tham vấn các chuyên gia pháp lý khai khoáng Mỹ Latinh: Rủi ro trừng phạt tài chính hoặc hạn chế chuyển lợi nhuận từ công ty con Hemco (Nicaragua) về công ty mẹ tại Colombia và cổ đông trên TSX đang được kiểm soát qua cơ chế nào?</li>
+<li>Kiểm tra tình hình thực địa vùng Lower Cauca (Antioquia): Hoạt động tàu hút phù sa tại Nechi có chịu áp lực lấn chiếm từ khai thác trái phép hay gián đoạn an ninh nào ảnh hưởng đến kế hoạch mở rộng khu vực mới không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "msa", "symbol": "MSA", "currency": "CAD", "finCurrency": "USD", "price": 7.72, "quarters": [{"label": "06/2025", "rev": 182404000.0, "oi": 67402000.0, "ni": 43501000.0, "ocf": null, "fcf": 38789000.0}, {"label": "09/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 260733000.0, "oi": 42323000.0, "ni": 9413000.0, "ocf": null, "fcf": 15941000.0}, {"label": "03/2026", "rev": 291810000.0, "oi": 135213000.0, "ni": 87686000.0, "ocf": null, "fcf": -70178000.0}, {"label": "06/2026", "rev": 266978000.0, "oi": 86541000.0, "ni": 45133000.0, "ocf": null, "fcf": 14328000.0}, {"label": "09/2026", "rev": 279217000.0, "oi": 125290000.0, "ni": 89467000.0, "ocf": null, "fcf": -39801000.0}], "annuals": [{"label": "FY22", "rev": 414937000.0, "fcf": 16197000.0, "cash": 49791000.0, "debt": 47020000.0}, {"label": "FY23", "rev": 447290000.0, "fcf": 38664000.0, "cash": 57118000.0, "debt": 32802000.0}, {"label": "FY24", "rev": 538566000.0, "fcf": 84355000.0, "cash": 96410000.0, "debt": 25927000.0}, {"label": "FY25", "rev": 799674000.0, "fcf": 70176000.0, "cash": 108005000.0, "debt": 15398000.0}], "holders": [], "instPctStr": "74,82% (80,50% free-float, 39 tổ chức)", "insiderPctStr": "7,05%", "scenarios": {"price": 7.72, "bear": {"price": 5.2, "prob": 25}, "base": {"price": 8.8, "prob": 50}, "bull": {"price": 12.0, "prob": 25}, "ev": 8.7, "upside": 12.7}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 6.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.0}], "avgScore": 6.0, "simDefaults": {"price": 7.72, "shares": 295.78, "rev": 1.1, "growth": 4.0, "ebit": 26.0, "tax": 32.0, "pe": 9.0, "wacc": 10.5, "termG": 2.5, "netCash": -0.07, "fxToTrade": 1.408451, "bearPrice": 5.2, "basePrice": 8.8, "bullPrice": 12.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "msa", "fetchedAtCET": "03/12/2026 20:11 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "msa", "ticker": "MSA.TO", "symbol": "MSA", "exchange": "TSX", "currency": "CAD", "price": 7.7, "prevClose": 7.46, "changeAbs": 0.24, "changePct": 3.22, "quoteEpoch": 1796325069, "quoteTimeCET": "03/12/2026 20:11 CET", "quoteTimeLocal": "03/12/2026 14:11 EST", "quoteHourLocal": "14:11 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 4.38, "week52High": 10.52, "basePrice": 7.72, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.26}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

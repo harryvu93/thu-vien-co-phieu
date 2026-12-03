@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Barrick Mining Corporation (B): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Barrick Mining Corporation (B) · Khai khoáng &amp; Kim loại</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>BARRICK MINING CORPORATION (NYQ: B): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Tập đoàn khai khoáng vàng - đồng đổi tên từ Barrick Gold (tháng 5/2025) đang giao dịch tại mức chiết khấu sâu 37,255 USD (Trailing P/E 9,53x, Forward P/E 8,89x, EV/EBITDA 5,03x) với +909 triệu USD tiền mặt ròng, nhưng bị Phố Wall định giá thấp hơn Newmont do Gold AISC Q3/26 tăng vọt lên 1.911 USD/oz, Copper C1 lên 2,76 USD/lb, biến động ghế CEO và dư chấn pháp lý tại Mali cùng Reko Diq.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="b">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: B)</div>
+      <div class="mpb-v"><span id="mpb-price">$37,30</span><span id="mpb-chg" class="mpb-pill pos">+$0,99 / +2,74%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $36,31</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:11 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:11 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$31,35 - $54,69</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:11 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$37,26 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">B: $37,26 · Vốn hóa $60,67B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Khai thác Vàng &amp; Đồng Đa quốc gia (Senior Gold &amp; Copper Producer)</span> <span class="chip">8 Huyền thoại: 6,3/10</span> <span class="chip">EV Trọng số: $42,25 (+13,4%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 37,26 USD / 60,67 tỷ USD</span> <span class="chip">P/E Trailing / Forward: 9,53x / 8,89x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 21,58 tỷ USD (+22,3% YoY Q3)</span> <span class="chip">Dòng tiền OCF / FCF TTM: 9,47 tỷ USD / 5,37 tỷ USD</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Thành lập năm 1983 tại Toronto, Canada, Barrick Mining Corporation (chính thức đổi tên từ Barrick Gold Corporation và sử dụng mã niêm yết &#x27;B&#x27; trên NYSE từ tháng 5/2025 để phản ánh tham vọng mở rộng mảng đồng) sở hữu tổ hợp mỏ vàng lớn nhất thế giới Nevada Gold Mines (nắm 61,5% liên doanh với Newmont) cùng phát hiện vàng hàm lượng siêu cao Fourmile tại Mỹ, mỏ Pueblo Viejo tại Cộng hòa Dominica, tổ hợp Loulo-Gounkoto tại Mali, các mỏ đồng tại Zambia/Ả Rập Xê Út/Chile và siêu dự án đồng - vàng Reko Diq tại Pakistan. Giai đoạn cuối 2025 - 2026 chứng kiến nhiều biến cố bước ngoặt: cựu CEO lâu năm Mark Bristow bất ngờ rời nhiệm sở tháng 9/2025, nhường chỗ cho ông Mark F. Hill (nguyên COO tập đoàn, được bổ nhiệm chính thức làm Chủ tịch kiêm CEO từ tháng 2/2026); đồng thời Barrick phải chi thỏa thuận ~430 triệu USD vào cuối năm 2025 để chấm dứt chế độ quản lý tạm thời của chính quyền quân sự Mali đối với tổ hợp Loulo-Gounkoto (bàn giao lại quyền vận hành từ 16/12/2025). Doanh thu TTM đạt 21,58 tỷ USD (+22,3% YoY trong Q3/26) và OCF đạt 9,47 tỷ USD, nhưng thị giá đã giảm -31,9% từ đỉnh 54,69 USD xuống 37,255 USD.</p>
+<p>Định giá, dòng tiền và tỷ lệ Lợi nhuận/Rủi ro: Về mặt thống kê, cổ phiếu B đang được giao dịch ở mức chiết khấu rất sâu so với đối thủ ngang hàng Newmont: Trailing P/E 9,53x (so với 12,59x của NEM), Forward P/E 8,89x (so với 11,44x), EV/EBITDA chỉ 5,03x và tỷ suất dòng tiền tự do FCF đạt ~8,9% (5,37 tỷ USD FCF TTM) trên bảng cân đối +909 triệu USD tiền mặt ròng. Tuy nhiên, thị trường có lý do xác đáng để duy trì mức chiết khấu này: chi phí khai thác của Barrick đang tăng vọt trái chiều với Newmont, khi Gold AISC Q3/2026 nhảy lên 1.911 USD/oz (cao hơn tới +457 USD/oz so với mức 1.454 USD/oz của Newmont) và Copper C1 tăng lên 2,76 USD/lb (Copper AISC 4,52 USD/lb). Thêm vào đó, tân CEO Mark F. Hill đang phải rà soát lại toàn diện tiến độ, an ninh và tổng mức đầu tư của siêu dự án Reko Diq tại Pakistan (dự kiến công bố đánh giá sửa đổi vào giữa năm 2027), đồng thời dòng tiền mặt giảm từ 7,13 tỷ USD (Q1/26) xuống 5,59 tỷ USD (Q3/26) khi CapEx quý tăng lên 1,32 tỷ USD. Với Weighted EV 42,25 USD (+13,4%), B là cơ hội giá trị sâu đi kèm rủi ro vận hành và địa chính trị đáng kể.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Khai khoáng &amp; Kim loại</strong> · Sub-sector: <strong>Khai thác Vàng &amp; Đồng Đa quốc gia (Senior Gold &amp; Copper Producer)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $48,91, High: $58,50, Low: $30,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Chi phí Duy trì Toàn phần Vàng (Gold AISC)</strong></td><td>Q3/2026: 1.911 USD/oz (tăng mạnh từ 1.538 USD/oz Q3/25; TCC 1.386 USD/oz)</td><td>Nhóm senior Tier-1 (như Newmont) duy trì AISC quanh vùng 1.400 - 1.550 USD/oz</td><td class="text-neg">Gold AISC nhảy vọt lên 1.911 USD/oz do hàm lượng quặng giảm ở một số mỏ, chi phí bản quyền (royalties) tăng theo giá vàng và lạm phát nhiên liệu diesel/vật tư. Nếu giá vàng điều chỉnh mạnh, biên an toàn của Barrick mỏng hơn Newmont rõ rệt.</td></tr><tr><td><strong>Chi phí C1 &amp; AISC Mảng Đồng (Copper Unit Costs)</strong></td><td>Q3/2026: Copper C1 2,76 USD/lb | Copper AISC 4,52 USD/lb (sản lượng 50.000 tấn/quý)</td><td>Chi phí C1 cạnh tranh ngành đồng thường nằm dưới 2,00 USD/lb (như FCX quanh 1,90 - 2,07 USD/lb)</td><td class="text-neg">Copper C1 tăng từ 1,96 USD/lb (Q3/25) lên 2,76 USD/lb (Q3/26) và Copper AISC chạm 4,52 USD/lb khiến mảng đồng chưa tạo được biên lợi nhuận đột phá như kỳ vọng đổi tên thành Barrick Mining.</td></tr><tr><td><strong>Rủi ro Địa chính trị Mali (Loulo-Gounkoto) &amp; Các Thị trường Mới nổi</strong></td><td>Chấm dứt quản lý tạm thời tại Mali ngày 16/12/2025 sau thỏa thuận ~430 triệu USD; tỷ lệ định chế 66,03%</td><td>Tối thiểu hóa biến động thuế/luật khai khoáng hồi tố tại các quốc gia có rủi ro thể chế cao</td><td class="text-warn">Dù đã khôi phục quyền điều hành Loulo-Gounkoto, tiền lệ chính quyền quân sự đóng băng văn phòng và bắt giữ nhân sự tại Mali tạo ra &#x27;vết sẹo chiết khấu địa chính trị&#x27; dài hạn, khiến tỷ lệ sở hữu định chế của B thấp hơn 15 - 23 điểm % so với NEM và FCX.</td></tr><tr><td><strong>Tài sản Lõi Bắc Mỹ (Nevada Gold Mines 61,5% &amp; Dự án Fourmile)</strong></td><td>NGM là tổ hợp vàng lớn nhất thế giới; dự án Fourmile xác nhận trữ lượng hàm lượng rất cao</td><td>Gia tăng tỷ trọng sản lượng từ Bắc Mỹ giúp giảm chiết khấu định giá (re-rating) so với tài sản châu Phi</td><td class="text-pos">Dưới sự lãnh đạo mới của Mark F. Hill, chiến lược tái tập trung vào NGM và thúc đẩy dự án Fourmile (100% Barrick) là điểm tựa giá trị quan trọng nhất giúp cổ phiếu không rơi sâu hơn.</td></tr><tr><td><strong>Kỷ luật CapEx &amp; Rà soát Siêu dự án Reko Diq (Pakistan)</strong></td><td>Làm chậm tiến độ Reko Diq để rà soát an ninh &amp; CapEx (cập nhật giữa 2027); hạ kế hoạch CapEx năm về 3,8 - 4,2 tỷ USD</td><td>Tránh vượt dự toán (cost overrun) hàng tỷ USD ở các dự án biên giới rủi ro an ninh cao</td><td class="text-warn">Động thái tạm hãm Reko Diq để đánh giá lại chi phí vốn và an ninh khu vực là tín hiệu thận trọng tích cực về phân bổ vốn, dù khiến câu chuyện tăng trưởng đồng trung hạn bị lùi lại.</td></tr><tr><td><strong>Đệm Tài chính &amp; Định giá Chiết khấu Sâu</strong></td><td>Net Cash +909 triệu USD | Current Ratio 2,73x | Forward P/E 8,89x | EV/EBITDA 5,03x</td><td>EV/EBITDA trung bình lịch sử ngành vàng cao cấp thường nằm ở 6,5x - 8,5x</td><td class="text-pos">Dù chịu nhiều rủi ro vận hành và chi phí, mức EV/EBITDA 5,03x và tỷ suất FCF ~8,9% với bảng cân đối tiền mặt ròng đã tạo ra phần bù rủi ro hấp dẫn cho nhà đầu tư giá trị kiên nhẫn.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Barrick Mining Corporation đại diện cho phân khúc Tập đoàn Khai khoáng Vàng - Đồng Đa quốc gia (Senior Diversified Gold &amp; Copper), nơi hiệu quả đầu tư không chỉ phụ thuộc vào giá vàng và giá đồng mà còn chịu chi phối nặng nề bởi bài toán &#x27;Chi phí AISC so với Rủi ro Chủ quyền (Sovereign Risk)&#x27;. Theo khung Section 9, sự đối lập giữa Barrick và Newmont trong năm 2026 rất rõ nét: trong khi Newmont thoái vốn khỏi các tài sản phức tạp để giữ Gold AISC ở 1.454 USD/oz, Barrick lại chứng kiến Gold AISC vọt lên 1.911 USD/oz và Copper AISC chạm 4,52 USD/lb trong Q3/2026, đồng thời phải giải quyết khủng hoảng tranh chấp thuế - quyền kiểm soát mỏ Loulo-Gounkoto tại Mali và rà soát lại an ninh/CapEx tại siêu dự án Reko Diq ở Pakistan. Chính sự kết hợp giữa lạm phát chi phí mỏ và rủi ro địa chính trị tại các thị trường biên đã lý giải tại sao Barrick giao dịch ở P/E 9,53x và EV/EBITDA 5,03x bất chấp việc sở hữu tổ hợp vàng đẳng cấp Nevada Gold Mines và phát hiện thế kỷ Fourmile tại Mỹ.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>9,5x / 8,9x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>5,0x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>2,20x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>27,0%</strong><span>ROA: 13,9%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$5,59B</strong><span>Nợ: $4,68B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>12,5%</strong><span>Current Ratio: 2,73x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Theo kiểm toán tài sản của Benjamin Graham tại thời điểm Q3/2026 (30/09/2026), Barrick sở hữu bảng cân đối kế toán vững chãi về mặt thanh khoản: tiền mặt đạt 5,59 tỷ USD so với tổng nợ vay 4,68 tỷ USD, tương ứng vị thế tiền mặt ròng +909 triệu USD (D/E rất thấp 12,53%). Current Ratio đạt 2,733x và Quick Ratio đạt 1,883x, hoàn toàn không gặp rủi ro thanh khoản ngắn hạn. Giá trị sổ sách vốn chủ sở hữu đạt 27,57 tỷ USD (tăng từ 24,29 tỷ USD cuối FY24 và 26,56 tỷ USD cuối FY25), tương ứng P/B 2,20x. Tuy nhiên, Graham lưu ý hai chi tiết quan trọng: thứ nhất, lượng tiền mặt đang giảm liên tiếp từ 7,13 tỷ USD (Q1/26) xuống 5,93 tỷ USD (Q2/26) và 5,59 tỷ USD (Q3/26) do tốc độ chi CapEx tăng tốc lên 1,32 tỷ USD trong Q3/26 cùng các khoản chi dàn xếp/hoàn vốn; thứ hai, EV đạt 68,00 tỷ USD cao hơn vốn hóa 60,67 tỷ USD do phải cộng thêm lợi ích cổ đông không kiểm soát tại các liên doanh lớn như Nevada Gold Mines (38,5% Newmont) và Pueblo Viejo (40% Newmont).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu lợi nhuận của Barrick cho thấy sự cải thiện quy mô lớn trong 3 năm qua nhờ giá vàng cao, nhưng hiệu quả chuyển đổi chi phí đang suy yếu dần trong năm 2026. Doanh thu tăng từ 11,40 tỷ USD (FY23) lên 12,92 tỷ USD (FY24), 16,96 tỷ USD (FY25) và 21,58 tỷ USD TTM; lợi nhuận hoạt động TTM đạt 11,22 tỷ USD (biên EBIT 52,02%) và EBITDA đạt 13,52 tỷ USD. Thế nhưng nếu soi kỹ từng quý trong năm 2026, lợi nhuận hoạt động đang có xu hướng thu hẹp dần từ 2,97 tỷ USD (Q1/26) xuống 2,72 tỷ USD (Q2/26) và 2,54 tỷ USD (Q3/26), còn lợi nhuận ròng Q3/26 chỉ đạt 1,32 tỷ USD (so với 2,41 tỷ USD Q4/25) do hàm lượng quặng giảm và chi phí Gold AISC vọt lên 1.911 USD/oz. Tương tự, FCF 9M/2026 chỉ đạt 3,26 tỷ USD (Q1: 1,58 tỷ, Q2: 515 triệu, Q3: 1,17 tỷ) vì CapEx 9 tháng đã ngốn tới 3,49 tỷ USD. So với Newmont, tỷ lệ chuyển đổi OCF sang FCF của Barrick thấp hơn đáng kể (56,7% so với 69,9% của NEM).</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình định giá của Barrick nhạy cảm gấp đôi so với đối thủ Tier-1 vì cấu trúc chi phí cận biên cao hơn: khi Gold AISC ở mức 1.911 USD/oz và Copper AISC ở 4,52 USD/lb, một nhịp giảm 20% - 25% của giá vàng và đồng sẽ bào mòn biên lợi nhuận của Barrick nhanh hơn nhiều so với Newmont (vốn có AISC 1.454 USD/oz). Ngoài ra, quyết định tái cơ cấu tiến độ dự án Reko Diq (công bố kết quả rà soát giữa năm 2027) tạo ra dải biến động CapEx rất rộng trong giai đoạn 2027 - 2030. Chúng tôi chuẩn hóa mô hình DCF trên doanh thu nền TTM 21,58 tỷ USD, tăng trưởng 3,0%/năm, biên EBIT thuộc cổ đông mẹ điều chỉnh thận trọng 30,0% (chiết khấu mạnh so với mức 52,02% hợp nhất đỉnh chu kỳ để phản ánh lợi ích thiểu số tại NGM/Pueblo Viejo và AISC cao), thuế suất 32,0%, WACC 10,0% (cao hơn NEM do Beta 1,20 và rủi ro địa chính trị), tăng trưởng dài hạn 2,0%, cộng +0,91 tỷ USD tiền mặt ròng trên 1.628,63 triệu cổ phiếu và P/E mục tiêu 11,0x.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$4,15B</td><td>54,4%</td><td>$2,08B (50,3%)</td><td class="text-pos">$1,30B</td><td>$2,42B</td><td>$1,48B</td></tr><tr><td><strong>12/2025</strong></td><td>$6,00B</td><td>54,8%</td><td>$3,00B (50,0%)</td><td class="text-pos">$2,41B</td><td>$2,73B</td><td>$1,62B</td></tr><tr><td><strong>03/2026</strong></td><td>$5,22B</td><td>59,8%</td><td>$2,97B (56,9%)</td><td class="text-pos">$1,60B</td><td>$2,55B</td><td>$1,57B</td></tr><tr><td><strong>06/2026</strong></td><td>$5,29B</td><td>54,7%</td><td>$2,72B (51,3%)</td><td class="text-pos">$1,22B</td><td>$1,70B</td><td>$515,0M</td></tr><tr><td><strong>09/2026</strong></td><td>$5,07B</td><td>53,5%</td><td>$2,54B (50,0%)</td><td class="text-pos">$1,32B</td><td>$2,49B</td><td>$1,17B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','b-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','b-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$11,01B</td><td>$3,02B</td><td>$432,0M</td><td>$432,0M</td><td>$4,44B / $5,25B</td><td>$22,77B</td></tr><tr><td><strong>FY 2023</strong></td><td>$11,40B</td><td>$2,81B</td><td>$1,27B</td><td>$646,0M</td><td>$4,15B / $5,22B</td><td>$23,34B</td></tr><tr><td><strong>FY 2024</strong></td><td>$12,92B</td><td>$4,18B</td><td>$2,14B</td><td>$1,32B</td><td>$4,07B / $5,26B</td><td>$24,29B</td></tr><tr><td><strong>FY 2025</strong></td><td>$16,96B</td><td>$8,01B</td><td>$4,99B</td><td>$3,87B</td><td>$6,71B / $5,21B</td><td>$26,56B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','b-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','b-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế cốt lõi của Barrick nằm ở quyền sở hữu 61,5% và quyền vận hành tổ hợp Nevada Gold Mines (NGM) tại bang Nevada, Mỹ - cụm mỏ vàng lớn nhất hành tinh với hạ tầng luyện kim, trữ lượng khổng lồ và lợi thế chi phí quy mô vùng, bên cạnh mỏ vàng tiềm năng cực lớn Fourmile (100% thuộc Barrick). Tuy nhiên, xét trên bình diện toàn tập đoàn theo lăng kính Buffett, con hào này bị pha loãng bởi các tài sản nằm tại những khu vực có thể chế yếu hơn (Mali, Pakistan, CHDC Congo, Tanzania), nơi chi phí vốn và rủi ro bị thay đổi luật chơi tài khóa thường xuyên ăn mòn ROIC dài hạn. Việc thanh lý các mỏ nhỏ như Tongon, Hemlo (thu về &gt;2,1 tỷ USD năm 2025) và tạm rà soát Reko Diq là bước đi đúng hướng để bảo vệ chất lượng vốn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Barrick mang tính chất kết hợp giữa Chu kỳ (Cyclical) và Tái cấu trúc chiến lược (Turnaround) sau cuộc chuyển giao quyền lực đột ngột tháng 9/2025. Với Trailing P/E 9,53x, Forward P/E 8,89x và EV/EBITDA 5,03x sau nhịp giảm -31,9% từ đỉnh 52 tuần, cổ phiếu đang giao dịch ở vùng định giá rẻ bất thường nếu giá vàng giữ được mặt bằng cao. Song Peter Lynch nhấn mạnh nguyên tắc then chốt: cổ phiếu khai khoáng có AISC cao (1.911 USD/oz) hoạt động như một &#x27;quyền chọn đòn bẩy&#x27; lên giá vàng; nó sẽ tăng bùng nổ nếu vàng vượt đỉnh và chi phí hạ nhiệt, nhưng sẽ sụt giảm nhanh nếu chu kỳ hàng hóa đảo chiều.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Sự ra đi bất ngờ của CEO Mark Bristow (người kiến trúc thương vụ sáp nhập Randgold năm 2019) vào tháng 9/2025 đã tạo ra khoảng trống định hướng lớn, trước khi cựu COO Mark F. Hill (60 tuổi, kỹ sư mỏ, tổng thu nhập 2,59 triệu USD) chính thức được bổ nhiệm làm CEO từ tháng 2/2026 cùng CFO Hongyu Cai (51 tuổi, CFA), Tổng cố vấn Poupak Bahamin (54 tuổi, 1,20 triệu USD) và CEO mảng Quốc tế Sebastiaan Bock (46 tuổi, 1,80 triệu USD). Điểm tích cực trong phong cách của Mark Hill là sự thực dụng và thận trọng hơn với các đại dự án rủi ro cao (chủ động làm chậm Reko Diq để rà soát toàn diện thay vì lao vào giải ngân bằng mọi giá), đồng thời dồn nguồn lực khoan thăm dò cho mỏ siêu hạng Fourmile tại Nevada.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Khác với Newmont (Beta 0,573), cổ phiếu Barrick có Beta tới 1,20, phản ánh việc thị trường định giá B giống một tài sản rủi ro chu kỳ và thị trường mới nổi hơn là tài sản trú ẩn vàng thuần túy. Barrick chịu đồng thời ba lực kéo vĩ mô: (1) Giá vàng và giá đồng toàn cầu (được hỗ trợ bởi nợ công Mỹ và điện khí hóa nhưng nhạy cảm với lãi suất thực USD); (2) Biến động giá dầu diesel và tỷ giá nội tệ tại các nước khai thác (nhân tố trực tiếp đẩy Copper C1 lên 2,76 USD/lb trong Q3/26); (3) Chủ nghĩa dân tộc tài nguyên ngày càng gia tăng ở Tây Phi và Nam Á khiến tiền bản quyền (royalty) và thuế khai khoáng leo thang.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Về khả năng sinh tồn, Barrick có bộ đệm an toàn tốt với 5,59 tỷ USD tiền mặt, nợ vay chỉ 4,68 tỷ USD (+909 triệu USD tiền mặt ròng) và Current Ratio 2,73x, giúp tập đoàn hoàn toàn đủ sức chịu đựng một giai đoạn vàng điều chỉnh hoặc trì hoãn dự án Reko Diq mà không lo rủi ro tín dụng. Tuy nhiên, xét về sức chịu đựng tâm lý của Morgan Housel, những biến động đột ngột như vụ tranh chấp Mali, thay CEO giữa nhiệm kỳ hay cú rơi -31,9% từ đỉnh đòi hỏi nhà đầu tư phải yêu cầu biên an toàn giá mua lớn hơn và không đặt tỷ trọng quá cao như các mã Tier-1 thuần túy.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Barrick vừa trải qua đợt thay máu lãnh đạo cấp cao nhất kể từ sau thương vụ Randgold: sau khi ông Mark Bristow rời ghế CEO tháng 9/2025, ông Mark F. Hill (60 tuổi, tổng thu nhập 2,59 triệu USD) chính thức đảm nhiệm vai trò Chủ tịch kiêm CEO từ tháng 2/2026, cùng CFO Hongyu Cai (51 tuổi, CFA), Tổng cố vấn Pháp lý Poupak Bahamin (54 tuổi, 1,20 triệu USD), Giám đốc Nhân sự Darian Kevin Rich (64 tuổi, 1,63 triệu USD) và CEO mảng Quốc tế Sebastiaan Bock (46 tuổi, 1,80 triệu USD). Tỷ lệ sở hữu nội bộ đạt 0,42%. Cổ tức duy trì ở mức hấp dẫn hơn đối thủ (1,93% với payout ratio 24,17%), trong khi phép thử lớn nhất cho đội ngũ lãnh đạo mới là quyết định phân bổ vốn tại Reko Diq vào giữa năm 2027 và khả năng kiềm chế AISC quay trở lại dưới 1.650 USD/oz.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Mark F. Hill B.Eng</strong></td><td>Group COO, President, CEO &amp; Director</td><td>60</td><td>$2,6M</td></tr><tr><td><strong>Ms. Hongyu  Cai C.A.I.A., C.F.A.</strong></td><td>Senior EVP, CFO &amp; Non-Independent Director</td><td>51</td><td>$40,0K</td></tr><tr><td><strong>Ms. Poupak  Bahamin</strong></td><td>General Counsel &amp; Chief Compliance Officer</td><td>54</td><td>$1,2M</td></tr><tr><td><strong>Mr. Darian Kevin Rich</strong></td><td>Chief Human Resources Officer</td><td>64</td><td>$1,6M</td></tr><tr><td><strong>Mr. Sebastiaan  Bock</strong></td><td>Chief Executive Officer of Barrick International</td><td>46</td><td>$1,8M</td></tr><tr><td><strong>Mr. Cleveland Dodge Rueckert</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-02T12:38:00</strong> (Zacks): Can Newmont Maintain Earnings Momentum Amid Production Headwinds?</li><li><strong>2026-12-01T20:10:45</strong> (Simply Wall St.): 3 Canadian Value Stocks For December 2026</li><li><strong>2026-12-01T09:09:45</strong> (Simply Wall St.): Groupe Dynamite And 2 Other Canadian Undervalued Stocks</li><li><strong>2026-11-30T14:09:14</strong> (GuruFocus.com): Gold&#x27;s Brutal Three-Month Slide Faces Major Turning Point</li><li><strong>2026-11-30T11:59:00</strong> (Zacks): Gold&#x27;s Tough Run in 2026: 4 Stocks With Long-Term Promise</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Tỷ lệ định chế đạt 66,03% (1.536 tổ chức - thấp hơn đáng kể so với NEM và FCX); các quỹ giá trị và quỹ chuyên ngành vàng mua ròng tích lũy trong Q3/2026</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">66,03% (1.536 tổ chức)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,42%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Hai định chế đứng đầu tại 30/09/2026 là Capital International Investors (4,09%, 66,64 triệu CP, trị giá 2,48 tỷ USD, tăng +1,67%) và Van Eck Associates Corporation (3,93%, 64,00 triệu CP, trị giá 2,38 tỷ USD, tăng +6,61%).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Capital International Investors</strong></td><td><strong>4,09%</strong></td><td>66,64M cp</td><td>$2,48B</td><td class="text-pos">+1,67% (2026-09-30)</td></tr><tr><td><strong>Van Eck Associates Corporation</strong></td><td><strong>3,93%</strong></td><td>64,00M cp</td><td>$2,38B</td><td class="text-pos">+6,61% (2026-09-30)</td></tr><tr><td><strong>Blackrock Inc.</strong></td><td><strong>3,07%</strong></td><td>50,01M cp</td><td>$1,86B</td><td class="text-neg">-0,03% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>2,85%</strong></td><td>46,42M cp</td><td>$1,73B</td><td class="text-pos">+0,62% (2026-09-30)</td></tr><tr><td><strong>Royal Bank of Canada</strong></td><td><strong>2,40%</strong></td><td>39,07M cp</td><td>$1,46B</td><td class="text-neg">-4,28% (2026-09-30)</td></tr><tr><td><strong>Bank of Montreal /CAN/</strong></td><td><strong>2,30%</strong></td><td>37,50M cp</td><td>$1,40B</td><td class="text-pos">+4,90% (2026-09-30)</td></tr><tr><td><strong>Capital World Investors</strong></td><td><strong>1,92%</strong></td><td>31,23M cp</td><td>$1,16B</td><td class="text-pos">+8,17% (2026-09-30)</td></tr><tr><td><strong>FIL LTD</strong></td><td><strong>1,76%</strong></td><td>28,60M cp</td><td>$1,07B</td><td class="text-neg">-1,77% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','b-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','b-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VanEck ETF Trust-VanEck Gold Miners ETF:</strong> 3,14% (51,13M cp)</li><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,51% (24,57M cp)</li><li><strong>EuroPacific Growth Fund-EUPAC Fund:</strong> 1,37% (22,36M cp)</li><li><strong>Income Fund of America:</strong> 1,01% (16,42M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 1,00% (16,31M cp)</li><li>Dù giá cổ phiếu điều chỉnh mạnh từ đỉnh, nhiều tổ chức lớn vẫn giải ngân tích lũy trong Q3/2026: Van Eck Associates tăng +6,61%, Capital World Investors tăng +8,17% (31,23 triệu CP), Bank of Montreal tăng +4,90%, Morgan Stanley tăng +6,48% và Geode Capital Management tăng +10,62%.</li><li>Hai cổ đông tổ chức cốt lõi là Capital International Investors (+1,67%) và Vanguard Capital Management (+0,62%) tiếp tục tăng nhẹ, trong khi BlackRock gần như giữ nguyên vị thế (-0,03% ở 3,07%) còn Royal Bank of Canada giảm -4,28%.</li><li>Trong khối quỹ tương hỗ, VanEck Gold Miners ETF nắm 3,14% (tăng +2,32%), đáng chú ý nhất là New World Fund Inc mua ròng đột biến +30,55% (lên 9,88 triệu CP) và Fidelity SAI Canada Equity Index tăng +8,60%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Mức sở hữu định chế 66,03% phản ánh sự dè dặt của dòng vốn thụ động S&amp;P 500 (do Barrick đặt trụ sở tại Canada) và phần bù rủi ro địa chính trị tại Mali/Pakistan; nhưng việc các quỹ chủ động như Capital Group, Van Eck và New World Fund đồng loạt mua ròng cho thấy dòng tiền thông minh coi vùng P/E ~9x là mức chiết khấu đáng chú ý.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Mô hình DCF 5 năm có chiết khấu rủi ro địa chính trị và lợi ích thiểu số (doanh thu nền TTM 21,58 tỷ USD, tăng trưởng 3,0%/năm, biên EBIT thuộc cổ đông mẹ chuẩn hóa 30,0%, thuế suất 32,0%, WACC 10,0%, tăng trưởng dài hạn 2,0%, cộng +0,91 tỷ USD tiền mặt ròng trên 1.628,63 triệu cổ phiếu) kết hợp P/E mục tiêu 11,0x.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="64.7" step="0.1" value="21.58" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="21.58" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="30.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="30.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="32.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="32.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="11.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="11.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="3.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.0" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="814.3" max="2442.9" step="1" value="1628.6" /><input type="number" class="sim-num" id="num-sh" step="1" value="1628.6" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,91B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$28,00</span><span class="scen-delta">-24,8% vs. $37,26</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá vàng sụt giảm 20% - 25% từ vùng đỉnh trong khi Gold AISC của Barrick tiếp tục neo cao trên 1.900 USD/oz và Copper AISC trên 4,50 USD/lb, bóp nghẹt biên lợi nhuận nhanh hơn nhóm Tier-1; hoặc tái bùng phát tranh chấp tài khóa tại Mali và bất ổn an ninh tại Reko Diq.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Giá vàng giảm sâu hoặc báo cáo các quý tới ghi nhận Gold AISC vượt 2.000 USD/oz và CapEx đội vốn.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Gold AISC duy trì trên 1.950 USD/oz trong 2 quý liên tiếp hoặc phát sinh gián đoạn khai thác mới tại Loulo-Gounkoto / Pueblo Viejo.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$43,50</span><span class="scen-delta">+16,8% vs. $37,26</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá vàng giữ nền thuận lợi, ban lãnh đạo mới dưới thời CEO Mark F. Hill cải thiện dần hàm lượng quặng giúp Gold AISC hạ nhiệt từ 1.911 USD/oz về vùng 1.650 - 1.750 USD/oz, kiểm soát CapEx quanh 3,8 - 4,2 tỷ USD/năm và giữ vững kỷ luật với dự án Reko Diq, giúp cổ phiếu tái định giá nhẹ lên ~10,5x lợi nhuận chuẩn hóa.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cập nhật kế hoạch chi phí năm 2027 hạ nhiệt, tiến độ mở rộng Fourmile khả quan và kết quả rà soát Reko Diq theo hướng chia sẻ rủi ro vốn.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Gold AISC quay về dưới 1.750 USD/oz và dòng tiền tự do FCF hàng quý ổn định trên 1,2 tỷ USD.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$54,00</span><span class="scen-delta">+44,9% vs. $37,26</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cả giá vàng và giá đồng đồng loạt tăng mạnh trong bối cảnh tái cấu trúc tập trung về Bắc Mỹ (Nevada Gold Mines và Fourmile) phát huy hiệu quả, kéo AISC về gần 1.550 USD/oz và thu hẹp khoảng cách định giá EV/EBITDA so với Newmont, đưa thị giá quay lại vùng đỉnh 52 tuần (54,69 USD) và mục tiêu trung vị Phố Wall (51,70 USD).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố lộ trình thương mại hóa Fourmile, thu hút đối tác chiến lược đồng tài trợ Reko Diq và nâng mức mua lại cổ phiếu quỹ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên lợi nhuận hoạt động duy trì trên 50%, AISC giảm về dưới 1.600 USD/oz và đạt giải pháp tài trợ không pha loãng cho Reko Diq.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$42,25</strong>
+              <span>25% × $28,00 + 50% × $43,50 + 25% × $54,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $37,26</small>
+              <strong class="text-pos">+13,4%</strong>
+              <span>Base Upside: +16,8% | Bear Downside: -24,8%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,67x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>31 - 35 USD (vùng cận đáy 52 tuần 31,35 USD, tương ứng EV/EBITDA ~4,2x - 4,7x và tỷ suất FCF gần 10%, đủ lớn để bù đắp rủi ro AISC cao và địa chính trị).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>35 - 45 USD (nắm giữ theo dõi khả năng kéo giảm Gold AISC từ 1.911 USD/oz, diễn biến ổn định tại Mali và báo cáo rà soát Reko Diq vào giữa 2027).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 50 USD (chốt lời từng phần khi thị giá tiến sát mục tiêu trung vị 51,70 USD của Phố Wall và khoảng cách chiết khấu rủi ro đã thu hẹp).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','b-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','b-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Barrick Mining Corporation là bài toán &#x27;Chiết khấu Giá trị Sâu đối đầu Rủi ro Chi phí và Địa chính trị&#x27;. Ở thị giá 37,255 USD (P/E 9,53x, EV/EBITDA 5,03x, +909 triệu USD tiền mặt ròng, tỷ suất FCF ~8,9%), cổ phiếu đang rẻ hơn tới 20% - 25% so với Newmont dù nắm giữ 61,5% tổ hợp vàng lớn nhất thế giới Nevada Gold Mines và siêu mỏ mới Fourmile. Tuy nhiên, mức chiết khấu này phản ánh thực tế rằng Gold AISC Q3/26 đã leo lên 1.911 USD/oz (cao hơn NEM +457 USD/oz), Copper C1 chạm 2,76 USD/lb, cùng dư chấn tranh chấp tại Mali, biến động ghế CEO và bài toán CapEx tại Reko Diq. Với Weighted EV 42,25 USD (+13,4%), B phù hợp hơn cho nhà đầu tư giá trị ưa mạo hiểm có kiểm soát quanh vùng 31 - 35 USD thay vì thay thế vị thế phòng thủ lõi của Newmont.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,3/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','b-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','b-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Bảng cân đối rất an toàn với +909 triệu USD tiền mặt ròng, Current Ratio 2,73x, Quick Ratio 1,88x cùng mức định giá rẻ rõ rệt (P/E 9,53x, EV/EBITDA 5,03x, tỷ suất FCF ~8,9%).</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Dòng tiền nhạy cảm cực mạnh với hai yếu tố bất định: mức tăng vọt của Gold AISC (1.911 USD/oz) / Copper C1 (2,76 USD/lb) và phương án chi tiêu vốn cho dự án Reko Diq.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Sự ra đi đột ngột của CEO Mark Bristow (tháng 9/2025) đặt tân CEO Mark F. Hill trước bài toán chứng minh năng lực kiểm soát chi phí, dù phát hiện Fourmile tại Nevada rất xuất sắc.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Sở hữu tổ hợp vàng hàng đầu Nevada Gold Mines (61,5%), nhưng chất lượng kinh tế chung bị kéo xuống bởi chi phí AISC cao và các tài sản ở khu vực bất ổn chính trị.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Tư duy phản đề cảnh báo không đánh đồng P/E 9,53x là món hời không rủi ro; tiền lệ tranh chấp tại Mali và sự bất định của Reko Diq lý giải mức chiết khấu so với Newmont.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Cổ phiếu chu kỳ kết hợp tái cấu trúc chiến lược đang giao dịch tại Forward P/E 8,89x; tiềm năng hồi phục tốt nếu ban lãnh đạo kéo AISC hạ nhiệt và dồn trọng tâm về Bắc Mỹ.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Beta cao 1,20 và mức độ phơi nhiễm cao trước chủ nghĩa dân tộc tài nguyên tại Tây Phi, Nam Á cùng biến động giá nhiên liệu khiến tính phòng hộ vàng bị suy giảm đáng kể.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Tiền mặt ròng +909 triệu USD bảo đảm khả năng sống sót, nhưng biên độ giảm -31,9% từ đỉnh và các cú sốc tin tức chính trị đòi hỏi nhà đầu tư kiểm soát chặt tỷ trọng.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Thị giá B (đổi tên từ Barrick Gold từ tháng 5/2025) là 37,255 USD (vùng 52 tuần 31,35 - 54,69 USD), vốn hóa 60,67 tỷ USD, EV 68,00 tỷ USD và Beta 1,20.</li>
+<li>Doanh thu TTM đạt 21,58 tỷ USD (+22,3% YoY Q3/26), biên EBIT 52,02%, ROE 27,01%, OCF TTM 9,47 tỷ USD và FCF TTM 5,37 tỷ USD.</li>
+<li>Bảng cân đối tại 30/09/2026 giữ 5,59 tỷ USD tiền mặt so với 4,68 tỷ USD nợ vay (+909 triệu USD tiền mặt ròng), Current Ratio 2,73x và D/E 12,53%; tuy nhiên tiền mặt giảm dần từ 7,13 tỷ USD (Q1/26) do CapEx Q3 tăng lên 1,32 tỷ USD.</li>
+<li>Trong Q3/2026, Gold AISC tăng mạnh lên 1.911 USD/oz (so với 1.538 USD/oz Q3/25), Copper C1 đạt 2,76 USD/lb và Copper AISC đạt 4,52 USD/lb.</li>
+<li>Ông Mark F. Hill chính thức trở thành CEO từ tháng 2/2026 sau khi ông Mark Bristow rời nhiệm sở tháng 9/2025; công ty đã khôi phục quyền vận hành Loulo-Gounkoto tại Mali ngày 16/12/2025 và đang rà soát lại dự án Reko Diq để công bố vào giữa năm 2027.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Vận hành tại tổ hợp Loulo-Gounkoto (Mali) tiếp tục ổn định hậu thỏa thuận tháng 12/2025 mà không phát sinh phong tỏa hoặc truy thu thuế mới.</li>
+<li>Chi phí Gold AISC cải thiện dần từ vùng đỉnh 1.911 USD/oz về 1.650 - 1.750 USD/oz khi hàm lượng quặng khai thác tại Nevada Gold Mines và Pueblo Viejo phục hồi.</li>
+<li>Ban lãnh đạo giữ vững kỷ luật vốn đối với Reko Diq trong báo cáo rà soát giữa năm 2027, ưu tiên tài trợ dự án hoặc phân kỳ đầu tư thay vì rút cạn tiền mặt công ty mẹ.</li>
+<li>Mô hình chuẩn hóa biên EBIT thuộc cổ đông mẹ ở mức 30,0% (thấp hơn mức 52,02% hợp nhất để phản ánh lợi ích thiểu số tại NGM/Pueblo Viejo và nền chi phí cao hơn), WACC 10,0% và P/E mục tiêu 11,0x.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Chi phí khai thác leo thang: Gold AISC Q3/26 đạt 1.911 USD/oz và Copper AISC 4,52 USD/lb làm suy giảm mạnh biên an toàn nếu giá vàng và đồng đồng thời điều chỉnh.</li>
+<li>Rủi ro thể chế và địa chính trị dai dẳng tại các thị trường mới nổi (Mali, Pakistan, CHDC Congo, Tanzania) khiến cổ phiếu thường xuyên chịu chiết khấu định giá kéo dài.</li>
+<li>Khoảng trống chuyển giao chiến lược hậu Mark Bristow và sự bất định xung quanh quy mô CapEx cũng như tiến độ thực tế của đại dự án Reko Diq (trì hoãn đánh giá đến giữa năm 2027).</li>
+<li>Hiệu quả chuyển đổi OCF sang FCF (56,7%) và tốc độ tích lũy tiền mặt kém hơn đáng kể so với đối thủ chính Newmont trong năm 2026.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Gold AISC tiếp tục leo thang vượt mốc 2.000 USD/oz trong các quý tới hoặc sản lượng vàng tổng thể sụt giảm mạnh hơn dự kiến.</li>
+<li>Chính quyền quân sự Mali hoặc chính quyền địa phương tại các mỏ quốc tế tái áp đặt biện pháp hành chính, đóng băng xuất khẩu hoặc đòi thay đổi tỷ lệ sở hữu ngoài thỏa thuận.</li>
+<li>Đánh giá lại dự án Reko Diq công bố chi phí đầu tư (CapEx) đội vốn vượt tầm kiểm soát buộc Barrick phải gia tăng nợ vay quy mô lớn hoặc pha loãng cổ đông.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Những nguyên nhân kỹ thuật cụ thể nào tại Nevada Gold Mines và các mỏ khác đẩy Gold AISC Q3/2026 lên 1.911 USD/oz (chiếm bao nhiêu % từ hàm lượng quặng thấp tạm thời so với lạm phát chi phí cố định)?</li>
+<li>Dưới sự điều hành của tân CEO Mark F. Hill, lộ trình phê duyệt xây dựng và đóng góp dòng tiền tự do dự kiến của dự án cao cấp Fourmile tại Nevada sẽ diễn ra trong khung thời gian nào?</li>
+<li>Các điều khoản cụ thể về thuế suất, tỷ lệ cổ tức và cam kết đầu tư địa phương trong thỏa thuận khôi phục Loulo-Gounkoto tại Mali có làm thay đổi dòng tiền ròng dài hạn từ tổ hợp này không?</li>
+<li>Trong kịch bản rà soát dự án Reko Diq công bố giữa năm 2027, Barrick có cân nhắc bán bớt cổ phần hoặc tìm đối tác đồng tài trợ để giới hạn mức CapEx ròng phải gánh hay không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "b", "symbol": "B", "currency": "USD", "finCurrency": "USD", "price": 37.255, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 4148000000.0, "oi": 2085000000.0, "ni": 1302000000.0, "ocf": 2422000000.0, "fcf": 1479000000.0}, {"label": "12/2025", "rev": 5997000000.0, "oi": 3000000000.0, "ni": 2406000000.0, "ocf": 2726000000.0, "fcf": 1619000000.0}, {"label": "03/2026", "rev": 5218000000.0, "oi": 2967000000.0, "ni": 1602000000.0, "ocf": 2554000000.0, "fcf": 1575000000.0}, {"label": "06/2026", "rev": 5292000000.0, "oi": 2717000000.0, "ni": 1217000000.0, "ocf": 1704000000.0, "fcf": 515000000.0}, {"label": "09/2026", "rev": 5073000000.0, "oi": 2539000000.0, "ni": 1317000000.0, "ocf": 2489000000.0, "fcf": 1167000000.0}], "annuals": [{"label": "FY22", "rev": 11013000000.0, "fcf": 432000000.0, "cash": 4440000000.0, "debt": 5250000000.0}, {"label": "FY23", "rev": 11397000000.0, "fcf": 646000000.0, "cash": 4148000000.0, "debt": 5223000000.0}, {"label": "FY24", "rev": 12922000000.0, "fcf": 1317000000.0, "cash": 4074000000.0, "debt": 5256000000.0}, {"label": "FY25", "rev": 16956000000.0, "fcf": 3868000000.0, "cash": 6706000000.0, "debt": 5211000000.0}], "holders": [{"name": "Capital International In", "pct": 4.09, "chg": 1.67}, {"name": "Van Eck Associates Corpo", "pct": 3.93, "chg": 6.61}, {"name": "Blackrock Inc.", "pct": 3.07, "chg": -0.03}, {"name": "Vanguard Capital Managem", "pct": 2.85, "chg": 0.62}, {"name": "Royal Bank of Canada", "pct": 2.4, "chg": -4.28}, {"name": "Bank of Montreal /CAN/", "pct": 2.3, "chg": 4.9}], "instPctStr": "66,03% (1.536 tổ chức)", "insiderPctStr": "0,42%", "scenarios": {"price": 37.255, "bear": {"price": 28.0, "prob": 25}, "base": {"price": 43.5, "prob": 50}, "bull": {"price": 54.0, "prob": 25}, "ev": 42.25, "upside": 13.4}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 8.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 6.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.5}, {"name": "Munger", "full": "Charlie Munger", "score": 6.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.3, "simDefaults": {"price": 37.26, "shares": 1628.63, "rev": 21.58, "growth": 3.0, "ebit": 30.0, "tax": 32.0, "pe": 11.0, "wacc": 10.0, "termG": 2.0, "netCash": 0.91, "fxToTrade": 1.0, "bearPrice": 28.0, "basePrice": 43.5, "bullPrice": 54.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "b", "fetchedAtCET": "03/12/2026 20:11 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "b", "ticker": "B", "symbol": "B", "exchange": "NYSE", "currency": "USD", "price": 37.305, "prevClose": 36.31, "changeAbs": 0.995, "changePct": 2.74, "quoteEpoch": 1796325063, "quoteTimeCET": "03/12/2026 20:11 CET", "quoteTimeLocal": "03/12/2026 14:11 EST", "quoteHourLocal": "14:11 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 31.35, "week52High": 54.69, "basePrice": 37.255, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.13}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
