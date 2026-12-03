@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rolls-Royce Holdings (RR): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Rolls-Royce Holdings (RR) · Quốc phòng &amp; An ninh</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>ROLLS-ROYCE HOLDINGS (LSE: RR): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Màn tái cấu trúc ngoạn mục dưới thời CEO Tufan Erginbilgic đưa biên EBIT từ 5,8% lên 20,7% và chuyển nợ ròng sang tiền mặt ròng 2,11 tỷ GBP, nhưng mức giá 1.424,6 GBp (P/E 38,5x / P/B 41,5x) đòi hỏi kỷ luật trước kỳ vọng hoàn hảo.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="rr">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (LSE: RR)</div>
+      <div class="mpb-v"><span id="mpb-price">1.424,6 GBp</span><span id="mpb-chg" class="mpb-pill pos">+49,80 GBp / +3,62%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 1.374,8 GBp</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:36 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">16:36 GMT · Đóng cửa LSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">990,0 GBp - 1.586,0 GBp</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:00 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">1.424,6 GBp (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">RR: 1.424,6 GBp · Vốn hóa 116,25B GBp</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Động cơ hàng không thân rộng (Widebody EFH), Hệ thống điện dự phòng AI (Power Systems) &amp; Lò phản ứng hạt nhân nhỏ SMR</span> <span class="chip">8 Huyền thoại: 6,8/10</span> <span class="chip">EV Trọng số: 1.527,5 GBp (+7,2%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 1.424,6 GBp / £116,3 tỷ</span> <span class="chip">P/E Trailing / Forward: 38,50x / 28,00x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: £23,16 tỷ / +20,6% YoY</span> <span class="chip">Dòng tiền tự do (FCF TTM): £4,60 tỷ (Lợi suất ~4,0%)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Rolls-Royce Holdings plc vận hành ba mảng kinh doanh cốt lõi: Civil Aerospace (động cơ phản lực cho máy bay thân rộng như Trent XWB, Trent 1000, Trent 7000 cùng hợp đồng dịch vụ trọn gói TotalCare tính theo giờ bay EFH), Defence (động cơ quân sự, tàu chiến và lò phản ứng hạt nhân cho tàu ngầm Anh/AUKUS) và Power Systems (động cơ phát điện thương hiệu mtu đang hưởng lợi mạnh từ nhu cầu nguồn dự phòng trung tâm dữ liệu AI), cộng thêm quyền chọn tăng trưởng dài hạn từ lò phản ứng hạt nhân mô-đun nhỏ (SMR). Trong kỳ TTM đến giữa năm 2026, doanh thu đạt 23,16 tỷ GBP (+20,6% YoY), biên EBIT vọt lên 20,72% (so với 5,84% của FY2022) và dòng tiền tự do đạt 4,60 tỷ GBP. Bảng cân đối đã lột xác từ vốn chủ sở hữu âm -6,05 tỷ GBP và nợ ròng 3,58 tỷ GBP năm 2022 sang vốn chủ sở hữu dương 2,85 tỷ GBP và tiền mặt ròng +2,11 tỷ GBP tại 30/06/2026.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Hiệu suất tạo tiền mặt thật sự ấn tượng với OCF TTM đạt 5,12 tỷ GBP và FCF TTM 4,60 tỷ GBP (giúp khôi phục cổ tức ở mức 0,87%, payout 26,2%). Tuy nhiên, thị trường đã định giá lại rất mạnh: cổ phiếu đang giao dịch tại 1.424,6 GBp (vốn hóa 116,25 tỷ GBP), tương ứng P/E trượt 38,50x, P/E dự phóng 28,00x và EV/EBITDA 22,02x (lợi suất FCF ~4,0%). Dù 19 chuyên gia Phố Wall đặt mục tiêu trung bình rất cao ở 1.745,1 GBp, rủi ro giảm tốc tăng trưởng giờ bay EFH thân rộng, sự phụ thuộc vào giả định kế toán LTSA/TotalCare và độ nhạy của một cổ phiếu Beta 1,29 khiến dư địa sai số không còn rộng như giai đoạn đầu tái cấu trúc.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Quốc phòng &amp; An ninh</strong> · Sub-sector: <strong>Động cơ hàng không thân rộng (Widebody EFH), Hệ thống điện dự phòng AI (Power Systems) &amp; Lò phản ứng hạt nhân nhỏ SMR</strong> · Phân loại Peter Lynch: <strong>Turnaround</strong> · Đánh giá đồng thuận Phố Wall: <strong>STRONG_BUY</strong> (Target Mean: 1.745,1 GBp, High: 2.000,0 GBp, Low: 1.520,0 GBp).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Giờ bay động cơ thân rộng (Widebody EFH) &amp; Độ bền Trent</strong></td><td>Doanh thu TTM £23,16 tỷ (+20,6% YoY) | Biên gộp 28,80%</td><td>EFH &gt; 100% mức 2019 &amp; kéo dài thời gian giữa các lần đại tu (Time-on-Wing)</td><td class="text-pos">Phục hồi hàng không đường dài và tái đàm phán hợp đồng TotalCare lỗ vốn đã đẩy biên EBIT lên 20,72%, nhưng tăng trưởng EFH đang bước vào giai đoạn bình thường hóa.</td></tr><tr><td><strong>Động lực Power Systems (AI Data Center Backup) &amp; SMR</strong></td><td>Nhu cầu máy phát dự phòng mtu tăng cao &amp; tiến trình lựa chọn SMR tại Anh/EU</td><td>Book-to-Bill Power Systems &gt; 1,15x &amp; Hợp đồng thương mại SMR đầu tiên</td><td class="text-pos">AI data center mở ra chu kỳ đơn hàng mới cho Power Systems, trong khi SMR là quyền chọn tăng trưởng dài hạn nhưng cần nhiều năm để đóng góp dòng tiền thực.</td></tr><tr><td><strong>Chất lượng kế toán hợp đồng LTSA / TotalCare &amp; Thu nhập một lần</strong></td><td>FY25 NI £5,84 tỷ &gt; EBIT £4,41 tỷ (Earnings growth TTM -63,0% khi hết hoàn thuế)</td><td>OCF / Operating Income &gt;= 100% (Hiện tại £5,12 tỷ / £4,80 tỷ = 107%)</td><td class="text-warn">Lợi nhuận ròng FY25 được cộng hưởng bởi các khoản mục thuế/phi hoạt động lớn, khiến tăng trưởng EPS TTM âm -63% khi nền so sánh chuẩn hóa lại; nhà đầu tư cần soi EBIT và FCF thay vì NI.</td></tr><tr><td><strong>Cấu trúc bảng cân đối kế toán (Turnaround Balance Sheet)</strong></td><td>Tiền mặt ròng +£2,11 tỷ (Cash £6,48 tỷ vs Debt £4,37 tỷ) | Equity £2,85 tỷ</td><td>Duy trì vị thế tiền mặt ròng &amp; xếp hạng tín nhiệm Investment Grade</td><td class="text-pos">Sự đảo chiều từ âm vốn CSH (-£6,05 tỷ năm 2022) sang tiền mặt ròng +£2,11 tỷ và khôi phục cổ tức là minh chứng rõ ràng nhất cho thành công của quá trình tái cấu trúc.</td></tr><tr><td><strong>Hàng tồn kho &amp; Định giá P/B, P/E</strong></td><td>Tồn kho H1 2026 £6,15 tỷ (+9,6% YoY) | P/E 38,5x | P/B 41,5x</td><td>Tăng trưởng tồn kho &lt;= Doanh thu (+20,6%) &amp; Forward P/E &lt; 25x</td><td class="text-warn">Tồn kho tăng chậm hơn doanh thu là điểm cộng vận hành, nhưng định giá P/E 38,5x và P/B 41,5x cho thấy tâm lý thị trường đang ở mức hưng phấn rất cao.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Rolls-Royce là trường hợp đặc biệt trong ngành Hàng không Vũ trụ &amp; Quốc phòng châu Âu khi kết hợp ba động cơ tăng trưởng khác pha: (1) Độc quyền nhóm động cơ máy bay thân rộng (widebody) cùng GE Aerospace thông qua dòng Trent trên Airbus A350, A330neo và Boeing 787 - nơi doanh thu hậu mãi gắn chặt với số giờ bay (Engine Flying Hours - EFH) theo mô hình &#x27;Power-by-the-Hour&#x27; (TotalCare); (2) Mảng Defence ổn định từ tàu ngầm hạt nhân AUKUS/Anh và động cơ quân sự; và (3) Power Systems (mtu) chuyển mình thành nhà hưởng lợi hạ tầng AI nhờ cung cấp tổ máy phát điện dự phòng công suất lớn cho trung tâm dữ liệu, bên cạnh triển vọng hạt nhân SMR. Đặc thù kiểm toán quan trọng nhất của sub-sector động cơ thân rộng là rủi ro kế toán LTSA (Long-Term Service Agreements): lợi nhuận ghi nhận phụ thuộc vào ước tính chi phí đại tu (shop visit) trong 15 - 20 năm tới; bất kỳ sự cố mài mòn sớm nào (như cánh tuabin Trent 1000 trước đây hay môi trường cát bụi với Trent XWB-97) đều có thể tạo cú sốc điều chỉnh giảm lợi nhuận kế toán.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>38,5x / 28,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>22,0x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>41,53x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>114,5%</strong><span>ROA: 7,8%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>6,48B GBP</strong><span>Nợ: 4,37B GBP</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>151,7%</strong><span>Current Ratio: 1,24x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/06/2026, bảng cân đối kế toán của Rolls-Royce đã hoàn toàn thoát khỏi tình trạng nguy kịch thời hậu Covid: tiền mặt đạt 6,48 tỷ GBP (tăng mạnh từ 2,37 tỷ GBP năm 2022), tổng nợ vay giảm xuống 4,37 tỷ GBP (từ 5,96 tỷ GBP năm 2022), tạo ra vị thế tiền mặt ròng +2,11 tỷ GBP (dữ liệu tổng hợp yfinance ghi nhận tổng nợ 4,37 tỷ GBP vs tiền mặt 6,48 tỷ GBP). Vốn chủ sở hữu đã dương trở lại đạt 2,85 tỷ GBP (so với -6,05 tỷ GBP năm 2022 và -0,91 tỷ GBP năm 2024), Current Ratio đạt 1,24x. Tuy nhiên, tại P/B 41,53x và Quick Ratio 0,75x (tồn kho 6,15 tỷ GBP chiếm tỷ trọng lớn), hoàn toàn không có biên an toàn tài sản thanh lý theo chuẩn Graham.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Kiểm toán &#x27;dòng máu&#x27; cho thấy một bước nhảy vọt thực chất kèm một điểm nhiễu cần tách bạch: Operating Income tăng liên tục từ 0,79 tỷ GBP (2022) -&gt; 1,77 tỷ GBP (2023) -&gt; 2,73 tỷ GBP (2024) -&gt; 4,41 tỷ GBP (2025) và đạt biên 20,72% TTM; tương ứng OCF TTM đạt 5,12 tỷ GBP và FCF TTM đạt 4,60 tỷ GBP (CapEx duy trì kỷ luật dưới 1 tỷ GBP/năm). Tuy nhiên, cần lưu ý con số lợi nhuận ròng FY2025 đạt tới 5,84 tỷ GBP (cao hơn cả Operating Income 4,41 tỷ GBP) do ghi nhận các khoản mục hoàn nhập thuế hoãn lại/phi hoạt động, dẫn tới chỉ số tăng trưởng lợi nhuận TTM trên yfinance hiển thị -63,0% khi các khoản mục một lần này không lặp lại. Vì vậy, đánh giá RR phải dựa trên EBIT và FCF thuần thay vì Net Income.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Với giá trị doanh nghiệp (EV) 112,26 tỷ GBP, mô hình định giá của Rolls-Royce cực kỳ nhạy cảm với hai biến số: giả định duy trì biên EBIT trên 20% và tốc độ tăng trưởng doanh thu sau giai đoạn bật dậy hậu Covid. Nếu tăng trưởng doanh thu dài hạn hạ từ 10,5% xuống 6% và biên EBIT lùi về 17,5% (khi nguồn thu tái đàm phán TotalCare đạt đỉnh và chi phí bảo dưỡng động cơ tăng), đồng thời Forward P/E nén từ 28,0x về 20,0x, giá trị hợp lý sẽ tụt 25% - 30% xuống vùng 1.000 - 1.050 GBp.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (GBP)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>06/2026</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (GBP)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','rr-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','rr-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (GBP)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>13,52B GBP</td><td>789,0M GBP</td><td>-1,27B GBP</td><td>928,0M GBP</td><td>2,37B GBP / 5,96B GBP</td><td>-6,05B GBP</td></tr><tr><td><strong>FY 2023</strong></td><td>16,49B GBP</td><td>1,77B GBP</td><td>2,41B GBP</td><td>1,77B GBP</td><td>3,50B GBP / 5,76B GBP</td><td>-3,68B GBP</td></tr><tr><td><strong>FY 2024</strong></td><td>18,91B GBP</td><td>2,73B GBP</td><td>2,52B GBP</td><td>2,90B GBP</td><td>5,33B GBP / 5,13B GBP</td><td>-912,0M GBP</td></tr><tr><td><strong>FY 2025</strong></td><td>21,21B GBP</td><td>4,41B GBP</td><td>5,84B GBP</td><td>3,58B GBP</td><td>6,03B GBP / 4,27B GBP</td><td>2,73B GBP</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','rr-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','rr-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của Rolls-Royce nằm ở độc quyền động cơ trên các dòng máy bay thân rộng chủ lực (độc quyền cung cấp Trent XWB trên Airbus A350 và Trent 7000 trên A330neo) với vòng đời khai thác 25 - 30 năm và chi phí chuyển đổi gần như bằng không thể thay thế. Thêm vào đó là công nghệ lò phản ứng hạt nhân tàu ngầm độc quyền cho Hải quân Hoàng gia Anh. Tuy nhiên, Buffett sẽ nhắc lại bài học lịch sử rằng ngành động cơ hàng không cực kỳ thâm dụng vốn R&amp;D, phụ thuộc chu kỳ du lịch đường dài và từng hủy diệt vốn cổ đông nặng nề trong giai đoạn 2020 - 2022 trước khi CEO mới siết lại kỷ luật thương mại.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Rolls-Royce là hình mẫu &#x27;Turnaround&#x27; (Tái cấu trúc) kinh điển đang chuyển pha sang &#x27;Stalwart / Fast Grower&#x27; nhờ động lực Power Systems AI và phục hồi Civil Aerospace. Doanh thu TTM tăng +20,6% và biên EBIT tăng gấp 3,5 lần trong 4 năm đã tạo nên mức tăng giá cổ phiếu phi mã. Tuy nhiên, theo kinh nghiệm của Lynch, giai đoạn dễ ăn nhất của một cổ phiếu Turnaround (từ thua lỗ sang có lãi và tiền mặt ròng) đã đi qua; mua mới ở P/E trượt 38,5x và Forward P/E 28,0x đồng nghĩa nhà đầu tư đang trả giá cho câu chuyện tăng trưởng hoàn hảo nhiều năm tới.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Dưới sự lãnh đạo quyết liệt của CEO M. Tufan Erginbilgic (66 tuổi, cựu lãnh đạo cấp cao BP nổi tiếng với tư duy kỷ luật vốn) và CFO Helen McCabe (56 tuổi), Rolls-Royce đã chấm dứt văn hóa ký hợp đồng lỗ vốn để chạy theo thị phần, tập trung vào tối ưu hóa độ bền động cơ (cải thiện Time-on-Wing cho Trent XWB/1000) và thương mại hóa công nghệ điện khí hóa, động cơ mtu công suất lớn cho AI data center cùng danh mục SMR dẫn đầu châu Âu. Chiều sâu kỹ thuật còn được củng cố bởi Group President Chris Cholerton và Giám đốc Kỹ thuật Simon Burr.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta 1,291 (cao hơn hẳn RTX 0,28 và LMT 0,08), Rolls-Royce nhạy cảm hơn với chu kỳ kinh tế vĩ mô toàn cầu: (1) Suy thoái kinh tế hoặc sốc giá dầu/xung đột hàng không làm giảm lưu lượng bay đường dài quốc tế (EFH) sẽ đánh thẳng vào dòng tiền TotalCare; (2) Biến động tỷ giá GBP/USD (do phần lớn doanh thu hàng không định giá bằng USD trong khi chi phí và báo cáo bằng GBP); và (3) Chu kỳ đầu tư CapEx cho AI data center tại Mỹ/Châu Âu ảnh hưởng trực tiếp tới mảng Power Systems.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Xét trên góc độ doanh nghiệp, khả năng sống sót của Rolls-Royce đã cải thiện vượt bậc nhờ 2,11 tỷ GBP tiền mặt ròng và 4,60 tỷ GBP FCF/năm - hoàn toàn đủ sức chịu đựng một đợt suy thoái hàng không vừa phải. Nhưng xét trên góc độ nhà đầu tư cổ phiếu ở vùng giá 1.424,6 GBp (P/B 41,5x), &#x27;dư địa sai số&#x27; lại khá hẹp: khi đồng thuận thị trường gần như tuyệt đối (&#x27;Strong Buy&#x27; với 19 chuyên gia), bất kỳ sự thất vọng nhỏ nào về tốc độ tăng trưởng EFH hay tiến độ SMR đều có thể gây nhịp sụt giảm 20% - 30%.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Sự lột xác của Rolls-Royce gắn liền với dấu ấn quản trị kỷ luật cao của CEO M. Tufan Erginbilgic (66 tuổi, tổng thù lao 4,69 triệu GBP) và CFO Helen McCabe (56 tuổi, 2,70 triệu GBP). Ban lãnh đạo đã tái cấu trúc toàn diện hệ thống định giá hợp đồng TotalCare, cắt giảm chi phí vận hành, đưa vốn chủ sở hữu từ âm nặng về dương và khôi phục cổ tức (tỷ suất 0,87%, payout 26,19%) sớm hơn nhiều dự báo thị trường. Sở hữu nội bộ trực tiếp ở mức thấp 0,05% (thông lệ tại các tập đoàn niêm yết FTSE 100 Anh), nhưng các gói thưởng dài hạn của ban điều hành gắn chặt với chỉ tiêu FCF, lợi nhuận hoạt động và tỷ suất sinh lời trên vốn.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. M. Tufan Erginbilgic</strong></td><td>CEO &amp; Executive Director</td><td>66</td><td>4,7M GBP</td></tr><tr><td><strong>Ms. Helen  McCabe</strong></td><td>CFO &amp; Director</td><td>56</td><td>2,7M GBP</td></tr><tr><td><strong>Mr. Chris  Cholerton</strong></td><td>Group President</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Simon  Burr M.B.E.</strong></td><td>Group Director of Engineering, Technology &amp; Safety</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Jeremy David Bragg</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Maria Rosaria Varsellona J.D., L.L.B.</strong></td><td>Chief Legal Officer</td><td>55</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T08:27:00</strong> (The Wall Street Journal): European Stock Indexes All Higher as AI Stocks Rally</li><li><strong>2026-12-02T15:30:00</strong> (Proactive): Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs</li><li><strong>2026-12-01T14:03:00</strong> (TheStreet): Mrwhosetheboss&#x27; $64,000 &#x27;perfect&#x27; SUV comes with costly catch</li><li><strong>2026-11-27T13:30:02</strong> (Zacks): Is RollsRoyce (RYCEY) a Buy as Wall Street Analysts Look Optimistic?</li><li><strong>2026-11-27T08:09:51</strong> (Simply Wall St.): 3 British Nuclear Stocks To Watch With Up To 42% Earnings Growth</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Tổ chức nắm giữ 54,3% cổ phần thông qua các quỹ quốc tế lớn, dòng tiền quỹ tương hỗ ổn định</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">54,3%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,05%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Dữ liệu LSE/quỹ tương hỗ toàn cầu ghi nhận Vanguard Total International Stock Index Fund (1,50%, 123,59 triệu CP) và Capital Group - Growth Fund of America (1,11%, 91,56 triệu CP) dẫn đầu nhóm quỹ công bố.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Pacer Advisors, Inc.</strong></td><td><strong>0,00%</strong></td><td>270,6K cp</td><td>385,5M GBp</td><td class="text-pos">+3,42% (2026-06-30)</td></tr><tr><td><strong>Generali Investments Cee, Investicni Spolecnost, A.s.</strong></td><td><strong>0,00%</strong></td><td>114,1K cp</td><td>162,5M GBp</td><td class="">0,00% (2026-09-30)</td></tr><tr><td><strong>Lountzis Asset Management, LLC</strong></td><td><strong>0,00%</strong></td><td>108,6K cp</td><td>154,7M GBp</td><td class="text-pos">+561,75% (2026-09-30)</td></tr><tr><td><strong>Rhl Group, LLC</strong></td><td><strong>0,00%</strong></td><td>730 cp</td><td>1,0M GBp</td><td class="">0,00% (2026-09-30)</td></tr><tr><td><strong>Ethos Financial Group, LLC</strong></td><td><strong>0,00%</strong></td><td>26,6K cp</td><td>37,9M GBp</td><td class="">0,00% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','rr-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','rr-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,50% (123,59M cp)</li><li><strong>Growth Fund of America:</strong> 1,11% (91,56M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 1,00% (82,05M cp)</li><li><strong>AMERICAN FUNDS FUNDAMENTAL INVESTORS:</strong> 0,87% (71,69M cp)</li><li><strong>New Perspective Fund:</strong> 0,85% (70,11M cp)</li><li>Do niêm yết chính tại Sở London (LSE: RR.L), các hồ sơ 13F tại Mỹ chỉ phản ánh một phần nhỏ (như Lountzis Asset Management tăng mạnh +561,75% vị thế ADR/quốc tế nhưng tỷ trọng tuyệt đối rất nhỏ), trong khi cổ đông lớn tập trung ở các quỹ tương hỗ toàn cầu và định chế Anh.</li><li>Trong nhóm quỹ tương hỗ lớn kỳ báo cáo 30/09/2026: Growth Fund of America tăng nhẹ +0,83% và iShares Core MSCI EAFE ETF tăng +1,35%.</li><li>Ngược lại, một số quỹ tăng trưởng quốc tế có động thái chốt lời từng phần sau đợt tăng giá mạnh: EuroPacific Growth Fund giảm -9,16% (còn 0,75%), New Perspective Fund giảm -2,86% và American Funds Fundamental Investors giảm -2,35%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Tổng cộng 644 định chế nắm giữ 54,34% lượng cổ phiếu lưu hành tự do. Việc một số quỹ chủ động kỳ cựu của Capital Group (EuroPacific, Fundamental Investors) tỉa nhẹ tỷ trọng cho thấy lực cầu tổ chức vẫn tích cực nhưng bắt đầu kỷ luật hơn về định giá.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Định giá theo mô hình DCF quy đổi GBP (WACC 8,8%, tăng trưởng dài hạn 3,0%) kết hợp bội số Forward P/E mục tiêu 27,0x trên EPS chuẩn hóa (loại trừ nhiễu thuế hoãn lại FY25), quy chiếu sang đồng GBp trên 8.160,24 triệu cổ phiếu.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ GBP) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="69.5" step="0.1" value="23.16" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="23.16" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="20.5" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="20.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="22.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="22.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="27.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="27.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="10.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="10.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.8" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="4080.1" max="12240.4" step="1" value="8160.2" /><input type="number" class="sim-num" id="num-sh" step="1" value="8160.2" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ GBP)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 2,11B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">1.050,0 GBp</span><span class="scen-delta">-26,3% vs. 1.424,6 GBp</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Tăng trưởng giờ bay thân rộng (EFH) chậm lại do kinh tế toàn cầu hạ nhiệt hoặc sự cố độ bền động cơ Trent XWB-97/1000 làm đội chi phí bảo dưỡng (điều chỉnh giảm lợi nhuận LTSA), đồng thời đơn hàng backup AI hạ nhiệt; Forward P/E nén từ 28x về 21x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo tăng chi phí shop visit trên động cơ Trent hoặc tăng trưởng doanh thu Civil Aerospace chậm lại dưới 6%.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất giảm xuống dưới 17,5% hoặc FCF hàng năm lùi về dưới 3,6 tỷ GBP.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">1.580,0 GBp</span><span class="scen-delta">+10,9% vs. 1.424,6 GBp</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Doanh thu tăng trưởng 10,5%/năm lên ~25,6 tỷ GBP nhờ EFH tăng ổn định, Power Systems bùng nổ đơn hàng trung tâm dữ liệu AI và biên EBIT giữ vững 20,5%; FCF tiến tới 4,8 - 5,2 tỷ GBP hỗ trợ cổ phiếu giao dịch tại 27x Forward P/E (thận trọng hơn mức đồng thuận lạc quan 1.745 GBp của Phố Wall).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Kết quả cả năm xác nhận FCF vượt 4,5 tỷ GBP, nâng cổ tức/buyback và tiến triển ký kết hợp đồng SMR mới.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT giữ vững trên 20% và doanh thu Power Systems tăng trưởng hai chữ số.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">1.900,0 GBp</span><span class="scen-delta">+33,4% vs. 1.424,6 GBp</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cải tiến độ bền Trent kéo dài chu kỳ bảo dưỡng giúp lợi nhuận hậu mãi bùng nổ, Power Systems AI trở thành động cơ tăng trưởng siêu lợi nhuận và chính phủ Anh/châu Âu trao gói hợp đồng SMR thương mại quy mô lớn; thị trường định giá lại lên 32x - 33x Forward P/E.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Nâng mục tiêu FCF trung hạn lên trên 5,5 tỷ GBP và công bố đơn đặt hàng SMR chính thức.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu tiếp tục tăng &gt;15% YoY kèm biên EBIT vượt 22%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">1.527,5 GBp</strong>
+              <span>25% × 1.050,0 GBp + 50% × 1.580,0 GBp + 25% × 1.900,0 GBp</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 1.424,6 GBp</small>
+              <strong class="text-warn">+7,2%</strong>
+              <span>Base Upside: +10,9% | Bear Downside: -26,3%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,41x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>1.100 - 1.240 GBp (tương ứng ~22x - 24x Forward P/E, tạo biên an toàn hợp lý trước rủi ro chu kỳ hàng không và kế toán LTSA).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>1.280 - 1.580 GBp (duy trì vị thế sẵn có để hưởng đà tạo tiền 4,6 tỷ GBP FCF và quyền chọn SMR/Power Systems).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 1.750 GBp (vùng mục tiêu đồng thuận Phố Wall, khi P/E vượt 34x và kỳ vọng đã rất căng).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','rr-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','rr-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Rolls-Royce là một kỳ tích tái cấu trúc vận hành với biên EBIT vượt 20%, FCF TTM đạt 4,60 tỷ GBP và vị thế tiền mặt ròng +2,11 tỷ GBP, được tiếp sức bởi làn sóng điện dự phòng AI và SMR. Tuy nhiên, tại 1.424,6 GBp (P/E trượt 38,5x, Forward P/E 28,0x), lợi suất kỳ vọng gia quyền (1.527,5 GBp, tức +7,2%) không còn biên an toàn lớn. Phù hợp nắm giữ theo xu hướng hoặc chờ nhịp điều chỉnh về 1.100 - 1.240 GBp để giải ngân mới.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,8/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','rr-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','rr-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Dù bảng cân đối đã chuyển sang tiền mặt ròng +2,11 tỷ GBP, P/E 38,5x, P/B 41,5x và độ nhiễu hoàn thuế trong lợi nhuận FY25 không đáp ứng tiêu chuẩn biên an toàn của Graham.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dòng tiền tự do nhảy vọt lên 4,60 tỷ GBP (lợi suất ~4,0%) là cực kỳ ấn tượng, nhưng định giá hiện tại nhạy cảm mạnh với giả định chi phí đại tu LTSA và tốc độ tăng trưởng hậu tái cấu trúc.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Cuộc chuyển hóa văn hóa thương mại và kỷ luật R&amp;D dưới thời CEO Tufan Erginbilgic là hình mẫu xuất sắc, mở rộng biên lợi nhuận đồng thời giữ vị thế dẫn đầu ở Power Systems AI và SMR.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Độc quyền động cơ thân rộng Airbus và tàu ngầm hạt nhân tạo con hào chuyển đổi rất sâu, nhưng lịch sử thâm dụng vốn nặng nề và chu kỳ hàng không khiến điểm moat thấp hơn nhóm độc quyền thuần túy.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Thay đổi động lực quản trị sang tối ưu giá trị hợp đồng tạo ra hiệu ứng cộng hưởng tuyệt vời, nhưng tư duy đảo ngược cảnh giác tâm lý đồng thuận quá đông (Strong Buy) ở bội số 38,5x P/E.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Cổ phiếu Turnaround vĩ đại nhất châu Âu giai đoạn qua, nhưng ở vốn hóa 116 tỷ GBP và Forward P/E 28x, phần lớn lợi nhuận dễ kiếm của pha phục hồi đã phản ánh vào giá.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Beta 1,29 khiến cổ phiếu chịu ảnh hưởng lớn hơn từ chu kỳ vận tải hàng không toàn cầu, tỷ giá GBP/USD và chu kỳ đầu tư hạ tầng AI so với các nhà thầu quốc phòng Mỹ thuần túy.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Khả năng sinh tồn của doanh nghiệp đã an toàn nhờ tiền mặt ròng 2,11 tỷ GBP, song rủi ro biến động giá (drawdown) của nhà đầu tư mua ở vùng đồng thuận cực cao vẫn đáng kể.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá đóng cửa ngày 03/12/2026 trên LSE đạt 1.424,6 GBp (vốn hóa 116,25 tỷ GBP), giao dịch tại P/E trượt 38,50x, Forward P/E 28,00x và EV/EBITDA 22,02x.</li>
+<li>Doanh thu TTM đạt 23,16 tỷ GBP (+20,6% YoY), biên gộp 28,80%, biên EBIT đạt 20,72% (vượt xa mức 5,84% của FY2022) và dòng tiền tự do TTM đạt 4,60 tỷ GBP.</li>
+<li>Bảng cân đối kế toán chuyển từ vốn CSH âm -6,05 tỷ GBP (2022) sang dương +2,85 tỷ GBP (30/06/2026) với tiền mặt ròng +2,11 tỷ GBP (6,48 tỷ GBP tiền mặt vs 4,37 tỷ GBP nợ vay).</li>
+<li>Lợi nhuận ròng FY2025 đạt 5,84 tỷ GBP (cao hơn Operating Income 4,41 tỷ GBP do các khoản mục thuế/phi hoạt động), khiến tăng trưởng lợi nhuận TTM hiển thị -63,0% khi nền so sánh bình thường hóa.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định doanh thu tăng trưởng 10,5%/năm trong giai đoạn tới nhờ giờ bay thân rộng ổn định và tăng trưởng mạnh từ mảng Power Systems phục vụ trung tâm dữ liệu AI.</li>
+<li>Giả định biên EBIT giữ vững quanh 20,5% nhờ kỷ luật định giá hợp đồng TotalCare và cải tiến độ bền động cơ Trent giúp giảm chi phí bảo dưỡng.</li>
+<li>Giả định thuế suất hiệu dụng bình thường hóa về 22,0% (không còn phụ thuộc vào hoàn nhập tài sản thuế hoãn lại như giai đoạn phục hồi).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định giá đã phản ánh kịch bản rất lạc quan: P/E trượt 38,50x, P/E dự phóng 28,00x và P/B 41,53x khiến mọi sai sót nhỏ trong thực thi đều có thể kích hoạt nhịp điều chỉnh mạnh.</li>
+<li>Rủi ro kế toán hợp đồng dài hạn (LTSA / TotalCare): Biên lợi nhuận mảng hàng không dân dụng phụ thuộc lớn vào ước tính chi phí đại tu động cơ nhiều năm tới; lỗi độ bền kỹ thuật (như lịch sử Trent 1000) có thể gây trích lập lỗ hồi tố.</li>
+<li>Tăng trưởng giờ bay EFH bước vào vùng bão hòa sau phục hồi hậu Covid: Đà tăng doanh thu +20,6% khó duy trì vĩnh viễn khi đội bay thân rộng toàn cầu đã vận hành trở lại công suất bình thường và chuỗi cung ứng Airbus/Boeing còn chậm.</li>
+<li>Thương mại hóa SMR còn dài và rủi ro chu kỳ AI Power Systems: Lò phản ứng hạt nhân nhỏ SMR cần nhiều năm phê duyệt pháp lý và vốn đầu tư trước khi sinh lãi ròng, trong khi đơn hàng máy phát điện AI mang tính chu kỳ hạ tầng.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Rolls-Royce công bố phát sinh chi phí kỹ thuật bất thường trên đội bay Trent XWB/1000 khiến biên EBIT hợp nhất lùi xuống dưới 17,5%.</li>
+<li>Tăng trưởng doanh thu hợp nhất chậm lại dưới 7% YoY kèm sự sụt giảm của đơn hàng Power Systems hoặc lượng giờ bay EFH.</li>
+<li>Dòng tiền tự do TTM giảm xuống dưới 3,6 tỷ GBP hoặc tồn kho tăng vượt xa tốc độ tăng trưởng doanh thu trong 2 kỳ báo cáo liên tiếp.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Phỏng vấn các hãng hàng không khai thác Airbus A350-1000 và Boeing 787 tại Trung Đông và Châu Á: Độ bền cánh tuabin và chu kỳ Time-on-Wing của động cơ Trent XWB-97 và Trent 1000 sau các gói nâng cấp gần đây đã cải thiện thực tế bao nhiêu phần trăm?</li>
+<li>Khảo sát các nhà phát triển trung tâm dữ liệu siêu quy mô (hyperscalers) và nhà thầu cơ điện: Thời gian chờ giao máy phát điện diesel/gas dự phòng mtu của Rolls-Royce Power Systems đang là bao lâu và sức mạnh tăng giá bán hiện ra sao?</li>
+<li>Trao đổi với các chuyên gia chính sách năng lượng hạt nhân tại Anh và châu Âu (như Great British Nuclear / Czech CEZ): Tiến độ cấp phép thiết kế GDA và khả năng ký hợp đồng thương mại hóa thực tế cho dự án Rolls-Royce SMR trước năm 2030 như thế nào?</li>
+<li>Phân tích cùng chuyên gia kế toán hàng không: Tỷ trọng đóng góp vào biên EBIT 20,7% hiện tại đến từ việc điều chỉnh giả định hợp đồng LTSA quá khứ (catch-up adjustments) là bao nhiêu so với dòng tiền thu thực tế trên mỗi giờ bay?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "rr", "symbol": "RR", "currency": "GBp", "finCurrency": "GBP", "price": 1424.6, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "06/2026", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}], "annuals": [{"label": "FY22", "rev": 13520000000.0, "fcf": 928000000.0, "cash": 2372000000.0, "debt": 5955000000.0}, {"label": "FY23", "rev": 16486000000.0, "fcf": 1772000000.0, "cash": 3505000000.0, "debt": 5759000000.0}, {"label": "FY24", "rev": 18909000000.0, "fcf": 2896000000.0, "cash": 5330000000.0, "debt": 5135000000.0}, {"label": "FY25", "rev": 21207000000.0, "fcf": 3580000000.0, "cash": 6034000000.0, "debt": 4272000000.0}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 3.42}, {"name": "Generali Investments Cee", "pct": 0.0, "chg": 0.0}, {"name": "Lountzis Asset Managemen", "pct": 0.0, "chg": 561.75}, {"name": "Rhl Group, LLC", "pct": 0.0, "chg": 0.0}, {"name": "Ethos Financial Group, L", "pct": 0.0, "chg": 0.0}], "instPctStr": "54,3%", "insiderPctStr": "0,05%", "scenarios": {"price": 1424.6, "bear": {"price": 1050.0, "prob": 25}, "base": {"price": 1580.0, "prob": 50}, "bull": {"price": 1900.0, "prob": 25}, "ev": 1527.5, "upside": 7.2}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.8, "simDefaults": {"price": 1424.6, "shares": 8160.24, "rev": 23.16, "growth": 10.5, "ebit": 20.5, "tax": 22.0, "pe": 27.0, "wacc": 8.8, "termG": 3.0, "netCash": 2.11, "fxToTrade": 100.0, "bearPrice": 1050.0, "basePrice": 1580.0, "bullPrice": 1900.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "rr", "fetchedAtCET": "03/12/2026 20:00 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "rr", "ticker": "RR.L", "symbol": "RR", "exchange": "LSE", "currency": "GBp", "price": 1424.6, "prevClose": 1374.8, "changeAbs": 49.8, "changePct": 3.62, "quoteEpoch": 1796315792, "quoteTimeCET": "03/12/2026 17:36 CET", "quoteTimeLocal": "03/12/2026 16:36 GMT", "quoteHourLocal": "16:36 GMT", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 990.0, "week52High": 1586.0, "basePrice": 1424.6, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
