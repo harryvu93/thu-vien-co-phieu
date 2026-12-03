@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aker ASA (AKER): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Aker ASA (AKER) · Năng lượng &amp; Dầu khí</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>AKER ASA (OSL: AKER): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Đế chế đầu tư công nghiệp 185 năm tuổi của tỷ phú Kjell Inge Rokke đang giao dịch tại 1.074,0 NOK (chiết khấu -34,4% từ đỉnh 52 tuần, cổ tức 5,40%) bất chấp thương vụ bán Cognite trị giá 3,1 tỷ USD cho Schneider Electric giúp vốn chủ sở hữu vọt lên 67,66 tỷ NOK; thị trường vẫn áp mức chiết khấu HoldCo sâu do gánh nặng nợ hợp nhất 45,77 tỷ NOK và rủi ro tái phân bổ vốn vào hạ tầng AI và năng lượng xanh.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="aker">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Oslo Bors: AKER)</div>
+      <div class="mpb-v"><span id="mpb-price">1.074,00 NOK</span><span id="mpb-chg" class="mpb-pill pos">0,00 NOK / 0,00%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 1.074,00 NOK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">16:29 CET · Đóng cửa Oslo Bors</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">718,00 NOK - 1.638,00 NOK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:56 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">1.074,00 NOK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">AKER: 1.074,00 NOK · Vốn hóa 79,18B NOK</span> <span class="chip">Nhóm Lynch: Asset Play</span> <span class="chip">Sub-sector: Tập đoàn Đầu tư Công nghiệp &amp; Tài sản Ròng Bắc Âu (Norwegian Industrial Holding Company / Asset Play)</span> <span class="chip">8 Huyền thoại: 6,9/10</span> <span class="chip">EV Trọng số: 1.212,50 NOK (+12,9%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 1.074,00 NOK / 79,18 tỷ NOK</span> <span class="chip">P/E Trailing / Forward: 2,83x / 40,91x</span> <span class="chip">Doanh thu TTM / Hợp nhất FY25: 40,26 tỷ NOK / 12,95 tỷ NOK</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 45,13% / 15,86%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Thành lập từ năm 1841 tại Na Uy và hiện hoạt động dưới sự kiểm soát của cổ đông chi phối TRG Holding AS (do Chủ tịch Kjell Inge Rokke nắm quyền), Aker ASA là tập đoàn đầu tư công nghiệp (industrial investment company) vận hành qua hai phân khúc: Đầu tư Cổ phần Niêm yết (Listed Equity Investments) và Đầu tư Chưa niêm yết (Unlisted Equity Investments). Động cơ tiền mặt cốt lõi của Aker là cổ phần lớn tại nhà sản xuất dầu khí Aker BP (AKRBP), kết hợp cùng Aker Solutions, Solstad Maritime (tàu dịch vụ ngoài khơi), Aker BioMarine (chế biến nhuyễn thể krill), Aker Horizons (năng lượng tái tạo), bất động sản và hạ tầng phần mềm công nghiệp/AI. Năm 2026 đánh dấu bước ngoặt giải phóng giá trị lớn khi Schneider Electric đạt thỏa thuận mua lại Cognite (công ty phần mềm AI công nghiệp của Aker) trong thương vụ trị giá 3,1 tỷ USD vào cuối tháng 6/2026, góp phần đưa vốn chủ sở hữu hợp nhất tại ngày 30/06/2026 nhảy vọt từ 46,80 tỷ NOK cuối năm 2025 lên 67,66 tỷ NOK, đồng thời thu nhập cổ tức tăng vọt giúp lợi nhuận trước thuế Q3/2026 bứt phá.</p>
+<p>Định giá, dòng tiền và tỷ lệ Lợi nhuận/Rủi ro: Dù sở hữu tài sản ròng tăng mạnh và tỷ suất cổ tức hấp dẫn 5,40%, cổ phiếu AKER tại mức 1.074,0 NOK vẫn đang giảm -34,4% so với đỉnh 52 tuần (1.638,0 NOK) và giao dịch ở P/B 1,18x, thấp hơn rất nhiều so với giá mục tiêu trung bình của giới phân tích (1.655,0 NOK). Khoảng cách này phản ánh hai thực tế kinh tế: (1) cấu trúc Holding đa ngành do cổ đông gia đình kiểm soát 72,37% thường xuyên chịu mức chiết khấu NAV cấu trúc từ 20% đến 35% do rủi ro tái phân bổ vốn vào các dự án thâm dụng vốn như Aker Horizons hay hạ tầng trung tâm dữ liệu AI; và (2) bộ số liệu kế toán TTM (P/E 2,83x, doanh thu 40,26 tỷ NOK, biên ròng 69,30%) bị nhiễu mạnh bởi thu nhập cổ tức nội bộ và lãi đánh giá lại/thoái vốn, trong khi Forward P/E lại vọt lên 40,91x khi chuẩn hóa về nền thu nhập lõi. Với Weighted EV đạt 1.212,50 NOK (+12,9% tăng giá kết hợp cổ tức 5,40%), AKER là cơ hội Asset Play hợp lý cho nhà đầu tư kiên nhẫn muốn sở hữu gián tiếp Aker BP và danh mục công nghiệp Na Uy ở vùng giá chiết khấu.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Năng lượng &amp; Dầu khí</strong> · Sub-sector: <strong>Tập đoàn Đầu tư Công nghiệp &amp; Tài sản Ròng Bắc Âu (Norwegian Industrial Holding Company / Asset Play)</strong> · Phân loại Peter Lynch: <strong>Asset Play</strong> · Đánh giá đồng thuận Phố Wall: <strong>NONE</strong> (Target Mean: 1.655,00 NOK, High: 2.100,00 NOK, Low: 1.400,00 NOK).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Chiết khấu Giá trị Tài sản Ròng (HoldCo NAV Discount) &amp; P/B</strong></td><td>Giá 1.074,0 NOK | Vốn hóa 79,18 tỷ NOK | Vốn CSH Q2/26 67,66 tỷ NOK (P/B 1,18x)</td><td>Các HoldCo công nghiệp Bắc Âu (Investor AB, Kinnevik, Aker) thường giao dịch ở mức chiết khấu 15% - 30% so với NAV ước tính</td><td class="text-pos">Giá cổ phiếu điều chỉnh -34,4% từ đỉnh 1.638 NOK trong bối cảnh giá mục tiêu chuyên gia ở 1.400 - 2.100 NOK cho thấy thị trường đang áp mức chiết khấu tập đoàn rất nặng, mở ra biên an toàn tương đối nếu chất lượng tài sản lõi không suy giảm.</td></tr><tr><td><strong>Dòng Tiền Cổ Tức Ngược Dòng (Upstream Dividend Income) từ Aker BP</strong></td><td>Cổ tức AKER 5,40% | FCF TTM 12,09 tỷ NOK | OCF TTM 4,91 tỷ NOK</td><td>Dòng cổ tức nhận từ danh mục niêm yết (đặc biệt Aker BP trả ~7,58%) phải trang trải đủ chi phí lãi vay HoldCo và cổ tức trả cho cổ đông Aker</td><td class="text-pos">Tin tức Q3/2026 xác nhận lợi nhuận trước thuế của Aker tăng mạnh nhờ thu nhập cổ tức cao hơn từ danh mục đầu tư, khẳng định vai trò mỏ neo tiền mặt của Aker BP. Tuy nhiên, sự phụ thuộc lớn vào chu kỳ giá dầu Brent vẫn là điểm nhạy cảm.</td></tr><tr><td><strong>Giải Phóng Giá Trị Tài Sản Chưa Niêm Yết (Cognite &amp; AI Infra)</strong></td><td>Thương vụ Schneider Electric mua Cognite 3,1 tỷ USD (06/2026) | Vốn CSH +20,86 tỷ NOK trong H1/26</td><td>Thực hiện hóa lợi nhuận từ các khoản đầu tư mạo hiểm công nghiệp (VC/PE nội bộ) giúp thu hẹp chiết khấu NAV</td><td class="text-pos">Việc thương mại hóa và bán Cognite với định giá 3,1 tỷ USD chứng minh năng lực ươm tạo tài sản công nghệ công nghiệp của Aker, đồng thời bổ sung thanh khoản chiến lược cho giai đoạn đầu tư hạ tầng AI mới.</td></tr><tr><td><strong>Đòn Bẩy Hợp Nhất &amp; Thanh Khoản Ngắn Hạn</strong></td><td>Tiền mặt Q2/26 3,10 tỷ NOK | Nợ vay hợp nhất 45,77 tỷ NOK | Quick Ratio 0,40x</td><td>Tách biệt nợ cấp công ty mẹ HoldCo (thường thấp hơn) với nợ hợp nhất tại các công ty con thâm dụng vốn (Aker BioMarine, bất động sản, Aker Horizons)</td><td class="text-warn">Dù Current Ratio đạt 1,73x, tỷ lệ Quick Ratio chỉ 0,40x và nợ hợp nhất tăng từ 30,34 tỷ NOK (FY23) lên 45,77 tỷ NOK (Q2/26) đòi hỏi giám sát chặt chẽ kỳ hạn trái phiếu và rủi ro phải bơm vốn giải cứu công ty con yếu kém.</td></tr><tr><td><strong>Biến Động Kết Quả Kinh Doanh &amp; Chất Lượng Lợi Nhuận Lặp Lại</strong></td><td>DT TTM 40,26 tỷ NOK vs FY25 12,95 tỷ NOK | P/E Trailing 2,83x vs Forward 40,91x</td><td>Phân tách dòng tiền cổ tức bền vững khỏi lãi/lỗ định giá lại (fair value adjustments) và thoái vốn một lần</td><td class="text-warn">Khoảng cách cực lớn giữa P/E quá khứ (2,83x) và P/E dự phóng (40,91x) cảnh báo nhà đầu tư tuyệt đối không định giá Aker bằng chỉ số P/E TTM đơn thuần.</td></tr><tr><td><strong>Rủi Ro Cổ Đông Chi Phối &amp; Thanh Khoản Cổ Phiếu Trôi Nổi</strong></td><td>Nội bộ/TRG Holding nắm 72,37% | Float chỉ 24,03 triệu CP (32,6% tổng CP)</td><td>Hội đồng quản trị độc lập cân bằng lợi ích giữa cổ đông kiểm soát và cổ đông thiểu số trong các giao dịch M&amp;A nội bộ</td><td class="text-warn">Tỷ lệ trôi nổi thấp khiến biên độ dao động giá của AKER rất mạnh (52 tuần từ 718 đến 1.638 NOK) dù Beta thống kê chỉ 0,402; cổ đông nhỏ phụ thuộc hoàn toàn vào ý chí phân bổ vốn của Kjell Inge Rokke.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Aker ASA đại diện cho mô hình Tập đoàn Đầu tư Công nghiệp Bắc Âu (Industrial Holding Company / Asset Play), tương đồng về cấu trúc với các nhà đầu tư trường vốn như Investor AB tại Thụy Điển nhưng mang đậm dấu ấn tài nguyên biển, năng lượng ngoài khơi và phần mềm công nghiệp của Na Uy. Khác với doanh nghiệp sản xuất đơn ngành, giá trị nội tại của một HoldCo không nằm ở doanh thu hợp nhất kế toán mà được đo bằng Giá trị Tài sản Ròng (NAV) của danh mục cổ phần niêm yết (Aker BP, Aker Solutions, Solstad Maritime, Aker BioMarine) cộng giá trị hợp lý của danh mục chưa niêm yết (hạ tầng AI, bất động sản, khoản thu từ thương vụ Cognite) trừ đi nợ ròng tại cấp công ty mẹ và hiện giá chi phí quản trị HoldCo. Theo kỷ luật Section 9, rủi ro kinh điển của phân ngành HoldCo là &#x27;bẫy chiết khấu NAV&#x27; (conglomerate discount trap): dòng tiền cổ tức dồi dào từ tài sản ngôi sao (Aker BP) có thể bị tái phân bổ vào các lĩnh vực rủi ro cao hơn hoặc hoàn vốn chậm hơn (như Aker Horizons trong giai đoạn chuyển dịch xanh hay các dự án hạ tầng AI thâm dụng vốn). Vì vậy, điểm tựa định giá thực chất nhất của AKER là tốc độ chuyển hóa tài sản chưa niêm yết thành tiền mặt và tỷ suất cổ tức 5,40% trả đều đặn cho cổ đông.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>2,8x / 40,9x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>4,4x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,18x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>45,1%</strong><span>ROA: 15,9%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>3,10B NOK</strong><span>Nợ: 45,77B NOK</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>63,6%</strong><span>Current Ratio: 1,73x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại thời điểm 30/06/2026 (báo cáo bảng cân đối quý gần nhất trong dữ liệu), Aker ASA ghi nhận tiền mặt 3,10 tỷ NOK, hàng tồn kho 5,81 tỷ NOK, tổng nợ vay hợp nhất 45,77 tỷ NOK và vốn chủ sở hữu 67,66 tỷ NOK (tăng +20,86 tỷ NOK so với mức 46,80 tỷ NOK cuối FY2025 nhờ các thương vụ tái định giá và ghi nhận giá trị từ Cognite). Mức nợ ròng hợp nhất 42,67 tỷ NOK (D/E 63,64%) phản ánh nợ vay hợp nhất cả ở cấp HoldCo lẫn các công ty con công nghiệp hợp nhất, trong khi tỷ lệ thanh toán nhanh Quick Ratio ở mức 0,40x nhắc nhở không gian thanh khoản ngắn hạn trên sổ sách hợp nhất không quá dư dả trước khi nhận dòng tiền thoái vốn hoàn tất. Ở vốn hóa 79,18 tỷ NOK (P/B 1,18x), cổ phiếu không còn giao dịch dưới giá trị sổ sách như các đợt sụt giảm sâu trước đây, nhưng giá trị sổ sách thường ghi nhận thấp hơn giá trị thị trường của các khoản đầu tư liên kết như Aker BP.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu lợi nhuận hợp nhất của Aker biến động dữ dội theo chu kỳ thoái vốn và đánh giá lại tài sản: doanh thu năm FY2022-2025 lần lượt là 9,66 tỷ, 5,80 tỷ, 12,22 tỷ và 12,95 tỷ NOK; lợi nhuận hoạt động từ 11,23 tỷ (FY22) rơi xuống -3,43 tỷ (FY23), hồi nhẹ 0,78 tỷ (FY24) và đạt 5,31 tỷ NOK (FY25). Trong TTM gần nhất, doanh thu vọt lên 40,26 tỷ NOK (+360,5% YoY), EBITDA đạt 28,95 tỷ NOK (biên 71,90%) và biên ròng 69,30%, tạo ra P/E Trailing 2,83x mang tính bất thường. Điểm đáng tin cậy hơn về dòng tiền thực là OCF TTM đạt 4,91 tỷ NOK (FY2025 đạt 4,49 tỷ NOK, FY2024 đạt 9,74 tỷ NOK) và FCF TTM ghi nhận 12,09 tỷ NOK nhờ dòng tiền từ hoạt động đầu tư/thoái vốn. Nhà đầu tư giá trị phải lọc bỏ các khoản lãi định giá lại phi tiền mặt để kiểm tra xem cổ tức tiền mặt thu về từ Aker BP và các công ty con có đủ bù đắp chi phí lãi vay và cổ tức chi trả ~4,3 tỷ NOK/năm hay không.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền truyền thống cực kỳ nhạy cảm với giả định chuẩn hóa doanh thu và biên lợi nhuận cho một HoldCo: nếu sử dụng nền doanh thu TTM 40,26 tỷ NOK và biên EBIT 68,2% sẽ dẫn đến định giá phóng đại nghiêm trọng. Khi chuẩn hóa về công suất tạo tiền lõi của HoldCo (giả định biên EBIT điều chỉnh 38,0% loại trừ lãi một lần, thuế suất 22%, WACC 9,5%, P/E mục tiêu 14,0x và trừ nợ ròng hợp nhất 42,67 tỷ NOK), định giá rất nhạy với hai biến số: (1) giá dầu Brent quyết định cổ tức của Aker BP, và (2) mức chiết khấu NAV mà thị trường áp lên tập đoàn (mỗi 5% mở rộng chiết khấu NAV làm giá hợp lý giảm ~80 - 90 NOK/CP). Nếu chi phí vốn tăng hoặc danh mục năng lượng xanh/AI kéo giảm giá trị tài sản ròng, giá cổ phiếu có thể kiểm định lại vùng 800 - 850 NOK.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (NOK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>06/2026</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (NOK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','aker-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','aker-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (NOK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>9,66B NOK</td><td>11,23B NOK</td><td>14,18B NOK</td><td>-7,47B NOK</td><td>13,21B NOK / 35,34B NOK</td><td>43,69B NOK</td></tr><tr><td><strong>FY 2023</strong></td><td>5,80B NOK</td><td>-3,42B NOK</td><td>3,23B NOK</td><td>-1,65B NOK</td><td>8,42B NOK / 30,34B NOK</td><td>44,93B NOK</td></tr><tr><td><strong>FY 2024</strong></td><td>12,22B NOK</td><td>778,0M NOK</td><td>7,20B NOK</td><td>7,66B NOK</td><td>12,56B NOK / 38,12B NOK</td><td>52,72B NOK</td></tr><tr><td><strong>FY 2025</strong></td><td>12,95B NOK</td><td>5,31B NOK</td><td>3,93B NOK</td><td>1,45B NOK</td><td>2,88B NOK / 42,70B NOK</td><td>46,80B NOK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','aker-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','aker-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào của Aker ASA nằm ở năng lực tiếp cận thương vụ (deal flow) độc quyền tại Na Uy, bề dày quan hệ chính trị - công nghiệp từ năm 1841 và quyền kiểm soát tại những tài sản hạ tầng - tài nguyên có lợi thế chi phí cấu trúc hàng đầu như Aker BP (chi phí khai thác cực thấp trên thềm lục địa Na Uy) hay Aker BioMarine (giấy phép và đội tàu đánh bắt krill tại Nam Cực). Thương vụ Schneider Electric mua Cognite trị giá 3,1 tỷ USD năm 2026 chứng tỏ Aker có khả năng xây dựng tài sản công nghệ công nghiệp có giá trị chiến lược toàn cầu. Tuy nhiên, cấu trúc tập đoàn đa ngành khiến ROE tổng thể dao động mạnh theo chu kỳ và không tạo được sự cô đọng ROIC như một doanh nghiệp đơn ngành thuần túy.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Aker ASA là một cổ phiếu &#x27;Asset Play&#x27; kinh điển theo phân loại của Peter Lynch: thị trường thường nhìn vào báo cáo hợp nhất phức tạp và nợ vay 45,77 tỷ NOK để chiết khấu mạnh, trong khi giá trị thực nằm ở tổng từng phần (SOTP) gồm cổ phần Aker BP, cổ phần công nghiệp niêm yết, bất động sản và nguồn thu giải phóng từ Cognite. Tuy nhiên, rủi ro của nhóm Asset Play là thời gian chờ đợi chất xúc tác (catalyst): nếu ban lãnh đạo không phân phối tiền mặt qua cổ tức đặc biệt hoặc mua lại cổ phiếu quỹ mà tiếp tục giữ vốn ở các dự án dài hạn, mức chiết khấu NAV có thể kéo dài nhiều năm.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Đội ngũ điều hành cốt lõi rất ổn định và dày dạn kinh nghiệm: Chủ tịch Kjell Inge Rokke (67 tuổi), CEO Oyvind Eriksen (61 tuổi, tổng thu nhập 36,56 triệu NOK), CFO Svein Oskar Stoknes (55 tuổi, 14,94 triệu NOK) và CIO Richard Silen (52 tuổi). CEO Oyvind Eriksen đã dẫn dắt quá trình chuyển đổi chiến lược của Aker trong hơn một thập kỷ, vừa khai thác tối đa dòng tiền từ dầu khí ngoài khơi qua liên minh với BP, vừa xây dựng mảng phần mềm AI công nghiệp (Cognite) từ con số không đến thương vụ 3,1 tỷ USD. Điểm trừ cần thẳng thắn giám sát là giai đoạn đầu tư ồ ạt vào Aker Horizons (2021-2024) trước khi thị trường năng lượng sạch hạ nhiệt đã gây suy giảm vốn đáng kể trước khi tập đoàn tái cơ cấu lại kỷ luật vốn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Dù Beta thống kê chỉ 0,402 (một phần do thanh khoản float thấp và cổ đông chi phối nắm giữ dài hạn), Aker ASA chịu tác động đa chiều từ chu kỳ vĩ mô toàn cầu: (1) giá dầu thô Brent và khí đốt châu Âu quyết định dòng cổ tức từ Aker BP; (2) lãi suất tại Na Uy (Norges Bank) và châu Âu tác động trực tiếp đến chi phí tái tài trợ khối nợ 45,77 tỷ NOK cũng như định giá tài sản bất động sản và công nghệ tăng trưởng dài hạn; và (3) tỷ giá USD/NOK vì phần lớn doanh thu của Aker BP, Aker BioMarine và thương vụ Cognite được định danh bằng USD trong khi cổ phiếu AKER niêm yết và chia cổ tức bằng NOK.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Lịch sử tồn tại từ năm 1841 qua nhiều chu kỳ khủng hoảng hàng hải và dầu khí cho thấy khả năng thích nghi và sinh tồn của Aker rất cao, được củng cố bởi cổ tức đều đặn (hiện 5,40%) và cơ cấu cổ đông gia đình không chịu áp lực giải chấp ngắn hạn. Tuy nhiên, biên độ dao động giá 52 tuần từ 718 đến 1.638 NOK (hiện giảm -34,4% từ đỉnh) chứng minh cổ phiếu HoldCo này hoàn toàn không êm đềm như chỉ số Beta 0,402 gợi ý; nhà đầu tư cần đủ kiên nhẫn tâm lý để chịu đựng các giai đoạn chiết khấu NAV kéo dài.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Bộ máy quản trị Aker ASA quy tụ đội ngũ lãnh đạo cấp cao gắn bó lâu năm gồm Chủ tịch Kjell Inge Rokke (67 tuổi, thù lao hội đồng 736.000 NOK), Tổng giám đốc Oyvind Eriksen (61 tuổi, tổng thu nhập 36,56 triệu NOK), Giám đốc Tài chính Svein Oskar Stoknes (55 tuổi, 14,94 triệu NOK), Giám đốc Đầu tư Richard Silen (52 tuổi), cùng Trưởng ban Quan hệ Nhà đầu tư Fredrik Berge và Tổng cố vấn Pháp lý Charlotte Cecilie Solberg Hakonsen. Điểm đặc trưng lớn nhất là tỷ lệ sở hữu nội bộ/chi phối lên tới 72,37% thông qua công ty mẹ TRG Holding AS của gia đình Rokke. Sự tập trung quyền lực này đảm bảo tầm nhìn dài hạn hàng thập kỷ và sự đồng nhất lợi ích về cổ tức tiền mặt (5,40%), nhưng đồng thời tạo ra rủi ro quản trị cho cổ đông thiểu số nếu có các giao dịch tái cơ cấu nội bộ hoặc đầu tư vào các mảng chưa sinh lời vì tầm nhìn chiến lược của cổ đông lớn.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Kjell Inge Roekke</strong></td><td>Chairman</td><td>67</td><td>736,0K NOK</td></tr><tr><td><strong>Mr. Oyvind  Eriksen</strong></td><td>President &amp; CEO</td><td>61</td><td>36,6M NOK</td></tr><tr><td><strong>Mr. Svein Oskar Stoknes</strong></td><td>Chief Financial Officer</td><td>55</td><td>14,9M NOK</td></tr><tr><td><strong>Mr. Richard  Silén</strong></td><td>Chief Investment Officer</td><td>52</td><td>N/A</td></tr><tr><td><strong>Mr. Fredrik  Berge</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Charlotte Cecilie Solberg Hakonsen</strong></td><td>General Counsel</td><td>46</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-24T09:15:21</strong> (Simply Wall St.): Aker (OB:AKER) Stock May Still Trade Below Fair Value On Earnings</li><li><strong>2026-11-04T07:07:20</strong> (Investing.com): Aker shares gain 3% as third-quarter pretax profit jumps on higher dividend income</li><li><strong>2026-10-27T04:28:53</strong> (Simply Wall St.): Aker (OB:AKER) Stock Still Looks Undervalued Despite Its 118% Run</li><li><strong>2026-07-16T15:00:22</strong> (GuruFocus.com): Aker ASA (AKAAF) Q2 2026 Earnings Call Highlights: Strong NAV Growth and Strategic Liquidity Boost</li><li><strong>2026-06-30T19:50:56</strong> (GuruFocus.com): Schneider Electric Buys Cognite in $3.1 Billion AI Software Deal</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Cấu trúc cổ đông siêu cô đặc với 72,37% nằm trong tay TRG Holding AS (Kjell Inge Rokke) và nội bộ; khối định chế nắm 14,94% tổng vốn (tương đương 54,06% lượng cổ phiếu tự do chuyển nhượng)</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">14,94% (54,06% free-float, 140 tổ chức)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">72,37% (chủ yếu TRG Holding AS)</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Trên hệ thống quỹ ETF và tương hỗ quốc tế, dẫn đầu là iShares International Select Dividend ETF (0,66%, 488.102 CP) và Vanguard Total International Stock Index Fund (0,40%, 297.491 CP).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Ổn định</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr><td colspan="5">Tổ chức ngoài Mỹ niêm yết sở hữu theo sổ cổ đông Euroclear / địa phương (Tổng định chế: 14,94% (54,06% free-float, 140 tổ chức); Nội bộ: 72,37% (chủ yếu TRG Holding AS)).</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','aker-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','aker-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>iShares Trust-iShares International Select Dividend ETF:</strong> 0,66% (488,1K cp)</li><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 0,40% (297,5K cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 0,27% (197,4K cp)</li><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,24% (178,1K cp)</li><li><strong>First TRT Exch-Trd Fd. II-First TRT Dow Jones Global Select Dividend I:</strong> 0,21% (157,0K cp)</li><li>Do Aker ASA niêm yết tại Sở Giao dịch Oslo (OSL) và hơn 72% cổ phần do TRG Holding AS nắm giữ dài hạn, mảng institutional_holders 13F tại Mỹ trống và lực lượng định chế quốc tế chủ yếu phân bổ qua quỹ ETF cổ tức và chỉ số châu Âu.</li><li>Trong nhóm quỹ báo cáo đến Q3/2026, các quỹ cổ tức và chỉ số cốt lõi giữ vị thế rất ổn định hoặc mua ròng nhẹ: iShares International Select Dividend ETF tăng +0,04% (nắm 0,66%), iShares Core MSCI EAFE ETF tăng +1,23% (nắm 0,24%) và Schwab International Equity ETF tăng +2,44% (nắm 0,07%).</li><li>Chiều ngược lại chỉ ghi nhận điều chỉnh kỹ thuật rất nhỏ theo dòng vốn chỉ số ở Vanguard Total International Stock Index (-1,26%) và Vanguard Developed Markets Index (-0,39%), trong khi Transamerica International Small Cap Value giữ nguyên 128.700 CP.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Lượng cổ phiếu trôi nổi thực tế chỉ còn 24,03 triệu cổ phiếu (32,6% tổng vốn) và hơn phân nửa số đó nằm trong tay các quỹ ETF cổ tức/chỉ số dài hạn, giúp thu hẹp nguồn cung bán tháo chủ động nhưng cũng khiến giá cổ phiếu biến động mạnh mỗi khi có dòng tiền chủ động ra vào.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá Tổng từng phần (Sum-of-the-Parts NAV) có áp mức chiết khấu cấu trúc HoldCo 20% - 35% làm mỏ neo chính, đối chiếu với mô hình dòng tiền chuẩn hóa loại trừ lãi đánh giá lại đột biến (doanh thu nền TTM 40,26 tỷ NOK, biên EBIT chuẩn hóa 38,0%, thuế suất 22%, P/E mục tiêu 14,0x, nợ ròng hợp nhất 42,67 tỷ NOK).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ NOK) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="120.8" step="0.1" value="40.26" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="40.26" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="38.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="38.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="22.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="22.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="14.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="14.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="2.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="2.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="36.9" max="110.6" step="1" value="73.7" /><input type="number" class="sim-num" id="num-sh" step="1" value="73.7" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ NOK)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -42,67B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">820,00 NOK</span><span class="scen-delta">-23,6% vs. 1.074,00 NOK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá dầu Brent lùi sâu về dưới 60 USD/thùng làm giảm kỳ vọng dòng tiền cổ tức từ Aker BP, trong khi khối nợ hợp nhất 45,77 tỷ NOK chịu áp lực lãi suất neo cao và các khoản đầu tư hạ tầng AI hoặc năng lượng tái tạo tiêu tốn thêm vốn. Chiết khấu NAV của HoldCo nới rộng lên vùng 35% - 40%, kéo giá về gần vùng đáy 52 tuần.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo thu hẹp thu nhập cổ tức từ danh mục dầu khí hoặc ghi nhận giảm giá trị tài sản ở mảng chưa niêm yết.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Cổ tức nhận về từ Aker BP giảm mạnh hoặc nợ ròng tại cấp HoldCo tăng vọt do phải bơm vốn cứu trợ công ty con.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">1.240,00 NOK</span><span class="scen-delta">+15,5% vs. 1.074,00 NOK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Aker BP duy trì ổn định chính sách cổ tức cao nuôi dưỡng dòng tiền cho HoldCo, dòng tiền từ thương vụ bán Cognite (3,1 tỷ USD) củng cố bảng cân đối và bảo vệ cổ tức 5,40% của AKER, trong khi kỷ luật phân bổ vốn mới giúp chiết khấu NAV thu hẹp dần về mức bình quân lịch sử ~25% (vẫn thận trọng hơn mục tiêu trung bình 1.655 NOK của Phố Wall).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cập nhật NAV các quý tiếp theo tiếp tục tăng trưởng dương và thông báo hoàn trả vốn hoặc giảm nợ ròng từ tiền thu thoái vốn Cognite.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Vốn chủ sở hữu/NAV giữ vững trên vùng 65 - 70 tỷ NOK và thu nhập cổ tức HoldCo trang trải thoải mái chi phí lãi vay lẫn cổ tức.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">1.550,00 NOK</span><span class="scen-delta">+44,3% vs. 1.074,00 NOK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá dầu phục hồi trên 80 USD/thùng thúc đẩy định giá lại Aker BP, ban lãnh đạo dùng tiền thu từ Cognite và cổ tức vượt kế hoạch để chi trả cổ tức đặc biệt hoặc giảm mạnh nợ hợp nhất, đồng thời thị trường định giá lại các tài sản AI infrastructure và Aker BioMarine, thu hẹp chiết khấu NAV xuống dưới 15% (tiệm cận mục tiêu trung vị 1.560 NOK).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố cổ tức đặc biệt, thương vụ M&amp;A mở khóa giá trị tài sản chưa niêm yết mới hoặc mua lại cổ phiếu quỹ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Chiết khấu NAV thu hẹp rõ rệt dưới 18% kèm nợ vay hợp nhất giảm xuống dưới 38 tỷ NOK.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">1.212,50 NOK</strong>
+              <span>25% × 820,00 NOK + 50% × 1.240,00 NOK + 25% × 1.550,00 NOK</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 1.074,00 NOK</small>
+              <strong class="text-pos">+12,9%</strong>
+              <span>Base Upside: +15,5% | Bear Downside: -23,6%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,65x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>920 - 1.050 NOK (tích lũy từng phần khi cổ phiếu giao dịch chiết khấu sâu so với NAV hậu thương vụ Cognite và lợi suất cổ tức tiến lên vùng 5,5% - 6,3%).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>1.050 - 1.320 NOK (nắm giữ hưởng cổ tức 5,40% và theo dõi kỷ luật phân bổ tiền mặt từ thương vụ Cognite).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 1.480 NOK (khi giá tiệm cận vùng mục tiêu thấp - trung vị của Phố Wall 1.400 - 1.560 NOK và chiết khấu HoldCo thu hẹp xuống dưới mức trung bình lịch sử).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','aker-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','aker-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Aker ASA tại 1.074,0 NOK (P/B 1,18x, cổ tức 5,40%) đạt Weighted EV 1.212,50 NOK (+12,9% tăng giá vốn cộng 5,40% cổ tức) và điểm trung bình 6,94/10. Việc Schneider Electric mua lại Cognite với giá 3,1 tỷ USD đã nâng mạnh nền tảng vốn chủ sở hữu lên 67,66 tỷ NOK, trong khi thu nhập cổ tức từ Aker BP tiếp tục nâng đỡ lợi nhuận Q3/2026; tuy nhiên, khối nợ hợp nhất 45,77 tỷ NOK và chiết khấu HoldCo cấu trúc đòi hỏi giải ngân kỷ luật trong vùng giá 920 - 1.050 NOK.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,9/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','aker-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','aker-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Giao dịch tại P/B 1,18x và chiết khấu đáng kể dưới mục tiêu NAV của giới phân tích sau khi vốn chủ sở hữu tăng lên 67,66 tỷ NOK, nhưng nợ hợp nhất 45,77 tỷ NOK và Quick Ratio 0,40x hạn chế độ dày biên an toàn.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dòng tiền HoldCo phụ thuộc lớn vào cổ tức từ Aker BP và các sự kiện thoái vốn không đều như Cognite (3,1 tỷ USD), khiến các bảng tính DCF hợp nhất rất dễ sai số nếu không tách riêng thu nhập một lần.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Ban lãnh đạo của CEO Oyvind Eriksen đã chứng minh năng lực ươm tạo tài sản công nghệ công nghiệp đẳng cấp thế giới qua Cognite, dù vết sẹo từ danh mục năng lượng sạch Aker Horizons đòi hỏi tiếp tục kiểm chứng kỷ luật vốn.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Sở hữu quyền chi phối các tài sản tài nguyên và biển có lợi thế chi phí thực sự tại Na Uy, song cấu trúc tập đoàn đa ngành tạo ra ma sát phân bổ vốn và chiết khấu cấu trúc khó xóa bỏ hoàn toàn.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Động lực của gia đình Kjell Inge Rokke (72,37%) đồng nhất cao với việc bảo vệ và tăng cổ tức dài hạn, nhưng cổ đông thiểu số luôn phải cảnh giác rủi ro tái đầu tư vào các dự án quy mô lớn vì tầm nhìn tham vọng.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Đúng chất Asset Play với giá giảm -34,4% từ đỉnh 52 tuần, cổ tức 5,40% và chất xúc tác mở khóa giá trị rõ nét từ thương vụ bán Cognite 3,1 tỷ USD.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Beta thấp 0,402 chỉ phản ánh thanh khoản cô đặc; thực chất NAV của Aker nhạy cảm cao với chu kỳ giá dầu Brent, lãi suất Bắc Âu trên khối nợ 45,77 tỷ NOK và tỷ giá USD/NOK.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Lịch sử tồn tại từ năm 1841 và nguồn cổ tức từ Aker BP giúp doanh nghiệp vượt qua các mùa đông ngành năng lượng, nhưng biên độ 52 tuần 718 - 1.638 NOK thử thách lớn sức chịu đựng tâm lý.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, AKER giao dịch tại 1.074,0 NOK (vốn hóa 79,18 tỷ NOK), thấp hơn -34,4% so với đỉnh 52 tuần (1.638,0 NOK), tương ứng P/B 1,18x và lợi suất cổ tức 5,40%.</li>
+<li>Vốn chủ sở hữu hợp nhất tăng từ 46,80 tỷ NOK (cuối FY2025) lên 67,66 tỷ NOK (Q2/2026) cùng thương vụ Schneider Electric mua lại Cognite trị giá 3,1 tỷ USD vào cuối tháng 6/2026.</li>
+<li>Bảng cân đối hợp nhất tại 30/06/2026 ghi nhận tiền mặt 3,10 tỷ NOK và tổng nợ vay 45,77 tỷ NOK (nợ ròng 42,67 tỷ NOK; D/E 63,64%; Quick Ratio 0,40x).</li>
+<li>Cổ đông kiểm soát TRG Holding AS (Chủ tịch Kjell Inge Rokke) và nội bộ nắm 72,37% cổ phần; giá mục tiêu trung bình của 4 chuyên gia là 1.655,0 NOK (biên độ 1.400 - 2.100 NOK).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định Aker BP duy trì được dòng cổ tức tiền mặt ổn định sang Aker ASA trong bối cảnh chu kỳ CapEx cao của ngành dầu khí Na Uy.</li>
+<li>Giả định ban lãnh đạo sử dụng tiền thu từ thương vụ Cognite một cách kỷ luật (giảm nợ hoặc hoàn trả cổ đông) thay vì rót ồ ạt vào các dự án chưa chứng minh hiệu quả kinh tế.</li>
+<li>Giả định chiết khấu NAV HoldCo ổn định quanh vùng 20% - 25% trong kịch bản cơ sở thay vì tiếp tục nới rộng lên 35% - 40%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Chiết khấu HoldCo mang tính cấu trúc: Khi cổ đông chi phối TRG Holding nắm tới 72,37%, cổ đông thiểu số không có quyền quyết định thúc đẩy giải thể hay ép phân phối NAV.</li>
+<li>Rủi ro phân bổ vốn lặp lại: Tiền mặt dồi dào từ thoái vốn Cognite và cổ tức dầu khí có nguy cơ bị tái đầu tư vào các mảng rủi ro cao như hạ tầng AI quy mô lớn hoặc năng lượng xanh từng gây lỗ.</li>
+<li>Đòn bẩy hợp nhất cao và thanh khoản sổ sách mỏng: Nợ vay hợp nhất đạt 45,77 tỷ NOK trong khi tiền mặt Q2/26 là 3,10 tỷ NOK (Quick Ratio 0,40x), dễ chịu áp lực nếu lãi suất duy trì cao.</li>
+<li>Nhiễu số liệu kế toán và phụ thuộc kép vào giá dầu: P/E Trailing 2,83x gây ảo giác rẻ do lãi đột biến, trong khi phần lớn dòng tiền nuôi HoldCo phụ thuộc trực tiếp vào sức khỏe của Aker BP và giá dầu Brent.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Ban lãnh đạo công bố các thương vụ đầu tư/M&amp;A lớn bằng vốn vay vào các mảng chưa có dòng tiền dương, làm nợ ròng tăng vượt 50 tỷ NOK.</li>
+<li>Aker BP buộc phải cắt giảm cổ tức do giá dầu Brent sụt giảm kéo dài, khiến dòng cổ tức về công ty mẹ không đủ trang trải lãi vay và cổ tức 5,40% của AKER.</li>
+<li>Vốn chủ sở hữu/NAV sụt giảm hai kỳ báo cáo liên tiếp do phải trích lập suy giảm giá trị tài sản ở mảng chưa niêm yết hoặc năng lượng tái tạo.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các chuyên gia phân tích HoldCo Bắc Âu tại Oslo: Phần tiền mặt ròng thực tế cấp công ty mẹ (standalone cash vs debt) sau khi hoàn tất thương vụ bán Cognite 3,1 tỷ USD đang được Aker giữ làm dự phòng thanh khoản hay cam kết cho dự án hạ tầng AI nào?</li>
+<li>Khảo sát khách hàng và đối tác của Aker Solutions, Solstad Maritime và Aker BioMarine: Nhu cầu thuê tàu dịch vụ ngoài khơi và giá bán sản phẩm krill trong năm 2027 đang cải thiện hay chịu áp lực chi phí?</li>
+<li>Tham vấn các chuyên viên thị trường vốn Na Uy: Có dấu hiệu nào cho thấy ban lãnh đạo sẽ trả cổ tức đặc biệt hoặc thu hẹp chiết khấu NAV thông qua mua lại cổ phiếu quỹ khi giá giảm -34% từ đỉnh?</li>
+<li>Kiểm tra tiến độ tái cơ cấu danh mục Aker Horizons: Các khoản lỗ hoặc nghĩa vụ bảo lãnh nợ tại công ty con năng lượng xanh đã được khoanh vùng dứt điểm hay vẫn có nguy cơ cần công ty mẹ bơm thêm vốn?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "aker", "symbol": "AKER", "currency": "NOK", "finCurrency": "NOK", "price": 1074.0, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "06/2026", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}], "annuals": [{"label": "FY22", "rev": 9660000000.0, "fcf": -7471000000.0, "cash": 13208000000.0, "debt": 35335000000.0}, {"label": "FY23", "rev": 5804000000.0, "fcf": -1646000000.0, "cash": 8421000000.0, "debt": 30344000000.0}, {"label": "FY24", "rev": 12217000000.0, "fcf": 7660000000.0, "cash": 12562000000.0, "debt": 38116000000.0}, {"label": "FY25", "rev": 12954000000.0, "fcf": 1446000000.0, "cash": 2877000000.0, "debt": 42701000000.0}], "holders": [], "instPctStr": "14,94% (54,06% free-float, 140 tổ chức)", "insiderPctStr": "72,37% (chủ yếu TRG Holding AS)", "scenarios": {"price": 1074.0, "bear": {"price": 820.0, "prob": 25}, "base": {"price": 1240.0, "prob": 50}, "bull": {"price": 1550.0, "prob": 25}, "ev": 1212.5, "upside": 12.9}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.9, "simDefaults": {"price": 1074.0, "shares": 73.72, "rev": 40.26, "growth": 2.0, "ebit": 38.0, "tax": 22.0, "pe": 14.0, "wacc": 9.5, "termG": 2.5, "netCash": -42.67, "fxToTrade": 1.0, "bearPrice": 820.0, "basePrice": 1240.0, "bullPrice": 1550.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "aker", "fetchedAtCET": "03/12/2026 19:56 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "aker", "ticker": "AKER.OL", "symbol": "AKER", "exchange": "Oslo Bors", "currency": "NOK", "price": 1074.0, "prevClose": 1074.0, "changeAbs": 0.0, "changePct": 0.0, "quoteEpoch": 1796311783, "quoteTimeCET": "03/12/2026 16:29 CET", "quoteTimeLocal": "03/12/2026 16:29 CET", "quoteHourLocal": "16:29 CET", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 718.0, "week52High": 1638.0, "basePrice": 1074.0, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

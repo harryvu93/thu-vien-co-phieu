@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Equinor ASA (EQNR): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Equinor ASA (EQNR) · Năng lượng &amp; Dầu khí</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>EQUINOR ASA (NYQ: EQNR): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nhà cung cấp khí đốt chủ chốt cho Châu Âu với biên EBIT 32,1% và cổ tức 3,83%, nhưng lợi nhuận ròng bị bào mòn bởi thuế tài nguyên Na Uy 78% và thị giá $40,16 USD đã phản ánh đủ kỳ vọng.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="eqnr">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: EQNR)</div>
+      <div class="mpb-v"><span id="mpb-price">$40,13</span><span id="mpb-chg" class="mpb-pill neg">-$0,58 / -1,44%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $40,72</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:55 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:55 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$22,26 - $49,08</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:56 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$40,16 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">EQNR: $40,16 · Vốn hóa $94,93B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Dầu khí Tích hợp Bắc Âu &amp; Khí đốt Lục địa Na Uy (NCS Oil/Gas &amp; Offshore Wind)</span> <span class="chip">8 Huyền thoại: 6,5/10</span> <span class="chip">EV Trọng số: $40,90 (+1,8%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $40,16 / $94,93B</span> <span class="chip">P/E Trailing / Forward: 8,33x / 7,62x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $120,57 tỷ / +26,6% YoY</span> <span class="chip">Biên lợi nhuận (TTM): Gộp 43,18% | EBIT 32,11%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Equinor ASA (EQNR, tiền thân là Statoil ASA) là tập đoàn năng lượng quốc gia hàng đầu Na Uy, giữ vai trò xương sống trong nguồn cung dầu thô và khí đốt đường ống cho thị trường Châu Âu thông qua Thềm lục địa Na Uy (NCS), đồng thời vận hành các mảng thăm dò quốc tế, Mỹ, tiếp thị-chế biến và năng lượng tái tạo (điện gió ngoài khơi, lưu trữ, hydro xanh). Doanh thu TTM lập bằng USD đạt 120,57 tỷ USD (+26,6% YoY), biên lợi nhuận gộp 43,18% và biên lợi nhuận hoạt động (EBIT) rất cao ở mức 32,11% (EBITDA 48,08 tỷ USD). Tuy nhiên, đặc trưng cấu trúc của Equinor là biên lợi nhuận ròng chỉ còn 9,79% do hoạt động khai thác tại Na Uy chịu thuế suất biên 78% (22% thuế doanh nghiệp + 56% thuế tài nguyên dầu khí đặc biệt), khiến khoảng cách giữa EBIT (11,83 tỷ USD trong Q3/2026) và lãi ròng (2,54 tỷ USD) rất lớn.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Cổ phiếu giao dịch ở mức $40,16 USD, tương ứng Trailing P/E 8,33x, Forward P/E 7,62x và tỷ suất cổ tức 3,83%, gần như trùng khớp với giá mục tiêu trung bình của 7 chuyên gia Phố Wall ($41,16 USD; khuyến nghị Hold). Bảng cân đối kế toán rất lành mạnh với 24,00 tỷ USD tiền mặt và đầu tư ngắn hạn (yfinance) so với 29,66 tỷ USD tổng nợ, tạo mức nợ ròng khiêm tốn 5,67 tỷ USD (0,12x EBITDA). Dòng tiền hoạt động TTM đạt 24,33 tỷ USD; trừ đi tổng CapEx 4 quý gần nhất là 13,01 tỷ USD (tính từ báo cáo quý, dù chỉ số FCF tổng hợp của yfinance hiển thị 32,35 tỷ USD do khác biệt hạch toán), FCF thực chất đạt khoảng 11,33 tỷ USD. Với mức giá đã tiệm cận mục tiêu đồng thuận và áp lực đầu tư 13 - 14 tỷ USD/năm vào cả dầu khí lẫn điện gió ngoài khơi biên lợi nhuận thấp, tỷ lệ Lợi nhuận/Rủi ro của EQNR ở mức trung tính.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Năng lượng &amp; Dầu khí</strong> · Sub-sector: <strong>Dầu khí Tích hợp Bắc Âu &amp; Khí đốt Lục địa Na Uy (NCS Oil/Gas &amp; Offshore Wind)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>HOLD</strong> (Target Mean: $41,16, High: $51,00, Low: $33,30).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Thuế suất hiệu dụng Thềm lục địa Na Uy (NCS 78%)</strong></td><td>Biên EBIT TTM 32,11% nhưng biên ròng chỉ 9,79% (thuế hiệu dụng ~68% - 79%)</td><td>Tập đoàn dầu khí Mỹ/Anh chịu thuế hiệu dụng 22% - 35%</td><td class="text-warn">Thuế tài nguyên 78% giúp Chính phủ Na Uy chia sẻ rủi ro CapEx (cho phép khấu trừ nhanh) nhưng giới hạn mạnh tiềm năng bứt phá lãi ròng cho cổ đông thiểu số.</td></tr><tr><td><strong>Vị thế cung ứng khí đốt đường ống Châu Âu</strong></td><td>Nhà cung cấp khí đốt lớn nhất Tây Âu; mới phát hiện khí/condensate tại Rav Beta (03/12/2026)</td><td>Chi phí khai thác &amp; vận chuyển khí đường ống thấp hơn LNG nhập khẩu Mỹ/Qatar</td><td class="text-pos">Lợi thế địa lý sát thị trường Châu Âu và phát hiện mỏ mới giúp duy trì sản lượng quanh các cụm hạ tầng sẵn có.</td></tr><tr><td><strong>Cơ cấu sở hữu Nhà nước Na Uy &amp; Quản trị</strong></td><td>Nhà nước Na Uy nắm quyền chi phối (~67%); Folketrygdfondet giữ 3,70% qua báo cáo 13F</td><td>Tách bạch lợi ích chính trị khỏi phân bổ vốn thương mại</td><td class="text-warn">Hỗ trợ uy tín tín nhiệm quốc gia nhưng tạo xung đột ưu tiên giữa cổ đông tối đa hóa cổ tức và chiến lược chuyển dịch xanh tốn kém của chính phủ.</td></tr><tr><td><strong>Hiệu quả tái đầu tư CapEx &amp; Mảng Điện gió ngoài khơi</strong></td><td>CapEx 4 quý gần nhất đạt $13,01 tỷ (FY2025 là $13,99 tỷ), kéo FCF thực tế về ~$11,33 tỷ</td><td>ROIC dự án tái tạo &gt; 8% - 10% (so với &gt;18% của dầu khí NCS)</td><td class="text-neg">Chi tiêu vốn lớn vào năng lượng tái tạo (điện gió ngoài khơi) đối mặt lạm phát chi phí thiết bị và biên sinh lời thấp hơn đáng kể so với Johan Sverdrup.</td></tr><tr><td><strong>Đòn bẩy tài chính &amp; Lớp đệm thanh khoản</strong></td><td>Nợ ròng $5,67 tỷ (0,12x EBITDA) | Cash &amp; ST Inv $24,00 tỷ | Current Ratio 1,18x</td><td>Nợ ròng / EBITDA &lt; 1,0x | Current Ratio &gt; 1,1x</td><td class="text-pos">Sức khỏe bảng cân đối thuộc nhóm vững chắc nhất châu Âu, hoàn toàn đủ sức chống chịu khi giá khí TTF hay dầu Brent hạ nhiệt.</td></tr><tr><td><strong>Tính phòng thủ địa chính trị (Beta âm)</strong></td><td>Beta -0,658 | Vùng 52 tuần $22,26 - $49,08</td><td>Đóng vai trò phòng hộ khi khủng hoảng năng lượng bùng phát</td><td class="text-pos">Hệ số tương quan nghịch với thị trường chung giúp EQNR là công cụ phòng hộ địa chính trị hữu ích nhưng biến động giá vẫn rất mạnh theo giá khí đốt Châu Âu.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Dầu khí Tích hợp Bắc Âu (Norwegian Continental Shelf - NCS) vận hành dưới cơ chế tài khóa độc nhất vô nhị trên thế giới. Thứ nhất là thuế suất biên 78% đối với lợi nhuận khai thác dầu khí tại NCS (gồm 22% thuế thu nhập doanh nghiệp thông thường và 56% thuế tài nguyên dầu khí đặc biệt trên dòng tiền). Chính sách này hoạt động như một cơ chế chia sẻ rủi ro hai chiều: khi giá dầu khí bùng nổ (như năm 2022 khi EBIT đạt 77,74 tỷ USD nhưng lãi ròng chỉ 28,75 tỷ USD), gần bốn phần năm phần lãi vượt trội chảy về ngân sách Na Uy; ngược lại khi Equinor rót vốn thăm dò và phát triển mỏ mới tại NCS (như giếng mới Rav Beta vừa phát hiện), nhà nước gián tiếp tài trợ phần lớn chi phí qua cơ chế khấu trừ thuế ngay lập tức. Thứ hai là lợi thế cấu trúc của khí đốt đường ống nối trực tiếp từ Biển Bắc vào Đức, Anh và lục địa Châu Âu với chi phí hóa lỏng bằng 0, thay thế khoảng trống khí đốt Nga. Thứ ba là bài toán phân bổ vốn dưới sự chi phối của cổ đông Nhà nước Na Uy: Equinor phải cân bằng giữa việc giữ dòng tiền cực cao từ các mỏ dầu khí trưởng thành (Johan Sverdrup, Troll) và cam kết đầu tư vào điện gió ngoài khơi cùng thu giữ carbon (CCS), vốn có tỷ suất hoàn vốn (IRR) thấp hơn nhiều và dễ bị đội vốn khi lãi suất cao.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>8,3x / 7,6x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>4,1x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>4,25x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>27,6%</strong><span>ROA: 17,1%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$24,00B</strong><span>Nợ: $29,66B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>65,9%</strong><span>Current Ratio: 1,18x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026 (Q3/2026), bảng cân đối kế toán ghi nhận 6,30 tỷ USD tiền mặt thuần túy (báo cáo tổng hợp yfinance bao gồm đầu tư tài chính ngắn hạn là 24,00 tỷ USD) so với 29,66 tỷ USD tổng nợ vay, tương ứng nợ ròng 5,67 tỷ USD trên nền vốn chủ sở hữu 44,91 tỷ USD (D/E 65,92%). Chỉ số nợ ròng/EBITDA chỉ 0,12x và hệ số thanh toán hiện hành 1,18x (thanh toán nhanh 0,89x) khẳng định cấu trúc tài chính cực kỳ an toàn. Lưu ý kiểm toán: dữ liệu EV của yfinance hiển thị 199,09 tỷ USD (gấp đôi vốn hóa 94,93 tỷ USD) do sự khác biệt kỹ thuật giữa số lượng cổ phiếu niêm yết/ADR và cấu trúc cổ phần nhà nước trong nguồn dữ liệu thô; trên cơ sở vốn hóa thực tế 94,93 tỷ USD cộng nợ ròng 5,67 tỷ USD, giá trị doanh nghiệp thực tế vào khoảng 100,6 tỷ USD (chỉ ~2,1x EBITDA trước thuế, và ~4,1x nếu tính sau thuế 78%). P/B 4,25x cao chủ yếu do vốn chủ sở hữu bị thu hẹp sau các đợt chia cổ tức đặc biệt và mua lại cổ phiếu lớn giai đoạn 2022 - 2024.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng tiền hoạt động của Equinor rất mạnh nhưng chịu ảnh hưởng lớn bởi chu kỳ nộp thuế dầu khí Na Uy (thường tập trung thanh toán theo các kỳ trả góp trong năm) và biến động giá khí đốt Châu Âu. Trong 4 quý gần nhất đến Q3/2026, tổng doanh thu đạt 120,57 tỷ USD và OCF đạt 24,33 tỷ USD (vượt xa lãi ròng cộng dồn 11,80 tỷ USD nhờ khấu hao lớn từ các giàn khoan ngoài khơi). Đối chiếu dữ liệu quý cho thấy sự phân kỳ cần lưu ý: số liệu tổng hợp yfinance ghi nhận FCF TTM tới 32,35 tỷ USD, nhưng cộng trực tiếp 4 quý từ báo cáo tài chính (Q4/25: -2,04 tỷ; Q1/26: +2,10 tỷ; Q2/26: +6,60 tỷ; Q3/26: +4,68 tỷ) thì FCF thực tế đạt 11,33 tỷ USD sau khi trừ 13,01 tỷ USD CapEx. Về vốn lưu động Q3/2026, khoản phải thu tăng lên 14,15 tỷ USD (+36,5% YoY so với 10,37 tỷ USD Q3/2025, nhỉnh hơn mức tăng doanh thu Q3 +26,6% YoY), trong khi hàng tồn kho tăng nhẹ +7,8% YoY lên 4,03 tỷ USD. Chất lượng dòng tiền cốt lõi sạch, riêng Q3/2025 từng ghi nhận lỗ ròng -210 triệu USD do điều chỉnh thuế và giá trị tài sản dù EBIT vẫn đạt 5,29 tỷ USD.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Định giá EQNR nhạy cảm nhất với ba biến số: (1) Giá khí đốt tự nhiên Châu Âu (TTF) và giá dầu Brent (mỗi biến động 10% giá bán ảnh hưởng trực tiếp đến biên EBIT), (2) Thuế suất hiệu dụng hỗn hợp thực tế quanh 68% - 72% (vì lợi nhuận ngoài Na Uy chỉ chịu thuế thấp hơn nhưng có biên lợi nhuận mỏng hơn NCS), và (3) Mức độ kỷ luật CapEx hàng năm (nếu CapEx tiếp tục neo ở mức 13 - 14 tỷ USD/năm cho các dự án điện gió ngoài khơi thay vì rút về 10 tỷ USD, FCF phân phối cho cổ đông sẽ bị bóp nghẹt). Nếu tăng trưởng doanh thu dài hạn giảm về 0% và biên EBIT lùi từ 32% về 24%, giá trị hợp lý sẽ lùi về vùng $31 - $33 USD.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>09/2025</strong></td><td>$26,02B</td><td>33,8%</td><td>$5,29B (20,3%)</td><td class="text-neg">-$210,0M</td><td>$6,35B</td><td>$2,93B</td></tr><tr><td><strong>12/2025</strong></td><td>$25,30B</td><td>35,4%</td><td>$4,87B (19,3%)</td><td class="text-pos">$1,31B</td><td>$2,11B</td><td>-$2,04B</td></tr><tr><td><strong>03/2026</strong></td><td>$27,82B</td><td>44,3%</td><td>$8,80B (31,6%)</td><td class="text-pos">$3,11B</td><td>$5,21B</td><td>$2,10B</td></tr><tr><td><strong>06/2026</strong></td><td>$34,52B</td><td>46,0%</td><td>$12,86B (37,3%)</td><td class="text-pos">$4,85B</td><td>$9,47B</td><td>$6,60B</td></tr><tr><td><strong>09/2026</strong></td><td>$32,94B</td><td>46,7%</td><td>$11,83B (35,9%)</td><td class="text-pos">$2,54B</td><td>$7,55B</td><td>$4,67B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','eqnr-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','eqnr-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$149,00B</td><td>$77,74B</td><td>$28,75B</td><td>$26,38B</td><td>$9,44B / $32,17B</td><td>$53,99B</td></tr><tr><td><strong>FY 2023</strong></td><td>$106,85B</td><td>$35,23B</td><td>$11,88B</td><td>$18,68B</td><td>$8,07B / $31,80B</td><td>$48,49B</td></tr><tr><td><strong>FY 2024</strong></td><td>$102,50B</td><td>$30,35B</td><td>$8,81B</td><td>$7,29B</td><td>$5,90B / $30,09B</td><td>$42,34B</td></tr><tr><td><strong>FY 2025</strong></td><td>$105,83B</td><td>$24,73B</td><td>$5,04B</td><td>$5,98B</td><td>$5,04B / $31,22B</td><td>$40,42B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','eqnr-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','eqnr-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của Equinor dựa trên quyền tiếp cận độc quyền các mỏ dầu khí chi phí thấp tại Thềm lục địa Na Uy (như Johan Sverdrup và Troll) cùng mạng lưới đường ống dẫn khí ngầm xuyên biển kết nối trực tiếp với lục địa Châu Âu. Lợi thế chi phí vận chuyển khí đốt đường ống so với LNG hóa lỏng giúp Equinor giữ ROE ở mức cao 27,57% trên nền vốn chủ sở hữu tinh gọn. Tuy nhiên, theo chuẩn mực Buffett, việc chịu sự chi phối của cổ đông Nhà nước (khoảng 67%) và thuế biên 78% làm giảm quyền tự chủ phân bổ vốn thuần túy vì lợi ích cổ đông đại chúng, đặc biệt khi vốn được chuyển từ dầu khí siêu lợi nhuận sang các dự án điện gió ngoài khơi đầy rủi ro đội vốn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>EQNR là một cổ phiếu &#x27;Cyclical&#x27; (Chu kỳ) trưởng thành gắn liền với chu kỳ năng lượng Châu Âu. Mức P/E dự phóng 7,62x trông rất rẻ trên bề mặt nhưng hoàn toàn bình thường đối với một công ty dầu khí Bắc Âu chịu thuế 78% và sản lượng trung hạn có xu hướng ổn định hoặc giảm dần tại các mỏ lâu năm. Dư địa tăng trưởng nhanh gần như không còn ở quy mô doanh thu &gt;120 tỷ USD; câu chuyện đầu tư thực chất là thu hoạch dòng tiền và cổ tức, tuyệt đối không kỳ vọng tăng trưởng kép như nhóm công nghệ.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Dưới sự lãnh đạo của CEO Anders Opedal (57 tuổi, kỹ sư dầu khí gắn bó lâu năm với tập đoàn) và CFO Torgrim Reitan (56 tuổi), cùng Giám đốc công nghệ Hege Skryseth, Equinor đi đầu thế giới về công nghệ khoan nước sâu tự động hóa, điện khí hóa giàn khoan ngoài khơi (giảm phát thải trực tiếp để né thuế carbon) và giải pháp thu giữ lưu trữ carbon (CCS). Việc vừa phát hiện thêm mỏ khí/condensate tại Rav Beta (03/12/2026) và gia hạn giàn khoan Deepsea Atlantic (02/12/2026) cho thấy năng lực thăm dò cận biên (near-field exploration) hiệu quả. Điểm trừ lớn nhất là hiệu suất thương mại hóa mảng Renewables còn kém thuyết phục sau nhiều biến động chi phí tại Mỹ và Châu Âu.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với hệ số Beta âm (-0,658), EQNR hoạt động như một tài sản phòng vệ nghịch chu kỳ cực tốt khi xảy ra cú sốc nguồn cung năng lượng, mùa đông khắc nghiệt tại Châu Âu hoặc căng thẳng địa chính trị. Tuy nhiên, nếu kinh tế Châu Âu suy thoái kéo dài khiến nhu cầu điện/khí công nghiệp sụt giảm, hoặc làn sóng nguồn cung LNG mới từ Mỹ và Qatar giai đoạn 2026 - 2028 làm giá khí TTF sụp đổ, dòng tiền của Equinor sẽ co hẹp nhanh chóng. Biến động lãi suất cũng tác động trực tiếp đến chi phí vốn của các dự án điện gió ngoài khơi thâm dụng vốn dài hạn.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Nợ ròng gần như bằng không (0,12x EBITDA) và lượng tiền mặt dự trữ lớn giúp Equinor gần như miễn nhiễm trước rủi ro phá sản hay khủng hoảng thanh khoản. Tuy nhiên, thị giá biến động từ $22,26 đến $49,08 trong 52 tuần qua (gấp hơn 2 lần từ đáy lên đỉnh) nhắc nhở nhà đầu tư rằng cổ phiếu năng lượng luôn trải qua những chu kỳ hưng phấn và bi quan dữ dội theo giá khí đốt.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cơ cấu quản trị của Equinor mang đậm nét Bắc Âu: mức lương thưởng ban điều hành rất khiêm tốn so với các đại gia dầu khí Mỹ/Canada (CEO Anders Opedal nhận 1,91 triệu USD, CFO Torgrim Reitan nhận 0,91 triệu USD, EVP E&amp;P Norway Kjetil Hove nhận 1,03 triệu USD). Tỷ lệ sở hữu cổ phiếu của lãnh đạo cá nhân gần như 0%, thay vào đó cổ đông chi phối là Nhà nước Na Uy (~67% cổ phần trực tiếp kết hợp quỹ hưu trí quốc gia Folketrygdfondet giữ 3,70%). Dù đảm bảo tính liêm chính và kỷ luật kiểm toán cao, cổ đông thiểu số phải chấp nhận việc định hướng chiến lược (tốc độ đầu tư xanh vs chia tiền mặt) luôn chịu ảnh hưởng từ chính sách năng lượng quốc gia của Oslo.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Anders  Opedal</strong></td><td>President &amp; CEO</td><td>57</td><td>$1,9M</td></tr><tr><td><strong>Mr. Torgrim  Reitan</strong></td><td>Executive VP &amp; CFO</td><td>56</td><td>$910,0K</td></tr><tr><td><strong>Ms. Hege  Skryseth</strong></td><td>CTO &amp; Executive VP of Technology, Digital &amp; Innovation</td><td>58</td><td>$688,0K</td></tr><tr><td><strong>Ms. Siv Helen Rygh Torstensen</strong></td><td>Executive VP &amp; General Counsel of Legal &amp; Compliance</td><td>55</td><td>$605,0K</td></tr><tr><td><strong>Mr. Jannik  Lindbaek Jr.</strong></td><td>Executive Vice President for Communication</td><td>60</td><td>$592,0K</td></tr><tr><td><strong>Ms. Irene  Rummelhoff</strong></td><td>Executive Vice President of Marketing, Midstream &amp; Processing</td><td>58</td><td>$864,0K</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T16:24:33</strong> (Simply Wall St.): Chevron (CVX) Starts Drilling Namibia Well As PEL 90 Partners Reshuffle</li><li><strong>2026-12-03T15:21:00</strong> (Zacks): Enbridge Raises Dividend by 3.1%, Unveils 2027 Financial Guidance</li><li><strong>2026-12-03T13:39:00</strong> (Zacks): The Zacks Analyst Blog Highlights Equinor, Suncor, Cenovus Energy and HF Sinclair</li><li><strong>2026-12-03T10:36:38</strong> (Offshore Technology): Equinor discovers gas and condensate at Rav Beta in North Sea</li><li><strong>2026-12-02T16:19:49</strong> (MT Newswires): European Equities Traded in the US as American Depositary Receipts Rise Sharply in Wednesday Trading</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Nhà nước Na Uy nắm giữ chi phối, trong khi hồ sơ 13F tại Mỹ ghi nhận sở hữu tổ chức đạt 6,66% với Folketrygdfondet dẫn đầu</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">6,7% (13F Mỹ)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,0% (~67% Nhà nước Na Uy)</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Folketrygdfondet (3,70%, 88,51 triệu CP, -2,75%) và Arrowstreet Capital (0,69%, 16,49 triệu CP, +18,95%)</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge neg">Giảm nhẹ</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Folketrygdfondet</strong></td><td><strong>3,70%</strong></td><td>88,51M cp</td><td>$3,55B</td><td class="text-neg">-2,75% (2026-09-30)</td></tr><tr><td><strong>Arrowstreet Capital, Limited Partnership</strong></td><td><strong>0,69%</strong></td><td>16,49M cp</td><td>$662,2M</td><td class="text-pos">+18,95% (2026-09-30)</td></tr><tr><td><strong>Morgan Stanley</strong></td><td><strong>0,50%</strong></td><td>11,87M cp</td><td>$476,5M</td><td class="text-neg">-0,90% (2026-09-30)</td></tr><tr><td><strong>Bank of America Corporation</strong></td><td><strong>0,21%</strong></td><td>4,97M cp</td><td>$199,6M</td><td class="text-neg">-10,86% (2026-09-30)</td></tr><tr><td><strong>Goldman Sachs Group Inc</strong></td><td><strong>0,19%</strong></td><td>4,56M cp</td><td>$183,0M</td><td class="text-neg">-30,36% (2026-09-30)</td></tr><tr><td><strong>Earnest Partners LLC</strong></td><td><strong>0,13%</strong></td><td>3,18M cp</td><td>$127,7M</td><td class="text-neg">-26,45% (2026-09-30)</td></tr><tr><td><strong>Blackrock Inc.</strong></td><td><strong>0,09%</strong></td><td>2,27M cp</td><td>$91,2M</td><td class="text-pos">+26,63% (2026-09-30)</td></tr><tr><td><strong>FMR, LLC</strong></td><td><strong>0,06%</strong></td><td>1,53M cp</td><td>$61,6M</td><td class="text-neg">-7,96% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','eqnr-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','eqnr-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,21% (5,08M cp)</li><li><strong>iShares Trust-iShares MSCI EAFE ETF:</strong> 0,10% (2,34M cp)</li><li><strong>iShares Trust-iShares MSCI EAFE Min Vol Factor ETF:</strong> 0,08% (1,88M cp)</li><li><strong>iShares Trust-iShares MSCI EAFE Value ETF:</strong> 0,08% (1,86M cp)</li><li><strong>iShares Trust-iShares Core MSCI Total International Stock ETF:</strong> 0,04% (904,5K cp)</li><li>Tỷ lệ 6,66% trên thống kê 13F phản ánh lượng ADR/cổ phiếu được 538 định chế quốc tế báo cáo tại Mỹ, bên cạnh cổ phần chi phối trực tiếp của Chính phủ Na Uy (không tính vào mẫu số 13F thông thường).</li><li>Trong Q3/2026 (đến 30/09/2026), dòng tiền quỹ chủ động có xu hướng bán ròng: Goldman Sachs giảm -30,36%, Renaissance Technologies giảm -32,95%, Earnest Partners giảm -26,45%, Bank of America giảm -10,86% và Folketrygdfondet hạ nhẹ -2,75%.</li><li>Ở chiều mua, BlackRock tăng +26,63% (lên 2,27 triệu CP trong báo cáo này) và quỹ định lượng Arrowstreet Capital tăng +18,95% lên 16,49 triệu CP, trong khi các quỹ ETF iShares MSCI EAFE duy trì tỷ trọng ổn định.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Việc nhiều quỹ định lượng và ngân hàng đầu tư Mỹ chốt lời trong Q3/2026 sau nhịp tăng mạnh từ đáy $22,26 lên trên $40 cho thấy dòng tiền thông minh đánh giá dư địa tăng giá ngắn hạn của EQNR không còn hấp dẫn, phù hợp với đồng thuận &#x27;Hold&#x27; tại $41,16.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp mô hình DCF 5 năm phản ánh thuế suất hỗn hợp đặc thù 68,0% của Thềm lục địa Na Uy (WACC 9,0%, tăng trưởng cuối kỳ 1,5%, doanh thu nền 120,57 tỷ USD, nợ ròng 5,67 tỷ USD) với P/E mục tiêu 8,5x EPS sau thuế, đối chiếu mục tiêu 7 chuyên gia Phố Wall ($41,16 TB / $41,00 TV).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="361.7" step="0.1" value="120.57" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="120.57" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="25.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="25.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="68.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="68.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="8.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="8.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="1.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="1.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.0" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="1.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="1.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="1181.9" max="3545.7" step="1" value="2363.8" /><input type="number" class="sim-num" id="num-sh" step="1" value="2363.8" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -5,67B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 30%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$32,00</span><span class="scen-delta">-20,3% vs. $40,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Nguồn cung LNG toàn cầu dồi dào đẩy giá khí TTF Châu Âu và dầu Brent đi xuống dưới $60/thùng; mảng điện gió ngoài khơi tiếp tục phát sinh chi phí hoặc giảm giá trị tài sản trong khi CapEx neo cao tại $13 - $14 tỷ/năm, kéo FCF sau thuế về dưới $7 tỷ.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Mùa đông Châu Âu ấm áp bất thường, tồn kho khí đốt đầy sớm hoặc thông báo ghi giảm giá trị (impairment) dự án tái tạo.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT giảm xuống dưới 22% hoặc ban lãnh đạo cắt giảm chương trình mua lại cổ phiếu quỹ.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 45%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$41,50</span><span class="scen-delta">+3,3% vs. $40,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá dầu Brent dao động bình thường hóa $65 - $72/thùng và khí đốt Châu Âu duy trì ổn định; Equinor giữ biên EBIT bình thường hóa 25% và chịu thuế suất hỗn hợp ~68%, tạo FCF đủ duy trì cổ tức 3,8% và mua lại cổ phiếu khiêm tốn (sát mục tiêu Phố Wall $41,16).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Sản lượng từ các cụm mỏ NCS (bao gồm mở rộng quanh Johan Sverdrup và Rav Beta) duy trì ổn định như kế hoạch.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá cổ phiếu giao dịch đi ngang trong vùng $38 - $43 USD kèm FCF hàng quý đạt $2,5 - $3,5 tỷ.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$50,50</span><span class="scen-delta">+25,7% vs. $40,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cú sốc nguồn cung năng lượng hoặc mùa đông khắc nghiệt tại Châu Âu đẩy giá khí TTF và dầu Brent tăng vọt trở lại, kích hoạt tính phòng hộ Beta âm của EQNR và nâng dòng tiền tự do vượt $18 tỷ/năm kèm cổ tức đặc biệt.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Sự cố gián đoạn nguồn cung LNG toàn cầu hoặc ban điều hành cắt giảm mạnh CapEx điện gió ngoài khơi để tăng hoàn trả tiền mặt.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá cổ phiếu bứt phá vượt đỉnh 52 tuần ($49,08) với thanh khoản tổ chức tăng mạnh.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">$40,90</strong>
+              <span>30% × $32,00 + 45% × $41,50 + 25% × $50,50</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $40,16</small>
+              <strong class="text-warn">+1,8%</strong>
+              <span>Base Upside: +3,3% | Bear Downside: -20,3%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,16x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$32,00 - $35,50 USD (vùng giá hấp dẫn khi lợi suất cổ tức tiến sát 4,3% - 4,8% và kỳ vọng giá khí không còn ở mức cao).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$36,00 - $43,00 USD (vùng nắm giữ phòng hộ địa chính trị và nhận cổ tức 3,83%).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $46,50 USD (tiệm cận vùng đỉnh 52 tuần $49,08 và cận trên định giá đồng thuận).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','eqnr-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','eqnr-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Equinor ASA là nhà cung cấp khí đốt chiến lược với bảng cân đối kế toán siêu an toàn (nợ ròng chỉ 0,12x EBITDA) và tính phòng hộ địa chính trị cao (Beta -0,658). Tuy nhiên, cơ chế thuế 78% tại Thềm lục địa Na Uy, gánh nặng CapEx 13 - 14 tỷ USD/năm và việc thị giá $40,16 USD đã tiến sát mục tiêu đồng thuận $41,16 USD khiến giá trị kỳ vọng gia quyền chỉ đạt $40,90 USD (+1,8%). Cổ phiếu phù hợp để nắm giữ phòng hộ hoặc chờ giải ngân ở vùng chiết khấu $32,00 - $35,50 USD.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,5/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','eqnr-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','eqnr-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Nợ ròng chỉ 0,12x EBITDA và Current Ratio 1,18x rất an toàn, nhưng P/B 4,25x cao và sự sai lệch giữa số liệu FCF tổng hợp với báo cáo quý đòi hỏi biên an toàn giá sâu hơn.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Thuế suất biên 78% tại Na Uy và CapEx tái tạo lớn 13 - 14 tỷ USD/năm làm mỏng đáng kể dòng tiền tự do thực tế đến tay cổ đông.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Kỹ thuật khai thác ngoài khơi và thăm dò cận biên (Rav Beta) xuất sắc, nhưng mảng điện gió ngoài khơi chưa chứng minh được hiệu suất sinh lời trên vốn.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Lợi thế địa lý khí đốt đường ống Châu Âu và ROE 27,6% ấn tượng, song cấu trúc Nhà nước nắm giữ 67% và thuế 78% hạn chế quyền tự chủ phân bổ vốn cho cổ đông.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Hệ thống động lực bị chi phối bởi mục tiêu chuyển dịch năng lượng của Nhà nước Na Uy tạo rủi ro đầu tư vào các dự án tái tạo biên thấp.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Forward P/E 7,62x phản ánh đặc thù thuế cao và tăng trưởng dài hạn chậm lại, không phải món hời tăng trưởng bị thị trường bỏ quên.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Beta âm -0,658 biến EQNR thành công cụ cân bằng rủi ro vĩ mô cực tốt trước các cú sốc giá năng lượng hoặc xung đột tại Châu Âu.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Bảng cân đối kế toán vững như bàn thạch giúp sống sót mọi chu kỳ giảm giá, dù giá cổ phiếu từng dao động mạnh từ $22 đến $49 trong 1 năm.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Thị giá NYSE ngày 03/12/2026 đạt $40,16 USD (vốn hóa $94,93 tỷ USD), Trailing P/E 8,33x, Forward P/E 7,62x, P/B 4,25x và cổ tức 3,83%.</li>
+<li>Doanh thu TTM đạt $120,57 tỷ USD (+26,6% YoY), biên EBIT đạt 32,11% nhưng biên ròng chỉ 9,79% do gánh nặng thuế dầu khí Na Uy (Q3/2026: EBIT $11,83 tỷ USD, lãi ròng $2,54 tỷ USD).</li>
+<li>Tiền mặt &amp; đầu tư ngắn hạn đạt $24,00 tỷ USD so với nợ vay $29,66 tỷ USD (nợ ròng $5,67 tỷ USD, bằng 0,12x EBITDA); OCF TTM đạt $24,33 tỷ USD và FCF 4 quý cộng dồn đạt $11,33 tỷ USD (sau CapEx $13,01 tỷ USD).</li>
+<li>Khoản phải thu Q3/2026 tăng +36,5% YoY lên $14,15 tỷ USD trong khi tồn kho tăng +7,8% YoY lên $4,03 tỷ USD; ngày 03/12/2026 công bố phát hiện khí/condensate tại Rav Beta (Biển Bắc).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định giá dầu Brent ổn định quanh $65 - $72/thùng và giá khí đốt Châu Âu không sụt giảm quá sâu trong giai đoạn nguồn cung LNG mới gia nhập.</li>
+<li>Giả định doanh thu tăng trưởng bình thường hóa 1,0%/năm với biên EBIT trung bình chu kỳ 25,0% và thuế suất hiệu dụng hỗn hợp 68,0%.</li>
+<li>Giả định Equinor giữ kỷ luật chi tiêu CapEx quanh $12 - $13 tỷ/năm, tránh các thương vụ thâu tóm điện gió ngoài khơi thua lỗ.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Biên an toàn định giá gần như bằng không ở vùng $40,16 USD: Thị giá đã tăng hơn 80% từ đáy 52 tuần ($22,26) và sát mục tiêu trung bình $41,16 USD của 7 chuyên gia Phố Wall (khuyến nghị Hold).</li>
+<li>Thuế tài nguyên biên 78% bào mòn phần lớn đòn bẩy lợi nhuận: Dù EBIT đạt $11,83 tỷ USD trong Q3/2026, cổ đông chỉ được hưởng $2,54 tỷ USD lãi ròng sau thuế.</li>
+<li>Áp lực CapEx khổng lồ vào mảng điện gió ngoài khơi biên lợi nhuận thấp: Chi tiêu CapEx $13,01 tỷ USD trong 4 quý vừa qua khiến FCF thực tế ($11,33 tỷ USD) thấp hơn nhiều so với con số OCF bề nổi ($24,33 tỷ USD).</li>
+<li>Xung đột lợi ích cổ đông chi phối: Nhà nước Na Uy nắm quyền kiểm soát ~67% có thể ưu tiên mục tiêu an ninh năng lượng và chuyển dịch xanh dài hạn hơn là tối đa hóa phân phối tiền mặt cho cổ đông thiểu số.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Giá khí đốt TTF Châu Âu sụt giảm mạnh kéo dài do làn sóng cung LNG 2026 - 2028 làm biên EBIT của Equinor rơi xuống dưới 20%.</li>
+<li>Chính phủ Na Uy tăng thêm thuế phụ thu hoặc ban điều hành mở rộng CapEx vượt $15 tỷ USD/năm vào các dự án năng lượng tái tạo có IRR thấp.</li>
+<li>Sản lượng tại các mỏ chủ lực ở Thềm lục địa Na Uy (như Johan Sverdrup) bước vào giai đoạn suy giảm nhanh hơn dự báo mà không có mỏ mới bù đắp kịp.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các chuyên gia phân tích khí đốt Châu Âu: Với công suất LNG mới từ Mỹ và Qatar đi vào vận hành, lợi thế chi phí của khí đường ống Na Uy vào lục địa Đức/Anh sẽ duy trì biên lợi nhuận ra sao?</li>
+<li>Phỏng vấn nhân sự phát triển dự án tại mảng Renewables của Equinor: Các dự án điện gió ngoài khơi tại Mỹ và Châu Âu đã thực sự kiểm soát được lạm phát chi phí chuỗi cung ứng tuabin hay vẫn đối mặt nguy cơ ghi giảm tài sản?</li>
+<li>Khảo sát kỹ sư mỏ tại Stavanger: Tốc độ suy giảm tự nhiên hiện tại của siêu mỏ Johan Sverdrup là bao nhiêu và tiềm năng thương mại hóa của các phát hiện cận biên như Rav Beta có đủ bù đắp hay không?</li>
+<li>Theo dõi các cuộc thảo luận ngân sách của Quốc hội Na Uy về chính sách thuế dầu khí đặc biệt và yêu cầu cổ tức từ Bộ Thương mại, Công nghiệp và Thủy sản Na Uy.</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "eqnr", "symbol": "EQNR", "currency": "USD", "finCurrency": "USD", "price": 40.16, "quarters": [{"label": "09/2025", "rev": 26017000000.0, "oi": 5286000000.0, "ni": -210000000.0, "ocf": 6346000000.0, "fcf": 2926000000.0}, {"label": "12/2025", "rev": 25297000000.0, "oi": 4872000000.0, "ni": 1314000000.0, "ocf": 2106000000.0, "fcf": -2040000000.0}, {"label": "03/2026", "rev": 27815000000.0, "oi": 8803000000.0, "ni": 3106000000.0, "ocf": 5213000000.0, "fcf": 2097000000.0}, {"label": "06/2026", "rev": 34523000000.0, "oi": 12863000000.0, "ni": 4848000000.0, "ocf": 9470000000.0, "fcf": 6598000000.0}, {"label": "09/2026", "rev": 32936000000.0, "oi": 11827000000.0, "ni": 2536000000.0, "ocf": 7547000000.0, "fcf": 4675000000.0}], "annuals": [{"label": "FY22", "rev": 149004000000.0, "fcf": 26378000000.0, "cash": 9438000000.0, "debt": 32167000000.0}, {"label": "FY23", "rev": 106848000000.0, "fcf": 18682000000.0, "cash": 8070000000.0, "debt": 31795000000.0}, {"label": "FY24", "rev": 102502000000.0, "fcf": 7288000000.0, "cash": 5903000000.0, "debt": 30095000000.0}, {"label": "FY25", "rev": 105828000000.0, "fcf": 5977000000.0, "cash": 5036000000.0, "debt": 31220000000.0}], "holders": [{"name": "Folketrygdfondet", "pct": 3.7, "chg": -2.75}, {"name": "Arrowstreet Capital, Lim", "pct": 0.69, "chg": 18.95}, {"name": "Morgan Stanley", "pct": 0.5, "chg": -0.9}, {"name": "Bank of America Corporat", "pct": 0.21, "chg": -10.86}, {"name": "Goldman Sachs Group Inc", "pct": 0.19, "chg": -30.36}, {"name": "Earnest Partners LLC", "pct": 0.13, "chg": -26.45}], "instPctStr": "6,7% (13F Mỹ)", "insiderPctStr": "0,0% (~67% Nhà nước Na Uy)", "scenarios": {"price": 40.16, "bear": {"price": 32.0, "prob": 30}, "base": {"price": 41.5, "prob": 45}, "bull": {"price": 50.5, "prob": 25}, "ev": 40.9, "upside": 1.8}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 6.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.5}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.5, "simDefaults": {"price": 40.16, "shares": 2363.8, "rev": 120.57, "growth": 1.0, "ebit": 25.0, "tax": 68.0, "pe": 8.5, "wacc": 9.0, "termG": 1.5, "netCash": -5.67, "fxToTrade": 1.0, "bearPrice": 32.0, "basePrice": 41.5, "bullPrice": 50.5}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "eqnr", "fetchedAtCET": "03/12/2026 19:56 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "eqnr", "ticker": "EQNR", "symbol": "EQNR", "exchange": "NYSE", "currency": "USD", "price": 40.135, "prevClose": 40.72, "changeAbs": -0.585, "changePct": -1.44, "quoteEpoch": 1796324149, "quoteTimeCET": "03/12/2026 19:55 CET", "quoteTimeLocal": "03/12/2026 13:55 EST", "quoteHourLocal": "13:55 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 22.26, "week52High": 49.08, "basePrice": 40.16, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.06}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
