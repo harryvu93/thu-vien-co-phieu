@@ -1,0 +1,1842 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sandvik AB (SAND.ST): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .pmpm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 19px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 100px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled, input[type="range"]:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sim-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--fg);
+    }
+    .dcf-subgrid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    .dcf-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      overflow-x: auto;
+    }
+    .dcf-panel h5 { margin: 0 0 10px; font-size: 13px; color: var(--fg); }
+    .cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; text-align: center; }
+    .cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 700; text-align: center; }
+    .cell-neg { background: var(--error-soft); color: var(--error); font-weight: 700; text-align: center; }
+    .cell-base { outline: 2px solid var(--primary); outline-offset: -2px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar {
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .mpb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 900px) {
+      .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mpb-grid { grid-template-columns: 1fr; }
+    }
+    .mpb-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .mpb-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .mpb-v {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 2px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .mpb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-pill.pos {
+      background: var(--success-soft, rgba(5, 150, 105, 0.12));
+      color: var(--success, #059669);
+    }
+    .mpb-pill.neg {
+      background: var(--error-soft, rgba(220, 38, 38, 0.12));
+      color: var(--error, #dc2626);
+    }
+    .mpb-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .mpb-dot.live {
+      background: var(--success, #10b981);
+      box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18));
+    }
+<!-- MARKET_PRICE_CSS_END -->
+</style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">SAND.ST · Nasdaq Stockholm</span>
+        <span class="brand-title">Sandvik AB - Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 7 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-1">1. Tóm tắt Điều hành &amp; Sub-Sector</a></li>
+        <li><a href="#sec-2">2. Kiểm toán BCTC &amp; Vonfram Windfall</a></li>
+        <li><a href="#sec-3">3. Bóc tách 3 Mảng (SMRS, SMS, SRP)</a></li>
+        <li><a href="#sec-4">4. Quản trị 1:1, Lãnh đạo &amp; Vốn</a></li>
+        <li><a href="#sec-5">5. Sở hữu Tổ chức, Bắc Âu &amp; 13F</a></li>
+        <li><a href="#sec-6">6. Định giá &amp; Mô phỏng EV/EBITA</a></li>
+        <li><a href="#sim-sandvik" class="toc-sub">6.5. Bộ Mô phỏng Chuẩn hóa</a></li>
+        <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại (7,4/10)</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>SANDVIK AB (NASDAQ STOCKHOLM: SAND.ST | US ADR: SDVKY): BÁO CÁO PHÂN TÍCH TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Doanh thu Q3/2026 tăng +29% lên 37.728M SEK (+25% hữu cơ), FOCF kỷ lục 7.167M SEK (87% chuyển đổi) &amp; đòn bẩy 0,9x EBITDA - nhưng biên Adj. EBITA 22,5% có gió thuận định thời giá vonfram tạm thời, đòi hỏi bóc tách chuẩn hóa trước khi định giá ở thị giá nền 343,30 SEK</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="sand">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: SAND)</div>
+      <div class="mpb-v"><span id="mpb-price">347,50 SEK</span><span id="mpb-chg" class="mpb-pill pos">+5,80 SEK / +1,70%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 341,70 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">284,10 SEK - 413,10 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">343,30 SEK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,2% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+<div class="kpi-chips">
+          <span class="chip">Snapshot: 343,30 SEK (03/12/2026, +0,47%)</span>
+          <span class="chip">52W: 284,10 - 413,10 SEK</span>
+          <span class="chip">Vốn hóa: ~430,6B - 430,8B SEK (1.254,39M CP)</span>
+          <span class="chip">Cổ tức AGM 2026: 6,00 SEK (~1,75% yield)</span>
+          <span class="chip">Đồng thuận Phố Wall: 370 - 415 SEK (TB ~396,25 SEK)</span>
+          <span class="chip">Lynch: Quality Cyclical / Aftermarket Compounder</span>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Định vị Sub-Sector (Peter Lynch &amp; Mục 9 Công nghiệp)</h2>
+        <p>
+          <strong>Sandvik AB (Nasdaq Stockholm: <code>SAND.ST</code> | US ADR: <code>SDVKY</code>)</strong> công bố kết quả Q3/2026 (ngày <strong>22/10/2026</strong>) với bước nhảy mạnh cả về đơn hàng, doanh thu và dòng tiền tự do: <strong>Order Intake đạt 36.948 triệu SEK</strong> (+20% báo cáo, +17% hữu cơ theo tỷ giá cố định), <strong>Revenues đạt 37.728 triệu SEK</strong> (+29% báo cáo, +25% hữu cơ), <strong>Adjusted EBITA đạt 8.477 triệu SEK</strong> (biên <strong>22,5%</strong> so với 19,0% Q3/2025) và <strong>Free Operating Cash Flow (FOCF) lập kỷ lục 7.167 triệu SEK</strong> (chuyển đổi 87%).
+        </p>
+
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>Order Intake Q3/26</small><strong style="color:var(--primary)">36.948M SEK</strong><span>+20% báo cáo · +17% hữu cơ</span></div>
+          <div class="pmpm-item"><small>Revenues Q3/26</small><strong style="color:var(--c6)">37.728M SEK</strong><span>+29% báo cáo · +25% hữu cơ</span></div>
+          <div class="pmpm-item"><small>Book-to-Bill</small><strong style="color:var(--warning)">0,98x</strong><span>Xuất xưởng nhanh trên backlog cao</span></div>
+          <div class="pmpm-item"><small>Adj. EBITA (22,5%)</small><strong style="color:var(--success)">8.477M SEK</strong><span>Gồm hiệu ứng vonfram tạm thời</span></div>
+          <div class="pmpm-item"><small>FOCF &amp; Đòn bẩy</small><strong style="color:var(--c4)">7.167M (87%)</strong><span>Fin. Net Debt / EBITDA: 0,9x</span></div>
+        </div>
+
+        <div class="callout">
+          <strong>Phân loại Peter Lynch &amp; Kiểm toán Sub-Sector Công nghiệp (Mục 9):</strong><br/>
+          <strong>Sub-Sector:</strong> <em>Industrials - Thiết bị Khai khoáng, Xử lý Đá &amp; Giải pháp Gia công Chính xác.</em><br/>
+          <strong>Nhóm Lynch:</strong> <em>Quality Cyclical / Aftermarket Compounder.</em> Sandvik kết hợp tính chu kỳ của đơn hàng thiết bị mới với lớp đệm dòng tiền lặp lại từ phụ tùng hao mòn, dịch vụ bảo trì mỏ (<strong>SMRS hậu mãi +16% hữu cơ</strong>) và dao cắt carbide tiêu hao (<strong>SMS</strong>). Điểm cốt lõi của Mục 9 đối với ngành Công nghiệp là theo dõi đồng thời <strong>Book-to-Bill (0,98x)</strong>, <strong>tỷ lệ chuyển đổi tiền mặt (87%)</strong> và <strong>đòn bẩy bảng cân đối (0,9x EBITDA vs. trần 1,5x)</strong>.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ số Bắt buộc Ngành Công nghiệp (Mục 9)</th>
+                <th>Q3/2025</th>
+                <th>Q3/2026</th>
+                <th>Biến động &amp; Hàm ý Kiểm toán</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Order Intake (Đơn hàng)</strong></td><td>30.769M SEK</td><td class="text-pos">36.948M SEK</td><td>+20% báo cáo, +17% hữu cơ &amp; cố định tỷ giá; SMS bùng nổ +33%, SRP -8%</td></tr>
+              <tr><td><strong>Revenues (Doanh thu)</strong></td><td>29.218M SEK</td><td class="text-pos">37.728M SEK</td><td>+29% báo cáo, +25% hữu cơ, +26% tỷ giá cố định; Book-to-Bill <strong>0,98x</strong></td></tr>
+              <tr><td><strong>Adjusted EBITA &amp; Biên</strong></td><td>5.539M (19,0%)</td><td class="text-warn">8.477M (22,5%)</td><td>+53% YoY; <strong>Cờ kế toán:</strong> vượt khung mục tiêu nhờ sản lượng, tiết kiệm &amp; định thời giá vonfram</td></tr>
+              <tr><td><strong>Diluted EPS (Báo cáo / Điều chỉnh)</strong></td><td>2,82 / 2,81 SEK</td><td class="text-pos">4,60 / 4,64 SEK</td><td>+63% / +65% YoY; chất lượng EPS khớp chặt (chênh lệch chỉ 0,04 SEK)</td></tr>
+              <tr><td><strong>FOCF &amp; Cash Conversion</strong></td><td>5.603M SEK</td><td class="text-pos">7.167M SEK (87%)</td><td>Kỷ lục dòng tiền tự do; vốn lưu động kiểm soát chặt dù tăng trưởng +25%</td></tr>
+              <tr class="row-highlight"><td>Đòn bẩy &amp; Cổ tức</td><td>Trần mục tiêu 1,5x</td><td class="text-pos">0,9x Fin. Net Debt/EBITDA</td><td>Nợ ròng TC 30.387M (Tổng nợ ròng 36.949M); Cổ tức AGM 2026: <strong>6,00 SEK</strong> (~1,75%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Tổng quan Tập đoàn Q3/2026 vs. Q3/2025</div>
+              <h4 class="diagram-title">Bứt phá Đơn hàng (+20%), Doanh thu (+29%), Adj. EBITA (+53%) &amp; FOCF Kỷ lục 7.167M SEK</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-q3-group','sandvik-q3-group-kpis.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-q3-group','sandvik-q3-group-kpis.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-q3-group" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Kiểm toán BCTC, Chất lượng Lợi nhuận &amp; Dòng tiền (Benjamin Graham &amp; Irving Fisher)</h2>
+        <p>
+          Dưới lăng kính <strong>Benjamin Graham</strong> (kiểm toán "bộ xương" bảng cân đối và "dòng máu" lợi nhuận lặp lại) kết hợp sự khiêm tốn trước bảng tính của <strong>Irving Fisher</strong>, báo cáo Q3/2026 của Sandvik vừa xuất sắc về dòng tiền, vừa chứa một điểm nhấn kế toán bắt buộc phải chuẩn hóa:
+        </p>
+
+        <div class="callout callout-warn">
+          <strong>CỜ KẾ TOÁN TRỌNG YẾU (CRITICAL ACCOUNTING FLAG): TÁCH HIỆU ỨNG ĐỊNH THỜI GIÁ VONFRAM KHỎI BIÊN 22,5%</strong><br/>
+          Biên Adjusted EBITA Q3/2026 đạt <strong>22,5%</strong> (tăng +350 bps so với 19,0% Q3/2025 và vượt khung mục tiêu thông thường của Sandvik), riêng mảng <strong>SMS đạt 25,7%</strong> (+670 bps YoY). Tuy nhiên, BCTC xác nhận kết quả này bao gồm <strong>hiệu ứng định thời giá vonfram tích cực tạm thời (temporary positive timing effect from tungsten price developments)</strong> bên cạnh đòn bẩy sản lượng và tiết kiệm chi phí cấu trúc. Nhà phân tích kỷ luật <strong>không được ngoại suy biên 22,5% làm nền vĩnh viễn</strong> mà phải chuẩn hóa về vùng ~<strong>19,5% - 20,5%</strong> khi định giá.
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>1. Chất lượng Dòng tiền &amp; EPS Sạch (Graham &amp; Fisher)</h4>
+            <p><strong>Chuyển đổi tiền mặt 87% (7.167M SEK FOCF):</strong> Tăng trưởng doanh thu hữu cơ +25% thường khiến vốn lưu động (tồn kho + phải thu) phình to và nuốt chửng dòng tiền. Việc Sandvik đạt FOCF kỷ lục 7.167M SEK (87% conversion) chứng minh chất lượng thu tiền thực chất.</p>
+            <p><strong>EPS Báo cáo vs. Điều chỉnh:</strong> Reported Diluted EPS đạt <strong>4,60 SEK</strong> vs. Adjusted Diluted EPS <strong>4,64 SEK</strong> (chênh lệch chỉ 0,04 SEK), không có tình trạng lạm dụng khoản mục điều chỉnh một lần.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>2. Kiểm toán "Bộ xương": Hai Lớp Nợ Ròng (30,4B vs. 36,9B SEK)</h4>
+            <p><strong>Nợ ròng Tài chính (Financial Net Debt):</strong> <strong>30.387M SEK</strong>, tương ứng <strong>0,9x EBITDA</strong>, rất thoải mái dưới trần nội bộ <strong>1,5x</strong>.</p>
+            <p><strong>Tổng Nợ ròng (Total Net Debt incl. pensions &amp; leases):</strong> <strong>36.949M SEK</strong> (cao hơn 6.562M SEK do nghĩa vụ lương hưu và thuê tài sản). Nguyên tắc Graham và Fisher yêu cầu kiểm tra độ nhạy định giá với cả mức 36.949M SEK trong kịch bản thận trọng.</p>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Kiểm toán Chất lượng Biên EBITA, Dòng tiền FOCF &amp; Hai Lớp Nợ Ròng</div>
+              <h4 class="diagram-title">Tách Gió thuận Vonfram khỏi Biên 22,5% · FOCF 7.167M (87%) &amp; Đòn bẩy 0,9x vs. Trần 1,5x</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash-debt','sandvik-quality-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash-debt','sandvik-quality-cash-debt.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-cash-debt" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Bóc tách Từng Mảng Kinh doanh (SMRS, SMS, SRP) &amp; Chuỗi Giá trị</h2>
+        <p>
+          Ba mảng kinh doanh cốt lõi của Sandvik đóng góp <strong>35.426M SEK</strong> trong tổng doanh thu <strong>37.728M SEK</strong> của Q3/2026 (phần còn lại 2.302M SEK là các hoạt động/điều chỉnh cấp tập đoàn):
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mảng Kinh doanh</th>
+                <th>Doanh thu Q3/26 (Tỷ trọng)</th>
+                <th>Động lực Vận hành &amp; Chuỗi Giá trị</th>
+                <th>Rủi ro &amp; Điểm Theo dõi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>SMRS</strong><br/><small>Mining and Rock Solutions</small></td>
+                <td><strong>19.525M SEK</strong><br/><small>(51,8% DT · +28% vs. 15.240M Q3/25)</small></td>
+                <td class="text-pos">Hậu mãi (Aftermarket) tăng hữu cơ <strong>+16%</strong> nhờ giá vàng/đồng cao; đơn hàng thiết bị vững chắc dù nền so sánh siêu đơn hàng năm trước cao</td>
+                <td>Phụ thuộc chu kỳ giá vàng, đồng và tốc độ giải ngân CapEx hầm mỏ của các tập đoàn khai khoáng lớn</td>
+              </tr>
+              <tr>
+                <td><strong>SMS</strong><br/><small>Manufacturing &amp; Machining</small></td>
+                <td><strong>13.561M SEK</strong><br/><small>(35,9% DT · +35% DT hữu cơ)</small></td>
+                <td class="text-pos">Đơn hàng hữu cơ <strong>+33%</strong>; <strong>Biên Adj. EBITA 25,7%</strong> (+670 bps từ 19,0%) nhờ đòn bẩy sản lượng, Powder Solutions, hàng không &amp; quốc phòng, tiết kiệm cấu trúc</td>
+                <td class="text-warn">Biên 25,7% có đóng góp từ <strong>định thời giá vonfram tạm thời</strong>; cần theo dõi tốc độ co lại khi giá vonfram ổn định</td>
+              </tr>
+              <tr>
+                <td><strong>SRP</strong><br/><small>Rock Processing Solutions</small></td>
+                <td><strong>2.340M SEK</strong><br/><small>(6,2% DT · vs. 2.234M Q3/25)</small></td>
+                <td>Phân khúc phá dỡ và tái chế (demolition/recycling) giữ sức chống chịu ổn định trước biến động vĩ mô</td>
+                <td class="text-neg">Đơn hàng hữu cơ <strong>-8% YoY</strong> do nền so sánh khắc nghiệt của các dự án lớn cùng kỳ năm trước</td>
+              </tr>
+              <tr>
+                <td><strong>Khác / Điều chỉnh Tập đoàn</strong></td>
+                <td><strong>2.302M SEK</strong><br/><small>(6,1% DT tổng 37.728M)</small></td>
+                <td>Phần chênh lệch còn lại để khớp tổng doanh thu hợp nhất Q3/2026</td>
+                <td>Chi phí chung tập đoàn &amp; điều chỉnh nội bộ</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Bóc tách 3 Mảng Kinh doanh Q3/2026 (SMRS · SMS · SRP)</div>
+              <h4 class="diagram-title">SMRS Dẫn dắt Quy mô (19.525M, Hậu mãi +16%) · SMS Bứt phá Biên (25,7%) · SRP Điều chỉnh Đơn hàng (-8%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','sandvik-segments-q3.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','sandvik-segments-q3.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-segments" class="svg-container"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c6)">Sơ đồ 4 / Chuỗi Giá trị &amp; Động cơ Tích lũy Hậu mãi (Aftermarket Compounder Flywheel)</div>
+              <h4 class="diagram-title">Từ CapEx Khai khoáng &amp; Hàng không Quốc phòng đến Dòng tiền Hậu mãi Lặp lại &amp; 87% Cash Conversion</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-value-chain','sandvik-value-chain.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-value-chain','sandvik-value-chain.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-value-chain" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Quản trị Doanh nghiệp, Ban Điều hành &amp; Phân bổ Vốn (Philip Fisher &amp; Warren Buffett)</h2>
+        <p>
+          Chất lượng quản trị là điểm sáng vượt trội giúp Sandvik vượt qua nhiều đối thủ công nghiệp Bắc Âu truyền thống:
+        </p>
+
+        <div class="callout callout-ok">
+          <strong>Cấu trúc Sở hữu Sạch: 1 Cổ phiếu = 1 Phiếu Biểu quyết (Không Méo mó Dual-Class A/B)</strong><br/>
+          Khác với nhiều tập đoàn Thụy Điển áp dụng cổ phiếu hạng A/B (10:1), <strong>Sandvik AB duy trì cấu trúc đơn hạng hoàn toàn bình đẳng: 1 cổ phiếu = 1 phiếu biểu quyết</strong> trên toàn bộ ~1.254,39 triệu cổ phiếu. Quyền lợi của cổ đông tổ chức, cổ đông mỏ neo và nhà đầu tư cá nhân được bảo vệ đồng nhất.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhân sự / Trụ cột Quản trị</th>
+                <th>Hồ sơ &amp; Dấu ấn Chiến lược</th>
+                <th>Đánh giá Philip Fisher &amp; Warren Buffett</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>Johan Molin</strong><br/><small>Chủ tịch HĐQT (Tái bầu AGM 2026)</small></td>
+                <td>Cựu CEO huyền thoại của <strong>Assa Abloy</strong>; chuyên gia hàng đầu về quản trị phân cấp và M&amp;A bổ trợ tạo giá trị</td>
+                <td class="text-pos">Người bảo chứng kỷ luật phân bổ vốn, chống đế chế phô trương và duy trì biên lợi nhuận cấu trúc</td>
+              </tr>
+              <tr>
+                <td><strong>Stefan Widing</strong><br/><small>President &amp; CEO</small></td>
+                <td>Dẫn dắt chuyển dịch danh mục sang gia công chính xác cao (Powder Solutions, hàng không - quốc phòng) và tự động hóa hầm mỏ</td>
+                <td class="text-pos">Thẳng thắn công bố yếu tố định thời vonfram mang tính tạm thời trong Q3/2026, đúng chuẩn chính trực của Philip Fisher</td>
+              </tr>
+              <tr>
+                <td><strong>Cecilia Felton</strong><br/><small>Chief Financial Officer (CFO)</small></td>
+                <td>Kiểm soát chặt vốn lưu động và đòn bẩy tài chính; đưa Financial Net Debt/EBITDA xuống <strong>0,9x</strong> (vs. trần 1,5x)</td>
+                <td class="text-pos">Đạt tỷ lệ chuyển đổi tiền mặt <strong>87%</strong> (7.167M SEK FOCF) giữa chu kỳ tăng trưởng doanh thu +25%</td>
+              </tr>
+              <tr>
+                <td><strong>Phân bổ Vốn &amp; Cổ tức</strong></td>
+                <td>AGM 28/04/2026 thông qua cổ tức thường niên <strong>6,00 SEK/cp</strong> (tăng từ 5,75 SEK, tỷ suất ~<strong>1,75%</strong>)</td>
+                <td>Tăng trưởng cổ tức đều đặn đi kèm bảng cân đối 0,9x EBITDA, tạo dư địa linh hoạt cho R&amp;D và M&amp;A chọn lọc</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn Bắc Âu &amp; Bối cảnh Hồ sơ Form 13F (2026)</h2>
+
+        <div class="callout callout-warn">
+          <strong>LƯU Ý PHƯƠNG PHÁP QUAN TRỌNG: SEC FORM 13F (MỸ) VS. SỔ CỔ ĐÔNG EUROCLEAR SWEDEN</strong><br/>
+          Vì Sandvik AB niêm yết chính tại <strong>Nasdaq Stockholm (<code>SAND.ST</code>)</strong>, hồ sơ <strong>SEC Form 13F của Mỹ CHỈ thống kê phần chứng chỉ lưu ký tại Mỹ (US ADR: <code>SDVKY</code>)</strong> hoặc các ETF niêm yết tại Mỹ (ví dụ các khoản nắm giữ quy mô nhỏ như <em>Pacer Advisors Inc.</em> trên sàn Mỹ). Nguồn sổ cổ đông chính thống và đầy đủ quyền biểu quyết (1 cổ phiếu = 1 phiếu) phải tra cứu qua <strong>Euroclear Sweden</strong> và công bố cổ đông của Sandvik AB.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Cổ đông Tổ chức / Quỹ</th>
+                <th>Tỷ lệ Sở hữu (Vốn = Biểu quyết 1:1)</th>
+                <th>Nguồn Sổ Đăng ký</th>
+                <th>Vai trò Chiến lược &amp; Diễn giải Hành vi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>AB Industrivärden</strong></td>
+                <td class="text-pos">~14,95% - 15,0%</td>
+                <td>Euroclear Sweden / Sandvik</td>
+                <td>Cổ đông mỏ neo công nghiệp hàng đầu Thụy Điển (anchor owner), định hướng tầm nhìn dài hạn nhiều thập kỷ</td>
+              </tr>
+              <tr>
+                <td><strong>Swedbank Robur</strong></td>
+                <td>~5,0%</td>
+                <td>Euroclear Sweden / Sandvik</td>
+                <td>Quỹ quản lý tài sản nội địa lớn nhất Bắc Âu, nắm giữ cốt lõi</td>
+              </tr>
+              <tr>
+                <td><strong>BlackRock</strong></td>
+                <td>~3,5% - 5,0%</td>
+                <td>Euroclear Sweden / Filings</td>
+                <td>Dòng vốn tổ chức toàn cầu (kết hợp quỹ chủ động và chỉ số)</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard</strong></td>
+                <td>~3,3% - 3,8%</td>
+                <td>Euroclear Sweden / Filings</td>
+                <td>Quỹ chỉ số thụ động toàn cầu dài hạn</td>
+              </tr>
+              <tr>
+                <td><strong>Alecta Pensionsförsäkring</strong></td>
+                <td>~2,6%</td>
+                <td>Euroclear Sweden / Sandvik</td>
+                <td>Quỹ hưu trí tổ chức lớn của Thụy Điển, ưu tiên cổ tức bền vững</td>
+              </tr>
+              <tr>
+                <td><strong>Các quỹ Bắc Âu khác (AMF, Handelsbanken)</strong></td>
+                <td>Nhóm cổ đông hưu trí &amp; quỹ lõi</td>
+                <td>Euroclear Sweden</td>
+                <td>Củng cố nền cổ đông tổ chức ổn định tại Stockholm</td>
+              </tr>
+              <tr>
+                <td><strong>US ADR <code>SDVKY</code> (vd. Pacer Advisors Inc.)</strong></td>
+                <td class="text-muted">Tỷ trọng nhỏ tại Mỹ</td>
+                <td>SEC Form 13F (Mỹ)</td>
+                <td>Chỉ phản ánh phần nắm giữ qua ADR/ETF tại Mỹ, <strong>không</strong> đại diện cho cơ cấu sở hữu thực tại Stockholm</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 5 / Cơ cấu Cổ đông Tổ chức Lớn (Euroclear Sweden vs. SEC Form 13F)</div>
+              <h4 class="diagram-title">AB Industrivärden (~15%) Làm Mỏ neo 1:1 Cùng Swedbank Robur, BlackRock, Vanguard &amp; Alecta</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','sandvik-institutional-holders.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','sandvik-institutional-holders.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-13f" class="svg-container"></div>
+        </div>
+
+        <div class="commentary-card" style="border-top-color: var(--c4);">
+          <h4>Cảnh báo Charlie Munger về Độ trễ Form 13F &amp; Thiên kiến Bằng chứng Xã hội (Social Proof Bias)</h4>
+          <p><strong>1. Độ trễ 45 ngày &amp; Độ lệch Địa lý:</strong> Dữ liệu Form 13F của Mỹ công bố chậm tối đa 45 ngày sau khi hết quý và bỏ sót phần lớn cổ phiếu <code>SAND.ST</code> giao dịch bằng SEK tại Stockholm.</p>
+          <p><strong>2. Không dùng Bảng Cổ đông Lớn làm Cái cớ Trả giá Đắt:</strong> Sự đồng hành của AB Industrivärden (~15%) và các quỹ hưu trí Bắc Âu bảo vệ chất lượng quản trị, nhưng các quỹ thụ động (BlackRock, Vanguard) mua theo tỷ trọng vốn hóa chứ không định giá điểm vào. Nhà đầu tư cá nhân vẫn có thể thua lỗ nặng nếu mua đuổi khi biên lợi nhuận đang được nâng tạm thời bởi giá vonfram.</p>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Khung Định giá EV/EBITA Chuẩn hóa &amp; Bộ Mô phỏng Tương tác</h2>
+        <p>
+          Tại thị giá nền <strong>343,30 SEK</strong> (03/12/2026) trên tổng số <strong>~1.254,39 triệu cổ phiếu</strong>, vốn hóa của Sandvik đạt <strong>~430,6 tỷ SEK</strong> (430.632M SEK). Cộng thêm Nợ ròng tài chính <strong>30.387M SEK</strong> cho giá trị doanh nghiệp <strong>EV ~461,0 tỷ SEK</strong> (hoặc ~467,6 tỷ SEK nếu dùng Tổng nợ ròng 36.949M SEK gồm lương hưu và thuê tài sản). Trên quy mô doanh thu Q3 nhân bốn (<strong>~150,9B SEK/năm</strong>) và biên EBITA chuẩn hóa <strong>20,0%</strong> (sau khi gọt phần định thời vonfram khỏi mức 22,5%), Sandvik đang giao dịch quanh <strong>~15,3x EV/EBITA chuẩn hóa</strong> - thấp hơn mức hàm ý ~<strong>17,5x</strong> của đồng thuận Phố Wall (<strong>370 - 415 SEK</strong>, trung bình <strong>396,25 SEK</strong>, cao nhất <strong>440 SEK</strong>).
+        </p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 6 / Biểu đồ Định giá Football Field (SEK / Cổ phiếu)</div>
+              <h4 class="diagram-title">Thị giá Nền 343,30 SEK vs. Biên độ 52W (284,10 - 413,10 SEK), Đồng thuận (370 - 415 SEK) &amp; Khung EV/EBITA</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-valuation','sandvik-valuation-football-field.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-valuation','sandvik-valuation-football-field.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-valuation" class="svg-container"></div>
+        </div>
+
+        <!-- INTERACTIVE VALUATION SIMULATOR -->
+        <div id="sim-sandvik" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">6.5. Bộ Mô phỏng Định giá EV/EBITA Chuẩn hóa (Ex-Tungsten Timing)</div>
+              <h4 class="diagram-title">Kiểm chứng Giá Mục tiêu <code>SAND.ST</code> theo Biên EBITA Chuẩn hóa, Doanh thu Quy năm, Bội số EV/EBITA &amp; Nợ Ròng</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-lock-sim" class="btn" type="button">Khóa thông số nền</button>
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base" type="button">Cơ sở Chuẩn hóa (20,0% | 17,0x)</button>
+            <button class="btn sim-preset-btn" data-preset="bull" type="button">Tích cực Q3 Run-Rate (21,5% | 17,5x)</button>
+            <button class="btn sim-preset-btn" data-preset="stress" type="button">Đảo chiều Vonfram &amp; SRP (19,0% | 15,5x)</button>
+            <button class="btn sim-preset-btn" data-preset="bear" type="button">Thận trọng Chu kỳ + Tổng Nợ 36,9B (18,5% | 14,5x)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-price">
+                <span>Thị giá SAND.ST Nền (SEK)</span>
+                <span id="lbl-price">343,30 SEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-price" type="range" min="240" max="460" step="0.5" value="343.30" />
+                <input id="sim-price" class="sim-num" type="number" min="150" max="600" step="0.5" value="343.30" />
+              </div>
+              <small>Snapshot 03/12/2026: 343,30 SEK (52W: 284,10 - 413,10 SEK).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-shares">
+                <span>Tổng Cổ phiếu Lưu hành (Triệu CP)</span>
+                <span id="lbl-shares">1.254,39M</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-shares" type="range" min="1200" max="1320" step="0.5" value="1254.39" />
+                <input id="sim-shares" class="sim-num" type="number" min="1000" max="1500" step="0.5" value="1254.39" />
+              </div>
+              <small>Cấu trúc đơn hạng 1:1 (~1.254,39 triệu cp; vốn hóa ~430,6B SEK).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-rev">
+                <span>Doanh thu Quy năm Giả định (Tỷ SEK)</span>
+                <span id="lbl-rev">150,9B SEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-rev" type="range" min="120.0" max="180.0" step="0.5" value="150.9" />
+                <input id="sim-rev" class="sim-num" type="number" min="90.0" max="220.0" step="0.5" value="150.9" />
+              </div>
+              <small>Nền tham chiếu: Doanh thu Q3/2026 (37.728M SEK) x 4 = 150,91B SEK.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-margin">
+                <span>Biên EBITA Chuẩn hóa (Ex-Tungsten, %)</span>
+                <span id="lbl-margin">20,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-margin" type="range" min="16.0" max="24.0" step="0.1" value="20.0" />
+                <input id="sim-margin" class="sim-num" type="number" min="10.0" max="28.0" step="0.1" value="20.0" />
+              </div>
+              <small>Q3/26 đạt 22,5% (gồm hiệu ứng vonfram tạm thời); Q3/25 đạt 19,0%.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-evmult">
+                <span>Bội số EV / EBITA Mục tiêu (x)</span>
+                <span id="lbl-evmult">17,0x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-evmult" type="range" min="12.0" max="22.0" step="0.25" value="17.0" />
+                <input id="sim-evmult" class="sim-num" type="number" min="8.0" max="28.0" step="0.25" value="17.0" />
+              </div>
+              <small>Mức 17,0x-17,5x khớp vùng đồng thuận Phố Wall 370 - 415 SEK (TB 396,25 SEK).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-debt">
+                <span>Nợ Ròng Khấu trừ (Triệu SEK)</span>
+                <span id="lbl-debt">30.387M SEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-debt" type="range" min="20000" max="45000" step="100" value="30387" />
+                <input id="sim-debt" class="sim-num" type="number" min="0" max="60000" step="100" value="30387" />
+              </div>
+              <small>Fin. Net Debt: 30.387M SEK (0,9x EBITDA) | Tổng Nợ Ròng (gồm hưu/thuê): 36.949M SEK.</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">EBITA Chuẩn hóa / Năm</div>
+              <div id="out-ebita" class="sim-kpi-val">30.180M SEK</div>
+              <div id="out-ebita-sub" class="sim-kpi-sub">Biên chuẩn hóa 20,0% (vs. 22,5% Q3/26)</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Enterprise Value Mục tiêu</div>
+              <div id="out-ev" class="sim-kpi-val">513,1B SEK</div>
+              <div id="out-ev-sub" class="sim-kpi-sub">Tại bội số 17,0x EV/EBITA</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá trị Vốn CSH (Equity Value)</div>
+              <div id="out-eq" class="sim-kpi-val">482,7B SEK</div>
+              <div id="out-eq-sub" class="sim-kpi-sub">Sau trừ 30.387M SEK nợ ròng</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Mục tiêu &amp; Upside</div>
+              <div id="out-target" class="sim-kpi-val text-pos">384,78 SEK (+12,1%)</div>
+              <div id="out-target-sub" class="sim-kpi-sub">So với thị giá nền 343,30 SEK</div>
+            </div>
+          </div>
+
+          <div id="sim-verdict" class="sim-note"></div>
+
+          <div class="dcf-subgrid">
+            <div class="dcf-panel">
+              <h5>Ma trận Độ nhạy Giá Mục tiêu (SEK / CP): Biên EBITA Chuẩn hóa (%) x Bội số EV/EBITA</h5>
+              <table id="sim-sensitivity-table"></table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: 8-LEGEND AUDIT & SECTOR SPECIFICS -->
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngành (Legend Equity Audit)</h2>
+        <p>
+          Đánh giá <code>SAND.ST</code> tại vùng giá <strong>343,30 SEK</strong> (vốn hóa ~430,6B SEK) dưới 8 lăng kính độc lập: <strong>Benjamin Graham, Irving Fisher, Philip Fisher, Warren Buffett, Charlie Munger, Peter Lynch, Ray Dalio và Morgan Housel</strong> - đi kèm bảng tách bạch Sự thật - Giả định - Phản đề, 4 lý do cụ thể KHÔNG NÊN MUA, ngưỡng phủ quyết và danh sách điều tra thực địa Scuttlebutt.
+        </p>
+
+        <h3>7.1. Tách bạch Kỷ luật: Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-Thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Q3/26 &amp; Thị trường)</th>
+                <th>Giả định Mô hình Định giá</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-Thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Kết quả Q3/26:</strong> Order Intake <strong>36.948M SEK</strong> (+17% hữu cơ), Revenues <strong>37.728M SEK</strong> (+25% hữu cơ), Book-to-Bill <strong>0,98x</strong>, Adj. EBITA <strong>8.477M SEK</strong> (<strong>22,5%</strong>), Adj. EPS <strong>4,64 SEK</strong>.</td>
+                <td>DT quy năm duy trì quanh <strong>150,9B SEK</strong> với biên EBITA chuẩn hóa đạt <strong>20,0%</strong> (bỏ gió thuận vonfram) và bội số <strong>17,0x - 17,5x</strong> hướng về <strong>385 - 396 SEK</strong>.</td>
+                <td>Biên 22,5% (SMS 25,7%) hưởng lợi từ <strong>định thời giá vonfram tạm thời</strong>; nếu giá nguyên liệu đảo chiều kết hợp PMI chậm lại, biên có thể lùi về 18,5% - 19,0%.</td>
+              </tr>
+              <tr>
+                <td><strong>Phân khúc &amp; Dòng tiền:</strong> SMRS 19.525M (+28%, hậu mãi <strong>+16%</strong>); SMS 13.561M (+35% DT, biên <strong>25,7%</strong>); SRP 2.340M (đơn hàng <strong>-8%</strong>); FOCF <strong>7.167M SEK</strong> (<strong>87%</strong> conversion); Fin. Net Debt <strong>30.387M</strong> (<strong>0,9x</strong> EBITDA) vs. Total Net Debt <strong>36.949M</strong>.</td>
+                <td>Động cơ hậu mãi vàng/đồng ở SMRS và hàng không - quốc phòng ở SMS tiếp tục bù đắp cho sự chững lại của SRP và giữ chuyển đổi tiền mặt &gt;80%.</td>
+                <td>Book-to-Bill dưới 1,0x (0,98x) và SRP giảm -8% cảnh báo nền so sánh năm trước rất cao; nếu tính đủ Total Net Debt 36.949M SEK ở bội số 14,5x, giá rơi về ~266 SEK.</td>
+              </tr>
+              <tr>
+                <td><strong>Quản trị &amp; Cổ đông:</strong> Cấu trúc <strong>1 cp = 1 phiếu</strong>; Chủ tịch <strong>Johan Molin</strong>, CEO <strong>Stefan Widing</strong>, CFO <strong>Cecilia Felton</strong>; cổ tức <strong>6,00 SEK</strong> (~1,75%); <strong>AB Industrivärden (~15%)</strong>, Swedbank Robur (~5%), BlackRock, Vanguard, Alecta; 13F Mỹ chỉ phủ US ADR <code>SDVKY</code>.</td>
+                <td>Chính sách cổ đông minh bạch và cổ đông mỏ neo Thụy Điển bảo đảm kỷ luật M&amp;A và tái đầu tư R&amp;D dài hạn.</td>
+                <td>Tại 343,30 SEK (cao hơn +20,8% so với đáy 52W 284,10 SEK), biên an toàn đến mục tiêu trung bình 396,25 SEK (+15,4%) không còn quá sâu cho cổ phiếu có yếu tố chu kỳ.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Sống sót &amp; Kiểm toán BCTC (7,0/10)</h4>
+            <p><strong>Kiểm toán "Bộ xương":</strong> Đòn bẩy Financial Net Debt / EBITDA chỉ <strong>0,9x</strong> (rất an toàn dưới trần 1,5x) cùng kỷ lục <strong>7.167M SEK FOCF</strong> (chuyển đổi 87%). Tuy nhiên, Graham yêu cầu nhìn cả lớp nợ rộng <strong>36.949M SEK</strong> (gồm lương hưu &amp; thuê tài sản).</p>
+            <p><strong>Kiểm toán "Dòng máu":</strong> EPS báo cáo 4,60 SEK khớp sát EPS điều chỉnh 4,64 SEK, nhưng biên 22,5% chứa hiệu ứng định thời giá vonfram tạm thời. Tại 343,30 SEK, biên an toàn ở mức vừa phải, không phải cổ phiếu giá rẻ sâu.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>2. Irving Fisher - Dòng tiền &amp; Khiêm tốn Bảng tính (7,0/10)</h4>
+            <p><strong>Chất lượng Dòng tiền:</strong> Tỷ lệ chuyển đổi 87% xác thực dòng tiền tự do mạnh mẽ. Nhưng mô hình EV/EBITA cực kỳ nhạy cảm với biên chuẩn hóa (Ex-Tungsten) và bội số chu kỳ.</p>
+            <p><strong>Độ nhạy Sai số:</strong> Chỉ cần biên chuẩn hóa lùi về 18,5% và bội số co về 14,5x trên nền Total Net Debt 36.949M SEK, giá hợp lý tụt về ~<strong>265,7 SEK</strong> (âm 22,6% so với hiện tại).</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>3. Philip Fisher - R&amp;D, Lãnh đạo &amp; Scuttlebutt (8,5/10)</h4>
+            <p><strong>Thương mại hóa &amp; Tăng trưởng:</strong> SMRS hậu mãi +16% và SMS bứt phá +35% doanh thu hữu cơ nhờ Powder Solutions cùng hàng không - quốc phòng chứng tỏ năng lực R&amp;D thực chất.</p>
+            <p><strong>Sự thẳng thắn của Lãnh đạo:</strong> Chủ tịch Johan Molin (ex-Assa Abloy), CEO Stefan Widing và CFO Cecilia Felton chủ động cảnh báo tính tạm thời của gió thuận vonfram ngay trong quý lợi nhuận kỷ lục.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>4. Warren Buffett - Bộ lọc Kép, Hào &amp; Vốn (8,0/10)</h4>
+            <p><strong>Hào Kinh tế (Lọc 1):</strong> Chi phí chuyển đổi cao của thiết bị an toàn hầm mỏ, phụ tùng hao mòn chính hãng SMRS (+16%) và dao cắt chính xác SMS tạo lợi thế bền vững.</p>
+            <p><strong>Phân bổ Vốn (Lọc 2):</strong> Nâng cổ tức từ 5,75 SEK lên <strong>6,00 SEK</strong> (~1,75%), giữ nợ thấp 0,9x EBITDA và cấu trúc 1 cổ phiếu = 1 phiếu bình đẳng.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>5. Charlie Munger - Đa ngành, Thiên kiến &amp; Đảo ngược (7,5/10)</h4>
+            <p><strong>Cơ cấu Động lực:</strong> Đơn hạng 1:1 cùng mỏ neo <strong>AB Industrivärden (~15%)</strong> loại bỏ rủi ro cổ đông kiểm soát lạm quyền. Tránh thiên kiến gần đây (nhìn 22,5% tưởng vĩnh viễn) và thiên kiến bằng chứng xã hội từ bảng cổ đông hay Form 13F trễ 45 ngày.</p>
+            <p><strong>4 Lý do KHÔNG NÊN MUA tại 343,30 SEK:</strong> (1) Ảo giác biên đỉnh từ định thời giá vonfram tạm thời; (2) Đơn hàng SRP giảm -8% và Book-to-Bill 0,98x dưới 1,0x; (3) Biên an toàn tới đồng thuận 396,25 SEK (+15,4%) chưa đủ rộng trước rủi ro chu kỳ; (4) Tổng nợ thực tế 36.949M SEK lớn hơn 30.387M SEK và cổ tức chỉ ~1,75%.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c5);">
+            <h4>6. Peter Lynch - Quality Cyclical &amp; Hậu mãi (7,5/10)</h4>
+            <p><strong>Phân loại &amp; Kỷ luật Chu kỳ:</strong> Lớp lõi Aftermarket Compounder (SMRS +16%) giúp làm phẳng đáy chu kỳ, nhưng bản chất Quality Cyclical cấm nhà đầu tư trả bội số đỉnh cho biên lợi nhuận đỉnh. Luôn neo định giá trên biên Ex-Tungsten (~20%).</p>
+            <p><strong>2-Minute Drill:</strong> Sở hữu nhà vô địch thiết bị mỏ &amp; gia công chính xác Bắc Âu quản trị 1:1 sạch sẽ, hưởng lợi từ vàng/đồng và hàng không quốc phòng, với điều kiện biên chuẩn hóa giữ &gt;19%.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>7. Ray Dalio - Chu kỳ Vĩ mô &amp; Hàng hóa (7,0/10)</h4>
+            <p><strong>Tín dụng vs. Hàng hóa:</strong> Đòn bẩy 0,9x EBITDA giúp Sandvik miễn nhiễm trước rủi ro thắt chặt tín dụng, nhưng hoạt động vẫn liên thông chặt với giá <strong>vàng, đồng, vonfram</strong> và <strong>PMI sản xuất toàn cầu</strong> (SRP -8% phản ánh hạ nhiệt một số dự án lớn).</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>8. Morgan Housel - Trụ vững &amp; Dư địa Sai số (7,0/10)</h4>
+            <p><strong>Sống sót qua Chu kỳ:</strong> Với 7.167M SEK FOCF và nợ 0,9x, Sandvik không bao giờ bị ép bán tài sản khi suy thoái. Tuy nhiên, ở 343,30 SEK (+21% trên đáy 52W 284,10 SEK), nên giải ngân từng phần thay vì mua đuổi hưng phấn.</p>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 7 / Kiểm toán 8 Huyền thoại &amp; Phản đề Munger (SAND.ST)</div>
+              <h4 class="diagram-title">Điểm Tổng hợp 7,4 / 10 · 4 Lý do Không nên Mua &amp; Ngưỡng Phủ quyết Định lượng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','sandvik-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','sandvik-8-legends-audit.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+
+        <h3>7.2. Ngưỡng Phủ quyết (Falsification Triggers) &amp; Câu hỏi Điều tra Scuttlebutt (Phi MNPI)</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>Ngưỡng Phủ quyết Luận điểm (Falsification Triggers)</h4>
+            <ul>
+              <li><strong>Biên EBITA sụp cấu trúc:</strong> Biên Adj. EBITA tập đoàn rơi dưới <strong>18,0%</strong> (hoặc SMS dưới 20,0%) do mất sản lượng chứ không chỉ hết hiệu ứng vonfram.</li>
+              <li><strong>Suy yếu Hậu mãi SMRS:</strong> Tăng trưởng hữu cơ hậu mãi SMRS rơi từ <strong>+16%</strong> xuống dưới <strong>+3% / âm</strong>.</li>
+              <li><strong>Suy giảm Đơn hàng &amp; Tiền mặt:</strong> Book-to-Bill dưới <strong>0,90x</strong> 2 quý liên tiếp hoặc Cash Conversion tụt dưới <strong>70%</strong>.</li>
+              <li><strong>Phá vỡ Kỷ luật Vốn:</strong> Financial Net Debt / EBITDA vượt trần <strong>1,5x</strong> do M&amp;A giá đắt.</li>
+            </ul>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>5 Câu hỏi Scuttlebutt Hợp pháp (Phi MNPI)</h4>
+            <ol>
+              <li><em>Đại lý &amp; Kỹ sư mỏ (SMRS):</em> Mức tăng hậu mãi +16% đến từ cường độ khai thác thực tế hay tích trữ tồn kho phòng ngừa?</li>
+              <li><em>Khách hàng Hàng không - Quốc phòng (SMS):</em> Phụ phí giá vonfram có gây dịch chuyển thị phần sang đối thủ hay Powder Solutions khóa chặt khách hàng?</li>
+              <li><em>Nhà phân phối (SRP):</em> Đơn hàng SRP -8% chỉ là lệch nhịp dự án lớn hay nhu cầu xây dựng/tái chế châu Âu suy yếu rộng?</li>
+              <li><em>Cựu nhân sự Chuỗi cung ứng:</em> Cash conversion 87% nhờ cải thiện vòng quay tồn kho bền vững hay dồn thu tiền cuối quý?</li>
+              <li><em>Chuyên gia Kim loại cứng:</em> Mặt bằng giá vonfram hiện tại mang tính thiếu cung cấu trúc hay biến động ngắn hạn?</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f1f5f9"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#0284c7"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#0284c7"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0d9488")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    /* SVG 1: GROUP Q3/2026 VS Q3/2025 PERFORMANCE */
+    function renderQ3Group(T) {
+      const W = 1080, H = 450;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SANDVIK AB Q3/2026 VS. Q3/2025 - ĐƠN HÀNG, DOANH THU, ADJ. EBITA &amp; FOCF (TRIỆU SEK)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 22/10/2026 · Book-to-Bill 0,98x · Adj. Diluted EPS 4,64 SEK (+65% YoY vs. 2,81 SEK) · Cash Conversion 87%</text>`;
+
+      const groups = [
+        { k: "Order Intake", v25: 30769, v26: 36948, chg: "+20% (+17% org)", col: T.c1 },
+        { k: "Revenues", v25: 29218, v26: 37728, chg: "+29% (+25% org)", col: T.c6 },
+        { k: "Adj. EBITA", v25: 5539, v26: 8477, chg: "+53% (22,5% margin)", col: T.warning },
+        { k: "Free Op. Cash Flow", v25: 5603, v26: 7167, chg: "+28% (87% conv.)", col: T.success }
+      ];
+
+      const lx = 28, ly = 74, lw = 710, lh = 352;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      const baseY = ly + 286, maxVal = 42000;
+      groups.forEach((g, i) => {
+        const cx = lx + 46 + i * 168;
+        const h25 = (g.v25 / maxVal) * 205;
+        const h26 = (g.v26 / maxVal) * 205;
+        out += `<rect x="${cx}" y="${baseY - h25}" width="44" height="${h25}" rx="4" fill="${T.muted}" fill-opacity="0.45" class="interactive-node" data-tip="${esc(g.k + ' Q3/25: ' + g.v25.toLocaleString('de-DE') + 'M SEK')}"/>`;
+        out += `<text x="${cx + 22}" y="${baseY - h25 - 6}" text-anchor="middle" fill="${T.muted}" font-size="9.5" font-weight="700">${g.v25.toLocaleString('de-DE')}</text>`;
+        out += `<rect x="${cx + 52}" y="${baseY - h26}" width="44" height="${h26}" rx="4" fill="${g.col}" class="interactive-node" data-tip="${esc(g.k + ' Q3/26: ' + g.v26.toLocaleString('de-DE') + 'M SEK (' + g.chg + ')')}"/>`;
+        out += `<text x="${cx + 74}" y="${baseY - h26 - 6}" text-anchor="middle" fill="${g.col}" font-size="10.2" font-weight="800">${g.v26.toLocaleString('de-DE')}</text>`;
+        out += `<text x="${cx + 48}" y="${baseY + 20}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="700">${g.k}</text>`;
+        out += `<text x="${cx + 48}" y="${baseY + 37}" text-anchor="middle" fill="${g.col}" font-size="9.5" font-weight="700">${g.chg}</text>`;
+      });
+      out += `<rect x="${lx + 24}" y="${ly + 14}" width="12" height="12" rx="2" fill="${T.muted}" fill-opacity="0.45"/>`;
+      out += `<text x="${lx + 42}" y="${ly + 24}" fill="${T.muted}" font-size="10.5" font-weight="600">Q3/2025 (MSEK)</text>`;
+      out += `<rect x="${lx + 158}" y="${ly + 14}" width="12" height="12" rx="2" fill="${T.primary}"/>`;
+      out += `<text x="${lx + 176}" y="${ly + 24}" fill="${T.fg}" font-size="10.5" font-weight="700">Q3/2026 (MSEK)</text>`;
+
+      const rx = 754, ry = 74, rw = 298, rh = 352;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 26}" fill="${T.fg}" font-size="12.5" font-weight="700">Chỉ số Hiệu suất Mục 9</text>`;
+      const sideCards = [
+        { k: "Book-to-Bill (Q3/26)", v: "0,98x", s: "36.948M đơn hàng / 37.728M DT", col: T.primary },
+        { k: "Biên Adj. EBITA Q3/26", v: "22,5% (+350 bps)", s: "Có gió thuận định thời giá vonfram", col: T.warning },
+        { k: "Diluted EPS (Báo cáo / Adj.)", v: "4,60 / 4,64 SEK", s: "So với 2,82 / 2,81 SEK cùng kỳ Q3/25", col: T.success },
+        { k: "Fin. Net Debt / EBITDA", v: "0,9x (Trần 1,5x)", s: "Fin. Debt 30.387M | Tổng 36.949M", col: T.c4 }
+      ];
+      sideCards.forEach((c, idx) => {
+        const cy = ry + 42 + idx * 75;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="65" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${rx + 26}" y="${cy + 19}" fill="${T.muted}" font-size="10" font-weight="700">${c.k}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 40}" fill="${c.col}" font-size="16" font-weight="800">${c.v}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 56}" fill="${T.muted}" font-size="9.2">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-q3-group").innerHTML = svgWrap("svg-q3-group", W, H, out, T);
+    }
+
+    /* SVG 2: ACCOUNTING QUALITY AUDIT (TUNGSTEN TIMING & DEBT LAYERS) */
+    function renderCashDebt(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN CHẤT LƯỢNG LỢI NHUẬN (VONFRAM WINDFALL) &amp; HAI LỚP NỢ RÒNG</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Tách phần gió thuận định thời vonfram khỏi biên 22,5% · Đối chiếu Nợ ròng Tài chính (30.387M) vs. Tổng Nợ ròng (36.949M)</text>`;
+
+      // Left: Margin Normalization Bridge
+      const lx = 28, ly = 72, lw = 510, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Kiểm toán Biên Adj. EBITA: Q3/25 vs. Q3/26 vs. Chuẩn hóa</text>`;
+
+      const mBars = [
+        { k: "Q3/2025 Thực tế", v: 19.0, lbl: "19,0%", sub: "5.539M SEK Adj. EBITA", col: T.muted },
+        { k: "Chuẩn hóa Giả định", v: 20.0, lbl: "~20,0%", sub: "Loại gió thuận vonfram tạm thời", col: T.c1 },
+        { k: "Q3/2026 Tập đoàn", v: 22.5, lbl: "22,5%", sub: "8.477M SEK (gồm timing vonfram)", col: T.warning },
+        { k: "Q3/2026 Mảng SMS", v: 25.7, lbl: "25,7%", sub: "+670 bps YoY (lượng + Powder + vonfram)", col: T.error }
+      ];
+      mBars.forEach((b, i) => {
+        const y = ly + 46 + i * 64;
+        const w = (b.v / 30) * (lw - 190);
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.8" font-weight="700">${b.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 19}" width="${w}" height="18" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.k + ': ' + b.lbl + ' - ' + b.sub)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 32}" fill="${b.col}" font-size="12" font-weight="800">${b.lbl}</text>`;
+        out += `<text x="${lx + 16}" y="${y + 50}" fill="${T.muted}" font-size="9.3">${b.sub}</text>`;
+      });
+
+      // Right: Cash Conversion & Two-Layer Net Debt
+      const rx = 556, ry = 72, rw = 496, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Bảng Cân đối: FOCF 7.167M &amp; Hai Lớp Nợ Ròng (MSEK)</text>`;
+
+      const dBars = [
+        { k: "FOCF Q3/2026 (Kỷ lục)", v: 7167, lbl: "7.167M SEK", sub: "Chuyển đổi tiền mặt 87% (vs. 5.603M Q3/25)", col: T.success },
+        { k: "Financial Net Debt", v: 30387, lbl: "30.387M SEK", sub: "0,9x EBITDA (An toàn rất sâu dưới trần 1,5x)", col: T.c1 },
+        { k: "Nghĩa vụ Lương hưu &amp; Thuê", v: 6562, lbl: "+6.562M SEK", sub: "Phần chênh giữa Nợ TC và Tổng nợ ròng", col: T.warning },
+        { k: "Total Net Debt (Đầy đủ)", v: 36949, lbl: "36.949M SEK", sub: "Dùng trong kịch bản định giá Graham thận trọng", col: T.c4 }
+      ];
+      dBars.forEach((b, i) => {
+        const y = ry + 46 + i * 64;
+        const w = Math.max(24, (b.v / 42000) * (rw - 160));
+        out += `<text x="${rx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.8" font-weight="700">${b.k}</text>`;
+        out += `<rect x="${rx + 16}" y="${y + 19}" width="${w}" height="18" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.k + ': ' + b.lbl + ' - ' + b.sub)}"/>`;
+        out += `<text x="${rx + 24 + w}" y="${y + 32}" fill="${b.col}" font-size="11.5" font-weight="800">${b.lbl}</text>`;
+        out += `<text x="${rx + 16}" y="${y + 50}" fill="${T.muted}" font-size="9.3">${b.sub}</text>`;
+      });
+
+      document.getElementById("wrap-cash-debt").innerHTML = svgWrap("svg-cash-debt", W, H, out, T);
+    }
+
+    /* SVG 3: BUSINESS AREA BREAKDOWN (SMRS, SMS, SRP) */
+    function renderSegments(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BÓC TÁCH DOANH THU &amp; ĐỘNG LỰC 3 MẢNG KINH DOANH Q3/2026 (TỔNG 37.728M SEK)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">SMRS (51,8%) hậu mãi +16% · SMS (35,9%) biên 25,7% · SRP (6,2%) đơn hàng -8% · Khác/Điều chỉnh 2.302M (6,1%)</text>`;
+
+      const lx = 28, ly = 72, lw = 540, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Cơ cấu Doanh thu Q3/2026 theo Mảng (Triệu SEK)</text>`;
+
+      const segs = [
+        { k: "SMRS (Mining &amp; Rock)", v: 19525, pct: "51,8%", sub: "+28% YoY vs. 15.240M | Hậu mãi +16% hữu cơ", col: T.c1 },
+        { k: "SMS (Machining)", v: 13561, pct: "35,9%", sub: "+35% DT hữu cơ | +33% đơn hàng | Biên 25,7%", col: T.success },
+        { k: "SRP (Rock Processing)", v: 2340, pct: "6,2%", sub: "vs. 2.234M Q3/25 | Đơn hàng -8% (nền so sánh cao)", col: T.warning },
+        { k: "Khác / Điều chỉnh", v: 2302, pct: "6,1%", sub: "Phần chênh khớp tổng doanh thu 37.728M SEK", col: T.muted }
+      ];
+      segs.forEach((s, i) => {
+        const y = ly + 46 + i * 68;
+        const w = (s.v / 22000) * (lw - 190);
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="11" font-weight="700">${s.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 19}" width="${w}" height="20" rx="4" fill="${s.col}" class="interactive-node" data-tip="${esc(s.k + ': ' + s.v.toLocaleString('de-DE') + 'M SEK (' + s.pct + ') - ' + s.sub)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 33}" fill="${s.col}" font-size="11.5" font-weight="800">${s.v.toLocaleString('de-DE')}M (${s.pct})</text>`;
+        out += `<text x="${lx + 16}" y="${y + 53}" fill="${T.muted}" font-size="9.3">${s.sub}</text>`;
+      });
+
+      const rx = 584, ry = 72, rw = 468, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Chỉ số Tăng trưởng Hữu cơ &amp; Điểm Nhấn Từng Mảng</text>`;
+
+      const metrics = [
+        { k: "SMRS Hậu mãi Hữu cơ", v: "+16%", d: "Hậu thuẫn bởi giá vàng &amp; đồng cao; thiết bị mới vững", col: T.c1 },
+        { k: "SMS Đơn hàng &amp; DT Hữu cơ", v: "+33% / +35%", d: "Powder Solutions + hàng không &amp; quốc phòng bứt tốc", col: T.success },
+        { k: "SMS Biên Adj. EBITA", v: "25,7% (+670 bps)", d: "Từ 19,0% Q3/25 (bao gồm định thời giá vonfram tạm thời)", col: T.c4 },
+        { k: "SRP Đơn hàng Hữu cơ", v: "-8% YoY", d: "Do nền so sánh đại dự án năm trước; phá dỡ/tái chế bền", col: T.error }
+      ];
+      metrics.forEach((m, i) => {
+        const cy = ry + 42 + i * 71;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="61" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${rx + 26}" y="${cy + 20}" fill="${T.fg}" font-size="10.5" font-weight="700">${m.k}</text>`;
+        out += `<text x="${rx + rw - 26}" y="${cy + 22}" text-anchor="end" fill="${m.col}" font-size="13.5" font-weight="800">${m.v}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 44}" fill="${T.muted}" font-size="9.5">${m.d}</text>`;
+      });
+
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
+    /* SVG 4: VALUE CHAIN & AFTERMARKET COMPOUNDER FLYWHEEL */
+    function renderValueChain(T) {
+      const W = 1080, H = 410;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHUỖI GIÁ TRỊ &amp; BÁNH ĐÀ AFTERMARKET COMPOUNDER CỦA SANDVIK AB</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Kết nối Vàng/Đồng &amp; Hàng không Quốc phòng với Doanh thu Hậu mãi Lặp lại, Chuyển đổi Tiền mặt 87% &amp; Cổ tức 6,00 SEK</text>`;
+
+      const cols = [
+        { t: "1. ĐỘNG LỰC VĨ MÔ ĐẦU VÀO", k: "Vàng/Đồng &amp; Quốc phòng", b1: "Giá vàng &amp; đồng cao thúc đẩy mở rộng mỏ", b2: "Hàng không vũ trụ &amp; quốc phòng tăng tốc", b3: "Tái chế &amp; phá dỡ hạ tầng giữ nhịp ổn định", col: T.c1 },
+        { t: "2. THIẾT BỊ &amp; GIA CÔNG LÕI", k: "SMRS · SMS · SRP", b1: "SMRS: Thiết bị khoan &amp; xe tải hầm lò", b2: "SMS: Dao cắt carbide &amp; Powder Solutions", b3: "SRP: Máy nghiền sàng &amp; phá dỡ công nghiệp", col: T.c4 },
+        { t: "3. BÁNH ĐÀ HẬU MÃI LẶP LẠI", k: "Switching Costs Cao", b1: "SMRS hậu mãi tăng +16% hữu cơ Q3/26", b2: "Phụ tùng hao mòn &amp; bảo trì theo sản lượng", b3: "Làm phẳng biến động chu kỳ thiết bị mới", col: T.success },
+        { t: "4. KỶ LUẬT DÒNG TIỀN &amp; VỐN", k: "87% FOCF &amp; 0,9x Nợ", b1: "FOCF kỷ lục 7.167M SEK trong Q3/2026", b2: "Cổ tức 6,00 SEK (tăng từ 5,75 SEK)", b3: "Quản trị 1:1 cùng Johan Molin &amp; Industrivärden", col: T.warning }
+      ];
+      cols.forEach((p, i) => {
+        const px = 28 + i * 260, py = 74, pw = 242, ph = 246;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="9" fill="${T.bg}" stroke="${p.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(p.k + ' - ' + p.b1)}"/>`;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="32" rx="9" fill="${p.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${px + 12}" y="${py + 21}" fill="${p.col}" font-size="10.2" font-weight="800">${p.t}</text>`;
+        out += `<text x="${px + 12}" y="${py + 62}" fill="${T.fg}" font-size="14.5" font-weight="800">${p.k}</text>`;
+        out += `<line x1="${px + 12}" y1="${py + 76}" x2="${px + pw - 12}" y2="${py + 76}" stroke="${T.border}"/>`;
+        out += `<text x="${px + 12}" y="${py + 104}" fill="${T.muted}" font-size="10.2">· ${p.b1}</text>`;
+        out += `<text x="${px + 12}" y="${py + 138}" fill="${T.muted}" font-size="10.2">· ${p.b2}</text>`;
+        out += `<text x="${px + 12}" y="${py + 172}" fill="${T.muted}" font-size="10.2">· ${p.b3}</text>`;
+        out += `<rect x="${px + 12}" y="${py + 202}" width="${pw - 24}" height="30" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${px + pw / 2}" y="${py + 221}" text-anchor="middle" fill="${p.col}" font-size="9.8" font-weight="700">Hào: Chi phí chuyển đổi &amp; Hậu mãi</text>`;
+        if (i < 3) {
+          out += `<polygon points="${px + pw + 3},${py + 116} ${px + pw + 15},${py + 123} ${px + pw + 3},${py + 130}" fill="${T.primary}"/>`;
+        }
+      });
+
+      out += `<rect x="28" y="336" width="1024" height="54" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="359" fill="${T.warning}" font-size="11" font-weight="800">LƯU Ý PHẢN ĐỀ CHUỖI GIÁ TRỊ:</text>`;
+      out += `<text x="275" y="359" fill="${T.fg}" font-size="10.8">Giá vonfram tăng nhanh tạo gió thuận định thời tạm thời cho SMS (25,7%) - không phải lợi thế cấu trúc vĩnh viễn.</text>`;
+      out += `<text x="44" y="379" fill="${T.muted}" font-size="10">Khi giá vonfram bình ổn, sức bền lợi nhuận sẽ quay về trụ cột hậu mãi SMRS (+16%) và đòn bẩy sản lượng hàng không/quốc phòng.</text>`;
+
+      document.getElementById("wrap-value-chain").innerHTML = svgWrap("svg-value-chain", W, H, out, T);
+    }
+
+    /* SVG 5: TOP INSTITUTIONAL HOLDERS & FORM 13F SCOPE */
+    function render13F(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CỔ ĐÔNG TỔ CHỨC LỚN (EUROCLEAR SWEDEN 1:1) &amp; PHẠM VI SEC FORM 13F</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Cơ cấu đơn hạng 1 cổ phiếu = 1 phiếu · AB Industrivärden (~15%) dẫn dắt mỏ neo công nghiệp · US 13F chỉ phủ ADR SDVKY</text>`;
+
+      const lx = 28, ly = 72, lw = 640, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Top Cổ đông Tổ chức Công bố (Tỷ lệ Vốn = Quyền Biểu quyết %)</text>`;
+
+      const holders = [
+        { k: "AB Industrivärden (Anchor)", v: 15.0, lbl: "~14,95% - 15,0%", note: "Cổ đông mỏ neo công nghiệp dài hạn Thụy Điển", col: T.primary },
+        { k: "Swedbank Robur Fonder", v: 5.0, lbl: "~5,0%", note: "Quỹ quản lý tài sản nội địa hàng đầu Bắc Âu", col: T.c6 },
+        { k: "BlackRock", v: 4.25, lbl: "~3,5% - 5,0%", note: "Tập đoàn quản lý quỹ toàn cầu (Passive &amp; Active)", col: T.c4 },
+        { k: "Vanguard Group", v: 3.55, lbl: "~3,3% - 3,8%", note: "Quỹ chỉ số thụ động dài hạn toàn cầu", col: T.success },
+        { k: "Alecta Pensionsförsäkring", v: 2.6, lbl: "~2,6%", note: "Quỹ hưu trí tổ chức lớn Thụy Điển (cùng AMF, Handelsbanken)", col: T.warning }
+      ];
+      holders.forEach((h, i) => {
+        const y = ly + 44 + i * 56;
+        const w = (h.v / 17.5) * (lw - 230);
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.8" font-weight="700">${h.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 19}" width="${w}" height="17" rx="4" fill="${h.col}" class="interactive-node" data-tip="${esc(h.k + ': ' + h.lbl + ' - ' + h.note)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 32}" fill="${h.col}" font-size="11.2" font-weight="800">${h.lbl}</text>`;
+        out += `<text x="${lx + 16}" y="${y + 49}" fill="${T.muted}" font-size="9.2">${h.note}</text>`;
+      });
+
+      const rx = 684, ry = 72, rw = 368, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.2" font-weight="800">Cảnh báo Kỹ thuật &amp; Tâm lý Munger</text>`;
+
+      const notes = [
+        { t: "1. Giới hạn của SEC Form 13F (Mỹ)", d: "13F CHỈ phủ chứng chỉ lưu ký US ADR (SDVKY, vd. Pacer Advisors Inc.) &amp; ETF Mỹ. Sổ chính thức của SAND.ST nằm tại Euroclear Sweden.", col: T.error },
+        { t: "2. Độ trễ 45 Ngày sau Kết thúc Quý", d: "Hồ sơ 13F công bố trễ tới 45 ngày; không dùng để giao dịch ngắn hạn hay suy đoán dòng tiền Stockholm.", col: T.warning },
+        { t: "3. Thiên kiến Bằng chứng Xã hội", d: "Quỹ thụ động (BlackRock/Vanguard) mua theo chỉ số. Dù có Industrivärden (~15%) bảo chứng 1:1, không được trả giá quá cao ở đỉnh biên vonfram.", col: T.c4 }
+      ];
+      notes.forEach((n, idx) => {
+        const cy = ry + 42 + idx * 94;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="84" rx="6" fill="${T.bgPage}" stroke="${n.col}" stroke-width="1"/>`;
+        out += `<text x="${rx + 24}" y="${cy + 20}" fill="${n.col}" font-size="10.5" font-weight="800">${n.t}</text>`;
+        out += `<text x="${rx + 24}" y="${cy + 39}" fill="${T.fg}" font-size="9.5">${n.d.slice(0, 56)}</text>`;
+        out += `<text x="${rx + 24}" y="${cy + 55}" fill="${T.fg}" font-size="9.5">${n.d.slice(56, 112)}</text>`;
+        out += `<text x="${rx + 24}" y="${cy + 71}" fill="${T.muted}" font-size="9.2">${n.d.slice(112)}</text>`;
+      });
+
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    /* SVG 6: VALUATION FOOTBALL FIELD */
+    function renderValuation(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BIỂU ĐỒ ĐỊNH GIÁ FOOTBALL FIELD: SAND.ST VS. THỊ GIÁ NỀN 343,30 SEK</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">So sánh Biên độ 52W (284,10 - 413,10 SEK), Đồng thuận Phố Wall (370 - 415 SEK, TB 396,25 SEK) &amp; Khung EV/EBITA Chuẩn hóa</text>`;
+
+      const tx = 28, ty = 72, tw = 1024, th = 250;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const minP = 240, maxP = 460;
+      const plotL = tx + 265, plotR = tx + tw - 45;
+      const px = p => plotL + ((p - minP) / (maxP - minP)) * (plotR - plotL);
+
+      [250, 280, 310, 340, 370, 400, 430, 450].forEach(t => {
+        const x = px(t);
+        out += `<line x1="${x}" y1="${ty + 28}" x2="${x}" y2="${ty + th - 30}" stroke="${T.border}" stroke-dasharray="3,4"/>`;
+        out += `<text x="${x}" y="${ty + th - 12}" text-anchor="middle" fill="${T.muted}" font-size="10">${t} SEK</text>`;
+      });
+
+      const rows = [
+        { name: "Biên độ 52 Tuần (Thị trường)", lo: 284.10, hi: 413.10, mid: 343.30, col: T.muted, lbl: "284,10 - 413,10 SEK" },
+        { name: "Thận trọng Chu kỳ (14,5x-15,5x)", lo: 265.66, hi: 316.20, mid: 291.00, col: T.warning, lbl: "265,7 - 316,2 SEK" },
+        { name: "EV/EBITA Chuẩn hóa (16x-18x)", lo: 360.75, hi: 408.87, mid: 384.81, col: T.primary, lbl: "360,8 - 408,9 SEK (Base 384,8)" },
+        { name: "Đồng thuận Phố Wall (Consensus)", lo: 370.00, hi: 415.00, mid: 396.25, col: T.success, lbl: "370 - 415 SEK (TB 396,25)" },
+        { name: "Mục tiêu Cao Phố Wall / Bull Case", lo: 396.25, hi: 440.68, mid: 440.00, col: T.c4, lbl: "Lên tới 440,0 SEK (+28,2%)" }
+      ];
+      rows.forEach((r, i) => {
+        const y = ty + 46 + i * 38;
+        const x1 = px(r.lo), x2 = px(r.hi), xm = px(r.mid);
+        out += `<text x="${plotL - 14}" y="${y + 4}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="700">${r.name}</text>`;
+        out += `<rect x="${x1}" y="${y - 9}" width="${Math.max(8, x2 - x1)}" height="18" rx="4" fill="${r.col}" fill-opacity="0.28" stroke="${r.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(r.name + ': ' + r.lbl)}"/>`;
+        out += `<circle cx="${xm}" cy="${y}" r="4.5" fill="${r.col}"/>`;
+        const lblX = Math.min(plotR - 140, x2 + 8);
+        out += `<text x="${lblX}" y="${y + 4}" fill="${r.col}" font-size="10" font-weight="700">${r.lbl}</text>`;
+      });
+
+      const xCur = px(343.30);
+      out += `<line x1="${xCur}" y1="${ty + 22}" x2="${xCur}" y2="${ty + th - 28}" stroke="${T.error}" stroke-width="2.2" stroke-dasharray="5,3"/>`;
+      out += `<rect x="${xCur - 64}" y="${ty + 6}" width="128" height="20" rx="4" fill="${T.error}"/>`;
+      out += `<text x="${xCur}" y="${ty + 20}" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="800">THỊ GIÁ: 343,30 SEK</text>`;
+
+      const by = 338;
+      const kpis = [
+        { k: "Vốn hóa &amp; EV Hiện tại", v: "430,6B / 461,0B", s: "1.254,39M CP | Fin. Debt 30.387M", col: T.c1 },
+        { k: "Base EV/EBITA (20% | 17x)", v: "384,81 SEK", s: "+12,1% vs. 343,30 SEK (Ex-Tungsten)", col: T.primary },
+        { k: "Đồng thuận Phố Wall", v: "396,25 SEK", s: "Dải 370 - 415 SEK | Đỉnh 440 SEK", col: T.success },
+        { k: "Cổ tức AGM 2026", v: "6,00 SEK (~1,75%)", s: "Tăng từ 5,75 SEK (duyệt 28/04/26)", col: T.c4 }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="84" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 22}" fill="${T.muted}" font-size="10" font-weight="600">${c.k}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 50}" fill="${c.col}" font-size="18" font-weight="800">${c.v}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 70}" fill="${T.muted}" font-size="9.5">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-valuation").innerHTML = svgWrap("svg-valuation", W, H, out, T);
+    }
+
+    /* SVG 7: 8-LEGEND SCORECARD & MUNGER INVERSION */
+    function renderLegend(T) {
+      const W = 1080, H = 660;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="700">KIỂM TOÁN 8 HUYỀN THOẠI &amp; ĐẶC THÙ NGÀNH (SAND.ST @ 343,30 SEK) - SCORECARD 7,4 / 10</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.2">Điểm tổng hợp: 7,4/10 · Sub-Sector: Khai khoáng, Đá &amp; Gia công Chính xác · Lynch: Quality Cyclical / Aftermarket Compounder</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 566;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 23}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 8 Huyền thoại (/10)</text>`;
+      out += `<rect x="${lx + lw - 246}" y="${ly + 8}" width="232" height="20" rx="10" fill="${T.c5}" fill-opacity="0.14" stroke="${T.c5}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 130}" y="${ly + 22}" text-anchor="middle" fill="${T.c5}" font-size="8.8" font-weight="700">Industrials: Mining &amp; Machining</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "0,9x EBITDA &amp; 87% FOCF vs. gió thuận vonfram &amp; Total Debt 36,9B", score: 7.0, col: T.c1, tip: "Graham (7,0/10): Bảng cân đối 0,9x EBITDA rất khỏe, nhưng phải trừ nghĩa vụ hưu/thuê (36.949M) và bỏ gió thuận vonfram." },
+        { name: "Irving Fisher", sub: "87% chuyển đổi tiền mặt vs. độ nhạy biên chuẩn hóa &amp; EV/EBITA", score: 7.0, col: T.c6, tip: "I. Fisher (7,0/10): FOCF 7.167M SEK thực chất, nhưng nếu biên lùi 18,5% &amp; bội số 14,5x thì giá rơi về 266 SEK." },
+        { name: "Philip Fisher", sub: "SMRS +16% hậu mãi, SMS +35% DT &amp; lãnh đạo Molin/Widing thẳng thắn", score: 8.5, col: T.c2, tip: "P. Fisher (8,5/10): R&amp;D Powder Solutions, hàng không - quốc phòng và minh bạch chỉ rõ yếu tố vonfram tạm thời." },
+        { name: "Warren Buffett", sub: "Hào chi phí chuyển đổi mỏ/dao cắt, 1 cp = 1 phiếu &amp; cổ tức 6,00 SEK", score: 8.0, col: T.c3, tip: "Buffett (8,0/10): Hào hậu mãi bền vững và kỷ luật phân bổ vốn chuẩn mực của cựu CEO Assa Abloy Johan Molin." },
+        { name: "Charlie Munger", sub: "Quản trị 1:1 sạch với Industrivärden (~15%) vs. recency bias 22,5%", score: 7.5, col: T.c4, tip: "Munger (7,5/10): Tránh thiên kiến nhìn biên đỉnh 22,5% và tránh dùng 13F trễ 45 ngày cho cổ phiếu Stockholm." },
+        { name: "Peter Lynch", sub: "Quality Cyclical / Aftermarket Compounder (Book-to-Bill 0,98x)", score: 7.5, col: T.c5, tip: "Lynch (7,5/10): Hậu mãi SMRS +16% làm phẳng đáy chu kỳ, nhưng không được trả bội số đỉnh cho lợi nhuận đỉnh." },
+        { name: "Ray Dalio", sub: "Nợ 0,9x miễn nhiễm tín dụng vs. phụ thuộc vàng/đồng/vonfram &amp; PMI", score: 7.0, col: T.warning, tip: "Dalio (7,0/10): Hưởng lợi vàng/đồng &amp; quốc phòng, nhưng SRP -8% cho thấy độ nhạy với chu kỳ xây dựng." },
+        { name: "Morgan Housel", sub: "Sống sót tuyệt đối qua mùa đông công nghiệp; biên an toàn ~12-15%", score: 7.0, col: T.success, tip: "Housel (7,0/10): 7.167M FOCF bảo toàn vị thế dài hạn, nhưng thị giá +21% trên đáy 52W đòi hỏi giải ngân chia nhịp." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 38 + idx * 65;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="58" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 18}" text-anchor="end" fill="${lg.col}" font-size="12" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 25}" width="${barW}" height="6.5" rx="3.25" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 25}" width="${fillW.toFixed(1)}" height="6.5" rx="3.25" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 47}" fill="${T.muted}" font-size="9.0">${lg.sub}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 566;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 23}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger: 4 Lý do KHÔNG MUA &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Ảo giác Biên Đỉnh từ Định thời Giá Vonfram", desc: "Biên 22,5% (SMS 25,7%) chứa gió thuận vonfram tạm thời; biên sẽ co lại khi giá ổn định." },
+        { code: "NB2", col: T.error, title: "Đơn hàng SRP -8% &amp; Book-to-Bill 0,98x (&lt;1,0x)", desc: "Nền so sánh dự án lớn cao; nếu đơn hàng thiết bị SMRS chậm theo sẽ hãm tốc tăng trưởng." },
+        { code: "NB3", col: T.warning, title: "Biên An toàn Hẹp tại 343,30 SEK (+21% trên đáy 52W)", desc: "Upside tới TB đồng thuận 396,25 SEK là +15,4%, chưa đủ dày nếu PMI hoặc vàng/đồng giảm." },
+        { code: "NB4", col: T.warning, title: "Tổng Nợ Thực 36.949M SEK &amp; Cổ tức chỉ ~1,75%", desc: "Cộng lương hưu/thuê làm tăng EV; tỷ suất cổ tức 6,00 SEK khiêm tốn nếu chu kỳ đi ngang." }
+      ];
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 38 + idx * 58;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="40" height="52" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 34}" y="${y + 30}" text-anchor="middle" fill="${nb.col}" font-size="11" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 19}" fill="${T.fg}" font-size="10.6" font-weight="700">${nb.title}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 39}" fill="${T.muted}" font-size="9.1">${esc(nb.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      const lyBox = ry + 272;
+      out += `<rect x="${rx + 14}" y="${lyBox}" width="${rw - 28}" height="122" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 19}" fill="${T.primary}" font-size="10.5" font-weight="800">KỶ LUẬT SỞ HỮU (BUFFETT · LYNCH · HOUSEL)</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 38}" fill="${T.fg}" font-size="9.6">· Governance: 1 cp = 1 phiếu + AB Industrivärden (~15%) + Chủ tịch Johan Molin.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 55}" fill="${T.fg}" font-size="9.6">· Chuẩn hóa Định giá: Luôn gọt gió thuận vonfram về biên ~20,0% (385 SEK @ 17x).</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 76}" fill="${T.fg}" font-size="9.6">· Form 13F: Chỉ phủ US ADR SDVKY; tra sổ chính thức qua Euroclear Sweden.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 94}" fill="${T.fg}" font-size="9.6">· Housel Margin of Safety: Không đuổi giá cao; ưu tiên tích lũy khi rung lắc về &lt;325 SEK.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 112}" fill="${T.muted}" font-size="9.2" font-weight="600">· Dalio Hedge: Theo dõi sát giá vàng, đồng, vonfram &amp; PMI sản xuất toàn cầu.</text>`;
+
+      const fy = ry + 404;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="148" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 21}" fill="${T.error}" font-size="11" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 43}" fill="${T.fg}" font-size="9.7">1. Biên Adj. EBITA tập đoàn rơi dưới 18,0% (hoặc SMS &lt;20,0%) do mất đòn bẩy sản lượng.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 65}" fill="${T.fg}" font-size="9.7">2. Tăng trưởng hậu mãi hữu cơ SMRS tụt từ +16% xuống dưới +3% hoặc âm.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 87}" fill="${T.fg}" font-size="9.7">3. Book-to-Bill dưới 0,90x hai quý liên tiếp hoặc Cash Conversion rơi dưới 70%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 109}" fill="${T.fg}" font-size="9.7">4. Financial Net Debt / EBITDA vượt trần 1,5x do M&amp;A dàn trải phá vỡ kỷ luật vốn.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 133}" fill="${T.muted}" font-size="9.4" font-weight="600">Chốt chặn hành động: Kiểm tra báo cáo Q4/2026 về mức độ rút của hiệu ứng vonfram tại SMS.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 440;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* INTERACTIVE VALUATION SIMULATOR (NORMALIZED EV/EBITA) */
+    const simState = { locked: false };
+    const simInputs = [
+      ["rng-price", "sim-price"],
+      ["rng-shares", "sim-shares"],
+      ["rng-rev", "sim-rev"],
+      ["rng-margin", "sim-margin"],
+      ["rng-evmult", "sim-evmult"],
+      ["rng-debt", "sim-debt"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function fmtIntSpace(v) {
+      return Math.round(v).toLocaleString("de-DE");
+    }
+
+    function computeTargetPrice(revB, marginPct, evMult, debtM, sharesM) {
+      const ebitaM = revB * 1000 * (marginPct / 100);
+      const evM = ebitaM * evMult;
+      const eqM = Math.max(0, evM - debtM);
+      const target = eqM / sharesM;
+      return { ebitaM, evM, eqM, target };
+    }
+
+    function updateSimulator() {
+      const price = Math.max(10, parseFloat(document.getElementById("sim-price").value) || 343.30);
+      const shares = Math.max(100, parseFloat(document.getElementById("sim-shares").value) || 1254.39);
+      const rev = Math.max(10, parseFloat(document.getElementById("sim-rev").value) || 150.9);
+      const margin = parseFloat(document.getElementById("sim-margin").value) || 20.0;
+      const evMult = Math.max(1, parseFloat(document.getElementById("sim-evmult").value) || 17.0);
+      const debtRaw = parseFloat(document.getElementById("sim-debt").value);
+      const debt = Number.isNaN(debtRaw) ? 30387 : debtRaw;
+
+      document.getElementById("lbl-price").textContent = fmtNum(price, 2) + " SEK";
+      document.getElementById("lbl-shares").textContent = fmtNum(shares, 2) + "M";
+      document.getElementById("lbl-rev").textContent = fmtNum(rev, 1) + "B SEK";
+      document.getElementById("lbl-margin").textContent = fmtNum(margin, 1) + "%";
+      document.getElementById("lbl-evmult").textContent = fmtNum(evMult, 2) + "x";
+      document.getElementById("lbl-debt").textContent = fmtIntSpace(debt) + "M SEK";
+
+      const res = computeTargetPrice(rev, margin, evMult, debt, shares);
+      const upsidePct = ((res.target / price) - 1) * 100;
+      const curCapM = price * shares;
+      const curEvM = curCapM + debt;
+      const curEvEbita = res.ebitaM > 0 ? (curEvM / res.ebitaM) : 0;
+
+      const ebitaEl = document.getElementById("out-ebita");
+      ebitaEl.textContent = fmtIntSpace(res.ebitaM) + "M SEK";
+      ebitaEl.className = "sim-kpi-val " + (margin >= 20 ? "text-pos" : "text-warn");
+      document.getElementById("out-ebita-sub").textContent = "Biên chuẩn hóa " + fmtNum(margin, 1) + "% (vs. 22,5% Q3/26) · EV/EBITA HT: " + fmtNum(curEvEbita, 1) + "x";
+
+      document.getElementById("out-ev").textContent = fmtNum(res.evM / 1000, 1) + "B SEK";
+      document.getElementById("out-ev-sub").textContent = "Tại bội số mục tiêu " + fmtNum(evMult, 2) + "x EV/EBITA";
+
+      document.getElementById("out-eq").textContent = fmtNum(res.eqM / 1000, 1) + "B SEK";
+      document.getElementById("out-eq-sub").textContent = "Sau trừ " + fmtIntSpace(debt) + "M SEK nợ ròng";
+
+      const tgtEl = document.getElementById("out-target");
+      tgtEl.textContent = fmtNum(res.target, 2) + " SEK (" + (upsidePct >= 0 ? "+" : "") + fmtNum(upsidePct, 1) + "%)";
+      tgtEl.className = "sim-kpi-val " + (upsidePct >= 10 ? "text-pos" : (upsidePct >= 0 ? "text-warn" : "text-neg"));
+      document.getElementById("out-target-sub").textContent = "So với thị giá nền " + fmtNum(price, 2) + " SEK";
+
+      let verdictTag = "";
+      let verdictDesc = "";
+      if (upsidePct >= 15) {
+        verdictTag = '<span class="text-pos">KẾT LUẬN ĐỘNG: HẤP DẪN (Biên an toàn rộng)</span>';
+        verdictDesc = "Dư địa tăng lớn hơn +15% ngay cả khi đã loại bỏ gió thuận định thời giá vonfram. Phù hợp tích lũy từng phần.";
+      } else if (upsidePct >= 5) {
+        verdictTag = '<span class="text-pos">KẾT LUẬN ĐỘNG: TÍCH LŨY CÓ KỶ LUẬT (Khớp vùng đồng thuận 370 - 415 SEK)</span>';
+        verdictDesc = "Định giá hợp lý đến hơi rẻ (+5% đến +15%) trên nền biên chuẩn hóa Ex-Tungsten; ưu tiên mua theo nhịp điều chỉnh.";
+      } else if (upsidePct >= -5) {
+        verdictTag = '<span class="text-warn">KẾT LUẬN ĐỘNG: TRUNG TÍNH / ĐỊNH GIÁ ĐÚNG</span>';
+        verdictDesc = "Thị giá phản ánh sát giả định vận hành chuẩn hóa; biên an toàn mỏng trước biến động chu kỳ công nghiệp.";
+      } else {
+        verdictTag = '<span class="text-neg">KẾT LUẬN ĐỘNG: ĐẮT ĐỎ / RỦI RO ĐIỀU CHỈNH</span>';
+        verdictDesc = "Kịch bản biên lợi nhuận hoặc bội số thấp khiến giá hợp lý thấp hơn thị giá nền; cần giữ kỷ luật đứng ngoài hoặc hạ tỷ trọng.";
+      }
+      document.getElementById("sim-verdict").innerHTML =
+        `${verdictTag} - ${verdictDesc} <br/><small>Ghi chú kiểm toán: Nếu dùng Tổng Nợ ròng gồm lương hưu &amp; thuê tài sản (36.949M SEK thay cho 30.387M SEK), giá hợp lý giảm thêm ~5,23 SEK/cp.</small>`;
+
+      // 3x3 Sensitivity Table: Normalized Margin x Target EV/EBITA
+      const mVals = [margin - 1.5, margin, margin + 1.5];
+      const multVals = [evMult - 1.5, evMult, evMult + 1.5];
+      let st = `<thead><tr><th>Biên EBITA \\ EV/EBITA</th>${multVals.map(mv => `<th>${fmtNum(mv, 1)}x</th>`).join("")}</tr></thead><tbody>`;
+      mVals.forEach((mv, rIdx) => {
+        st += `<tr><th>${fmtNum(mv, 1)}%</th>`;
+        multVals.forEach((evv, cIdx) => {
+          const val = computeTargetPrice(rev, mv, evv, debt, shares).target;
+          const cls = val >= price * 1.10 ? "cell-pos" : (val >= price * 0.95 ? "cell-warn" : "cell-neg");
+          const baseCls = (rIdx === 1 && cIdx === 1) ? " cell-base" : "";
+          st += `<td class="${cls}${baseCls}">${fmtNum(val, 1)} SEK</td>`;
+        });
+        st += `</tr>`;
+      });
+      st += `</tbody>`;
+      document.getElementById("sim-sensitivity-table").innerHTML = st;
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") setSimValues({ rev: 150.9, margin: 20.0, evmult: 17.0, debt: 30387 });
+        else if (p === "bull") setSimValues({ rev: 155.0, margin: 21.5, evmult: 17.5, debt: 30387 });
+        else if (p === "stress") setSimValues({ rev: 145.0, margin: 19.0, evmult: 15.5, debt: 30387 });
+        else if (p === "bear") setSimValues({ rev: 138.0, margin: 18.5, evmult: 14.5, debt: 36949 });
+      });
+    });
+
+    document.getElementById("btn-lock-sim").addEventListener("click", () => {
+      simState.locked = !simState.locked;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = simState.locked;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = simState.locked ? "Đã khóa thông số nền" : "Khóa thông số nền";
+      b.classList.toggle("btn-active", simState.locked);
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      simState.locked = false;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = false;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = "Khóa thông số nền";
+      b.classList.remove("btn-active");
+      setSimValues({ price: 343.30, shares: 1254.39, rev: 150.9, margin: 20.0, evmult: 17.0, debt: 30387 });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderQ3Group(T);
+      renderCashDebt(T);
+      renderSegments(T);
+      renderValueChain(T);
+      render13F(T);
+      renderValuation(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-q3-group", "sandvik-q3-group-kpis.png"],
+        ["svg-cash-debt", "sandvik-quality-cash-debt.png"],
+        ["svg-segments", "sandvik-segments-q3.png"],
+        ["svg-value-chain", "sandvik-value-chain.png"],
+        ["svg-13f", "sandvik-institutional-holders.png"],
+        ["svg-valuation", "sandvik-valuation-football-field.png"],
+        ["svg-legend", "sandvik-8-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    const tocLinks = Array.from(document.querySelectorAll(".toc-list a"));
+    const tocTargets = tocLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    function updateTocActive() {
+      let current = tocTargets[0];
+      const offset = 120;
+      for (const el of tocTargets) {
+        if (el.getBoundingClientRect().top <= offset) current = el;
+      }
+      tocLinks.forEach(a => {
+        a.classList.toggle("toc-active", current && a.getAttribute("href") === "#" + current.id);
+      });
+    }
+    window.addEventListener("scroll", updateTocActive, { passive: true });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+    updateTocActive();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key":"sand","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"sand","ticker":"SAND","symbol":"SAND.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":347.5,"prevClose":341.7,"changeAbs":5.8,"changePct":1.7,"quoteEpoch":1796313090,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":284.1,"week52High":413.1,"basePrice":343.3,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.22},"googl":null,"abbn":null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), 2);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) {
+      var prevStr = fmtMoney(q.prevClose, q.currency, false);
+      if (q.key === 'goog' && googlQ) {
+        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else if (q.key === 'abb' && abbnQ) {
+        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else {
+        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
+      }
+    }
+    if (elDot) {
+      elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    }
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) {
+      elSess.textContent = q.exchange === 'Nasdaq Stockholm' ? (q.sessionStatus + ' ' + q.exchange) : (q.quoteHourLocal + ' · ' + q.sessionStatus + ' ' + q.exchange);
+    }
+    if (el52w) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

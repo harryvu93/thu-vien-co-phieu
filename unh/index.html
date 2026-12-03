@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UnitedHealth Group (UNH): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .callout-err { border-left-color: var(--error); background: var(--error-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .pmpm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 19px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled, input[type="range"]:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 21px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sim-note {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar {
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .mpb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 900px) {
+      .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mpb-grid { grid-template-columns: 1fr; }
+    }
+    .mpb-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .mpb-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .mpb-v {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 2px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .mpb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-pill.pos {
+      background: var(--success-soft, rgba(5, 150, 105, 0.12));
+      color: var(--success, #059669);
+    }
+    .mpb-pill.neg {
+      background: var(--error-soft, rgba(220, 38, 38, 0.12));
+      color: var(--error, #dc2626);
+    }
+    .mpb-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .mpb-dot.live {
+      background: var(--success, #10b981);
+      box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18));
+    }
+<!-- MARKET_PRICE_CSS_END -->
+</style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">UNH · NYSE</span>
+        <span class="brand-title">UnitedHealth Group (UNH) - Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 6 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-1">1. Tóm tắt, Lynch &amp; Mùa vụ MCR</a></li>
+        <li><a href="#sec-2">2. BCTC, Dự phòng IBNR &amp; Nợ/Vốn</a></li>
+        <li><a href="#sec-3">3. Hệ sinh thái UHC vs. Optum</a></li>
+        <li><a href="#sec-4">4. Lãnh đạo, Phân bổ Vốn &amp; DOJ</a></li>
+        <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F Q3</a></li>
+        <li><a href="#sec-6">6. Định giá &amp; Mô phỏng Tương tác</a></li>
+        <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại (7,2/10)</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>UNITEDHEALTH GROUP INCORPORATED (NYSE: UNH): BÁO CÁO PHÂN TÍCH CHUYÊN SÂU (Q3/2026)</h1>
+        <p class="hero-sub">Doanh thu Q3 đạt $112,7B (-0,4% YoY do chủ động tinh gọn hội viên), Lợi nhuận HĐKD bật +52% lên $6,6B và nâng Guidance Adj EPS FY26 lần thứ 3 (&gt;=$20,50) - nhưng thị giá $359,25 (Fwd P/E ~17,5x FY26 / ~15,3x FY27) vẫn chiết khấu sâu trước mục tiêu Phố Wall ($456,71 - $473,69) vì $1,47B đệm hoàn nhập IBNR, xu hướng chi phí thương mại &gt;11%, điều tra DOJ và động thái thoát sạch của Berkshire Hathaway</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="unh">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: UNH)</div>
+      <div class="mpb-v"><span id="mpb-price">$365,09</span><span id="mpb-chg" class="mpb-pill pos">+$5,84 / +1,62%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $359,25</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$255,97 - $461,62</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$359,25 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,6% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+<div class="kpi-chips">
+          <span class="chip">Chốt giá: 02/12/2026 ($359,25 · +2,47%)</span>
+          <span class="chip">52W: $255,97 - $461,62</span>
+          <span class="chip">Vốn hóa: ~$322B - $324B (~896M - 902M CP)</span>
+          <span class="chip">Cổ tức: $2,32/quý ($9,28/năm · ~2,58%)</span>
+          <span class="chip">Fwd P/E: ~17,5x FY26 / ~15,3x FY27</span>
+          <span class="chip">Phố Wall: $456,71 - $473,69 (Moderate Buy)</span>
+        </div>
+      </section>
+
+      <!-- SECTION 1: EXECUTIVE SUMMARY, SUB-SECTOR & MCR SEASONALITY -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Tóm tắt Điều hành, Định vị Sub-Sector (Peter Lynch) &amp; Mùa vụ MCR 2026</h2>
+        <p>
+          <strong>UnitedHealth Group Incorporated (NYSE: <code>UNH</code>)</strong> đang bước qua năm bản lề tái lập kỷ luật biên lợi nhuận trong sub-sector <strong>Health Insurance / Managed Care + Integrated Healthcare Services (Optum)</strong>. Theo phân loại vòng đời của <strong>Peter Lynch</strong>, UNH hiện mang đặc tính <strong>Stalwart kết hợp Margin Turnaround ("Shrink-to-Profit" năm 2026)</strong>: chủ động cắt giảm ~935.000 hội viên Medicare Advantage kém hiệu quả (đưa tổng hội viên UnitedHealthcare về ~48,3 triệu) nhằm kéo biên lợi nhuận Medicare Advantage về cận trên của khung 2% - 4% và nén tỷ lệ chi phí y tế (MCR).
+        </p>
+
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>Doanh thu Q3/26</small><strong style="color:var(--primary)">$112,7B</strong><span>-0,4% YoY (chủ động thu hẹp)</span></div>
+          <div class="pmpm-item"><small>MCR Q3/26</small><strong style="color:var(--c6)">88,4%</strong><span>Cải thiện vs. 89,9% Q3/25</span></div>
+          <div class="pmpm-item"><small>Op Cost Ratio</small><strong style="color:var(--success)">12,8%</strong><span>Nén mạnh vs. 13,5% Q3/25</span></div>
+          <div class="pmpm-item"><small>Op Income Q3/26</small><strong style="color:var(--success)">$6,6B</strong><span>+52% YoY · Adj EPS $4,69</span></div>
+          <div class="pmpm-item"><small>Guide Adj EPS FY26</small><strong style="color:var(--c4)">&gt;=$20,50</strong><span>Nâng lần 3 (9T đạt $18,30)</span></div>
+        </div>
+
+        <h3>1.1. Diễn biến Chu kỳ Mùa vụ Quý Q1 - Q4/2026 (Bắt buộc Ngành Bảo hiểm Y tế)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kỳ Báo cáo (2026)</th>
+                <th>Doanh thu Hợp nhất</th>
+                <th>MCR (%) vs. Cùng kỳ</th>
+                <th>Op Cost Ratio &amp; EBIT</th>
+                <th>GAAP EPS / Adj EPS</th>
+                <th>Diễn biến Guidance &amp; Đệm Dự phòng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Q1/2026</strong></td>
+                <td>$111,7B (+2% YoY)</td>
+                <td class="text-pos">83,9% (vs. 84,8%)</td>
+                <td>Đầu năm deductible cao</td>
+                <td>GAAP $6,90 · Adj <strong>$7,23</strong></td>
+                <td>Nâng Guidance Adj EPS FY26 lên &gt;$18,25</td>
+              </tr>
+              <tr>
+                <td><strong>Q2/2026</strong></td>
+                <td>$112,0B</td>
+                <td class="text-pos">86,7% (vs. 89,4%)</td>
+                <td>Op Income <strong>$8,0B</strong> (+55% YoY)</td>
+                <td>Adj <strong>$6,38</strong></td>
+                <td>Nâng lần 2 lên $19,50-$20,00 · Có <strong>+$860M IBNR release</strong></td>
+              </tr>
+              <tr class="row-highlight">
+                <td>Q3/2026 (13/10/26)</td>
+                <td>$112,7B (-0,4% YoY)</td>
+                <td class="text-pos">88,4% (vs. 89,9%)</td>
+                <td>Op Cost <strong>12,8%</strong> · EBIT <strong>$6,6B</strong> (+52%)</td>
+                <td>GAAP $4,56 (+76%) · Adj <strong>$4,69</strong></td>
+                <td>Vượt đồng thuận ~$4,12 · Có <strong>+$610M IBNR release</strong> · OCF $5,1B</td>
+              </tr>
+              <tr>
+                <td><strong>Q4/2026E (Hàm ý)</strong></td>
+                <td>Mùa vụ cao điểm chi trả</td>
+                <td class="text-warn">Tăng mùa vụ (cạn deductible)</td>
+                <td>Chi phí OEP cuối năm</td>
+                <td>Adj EPS hàm ý <strong>~$2,20 - $2,50</strong></td>
+                <td>9T Adj EPS $18,30 vs. Sàn Guidance FY26 &gt;=$20,50 (GAAP &gt;=$19,50)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>Lưu ý Mùa vụ Q4 (Mục 9 Ngành Bảo hiểm Y tế):</strong> Đường cong MCR của UNH tăng đều từ <strong>83,9% (Q1) -&gt; 86,7% (Q2) -&gt; 88,4% (Q3)</strong> đúng quy luật cấu trúc ngành (đầu năm hội viên tự trả <em>deductible</em>, cuối năm cạn <em>deductible</em> khiến cường độ khám chữa bệnh dồn về Q4 cộng chi phí mùa đăng ký mở OEP). Do đó, mức Adj EPS hàm ý <strong>~$2,20 - $2,50 trong Q4/2026</strong> (khi 9T đã đạt $18,30 trên sàn cả năm &gt;=$20,50) đã nằm sẵn trong kế hoạch, không phải tín hiệu suy yếu bất ngờ.
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Chu kỳ Mùa vụ MCR 2026 vs. 2025 &amp; Lộ trình Nâng Guidance Adj EPS</div>
+              <h4 class="diagram-title">MCR leo thang theo mùa Q1-&gt;Q3 (83,9% -&gt; 88,4%) nhưng cải thiện YoY · 3 lần nâng Guidance (&gt;$18,25 -&gt; &gt;=$20,50)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','unh-mcr-seasonality-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','unh-mcr-seasonality-q3-2026.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FINANCIAL AUDIT, IBNR & BALANCE SHEET -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Kiểm toán BCTC, Giải phóng Dự phòng IBNR &amp; Giảm Đòn bẩy (Graham + Irving Fisher)</h2>
+        <p>
+          Theo kỷ luật kiểm toán của <strong>Benjamin Graham</strong>, nhà đầu tư không được dừng ở con số tăng trưởng EPS bề mặt (+76% GAAP EPS Q3 lên $4,56; Adj EPS $4,69 vs. $2,92 Q3/25) mà phải kiểm tra cả "dòng máu" (lợi nhuận lặp lại so với hoàn nhập dự phòng) lẫn "bộ xương" (nợ trên vốn và dòng tiền thực).
+        </p>
+        <ul>
+          <li><strong>Cảnh báo Kiểm toán Đệm Hoàn nhập Dự phòng IBNR ($1,47 tỷ trong Q2 - Q3/2026):</strong> Tỷ lệ MCR Q2 (86,7%) và Q3 (88,4%) có sự đóng góp đáng kể từ khoản <em>net favorable prior-period reserve development</em> (giải phóng dự phòng IBNR kỳ trước) trị giá <strong>$860 triệu trong Q2/2026</strong> và <strong>$610 triệu trong Q3/2026</strong> (cho các ngày dịch vụ năm 2026). Tổng cộng hai quý giữa năm hưởng <strong>$1,47 tỷ</strong> thuận lợi kế toán. Dù phản ánh sự thận trọng trong trích lập ban đầu, hoàn nhập dự phòng không phải là động cơ tăng trưởng lặp lại vĩnh viễn khi bước sang năm 2027.</li>
+          <li><strong>Chất lượng Dòng tiền Hoạt động (OCF = $5,1B trong Q3/2026):</strong> OCF quý 3 đạt <strong>$5,1 tỷ, tương đương 1,2x lợi nhuận ròng</strong>, xác nhận khả năng chuyển hóa lợi nhuận kế toán thành tiền mặt thực tế rất tốt, dù vẫn cần tách bạch phần biến động dự phòng bồi thường (float) khỏi dòng tiền tự do phân phối.</li>
+          <li><strong>Kiểm toán Bộ xương (Deleveraging về ~40%):</strong> Tỷ lệ Nợ trên Tổng Vốn (<em>Debt-to-Capital</em>) cải thiện từ <strong>42,9% (Q1/2026)</strong> xuống <strong>41,7% (Q3/2026)</strong>, bám sát lộ trình hướng về mục tiêu <strong>~40%</strong> do CFO Wayne DeVeydt dẫn dắt, ngay cả khi UNH đã trả lại cổ đông <strong>$11,2 tỷ trong 9T/2026</strong> ($5,0B mua lại cổ phiếu + $6,2B cổ tức).</li>
+          <li><strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Trên quy mô doanh thu gần $113 tỷ/quý, chỉ cần độ lệch 100 bps của MCR hoặc biên Optum không đạt kỳ vọng khi hết đệm IBNR sẽ tạo ra độ nhạy rất lớn đối với giá trị chiết khấu dòng tiền.</li>
+        </ul>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Kiểm toán Chất lượng Lợi nhuận, Đệm IBNR ($1,47B) &amp; Giảm Nợ/Vốn</div>
+              <h4 class="diagram-title">Bóc tách $860M (Q2) + $610M (Q3) IBNR Release · OCF $5,1B (1,2x NI) &amp; Lộ trình Debt-to-Cap (42,9% -&gt; 41,7% -&gt; ~40%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','unh-ibnr-ocf-deleveraging-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','unh-ibnr-ocf-deleveraging-q3-2026.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: UHC VS OPTUM & VALUE CHAIN -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Bóc tách Hệ sinh thái UnitedHealthcare vs. Optum &amp; Chuỗi Giá trị</h2>
+        <p>
+          Sức mạnh cấu trúc của UnitedHealth Group nằm ở mô hình hai trụ cột tích hợp dọc: <strong>UnitedHealthcare</strong> (thu phí và quản trị rủi ro bảo hiểm) và <strong>Optum</strong> (cung cấp dịch vụ chăm sóc sức khỏe, quản lý dược phẩm PBM và công nghệ dữ liệu). Giao dịch nội bộ giữa hai trụ cột được loại trừ khi hợp nhất về mức doanh thu Q3/2026 là <strong>$112,7 tỷ</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Trụ cột / Phân khúc</th>
+                <th>Doanh thu Q3/2026</th>
+                <th>Quy mô &amp; Động lực Hoạt động</th>
+                <th>Điểm Nghẽn &amp; Triển vọng 2027 - 2028</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td>UnitedHealthcare (Bảo hiểm)</td>
+                <td><strong>$86,33B</strong></td>
+                <td>Tổng hội viên tinh gọn về <strong>~48,3M</strong>; cắt giảm <strong>~935.000 hội viên Medicare Advantage</strong> để đưa biên MA về đỉnh khung 2%-4%</td>
+                <td>Chi phí thương mại tăng <strong>&gt;11%</strong> (thuốc đặc trị, cường độ bác sĩ, trọng tài <em>No Surprises Act IDR</em>); Medicaid ở đáy chu kỳ (kỳ vọng hồi phục 2027-2028)</td>
+              </tr>
+              <tr>
+                <td><strong>Optum (Tổng hợp nhất)</strong></td>
+                <td><strong>~$66,9B</strong></td>
+                <td>Động cơ dịch vụ, dược phẩm &amp; công nghệ bổ trợ biên lợi nhuận ngoài bảo hiểm</td>
+                <td>Loại trừ giao dịch nội bộ giữa UHC &amp; Optum để ra doanh thu hợp nhất $112,7B</td>
+              </tr>
+              <tr>
+                <td>- <em>OptumRx (PBM)</em></td>
+                <td><strong>$39,9B</strong></td>
+                <td>Lần đầu tiên tỷ trọng <strong>hội viên ngoài UHC (external lives) vượt &gt;50%</strong></td>
+                <td>Khẳng định năng lực cạnh tranh độc lập ngoài hệ sinh thái, giảm rủi ro tập trung nội bộ</td>
+              </tr>
+              <tr>
+                <td>- <em>OptumHealth (Chăm sóc)</em></td>
+                <td><strong>$22,9B</strong></td>
+                <td>Đang tinh gọn và tái cấu trúc mô hình chăm sóc dựa trên giá trị (<em>value-based care</em>)</td>
+                <td>Cần chứng minh sự ổn định biên sau khi lọc lại danh mục phòng khám/hợp đồng rủi ro</td>
+              </tr>
+              <tr>
+                <td>- <em>OptumInsight (Dữ liệu &amp; AI)</em></td>
+                <td><strong>$5,47B</strong></td>
+                <td>Cung cấp phần mềm chu kỳ doanh thu, phân tích dữ liệu và tự động hóa quy trình</td>
+                <td>Hỗ trợ trực tiếp nỗ lực nén Operating Cost Ratio (12,8%) toàn tập đoàn</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c1)">Sơ đồ 3 / Cấu trúc Doanh thu UnitedHealthcare ($86,33B) vs. Optum (~$66,9B)</div>
+              <h4 class="diagram-title">So sánh Quy mô UHC &amp; 3 Mảng Optum (OptumRx $39,9B · OptumHealth $22,9B · OptumInsight $5,47B) trong Hợp nhất $112,7B</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','unh-uhc-vs-optum-segments-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','unh-uhc-vs-optum-segments-q3-2026.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c6)">Sơ đồ 4 / Chuỗi Giá trị Tích hợp &amp; Động lực "Shrink-to-Profit" 2026</div>
+              <h4 class="diagram-title">Cân bằng giữa Cắt tỉa 935k MA · OptumRx &gt;50% External Lives với Áp lực Commercial Trend &gt;11% &amp; Đáy Medicaid</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','unh-value-chain-shrink-to-profit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','unh-value-chain-shrink-to-profit.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: GOVERNANCE, CAPITAL ALLOCATION & DOJ OVERHANGS -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Quản trị Doanh nghiệp, Ban Điều hành, Phân bổ Vốn &amp; Rủi ro DOJ (P. Fisher + Buffett)</h2>
+        <p>
+          Sự xoay chuyển của năm 2026 gắn liền với bộ ba lãnh đạo cấp cao tập trung vào kỷ luật vận hành, hàn gắn quan hệ với mạng lưới bác sĩ/bệnh viện và cải thiện bảng cân đối kế toán:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhân sự Điều hành</th>
+                <th>Chức vụ</th>
+                <th>Nhiệm vụ Chiến lược Trọng tâm (2026)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>Stephen Hemsley</strong></td>
+                <td>Chairman &amp; CEO</td>
+                <td>Trở lại vị trí điều hành cao nhất để siết chặt kỷ luật vận hành và thúc đẩy hiện đại hóa quy trình bằng AI (<em>AI workflow modernization</em>), đưa Operating Cost Ratio xuống 12,8%</td>
+              </tr>
+              <tr>
+                <td><strong>Tim Noel</strong></td>
+                <td>CEO of UnitedHealthcare</td>
+                <td>Thực thi chiến lược rút ~935.000 hội viên MA để khôi phục biên lợi nhuận; đồng thời <strong>cắt giảm ~30% yêu cầu phê duyệt trước (<em>prior authorizations</em>)</strong> nhằm sửa chữa quan hệ với nhà cung cấp dịch vụ y tế</td>
+              </tr>
+              <tr>
+                <td><strong>Wayne DeVeydt</strong></td>
+                <td>Chief Financial Officer (CFO)</td>
+                <td>Dẫn dắt giảm đòn bẩy Debt-to-Capital từ 42,9% (Q1) xuống 41,7% (Q3) hướng về mục tiêu ~40%, bảo vệ tính bền vững của lợi nhuận (<em>earnings durability</em>)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>1. Phân bổ Vốn &amp; Chính sách Cổ đông (9T/2026: $11,2B)</h4>
+            <p>Trong 9 tháng đầu năm 2026, UNH hoàn trả <strong>$5,0 tỷ qua mua lại cổ phiếu quỹ</strong> và <strong>$6,2 tỷ cổ tức tiền mặt</strong> ($2,32/quý; $9,28/năm; lợi suất ~2,58%; payout ratio ~53%-57%) song song với việc hạ tỷ lệ nợ/vốn xuống 41,7%.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>2. Án treo Pháp lý: Điều tra DOJ, RADV &amp; CMS Star Ratings</h4>
+            <p>Các cuộc <strong>điều tra dân sự và hình sự đang hoạt động của Bộ Tư pháp Mỹ (DOJ)</strong> kết hợp rủi ro kiểm toán <strong>RADV</strong> và <strong>xếp hạng sao CMS Medicare Star Ratings</strong> là nguyên nhân chính khiến P/E bị nén về ~17,5x FY26 dù EPS phục hồi mạnh.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: INSTITUTIONAL OWNERSHIP & Q3 2026 FORM 13F -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F (Q3/2026)</h2>
+        <p>
+          Theo hồ sơ <strong>SEC Form 13F kỳ Q3/2026</strong> (chốt vị thế ngày 30/09/2026, nộp giữa tháng 11/2026), tổng sở hữu của các tổ chức tại UNH đạt <strong>~85% (&gt;760 triệu cổ phiếu)</strong>. Dòng vốn tổ chức thể hiện sự phân hóa rõ nét giữa nhóm quỹ chỉ số khổng lồ, nhóm giá trị bảo thủ (thoái/giảm tỷ trọng) và các quỹ đầu cơ nghịch đảo/định lượng (mua vào).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tổ chức / Quỹ Đầu tư</th>
+                <th>Phân loại</th>
+                <th>Số CP (Q3/26 13F)</th>
+                <th>Giá trị Ước tính</th>
+                <th>Động thái &amp; Hàm ý Chiến lược</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>BlackRock, Inc.</strong></td><td>Index / Asset Manager</td><td><strong>~77,21M</strong></td><td>~$28,34B</td><td>Cổ đông tổ chức lớn nhất</td></tr>
+              <tr><td><strong>The Vanguard Group</strong></td><td>Index / Asset Manager</td><td><strong>~58,76M+</strong> <em>(core + trusts)</em></td><td>~$21,57B+</td><td>Nắm giữ thụ động cốt lõi (gồm quỹ ủy thác chỉ số)</td></tr>
+              <tr><td><strong>State Street Corp.</strong></td><td>Index / Asset Manager</td><td><strong>~45,70M</strong></td><td>~$16,78B</td><td>Phân bổ lõi theo các rổ ETF lớn</td></tr>
+              <tr><td><strong>FMR LLC (Fidelity)</strong></td><td>Active / Asset Manager</td><td><strong>~31,06M</strong></td><td>~$11,40B</td><td>Nhóm quỹ chủ động lớn nhất</td></tr>
+              <tr><td><strong>Capital World Investors</strong></td><td>Active / Asset Manager</td><td><strong>~28,48M</strong></td><td>~$10,46B</td><td>Nhà đầu tư tổ chức dài hạn</td></tr>
+              <tr><td><strong>Dodge &amp; Cox</strong></td><td>Value Institution</td><td><strong>~7,93M</strong></td><td>-</td><td class="text-warn">Giảm ~12,5% (~1,1M cp) trong Q3/2026</td></tr>
+              <tr><td><strong>Greenlight Capital (D. Einhorn)</strong></td><td>Value Hedge Fund</td><td><em>Tăng tỷ trọng (Added)</em></td><td>-</td><td class="text-pos">Mua thêm trong giai đoạn thị trường bi quan</td></tr>
+              <tr><td><strong>Citadel &amp; Renaissance Tech</strong></td><td>Multi-Strat / Quant</td><td><em>Tăng / Mở mới (Q3/26)</em></td><td>-</td><td class="text-pos">Tăng hoặc khởi tạo vị thế mới trong Q3/2026</td></tr>
+              <tr><td><strong>Appaloosa LP (David Tepper)</strong></td><td>Macro / Event-Driven</td><td><em>Thu hẹp trước đó</em></td><td>-</td><td class="text-warn">Đã giảm tỷ trọng để xoay vốn sang cơ hội khác</td></tr>
+              <tr class="row-highlight"><td>Berkshire Hathaway (W. Buffett)</td><td>Superinvestor</td><td class="text-neg"><strong>0 cổ phiếu</strong></td><td class="text-neg">$0</td><td class="text-neg">Thoát sạch ~5,04M cp từ Q1/2026; 13F Q3 (16/11/26) xác nhận giữ 0</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 5: DEDICATED 13F HORIZONTAL BAR CHART -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 5 / Sở hữu Tổ chức &amp; Biến động Form 13F Q3/2026 (~85% / &gt;760M CP)</div>
+              <h4 class="diagram-title">Top Quỹ Chỉ số (BlackRock 77,21M -&gt; Capital World 28,48M) vs. Phân hóa Superinvestors (Berkshire 0 CP · Dodge &amp; Cox 7,93M · Einhorn/Citadel Thêm)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','unh-institutional-13f-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','unh-institutional-13f-q3-2026.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-13f" class="svg-container"></div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>Cảnh báo Charlie Munger về Form 13F (Độ trễ 45 Ngày &amp; Bằng chứng Xã hội):</strong><br/>
+          1. <strong>Độ trễ 45 ngày:</strong> Báo cáo Form 13F Q3/2026 chốt số liệu tại ngày 30/09/2026 nhưng đến giữa tháng 11/2026 mới công bố (sau khi UNH đã ra BCTC Q3 ngày 13/10/2026). Các quỹ giao dịch tần suất cao như Citadel hay Renaissance Technologies hoàn toàn có thể đã xoay vòng hoặc phòng ngừa vị thế bằng quyền chọn sau ngày 30/09.<br/>
+          2. <strong>Chống Thiên kiến Bằng chứng Xã hội (<em>Social Proof Bias</em>):</strong> Không chạy theo đám đông mua vào chỉ vì thấy Greenlight Capital gom thêm, cũng không bán mù quáng vì Berkshire Hathaway đã thoát sạch hồi Q1/2026. Mỗi nhà đầu tư phải tự thẩm định bài toán rủi ro DOJ/RADV và độ bền biên lợi nhuận của UHC/Optum.
+        </div>
+      </section>
+
+      <!-- SECTION 6: VALUATION & INTERACTIVE SIMULATOR -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Khung Định giá &amp; Bộ Mô phỏng Độ nhạy Tương tác</h2>
+        <p>
+          Tại thị giá <strong>$359,25</strong> (chốt phiên 02/12/2026; ~896M - 902M cổ phiếu pha loãng; vốn hóa ~$322B - $324B), UNH đang giao dịch ở mức <strong>Forward P/E ~17,5x</strong> trên sàn Guidance FY26 (&gt;=$20,50) và <strong>~15,3x</strong> trên đồng thuận FY27. Đồng thuận Phố Wall xếp hạng <strong>Moderate Buy</strong> với dải giá mục tiêu <strong>$456,71 - $473,69</strong> (Raymond James $450, TD Cowen $455). Sử dụng bộ mô phỏng dưới đây để kiểm tra tác động của <strong>MCR (%)</strong>, <strong>Biên Optum (%)</strong> và <strong>Target P/E</strong> lên Adj EPS và Giá trị Hợp lý:
+        </p>
+
+        <div id="sim-unh" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">Bộ Mô phỏng Định giá Tương tác (UNH @ $359,25)</div>
+              <h4 class="diagram-title">Kiểm tra Độ nhạy MCR (%), Biên Hoạt động Optum (%) &amp; Bội số P/E Mục tiêu</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục Base FY26</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base" type="button">Base (FY26E Guidance Floor)</button>
+            <button class="btn sim-preset-btn" data-preset="bull" type="button">Bull (2027E Recovery)</button>
+            <button class="btn sim-preset-btn" data-preset="shock" type="button">MCR Shock (Cost Trend &gt;12%)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-price">
+                <span>Thị giá UNH Tham chiếu ($)</span>
+                <span id="lbl-price">$359,25</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-price" type="range" min="240" max="500" step="0.25" value="359.25" />
+                <input id="sim-price" class="sim-num" type="number" min="150" max="650" step="0.25" value="359.25" />
+              </div>
+              <small>Chốt phiên 02/12/2026: $359,25 (Biên độ 52W: $255,97 - $461,62).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-shares">
+                <span>Số cổ phiếu pha loãng (Triệu cp)</span>
+                <span id="lbl-shares">899M</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-shares" type="range" min="860" max="930" step="1" value="899" />
+                <input id="sim-shares" class="sim-num" type="number" min="800" max="1000" step="1" value="899" />
+              </div>
+              <small>Dải thực tế hiện tại: ~896M - 902M cổ phiếu (được hỗ trợ bởi $5,0B buybacks 9T/26).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-mcr">
+                <span>Medical Care Ratio - MCR Cả năm (%)</span>
+                <span id="lbl-mcr">87,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-mcr" type="range" min="83.5" max="90.5" step="0.1" value="87.0" />
+                <input id="sim-mcr" class="sim-num" type="number" min="80.0" max="94.0" step="0.1" value="87.0" />
+              </div>
+              <small>Q1: 83,9% · Q2: 86,7% · Q3: 88,4%. Nền mô hình Base FY26E neo tại 87,0% (~$20,50 EPS).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-optum">
+                <span>Biên Lợi nhuận Hoạt động Optum (%)</span>
+                <span id="lbl-optum">6,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-optum" type="range" min="3.5" max="8.5" step="0.1" value="6.0" />
+                <input id="sim-optum" class="sim-num" type="number" min="2.0" max="11.0" step="0.1" value="6.0" />
+              </div>
+              <small>Quy mô Optum Q3 ~$66,9B (~$267,6B quy năm). Mỗi +100 bps biên thêm ~$2,08/cp EPS sau thuế.</small>
+            </div>
+
+            <div class="sim-field" style="grid-column: 1 / -1;">
+              <label for="sim-pe">
+                <span>Bội số P/E Mục tiêu (x)</span>
+                <span id="lbl-pe">22,0x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-pe" type="range" min="12.0" max="28.0" step="0.5" value="22.0" />
+                <input id="sim-pe" class="sim-num" type="number" min="8.0" max="35.0" step="0.5" value="22.0" />
+              </div>
+              <small>Hiện thị trường chỉ trả ~17,5x FY26 (~15,3x FY27) do rủi ro DOJ; tại 22,0x trên sàn $20,50 tương đương $451,00 (sát Raymond James $450 / TD Cowen $455).</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Adj EPS Dự phóng</div>
+              <div id="out-eps" class="sim-kpi-val text-pos">$20,50</div>
+              <div id="out-eps-sub" class="sim-kpi-sub">Sàn Guidance FY26: &gt;=$20,50</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Forward P/E Hiện tại</div>
+              <div id="out-fwd-pe" class="sim-kpi-val">17,5x</div>
+              <div id="out-fwd-pe-sub" class="sim-kpi-sub">Trên thị giá $359,25</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá trị Hợp lý &amp; Upside</div>
+              <div id="out-fair" class="sim-kpi-val text-pos">$451,00 (+25,5%)</div>
+              <div id="out-fair-sub" class="sim-kpi-sub">Tại P/E Mục tiêu 22,0x</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Kết luận Định giá</div>
+              <div id="out-verdict" class="sim-kpi-val text-pos">Hấp dẫn (Undervalued)</div>
+              <div id="out-verdict-sub" class="sim-kpi-sub">Định giá thấp hơn mục tiêu &gt;15%</div>
+            </div>
+          </div>
+          <div id="sim-sensitivity-note" class="sim-note"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: 8-LEGEND AUDIT & SUB-SECTOR -->
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngành (Legend Equity Audit)</h2>
+        <p>
+          Tổng hợp đánh giá <code>UNH</code> tại mốc <strong>$359,25</strong> dưới lăng kính của 8 bậc thầy đầu tư, đạt <strong>Điểm Tổng hợp: 7,2 / 10</strong>. Đây là cổ phiếu đầu ngành chất lượng cao đang trong giai đoạn tái lập kỷ luật biên lợi nhuận ("shrink-to-profit"), nhưng bị kìm định giá bởi chi phí y tế thương mại &gt;11%, đệm hoàn nhập dự phòng IBNR và án treo DOJ/RADV.
+        </p>
+
+        <h3>7.1. Kiểm toán Đặc thù Sub-Sector Bảo hiểm Y tế &amp; Dịch vụ Tích hợp (Mục 9)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ số Bắt buộc của Ngành</th>
+                <th>Số liệu Thực chứng (Q1 - Q3/2026)</th>
+                <th>Chuẩn Kiểm toán &amp; Rủi ro Cần Theo dõi</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Chu kỳ Mùa vụ MCR</strong></td>
+                <td>Q1: 83,9% -&gt; Q2: 86,7% -&gt; Q3: 88,4% -&gt; Q4 hàm ý đáy EPS ~$2,20-$2,50</td>
+                <td>Cạn <em>deductible</em> cuối năm và chi phí OEP đẩy MCR Q4 lên cao nhất năm</td>
+              </tr>
+              <tr>
+                <td><strong>Dự phòng IBNR &amp; Dòng tiền</strong></td>
+                <td>+$860M (Q2) và +$610M (Q3) hoàn nhập kỳ trước; Q3 OCF $5,1B (1,2x NI)</td>
+                <td>Tổng $1,47B đệm IBNR không lặp lại vô hạn; cần tách float khỏi FCF thực</td>
+              </tr>
+              <tr>
+                <td><strong>Biên &amp; Tăng trưởng Bộ phận</strong></td>
+                <td>UHC $86,33B (cắt ~935k MA về ~48,3M lives); Optum ~$66,9B (Rx &gt;50% external)</td>
+                <td>Commercial trend &gt;11% (thuốc đặc trị, bác sĩ, No Surprises Act IDR); Medicaid đáy 2026</td>
+              </tr>
+              <tr>
+                <td><strong>Đòn bẩy &amp; Quy định Nhà nước</strong></td>
+                <td>Debt-to-Cap giảm 42,9% -&gt; 41,7% (mục tiêu ~40%); Điều tra DOJ + RADV / Star</td>
+                <td>Không dùng đòn bẩy quá mức khi rủi ro pháp lý nhị phân từ DOJ &amp; CMS còn treo</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>7.2. Tách bạch 3 Lớp: Sự thật - Giả định - Phản đề</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Filings &amp; Q3/26)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-Thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>DT Q3 $112,7B (-0,4%), EBIT $6,6B (+52%), Adj EPS $4,69, nâng Guidance FY26 lần 3 lên &gt;=$20,50; OCF $5,1B.</td>
+                <td>Cắt ~935k MA và tái định phí giúp MCR 2027 ổn định, đưa Adj EPS tăng trưởng lên đồng thuận (~15,3x Fwd P/E).</td>
+                <td>+$860M (Q2) và +$610M (Q3) hoàn nhập IBNR che bớt áp lực thương mại &gt;11%; khi hết đệm IBNR, biên 2027 dễ hụt hơi.</td>
+              </tr>
+              <tr>
+                <td>UHC $86,33B (~48,3M lives); Optum ~$66,9B (OptumRx $39,9B với &gt;50% external); Debt-to-Cap 41,7% (từ 42,9%).</td>
+                <td>OptumHealth ($22,9B) tinh gọn xong value-based care; Medicaid hồi phục 2027-2028; Debt-to-Cap về ~40%.</td>
+                <td>Cắt 30% prior authorizations có thể đẩy khối lượng thủ thuật tăng lại; Medicaid có thể hồi phục chậm hơn kỳ vọng.</td>
+              </tr>
+              <tr>
+                <td>Đang chịu điều tra dân sự/hình sự DOJ, RADV &amp; CMS Star; Berkshire giữ 0 cp (thoát Q1/26), Dodge &amp; Cox giảm 12,5%.</td>
+                <td>Rủi ro DOJ/RADV kết thúc trong giới hạn hấp thụ được, giúp P/E tái định giá về 20x-22x ($450-$474).</td>
+                <td>Án phạt lớn hoặc siết công thức Medicare Advantage khiến cấu trúc sinh lời của UNH suy giảm vĩnh viễn.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Bộ xương &amp; Dòng máu (7,5/10)</h4>
+            <p><strong>Đánh giá:</strong> OCF Q3 $5,1B (1,2x lợi nhuận ròng) và lộ trình hạ Debt-to-Capital từ 42,9% xuống 41,7% (mục tiêu ~40%) bảo đảm sức sống sót tốt. Tuy nhiên, kiểm toán chất lượng lợi nhuận bắt buộc phải trừ hao <strong>$1,47B hoàn nhập dự phòng IBNR</strong> trong Q2 - Q3 và lưu ý nợ/vốn vẫn trên ngưỡng 40%.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>2. Irving Fisher - Dòng tiền &amp; Độ nhạy Giả định (7,0/10)</h4>
+            <p><strong>Đánh giá:</strong> Bội số ~17,5x FY26E (&gt;=$20,50) và ~15,3x FY27E đã chiết khấu mạnh so với mục tiêu $456,71 - $473,69. Dù vậy, mô hình định giá cực kỳ nhạy với sai số của MCR (trên quy mô $86,33B/quý của UHC) và chi phí vốn nếu rủi ro DOJ kéo dài.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>3. Philip Fisher - Lãnh đạo, AI &amp; Scuttlebutt (7,5/10)</h4>
+            <p><strong>Đánh giá:</strong> Stephen Hemsley hiện đại hóa quy trình AI (kéo Operating Cost Ratio về 12,8%), Tim Noel cắt ~30% <em>prior authorizations</em> để hàn gắn với bác sĩ/bệnh viện đồng thời rút 935k MA, và OptumRx vượt &gt;50% khách ngoài UHC là những bước đi dài hạn rất thực chất.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>4. Warren Buffett - Bộ lọc Kép &amp; Hào Kinh tế (7,0/10)</h4>
+            <p><strong>Đánh giá:</strong> Hệ sinh thái UHC - Optum sở hữu lợi thế quy mô dữ liệu và phân phối lớn nhất Mỹ, cùng kỷ luật hoàn trả $11,2B (9T/26). Nhưng việc chính Berkshire Hathaway thoát sạch ~5,04M cp từ Q1/26 (giữ 0 cp ở 13F Q3) cảnh báo con hào này rất dễ tổn thương trước điều tra DOJ và chính sách CMS.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>5. Charlie Munger - Đa ngành &amp; Đảo ngược (6,5/10)</h4>
+            <p><strong>Đánh giá:</strong> Cảnh giác thiên kiến neo giá vào đỉnh 52W ($461,62) và bằng chứng xã hội từ 13F trễ 45 ngày. Cắt giảm 30% prior authorization là con dao hai lưỡi: giảm xung đột chính trị nhưng đòi hỏi kiểm soát gian lận/lạm dụng dịch vụ cực tốt để không làm MCR bật ngược.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c5);">
+            <h4>6. Peter Lynch - Stalwart / Turnaround (7,5/10)</h4>
+            <p><strong>Đánh giá:</strong> Câu chuyện "Shrink-to-Profit" năm 2026 rất rõ ràng: hy sinh -0,4% doanh thu Q3 để kéo Operating Income tăng +52% YoY, kèm cổ tức $9,28/năm (~2,58% yield) trong lúc chờ chu kỳ Medicaid phục hồi 2027 - 2028.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>7. Ray Dalio - Chu kỳ Vĩ mô &amp; Chính sách (7,0/10)</h4>
+            <p><strong>Đánh giá:</strong> Lạm phát y tế cơ cấu (commercial cost trend &gt;11% do thuốc đặc trị và trọng tài No Surprises Act IDR) kết hợp rủi ro chế độ chính sách (DOJ civil/criminal, RADV, Star ratings) đòi hỏi phân bổ tỷ trọng cân bằng, không đặt cược đơn kịch bản.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>8. Morgan Housel - Trụ vững &amp; Tâm lý Thực tế (7,5/10)</h4>
+            <p><strong>Đánh giá:</strong> Dòng tiền OCF $5,1B/quý và cổ tức an toàn (payout 53%-57%) bảo đảm khả năng sống sót dài hạn. Nhà đầu tư phải giữ khoảng trống sai số trước đáy mùa vụ Q4 (~$2,20-$2,50 Adj EPS) và biến động mạnh quanh tin DOJ (52W $255,97 - $461,62).</p>
+          </div>
+        </div>
+
+        <div class="callout callout-err">
+          <strong>4 Lý do Cụ thể KHÔNG NÊN MUA &amp; Ngưỡng Phủ quyết (Munger Inversion):</strong>
+          <ul>
+            <li><strong>Lý do 1 (Án treo DOJ &amp; RADV/CMS Star):</strong> Điều tra dân sự/hình sự của DOJ và kiểm toán RADV / xếp hạng sao CMS có thể tạo cú sốc phạt vốn hoặc bóp nghẹt biên Medicare Advantage dài hạn.</li>
+            <li><strong>Lý do 2 (Commercial Cost Trend &gt;11% Dai dẳng):</strong> Chi phí thuốc đặc trị, cường độ thăm khám và trọng tài No Surprises Act IDR đe dọa ăn mòn nỗ lực nén chi phí vận hành (12,8%).</li>
+            <li><strong>Lý do 3 (Hiệu ứng Quang học IBNR $1,47B &amp; Đáy Q4):</strong> $860M (Q2) + $610M (Q3) hoàn nhập IBNR hỗ trợ lớn cho biên lợi nhuận; khi bước vào đáy mùa vụ Q4 (~$2,20-$2,50 EPS) và năm 2027, đệm này khó duy trì mãi.</li>
+            <li><strong>Lý do 4 (Đòn bẩy 41,7% &amp; Berkshire Thoát sạch):</strong> Debt-to-Capital vẫn trên mục tiêu ~40%, trong khi Berkshire Hathaway giữ 0 cổ phiếu và Dodge &amp; Cox cắt ~12,5%.</li>
+            <li><strong>Ngưỡng Phủ quyết (Falsification Triggers):</strong> Thoát hoặc hạ tỷ trọng nếu (a) Adj EPS FY26 trượt dưới sàn $20,50; (b) hoàn nhập IBNR đảo chiều thành trích lập thiếu hụt; (c) DOJ/RADV gây án phạt hoặc mất gói 4+ sao CMS diện rộng; hoặc (d) Debt-to-Capital vượt lại 43%.</li>
+          </ul>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>5 Câu hỏi Điều tra Thực địa Scuttlebutt (Hợp pháp, Phi MNPI):</strong>
+          <ol>
+            <li><strong>Bệnh viện &amp; Bác sĩ:</strong> Sau khi Tim Noel cắt ~30% <em>prior authorizations</em>, tốc độ thanh toán và hợp tác mạng lưới với UHC thực tế cải thiện ra sao?</li>
+            <li><strong>Môi giới &amp; Doanh nghiệp Thương mại:</strong> Khách hàng phản ứng thế nào với mức tăng phí để bù đắp <em>cost trend</em> &gt;11% - có làn sóng chuyển sang tự bảo hiểm hoặc đối thủ không?</li>
+            <li><strong>Khách hàng Ngoài UHC của OptumRx:</strong> Động lực nào giúp OptumRx vượt &gt;50% external lives (giá thuốc, minh bạch PBM hay gói tích hợp) và tính bền vững hợp đồng ra sao?</li>
+            <li><strong>Cựu Nhân sự Định phí / Vận hành:</strong> Việc rút ~935k hội viên MA tập trung ở gói nào và biên phần còn lại có thực sự giữ được vùng đỉnh 2% - 4%?</li>
+            <li><strong>Đối thủ (Elevance, Humana, CVS/Aetna):</strong> Các đối thủ có ghi nhận tệp MA chuyển từ UNH sang mang theo rủi ro bệnh suất cao hơn hay áp lực trọng tài IDR tương tự không?</li>
+          </ol>
+        </div>
+
+        <!-- DIAGRAM 6: 8-LEGEND AUDIT -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 6 / Kiểm toán 8 Huyền thoại (7,2 / 10) &amp; Ngưỡng Phủ quyết UNH</div>
+              <h4 class="diagram-title">Thẻ điểm 8 Huyền thoại (/10), Đặc thù Ngành Bảo hiểm Tích hợp, Đảo ngược Munger &amp; Red-Line Triggers</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','unh-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','unh-8-legends-audit.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f1f5f9"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#0284c7"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#0284c7"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0d9488")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    /* DIAGRAM 1: MCR SEASONALITY & EPS GUIDANCE TRAJECTORY */
+    function renderD1(T) {
+      const W = 1080, H = 450;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MÙA VỤ MCR (Q1-Q3/2026 vs. 2025) &amp; QUỸ ĐẠO NÂNG GUIDANCE ADJ EPS FY26</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Đặc thù Bảo hiểm Y tế: MCR tăng dần từ Q1-&gt;Q3 khi cạn deductible · 9T Adj EPS đạt $18,30 hàm ý Q4 đáy mùa vụ ~$2,20-$2,50</text>`;
+
+      // Left Panel: MCR Q1, Q2, Q3 (2025 vs 2026)
+      const lx = 28, ly = 72, lw = 510, lh = 352;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Đường cong MCR theo Quý: FY2025 vs. FY2026 (%)</text>`;
+
+      const mcrData = [
+        { q: "Q1", y25: 84.8, y26: 83.9, note: "Đầu năm (Deductible cao)" },
+        { q: "Q2", y25: 89.4, y26: 86.7, note: "Có +$860M IBNR release" },
+        { q: "Q3", y25: 89.9, y26: 88.4, note: "Có +$610M IBNR release" }
+      ];
+      const baseY = ly + 265, minV = 80.0, maxV = 92.0, chartH = 190;
+      mcrData.forEach((d, i) => {
+        const gx = lx + 56 + i * 146;
+        const h25 = ((d.y25 - minV) / (maxV - minV)) * chartH;
+        const h26 = ((d.y26 - minV) / (maxV - minV)) * chartH;
+        out += `<rect x="${gx}" y="${baseY - h25}" width="38" height="${h25}" rx="4" fill="${T.muted}" fill-opacity="0.55" class="interactive-node" data-tip="${d.q}/2025 MCR: ${d.y25.toFixed(1).replace('.', ',')}%"/>`;
+        out += `<text x="${gx + 19}" y="${baseY - h25 - 6}" text-anchor="middle" fill="${T.muted}" font-size="10.5" font-weight="700">${d.y25.toFixed(1).replace('.', ',')}%</text>`;
+
+        out += `<rect x="${gx + 46}" y="${baseY - h26}" width="38" height="${h26}" rx="4" fill="${T.c6}" class="interactive-node" data-tip="${d.q}/2026 MCR: ${d.y26.toFixed(1).replace('.', ',')}% (${d.note})"/>`;
+        out += `<text x="${gx + 65}" y="${baseY - h26 - 6}" text-anchor="middle" fill="${T.c6}" font-size="11" font-weight="800">${d.y26.toFixed(1).replace('.', ',')}%</text>`;
+
+        out += `<text x="${gx + 42}" y="${baseY + 18}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="700">${d.q}</text>`;
+        out += `<text x="${gx + 42}" y="${baseY + 34}" text-anchor="middle" fill="${T.muted}" font-size="8.8">${d.note}</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + lh - 40}" width="12" height="12" rx="2" fill="${T.muted}" fill-opacity="0.55"/>`;
+      out += `<text x="${lx + 34}" y="${ly + lh - 30}" fill="${T.muted}" font-size="10">MCR 2025</text>`;
+      out += `<rect x="${lx + 120}" y="${ly + lh - 40}" width="12" height="12" rx="2" fill="${T.c6}"/>`;
+      out += `<text x="${lx + 138}" y="${ly + lh - 30}" fill="${T.c6}" font-size="10" font-weight="700">MCR 2026 (Cải thiện 90-270 bps YoY)</text>`;
+
+      // Right Panel: Quarterly Adj EPS & 3 Consecutive Guidance Raises
+      const rx = 556, ry = 72, rw = 496, rh = 352;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Adj EPS theo Quý (2026) &amp; Đáy Mùa vụ Q4E ($/CP)</text>`;
+
+      const epsCols = [
+        { k: "Q1/26", v: 7.23, sub: "GAAP $6,90", col: T.success },
+        { k: "Q2/26", v: 6.38, sub: "OpInc $8,0B", col: T.c1 },
+        { k: "Q3/26", v: 4.69, sub: "Beat ~$4,12", col: T.c6 },
+        { k: "Q4/26E*", v: 2.35, sub: "Hàm ý $2,2-$2,5", col: T.warning },
+        { k: "9T + Guide", v: 20.50, sub: "Sàn FY26 &gt;=$20,5", col: T.c4 }
+      ];
+      const eb = ry + 265, eMax = 22.5;
+      epsCols.forEach((c, i) => {
+        const bx = rx + 26 + i * 92, bw = 54;
+        const h = Math.max(14, (c.v / eMax) * 195);
+        out += `<rect x="${bx}" y="${eb - h}" width="${bw}" height="${h}" rx="4" fill="${c.col}" class="interactive-node" data-tip="${esc(c.k + ': $' + c.v.toFixed(2).replace('.', ',') + ' (' + c.sub + ')')}"/>`;
+        out += `<text x="${bx + bw / 2}" y="${eb - h - 7}" text-anchor="middle" fill="${c.col}" font-size="11" font-weight="800">$${c.v.toFixed(2).replace('.', ',')}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${eb + 18}" text-anchor="middle" fill="${T.fg}" font-size="10.2" font-weight="700">${c.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${eb + 33}" text-anchor="middle" fill="${T.muted}" font-size="8.6">${c.sub}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + rh - 40}" width="${rw - 32}" height="28" rx="6" fill="${T.bgPage}" stroke="${T.primary}"/>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 22}" fill="${T.primary}" font-size="9.6" font-weight="700">3 lần nâng Guidance Adj EPS FY26: &gt;$18,25 (Q1) -&gt; $19,50-$20,00 (Q2) -&gt; &gt;=$20,50 (Q3)</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    /* DIAGRAM 2: PROFIT QUALITY, IBNR RELEASE & DELEVERAGING */
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN CHẤT LƯỢNG LỢI NHUẬN, ĐỆM IBNR ($1,47B) &amp; GIẢM ĐÒN BẨY NỢ/VỐN</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Tách bạch hoàn nhập dự phòng kỳ trước ($860M Q2 + $610M Q3) · OCF $5,1B (1,2x NI) · Debt-to-Cap tiến về mục tiêu ~40%</text>`;
+
+      // Left: IBNR Reserve Release + OCF + Shareholder Returns
+      const lx = 28, ly = 72, lw = 516, lh = 332;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Đệm Hoàn nhập Dự phòng IBNR vs. OCF &amp; Trả Cổ đông ($ Tỷ)</text>`;
+
+      const items = [
+        { lbl: "IBNR Release Q2/2026", val: 0.86, txt: "$860M thuận lợi ròng", col: T.warning },
+        { lbl: "IBNR Release Q3/2026", val: 0.61, txt: "$610M (cho ngày dịch vụ 2026)", col: T.warning },
+        { lbl: "OCF Q3/2026", val: 5.10, txt: "$5,1B (= 1,2x Lợi nhuận ròng)", col: T.success },
+        { lbl: "Op Income Q3/2026", val: 6.60, txt: "$6,6B (+52% YoY | Op Cost 12,8%)", col: T.c1 },
+        { lbl: "Hoàn trả Cổ đông 9T/2026", val: 11.20, txt: "$5,0B Buybacks + $6,2B Cổ tức", col: T.c4 }
+      ];
+      items.forEach((it, idx) => {
+        const y = ly + 44 + idx * 54;
+        const w = Math.max(24, (it.val / 12.0) * (lw - 180));
+        out += `<text x="${lx + 16}" y="${y + 11}" fill="${T.fg}" font-size="10.5" font-weight="700">${it.lbl}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 16}" width="${w}" height="17" rx="4" fill="${it.col}" class="interactive-node" data-tip="${esc(it.lbl + ': ' + it.txt)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 29}" fill="${it.col}" font-size="11" font-weight="800">$${it.val.toFixed(2).replace('.', ',')}B</text>`;
+        out += `<text x="${lx + 16}" y="${y + 46}" fill="${T.muted}" font-size="9.2">${it.txt}</text>`;
+      });
+
+      // Right: Debt-to-Capital Deleveraging
+      const rx = 562, ry = 72, rw = 490, rh = 332;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Lộ trình Giảm Đòn bẩy Debt-to-Capital (%)</text>`;
+
+      const lev = [
+        { k: "Q1/2026", v: 42.9, col: T.error, sub: "Đỉnh đòn bẩy đầu năm" },
+        { k: "Q3/2026", v: 41.7, col: T.c1, sub: "Giảm -120 bps nhờ OCF" },
+        { k: "Mục tiêu", v: 40.0, col: T.success, sub: "Đích quản trị CFO DeVeydt" }
+      ];
+      const lb = ry + 235, lMin = 36.0, lMax = 44.5;
+      lev.forEach((d, i) => {
+        const bx = rx + 62 + i * 136, bw = 72;
+        const h = ((d.v - lMin) / (lMax - lMin)) * 155;
+        out += `<rect x="${bx}" y="${lb - h}" width="${bw}" height="${h}" rx="5" fill="${d.col}" class="interactive-node" data-tip="${d.k}: Debt-to-Capital ${d.v.toFixed(1).replace('.', ',')}% (${d.sub})"/>`;
+        out += `<text x="${bx + bw / 2}" y="${lb - h - 8}" text-anchor="middle" fill="${d.col}" font-size="13" font-weight="800">${d.v.toFixed(1).replace('.', ',')}%</text>`;
+        out += `<text x="${bx + bw / 2}" y="${lb + 20}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="700">${d.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${lb + 36}" text-anchor="middle" fill="${T.muted}" font-size="8.8">${d.sub}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + rh - 44}" width="${rw - 32}" height="32" rx="6" fill="${T.bgPage}" stroke="${T.warning}"/>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 24}" fill="${T.warning}" font-size="9.6" font-weight="700">Lưu ý Graham: $1,47B hoàn nhập IBNR (Q2+Q3) không phải nguồn tăng trưởng lặp lại vĩnh viễn</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    /* DIAGRAM 3: UHC VS OPTUM SEGMENT BREAKDOWN */
+    function renderD3(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CƠ CẤU BỘ PHẬN Q3/2026: UNITEDHEALTHCARE ($86,33B) vs. OPTUM (~$66,9B)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Mô hình tích hợp dọc tạo doanh thu hợp nhất $112,7B sau khi loại trừ các giao dịch nội bộ giữa UHC và Optum</text>`;
+
+      const lx = 28, ly = 72, lw = 1024, lh = 332;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const segs = [
+        { name: "UnitedHealthcare (Bảo hiểm)", val: 86.33, col: T.c1, note: "~48,3M hội viên (đã rút ~935k MA để kéo biên về đỉnh 2%-4%)" },
+        { name: "Optum Tổng hợp nhất", val: 66.90, col: T.c2, note: "Sau loại trừ nội bộ Optum (cộng gộp 3 mảng con $68,27B)" },
+        { name: "  -> OptumRx (PBM)", val: 39.90, col: T.c6, note: "Lần đầu tiên tệp khách hàng ngoài UHC (external) vượt >50%" },
+        { name: "  -> OptumHealth (Chăm sóc)", val: 22.90, col: T.c3, note: "Đang tinh gọn mô hình value-based care" },
+        { name: "  -> OptumInsight (Dữ liệu & AI)", val: 5.47, col: T.c4, note: "Công nghệ, phân tích dữ liệu & chu kỳ doanh thu" }
+      ];
+
+      segs.forEach((s, i) => {
+        const y = ly + 28 + i * 56;
+        const barX = lx + 250;
+        const maxW = 540;
+        const w = Math.max(20, (s.val / 95.0) * maxW);
+        out += `<g class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(2).replace('.', ',') + 'B - ' + s.note)}">`;
+        out += `<text x="${lx + 20}" y="${y + 18}" fill="${T.fg}" font-size="11.5" font-weight="700">${esc(s.name)}</text>`;
+        out += `<rect x="${barX}" y="${y + 3}" width="${w}" height="22" rx="4" fill="${s.col}"/>`;
+        out += `<text x="${barX + w + 10}" y="${y + 19}" fill="${s.col}" font-size="12" font-weight="800">$${s.val.toFixed(2).replace('.', ',')}B</text>`;
+        out += `<text x="${barX}" y="${y + 38}" fill="${T.muted}" font-size="9.5">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+
+      out += `<rect x="${lx + 20}" y="${ly + lh - 36}" width="${lw - 40}" height="24" rx="5" fill="${T.bgPage}" stroke="${T.primary}"/>`;
+      out += `<text x="${lx + 32}" y="${ly + lh - 20}" fill="${T.primary}" font-size="9.8" font-weight="700">Hợp nhất Tập đoàn Q3/2026: UHC ($86,33B) + Optum (~$66,9B) - Loại trừ nội bộ = $112,7B (-0,4% YoY)</text>`;
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    /* DIAGRAM 4: VALUE CHAIN & SHRINK-TO-PROFIT DRIVERS */
+    function renderD4(T) {
+      const W = 1080, H = 400;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHUỖI GIÁ TRỊ TÍCH HỢP &amp; CÁC LỰC KÉO BIÊN LỢI NHUẬN NĂM 2026</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Cân bằng giữa động cơ tái lập biên ("Shrink-to-Profit") và các điểm nghẽn chi phí y tế cơ cấu</text>`;
+
+      const cards = [
+        {
+          x: 28, col: T.success, title: "1. ĐỘNG CƠ SHRINK-TO-PROFIT (UHC)",
+          lines: [
+            "· Cắt giảm ~935.000 hội viên MA biên thấp",
+            "· Tinh gọn tổng hội viên về ~48,3 triệu",
+            "· Mục tiêu: Biên MA trở lại đỉnh 2% - 4%",
+            "· Cắt ~30% prior authorizations (Tim Noel)"
+          ]
+        },
+        {
+          x: 378, col: T.c1, title: "2. HỆ SINH THÁI OPTUM (~$66,9B)",
+          lines: [
+            "· OptumRx ($39,9B): >50% external non-UHC lives",
+            "· OptumHealth ($22,9B): Tinh gọn value-based care",
+            "· OptumInsight ($5,47B): Dữ liệu & AI workflow",
+            "· Kéo Operating Cost Ratio về 12,8% (vs 13,5%)"
+          ]
+        },
+        {
+          x: 728, col: T.error, title: "3. LỰC CẢN CHI PHÍ & CHU KỲ",
+          lines: [
+            "· Commercial trend >11% (thuốc đặc trị, bác sĩ)",
+            "· Áp lực trọng tài No Surprises Act IDR",
+            "· Medicaid đang ở năm đáy chu kỳ 2026",
+            "· Kỳ vọng Medicaid hồi phục: 2027 - 2028"
+          ]
+        }
+      ];
+
+      cards.forEach(c => {
+        out += `<rect x="${c.x}" y="76" width="324" height="294" rx="8" fill="${T.bg}" stroke="${c.col}" stroke-width="1.4" class="interactive-node" data-tip="${esc(c.title)}"/>`;
+        out += `<rect x="${c.x}" y="76" width="324" height="36" rx="8" fill="${c.col}" fill-opacity="0.14"/>`;
+        out += `<text x="${c.x + 16}" y="99" fill="${c.col}" font-size="11.5" font-weight="800">${c.title}</text>`;
+        c.lines.forEach((ln, idx) => {
+          out += `<text x="${c.x + 16}" y="${142 + idx * 46}" fill="${T.fg}" font-size="11">${ln}</text>`;
+        });
+      });
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    /* DIAGRAM 5: DEDICATED Q3 2026 FORM 13F HORIZONTAL BAR CHART */
+    function render13F(T) {
+      const W = 1080, H = 470;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SỞ HỮU TỔ CHỨC &amp; HỒ SƠ FORM 13F (Q3/2026 - ~85% / &gt;760M CỔ PHIẾU)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">So sánh Top Quỹ Chỉ số/Quản lý Tài sản với Động thái Superinvestors (Nộp giữa tháng 11/2026 - Lưu ý độ trễ 45 ngày)</text>`;
+
+      const lx = 28, ly = 72, lw = 650, lh = 372;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Quy mô Nắm giữ Top Tổ chức (Triệu Cổ phiếu, Q3/2026 13F)</text>`;
+
+      const holders = [
+        { name: "BlackRock, Inc.", shares: 77.21, val: "~$28,34B", col: T.c1, note: "Cổ đông tổ chức số 1" },
+        { name: "Vanguard Group (+trusts)", shares: 58.76, val: "~$21,57B+", col: T.c6, note: "Core filing 58,76M+ & index trusts" },
+        { name: "State Street Corp.", shares: 45.70, val: "~$16,78B", col: T.c4, note: "ETF chỉ số lõi" },
+        { name: "FMR LLC (Fidelity)", shares: 31.06, val: "~$11,40B", col: T.c2, note: "Quỹ chủ động lớn" },
+        { name: "Capital World Investors", shares: 28.48, val: "~$10,46B", col: T.c3, note: "Quỹ dài hạn tổ chức" },
+        { name: "Dodge & Cox", shares: 7.93, val: "Giảm ~12,5%", col: T.warning, note: "Bán ~1,1M cp trong Q3/26" },
+        { name: "Berkshire Hathaway", shares: 0.00, val: "$0 (Exited Q1)", col: T.error, note: "Thoát sạch ~5,04M cp Q1; Q3 giữ 0" }
+      ];
+
+      holders.forEach((h, i) => {
+        const y = ly + 44 + i * 45;
+        const barX = lx + 185;
+        const barW = Math.max(4, (h.shares / 82.0) * 335);
+        out += `<g class="interactive-node" data-tip="${esc(h.name + ': ' + h.shares.toFixed(2).replace('.', ',') + 'M CP (' + h.val + ') - ' + h.note)}">`;
+        out += `<text x="${lx + 16}" y="${y + 16}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(h.name)}</text>`;
+        out += `<rect x="${barX}" y="${y + 4}" width="${barW}" height="16" rx="3" fill="${h.col}"/>`;
+        out += `<text x="${barX + barW + 8}" y="${y + 16}" fill="${h.col}" font-size="10.8" font-weight="800">${h.shares.toFixed(2).replace('.', ',')}M (${h.val})</text>`;
+        out += `<text x="${barX}" y="${y + 32}" fill="${T.muted}" font-size="8.8">${esc(h.note)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 696, ry = 72, rw = 356, rh = 372;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Phân hóa Hedge Funds &amp; Cảnh báo Munger</text>`;
+
+      const moves = [
+        { tag: "THOÁT SẠCH", col: T.error, title: "Berkshire Hathaway (Buffett)", desc: "Thoát ~5,04M cp từ Q1/26; 13F ngày 16/11/26 xác nhận giữ 0 cp." },
+        { tag: "GIẢM TỶ TRỌNG", col: T.warning, title: "Dodge &amp; Cox / Appaloosa LP", desc: "Dodge &amp; Cox giảm 12,5% về 7,93M; Tepper đã thu hẹp từ trước." },
+        { tag: "MUA NGHỊCH ĐẢO", col: T.success, title: "Greenlight (David Einhorn)", desc: "Mua thêm trong vùng bi quan (contrarian value bet)." },
+        { tag: "QUANT / MULTI", col: T.c1, title: "Citadel &amp; Renaissance Tech", desc: "Tăng hoặc mở mới vị thế trong Q3/2026." }
+      ];
+      moves.forEach((m, idx) => {
+        const cy = ry + 42 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${rx + 24}" y="${cy + 18}" fill="${m.col}" font-size="9.2" font-weight="800">${m.tag} · ${m.title}</text>`;
+        out += `<text x="${rx + 24}" y="${cy + 37}" fill="${T.muted}" font-size="9.0">${m.desc}</text>`;
+      });
+
+      out += `<rect x="${rx + 14}" y="${ry + rh - 76}" width="${rw - 28}" height="64" rx="6" fill="${T.warning}" fill-opacity="0.10" stroke="${T.warning}"/>`;
+      out += `<text x="${rx + 24}" y="${ry + rh - 55}" fill="${T.warning}" font-size="9.8" font-weight="800">CẢNH BÁO CHARLIE MUNGER (13F):</text>`;
+      out += `<text x="${rx + 24}" y="${ry + rh - 38}" fill="${T.fg}" font-size="9.0">Độ trễ 45 ngày (dữ liệu 30/09 nộp giữa 11/26).</text>`;
+      out += `<text x="${rx + 24}" y="${ry + rh - 23}" fill="${T.fg}" font-size="9.0">Tránh thiên kiến bằng chứng xã hội (Social Proof).</text>`;
+
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    /* DIAGRAM 6: 8-LEGEND AUDIT SCORECARD & MUNGER INVERSION */
+    function renderLegend(T) {
+      const W = 1080, H = 640;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="700">KIỂM TOÁN 8 HUYỀN THOẠI &amp; ĐẶC THÙ NGÀNH (UNH @ $359,25) - ĐIỂM TỔNG HỢP: 7,2 / 10</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.2">Sub-Sector: Health Insurance / Managed Care + Optum · Lynch: Stalwart / Margin Turnaround ("Shrink-to-Profit" 2026)</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 546;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 23}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 8 Huyền thoại (Trung bình 7,2 / 10)</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "OCF $5,1B (1,2x NI) & Nợ/Vốn 41,7% vs. $1,47B đệm IBNR", score: 7.5, col: T.c1, tip: "Graham (7,5/10): Chuyển hóa tiền mặt tốt & giảm đòn bẩy, nhưng trừ hao $1,47B hoàn nhập IBNR Q2-Q3." },
+        { name: "Irving Fisher", sub: "17,5x FY26 / 15,3x FY27 vs. Độ nhạy MCR trên $86,3B UHC", score: 7.0, col: T.c6, tip: "I. Fisher (7,0/10): Giá hiện tại chiết khấu sâu vs. $457-$474, nhưng cực nhạy với MCR & chi phí vốn DOJ." },
+        { name: "Philip Fisher", sub: "Hemsley AI (12,8% OpCost), Noel cắt 30% PA, OptumRx >50% ext", score: 7.5, col: T.c2, tip: "P. Fisher (7,5/10): Cải tổ quan hệ nhà cung cấp & OptumRx cạnh tranh độc lập ngoài UHC." },
+        { name: "Warren Buffett", sub: "Hào tích hợp UHC-Optum & $11,2B trả cổ đông vs. Berkshire exit", score: 7.0, col: T.c3, tip: "Buffett (7,0/10): Quy mô số 1 Mỹ, nhưng chính Berkshire thoát sạch Q1/26 do rủi ro DOJ/CMS." },
+        { name: "Charlie Munger", sub: "Độ trễ 13F 45 ngày, rủi ro cắt 30% PA & DOJ/RADV nhị phân", score: 6.5, col: T.c4, tip: "Munger (6,5/10): Cần tránh neo đỉnh $461,62 & thiên kiến bằng chứng xã hội; rủi ro pháp lý cao." },
+        { name: "Peter Lynch", sub: "Stalwart Turnaround (-935k MA kéo EBIT +52%) · Yield ~2,58%", score: 7.5, col: T.c5, tip: "Lynch (7,5/10): Câu chuyện Shrink-to-Profit rõ ràng, cổ tức $9,28/năm trong lúc chờ Medicaid 2027-2028." },
+        { name: "Ray Dalio", sub: "Lạm phát thương mại >11% (thuốc, IDR) & Chính sách DOJ/CMS", score: 7.0, col: T.warning, tip: "Dalio (7,0/10): Nhạy cảm đồng thời với lạm phát y tế cơ cấu và rủi ro chính sách công." },
+        { name: "Morgan Housel", sub: "Sống sót tốt nhờ OCF $5,1B/quý, nhưng chuẩn bị đáy Q4 ~$2,2-$2,5", score: 7.5, col: T.success, tip: "Housel (7,5/10): Dòng tiền khổng lồ giữ vị thế sống sót qua biến động 52W $256-$462." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 36 + idx * 63;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="56" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 18}" text-anchor="end" fill="${lg.col}" font-size="12" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 24}" width="${barW}" height="6" rx="3" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 24}" width="${fillW.toFixed(1)}" height="6" rx="3" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 46}" fill="${T.muted}" font-size="9.0">${esc(lg.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 546;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 23}" fill="${T.error}" font-size="12.5" font-weight="700">4 Lý do KHÔNG NÊN MUA &amp; Ngưỡng Phủ quyết (Munger Inversion)</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Án treo DOJ Dân sự/Hình sự & RADV / CMS Star", desc: "Rủi ro phạt vốn hoặc siết công thức thưởng Medicare Advantage kéo dài." },
+        { code: "NB2", col: T.error, title: "Commercial Medical Cost Trend >11% Dai dẳng", desc: "Thuốc đặc trị, cường độ bác sĩ & trọng tài No Surprises Act IDR bào mòn biên." },
+        { code: "NB3", col: T.warning, title: "Đệm IBNR $1,47B (Q2+Q3) & Đáy Mùa vụ Q4 (~$2,20-$2,50)", desc: "Hoàn nhập dự phòng không lặp lại vô hạn; Q4 suy giảm theo mùa." },
+        { code: "NB4", col: T.warning, title: "Đòn bẩy 41,7% & Berkshire Thoát sạch 0 CP", desc: "Nợ/vốn vẫn trên đích ~40%; Buffett giữ 0 cp & Dodge & Cox giảm 12,5%." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 38 + idx * 64;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ': ' + nb.title + ' - ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="56" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="40" height="56" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 34}" y="${y + 32}" text-anchor="middle" fill="${nb.col}" font-size="11" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 20}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(nb.title)}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 40}" fill="${T.muted}" font-size="9.2">${esc(nb.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      const fy = ry + 310;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="218" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 22}" fill="${T.error}" font-size="11" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 48}" fill="${T.fg}" font-size="9.8">1. Adj EPS FY26 trượt dưới sàn Guidance $20,50 hoặc MCR Q4 mất kiểm soát mùa vụ.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 74}" fill="${T.fg}" font-size="9.8">2. Hoàn nhập IBNR đảo chiều thành trích lập thiếu hụt dự phòng (adverse development).</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 100}" fill="${T.fg}" font-size="9.8">3. Commercial trend tiếp tục vượt &gt;11%-12% sang 2027 mà không bù được bằng tăng phí.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 126}" fill="${T.fg}" font-size="9.8">4. DOJ / RADV gây án phạt nặng hoặc sụt giảm mạnh tỷ lệ gói Medicare 4+ sao CMS.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 152}" fill="${T.fg}" font-size="9.8">5. Tỷ lệ Debt-to-Capital bật tăng trở lại trên 43% thay vì tiến về mục tiêu ~40%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 190}" fill="${T.muted}" font-size="9.4" font-weight="700">Chốt chặn: Theo dõi sát nhịp OEP, BCTC Q4/26 và tiến triển pháp lý DOJ trước khi nâng tỷ trọng.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 480;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* INTERACTIVE VALUATION SIMULATOR */
+    const simInputs = [
+      ["rng-price", "sim-price"],
+      ["rng-shares", "sim-shares"],
+      ["rng-mcr", "sim-mcr"],
+      ["rng-optum", "sim-optum"],
+      ["rng-pe", "sim-pe"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const price = Math.max(1, parseFloat(document.getElementById("sim-price").value) || 359.25);
+      const shares = Math.max(100, parseFloat(document.getElementById("sim-shares").value) || 899);
+      const mcr = parseFloat(document.getElementById("sim-mcr").value) || 87.0;
+      const optumMargin = parseFloat(document.getElementById("sim-optum").value) || 6.0;
+      const pe = Math.max(1, parseFloat(document.getElementById("sim-pe").value) || 22.0);
+
+      // Anchored at Base FY26 Guidance Floor: MCR 87.0%, Optum 6.0%, Shares 899M => $20.50 Adj EPS
+      // Sensitivity scaled on Q3 annualized UHC ($86.33B * 4 = $345.32B) and Optum ($66.9B * 4 = $267.6B) after ~22% tax
+      const baseNetIncomeM = 20.50 * 899;
+      const dMcrNetM = (87.0 - mcr) / 100 * 345320 * 0.78;
+      const dOptumNetM = (optumMargin - 6.0) / 100 * 267600 * 0.78;
+      const projNetM = baseNetIncomeM + dMcrNetM + dOptumNetM;
+      const adjEps = projNetM / shares;
+      const fwdPE = adjEps > 0 ? (price / adjEps) : null;
+      const fairValue = Math.max(0, adjEps * pe);
+      const upsidePct = ((fairValue / price) - 1) * 100;
+
+      document.getElementById("lbl-price").textContent = "$" + fmtNum(price, 2);
+      document.getElementById("lbl-shares").textContent = Math.round(shares) + "M";
+      document.getElementById("lbl-mcr").textContent = fmtNum(mcr, 1) + "%";
+      document.getElementById("lbl-optum").textContent = fmtNum(optumMargin, 1) + "%";
+      document.getElementById("lbl-pe").textContent = fmtNum(pe, 1) + "x";
+
+      const epsEl = document.getElementById("out-eps");
+      epsEl.textContent = (adjEps >= 0 ? "$" : "-$") + fmtNum(Math.abs(adjEps), 2);
+      epsEl.className = "sim-kpi-val " + (adjEps >= 20.5 ? "text-pos" : (adjEps >= 17.0 ? "text-warn" : "text-neg"));
+      document.getElementById("out-eps-sub").textContent = "Trên " + Math.round(shares) + "M CP (Sàn FY26: >=$20,50)";
+
+      const peEl = document.getElementById("out-fwd-pe");
+      peEl.textContent = fwdPE ? fmtNum(fwdPE, 1) + "x" : "N/A";
+      peEl.className = "sim-kpi-val " + (fwdPE && fwdPE <= 18.0 ? "text-pos" : (fwdPE ? "text-warn" : "text-neg"));
+      document.getElementById("out-fwd-pe-sub").textContent = "Trên thị giá $" + fmtNum(price, 2);
+
+      const fairEl = document.getElementById("out-fair");
+      fairEl.textContent = "$" + fmtNum(fairValue, 2) + " (" + (upsidePct >= 0 ? "+" : "") + fmtNum(upsidePct, 1) + "%)";
+      fairEl.className = "sim-kpi-val " + (upsidePct >= 10 ? "text-pos" : (upsidePct >= -5 ? "text-warn" : "text-neg"));
+      document.getElementById("out-fair-sub").textContent = "Tại P/E Mục tiêu " + fmtNum(pe, 1) + "x";
+
+      const verdEl = document.getElementById("out-verdict");
+      const verdSub = document.getElementById("out-verdict-sub");
+      if (upsidePct >= 15) {
+        verdEl.textContent = "Hấp dẫn (Undervalued)";
+        verdEl.className = "sim-kpi-val text-pos";
+        verdSub.textContent = "Biên an toàn >15% nếu kiểm soát được DOJ & MCR";
+      } else if (upsidePct >= -5) {
+        verdEl.textContent = "Hợp lý (Fairly Valued)";
+        verdEl.className = "sim-kpi-val text-warn";
+        verdSub.textContent = "Thị giá sát vùng hợp lý theo tham số giả định";
+      } else {
+        verdEl.textContent = "Đắt / Rủi ro Cao";
+        verdEl.className = "sim-kpi-val text-neg";
+        verdSub.textContent = "Rủi ro điều chỉnh sâu nếu MCR tăng sốc";
+      }
+
+      const epsPer100bpsMcr = (0.01 * 345320 * 0.78) / shares;
+      const epsPer100bpsOptum = (0.01 * 267600 * 0.78) / shares;
+      document.getElementById("sim-sensitivity-note").innerHTML =
+        `Độ nhạy Mô hình: Mỗi <strong>100 bps (1,0%)</strong> thay đổi của MCR UHC (quy năm từ $86,33B/quý) tác động <strong>+- $${fmtNum(epsPer100bpsMcr, 2)}/cp Adj EPS</strong>; mỗi <strong>100 bps</strong> biên Optum (quy năm từ $66,9B/quý) tác động <strong>+- $${fmtNum(epsPer100bpsOptum, 2)}/cp Adj EPS</strong>.`;
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") setSimValues({ price: 359.25, shares: 899, mcr: 87.0, optum: 6.0, pe: 22.0 });
+        else if (p === "bull") setSimValues({ price: 359.25, shares: 896, mcr: 86.5, optum: 6.6, pe: 20.0 });
+        else if (p === "shock") setSimValues({ price: 359.25, shares: 902, mcr: 89.0, optum: 5.0, pe: 15.0 });
+      });
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      setSimValues({ price: 359.25, shares: 899, mcr: 87.0, optum: 6.0, pe: 22.0 });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      render13F(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "unh-mcr-seasonality-q3-2026.png"],
+        ["svg-d2", "unh-ibnr-ocf-deleveraging-q3-2026.png"],
+        ["svg-d3", "unh-uhc-vs-optum-segments-q3-2026.png"],
+        ["svg-d4", "unh-value-chain-shrink-to-profit.png"],
+        ["svg-13f", "unh-institutional-13f-q3-2026.png"],
+        ["svg-legend", "unh-8-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    const tocLinks = Array.from(document.querySelectorAll(".toc-list a"));
+    const tocTargets = tocLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    function updateTocActive() {
+      let current = tocTargets[0];
+      const offset = 120;
+      for (const el of tocTargets) {
+        if (el.getBoundingClientRect().top <= offset) current = el;
+      }
+      tocLinks.forEach(a => {
+        a.classList.toggle("toc-active", current && a.getAttribute("href") === "#" + current.id);
+      });
+    }
+    window.addEventListener("scroll", updateTocActive, { passive: true });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+    updateTocActive();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key":"unh","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"unh","ticker":"UNH","symbol":"UNH","exchange":"NYSE","currency":"USD","price":365.085,"prevClose":359.25,"changeAbs":5.835,"changePct":1.62,"quoteEpoch":1796313102,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":255.97,"week52High":461.62,"basePrice":359.25,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.62},"googl":null,"abbn":null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), 2);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) {
+      var prevStr = fmtMoney(q.prevClose, q.currency, false);
+      if (q.key === 'goog' && googlQ) {
+        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else if (q.key === 'abb' && abbnQ) {
+        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else {
+        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
+      }
+    }
+    if (elDot) {
+      elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    }
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) {
+      elSess.textContent = q.exchange === 'Nasdaq Stockholm' ? (q.sessionStatus + ' ' + q.exchange) : (q.quoteHourLocal + ' · ' + q.sessionStatus + ' ' + q.exchange);
+    }
+    if (el52w) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

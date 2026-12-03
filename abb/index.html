@@ -1,0 +1,1677 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ABB Ltd (ABB.ST / ABBN.SW): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .callout-err { border-left-color: var(--error); background: var(--error-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .kpi-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .kpi-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .kpi-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .kpi-item strong { display: block; font-size: 19px; margin: 3px 0; }
+    .kpi-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sim-note {
+      margin-top: 12px;
+      padding: 11px 14px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      font-size: 12.8px;
+      color: var(--fg);
+    }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar {
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .mpb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 900px) {
+      .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mpb-grid { grid-template-columns: 1fr; }
+    }
+    .mpb-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .mpb-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .mpb-v {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 2px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .mpb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-pill.pos {
+      background: var(--success-soft, rgba(5, 150, 105, 0.12));
+      color: var(--success, #059669);
+    }
+    .mpb-pill.neg {
+      background: var(--error-soft, rgba(220, 38, 38, 0.12));
+      color: var(--error, #dc2626);
+    }
+    .mpb-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .mpb-dot.live {
+      background: var(--success, #10b981);
+      box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18));
+    }
+<!-- MARKET_PRICE_CSS_END -->
+</style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">ABB.ST · ABBN.SW</span>
+        <span class="brand-title">ABB Ltd - Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 6 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-1">1. Tóm tắt &amp; Hạ tầng Điện AI</a></li>
+        <li><a href="#sec-2">2. Kiểm toán BCTC &amp; Dòng tiền</a></li>
+        <li><a href="#sec-3">3. Bóc tách Mảng &amp; Rủi ro M&amp;A TQ</a></li>
+        <li><a href="#sec-4">4. Lãnh đạo, ABB Way &amp; Vốn</a></li>
+        <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-6">6. Định giá &amp; Bộ Mô phỏng JS</a></li>
+        <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>ABB LTD (NASDAQ STOCKHOLM: ABB.ST / SIX SWISS: ABBN.SW): BÁO CÁO PHÂN TÍCH TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Đơn hàng Q3/2026 lập kỷ lục $12.055M (+40% YoY, Electrification +70% nhờ bùng nổ AI Data Center), biên Op EBITA vọt lên đỉnh lịch sử 20,8% và ROCE đạt 29,9% - nhưng lợi nhuận ròng GAAP giảm -2% ($1.181M) do đánh giá lại phi tiền mặt hợp đồng phòng hộ tỷ giá Rotork (~$5,5B) và cú sốc Trung Quốc chặn bán ABB Robotics cho SoftBank ($5,375B EV)</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="abb">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: ABB)</div>
+      <div class="mpb-v"><span id="mpb-price">874,20 SEK</span><span id="mpb-chg" class="mpb-pill pos">+16,20 SEK / +1,89%</span></div>
+      <div class="mpb-sub" id="mpb-prev">ABBN (SIX): 71,66 CHF (+1,91%) · Trước: 858,00 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">665,00 SEK - 1.058,50 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">869,40 SEK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,6% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+<div class="kpi-chips">
+          <span class="chip">Mốc dữ liệu: Q3/2026 (20/10/2026) · Thị giá 03/12/2026</span>
+          <span class="chip">ABB.ST: 869,40 SEK (52W: 665,00 - 1.058,50)</span>
+          <span class="chip">ABBN.SW: 71,00 CHF (52W: 57,00 - 89,14)</span>
+          <span class="chip">Vốn hóa: ~1.570-1.580B SEK (~129B CHF / ~$152B)</span>
+          <span class="chip">Backlog: $32.256M · Book-to-Bill: 1,24x</span>
+          <span class="chip">Phố Wall: 81,00 - 82,64 CHF (~991 - 1.011 SEK)</span>
+        </div>
+      </section>
+
+      <!-- SECTION 1: EXECUTIVE SUMMARY & SUB-SECTOR POSITIONING -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Định vị Sub-Sector (AI Data Center Power Leader)</h2>
+        <p>
+          <strong>ABB Ltd (Nasdaq Stockholm: <code>ABB.ST</code> / SIX Swiss: <code>ABBN.SW</code> / US OTC ADR: <code>ABBNY</code>)</strong> là trụ cột hạ tầng điện và tự động hóa công nghiệp toàn cầu (báo cáo tài chính bằng <code>USD</code>). Dưới khung phân loại của <strong>Peter Lynch</strong>, ABB là điển hình của nhóm <strong>Electrification Stalwart / Structural Secular Compounder</strong>: một tập đoàn vốn hóa lớn (~$152 tỷ) nhưng đang sở hữu động cơ tăng trưởng cấu trúc dài hạn nhờ làn sóng nâng cấp lưới điện và hạ tầng năng lượng cho Trung tâm Dữ liệu AI (<em>AI Data Centers</em>).
+        </p>
+
+        <div class="kpi-strip">
+          <div class="kpi-item"><small>Đơn hàng Q3/2026</small><strong style="color:var(--primary)">$12.055M</strong><span>Kỷ lục (+40% YoY) · BtB 1,24x</span></div>
+          <div class="kpi-item"><small>Order Backlog</small><strong style="color:var(--c6)">$32.256M</strong><span>Tại cuối tháng 09/2026</span></div>
+          <div class="kpi-item"><small>Doanh thu Q3/2026</small><strong style="color:var(--fg)">$9.701M</strong><span>+14% YoY (reported &amp; comp.)</span></div>
+          <div class="kpi-item"><small>Op EBITA &amp; Biên</small><strong style="color:var(--success)">20,8%</strong><span>$2.026M (+24% YoY, +160 bps)</span></div>
+          <div class="kpi-item"><small>ROCE &amp; Đòn bẩy</small><strong style="color:var(--c4)">29,9%</strong><span>Net Debt / EBITDA ~0,2x</span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Bắt buộc Ngành Công nghiệp (Mục 9)</th>
+                <th>Kết quả Q3/2026</th>
+                <th>So sánh / Biến động</th>
+                <th>Ghi chú &amp; Triển vọng FY2026</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Đơn hàng (Orders) &amp; Book-to-Bill</strong></td><td class="text-pos">$12.055M (1,24x)</td><td>+40% YoY (reported &amp; comp.)</td><td>Đơn hàng Data Center tăng 3 chữ số; Guidance FY26 BtB dương (&gt;1,0x)</td></tr>
+              <tr><td><strong>Đơn hàng Tồn đọng (Order Backlog)</strong></td><td class="text-pos">$32.256M</td><td>Cuối tháng 09/2026</td><td>Tương đương ~3,3 quý doanh thu, tạo độ hiển thị doanh thu cao</td></tr>
+              <tr><td><strong>Doanh thu (Revenues)</strong></td><td>$9.701M</td><td>+14% YoY (reported &amp; comp.)</td><td>Guidance FY26 tăng trưởng comparable "low teens"; Q4 tương đương Q3</td></tr>
+              <tr class="row-highlight"><td>Operational EBITA &amp; Biên</td><td class="text-pos">$2.026M (20,8%)</td><td>+24% vs. $1.633M (+160 bps)</td><td>Biên Q3 cao nhất lịch sử ABB; cả năm FY26 dự kiến tăng &gt;= 270 bps</td></tr>
+              <tr><td><strong>ROCE &amp; Dòng tiền Tự do (FCF)</strong></td><td class="text-pos">29,9% | $1.576M</td><td>9M FCF $3,7B (~14% FCF margin 12M)</td><td>Net Debt / EBITDA ~0,2x; cổ tức thường niên 0,94 CHF (~11,50 SEK / 1,32%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Bức tranh Tài chính Q3/2026 &amp; Thẻ chỉ số Ngành Công nghiệp (Mục 9)</div>
+              <h4 class="diagram-title">Cầu nối Từ $12.055M Đơn hàng (BtB 1,24x) &amp; $32.256M Backlog → $9.701M Doanh thu → $2.026M Op EBITA (20,8%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','abb-q3-2026-industrials-dashboard.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','abb-q3-2026-industrials-dashboard.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: ACCOUNTING AUDIT, EARNINGS QUALITY & CASH FLOW -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Kiểm toán BCTC, Chất lượng Lợi nhuận &amp; Dòng tiền (Benjamin Graham &amp; Irving Fisher)</h2>
+        <p>
+          Điểm mấu chốt nhất trong kỳ kiểm toán BCTC Q3/2026 của ABB nằm ở <strong>sự phân kỳ trái chiều giữa lợi nhuận vận hành lõi (+24%) và lợi nhuận ròng GAAP (-2%)</strong>. Nếu chỉ đọc lướt dòng EPS sụt giảm, nhà đầu tư rất dễ đánh giá sai chất lượng kinh doanh thực tế:
+        </p>
+
+        <div class="callout callout-warn">
+          <strong>Điểm Kiểm toán Trọng yếu (Accounting Audit Alert):</strong><br/>
+          <strong>Operational EBITA</strong> tăng vọt <strong>+24% YoY</strong> lên <strong>$2.026M</strong> (biên 20,8%) và <strong>Income from operations (GAAP EBIT)</strong> đạt <strong>$1.846M (+15% YoY, biên 19,0%)</strong>. Tuy nhiên, <strong>Lợi nhuận ròng (Net Income)</strong> lại giảm <strong>-2% YoY về $1.181M</strong> và <strong>Basic EPS</strong> giảm <strong>-2% về $0,65</strong>.<br/>
+          <strong>Nguyên nhân gốc:</strong> (1) Khoản <strong>đánh giá lại phi tiền mặt (non-cash revaluation) của hợp đồng phòng hộ tỷ giá gắn điều kiện thương vụ (deal-contingent FX hedge)</strong> phục vụ thương vụ mua lại <strong>Rotork (~$5,5 tỷ)</strong>, kết hợp với (2) tác động từ <strong>hoạt động ngừng kinh doanh (discontinued operations) của mảng ABB Robotics</strong> và các khoản thuế liên quan.
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tầng Kiểm toán BCTC (Graham &amp; I. Fisher)</th>
+                <th>Số liệu Q3/2026 (USD)</th>
+                <th>Biến động &amp; Tỷ trọng</th>
+                <th>Kết luận Chất lượng Lợi nhuận</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1. Operational EBITA (Dòng máu lõi)</strong></td><td class="text-pos">$2.026M (20,8%)</td><td>+24% vs. $1.633M (Q3/25)</td><td>Tăng trưởng thực chất nhờ đòn bẩy sản lượng &amp; định giá mảng Electrification.</td></tr>
+              <tr><td><strong>2. Income from Operations (GAAP EBIT)</strong></td><td>$1.846M (19,0%)</td><td>+15% YoY</td><td>Chênh lệch -$180M so với Op EBITA phản ánh phân bổ PPA &amp; tái cơ cấu thông thường.</td></tr>
+              <tr><td><strong>3. Net Income &amp; Basic EPS (GAAP)</strong></td><td class="text-neg">$1.181M | $0,65</td><td>-2% YoY (trên ~1.817M cp)</td><td>Bị kéo giảm bởi non-cash FX hedge thương vụ Rotork &amp; discontinued ops Robotics.</td></tr>
+              <tr><td><strong>4. Dòng tiền Hoạt động (OCF)</strong></td><td class="text-pos">$1.862M tổng hợp</td><td>+5% tổng | $1.888M liên tục (+12%)</td><td>Chuyển hóa dòng tiền từ hoạt động liên tục tăng trưởng mạnh đồng pha với EBIT.</td></tr>
+              <tr class="row-highlight"><td>5. Dòng tiền Tự do (FCF) &amp; Bảng Cân đối</td><td class="text-pos">$1.576M Q3 ($3,7B 9M)</td><td>~14% biên FCF 12M | Net Debt/EBITDA 0,2x</td><td>ROCE 29,9% &amp; đòn bẩy cực thấp bảo chứng khả năng sống sót và chi trả cổ tức.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Kiểm toán BCTC Q3/2026: Op EBITA (+24%) vs. GAAP EPS (-2%) &amp; Dòng tiền</div>
+              <h4 class="diagram-title">Bóc tách Nhiễu Phi tiền mặt FX Hedge (Rotork) · Chuyển hóa $1.888M OCF Liên tục (+12%) &amp; $1.576M FCF</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','abb-accounting-cashflow-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','abb-accounting-cashflow-audit.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: BUSINESS AREAS & ROTORK / SOFTBANK GEOPOLITICAL RISK -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Bóc tách Từng Mảng Kinh doanh &amp; Rủi ro M&amp;A / Địa chính trị (Rotork vs. SoftBank)</h2>
+        <p>
+          Sau khi tách mảng Robotics sang diện hoạt động ngừng kinh doanh, cơ cấu vận hành liên tục của ABB đứng trên 3 trụ cột rõ rệt, trong đó <strong>Electrification</strong> là viên ngọc vương miện tạo phần lớn động lực tăng trưởng và mở rộng biên lợi nhuận:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mảng Kinh doanh (Business Area)</th>
+                <th>Orders Q3/26</th>
+                <th>Revenues Q3/26</th>
+                <th>Op EBITA Q3/26</th>
+                <th>Biên Op EBITA</th>
+                <th>Động lực Chiến lược &amp; Diễn biến</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>Electrification (Crown Jewel)</strong></td>
+                <td class="text-pos">$7.671M (+70% YoY)</td>
+                <td class="text-pos">$5.424M (+21% YoY)</td>
+                <td class="text-pos">$1.394M (+27% YoY)</td>
+                <td class="text-pos">25,6% (vs 24,5%)</td>
+                <td>Đơn hàng Data Center tăng 3 chữ số; ra mắt dòng <strong>Infinitus DC</strong>; lập <strong>JV 51% với Mitsubishi Electric</strong> tại Nhật Bản.</td>
+              </tr>
+              <tr>
+                <td><strong>Motion</strong></td>
+                <td>$2.455M (+14% YoY)</td>
+                <td>$2.320M (+11% YoY)</td>
+                <td>$449M (+7% YoY)</td>
+                <td class="text-warn">19,1% (vs 20,1%)</td>
+                <td>Tăng trưởng đơn hàng và doanh thu hai chữ số vững chắc, biên điều chỉnh -100 bps do cơ cấu sản phẩm.</td>
+              </tr>
+              <tr>
+                <td><strong>Process Automation</strong></td>
+                <td>$2.114M (+1% YoY, comp. đi ngang)</td>
+                <td>$2.126M (+6% YoY)</td>
+                <td class="text-pos">$315M (+13% YoY)</td>
+                <td class="text-pos">14,8% (vs 13,9%)</td>
+                <td>Đầu tư công nghiệp nặng chững lại nhưng kỷ luật dự án kéo biên tăng +90 bps YoY.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Bóc tách 3 Mảng Kinh doanh (Q3/2026, USD)</div>
+              <h4 class="diagram-title">Electrification bứt phá +70% Orders &amp; 25,6% Biên EBITA · So sánh Quy mô với Motion &amp; Process Automation</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','abb-business-areas-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','abb-business-areas-q3-2026.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+
+        <h3>3.1. Cú sốc Địa chính trị M&amp;A: Mua Rotork (~$5,5B) vs. Trung Quốc Chặn Bán Robotics cho SoftBank ($5,375B EV)</h3>
+        <div class="callout callout-err">
+          <strong>Rủi ro Thực thi Trọng yếu (M&amp;A Capital Swap Mismatch):</strong><br/>
+          ABB đã ký thỏa thuận mua lại nhà sản xuất bộ truyền động và kiểm soát dòng chảy hàng đầu Anh quốc <strong>Rotork plc</strong> với giá <strong>~$5,5 tỷ tiền mặt</strong>, đồng thời dự kiến dùng nguồn tiền từ thương vụ thoái vốn <strong>ABB Robotics</strong> cho <strong>SoftBank Group</strong> ở mức <strong>$5,375 tỷ EV</strong> (thu ròng dự kiến <strong>~$4,8 tỷ tiền mặt</strong>).<br/>
+          Tuy nhiên, <strong>Văn phòng Cơ chế Công tác Rà soát An ninh Đầu tư Nước ngoài của Trung Quốc</strong> (<em>China's Office of the Working Mechanism for Foreign Investment Security Review</em>) đã <strong>CHÍNH THỨC CẤM</strong> thương vụ chuyển nhượng mảng Robotics tại Trung Quốc (thị trường đóng góp <strong>~30% doanh thu của ABB Robotics</strong>) do lo ngại mối liên kết AI/OpenAI phương Tây của SoftBank.<br/>
+          <strong>Phương án ứng phó:</strong> ABB &amp; SoftBank đang đàm phán <strong>tách riêng mảng Trung Quốc (China carve-out)</strong>; phương án dự phòng bao gồm <strong>niêm yết độc lập / tách công ty (spin-off)</strong> hoặc tìm đối tác mua thay thế. Nếu dòng tiền ~$4,8B bị chậm hoặc chiết khấu, ABB phải tự tài trợ $5,5B mua Rotork bằng tiền mặt/vay nợ, làm Net Debt/EBITDA nhích lên từ mức 0,2x.
+        </div>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 4 / Hoán đổi Danh mục M&amp;A ($10,9B) &amp; Bản đồ Rủi ro Lệnh cấm Trung Quốc</div>
+              <h4 class="diagram-title">Rotork (~$5,5B Cash Out) vs. SoftBank Robotics ($5,375B EV / ~$4,8B Net Cash) Bị Chặn ~30% Doanh thu Trung Quốc</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','abb-ma-geopolitical-risk.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','abb-ma-geopolitical-risk.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: GOVERNANCE, LEADERSHIP & CAPITAL ALLOCATION -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Quản trị Doanh nghiệp, Ban Điều hành &amp; Phân bổ Vốn (Philip Fisher &amp; Warren Buffett)</h2>
+        <p>
+          Sự lột xác của ABB từ một tập đoàn công nghiệp chậm chạp thành cỗ máy tạo ROCE <strong>29,9%</strong> gắn chặt với bộ khung quản trị phi tập trung và cặp lãnh đạo thực thi kỷ luật:
+        </p>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>1. Chủ tịch Peter Voser &amp; CEO Morten Wierod</h4>
+            <p><strong>Peter Voser (Chairman):</strong> Cựu CEO của <strong>Royal Dutch Shell</strong>, giữ vai trò cầm trịch chiến lược ở cấp HĐQT, bảo đảm kỷ luật bảng cân đối và tính nhất quán trong quá trình tái cơ cấu danh mục dài hạn.</p>
+            <p><strong>Morten Wierod (CEO):</strong> Kiến trúc sư trưởng của mô hình vận hành phi tập trung <strong>"ABB Way"</strong> và là người trực tiếp mở rộng quy mô, nâng biên lợi nhuận mảng <strong>Electrification</strong> lên đỉnh 25,6% trước khi tiếp quản vị trí CEO.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Kỷ luật "ABB Way" &amp; Phân bổ Vốn (Buffett)</h4>
+            <p><strong>Phi tập trung P&amp;L:</strong> Trao toàn quyền tự chủ lãi/lỗ và trách nhiệm vốn cho các bộ phận (divisions), đẩy biên Op EBITA Q3 toàn tập đoàn lên mức kỷ lục <strong>20,8%</strong> và giữ <strong>Net Debt/EBITDA ~0,2x</strong>.</p>
+            <p><strong>Phân bổ vốn &amp; Thử thách Rotork:</strong> Duy trì cổ tức <strong>0,94 CHF/cp</strong> (~11,50 SEK, ~1,32% yield) và tung <strong>Infinitus DC</strong> + <strong>JV 51% Mitsubishi Electric</strong>. Thước đo năng lực phân bổ vốn năm 2027 sẽ là khả năng xử lý gọn bài toán carve-out Robotics và tích hợp Rotork (~$5,5B) mà không làm loãng ROCE 29,9%.</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: INSTITUTIONAL OWNERSHIP & FORM 13F -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F (Cập nhật 2026)</h2>
+
+        <div class="callout">
+          <strong>Làm rõ Phạm vi Pháp lý (SEC Form 13F vs. SIX Swiss / Euroclear Sweden):</strong><br/>
+          Do ABB Ltd là doanh nghiệp niêm yết kép tại Châu Âu (<strong>SIX Swiss Exchange: <code>ABBN.SW</code></strong> và <strong>Nasdaq Stockholm: <code>ABB.ST</code></strong>), hồ sơ <strong>SEC Form 13F của Mỹ CHỈ thống kê chứng chỉ lưu ký OTC ADR giao dịch tại Mỹ (<code>ABBNY</code>)</strong> và một số vị thế nhỏ của các quỹ Mỹ (như <strong>Pacer Advisors</strong>). Phần lớn sở hữu tổ chức thực tế được công bố theo quy tắc minh bạch cổ đông của Thụy Sĩ (SIX) và sổ cổ đông Thụy Điển (<strong>Euroclear Sweden</strong>).
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tổ chức / Cổ đông Lớn</th>
+                <th>Sàn / Cơ chế Công bố</th>
+                <th>Tỷ lệ Nắm giữ / Quyền Biểu quyết</th>
+                <th>Đặc điểm &amp; Động thái Tổ chức</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight">
+                <td><strong>Investor AB</strong> *(Gia tộc Wallenberg, Thụy Điển)*</td>
+                <td>Euroclear Sweden / SIX Swiss</td>
+                <td class="text-pos">~14,6%</td>
+                <td>Cổ đông neo chiến lược chi phối dài hạn, bảo trợ mô hình phi tập trung "ABB Way" và tái cấu trúc danh mục.</td>
+              </tr>
+              <tr>
+                <td><strong>UBS Fund Management</strong> *(Thụy Sĩ)*</td>
+                <td>SIX Swiss Disclosure</td>
+                <td>~5,001% *(quyền biểu quyết)*</td>
+                <td>Định chế quản lý quỹ nội địa Thụy Sĩ vượt ngưỡng công bố 5% theo luật chứng khoán Thụy Sĩ.</td>
+              </tr>
+              <tr>
+                <td><strong>BlackRock</strong></td>
+                <td>SIX Swiss / Toàn cầu</td>
+                <td>~4,17% *(quyền biểu quyết công bố)*</td>
+                <td>Nắm giữ chủ yếu thông qua các quỹ chỉ số và định chế toàn cầu trực tiếp trên cổ phiếu gốc châu Âu.</td>
+              </tr>
+              <tr>
+                <td><strong>Vanguard Group</strong></td>
+                <td>SIX Swiss / Euroclear</td>
+                <td>~3,37%</td>
+                <td>Quỹ chỉ số thụ động lớn nhất thế giới nắm giữ dài hạn theo rổ công nghiệp châu Âu/toàn cầu.</td>
+              </tr>
+              <tr>
+                <td><strong>Norges Bank Investment Management</strong></td>
+                <td>Na Uy SWF / SIX &amp; Euroclear</td>
+                <td>~1,67%</td>
+                <td>Quỹ Đầu tư Chính phủ Na Uy nắm giữ dài hạn theo chủ đề lưới điện &amp; chuyển dịch năng lượng.</td>
+              </tr>
+              <tr>
+                <td><strong>Quỹ Mỹ qua SEC Form 13F</strong> *(vd: Pacer Advisors)*</td>
+                <td>SEC Form 13F (`ABBNY` OTC ADR)</td>
+                <td>Tỷ trọng nhỏ *(chỉ phần ADR Mỹ)*</td>
+                <td>Chỉ phản ánh dòng vốn ETF/quỹ Mỹ mua ADR tại Mỹ; <strong>không đại diện</strong> cho cơ cấu sở hữu chính của ABB.</td>
+              </tr>
+              <tr>
+                <td><strong>Cevian Capital</strong> *(Lịch sử)*</td>
+                <td>Đã thoái vốn</td>
+                <td class="text-warn">0% *(Đã rút lui)*</td>
+                <td>Cựu quỹ chủ động (activist) từng thúc đẩy tái cấu trúc; đã thoái vốn nhiều năm trước sau khi ABB triển khai thành công "ABB Way".</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>Cảnh báo Charlie Munger về Form 13F &amp; Thiên kiến Bằng chứng Xã hội:</strong><br/>
+          (1) <strong>Độ trễ 45 ngày của Form 13F:</strong> Dữ liệu 13F chỉ phản ánh danh mục tại cuối quý trước (nộp trễ tối đa 45 ngày) và chỉ quét phần ADR <code>ABBNY</code>, hoàn toàn vô giá trị nếu dùng để suy đoán dòng tiền tổ chức tại châu Âu. (2) <strong>Thiên kiến Bằng chứng Xã hội (Social Proof Bias):</strong> Sự hiện diện của Investor AB (~14,6%) hay Norges Bank (~1,67%) chứng thực chất lượng quản trị, nhưng không tạo ra biên an toàn về giá nếu nhà đầu tư mua đuổi ở mức bội số cao.
+        </div>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 5 / Cơ cấu Cổ đông Tổ chức Chính &amp; Phạm vi SEC Form 13F</div>
+              <h4 class="diagram-title">Investor AB (~14,6% Neo Chiến lược) · UBS (~5,001%) · BlackRock (~4,17%) · Vanguard (~3,37%) · Norges Bank (~1,67%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','abb-institutional-holders-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','abb-institutional-holders-13f.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-13f" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: VALUATION & INTERACTIVE SIMULATOR -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Khung Định giá &amp; Bộ Mô phỏng Định giá Tương tác (CHF &amp; SEK)</h2>
+        <p>
+          Trên cơ sở ~<strong>1.817 triệu cổ phiếu</strong> (<code>$1.181M / $0,65</code>), thị giá ngày 03/12/2026 là <strong>71,00 CHF</strong> (<code>ABBN.SW</code>) / <strong>869,40 SEK</strong> (<code>ABB.ST</code>), tương ứng vốn hóa <strong>~129B CHF / ~1.570B - 1.580B SEK / ~$152B USD</strong>. Mục tiêu giá đồng thuận Phố Wall hiện nằm tại <strong>81,00 - 82,64 CHF (~991 - 1.011 SEK)</strong> trong biên độ <code>65 - 99 CHF</code>.
+        </p>
+
+        <div id="sim-abb" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">Bộ Mô phỏng Định giá ABB Ltd (EV / Op EBITA + Robotics Proceeds / Spin-off Bridge)</div>
+              <h4 class="diagram-title">Kiểm chứng Giá trị Hợp lý Quy đổi sang <code>CHF</code> &amp; <code>SEK</code> (Neo tỷ giá CHF/SEK = 12,23 · USD/SEK = 10,38)</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục Base Consensus</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base" type="button">Base Consensus (~81,7 CHF / 999 SEK)</button>
+            <button class="btn sim-preset-btn" data-preset="current" type="button">Thị giá Hiện tại (~18,5x EV/EBITA)</button>
+            <button class="btn sim-preset-btn" data-preset="bull" type="button">Bull AI Supercycle &amp; Spin-off</button>
+            <button class="btn sim-preset-btn" data-preset="bear" type="button">Bear China Block (-35% Robotics)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-rev">
+                <span>Doanh thu Quy đổi Năm ($ Tỷ USD)</span>
+                <span id="lbl-rev">$38,80B</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-rev" type="range" min="32.0" max="48.0" step="0.20" value="38.80" />
+                <input id="sim-rev" class="sim-num" type="number" min="25.0" max="60.0" step="0.20" value="38.80" />
+              </div>
+              <small>Run-rate Q3/2026: $9.701M x 4 = $38,80B (Q4 comparable tương đương Q3; backlog $32,26B).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-margin">
+                <span>Biên Operational EBITA (%)</span>
+                <span id="lbl-margin">20,8%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-margin" type="range" min="16.0" max="25.0" step="0.1" value="20.8" />
+                <input id="sim-margin" class="sim-num" type="number" min="10.0" max="30.0" step="0.1" value="20.8" />
+              </div>
+              <small>Q3/2026 đạt kỷ lục lịch sử 20,8% (Electrification 25,6%, Motion 19,1%, PA 14,8%).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-mult">
+                <span>Bội số EV / Op EBITA (x)</span>
+                <span id="lbl-mult">21,3x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-mult" type="range" min="13.0" max="26.0" step="0.1" value="21.3" />
+                <input id="sim-mult" class="sim-num" type="number" min="10.0" max="32.0" step="0.1" value="21.3" />
+              </div>
+              <small>Thị giá 71 CHF / 869,4 SEK hàm ý ~18,5x-19,0x; đồng thuận ~21,3x tương ứng 81-82,6 CHF.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-robotics">
+                <span>Giá trị Thu hồi / Spin-off Robotics ($ Tỷ USD)</span>
+                <span id="lbl-robotics">$4,80B</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-robotics" type="range" min="0.0" max="6.0" step="0.10" value="4.80" />
+                <input id="sim-robotics" class="sim-num" type="number" min="0.0" max="8.0" step="0.10" value="4.80" />
+              </div>
+              <small>SoftBank deal ~$4,80B ròng ($5,375B EV); giảm về ~$3,1B nếu mất 30% mảng Trung Quốc.</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Op EBITA &amp; Core EV</div>
+              <div id="out-ev" class="sim-kpi-val">$8,07B | $171,9B</div>
+              <div id="out-ev-sub" class="sim-kpi-sub">Tại bội số 21,3x EV/Op EBITA</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Vốn hóa Hợp lý &amp; USD/CP</div>
+              <div id="out-eq" class="sim-kpi-val">$174,9B ($96,26)</div>
+              <div id="out-eq-sub" class="sim-kpi-sub">Trừ $1,8B Net Debt nền + Robotics</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Hợp lý (ABBN.SW · CHF)</div>
+              <div id="out-chf" class="sim-kpi-val text-pos">81,70 CHF (+15,1%)</div>
+              <div id="out-chf-sub" class="sim-kpi-sub">So với thị giá nền 71,00 CHF</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Hợp lý (ABB.ST · SEK)</div>
+              <div id="out-sek" class="sim-kpi-val text-pos">999,2 SEK (+14,9%)</div>
+              <div id="out-sek-sub" class="sim-kpi-sub">So với thị giá nền 869,40 SEK</div>
+            </div>
+          </div>
+
+          <div id="sim-verdict" class="sim-note"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: 8-LEGEND VALUE AUDIT & SUB-SECTOR -->
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngành (Legend Equity Audit)</h2>
+        <p>
+          Đánh giá toàn diện <strong>ABB Ltd</strong> tại vùng giá <strong>71,00 CHF (`ABBN.SW`) / 869,40 SEK (`ABB.ST`)</strong> (vốn hóa ~$152B trên ~1.817M cp) dưới lăng kính của 8 huyền thoại đầu tư: <strong>Benjamin Graham, Irving Fisher, Philip Fisher, Warren Buffett, Charlie Munger, Peter Lynch, Ray Dalio và Morgan Housel</strong> - kết hợp phân tích đặc thù Sub-Sector Công nghiệp Điện khí hóa &amp; Hạ tầng Data Center.
+        </p>
+
+        <h3>7.1. Tách bạch Kỷ luật: Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-Thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Q3/2026 Filings)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-Thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Động lực Tăng trưởng &amp; Biên:</strong> Orders $12.055M (+40%), Backlog $32.256M, BtB 1,24x; Doanh thu $9.701M (+14%); Op EBITA $2.026M (20,8% kỷ lục); Electrification Orders +70%, biên 25,6%.</td>
+                <td>Doanh thu quy đổi duy trì $38,8B-$43B; biên Op EBITA giữ &gt;=20,8% nhờ Infinitus DC, JV Mitsubishi Electric (51%) và đà cải thiện &gt;=270 bps FY26.</td>
+                <td>+70% Orders ở Electrification có yếu tố đặt chỗ trước (pull-forward) từ Data Center; nếu capex AI hạ nhiệt năm 2027, BtB có thể rơi dưới 1,0x làm co bội số định giá.</td>
+              </tr>
+              <tr>
+                <td><strong>Chất lượng Kế toán &amp; Đòn bẩy:</strong> Net Income $1.181M (-2%), Basic EPS $0,65 (-2%) do non-cash FX hedge thương vụ Rotork (~$5,5B) &amp; discontinued ops Robotics; FCF $1.576M (9M $3,7B); ROCE 29,9%; Net Debt/EBITDA 0,2x.</td>
+                <td>Nhiễu FX hedge là khoản kế toán phi tiền mặt nhất thời; FCF ~14% margin &amp; đòn bẩy 0,2x đủ chi trả cổ tức 0,94 CHF và đóng thương vụ Rotork.</td>
+                <td>Thanh toán $5,5B tiền mặt mua Rotork trong lúc tiền bán Robotics bị chậm sẽ làm thu hẹp đệm thanh khoản và có thể kéo ROCE (29,9%) đi xuống trong giai đoạn tích hợp.</td>
+              </tr>
+              <tr>
+                <td><strong>Rủi ro M&amp;A Địa chính trị:</strong> Trung Quốc chính thức cấm bán ABB Robotics (~30% doanh thu mảng tại TQ) cho SoftBank ($5,375B EV / ~$4,8B ròng) vì liên kết AI/OpenAI; đang đàm phán China carve-out / spin-off.</td>
+                <td>ABB &amp; SoftBank chốt được cấu trúc China carve-out hoặc spin-off độc lập mà vẫn bảo toàn ~$4,5B-$4,8B giá trị cho cổ đông ABB.</td>
+                <td>Carve-out bế tắc hoặc spin-off gặp thị trường yếu làm mất 30%-40% giá trị Robotics, giữ lại tài sản biên thấp và kéo dài rủi ro phân tán quản trị.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Sống sót &amp; Kiểm toán Bảng cân đối (7,0/10)</h4>
+            <p><strong>Kiểm toán "Bộ xương" &amp; "Dòng máu":</strong> Bảng cân đối cực khỏe với <strong>Net Debt/EBITDA ~0,2x</strong>, <strong>$32.256M backlog</strong> và <strong>$1.576M FCF Q3</strong> ($3,7B 9M YTD). Bóc tách đúng khoản GAAP Net Income -2% ($1.181M) là do non-cash FX hedge Rotork và discontinued ops Robotics, chứ không phải suy giảm vận hành (+24% Op EBITA). Tuy nhiên, tại ~19x EV/Op EBITA (lợi suất cổ tức 1,32%), biên an toàn Graham truyền thống khá mỏng nếu tăng trưởng chậm lại.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>2. Irving Fisher - Dòng tiền &amp; Khiêm tốn Trước Bảng tính (7,5/10)</h4>
+            <p><strong>Chất lượng FCF &amp; Độ nhạy Mô hình:</strong> Biên FCF 12 tháng trượt ~14% và ROCE 29,9% xác thực dòng tiền thực tế có thể chiết khấu. Dù vậy, giá trị hợp lý quanh 81-82,6 CHF phụ thuộc rất lớn vào việc duy trì biên Op EBITA &gt;=20,8% và bội số &gt;20x. Nếu bội số nén về 15,5x và biên trượt về 19%, giá trị rơi về ~51,5 CHF (-27,5%).</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>3. Philip Fisher - R&amp;D, Lãnh đạo &amp; Scuttlebutt (8,5/10)</h4>
+            <p><strong>Thương mại hóa &amp; Thực thi:</strong> Electrification bùng nổ +70% Orders nhờ kiến trúc nguồn một chiều <strong>Infinitus DC</strong> cho AI Data Centers và liên doanh <strong>51% với Mitsubishi Electric</strong> tại Nhật Bản. CEO <strong>Morten Wierod</strong> và Chủ tịch <strong>Peter Voser</strong> chứng minh khả năng nhân bản mô hình phi tập trung "ABB Way" cực kỳ hiệu quả.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>4. Warren Buffett - Bộ lọc Kép, Hào Kinh tế &amp; Vốn (8,0/10)</h4>
+            <p><strong>Hào Kinh tế &amp; ROIC/ROCE:</strong> Chi phí chuyển đổi cao và uy tín kỹ thuật trong hệ thống phân phối điện quan trọng (mission-critical) tạo quyền định giá mạnh mẽ, thể hiện qua <strong>ROCE 29,9%</strong> và biên Electrification <strong>25,6%</strong>. Investor AB (~14,6%) giúp giữ định hướng dài hạn, chỉ cần theo sát kỷ luật trả giá ở thương vụ Rotork $5,5B.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>5. Charlie Munger - Đa ngành, Thiên kiến &amp; Đảo ngược (7,0/10)</h4>
+            <p><strong>Động lực &amp; Phản đề:</strong> Cơ chế P&amp;L phi tập trung của "ABB Way" xử lý tốt bài toán động lực quản lý, nhưng tư duy đảo ngược buộc phải cảnh giác lệnh cấm của Trung Quốc nhắm vào thương vụ SoftBank Robotics (~30% doanh thu TQ), độ trễ 45 ngày của Form 13F (`ABBNY`), và tâm lý hưng phấn quá mức quanh mức tăng +70% Orders.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c5);">
+            <h4>6. Peter Lynch - Phân loại Stalwart Compounder (8,0/10)</h4>
+            <p><strong>Electrification Stalwart / Structural Compounder:</strong> Với <strong>Book-to-Bill 1,24x</strong>, backlog <strong>$32,26B</strong> và tăng trưởng doanh thu "low teens", ABB là cổ phiếu "bán xẻng cuốc" (picks-and-shovels) cho kỷ nguyên AI Data Center &amp; lưới điện. Không còn rẻ mạt nhưng vẫn hấp dẫn cho nắm giữ trung-dài hạn theo đà mở rộng biên lợi nhuận.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>7. Ray Dalio - Chu kỳ Vĩ mô &amp; Địa chính trị (7,5/10)</h4>
+            <p><strong>Lãi suất &amp; Tách rời Mỹ-Trung:</strong> Đòn bẩy 0,2x Net Debt/EBITDA giúp ABB miễn nhiễm trước môi trường lãi suất cao và hưởng lợi từ siêu chu kỳ đầu tư hạ tầng điện. Tuy nhiên, rủi ro vĩ mô lớn nhất hiện diện rõ qua rào cản an ninh quốc gia Trung Quốc đối với công nghệ AI/Robotics liên quan SoftBank và sự chững lại của Process Automation (+1% Orders).</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>8. Morgan Housel - Trụ vững &amp; Dư địa Sai số (7,3/10)</h4>
+            <p><strong>Khả năng Sống sót:</strong> Dòng tiền FCF $3,7B trong 9 tháng, nợ ròng ~0,2x EBITDA và cổ đông neo Investor AB (~14,6%) giúp ABB không bao giờ rơi vào cảnh bán tháo ép buộc khi xảy ra trục trặc M&amp;A. Dẫu vậy, biên độ 52 tuần 57,00 - 89,14 CHF nhắc nhở nhà đầu tư không ngoại suy tuyến tính mức tăng +70% Orders và nên giải ngân theo từng đợt.</p>
+          </div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>4 Lý do Cụ thể KHÔNG NÊN MUA ABB tại 71,00 CHF / 869,40 SEK</h4>
+            <ul>
+              <li><strong>1. Lệnh cấm SoftBank Robotics tại Trung Quốc (~30% doanh thu mảng):</strong> Carve-out hoặc spin-off có thể làm hụt dòng tiền ròng dự kiến ~$4,8B và trì hoãn kế hoạch tinh gọn danh mục.</li>
+              <li><strong>2. Định giá không còn rẻ theo chuẩn Graham:</strong> ~19x EV/Op EBITA và lợi suất cổ tức ~1,32% đồng nghĩa thị trường đã chiết khấu kỳ vọng biên kỷ lục 20,8%.</li>
+              <li><strong>3. Rủi ro dồn đơn AI Data Center:</strong> Tăng trưởng +70% Orders ở Electrification dễ tạo vùng nền so sánh quá cao nếu Big Tech giảm tốc capex năm 2027.</li>
+              <li><strong>4. Áp lực tích hợp Rotork ($5,5B tiền mặt) &amp; nhiễu EPS GAAP:</strong> Chi $5,5B khi tiền bán Robotics chưa về sẽ tạm thời thu hẹp đệm tiền mặt và tiếp tục gây nhiễu lợi nhuận kế toán.</li>
+            </ul>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>Ngưỡng Phủ quyết (Falsification Triggers) &amp; Câu hỏi Scuttlebutt</h4>
+            <p><strong>Ngưỡng Phủ quyết Định lượng:</strong> (1) Hủy thương vụ Robotics mà giá trị thu hồi/spin-off rớt dưới <strong>$3,5B</strong>, đẩy Net Debt/EBITDA vượt <strong>1,5x</strong> sau khi mua Rotork; (2) Book-to-Bill Tập đoàn thủng <strong>1,00x</strong> trong 2 quý liên tiếp; (3) Biên Op EBITA Electrification rơi dưới <strong>22,5%</strong> hoặc Tập đoàn dưới <strong>18,5%</strong>; (4) ROCE trượt dưới <strong>20%</strong> hậu hợp nhất Rotork.</p>
+            <p><strong>Scuttlebutt Hợp pháp (Phi MNPI):</strong> Kiểm tra lead-time thiết bị <em>Infinitus DC</em> so với Schneider/Eaton tại các nhà thầu EPC Data Center; khảo sát phản ứng khách hàng ô tô/điện tử Trung Quốc với ABB Robotics; đánh giá mức độ bán chéo giữa Rotork và Process Automation; và theo dõi hiệu quả thực tế của JV 51% với Mitsubishi Electric tại Nhật.</p>
+          </div>
+        </div>
+
+        <!-- DIAGRAM LEGEND: 8-LEGEND SCORECARD -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 6 / Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngành (ABB)</div>
+              <h4 class="diagram-title">Thẻ điểm 8 Huyền thoại (Tổng hợp 7,6 / 10) · Sub-Sector Hạ tầng Điện AI · Đảo ngược Munger &amp; Ngưỡng Phủ quyết</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','abb-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','abb-8-legends-audit.png')" type="button">Tải PNG (2x HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f1f5f9"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#0284c7"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#0284c7"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0d9488")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    /* DIAGRAM 1: Q3/2026 GROUP FINANCIAL BRIDGE & MANDATORY INDUSTRIALS KPIS */
+    function renderD1(T) {
+      const W = 1080, H = 460;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">ABB LTD Q3/2026 - CẦU NỐI ĐƠN HÀNG ($12.055M), BACKLOG ($32.256M) &amp; BIÊN KỶ LỤC 20,8%</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 20/10/2026 (USD) · Book-to-Bill 1,24x · ROCE 29,9% · Net Debt/EBITDA 0,2x · Guidance FY26 Op EBITA Margin tăng &gt;=270 bps</text>`;
+
+      // Left panel: Orders -> Backlog -> Revenue -> Op EBITA -> Net Income -> FCF bars
+      const lx = 28, ly = 72, lw = 640, lh = 364;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Dòng chảy Chỉ số Tập đoàn Q3/2026 (Triệu USD)</text>`;
+
+      const metrics = [
+        { k: "Đơn hàng mới (Orders)", v: 12055, tag: "+40% YoY · BtB 1,24x", col: T.primary },
+        { k: "Doanh thu (Revenues)", v: 9701, tag: "+14% YoY (reported & comp.)", col: T.c6 },
+        { k: "Operational EBITA", v: 2026, tag: "+24% YoY · Biên 20,8% (Kỷ lục Q3)", col: T.success },
+        { k: "GAAP EBIT (HĐKD)", v: 1846, tag: "+15% YoY · Biên 19,0%", col: T.c1 },
+        { k: "Free Cash Flow (FCF Q3)", v: 1576, tag: "9M YTD: $3,7B (~14% 12M margin)", col: T.c4 },
+        { k: "GAAP Net Income", v: 1181, tag: "-2% YoY (Non-cash FX hedge Rotork)", col: T.warning }
+      ];
+      metrics.forEach((m, i) => {
+        const y = ly + 46 + i * 50;
+        const barW = Math.max(24, (m.v / 12800) * 355);
+        out += `<text x="${lx + 16}" y="${y + 15}" fill="${T.fg}" font-size="10.8" font-weight="700">${m.k}</text>`;
+        out += `<rect x="${lx + 205}" y="${y + 3}" width="${barW}" height="16" rx="4" fill="${m.col}" class="interactive-node" data-tip="${esc(m.k + ': $' + m.v + 'M (' + m.tag + ')')}"/>`;
+        out += `<text x="${lx + 213 + barW}" y="${y + 15}" fill="${m.col}" font-size="11" font-weight="800">$${m.v.toLocaleString('de-DE')}M</text>`;
+        out += `<text x="${lx + 205}" y="${y + 32}" fill="${T.muted}" font-size="9.2">${m.tag}</text>`;
+      });
+
+      // Right panel: Backlog & Mandatory Industrials KPIs
+      const rx = 684, ry = 72, rw = 368, rh = 364;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Trụ cột An toàn Ngành Công nghiệp</text>`;
+
+      const cards = [
+        { t: "ORDER BACKLOG (CUỐI 09/2026)", v: "$32.256M", s: "Đệm ~3,3 quý doanh thu + Book-to-Bill 1,24x", col: T.primary },
+        { t: "ROCE (HIỆU SUẤT SỬ DỤNG VỐN)", v: "29,9%", s: "Động lực từ mô hình phi tập trung ABB Way", col: T.success },
+        { t: "ĐÒN BẨY & DÒNG TIỀN 9M YTD", v: "0,2x | $3,7B", s: "Net Debt/EBITDA 0,2x · Cổ tức 0,94 CHF/cp", col: T.c4 },
+        { t: "TRIỂN VỌNG FY26 (GUIDANCE)", v: ">= +270 bps", s: "Biên Op EBITA tăng >=270 bps · DT low teens", col: T.c6 }
+      ];
+      cards.forEach((c, i) => {
+        const cy = ry + 42 + i * 78;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="68" rx="7" fill="${T.bgPage}" stroke="${c.col}" stroke-width="1.1" class="interactive-node" data-tip="${esc(c.t + ': ' + c.v + ' - ' + c.s)}"/>`;
+        out += `<text x="${rx + 26}" y="${cy + 20}" fill="${T.muted}" font-size="9.5" font-weight="700">${c.t}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 43}" fill="${c.col}" font-size="18" font-weight="800">${c.v}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 58}" fill="${T.muted}" font-size="9.2">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    /* DIAGRAM 2: ACCOUNTING AUDIT (OP EBITA +24% VS NET INCOME -2%) & CASH FLOW QUALITY */
+    function renderD2(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN BCTC Q3/2026: OP EBITA (+24%) VS. GAAP NET INCOME (-2%) &amp; CHẤT LƯỢNG FCF</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Giải mã nguyên nhân Basic EPS giảm -2% ($0,65) dù lợi nhuận lõi tăng +24% ($2.026M) · Chuyển hóa dòng tiền $1.888M OCF liên tục</text>`;
+
+      // Left: Earnings Divergence Bridge
+      const lx = 28, ly = 72, lw = 524, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Phân kỳ Tăng trưởng YoY: Hoạt động Lõi vs. Báo cáo GAAP</text>`;
+
+      const bridge = [
+        { k: "Op EBITA Q3/25", v: 1633, lbl: "$1.633M", sub: "Biên 19,2%", col: T.muted },
+        { k: "Op EBITA Q3/26", v: 2026, lbl: "$2.026M (+24%)", sub: "Biên 20,8% kỷ lục", col: T.success },
+        { k: "GAAP EBIT Q3/26", v: 1846, lbl: "$1.846M (+15%)", sub: "Biên 19,0%", col: T.c1 },
+        { k: "GAAP Net Inc. Q3/26", v: 1181, lbl: "$1.181M (-2%)", sub: "EPS $0,65 (-2%)", col: T.error }
+      ];
+      const baseY = ly + 252;
+      bridge.forEach((b, i) => {
+        const bx = lx + 34 + i * 120, bw = 66;
+        const h = (b.v / 2200) * 175;
+        out += `<rect x="${bx}" y="${baseY - h}" width="${bw}" height="${h}" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.k + ': ' + b.lbl + ' (' + b.sub + ')')}"/>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY - h - 7}" text-anchor="middle" fill="${b.col}" font-size="10.2" font-weight="800">${b.lbl}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY + 16}" text-anchor="middle" fill="${T.fg}" font-size="9.8" font-weight="700">${b.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY + 31}" text-anchor="middle" fill="${T.muted}" font-size="8.8">${b.sub}</text>`;
+      });
+
+      out += `<rect x="${lx + 16}" y="${ly + lh - 48}" width="${lw - 32}" height="36" rx="6" fill="${T.bgPage}" stroke="${T.error}"/>`;
+      out += `<text x="${lx + 26}" y="${ly + lh - 26}" fill="${T.error}" font-size="9.6" font-weight="700">Lệch pha -$845M (Op EBITA → Net Income): Do non-cash FX hedge Rotork (~$5,5B) + Robotics disc. ops &amp; thuế</text>`;
+
+      // Right: Cash Flow & Balance Sheet Quality
+      const rx = 568, ry = 72, rw = 484, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Chất lượng Dòng tiền &amp; Pháo đài Vốn (Q3 &amp; 9M/2026)</text>`;
+
+      const cfItems = [
+        { k: "OCF Hoạt động Liên tục (Q3)", v: 1888, lbl: "$1.888M (+12% YoY)", col: T.success },
+        { k: "OCF Tổng hợp Tập đoàn (Q3)", v: 1862, lbl: "$1.862M (+5% YoY)", col: T.c1 },
+        { k: "Free Cash Flow - FCF (Q3)", v: 1576, lbl: "$1.576M (Chuyển hóa ~85% OCF)", col: T.c4 },
+        { k: "Free Cash Flow 9T/2026 (YTD)", v: 3700, lbl: "$3,70B (~14% biên FCF 12M)", col: T.c6 }
+      ];
+      cfItems.forEach((c, i) => {
+        const y = ry + 48 + i * 58;
+        const w = (c.v / 3900) * (rw - 190);
+        out += `<text x="${rx + 16}" y="${y + 12}" fill="${T.fg}" font-size="10.2" font-weight="700">${c.k}</text>`;
+        out += `<rect x="${rx + 16}" y="${y + 18}" width="${w}" height="17" rx="4" fill="${c.col}" class="interactive-node" data-tip="${esc(c.k + ': ' + c.lbl)}"/>`;
+        out += `<text x="${rx + 24 + w}" y="${y + 31}" fill="${c.col}" font-size="10.5" font-weight="800">${c.lbl}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + rh - 52}" width="${rw - 32}" height="40" rx="6" fill="${T.bgPage}" stroke="${T.success}"/>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 34}" fill="${T.success}" font-size="10" font-weight="700">KẾT LUẬN GRAHAM &amp; IRVING FISHER:</text>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 19}" fill="${T.muted}" font-size="9.4">Dòng tiền thật (FCF $3,7B 9M) + ROCE 29,9% + Net Debt/EBITDA 0,2x xác nhận chất lượng lõi rất cao.</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    /* DIAGRAM 3: BUSINESS AREA BREAKDOWN (ELECTRIFICATION, MOTION, PROCESS AUTOMATION) */
+    function renderD3(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BÓC TÁCH 3 MẢNG KINH DOANH Q3/2026: ELECTRIFICATION DẪN DẮT NHỜ AI DATA CENTER</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Electrification Orders +70% ($7.671M) &amp; Biên 25,6% · Ra mắt Infinitus DC + Liên doanh 51% với Mitsubishi Electric tại Nhật Bản</text>`;
+
+      const lx = 28, ly = 72, lw = 640, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. So sánh Orders, Doanh thu &amp; Op EBITA ($M) giữa 3 Mảng</text>`;
+
+      const segs = [
+        { name: "Electrification", ord: 7671, rev: 5424, ebita: 1394, ordG: "+70%", mgn: "25,6%", col: T.success },
+        { name: "Motion", ord: 2455, rev: 2320, ebita: 449, ordG: "+14%", mgn: "19,1%", col: T.c1 },
+        { name: "Process Automation", ord: 2114, rev: 2126, ebita: 315, ordG: "+1%", mgn: "14,8%", col: T.c4 }
+      ];
+      segs.forEach((s, idx) => {
+        const gy = ly + 46 + idx * 96;
+        out += `<text x="${lx + 16}" y="${gy + 12}" fill="${s.col}" font-size="12" font-weight="800">${s.name} (Orders ${s.ordG} · Biên ${s.mgn})</text>`;
+
+        const bars = [
+          { lbl: "Orders", val: s.ord, c: T.primary },
+          { lbl: "Revenue", val: s.rev, c: T.c6 },
+          { lbl: "Op EBITA", val: s.ebita, c: s.col }
+        ];
+        bars.forEach((b, bi) => {
+          const by = gy + 20 + bi * 21;
+          const bw = Math.max(12, (b.val / 8200) * 430);
+          out += `<text x="${lx + 16}" y="${by + 12}" fill="${T.muted}" font-size="9.8" font-weight="600">${b.lbl}</text>`;
+          out += `<rect x="${lx + 92}" y="${by + 2}" width="${bw}" height="13" rx="3" fill="${b.c}" class="interactive-node" data-tip="${esc(s.name + ' - ' + b.lbl + ': $' + b.val + 'M')}"/>`;
+          out += `<text x="${lx + 100 + bw}" y="${by + 12}" fill="${b.c}" font-size="10" font-weight="700">$${b.val.toLocaleString('de-DE')}M</text>`;
+        });
+      });
+
+      const rx = 684, ry = 72, rw = 368, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Động cơ Chiến lược Theo Mảng</text>`;
+
+      const notes = [
+        { t: "ELECTRIFICATION: +70% ORDERS", v: "Biên 25,6% (+110 bps)", d: "Đơn hàng Data Center tăng 3 chữ số; Infinitus DC & JV 51% Mitsubishi Electric (Nhật).", col: T.success },
+        { t: "MOTION: TĂNG TRƯỞNG ỔN ĐỊNH", v: "Biên 19,1% (-100 bps)", d: "Orders $2.455M (+14%), DT $2.320M (+11%), Op EBITA $449M (+7% YoY).", col: T.c1 },
+        { t: "PROCESS AUTOMATION: CẢI THIỆN BIÊN", v: "Biên 14,8% (+90 bps)", d: "Orders đi ngang (+1% rep.), DT $2.126M (+6%), Op EBITA tăng +13% lên $315M.", col: T.c4 }
+      ];
+      notes.forEach((n, i) => {
+        const cy = ry + 42 + i * 96;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="86" rx="7" fill="${T.bgPage}" stroke="${n.col}" stroke-width="1.1"/>`;
+        out += `<text x="${rx + 26}" y="${cy + 20}" fill="${n.col}" font-size="10.2" font-weight="800">${n.t}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 40}" fill="${T.fg}" font-size="13.5" font-weight="800">${n.v}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 58}" fill="${T.muted}" font-size="9.3">${n.d.slice(0, 56)}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 72}" fill="${T.muted}" font-size="9.3">${n.d.slice(56)}</text>`;
+      });
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    /* DIAGRAM 4: M&A CAPITAL SWAP (ROTORK $5.5B vs SOFTBANK ROBOTICS $5.375B EV & CHINA VETO) */
+    function renderD4(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">RỦI RO M&amp;A &amp; ĐỊA CHÍNH TRỊ: MUA ROTORK (~$5,5B) VS. LỆNH CẤM ROBOTICS TẠI TRUNG QUỐC</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Trung Quốc (~30% doanh thu Robotics) chặn thương vụ $5,375B EV với SoftBank vì liên kết AI/OpenAI → Đàm phán Carve-out hoặc Spin-off</text>`;
+
+      // Left box: Acquisition (Rotork)
+      const b1x = 28, by = 78, bw = 310, bh = 240;
+      out += `<rect x="${b1x}" y="${by}" width="${bw}" height="${bh}" rx="9" fill="${T.bg}" stroke="${T.primary}" stroke-width="1.5" class="interactive-node" data-tip="Thỏa thuận mua Rotork plc ~$5,5B tiền mặt"/>`;
+      out += `<rect x="${b1x}" y="${by}" width="${bw}" height="34" rx="9" fill="${T.primary}" fill-opacity="0.16"/>`;
+      out += `<text x="${b1x + 14}" y="${by + 22}" fill="${T.primary}" font-size="11" font-weight="800">1. CHIỀU MUA: ROTORK PLC (ANH)</text>`;
+      out += `<text x="${b1x + 14}" y="${by + 66}" fill="${T.fg}" font-size="22" font-weight="800">~$5,50 Tỷ Tiền mặt</text>`;
+      out += `<text x="${b1x + 14}" y="${by + 92}" fill="${T.muted}" font-size="10.2">• Lĩnh vực: Bộ truyền động &amp; kiểm soát dòng chảy</text>`;
+      out += `<text x="${b1x + 14}" y="${by + 116}" fill="${T.muted}" font-size="10.2">• Mở rộng chiều sâu mảng Process Automation</text>`;
+      out += `<text x="${b1x + 14}" y="${by + 140}" fill="${T.warning}" font-size="10.2" font-weight="700">• Đã gây biến động non-cash FX hedge Q3/26</text>`;
+      out += `<rect x="${b1x + 14}" y="${by + 178}" width="${bw - 28}" height="46" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+      out += `<text x="${b1x + 24}" y="${by + 198}" fill="${T.fg}" font-size="9.8" font-weight="700">Nhu cầu vốn: Cần ~$5,5B tiền mặt</text>`;
+      out += `<text x="${b1x + 24}" y="${by + 214}" fill="${T.muted}" font-size="9.2">Đệm: 9M FCF $3,7B &amp; Net Debt/EBITDA 0,2x</text>`;
+
+      // Center box: Divestiture Blocked
+      const b2x = 384;
+      out += `<rect x="${b2x}" y="${by}" width="${bw}" height="${bh}" rx="9" fill="${T.bg}" stroke="${T.error}" stroke-width="1.5" class="interactive-node" data-tip="Thương vụ bán ABB Robotics cho SoftBank bị Trung Quốc cấm (~30% doanh thu)"/>`;
+      out += `<rect x="${b2x}" y="${by}" width="${bw}" height="34" rx="9" fill="${T.error}" fill-opacity="0.16"/>`;
+      out += `<text x="${b2x + 14}" y="${by + 22}" fill="${T.error}" font-size="11" font-weight="800">2. CHIỀU BÁN: ROBOTICS → SOFTBANK</text>`;
+      out += `<text x="${b2x + 14}" y="${by + 66}" fill="${T.fg}" font-size="22" font-weight="800">$5,375B EV (~$4,8B)</text>`;
+      out += `<text x="${b2x + 14}" y="${by + 92}" fill="${T.error}" font-size="10.2" font-weight="700">• LỆNH CẤM TRUNG QUỐC (~30% DT Robotics)</text>`;
+      out += `<text x="${b2x + 14}" y="${by + 116}" fill="${T.muted}" font-size="10.2">• Cơ quan an ninh đầu tư TQ phản đối vì</text>`;
+      out += `<text x="${b2x + 14}" y="${by + 134}" fill="${T.muted}" font-size="10.2">  liên kết AI / OpenAI phương Tây của SoftBank</text>`;
+      out += `<rect x="${b2x + 14}" y="${by + 178}" width="${bw - 28}" height="46" rx="6" fill="${T.bgPage}" stroke="${T.error}"/>`;
+      out += `<text x="${b2x + 24}" y="${by + 198}" fill="${T.error}" font-size="9.8" font-weight="700">Rủi ro lệch pha dòng tiền M&amp;A</text>`;
+      out += `<text x="${b2x + 24}" y="${by + 214}" fill="${T.muted}" font-size="9.2">Tiền thu ròng ~$4,8B đang bị treo bởi rào cản TQ</text>`;
+
+      // Right box: Fallback Pathways
+      const b3x = 740;
+      out += `<rect x="${b3x}" y="${by}" width="${bw}" height="${bh}" rx="9" fill="${T.bg}" stroke="${T.warning}" stroke-width="1.5" class="interactive-node" data-tip="3 kịch bản xử lý Robotics: China carve-out, Spin-off niêm yết độc lập, hoặc bên mua khác"/>`;
+      out += `<rect x="${b3x}" y="${by}" width="${bw}" height="34" rx="9" fill="${T.warning}" fill-opacity="0.16"/>`;
+      out += `<text x="${b3x + 14}" y="${by + 22}" fill="${T.warning}" font-size="11" font-weight="800">3. LỘ TRÌNH XỬ LÝ &amp; DỰ PHÒNG</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 62}" fill="${T.fg}" font-size="13.5" font-weight="800">Phương án A: China Carve-out</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 80}" fill="${T.muted}" font-size="9.6">ABB &amp; SoftBank đang đàm phán tách phần TQ (~30%).</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 114}" fill="${T.fg}" font-size="13.5" font-weight="800">Phương án B: Spin-off / Niêm yết</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 132}" fill="${T.muted}" font-size="9.6">Tách độc lập chia cổ phiếu cho cổ đông ABB.</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 166}" fill="${T.fg}" font-size="13.5" font-weight="800">Phương án C: Bên mua Thay thế</text>`;
+      out += `<text x="${b3x + 14}" y="${by + 184}" fill="${T.muted}" font-size="9.6">Tìm đối tác phi-AI Mỹ ít nhạy cảm an ninh TQ hơn.</text>`;
+
+      // Connectors
+      out += `<line x1="${b1x + bw}" y1="${by + 120}" x2="${b2x}" y2="${by + 120}" stroke="${T.muted}" stroke-width="2" stroke-dasharray="5,4"/>`;
+      out += `<line x1="${b2x + bw}" y1="${by + 120}" x2="${b3x}" y2="${by + 120}" stroke="${T.warning}" stroke-width="2" stroke-dasharray="5,4"/>`;
+
+      out += `<rect x="28" y="336" width="1024" height="72" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="360" fill="${T.primary}" font-size="11" font-weight="800">TÁC ĐỘNG BẢNG CÂN ĐỐI:</text>`;
+      out += `<text x="235" y="360" fill="${T.fg}" font-size="10.8">Nếu dòng tiền ~$4,8B từ SoftBank trì hoãn sang 2027, ABB vẫn chi trả được $5,5B Rotork nhờ $3,7B FCF 9M &amp; Net Debt/EBITDA 0,2x.</text>`;
+      out += `<text x="44" y="388" fill="${T.error}" font-size="11" font-weight="800">CHÚ Ý ĐỊNH GIÁ:</text>`;
+      out += `<text x="235" y="388" fill="${T.muted}" font-size="10.5">Độ bất định về giá trị thu hồi cuối cùng của Robotics là biến số trực tiếp trong Bộ Mô phỏng Định giá ở Mục 6 bên dưới.</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    /* DIAGRAM 5 (svg-13f): INSTITUTIONAL SHAREHOLDERS & FORM 13F SCOPE CLARITY */
+    function render13F(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SỞ HỮU TỔ CHỨC TOÀN CẦU &amp; PHẠM VI HỒ SƠ SEC FORM 13F (2026)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Sở hữu chính nằm tại SIX Swiss (ABBN.SW) &amp; Euroclear Sweden (ABB.ST) · SEC Form 13F chỉ ghi nhận OTC ADR (ABBNY) tại Mỹ</text>`;
+
+      // Left: Horizontal Bar Chart of Top Disclosed Institutional & Anchor Shareholders
+      const lx = 28, ly = 72, lw = 610, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Cổ đông Neo &amp; Quỹ Tổ chức Lớn Công bố (% Sở hữu / Quyền Biểu quyết)</text>`;
+
+      const holders = [
+        { k: "Investor AB (Wallenberg, Thụy Điển)", v: 14.6, lbl: "~14,60% (Cổ đông neo chiến lược)", col: T.primary },
+        { k: "UBS Fund Management (Thụy Sĩ)", v: 5.001, lbl: "~5,001% (Quyền biểu quyết SIX)", col: T.success },
+        { k: "BlackRock (Toàn cầu)", v: 4.17, lbl: "~4,17% (Quyền biểu quyết công bố)", col: T.c4 },
+        { k: "Vanguard Group (Quỹ chỉ số)", v: 3.37, lbl: "~3,37% (Sở hữu thụ động châu Âu)", col: T.c6 },
+        { k: "Norges Bank Investment Mgmt", v: 1.67, lbl: "~1,67% (Quỹ Quốc gia Na Uy SWF)", col: T.warning },
+        { k: "Cevian Capital (Lịch sử Activist)", v: 0.0, lbl: "0% (Đã thoái vốn sau ABB Way)", col: T.error }
+      ];
+      holders.forEach((h, i) => {
+        const y = ly + 44 + i * 47;
+        const barW = h.v > 0 ? Math.max(20, (h.v / 16.5) * 330) : 6;
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.4" font-weight="700">${h.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${barW}" height="16" rx="3.5" fill="${h.col}" class="interactive-node" data-tip="${esc(h.k + ': ' + h.lbl)}"/>`;
+        out += `<text x="${lx + 24 + barW}" y="${y + 30}" fill="${h.col}" font-size="10.4" font-weight="800">${h.lbl}</text>`;
+      });
+
+      // Right: Form 13F Clarity & Munger Biases
+      const rx = 654, ry = 72, rw = 398, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Giải mã SEC Form 13F &amp; Cảnh báo Munger</text>`;
+
+      const boxes = [
+        { t: "SỔ CỔ ĐÔNG CHÍNH: SIX SWISS &amp; EUROCLEAR", d: "ABB niêm yết gốc tại Thụy Sĩ (ABBN.SW) &amp; Thụy Điển (ABB.ST). Các quỹ lớn công bố theo luật châu Âu.", col: T.primary },
+        { t: "GIỚI HẠN CỦA SEC FORM 13F (MỸ)", d: "13F CHỈ ghi nhận OTC ADR (ABBNY) và quỹ Mỹ nhỏ (vd: Pacer Advisors) - không phản ánh tổng sở hữu tổ chức.", col: T.warning },
+        { t: "ĐỘ TRỄ 45 NGÀY &amp; SOCIAL PROOF BIAS", d: "Dữ liệu 13F trễ tới 45 ngày; sự có mặt của Investor AB hay Norges Bank không thay thế biên an toàn về giá.", col: T.error }
+      ];
+      boxes.forEach((b, i) => {
+        const cy = ry + 42 + i * 94;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="82" rx="7" fill="${T.bgPage}" stroke="${b.col}" stroke-width="1.1"/>`;
+        out += `<text x="${rx + 26}" y="${cy + 20}" fill="${b.col}" font-size="10" font-weight="800">${b.t}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 42}" fill="${T.fg}" font-size="9.5">${b.d.slice(0, 56)}</text>`;
+        out += `<text x="${rx + 26}" y="${cy + 60}" fill="${T.muted}" font-size="9.5">${b.d.slice(56)}</text>`;
+      });
+
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    /* DIAGRAM 6 (svg-legend): 8-LEGEND AUDIT & SCORECARD */
+    function renderLegend(T) {
+      const W = 1080, H = 660;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="700">KIỂM TOÁN 8 HUYỀN THOẠI &amp; ĐẶC THÙ NGÀNH (ABB @ 71,00 CHF / 869,40 SEK)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.2">Điểm tổng hợp 8 Huyền thoại: 7,6 / 10 · Sub-Sector: Electrification &amp; AI Data Center Power · Lynch: Electrification Stalwart</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 566;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 23}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 8 Huyền thoại (/10)</text>`;
+      out += `<rect x="${lx + lw - 230}" y="${ly + 8}" width="216" height="20" rx="10" fill="${T.c5}" fill-opacity="0.14" stroke="${T.c5}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 122}" y="${ly + 22}" text-anchor="middle" fill="${T.c5}" font-size="9.0" font-weight="700">Sub-Sector: Hạ tầng Điện AI &amp; Tự động hóa</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "0,2x Net Debt/EBITDA, $32,26B backlog vs. ~19x EV/EBITA & FX hedge", score: 7.0, col: T.c1, tip: "Graham (7,0/10): Pháo đài bảng cân đối và FCF tốt, bóc tách rõ nhiễu FX hedge Rotork nhưng định giá không còn rẻ kiểu net-net." },
+        { name: "Irving Fisher", sub: "FCF ~14% margin & ROCE 29,9% vs. độ nhạy bội số & biên >=20%", score: 7.5, col: T.c6, tip: "Irving Fisher (7,5/10): Chuyển hóa FCF tốt nhưng giá trị hợp lý rất nhạy với bội số EV/EBITA và khả năng giữ biên trên 20%." },
+        { name: "Philip Fisher", sub: "Electrification +70%, Infinitus DC, JV Mitsubishi 51% & ABB Way", score: 8.5, col: T.c2, tip: "P. Fisher (8,5/10): Thương mại hóa R&D xuất sắc ở AI Data Center & năng lực thực thi phi tập trung của CEO Morten Wierod." },
+        { name: "Warren Buffett", sub: "ROCE tinh hoa 29,9% & hào chuyển đổi vs. rủi ro tích hợp Rotork $5,5B", score: 8.0, col: T.c3, tip: "Buffett (8,0/10): Sức mạnh định giá và ROCE 29,9% dưới bảo trợ Investor AB (~14,6%); giám sát tiêu hóa M&A Rotork." },
+        { name: "Charlie Munger", sub: "Động lực ABB Way tốt vs. Trung Quốc cấm bán Robotics (~30% DT)", score: 7.0, col: T.c4, tip: "Munger (7,0/10): Lệnh cấm của Bắc Kinh nhắm vào thương vụ SoftBank Robotics phơi bày rủi ro địa chính trị và hưng phấn quá mức." },
+        { name: "Peter Lynch", sub: "Electrification Stalwart · BtB 1,24x · $32,26B Backlog · AI Power", score: 8.0, col: T.c5, tip: "Lynch (8,0/10): Cổ phiếu bán xẻng cuốc hạ tầng điện AI với Backlog $32,26B và Guidance biên EBITA >=270 bps." },
+        { name: "Ray Dalio", sub: "Hưởng lợi siêu chu kỳ điện & 0,2x nợ vs. tách rời công nghệ Mỹ-Trung", score: 7.5, col: T.warning, tip: "Dalio (7,5/10): Đứng đúng siêu chu kỳ năng lượng/AI và miễn nhiễm lãi suất cao nhờ nợ 0,2x, nhưng chịu rủi ro địa chính trị TQ." },
+        { name: "Morgan Housel", sub: "Sống sót tuyệt đối ($3,7B 9M FCF) nhưng 52W 57-89 CHF khá rộng", score: 7.3, col: T.success, tip: "Housel (7,3/10): Đệm tài chính và Investor AB cho phép giữ dài hạn, nhưng cần giải ngân chia đợt để giữ dư địa sai số." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 38 + idx * 65;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="58" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 18}" text-anchor="end" fill="${lg.col}" font-size="12" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 25}" width="${barW}" height="6.5" rx="3.25" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 25}" width="${fillW.toFixed(1)}" height="6.5" rx="3.25" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 47}" fill="${T.muted}" font-size="9.0">${esc(lg.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 566;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 23}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger, Kỷ luật Lynch/Housel &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Lệnh cấm SoftBank Robotics tại Trung Quốc (~30% DT)", desc: "Nếu carve-out/spin-off thất bại, mất dòng tiền ~$4,8B đối ứng cho Rotork." },
+        { code: "NB2", col: T.error, title: "Biên an toàn mỏng ở ~19x EV/Op EBITA", desc: "Lợi suất cổ tức ~1,32%; thị trường đã phản ánh biên kỷ lục 20,8% vào giá." },
+        { code: "NB3", col: T.warning, title: "Chu kỳ Capex Data Center (+70% Electrification)", desc: "Đơn hàng 3 chữ số dễ hụt hơi nếu Big Tech giãn tiến độ đầu tư AI năm 2027." },
+        { code: "NB4", col: T.warning, title: "Áp lực Tích hợp Rotork ($5,5B) &amp; Nhiễu GAAP", desc: "Chi $5,5B tiền mặt và nhiễu FX hedge tiếp tục thử thách EPS báo cáo." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 38 + idx * 58;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="40" height="52" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 34}" y="${y + 30}" text-anchor="middle" fill="${nb.col}" font-size="11" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 19}" fill="${T.fg}" font-size="10.8" font-weight="700">${nb.title}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 39}" fill="${T.muted}" font-size="9.2">${nb.desc}</text>`;
+        out += `</g>`;
+      });
+
+      const lyBox = ry + 272;
+      out += `<rect x="${rx + 14}" y="${lyBox}" width="${rw - 28}" height="122" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 19}" fill="${T.primary}" font-size="10.8" font-weight="800">KỶ LUẬT SỞ HỮU (LYNCH, DALIO &amp; HOUSEL)</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 38}" fill="${T.fg}" font-size="9.7">· Lynch: Electrification Stalwart; nắm giữ khi BtB &gt;1,05x &amp; biên Electrification &gt;24%.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 55}" fill="${T.fg}" font-size="9.7">· Investor AB (~14,6%): Neo chiến lược dài hạn bảo trợ kỷ luật vốn (ROCE 29,9%).</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 77}" fill="${T.fg}" font-size="9.7">· Dalio Macro: Miễn nhiễm lãi suất cao (0,2x nợ) nhưng nhạy tách rời công nghệ Mỹ-TQ.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 94}" fill="${T.fg}" font-size="9.7">· Housel Margin of Safety: Không ngoại suy +70% Orders; chia đợt mua quanh nhịp rung lắc.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 112}" fill="${T.muted}" font-size="9.3" font-weight="600">· Đồng thuận Phố Wall: 81,00 - 82,64 CHF (~991 - 1.011 SEK) vs. nền 71,00 CHF / 869,40 SEK.</text>`;
+
+      const fy = ry + 404;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="148" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 21}" fill="${T.error}" font-size="11" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 43}" fill="${T.fg}" font-size="9.8">1. Hủy thương vụ Robotics không tìm được lối ra, thu hồi &lt;$3,5B &amp; Net Debt/EBITDA &gt;1,5x.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 65}" fill="${T.fg}" font-size="9.8">2. Book-to-Bill Tập đoàn rơi dưới 1,00x trong 2 quý liên tiếp hoặc Orders Electrification âm.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 87}" fill="${T.fg}" font-size="9.8">3. Biên Op EBITA Electrification thủng mốc 22,5% hoặc biên Tập đoàn trượt dưới 18,5%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 109}" fill="${T.fg}" font-size="9.8">4. ROCE Tập đoàn rơi xuống dưới 20% sau khi hợp nhất Rotork plc (~$5,5B).</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 133}" fill="${T.muted}" font-size="9.5" font-weight="600">Theo dõi sát: Tiến độ China carve-out / spin-off Robotics &amp; nhịp đặt hàng AI Data Center Q4/26.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 460;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* ABB INTERACTIVE VALUATION SIMULATOR */
+    const SHARES_M = 1817;
+    const BASE_NET_DEBT_B = 1.80;
+    const FX_USD_SEK = 10.38;
+    const FX_CHF_SEK = 12.23;
+    const BASE_CHF = 71.00;
+    const BASE_SEK = 869.40;
+
+    const simPairs = [
+      ["rng-rev", "sim-rev"],
+      ["rng-margin", "sim-margin"],
+      ["rng-mult", "sim-mult"],
+      ["rng-robotics", "sim-robotics"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const rev = Math.max(10, parseFloat(document.getElementById("sim-rev").value) || 38.80);
+      const margin = Math.max(5, parseFloat(document.getElementById("sim-margin").value) || 20.8);
+      const mult = Math.max(5, parseFloat(document.getElementById("sim-mult").value) || 21.3);
+      const robRaw = parseFloat(document.getElementById("sim-robotics").value);
+      const robotics = Number.isNaN(robRaw) ? 4.80 : Math.max(0, robRaw);
+
+      document.getElementById("lbl-rev").textContent = "$" + fmtNum(rev, 2) + "B";
+      document.getElementById("lbl-margin").textContent = fmtNum(margin, 1) + "%";
+      document.getElementById("lbl-mult").textContent = fmtNum(mult, 1) + "x";
+      document.getElementById("lbl-robotics").textContent = "$" + fmtNum(robotics, 2) + "B";
+
+      const opEbitaB = rev * (margin / 100);
+      const coreEvB = opEbitaB * mult;
+      const eqValB = coreEvB - BASE_NET_DEBT_B + robotics;
+      const usdPerSh = (eqValB * 1000) / SHARES_M;
+      const sekPerSh = usdPerSh * FX_USD_SEK;
+      const chfPerSh = sekPerSh / FX_CHF_SEK;
+
+      const chfUpside = ((chfPerSh / BASE_CHF) - 1) * 100;
+      const sekUpside = ((sekPerSh / BASE_SEK) - 1) * 100;
+
+      document.getElementById("out-ev").textContent = "$" + fmtNum(opEbitaB, 2) + "B | $" + fmtNum(coreEvB, 1) + "B";
+      document.getElementById("out-ev-sub").textContent = "Tại bội số " + fmtNum(mult, 1) + "x EV/Op EBITA";
+
+      document.getElementById("out-eq").textContent = "$" + fmtNum(eqValB, 1) + "B ($" + fmtNum(usdPerSh, 2) + ")";
+      document.getElementById("out-eq-sub").textContent = "Trừ $" + fmtNum(BASE_NET_DEBT_B, 1) + "B Net Debt + $" + fmtNum(robotics, 2) + "B Robotics";
+
+      const chfEl = document.getElementById("out-chf");
+      chfEl.textContent = fmtNum(chfPerSh, 2) + " CHF (" + (chfUpside >= 0 ? "+" : "") + fmtNum(chfUpside, 1) + "%)";
+      chfEl.className = "sim-kpi-val " + (chfUpside >= 10 ? "text-pos" : (chfUpside >= -5 ? "text-warn" : "text-neg"));
+
+      const sekEl = document.getElementById("out-sek");
+      sekEl.textContent = fmtNum(sekPerSh, 1) + " SEK (" + (sekUpside >= 0 ? "+" : "") + fmtNum(sekUpside, 1) + "%)";
+      sekEl.className = "sim-kpi-val " + (sekUpside >= 10 ? "text-pos" : (sekUpside >= -5 ? "text-warn" : "text-neg"));
+
+      let verdict = "TRUNG LẬP / ĐỊNH GIÁ HỢP LÝ";
+      let vColor = "var(--warning)";
+      if (chfUpside >= 12) {
+        verdict = "HẤP DẪN (+BIÊN AN TOÀN) - Nằm trong/vượt vùng mục tiêu Phố Wall 81,00-82,64 CHF";
+        vColor = "var(--success)";
+      } else if (chfUpside <= -8) {
+        verdict = "CHIẾT KHẤU RỦI RO CAO - Biên hoặc bội số co hẹp / thất thoát giá trị Robotics tại TQ";
+        vColor = "var(--error)";
+      }
+      document.getElementById("sim-verdict").innerHTML =
+        `<strong>Kết luận Mô phỏng:</strong> <span style="color:${vColor};font-weight:700">${verdict}</span> · Trên quy mô ~$${fmtNum(rev, 2)}B doanh thu, mỗi <strong>100 bps</strong> biên Op EBITA thay đổi làm biến động <strong>±$${fmtNum(rev * 0.01 * mult, 2)}B Core EV</strong> (~±$${fmtNum((rev * 0.01 * mult * 1000) / SHARES_M, 2)}/cp).`;
+    }
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    simPairs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") setSimValues({ rev: 38.80, margin: 20.8, mult: 21.3, robotics: 4.80 });
+        else if (p === "current") setSimValues({ rev: 38.80, margin: 20.8, mult: 18.5, robotics: 4.80 });
+        else if (p === "bull") setSimValues({ rev: 43.00, margin: 22.0, mult: 22.5, robotics: 5.40 });
+        else if (p === "bear") setSimValues({ rev: 37.00, margin: 19.0, mult: 15.5, robotics: 3.10 });
+      });
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      setSimValues({ rev: 38.80, margin: 20.8, mult: 21.3, robotics: 4.80 });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      render13F(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "abb-q3-2026-industrials-dashboard.png"],
+        ["svg-d2", "abb-accounting-cashflow-audit.png"],
+        ["svg-d3", "abb-business-areas-q3-2026.png"],
+        ["svg-d4", "abb-ma-geopolitical-risk.png"],
+        ["svg-13f", "abb-institutional-holders-13f.png"],
+        ["svg-legend", "abb-8-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    const tocLinks = Array.from(document.querySelectorAll(".toc-list a"));
+    const tocTargets = tocLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    function updateTocActive() {
+      let current = tocTargets[0];
+      const offset = 120;
+      for (const el of tocTargets) {
+        if (el.getBoundingClientRect().top <= offset) current = el;
+      }
+      tocLinks.forEach(a => {
+        a.classList.toggle("toc-active", current && a.getAttribute("href") === "#" + current.id);
+      });
+    }
+    window.addEventListener("scroll", updateTocActive, { passive: true });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+    updateTocActive();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key":"abb","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"abb","ticker":"ABB","symbol":"ABB.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":874.2,"prevClose":858,"changeAbs":16.2,"changePct":1.89,"quoteEpoch":1796313078,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":665,"week52High":1058.5,"basePrice":869.4,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.55},"googl":null,"abbn":{"key":"abbn","ticker":"ABBN","symbol":"ABBN.SW","exchange":"SIX Swiss","currency":"CHF","price":71.66,"prevClose":70.32,"changeAbs":1.34,"changePct":1.91,"quoteEpoch":1796312200,"quoteTimeCET":"03/12/2026 16:36 CET","quoteTimeLocal":"03/12/2026 16:36 CET","quoteHourLocal":"16:36 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":57,"week52High":89.14,"basePrice":71,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.93}};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), 2);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) {
+      var prevStr = fmtMoney(q.prevClose, q.currency, false);
+      if (q.key === 'goog' && googlQ) {
+        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else if (q.key === 'abb' && abbnQ) {
+        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else {
+        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
+      }
+    }
+    if (elDot) {
+      elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    }
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) {
+      elSess.textContent = q.exchange === 'Nasdaq Stockholm' ? (q.sessionStatus + ' ' + q.exchange) : (q.quoteHourLocal + ' · ' + q.sessionStatus + ' ' + q.exchange);
+    }
+    if (el52w) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

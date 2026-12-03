@@ -429,6 +429,104 @@
       font-size: 13.5px;
     }
     .guide-steps li { margin-bottom: 6px; }
+    .wl-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 24px;
+      box-shadow: var(--shadow);
+    }
+    .wl-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .wl-head h2 {
+      margin: 0;
+      font-size: 17px;
+      color: var(--primary);
+    }
+    .wl-stats-badge {
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .wl-bar {
+      width: 100%;
+      height: 10px;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      overflow: hidden;
+      margin: 8px 0 12px;
+    }
+    .wl-bar-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--primary), var(--success));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+    .wl-details summary {
+      cursor: pointer;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: var(--fg);
+      user-select: none;
+      padding: 6px 0;
+    }
+    .wl-sector-grid {
+      margin-top: 12px;
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 820px) {
+      .wl-sector-grid { grid-template-columns: 1fr; }
+    }
+    .wl-sector-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .wl-sector-title {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+    .wl-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .wl-pill {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      background: var(--bg-card);
+      color: var(--muted);
+    }
+    .wl-pill.done {
+      background: var(--success-soft);
+      border-color: var(--success);
+      color: var(--success);
+      font-weight: 700;
+    }
+    .wl-pill.done:hover {
+      opacity: 0.85;
+    }
     code {
       background: var(--bg-subtle);
       border: 1px solid var(--border);
@@ -447,7 +545,7 @@
     <div class="topbar-inner">
       <div class="brand">
         <span class="badge">THƯ VIỆN CỔ PHIẾU</span>
-        <span class="brand-title">Báo cáo Tài chính, Quản trị &amp; Kiểm toán 8 Huyền thoại + Sub-Sector (9 Mã)</span>
+        <span class="brand-title">Báo cáo Tài chính, Quản trị, Quỹ 13F &amp; Kiểm toán 8 Huyền thoại (13 Mã Deep-Dive)</span>
       </div>
       <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
     </div>
@@ -457,19 +555,19 @@
     <section class="hero">
       <h1>THƯ VIỆN PHÂN TÍCH CỔ PHIẾU - MỸ (NASDAQ/NYSE) &amp; THỤY ĐIỂN (STOCKHOLM)</h1>
       <p class="hero-sub">
-        Tập hợp 9 báo cáo chuyên sâu Q3/Q4 2026 hoàn toàn độc lập (100% HTML/SVG nội tuyến), tích hợp Kiểm toán 8 Huyền thoại (Graham, I. Fisher, P. Fisher, Buffett, Munger, Lynch, Dalio, Housel) &amp; Đặc thù Ngành/Sub-sector, tương thích trực tiếp GitHub Pages và đọc offline.
+        Tập hợp 13 báo cáo Deep-Dive Q3/Q4 2026 hoàn toàn độc lập (100% HTML/SVG nội tuyến), tích hợp Kiểm toán 8 Huyền thoại (Graham, I. Fisher, P. Fisher, Buffett, Munger, Lynch, Dalio, Housel), Đặc thù Ngành/Sub-sector và theo dõi Quỹ lớn / Form 13F, triển khai trực tiếp trên GitHub Pages và đọc offline.
       </p>
       <div class="hero-stats">
-        <span class="chip">Tổng cộng: 9 Cổ phiếu</span>
-        <span class="chip">Sàn Mỹ (NASDAQ/NYSE): 5 mã</span>
-        <span class="chip">Sàn Thụy Điển (Stockholm): 4 mã</span>
-        <!-- HUB_TOP_CHIP_START --><span class="chip" id="hub-top-date-chip">Cập nhật giá: 03/12/2026 14:07 CET</span><!-- HUB_TOP_CHIP_END -->
+        <span class="chip">Đã xuất bản: 13 / 131 Công ty Watchlist</span>
+        <span class="chip">Sàn Mỹ (NASDAQ/NYSE): 7 mã</span>
+        <span class="chip">Sàn Thụy Điển (Stockholm): 6 mã</span>
+        <!-- HUB_TOP_CHIP_START --><span class="chip" id="hub-top-date-chip">Cập nhật giá: 03/12/2026 16:51 CET</span><!-- HUB_TOP_CHIP_END -->
         <span class="chip">Chuẩn 8 Huyền thoại + Sub-Sector (Mục 9)</span>
       </div>
       <div class="price-sync-bar">
         <div class="price-sync-info">
           <span class="status-dot live"></span>
-          <strong><!-- HUB_SYNC_TIME_START --><span id="hub-price-synced-at">Cập nhật giá gần nhất: 03/12/2026 14:07 CET</span><!-- HUB_SYNC_TIME_END --></strong>
+          <strong><!-- HUB_SYNC_TIME_START --><span id="hub-price-synced-at">Cập nhật giá gần nhất: 03/12/2026 16:51 CET</span><!-- HUB_SYNC_TIME_END --></strong>
           <span class="price-sync-note">Mỹ chốt phiên theo 22:00 CET (16:00 EST) · Thụy Điển (Nasdaq Stockholm) cập nhật theo giờ CET.</span>
         </div>
         <div class="price-sync-actions">
@@ -481,16 +579,17 @@
 
     <section class="controls-bar">
       <div class="search-wrap">
-        <input id="hub-search" type="search" placeholder="Tìm theo mã (NVDA, OSCR, LUMI...), tên công ty hoặc chủ đề (HBM4, Vicuña, Peter Lynch)..." />
+        <input id="hub-search" type="search" placeholder="Tìm theo mã (NVDA, UNH, JPM, SAND, ABB...), tên công ty hoặc chủ đề (13F, Vicuña, Peter Lynch)..." />
       </div>
       <div class="filter-pills">
-        <button class="btn btn-active filter-btn" data-filter="all" type="button">Tất cả (9)</button>
-        <button class="btn filter-btn" data-filter="us" type="button">Mỹ - NASDAQ/NYSE (5)</button>
-        <button class="btn filter-btn" data-filter="se" type="button">Thụy Điển - Stockholm (4)</button>
-        <button class="btn filter-btn" data-filter="ai" type="button">AI, Bán dẫn &amp; Insurtech</button>
-        <button class="btn filter-btn" data-filter="ind" type="button">Công nghiệp &amp; Khoáng sản</button>
+        <button class="btn btn-active filter-btn" data-filter="all" type="button">Tất cả (13)</button>
+        <button class="btn filter-btn" data-filter="us" type="button">Mỹ - NASDAQ/NYSE (7)</button>
+        <button class="btn filter-btn" data-filter="se" type="button">Thụy Điển - Stockholm (6)</button>
+        <button class="btn filter-btn" data-filter="ai" type="button">AI &amp; Bán dẫn (4)</button>
+        <button class="btn filter-btn" data-filter="fin" type="button">Y tế &amp; Tài chính (3)</button>
+        <button class="btn filter-btn" data-filter="ind" type="button">Công nghiệp &amp; Khoáng sản (6)</button>
       </div>
-      <span id="hub-count">Đang hiển thị 9 / 9 báo cáo</span>
+      <span id="hub-count">Đang hiển thị 13 / 13 báo cáo</span>
     </section>
 
     <section id="hub-grid" class="grid">
@@ -508,9 +607,9 @@
             </div>
             <!-- PRICE_BOX_nvda_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">$151,72</span><span class="price-chg neg">-3,00% (-$4,70)</span></div>
-  <div class="price-time"><span class="status-dot closed"></span><span>02/12/2026 22:00 CET (16:00 EST · Đóng cửa phiên NASDAQ)</span></div>
-  <div class="price-sub">52W: $124,50 - $243,37 · Nền 29/11: $150,49 (+0,8%)</div>
+  <div class="price-main-row"><span class="price-val">$149,05</span><span class="price-chg neg">-1,76% (-$2,67)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NASDAQ)</span></div>
+  <div class="price-sub">52W: $124,50 - $243,37 · Nền 29/11: $150,49 (-1,0%)</div>
 </div>
 <!-- PRICE_BOX_nvda_END -->
           </div>
@@ -543,9 +642,9 @@
             </div>
             <!-- PRICE_BOX_amzn_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">$262,47</span><span class="price-chg pos">0,00% (-$0,01)</span></div>
-  <div class="price-time"><span class="status-dot closed"></span><span>02/12/2026 22:00 CET (16:00 EST · Đóng cửa phiên NASDAQ)</span></div>
-  <div class="price-sub">52W: $196,00 - $287,20 · Nền 27/11: $254,12 (+3,3%)</div>
+  <div class="price-main-row"><span class="price-val">$257,90</span><span class="price-chg neg">-1,74% (-$4,57)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NASDAQ)</span></div>
+  <div class="price-sub">52W: $196,00 - $287,20 · Nền 27/11: $254,12 (+1,5%)</div>
 </div>
 <!-- PRICE_BOX_amzn_END -->
           </div>
@@ -578,9 +677,9 @@
             </div>
             <!-- PRICE_BOX_goog_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">$288,49</span><span class="price-chg neg">-2,73% (-$8,11)</span></div>
-  <div class="price-time"><span class="status-dot closed"></span><span>02/12/2026 22:00 CET (16:00 EST · Đóng cửa phiên NASDAQ)</span></div>
-  <div class="price-sub">52W: $260,69 - $404,47 · Nền 27/11: $272,44 (+5,9%)</div>
+  <div class="price-main-row"><span class="price-val">$287,21</span><span class="price-chg neg">-0,44% (-$1,28)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NASDAQ)</span></div>
+  <div class="price-sub">52W: $260,69 - $404,47 · Nền 27/11: $272,44 (+5,4%)</div>
 </div>
 <!-- PRICE_BOX_goog_END -->
           </div>
@@ -590,7 +689,7 @@
         </div>
         <div class="card-metrics">
           <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">14,2x - 14,5x</div></div>
-          <div class="metric-cell"><div class="metric-k">GOOGL</div><!-- GOOGL_CELL_START --><div class="metric-v" data-googl-val>$291,63 (-2,78%)</div><!-- GOOGL_CELL_END --></div>
+          <div class="metric-cell"><div class="metric-k">GOOGL</div><!-- GOOGL_CELL_START --><div class="metric-v" data-googl-val>$290,67 (-0,33%)</div><!-- GOOGL_CELL_END --></div>
           <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">$405,31 (+48,7%)</div></div>
         </div>
         <div class="card-foot">
@@ -613,9 +712,9 @@
             </div>
             <!-- PRICE_BOX_mu_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">$719,51</span><span class="price-chg neg">-1,65% (-$12,07)</span></div>
-  <div class="price-time"><span class="status-dot closed"></span><span>02/12/2026 22:00 CET (16:00 EST · Đóng cửa phiên NASDAQ)</span></div>
-  <div class="price-sub">52W: $221,69 - $1.255,00 · Nền 28/11: $645,00 (+11,6%)</div>
+  <div class="price-main-row"><span class="price-val">$753,75</span><span class="price-chg pos">+4,76% (+$34,24)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NASDAQ)</span></div>
+  <div class="price-sub">52W: $221,69 - $1.255,00 · Nền 28/11: $645,00 (+16,9%)</div>
 </div>
 <!-- PRICE_BOX_mu_END -->
           </div>
@@ -635,7 +734,7 @@
       </article>
 
       <!-- 4b. OSCR -->
-      <article class="stock-card" data-price-key="oscr" data-market="us" data-group="ai" data-keywords="oscr oscar health nyse aca mlr oswell ichra dcf bertolini peter lynch turnaround">
+      <article class="stock-card" data-price-key="oscr" data-market="us" data-group="fin" data-keywords="oscr oscar health nyse aca mlr oswell ichra dcf bertolini peter lynch turnaround">
         <div>
           <div class="card-top">
             <div>
@@ -648,9 +747,9 @@
             </div>
             <!-- PRICE_BOX_oscr_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">$25,22</span><span class="price-chg pos">+0,20% (+$0,05)</span></div>
-  <div class="price-time"><span class="status-dot closed"></span><span>02/12/2026 22:00 CET (16:00 EST · Đóng cửa phiên NYSE)</span></div>
-  <div class="price-sub">52W: $10,69 - $38,50 · Nền 01/12: $27,20 (-7,3%)</div>
+  <div class="price-main-row"><span class="price-val">$24,63</span><span class="price-chg neg">-2,34% (-$0,59)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NYSE)</span></div>
+  <div class="price-sub">52W: $10,69 - $38,50 · Nền 01/12: $27,20 (-9,5%)</div>
 </div>
 <!-- PRICE_BOX_oscr_END -->
           </div>
@@ -683,9 +782,9 @@
             </div>
             <!-- PRICE_BOX_saab_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">679,40 SEK</span><span class="price-chg pos">+2,52% (+16,70 SEK)</span></div>
-  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 14:07 CET · Trong phiên Stockholm</span></div>
-  <div class="price-sub">52W: 469,85 SEK - 748,80 SEK · Nền 28/11: 643,10 SEK (+5,6%)</div>
+  <div class="price-main-row"><span class="price-val">677,00 SEK</span><span class="price-chg pos">+2,16% (+14,30 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 469,85 SEK - 748,80 SEK · Nền 28/11: 643,10 SEK (+5,3%)</div>
 </div>
 <!-- PRICE_BOX_saab_END -->
           </div>
@@ -718,9 +817,9 @@
             </div>
             <!-- PRICE_BOX_lug_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">728,80 SEK</span><span class="price-chg pos">+4,89% (+34,00 SEK)</span></div>
-  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 14:06 CET · Trong phiên Stockholm</span></div>
-  <div class="price-sub">52W: 501,20 SEK - 916,50 SEK · Nền 28/11: 604,00 SEK (+20,7%)</div>
+  <div class="price-main-row"><span class="price-val">731,80 SEK</span><span class="price-chg pos">+5,33% (+37,00 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 501,20 SEK - 916,50 SEK · Nền 28/11: 604,00 SEK (+21,2%)</div>
 </div>
 <!-- PRICE_BOX_lug_END -->
           </div>
@@ -753,9 +852,9 @@
             </div>
             <!-- PRICE_BOX_mtrs_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">132,20 SEK</span><span class="price-chg neg">-2,79% (-3,80 SEK)</span></div>
-  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 14:06 CET · Trong phiên Stockholm</span></div>
-  <div class="price-sub">52W: 123,65 SEK - 212,40 SEK · Nền 29/11: 133,60 SEK (-1,1%)</div>
+  <div class="price-main-row"><span class="price-val">136,85 SEK</span><span class="price-chg pos">+0,62% (+0,85 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 123,65 SEK - 212,40 SEK · Nền 29/11: 133,60 SEK (+2,4%)</div>
 </div>
 <!-- PRICE_BOX_mtrs_END -->
           </div>
@@ -788,9 +887,9 @@
             </div>
             <!-- PRICE_BOX_lumi_START -->
 <div class="price-box">
-  <div class="price-main-row"><span class="price-val">186,20 SEK</span><span class="price-chg neg">-0,27% (-0,50 SEK)</span></div>
-  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 14:07 CET · Trong phiên Stockholm</span></div>
-  <div class="price-sub">52W: 158,45 SEK - 301,80 SEK · Nền 29/11: 172,55 SEK (+7,9%)</div>
+  <div class="price-main-row"><span class="price-val">192,95 SEK</span><span class="price-chg pos">+3,35% (+6,25 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 158,45 SEK - 301,80 SEK · Nền 29/11: 172,55 SEK (+11,8%)</div>
 </div>
 <!-- PRICE_BOX_lumi_END -->
           </div>
@@ -808,24 +907,184 @@
           <a class="open-btn" href="./lumi/index.html">Mở báo cáo →</a>
         </div>
       </article>
+
+      <!-- 9. UNH -->
+      <article class="stock-card" data-price-key="unh" data-market="us" data-group="fin" data-keywords="unh unitedhealth mcr optum 13f berkshire blackrock vanguard hemsley noel deveyddt doj health insurance">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">UNH</span>
+                <span class="mkt-pill">NYSE · Mỹ</span>
+                <span class="sector-pill">Bảo hiểm Y tế &amp; Optum</span>
+              </div>
+              <div class="company-name">UnitedHealth Group - Q3 FY26, Quản trị &amp; Quỹ 13F</div>
+            </div>
+            <!-- PRICE_BOX_unh_START -->
+<div class="price-box">
+  <div class="price-main-row"><span class="price-val">$365,09</span><span class="price-chg pos">+1,62% (+$5,84)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NYSE)</span></div>
+  <div class="price-sub">52W: $255,97 - $461,62 · Nền 03/12: $359,25 (+1,6%)</div>
+</div>
+<!-- PRICE_BOX_unh_END -->
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Chiến lược cắt giảm hội viên giữ biên (MCR Q3 88,4%, Adj EPS $4,69, nâng guidance >= $20,50). Soi dự phòng IBNR $610M, rủi ro DOJ, CEO Stephen Hemsley &amp; Form 13F Q3/26 (Berkshire thoát sạch 0 cp; BlackRock/Vanguard/Einhorn).
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">8 Huyền thoại</div><div class="metric-v text-pos">7,2 / 10</div></div>
+          <div class="metric-cell"><div class="metric-k">FY26E Fwd P/E</div><div class="metric-v">~17,5x (Cổ tức 2,58%)</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">~$457 - $474</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./unh/</code> · 13F Q3/26 + Mô phỏng MCR</span>
+          <a class="open-btn" href="./unh/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 10. JPM -->
+      <article class="stock-card" data-price-key="jpm" data-market="us" data-group="fin" data-keywords="jpm jpmorgan chase nii cet1 rotce casa 13f jamie dimon rohrbaugh petno marianne lake viking vanguard">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">JPM</span>
+                <span class="mkt-pill">NYSE · Mỹ</span>
+                <span class="sector-pill">Ngân hàng G-SIB</span>
+              </div>
+              <div class="company-name">JPMorgan Chase &amp; Co. - Q3 FY26, Kế nhiệm &amp; Quỹ 13F</div>
+            </div>
+            <!-- PRICE_BOX_jpm_START -->
+<div class="price-box">
+  <div class="price-main-row"><span class="price-val">$319,66</span><span class="price-chg neg">-1,67% (-$5,44)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET (10:51 EST · Trong phiên NYSE)</span></div>
+  <div class="price-sub">52W: $279,10 - $366,50 · Nền 03/12: $325,10 (-1,7%)</div>
+</div>
+<!-- PRICE_BOX_jpm_END -->
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Pháo đài NII $27,1B, CASA không kỳ hạn $655,1B, ROTCE 20% (21% adj), CET1 13,9%, NPL chỉ $4,97B (0,31% dư nợ). Kèm lộ trình kế nhiệm Jamie Dimon (Rohrbaugh &amp; Petno) và 13F Q3/26 (Vanguard 9,9%, BlackRock 7,7%, Viking Global).
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">8 Huyền thoại</div><div class="metric-v text-pos">7,5 / 10</div></div>
+          <div class="metric-cell"><div class="metric-k">P/TBV (TBV $112,64)</div><div class="metric-v">~2,89x</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">~$371 - $374 (+14%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./jpm/</code> · 13F Q3/26 + Mô phỏng P/TBV</span>
+          <a class="open-btn" href="./jpm/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 11. SAND -->
+      <article class="stock-card" data-price-key="sand" data-market="se" data-group="ind" data-keywords="sand sandvik stockholm mining machining tungsten ebita focf industrivarden swedbank blackrock alecta stefan widing johan molin">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">SAND</span>
+                <span class="mkt-pill se">Stockholm · Thụy Điển</span>
+                <span class="sector-pill">Khai khoáng &amp; Gia công</span>
+              </div>
+              <div class="company-name">Sandvik AB - Q3 FY26, Kiểm toán Tungsten &amp; Quỹ Bắc Âu</div>
+            </div>
+            <!-- PRICE_BOX_sand_START -->
+<div class="price-box">
+  <div class="price-main-row"><span class="price-val">347,50 SEK</span><span class="price-chg pos">+1,70% (+5,80 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 284,10 SEK - 413,10 SEK · Nền 03/12: 343,30 SEK (+1,2%)</div>
+</div>
+<!-- PRICE_BOX_sand_END -->
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Đơn hàng +17% hữu cơ, doanh thu 37,73B SEK (+25% hữu cơ), biên Adj EBITA kỷ lục 22,5% (có yếu tố thời điểm giá Tungsten) &amp; FOCF 7,17B SEK (nợ ròng/EBITDA 0,9x). Cổ đông neo AB Industrivärden (~15%), 1 cổ phiếu 1 quyền biểu quyết.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">8 Huyền thoại</div><div class="metric-v text-pos">7,4 / 10</div></div>
+          <div class="metric-cell"><div class="metric-k">Nợ ròng / EBITDA</div><div class="metric-v text-pos">0,9x (Cổ tức 6 SEK)</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">370 - 415 SEK</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./sand/</code> · Quỹ Neo + Mô phỏng EV/EBITA</span>
+          <a class="open-btn" href="./sand/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 12. ABB -->
+      <article class="stock-card" data-price-key="abb" data-market="se" data-group="ind" data-keywords="abb abbn stockholm zurich electrification data center robotics softbank rotork investor ab ubs blackrock wierod voser">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">ABB / ABBN</span>
+                <span class="mkt-pill se">Stockholm · Zurich</span>
+                <span class="sector-pill">Điện khí hóa &amp; Tự động hóa</span>
+              </div>
+              <div class="company-name">ABB Ltd - Q3 FY26, Data Center &amp; Thương vụ Robotics</div>
+            </div>
+            <!-- PRICE_BOX_abb_START -->
+<div class="price-box">
+  <div class="price-main-row"><span class="price-val">874,20 SEK</span><span class="price-chg pos">+1,89% (+16,20 SEK)</span></div>
+  <div class="price-time"><span class="status-dot live"></span><span>03/12/2026 16:51 CET · Trong phiên Stockholm</span></div>
+  <div class="price-sub">52W: 665,00 SEK - 1.058,50 SEK · Nền 03/12: 869,40 SEK (+0,6%)</div>
+</div>
+<!-- PRICE_BOX_abb_END -->
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Đơn hàng kỷ lục $12,06B (+40% YoY; Electrification +70% nhờ Data Center), Backlog $32,3B, ROCE 29,9%, nợ ròng/EBITDA ~0,2x. Phân tích rủi ro Trung Quốc chặn thương vụ bán Robotics $5,38B cho SoftBank, thâu tóm Rotork &amp; Investor AB (~14,6%).
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">8 Huyền thoại</div><div class="metric-v text-pos">7,6 / 10</div></div>
+          <div class="metric-cell"><div class="metric-k">ABBN (SIX CHF)</div><!-- ABBN_CELL_START --><div class="metric-v" data-abbn-val>71,66 CHF (+1,91%)</div><!-- ABBN_CELL_END --></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">81 - 82,6 CHF (~1.000 SEK)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./abb/</code> · Investor AB + Mô phỏng M&amp;A</span>
+          <a class="open-btn" href="./abb/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
     </section>
 
     <div id="empty-state" class="empty-state">
-      Không tìm thấy mã cổ phiếu phù hợp với từ khóa hoặc bộ lọc hiện tại. Bấm <strong>Tất cả (9)</strong> hoặc xóa ô tìm kiếm để xem lại toàn bộ thư viện.
+      Không tìm thấy mã cổ phiếu phù hợp với từ khóa hoặc bộ lọc hiện tại. Bấm <strong>Tất cả (13)</strong> hoặc xóa ô tìm kiếm để xem lại toàn bộ thư viện.
     </div>
+
+    <section class="wl-card" id="watchlist-progress-card">
+      <div class="wl-head">
+        <h2>Tiến độ Deep-Dive Toàn bộ Watchlist (Từng cổ phiếu theo chuẩn 8 Huyền thoại + Quỹ 13F)</h2>
+        <span class="wl-stats-badge" id="wl-badge">13 / 131 Công ty Niêm yết (9,9%) · +4 Chưa niêm yết</span>
+      </div>
+      <div class="wl-bar">
+        <div class="wl-bar-fill" id="wl-bar-fill" style="width:9.92%;"></div>
+      </div>
+      <p style="margin:0 0 8px;font-size:13px;color:var(--muted);" id="wl-summary-text">
+        Từ danh mục 143 mã cổ phiếu niêm yết trong <code>watchlist_seed.json</code> (tương ứng <strong>131 công ty độc lập</strong> sau khi gộp 12 cặp niêm yết kép/ADR Mỹ-Châu Âu, cộng thêm 4 công ty chưa niêm yết: SpaceX, Figma, Anthropic, Klarna), hiện đã hoàn thành Deep-Dive <strong>13 công ty</strong> và còn <strong>118 công ty</strong> trong hàng đợi triển khai từng đợt.
+      </p>
+      <details class="wl-details">
+        <summary>Xem danh sách chi tiết 131 công ty Watchlist theo 11 nhóm ngành (Đã xong 13 · Đang chờ 118)</summary>
+        <div class="wl-sector-grid" id="wl-sector-grid">
+          <div class="wl-sector-box">Đang tải dữ liệu tiến độ từ <code>./data/watchlist_progress.json</code>...</div>
+        </div>
+      </details>
+    </section>
 
     <section class="guide-card">
       <h2>Cách đưa toàn bộ Thư viện này lên GitHub Pages (Miễn phí, 1 Link gốc duy nhất)</h2>
       <ol class="guide-steps">
         <li>Tạo một Repository mới ở chế độ <strong>Public</strong> tại <strong>github.com/new</strong> (ví dụ đặt tên <code>thu-vien-co-phieu</code>).</li>
-        <li>Trên giao diện web GitHub, chọn <strong>Add file -&gt; Upload files</strong>, sau đó kéo thả toàn bộ nội dung bên trong thư mục <code>thu-vien-co-phieu</code> (gồm <code>index.html</code>, <code>.nojekyll</code>, <code>README.md</code> và 9 thư mục con <code>nvda</code>, <code>amzn</code>, <code>goog</code>, <code>mu</code>, <code>oscr</code>, <code>saab</code>, <code>lug</code>, <code>mtrs</code>, <code>lumi</code>) rồi bấm <strong>Commit changes</strong>.</li>
+        <li>Trên giao diện web GitHub, chọn <strong>Add file -&gt; Upload files</strong>, sau đó kéo thả toàn bộ nội dung bên trong thư mục <code>thu-vien-co-phieu</code> (gồm <code>index.html</code>, <code>.nojekyll</code>, <code>README.md</code>, <code>data/</code> và 13 thư mục con <code>nvda</code>, <code>amzn</code>, <code>goog</code>, <code>mu</code>, <code>oscr</code>, <code>saab</code>, <code>lug</code>, <code>mtrs</code>, <code>lumi</code>, <code>unh</code>, <code>jpm</code>, <code>sand</code>, <code>abb</code>) rồi bấm <strong>Commit changes</strong>.</li>
         <li>Vào <strong>Settings -&gt; Pages</strong> của kho -&gt; mục <strong>Branch</strong> chọn <code>main</code> và <code>/ (root)</code> -&gt; bấm <strong>Save</strong>.</li>
         <li>Sau 1-2 phút, thư viện sẽ hoạt động vĩnh viễn tại địa chỉ <code>https://&lt;ten-github-cua-ban&gt;.github.io/thu-vien-co-phieu/</code> (và luôn có nút <strong>&lt;- Thư viện Cổ phiếu</strong> ở góc dưới bên trái trong mỗi bài để quay về trang chủ).</li>
       </ol>
     </section>
   </main>
 
-  <script id="price-snapshot-data" type="application/json">{"fetchedAtEpoch":1796303269,"fetchedAtCET":"03/12/2026 14:07 CET","source":"Yahoo Finance (v8/finance/chart)","quotes":{"oscr":{"key":"oscr","ticker":"OSCR","symbol":"OSCR","exchange":"NYSE","currency":"USD","price":25.22,"prevClose":25.17,"changeAbs":0.05,"changePct":0.2,"quoteEpoch":1796245202,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":10.69,"week52High":38.5,"basePrice":27.2,"baseDate":"01/12/2026","baseLabel":"01/12","vsBasePct":-7.28},"nvda":{"key":"nvda","ticker":"NVDA","symbol":"NVDA","exchange":"NASDAQ","currency":"USD","price":151.72,"prevClose":156.42,"changeAbs":-4.7,"changePct":-3,"quoteEpoch":1796245200,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":124.5,"week52High":243.37,"basePrice":150.49,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":0.82},"goog":{"key":"goog","ticker":"GOOG","symbol":"GOOG","exchange":"NASDAQ","currency":"USD","price":288.49,"prevClose":296.6,"changeAbs":-8.11,"changePct":-2.73,"quoteEpoch":1796245201,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":260.69,"week52High":404.47,"basePrice":272.44,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.89},"googl":{"key":"googl","ticker":"GOOGL","symbol":"GOOGL","exchange":"NASDAQ","currency":"USD","price":291.63,"prevClose":299.975,"changeAbs":-8.345,"changePct":-2.78,"quoteEpoch":1796245201,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":262.73,"week52High":408.61,"basePrice":274.88,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":6.09},"amzn":{"key":"amzn","ticker":"AMZN","symbol":"AMZN","exchange":"NASDAQ","currency":"USD","price":262.47,"prevClose":262.48,"changeAbs":-0.01,"changePct":0,"quoteEpoch":1796245200,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":196,"week52High":287.2,"basePrice":254.12,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":3.29},"mu":{"key":"mu","ticker":"MU","symbol":"MU","exchange":"NASDAQ","currency":"USD","price":719.51,"prevClose":731.58,"changeAbs":-12.07,"changePct":-1.65,"quoteEpoch":1796245200,"quoteTimeCET":"02/12/2026 22:00 CET","quoteTimeLocal":"02/12/2026 16:00 EST","quoteHourLocal":"16:00 EST","sessionCode":"CLOSED","sessionStatus":"Đóng cửa phiên","week52Low":221.69,"week52High":1255,"basePrice":645,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":11.55},"saab":{"key":"saab","ticker":"SAAB B","symbol":"SAAB-B.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":679.4,"prevClose":662.7,"changeAbs":16.7,"changePct":2.52,"quoteEpoch":1796303250,"quoteTimeCET":"03/12/2026 14:07 CET","quoteTimeLocal":"03/12/2026 14:07 CET","quoteHourLocal":"14:07 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":469.85,"week52High":748.8,"basePrice":643.1,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":5.64},"lug":{"key":"lug","ticker":"LUG","symbol":"LUG.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":728.8,"prevClose":694.8,"changeAbs":34,"changePct":4.89,"quoteEpoch":1796303216,"quoteTimeCET":"03/12/2026 14:06 CET","quoteTimeLocal":"03/12/2026 14:06 CET","quoteHourLocal":"14:06 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":501.2,"week52High":916.5,"basePrice":604,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":20.66},"mtrs":{"key":"mtrs","ticker":"MTRS","symbol":"MTRS.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":132.2,"prevClose":136,"changeAbs":-3.8,"changePct":-2.79,"quoteEpoch":1796303207,"quoteTimeCET":"03/12/2026 14:06 CET","quoteTimeLocal":"03/12/2026 14:06 CET","quoteHourLocal":"14:06 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":123.65,"week52High":212.4,"basePrice":133.6,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":-1.05},"lumi":{"key":"lumi","ticker":"LUMI","symbol":"LUMI.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":186.2,"prevClose":186.7,"changeAbs":-0.5,"changePct":-0.27,"quoteEpoch":1796303241,"quoteTimeCET":"03/12/2026 14:07 CET","quoteTimeLocal":"03/12/2026 14:07 CET","quoteHourLocal":"14:07 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":158.45,"week52High":301.8,"basePrice":172.55,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":7.91}}}</script>
+  <script id="watchlist-snapshot-data" type="application/json">{"updated_at_cet":"03/12/2026 16:46 CET","source_watchlist":"watchlist_seed.json (Group 2 Equities)","raw_listed_tickers":143,"dual_listing_pairs":12,"total_unique_public":131,"completed_deep_dive":13,"remaining_queued":118,"unlisted_watch":[{"symbol":"SPCX","name":"SpaceX","category":"Công nghệ \u0026 AI"},{"symbol":"FIG","name":"Figma","category":"Phần mềm \u0026 Nền tảng"},{"symbol":"ANT","name":"Anthropic","category":"Phần mềm \u0026 Nền tảng"},{"symbol":"KLAR","name":"Klarna","category":"Tài chính \u0026 Ngân hàng"}],"sectors":[{"category":"Bán dẫn \u0026 Phần cứng","total":14,"done":3,"queued":11,"companies":[{"symbol":"AAPL","yf_ticker":"AAPL","name":"Apple Inc.","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NVDA","yf_ticker":"NVDA","name":"NVIDIA Corporation","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"done","slug":"nvda","has_13f":false,"score_8":7.1},{"symbol":"DELL","yf_ticker":"DELL","name":"Dell Technologies","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AVGO","yf_ticker":"AVGO","name":"Broadcom Inc.","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AMD","yf_ticker":"AMD","name":"Advanced Micro Devices","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MU","yf_ticker":"MU","name":"Micron Technology","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"done","slug":"mu","has_13f":false,"score_8":6.5},{"symbol":"SKHY","yf_ticker":"000660.KS","name":"SK hynix ADR","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"TSM","yf_ticker":"TSM","name":"Taiwan Semiconductor ADR","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LRCX","yf_ticker":"LRCX","name":"Lam Research","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AMAT","yf_ticker":"AMAT","name":"Applied Materials","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MRVL","yf_ticker":"MRVL","name":"Marvell Technology","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"QCOM","yf_ticker":"QCOM","name":"Qualcomm Inc.","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"INTC","yf_ticker":"INTC","name":"Intel Corporation","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MTRS","yf_ticker":"MTRS.ST","name":"Munters Group","category":"Bán dẫn \u0026 Phần cứng","alt_listings":[],"status":"done","slug":"mtrs","has_13f":false,"score_8":6.8}]},{"category":"Công nghệ \u0026 AI","total":8,"done":2,"queued":6,"companies":[{"symbol":"GOOG","yf_ticker":"GOOG","name":"Alphabet Inc.","category":"Công nghệ \u0026 AI","alt_listings":["GOOGL"],"status":"done","slug":"goog","has_13f":false,"score_8":7.6},{"symbol":"AMZN","yf_ticker":"AMZN","name":"Amazon.com Inc.","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"done","slug":"amzn","has_13f":false,"score_8":6.8},{"symbol":"MSFT","yf_ticker":"MSFT","name":"Microsoft Corporation","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"META","yf_ticker":"META","name":"Meta Platforms Inc.","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ORCL","yf_ticker":"ORCL","name":"Oracle Corporation","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"PLTR","yf_ticker":"PLTR","name":"Palantir Technologies","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CRWV","yf_ticker":"CRWV","name":"CoreWeave","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NBIS","yf_ticker":"NBIS","name":"Nebius Group","category":"Công nghệ \u0026 AI","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Phần mềm \u0026 Nền tảng","total":8,"done":0,"queued":8,"companies":[{"symbol":"DUOL","yf_ticker":"DUOL","name":"Duolingo Inc.","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ZM","yf_ticker":"ZM","name":"Zoom Communications","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SHOP","yf_ticker":"SHOP","name":"Shopify Inc.","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"GRAB","yf_ticker":"GRAB","name":"Grab Holdings","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ADBE","yf_ticker":"ADBE","name":"Adobe Inc.","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NOW","yf_ticker":"NOW","name":"ServiceNow Inc.","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CRM","yf_ticker":"CRM","name":"Salesforce Inc.","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"UBER","yf_ticker":"UBER","name":"Uber Technologies","category":"Phần mềm \u0026 Nền tảng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Y tế \u0026 Dược phẩm","total":13,"done":2,"queued":11,"companies":[{"symbol":"AZN","yf_ticker":"AZN","name":"AstraZeneca PLC","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LLY","yf_ticker":"LLY","name":"Eli Lilly and Co.","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NVO","yf_ticker":"NVO","name":"Novo Nordisk A/S (ADR)","category":"Y tế \u0026 Dược phẩm","alt_listings":["NOVOb"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ABBV","yf_ticker":"ABBV","name":"AbbVie Inc.","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"PFE","yf_ticker":"PFE","name":"Pfizer Inc.","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"JNJ","yf_ticker":"JNJ","name":"Johnson \u0026 Johnson","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"UNH","yf_ticker":"UNH","name":"UnitedHealth Group","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"done","slug":"unh","has_13f":true,"score_8":7.2},{"symbol":"ELV","yf_ticker":"ELV","name":"Elevance Health","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CNC","yf_ticker":"CNC","name":"Centene Corporation","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CI","yf_ticker":"CI","name":"The Cigna Group","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"OSCR","yf_ticker":"OSCR","name":"Oscar Health","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"done","slug":"oscr","has_13f":false,"score_8":7.3},{"symbol":"HUM","yf_ticker":"HUM","name":"Humana Inc.","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CVS","yf_ticker":"CVS","name":"CVS Health Corp.","category":"Y tế \u0026 Dược phẩm","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Tài chính \u0026 Ngân hàng","total":19,"done":1,"queued":18,"companies":[{"symbol":"DBKGn","yf_ticker":"DBK.DE","name":"Deutsche Bank AG","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"V","yf_ticker":"V","name":"Visa Inc.","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MA","yf_ticker":"MA","name":"Mastercard Inc.","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"JPM","yf_ticker":"JPM","name":"JPMorgan Chase \u0026 Co.","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"done","slug":"jpm","has_13f":true,"score_8":7.5},{"symbol":"C","yf_ticker":"C","name":"Citigroup Inc.","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"WFC","yf_ticker":"WFC","name":"Wells Fargo \u0026 Co.","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"BAC","yf_ticker":"BAC","name":"Bank of America","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AXP","yf_ticker":"AXP","name":"American Express","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SWEDa","yf_ticker":"SWED-A.ST","name":"Swedbank AB","category":"Tài chính \u0026 Ngân hàng","alt_listings":["SWDBY"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NDASE","yf_ticker":"NDA-SE.ST","name":"Nordea Bank Abp","category":"Tài chính \u0026 Ngân hàng","alt_listings":["NRDBY"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SHBa","yf_ticker":"SHB-A.ST","name":"Svenska Handelsbanken A","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SEBa","yf_ticker":"SEB-A.ST","name":"Skandinaviska Enskilda Banken A","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AVANZ","yf_ticker":"AZA.ST","name":"Avanza Bank Holding","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"DANSKE","yf_ticker":"DANSKE.CO","name":"Danske Bank A/S","category":"Tài chính \u0026 Ngân hàng","alt_listings":["DNKEY"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SOFI","yf_ticker":"SOFI","name":"SoFi Technologies","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"HOOD","yf_ticker":"HOOD","name":"Robinhood Markets","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"COIN","yf_ticker":"COIN","name":"Coinbase Global","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CRCL","yf_ticker":"CRCL","name":"Circle Internet (USDC)","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ETOR","yf_ticker":"ETOR","name":"eToro Group","category":"Tài chính \u0026 Ngân hàng","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Năng lượng \u0026 Dầu khí","total":8,"done":0,"queued":8,"companies":[{"symbol":"XOM","yf_ticker":"XOM","name":"Exxon Mobil Corp.","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CVX","yf_ticker":"CVX","name":"Chevron Corp.","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"COP","yf_ticker":"COP","name":"ConocoPhillips","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CNQ","yf_ticker":"CNQ","name":"Canadian Natural Resources","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AKER","yf_ticker":"AKER.OL","name":"Aker ASA","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AKRBP","yf_ticker":"AKRBP.OL","name":"Aker BP ASA","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"EQNR","yf_ticker":"EQNR","name":"Equinor ASA","category":"Năng lượng \u0026 Dầu khí","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SHELI","yf_ticker":"SHEL.L","name":"Shell plc","category":"Năng lượng \u0026 Dầu khí","alt_listings":["SHEL"],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Quốc phòng \u0026 An ninh","total":11,"done":1,"queued":10,"companies":[{"symbol":"RTX","yf_ticker":"RTX","name":"RTX Corporation","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LMT","yf_ticker":"LMT","name":"Lockheed Martin","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"RR","yf_ticker":"RR.L","name":"Rolls-Royce Holdings","category":"Quốc phòng \u0026 An ninh","alt_listings":["RYCEY"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"RHMG","yf_ticker":"RHM.DE","name":"Rheinmetall AG","category":"Quốc phòng \u0026 An ninh","alt_listings":["RNMBY"],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SAABb","yf_ticker":"SAAB-B.ST","name":"Saab AB","category":"Quốc phòng \u0026 An ninh","alt_listings":["SAABY"],"status":"done","slug":"saab","has_13f":false,"score_8":7.1},{"symbol":"KOG","yf_ticker":"KOG.OL","name":"Kongsberg Gruppen","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NTRS","yf_ticker":"NTRS","name":"Northern Trust Corp.","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LDOF","yf_ticker":"LDO.MI","name":"Leonardo S.p.A.","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"DAST","yf_ticker":"DSY.PA","name":"Dassault Systèmes","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"HAGG","yf_ticker":"HAG.DE","name":"Hensoldt AG","category":"Quốc phòng \u0026 An ninh","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"TCFP","yf_ticker":"HO.PA","name":"Thales S.A.","category":"Quốc phòng \u0026 An ninh","alt_listings":["THLLY"],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Công nghiệp \u0026 Ô tô","total":16,"done":2,"queued":14,"companies":[{"symbol":"VOLVb","yf_ticker":"VOLV-B.ST","name":"Volvo AB (Class B)","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AIR","yf_ticker":"AIR.PA","name":"Airbus SE","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"TSLA","yf_ticker":"TSLA","name":"Tesla Inc.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"BA","yf_ticker":"BA","name":"Boeing Co.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"GEV","yf_ticker":"GEV","name":"GE Vernova Inc.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ENR1n","yf_ticker":"ENR.DE","name":"Siemens Energy AG","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"GE","yf_ticker":"GE","name":"GE Aerospace","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"GD","yf_ticker":"GD","name":"General Dynamics","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CAT","yf_ticker":"CAT","name":"Caterpillar Inc.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"DE","yf_ticker":"DE","name":"Deere \u0026 Company","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"FSLR","yf_ticker":"FSLR","name":"First Solar Inc.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"GM","yf_ticker":"GM","name":"General Motors","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"F","yf_ticker":"F","name":"Ford Motor Co.","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ABB","yf_ticker":"ABB.ST","name":"ABB Ltd","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"done","slug":"abb","has_13f":true,"score_8":7.6},{"symbol":"ATCOb","yf_ticker":"ATCO-B.ST","name":"Atlas Copco AB (Class B)","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"SAND","yf_ticker":"SAND.ST","name":"Sandvik AB","category":"Công nghiệp \u0026 Ô tô","alt_listings":[],"status":"done","slug":"sand","has_13f":true,"score_8":7.4}]},{"category":"Khai khoáng \u0026 Kim loại","total":11,"done":2,"queued":9,"companies":[{"symbol":"SSABb","yf_ticker":"SSAB-B.ST","name":"SSAB AB (Class B)","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NUE","yf_ticker":"NUE","name":"Nucor Corp.","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"FCX","yf_ticker":"FCX","name":"Freeport-McMoRan","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LUN","yf_ticker":"LUMI.ST","name":"Lundin Mining Corp.","category":"Khai khoáng \u0026 Kim loại","alt_listings":["LUMIN"],"status":"done","slug":"lumi","has_13f":false,"score_8":7.4},{"symbol":"BOL","yf_ticker":"BOL.ST","name":"Boliden AB","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LUNG","yf_ticker":"LUG.ST","name":"Lundin Gold Inc.","category":"Khai khoáng \u0026 Kim loại","alt_listings":["LUG"],"status":"done","slug":"lug","has_13f":false,"score_8":7.6},{"symbol":"NEM","yf_ticker":"NEM","name":"Newmont Corp.","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"B","yf_ticker":"GOLD","name":"Barrick Gold Corp.","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MSA","yf_ticker":"MSA.TO","name":"Mineros S.A.","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MP","yf_ticker":"MP","name":"MP Materials Corp.","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"UAMY","yf_ticker":"UAMY","name":"United States Antimony","category":"Khai khoáng \u0026 Kim loại","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Tiêu dùng \u0026 Bán lẻ","total":16,"done":0,"queued":16,"companies":[{"symbol":"OREP","yf_ticker":"OR.PA","name":"L\u0027Oréal S.A.","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"EVOs","yf_ticker":"EVO.ST","name":"Evolution AB","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"APOTEA","yf_ticker":"APOTEA.ST","name":"Apotea AB","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AXFO","yf_ticker":"AXFO.ST","name":"Axfood AB","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"CLASb","yf_ticker":"CLAS-B.ST","name":"Clas Ohlson AB","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"RCL","yf_ticker":"RCL","name":"Royal Caribbean Group","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ANF","yf_ticker":"ANF","name":"Abercrombie \u0026 Fitch","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LULU","yf_ticker":"LULU","name":"Lululemon Athletica","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"MCD","yf_ticker":"MCD","name":"McDonald\u0027s Corp.","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"PEP","yf_ticker":"PEP","name":"PepsiCo Inc.","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"KO","yf_ticker":"KO","name":"The Coca-Cola Company","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"COST","yf_ticker":"COST","name":"Costco Wholesale","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"WMT","yf_ticker":"WMT","name":"Walmart Inc.","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"ABNB","yf_ticker":"ABNB","name":"Airbnb Inc.","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"BKNG","yf_ticker":"BKNG","name":"Booking Holdings","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"HD","yf_ticker":"HD","name":"The Home Depot","category":"Tiêu dùng \u0026 Bán lẻ","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]},{"category":"Hàng không","total":7,"done":0,"queued":7,"companies":[{"symbol":"FIA1S","yf_ticker":"FIA1S.HE","name":"Finnair Oyj","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"LHAG","yf_ticker":"LHA.DE","name":"Deutsche Lufthansa AG","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"UAL","yf_ticker":"UAL","name":"United Airlines Holdings","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"RYAAY","yf_ticker":"RYAAY","name":"Ryanair Holdings (ADR)","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"NAS","yf_ticker":"NAS.OL","name":"Norwegian Air Shuttle","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"DAL","yf_ticker":"DAL","name":"Delta Air Lines","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null},{"symbol":"AAL","yf_ticker":"AAL","name":"American Airlines Group","category":"Hàng không","alt_listings":[],"status":"queued","slug":null,"has_13f":false,"score_8":null}]}]}</script>
+  <script id="price-snapshot-data" type="application/json">{"fetchedAtEpoch":1796313111,"fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quotes":{"oscr":{"key":"oscr","ticker":"OSCR","symbol":"OSCR","exchange":"NYSE","currency":"USD","price":24.63,"prevClose":25.22,"changeAbs":-0.59,"changePct":-2.34,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":10.69,"week52High":38.5,"basePrice":27.2,"baseDate":"01/12/2026","baseLabel":"01/12","vsBasePct":-9.45},"nvda":{"key":"nvda","ticker":"NVDA","symbol":"NVDA","exchange":"NASDAQ","currency":"USD","price":149.05,"prevClose":151.72,"changeAbs":-2.67,"changePct":-1.76,"quoteEpoch":1796313110,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":124.5,"week52High":243.37,"basePrice":150.49,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":-0.96},"goog":{"key":"goog","ticker":"GOOG","symbol":"GOOG","exchange":"NASDAQ","currency":"USD","price":287.21,"prevClose":288.49,"changeAbs":-1.28,"changePct":-0.44,"quoteEpoch":1796313111,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":260.69,"week52High":404.47,"basePrice":272.44,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.42},"googl":{"key":"googl","ticker":"GOOGL","symbol":"GOOGL","exchange":"NASDAQ","currency":"USD","price":290.67,"prevClose":291.63,"changeAbs":-0.96,"changePct":-0.33,"quoteEpoch":1796313111,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":262.73,"week52High":408.61,"basePrice":274.88,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":5.74},"amzn":{"key":"amzn","ticker":"AMZN","symbol":"AMZN","exchange":"NASDAQ","currency":"USD","price":257.9,"prevClose":262.47,"changeAbs":-4.57,"changePct":-1.74,"quoteEpoch":1796313101,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":196,"week52High":287.2,"basePrice":254.12,"baseDate":"27/11/2026","baseLabel":"27/11","vsBasePct":1.49},"mu":{"key":"mu","ticker":"MU","symbol":"MU","exchange":"NASDAQ","currency":"USD","price":753.75,"prevClose":719.51,"changeAbs":34.24,"changePct":4.76,"quoteEpoch":1796313111,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":221.69,"week52High":1255,"basePrice":645,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":16.86},"saab":{"key":"saab","ticker":"SAAB B","symbol":"SAAB-B.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":677,"prevClose":662.7,"changeAbs":14.3,"changePct":2.16,"quoteEpoch":1796313103,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":469.85,"week52High":748.8,"basePrice":643.1,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":5.27},"lug":{"key":"lug","ticker":"LUG","symbol":"LUG.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":731.8,"prevClose":694.8,"changeAbs":37,"changePct":5.33,"quoteEpoch":1796313110,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":501.2,"week52High":916.5,"basePrice":604,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":21.16},"mtrs":{"key":"mtrs","ticker":"MTRS","symbol":"MTRS.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":136.85,"prevClose":136,"changeAbs":0.85,"changePct":0.62,"quoteEpoch":1796313070,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":123.65,"week52High":212.4,"basePrice":133.6,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":2.43},"lumi":{"key":"lumi","ticker":"LUMI","symbol":"LUMI.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":192.95,"prevClose":186.7,"changeAbs":6.25,"changePct":3.35,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":158.45,"week52High":301.8,"basePrice":172.55,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":11.82},"unh":{"key":"unh","ticker":"UNH","symbol":"UNH","exchange":"NYSE","currency":"USD","price":365.085,"prevClose":359.25,"changeAbs":5.835,"changePct":1.62,"quoteEpoch":1796313102,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":255.97,"week52High":461.62,"basePrice":359.25,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.62},"jpm":{"key":"jpm","ticker":"JPM","symbol":"JPM","exchange":"NYSE","currency":"USD","price":319.66,"prevClose":325.1,"changeAbs":-5.44,"changePct":-1.67,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":279.1,"week52High":366.5,"basePrice":325.1,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":-1.67},"sand":{"key":"sand","ticker":"SAND","symbol":"SAND.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":347.5,"prevClose":341.7,"changeAbs":5.8,"changePct":1.7,"quoteEpoch":1796313090,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":284.1,"week52High":413.1,"basePrice":343.3,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":1.22},"abb":{"key":"abb","ticker":"ABB","symbol":"ABB.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":874.2,"prevClose":858,"changeAbs":16.2,"changePct":1.89,"quoteEpoch":1796313078,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":665,"week52High":1058.5,"basePrice":869.4,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.55},"abbn":{"key":"abbn","ticker":"ABBN","symbol":"ABBN.SW","exchange":"SIX Swiss","currency":"CHF","price":71.66,"prevClose":70.32,"changeAbs":1.34,"changePct":1.91,"quoteEpoch":1796312200,"quoteTimeCET":"03/12/2026 16:36 CET","quoteTimeLocal":"03/12/2026 16:36 CET","quoteHourLocal":"16:36 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":57,"week52High":89.14,"basePrice":71,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":0.93}}}</script>
   <script>
     (function () {
       const root = document.documentElement;
@@ -913,6 +1172,13 @@
               googlCell.textContent = fmtMoney(qg.price, qg.currency, false) + " (" + fmtPct(qg.changePct, 2) + ")";
             }
           }
+          if (key === "abb" && data.quotes.abbn) {
+            const qa = data.quotes.abbn;
+            const abbnCell = card.querySelector("[data-abbn-val]");
+            if (abbnCell) {
+              abbnCell.textContent = fmtMoney(qa.price, qa.currency, false) + " (" + fmtPct(qa.changePct, 2) + ")";
+            }
+          }
         });
       }
 
@@ -950,6 +1216,71 @@
       }
       fetchLatestPrices(false);
 
+      function renderWatchlistProgress(wl) {
+        if (!wl || !Array.isArray(wl.sectors)) return;
+        const badge = document.getElementById("wl-badge");
+        const fill = document.getElementById("wl-bar-fill");
+        const grid = document.getElementById("wl-sector-grid");
+        const total = Number(wl.total_unique_public || 131);
+        const done = Number(wl.completed_deep_dive || 0);
+        const pct = total > 0 ? ((done / total) * 100).toFixed(1) : "0.0";
+        if (badge) {
+          badge.textContent = done + " / " + total + " Công ty Niêm yết (" + pct.replace(".", ",") + "%) · +" + (wl.unlisted_watch ? wl.unlisted_watch.length : 4) + " Chưa niêm yết";
+        }
+        if (fill) {
+          fill.style.width = (total > 0 ? Math.max(2, (done / total) * 100).toFixed(2) : 0) + "%";
+        }
+        if (grid) {
+          grid.textContent = "";
+          wl.sectors.forEach(sec => {
+            const box = document.createElement("div");
+            box.className = "wl-sector-box";
+            const title = document.createElement("div");
+            title.className = "wl-sector-title";
+            const nameSpan = document.createElement("span");
+            nameSpan.textContent = sec.category;
+            const countSpan = document.createElement("span");
+            countSpan.textContent = sec.done + " / " + sec.total;
+            title.appendChild(nameSpan);
+            title.appendChild(countSpan);
+            box.appendChild(title);
+
+            const pills = document.createElement("div");
+            pills.className = "wl-pills";
+            sec.companies.forEach(c => {
+              if (c.status === "done" && c.slug) {
+                const a = document.createElement("a");
+                a.className = "wl-pill done";
+                a.href = "./" + c.slug + "/index.html";
+                a.textContent = c.symbol + (c.has_13f ? " (13F)" : "");
+                pills.appendChild(a);
+              } else {
+                const s = document.createElement("span");
+                s.className = "wl-pill";
+                s.textContent = c.symbol;
+                pills.appendChild(s);
+              }
+            });
+            box.appendChild(pills);
+            grid.appendChild(box);
+          });
+        }
+      }
+
+      try {
+        const wlSnapEl = document.getElementById("watchlist-snapshot-data");
+        if (wlSnapEl && wlSnapEl.textContent && wlSnapEl.textContent.trim().length > 2) {
+          renderWatchlistProgress(JSON.parse(wlSnapEl.textContent));
+        }
+      } catch (e) {}
+
+      if (window.location.protocol === "http:" || window.location.protocol === "https:") {
+        fetch("./data/watchlist_progress.json?t=" + Date.now(), { cache: "no-store" })
+          .then(res => (res.ok ? res.json() : null))
+          .then(wl => { if (wl) renderWatchlistProgress(wl); })
+          .catch(() => {});
+      }
+
       let activeFilter = "all";
       const searchInput = document.getElementById("hub-search");
       const cards = Array.from(document.querySelectorAll(".stock-card"));
@@ -968,6 +1299,7 @@
             (activeFilter === "us" && mkt === "us") ||
             (activeFilter === "se" && mkt === "se") ||
             (activeFilter === "ai" && grp === "ai") ||
+            (activeFilter === "fin" && grp === "fin") ||
             (activeFilter === "ind" && grp === "ind");
           const matchQuery = !q || text.indexOf(q) !== -1;
           const visible = matchFilter && matchQuery;

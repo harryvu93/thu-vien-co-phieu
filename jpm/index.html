@@ -1,0 +1,1751 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JPMorgan Chase &amp; Co. (JPM): Báo cáo Tài chính, Quản trị, 13F &amp; Định giá (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .pmpm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 19px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 21px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sim-note {
+      margin-top: 12px;
+      padding: 12px 14px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      font-size: 13px;
+      color: var(--fg);
+    }
+    .dcf-subgrid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    @media (max-width: 880px) {
+      .dcf-subgrid { grid-template-columns: 1fr; }
+    }
+    .dcf-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      overflow-x: auto;
+    }
+    .dcf-panel h5 { margin: 0 0 10px; font-size: 13px; color: var(--fg); }
+    .cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; text-align: center; }
+    .cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 700; text-align: center; }
+    .cell-neg { background: var(--error-soft); color: var(--error); font-weight: 700; text-align: center; }
+    .cell-base { outline: 2px solid var(--primary); outline-offset: -2px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar {
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .mpb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 900px) {
+      .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mpb-grid { grid-template-columns: 1fr; }
+    }
+    .mpb-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .mpb-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .mpb-v {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 2px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .mpb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-pill.pos {
+      background: var(--success-soft, rgba(5, 150, 105, 0.12));
+      color: var(--success, #059669);
+    }
+    .mpb-pill.neg {
+      background: var(--error-soft, rgba(220, 38, 38, 0.12));
+      color: var(--error, #dc2626);
+    }
+    .mpb-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .mpb-dot.live {
+      background: var(--success, #10b981);
+      box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18));
+    }
+<!-- MARKET_PRICE_CSS_END -->
+</style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">JPM · NYSE</span>
+        <span class="brand-title">JPMorgan Chase &amp; Co. - Báo cáo Tài chính, Quản trị, 13F &amp; Định giá (Q3/2026)</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 7 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-1">1. Tóm tắt &amp; Định vị G-SIB</a></li>
+        <li><a href="#sec-2">2. NII, CASA, Tín dụng &amp; CET1</a></li>
+        <li><a href="#sec-3">3. Bóc tách CIB, CCB &amp; AWM</a></li>
+        <li><a href="#sec-4">4. Quản trị, Kế nhiệm &amp; Buybacks</a></li>
+        <li><a href="#sec-5">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-6">6. Định giá &amp; Bộ Mô phỏng P/TBV</a></li>
+        <li><a href="#sim-jpm" class="toc-sub">6.2. Mô phỏng Justified P/TBV</a></li>
+        <li><a href="#sec-legend-audit">7. Kiểm toán 8 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>JPMORGAN CHASE &amp; CO. (NYSE: JPM): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ, SỞ HỮU 13F &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Doanh thu quản lý Q3/2026 đạt $50,9B (+8% YoY), LN ròng $15,3B ($15,8B ĐC), ROTCE 20%-21%, CASA phục hồi lên $655,1B và bộ đệm ACL phủ 231% NPL - nhưng tại $325,10 (2,89x P/TBV), chính CEO Jamie Dimon đang hãm buybacks xuống ~$1,06B và cảnh báo rủi ro vĩ mô</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="jpm">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: JPM)</div>
+      <div class="mpb-v"><span id="mpb-price">$319,66</span><span id="mpb-chg" class="mpb-pill neg">-$5,44 / -1,67%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $325,10</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">10:51 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$279,10 - $366,50</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$325,10 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -1,7% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+<div class="kpi-chips">
+          <span class="chip">Snapshot: $325,10 (02/12/2026, +0,31% vs $324,11)</span>
+          <span class="chip">52W: $279,10 - $366,50 | Cap ~$863B-$872B</span>
+          <span class="chip">BVPS: $132,30 (P/B 2,46x) | TBVPS ~$112,64 (P/TBV 2,89x)</span>
+          <span class="chip">Cổ tức: $1,65/quý ($6,60/năm, +10%, ~2,03%)</span>
+          <span class="chip">ROTCE Q3: 20% (21% ĐC) | CET1: 13,9%</span>
+          <span class="chip">Đồng thuận Phố Wall: $371,42 - $374,13 (Buy, tới $420)</span>
+        </div>
+      </section>
+
+      <!-- SECTION 1: SUMMARY & G-SIB POSITIONING -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Định vị Sub-Sector G-SIB (Peter Lynch + Thẻ điểm Q3/2026)</h2>
+        <p>
+          <strong>JPMorgan Chase &amp; Co. (NYSE: <code>JPM</code>)</strong> công bố KQKD Q3/2026 (ngày 13/10/2026) tiếp tục xác lập chuẩn mực lợi nhuận của nhóm ngân hàng hệ thống toàn cầu (<strong>G-SIB Money Center Bank</strong>). Doanh thu quản lý (Managed Revenue) đạt <strong>$50,9 tỷ</strong> (+8% YoY; +9% nếu loại trừ lỗ chứng khoán đầu tư), lợi nhuận ròng đạt <strong>$15,3 tỷ</strong> (+6% YoY; điều chỉnh <strong>$15,8 tỷ</strong> sau khi loại trừ khoản lỗ ròng chứng khoán đầu tư $658M trước thuế / $498M sau thuế tại khối Corporate), EPS pha loãng đạt <strong>$5,57</strong> (+10% vs. $5,07 Q3/25; điều chỉnh <strong>$5,75</strong>) trên <strong>2.683,0 triệu</strong> cổ phiếu pha loãng bình quân, và <strong>ROTCE đạt 20% báo cáo (21% điều chỉnh)</strong>.
+        </p>
+        <p>
+          Theo phân loại vòng đời <strong>Peter Lynch</strong>, <code>JPM</code> là hình mẫu <strong>Fortress Stalwart</strong> (Trụ cột Pháo đài tăng trưởng ổn định): quy mô tiền gửi bình quân $2,7 nghìn tỷ (+8% YoY), kho thanh khoản tiền mặt và chứng khoán khả mại &gt;$1,5 nghìn tỷ, cùng cổ tức quý nâng +10% lên $1,65/cp ($6,60/năm, yield ~2,03%). Tuy nhiên, thị giá $325,10 đang định giá <code>JPM</code> ở <strong>2,89x P/TBV</strong> (gần 3 lần vốn hữu hình), đòi hỏi kỷ luật định giá chặt chẽ trước chi phí ngoài lãi tăng +12% YoY và chu kỳ tín dụng dài hạn.
+        </p>
+
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>Managed Revenue</small><strong style="color:var(--primary)">$50,9B</strong><span>+8% YoY (+9% ex-sec loss)</span></div>
+          <div class="pmpm-item"><small>Net Income (Adj.)</small><strong style="color:var(--success)">$15,3B ($15,8B)</strong><span>EPS $5,57 ($5,75 ĐC, +10%)</span></div>
+          <div class="pmpm-item"><small>ROTCE Q3/26</small><strong style="color:var(--c6)">20% (21% ĐC)</strong><span>Neo định giá 2,89x P/TBV</span></div>
+          <div class="pmpm-item"><small>CASA (Nonint-Bearing)</small><strong style="color:var(--c4)">$655,1B</strong><span>~24,3% tổng tiền gửi $2,7T</span></div>
+          <div class="pmpm-item"><small>CET1 &amp; ACL/NPL</small><strong style="color:var(--warning)">13,9% | 231%</strong><span>NPL $4,97B (0,31% dư nợ)</span></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Ngân hàng Bắt buộc (Mục 9)</th>
+                <th>Thực chứng Q3/2026 (13/10/2026)</th>
+                <th>So sánh / Quỹ đạo</th>
+                <th>Nhận định Kiểm toán Sub-Sector</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Managed NII &amp; NII ex-Markets</strong></td><td class="text-pos">$27,1B / $24,7B</td><td>+13% YoY / +6% YoY</td><td>Guidance FY26 ~$106,2B; 2027 ex-Markets ~$107B</td></tr>
+              <tr><td><strong>Tiền gửi Bình quân &amp; CASA</strong></td><td class="text-pos">$2,7T (CASA $655,1B)</td><td>+8% YoY, +2% QoQ; CASA ~24,3%</td><td>Phục hồi từ $610,6B (Q3/25) &amp; $637,8B (Q2/26); &gt;650k TK checking mới</td></tr>
+              <tr><td><strong>Tổng Dư nợ &amp; Nợ xấu (NPL)</strong></td><td class="text-pos">$1.584,6B / $4,97B</td><td>Loans +10% YoY; NPL -8% YoY</td><td>NPL chỉ ~0,31% tổng dư nợ (giảm từ $5,37B); NPAs $5,50B</td></tr>
+              <tr><td><strong>Dự phòng ACL &amp; Độ bao phủ</strong></td><td class="text-pos">$11,49B (+10% YoY)</td><td>$8,30B cho vay (1,38%) + $3,19B cam kết</td><td>Loan ACL phủ ~167% NPL; Total ACL phủ ~231% NPL</td></tr>
+              <tr><td><strong>Chi phí Tín dụng &amp; NCO</strong></td><td>$2,7B ($2,2B NCO + $539M)</td><td>NCO năm hóa 0,14% (retention base)</td><td>Chủ động trích lập ròng thêm $539M dù NCO thấp</td></tr>
+              <tr><td><strong>Chi phí Ngoài lãi (Noninterest Exp.)</strong></td><td class="text-warn">$27,3B</td><td>+12% YoY (nhân sự &amp; công nghệ)</td><td>Tăng nhanh hơn doanh thu (+8%), cần giám sát đòn bẩy chi phí</td></tr>
+              <tr class="row-highlight"><td>An toàn Vốn CET1 &amp; Thanh khoản</td><td class="text-pos">13,9% / &gt;$1,5T</td><td>-30 bps QoQ (do RWA tăng)</td><td>Dư địa vốn lớn; buybacks giảm về ~$1,06B tại 2,89x P/TBV</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Thẻ điểm Ngân hàng Q3/2026 &amp; Quỹ đạo CASA ($655,1B)</div>
+              <h4 class="diagram-title">Dòng chảy Doanh thu $50,9B → LN Ròng $15,3B ($15,8B ĐC) &amp; Phục hồi Tiền gửi Không trả lãi (Q3/25 - Q3/26)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','jpm-q3-scorecard-casa.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','jpm-q3-scorecard-casa.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: NII, CASA, CREDIT QUALITY & EXPENSE AUDIT -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Kiểm toán BCTC: NII, CASA ($655,1B), Chất lượng Tín dụng &amp; Chi phí (Graham + I. Fisher)</h2>
+        <p>
+          Theo <strong>Benjamin Graham</strong>, đánh giá một ngân hàng lớn đòi hỏi kiểm toán đồng thời "bộ xương" (bảng cân đối kế toán, tỷ lệ vốn CET1, bộ đệm dự phòng ACL so với nợ xấu thực tế) và "dòng máu" (tính bền vững của thu nhập lãi thuần NII, chi phí huy động CASA so với chi phí vận hành và các khoản lỗ đầu tư một lần).
+        </p>
+        <ul>
+          <li><strong>Thu nhập Lãi thuần (NII) &amp; Lợi thế CASA $655,1 tỷ:</strong> Managed NII đạt <strong>$27,1 tỷ</strong> (+13% YoY) và NII ex-Markets đạt <strong>$24,7 tỷ</strong> (+6% YoY). Mốc dẫn hướng FY26 khoảng <strong>$106,2 tỷ</strong> và kịch bản trung tâm năm 2027 cho NII ex-Markets khoảng <strong>$107 tỷ</strong> chứng tỏ bảng cân đối của <code>JPM</code> phòng vệ rất tốt trước kịch bản hạ lãi suất. Đằng sau kết quả này là <strong>$2,7 nghìn tỷ tiền gửi bình quân</strong> (+8% YoY, +2% QoQ; CCB mở mới ròng &gt;650.000 tài khoản vãng lai), trong đó <strong>tiền gửi không trả lãi (CASA) tăng lên $655,1 tỷ (~24,3% tổng tiền gửi)</strong> từ $610,6 tỷ (Q3/25) và $637,8 tỷ (Q2/26).</li>
+          <li><strong>Chất lượng Tín dụng &amp; Bộ đệm Dự phòng Pháo đài:</strong> Dù tổng dư nợ cho vay mở rộng <strong>+10% YoY lên $1.584,6 tỷ ($1,585T)</strong>, nợ xấu không sinh lời (<strong>NPL</strong>) lại giảm <strong>-8% YoY từ $5,37 tỷ xuống $4,97 tỷ</strong> (chỉ ~0,31% tổng dư nợ), và tổng tài sản có vấn đề (<strong>NPAs</strong>) chỉ ở mức <strong>$5,50 tỷ</strong>. Tổng dự phòng rủi ro tín dụng (<strong>ACL</strong>) đạt <strong>$11,49 tỷ</strong> (+10% YoY từ $10,41B), gồm $8,30B dự phòng cho dư nợ cho vay (1,38% dư nợ giữ lại) và $3,19B cho các cam kết tín dụng. Nhờ đó, riêng dự phòng cho vay đã phủ <strong>~167% NPL</strong> và tổng ACL phủ tới <strong>~231% NPL</strong>.</li>
+          <li><strong>Chi phí Tín dụng, Lỗ chứng khoán &amp; Chi phí Hoạt động:</strong> Chi phí tín dụng Q3 là <strong>$2,7 tỷ</strong>, gồm $2,2B xóa nợ ròng (tỷ lệ NCO năm hóa <strong>0,14%</strong> trên cơ sở giữ lại) và chủ động trích lập ròng thêm <strong>$539M</strong>. Lợi nhuận báo cáo $15,3B chịu khoản lỗ ròng chứng khoán đầu tư <strong>$658M trước thuế ($498M sau thuế)</strong> ở mảng Corporate khi tái cơ cấu danh mục; loại trừ khoản này, lợi nhuận cốt lõi đạt <strong>$15,8B</strong> (ROTCE 21%). Điểm cần lưu ý theo <strong>Irving Fisher</strong> là chi phí ngoài lãi tăng <strong>+12% YoY lên $27,3 tỷ</strong> (do lương thưởng và đầu tư công nghệ) - nhanh hơn mức tăng doanh thu +8%.</li>
+          <li><strong>Standardized CET1 (13,9%) &amp; Thanh khoản (&gt;$1,5T):</strong> Tỷ lệ vốn CET1 chuẩn hóa giảm nhẹ -30 bps QoQ về <strong>13,9%</strong> do tài sản có rủi ro (RWA) tăng theo tăng trưởng cho vay +10%, vẫn tạo lớp đệm khổng lồ bên cạnh &gt;$1,5 nghìn tỷ tiền mặt và chứng khoán khả mại.</li>
+        </ul>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Pháo đài Chất lượng Tín dụng &amp; Bộ đệm Vốn (Q3/2026)</div>
+              <h4 class="diagram-title">Dư nợ $1.584,6B vs. NPL $4,97B (0,31%) · ACL $11,49B (Phủ 231% NPL) · NCO 0,14% · CET1 13,9%</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','jpm-credit-capital-fortress.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','jpm-credit-capital-fortress.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: SEGMENT BREAKDOWN -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Bóc tách Từng Mảng Kinh doanh &amp; Chuỗi Giá trị (CIB, CCB &amp; AWM $5,2T AUM)</h2>
+        <p>
+          Cấu trúc 3 mảng trụ cột của <code>JPM</code> tạo ra sự đa dạng hóa tự nhiên giữa thu nhập lãi (NII), phí dịch vụ ngân hàng bán lẻ, doanh thu giao dịch/ngân hàng đầu tư và phí quản lý tài sản ít thâm dụng vốn:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mảng Kinh doanh (Q3/2026)</th>
+                <th>Doanh thu</th>
+                <th>Tăng trưởng YoY</th>
+                <th>Động lực Hoạt động Thực chứng</th>
+                <th>Đặc điểm Chuỗi Giá trị &amp; Rủi ro</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Commercial &amp; Investment Bank (CIB)</strong></td>
+                <td class="text-pos">$22,7 tỷ</td>
+                <td class="text-pos">+14% YoY</td>
+                <td>Equities Trading <strong>+49%</strong>; IB Fees <strong>+14%</strong></td>
+                <td>Biên lợi nhuận cao khi thanh khoản thị trường sôi động, nhưng doanh thu giao dịch biến động theo chu kỳ</td>
+              </tr>
+              <tr>
+                <td><strong>Consumer &amp; Community Banking (CCB)</strong></td>
+                <td class="text-pos">$21,2 tỷ</td>
+                <td class="text-pos">+9% YoY</td>
+                <td>Card Spend <strong>+10%</strong>; mở mới ròng <strong>&gt;650.000</strong> TK checking</td>
+                <td>Cỗ máy huy động tiền gửi giá rẻ ($655,1B CASA toàn hàng) &amp; tăng trưởng chi tiêu thẻ</td>
+              </tr>
+              <tr>
+                <td><strong>Asset &amp; Wealth Management (AWM)</strong></td>
+                <td class="text-pos">$6,9 tỷ</td>
+                <td class="text-pos">+14% YoY</td>
+                <td>AUM đạt <strong>$5,2 nghìn tỷ</strong> (+13% YoY); hút ròng dài hạn <strong>$51 tỷ</strong></td>
+                <td>Ít tiêu tốn vốn RWA, tạo ROTCE cao và dòng thu nhập phí định kỳ ổn định</td>
+              </tr>
+              <tr>
+                <td><strong>Corporate (ALM &amp; Bù trừ)</strong></td>
+                <td>-</td>
+                <td>Chứa lỗ CK đầu tư</td>
+                <td>Lỗ ròng chứng khoán đầu tư <strong>$658M</strong> pre-tax ($498M after-tax)</td>
+                <td>Điều phối thanh khoản &gt;$1,5T và tái cơ cấu danh mục trái phiếu</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c6)">Sơ đồ 3 / Bóc tách 3 Mảng Kinh doanh (CIB $22,7B · CCB $21,2B · AWM $6,9B)</div>
+              <h4 class="diagram-title">Cơ cấu Doanh thu $50,9B · Động lực Equities (+49%), Card Spend (+10%) &amp; AWM $5,2T AUM (+$51B Inflows)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','jpm-segments-awm-q3.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','jpm-segments-awm-q3.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: GOVERNANCE, SUCCESSION & CAPITAL ALLOCATION -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Quản trị, Kế nhiệm 2026 &amp; Kỷ luật Mua lại Cổ phiếu tại 2,89x P/TBV (P. Fisher + Buffett)</h2>
+        <p>
+          Theo <strong>Philip Fisher</strong> và <strong>Warren Buffett</strong>, thước đo tối cao của ban điều hành ngân hàng không nằm ở việc chạy theo tăng trưởng dư nợ bằng mọi giá, mà nằm ở sự thẳng thắn khi nhận diện rủi ro vĩ mô, sự minh bạch trong kế nhiệm lãnh đạo và kỷ luật mua lại cổ phiếu quỹ theo giá trị nội tại.
+        </p>
+
+        <div class="callout">
+          <strong>Lãnh đạo Jamie Dimon (Chairman &amp; CEO) &amp; Quan điểm Vĩ mô Thận trọng (2026):</strong><br/>
+          Dù báo cáo ROTCE 20%-21%, Jamie Dimon giữ lập trường vĩ mô đặc biệt thận trọng, nhấn mạnh 4 rủi ro lớn: <strong>thâm hụt ngân sách kéo dài (fiscal deficits), lạm phát dai dẳng (sticky inflation), căng thẳng địa chính trị và giá tài sản bị thổi phồng (inflated asset prices)</strong>. Thái độ này lý giải vì sao <code>JPM</code> chủ động trích lập thêm $539M dự phòng ròng trong Q3 và giữ kho thanh khoản &gt;$1,5 nghìn tỷ.
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>1. Tái cấu trúc Kế nhiệm 2026 (Rohrbaugh &amp; Petno)</h4>
+            <p>Hội đồng Quản trị đã bổ nhiệm <strong>Troy Rohrbaugh</strong> làm <strong>Co-President &amp; CEO của CCB</strong> và <strong>Doug Petno</strong> làm <strong>Co-President &amp; CEO duy nhất của CIB</strong>. Cùng thời điểm, ứng viên sáng giá lâu năm <strong>Marianne Lake đã nghỉ hưu sau 25 năm cống hiến</strong>.</p>
+            <p><strong>Đánh giá:</strong> Quyết định này định hình rõ hai người cầm lái trực tiếp ~86% doanh thu tập đoàn (CCB + CIB) trong tiến trình chuyển giao hậu Jamie Dimon, nhưng cần theo dõi sự ổn định nhân sự cấp cao tại CCB sau sự ra đi của bà Lake.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Kỷ luật Buyback tại 2,89x P/TBV &amp; Cổ tức +10%</h4>
+            <p>Trong Q3/2026, lượng mua lại cổ phiếu quỹ gộp (<strong>gross buybacks</strong>) chậm lại rất mạnh, chỉ còn <strong>~$1,06 tỷ</strong> vì Jamie Dimon tránh mua lại khối lượng lớn khi cổ phiếu giao dịch gần vùng <strong>~2,89x P/TBV</strong> (TBVPS ~$112,64 vs. thị giá $325,10).</p>
+            <p>Thay vào đó, <code>JPM</code> nâng cổ tức quý lên <strong>$1,65/cp ($6,60/năm, +10% từ $1,50 đầu năm 2026)</strong>, tỷ suất ~2,03%, và giữ vốn phục vụ tăng trưởng tín dụng hữu cơ (+10% YoY).</p>
+          </div>
+        </div>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 4 / Kế nhiệm Ban Điều hành 2026 &amp; Kỷ luật Phân bổ Vốn (2,89x P/TBV)</div>
+              <h4 class="diagram-title">Chuyển giao CCB (Troy Rohrbaugh) &amp; CIB (Doug Petno) · Hãm Buybacks (~$1,06B) vs. Tăng Cổ tức (+10% lên $6,60/năm)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','jpm-governance-capital-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','jpm-governance-capital-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: INSTITUTIONAL OWNERSHIP & FORM 13F Q3 2026 -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F (Q3/2026)</h2>
+        <p>
+          Theo tổng hợp hồ sơ <strong>SEC Form 13F Q3/2026</strong> (chốt dữ liệu ngày 30/09/2026, nộp giữa tháng 11/2026), tổng giá trị vị thế tổ chức báo cáo tại <code>JPM</code> đạt <strong>~$1,84 nghìn tỷ</strong>. Cơ cấu sở hữu thể hiện sự chi phối của bộ ba quỹ chỉ số khổng lồ (Big Three) kết hợp với cuộc tranh luận định giá sâu sắc trong giới quỹ chủ động và quỹ giá trị quanh ngưỡng <strong>~2,89x P/TBV</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Định chế / Quỹ Đầu tư (Form 13F Q3/2026)</th>
+                <th>Tỷ trọng / Trạng thái Q3/2026</th>
+                <th>Nhóm Chiến lược</th>
+                <th>Ý nghĩa &amp; Góc nhìn Phân tích</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight"><td>The Vanguard Group</td><td class="text-pos">~9,9% cổ phần</td><td>Quỹ Chỉ số / ETF (Thụ động)</td><td>Cổ đông tổ chức lớn nhất; nắm giữ cấu trúc theo S&amp;P 500 &amp; chỉ số ngân hàng</td></tr>
+              <tr><td><strong>BlackRock, Inc.</strong></td><td><strong>~7,7% - 7,8%</strong> (giảm ~1% tái cân bằng Q3)</td><td>Quỹ Chỉ số / Quản lý TS</td><td>Giảm nhẹ ~1% mang tính tái cân bằng danh mục định kỳ trong Q3/2026</td></tr>
+              <tr><td><strong>State Street Corp</strong></td><td><strong>~4,7%</strong> (qua <strong>SPDR / XLF</strong>)</td><td>Quỹ ETF Ngành (Thụ động)</td><td>Đại diện dòng vốn ETF ngành Tài chính Mỹ (XLF) và quỹ chỉ số lõi</td></tr>
+              <tr><td><strong>Viking Global Investors</strong> <em>(Ole Andreas Halvorsen)</em></td><td>Vị thế nổi bật trong 13F Q3/2026</td><td>Tiger Cub / Long-Short Equity</td><td>Tập trung vào lợi thế giành thị phần CIB, NII bền vững và chất lượng ROTCE 20%+</td></tr>
+              <tr><td><strong>Matrix Advisors Value Fund</strong> <em>(David Katz)</em></td><td>Nắm giữ trong danh mục Q3/2026</td><td>Quỹ Giá trị Truyền thống</td><td>Cân nhắc giữa chất lượng bảng cân đối vượt trội và mức định giá P/TBV cao</td></tr>
+              <tr><td><strong>Parnassus Endeavor Fund</strong></td><td>Nắm giữ trong danh mục Q3/2026</td><td>Quỹ Chất lượng / Bền vững</td><td>Ưu tiên năng lực quản trị rủi ro và vị thế dẫn đầu cấu trúc dài hạn</td></tr>
+              <tr><td><strong>Cullen Value Fund</strong> <em>(Jim Cullen)</em></td><td>Nắm giữ trong danh mục Q3/2026</td><td>Quỹ Giá trị &amp; Cổ tức</td><td>Đánh giá cao mức tăng cổ tức +10% ($6,60/năm) nhưng thận trọng khi mua mới ở 2,89x P/TBV</td></tr>
+              <tr><td><strong>Mairs &amp; Power Growth Fund</strong></td><td>Nắm giữ trong danh mục Q3/2026</td><td>Quỹ Tăng trưởng Bền vững</td><td>Nắm giữ dài hạn hưởng lợi từ khả năng sinh lời kép và vị thế thống trị AWM/CCB</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 5 (DEDICATED 13F SVG CHART) -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 5 / Cơ cấu Sở hữu Tổ chức &amp; Hồ sơ Form 13F (Q3/2026 - Tổng ~$1,84T)</div>
+              <h4 class="diagram-title">So sánh Tỷ trọng Top 3 Quản lý Chỉ số (Vanguard ~9,9%, BlackRock ~7,75%, State Street ~4,7%) &amp; Nhóm Quỹ Giá trị / Superinvestors</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','jpm-institutional-13f-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','jpm-institutional-13f-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-13f" class="svg-container"></div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>Cảnh báo Tâm lý &amp; Độ trễ Dữ liệu 13F (Charlie Munger):</strong><br/>
+          (1) <strong>Độ trễ 45 ngày của Form 13F:</strong> Hồ sơ Q3/2026 phản ánh trạng thái chốt ngày 30/09/2026 nhưng mới nộp vào giữa tháng 11/2026; các quỹ chủ động như Viking Global hay nhóm value funds có thể đã điều chỉnh tỷ trọng khi <code>JPM</code> tiến sát vùng $325-$366 trong Q4.<br/>
+          (2) <strong>Thiên kiến Bằng chứng Xã hội (Social Proof Bias):</strong> Tỷ trọng ~22,3%-22,4% của Vanguard, BlackRock và State Street phản ánh dòng tiền thụ động theo vốn hóa chứ không phải khuyến nghị định giá. Cuộc tranh luận giữa các quỹ giá trị về mức <strong>~2,89x P/TBV</strong> thực chất phản chiếu đúng kỷ luật của chính Jamie Dimon khi giảm tốc buybacks xuống ~$1,06 tỷ trong Q3.
+        </div>
+      </section>
+
+      <!-- SECTION 6: VALUATION FRAMEWORK & INTERACTIVE SIMULATOR -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Khung Định giá Ngân hàng &amp; Bộ Mô phỏng Justified P/TBV Tương tác</h2>
+        <p>
+          Với ngân hàng G-SIB, mô hình chuẩn mực để kiểm chứng thị giá <strong>$325,10</strong> (<code>2,89x P/TBV</code> trên TBVPS ~$112,64; <code>2,46x P/B</code> trên BVPS $132,30) là phương trình <strong>Justified P/TBV</strong>:
+          <code>Justified P/TBV = (Adjusted ROTCE - g) / (Ke - g)</code>, trong đó <code>Adjusted ROTCE = ROTCE cơ sở - Tác động Sốc Tín dụng</code>.
+        </p>
+
+        <!-- DIAGRAM 6: VALUATION ANCHORS -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 6 / Phổ Neo Định giá JPM ($325,10 vs. TBVPS, BVPS, 52W &amp; Đồng thuận Phố Wall)</div>
+              <h4 class="diagram-title">So sánh TBVPS ($112,64), BVPS ($132,30), Biên độ 52W ($279,10-$366,50), Thị giá $325,10 &amp; Mục tiêu Phố Wall ($371,42-$420)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','jpm-valuation-anchors.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','jpm-valuation-anchors.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+
+        <!-- INTERACTIVE BANK VALUATION SIMULATOR -->
+        <div id="sim-jpm" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">6.2. Bộ Mô phỏng Định giá Ngân hàng (Justified P/TBV Simulator)</div>
+              <h4 class="diagram-title">Kiểm chứng Giá trị Hợp lý <code>JPM</code> trên TBVPS ~$112,64 vs. Thị giá $325,10 (2,89x P/TBV)</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định Q3</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base" type="button">Base Q3 (ROTCE 20,5% | Ke 9,5%)</button>
+            <button class="btn sim-preset-btn" data-preset="bull" type="button">Bull Đồng thuận (ROTCE 21,0% | g 4,5%)</button>
+            <button class="btn sim-preset-btn" data-preset="norm" type="button">Chuẩn hóa Hạ LS (ROTCE 17,5% | g 3,5%)</button>
+            <button class="btn sim-preset-btn" data-preset="stress" type="button">Sốc Tín dụng (ROTCE 18% - Shock 2,5%)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-rotce">
+                <span>ROTCE Cơ sở Giả định (%)</span>
+                <span id="lbl-rotce">20,5%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-rotce" type="range" min="12.0" max="25.0" step="0.25" value="20.5" />
+                <input id="sim-rotce" class="sim-num" type="number" min="8.0" max="30.0" step="0.25" value="20.5" />
+              </div>
+              <small>Q3/2026: Báo cáo 20,0% | Điều chỉnh 21,0% (loại lỗ chứng khoán $498M sau thuế).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-ke">
+                <span>Chi phí Vốn chủ Sở hữu - Ke (%)</span>
+                <span id="lbl-ke">9,5%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-ke" type="range" min="7.5" max="13.0" step="0.25" value="9.5" />
+                <input id="sim-ke" class="sim-num" type="number" min="6.0" max="16.0" step="0.25" value="9.5" />
+              </div>
+              <small>Chi phí vốn chuẩn cho G-SIB hàng đầu thường nằm trong vùng 9,0% - 10,5%.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-g">
+                <span>Tăng trưởng Bền vững Dài hạn - g (%)</span>
+                <span id="lbl-g">4,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-g" type="range" min="2.0" max="6.0" step="0.25" value="4.0" />
+                <input id="sim-g" class="sim-num" type="number" min="0.0" max="7.5" step="0.25" value="4.0" />
+              </div>
+              <small>Gắn với tăng trưởng GDP danh nghĩa và mở rộng bảng cân đối dài hạn (3,0% - 4,5%).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-shock">
+                <span>Sốc Chi phí Tín dụng (Giảm trừ ROTCE, %)</span>
+                <span id="lbl-shock">0,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-shock" type="range" min="0.0" max="6.0" step="0.25" value="0.0" />
+                <input id="sim-shock" class="sim-num" type="number" min="0.0" max="10.0" step="0.25" value="0.0" />
+              </div>
+              <small>Phản ánh kịch bản NCO tăng từ 0,14% và trích lập bổ sung ACL làm giảm ROTCE thực tế.</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">ROTCE Sau Sốc Tín dụng</div>
+              <div id="out-adj-rotce" class="sim-kpi-val text-pos">20,50%</div>
+              <div id="out-adj-rotce-sub" class="sim-kpi-sub">Nền 20,50% trừ sốc 0,00%</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Justified P/TBV Multiple</div>
+              <div id="out-ptbv" class="sim-kpi-val text-pos">3,00x</div>
+              <div id="out-ptbv-sub" class="sim-kpi-sub">So với thị trường hiện tại: 2,89x</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá trị Hợp lý &amp; Biên Độ</div>
+              <div id="out-fair" class="sim-kpi-val text-pos">$337,92 (+3,9%)</div>
+              <div id="out-fair-sub" class="sim-kpi-sub">Trên TBVPS $112,64 vs. $325,10</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">ROTCE Ngầm định tại $325,10</div>
+              <div id="out-imp-rotce" class="sim-kpi-val">19,90%</div>
+              <div id="out-imp-rotce-sub" class="sim-kpi-sub">Mức ROTCE thị trường đòi hỏi vĩnh viễn</div>
+            </div>
+          </div>
+
+          <div id="sim-verdict" class="sim-note"></div>
+
+          <div class="dcf-subgrid">
+            <div class="dcf-panel">
+              <h5>Ma trận Độ nhạy Giá trị Hợp lý ($/cp): Ke × Adjusted ROTCE (giữ g hiện tại)</h5>
+              <table id="jpm-sens-table"></table>
+            </div>
+            <div class="dcf-panel">
+              <h5>Tóm tắt Tham chiếu Định giá &amp; Cổ tức tại $325,10</h5>
+              <table>
+                <tbody>
+                  <tr><td><strong>Thị giá Snapshot (02/12/2026)</strong></td><td class="text-pos">$325,10 (+0,31% vs. $324,11)</td></tr>
+                  <tr><td><strong>BVPS / P/B Hiện tại</strong></td><td>$132,30 (+6% YoY) / 2,46x</td></tr>
+                  <tr><td><strong>TBVPS / P/TBV Hiện tại</strong></td><td>~$112,64 / 2,89x</td></tr>
+                  <tr><td><strong>Cổ tức Quý / Năm</strong></td><td>$1,65 / $6,60 (+10%, yield ~2,03%)</td></tr>
+                  <tr><td><strong>Đồng thuận Phố Wall</strong></td><td class="text-pos">$371,42 - $374,13 (Buy, tới $420)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: 8-LEGEND AUDIT -->
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngành (Legend Equity Audit)</h2>
+        <p>
+          Kiểm toán độc lập <code>JPM</code> tại thị giá <strong>$325,10</strong> (<code>2,89x P/TBV</code>, vốn hóa ~$863B-$872B) qua bộ lọc của 8 huyền thoại đầu tư: <strong>Benjamin Graham, Irving Fisher, Philip Fisher, Warren Buffett, Charlie Munger, Peter Lynch, Ray Dalio và Morgan Housel</strong>. Điểm tổng hợp đạt <strong>7,5 / 10</strong>: chất lượng vận hành G-SIB ở đẳng cấp cao nhất, nhưng bội số định giá gần 3 lần TBVPS đòi hỏi kỷ luật biên an toàn.
+        </p>
+
+        <h3>7.1. Bảng Tách bạch Sự thật - Giả định - Phản đề</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Q3/2026 &amp; 13F)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-Thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>KQKD Q3/26:</strong> Managed Revenue $50,9B (+8% YoY); Net Income $15,3B ($15,8B ĐC); EPS $5,57 ($5,75 ĐC); ROTCE 20% (21% ĐC).</td>
+                <td>ROTCE giữ vững vùng 19,5%-21,0% xuyên suốt năm 2027 nhờ NII ex-Markets ~$107B và AWM/CIB tiếp tục tăng trưởng.</td>
+                <td>Equities Trading (+49%) và chu kỳ phí IB (+14%) dễ hạ nhiệt; nếu ROTCE trượt về 15,5%-17%, P/TBV sẽ co về 2,0x-2,3x.</td>
+              </tr>
+              <tr>
+                <td><strong>Tài sản, CASA &amp; Vốn:</strong> Deposits $2,7T (CASA $655,1B = 24,3%); Loans $1.584,6B (+10%); NPL $4,97B (0,31%); ACL $11,49B (231% NPL); NCO 0,14%; CET1 13,9%.</td>
+                <td>Chất lượng tín dụng tiếp tục sạch (NCO &lt;0,4%) và bộ đệm ACL $11,49B đủ hấp thụ suy giảm kinh tế nhẹ mà không ăn mòn vốn.</td>
+                <td>Dư nợ tăng +10% kéo CET1 giảm -30 bps QoQ; nếu lạm phát dai dẳng gây suy thoái tín dụng, dự phòng tăng mạnh sẽ cắt giảm EPS.</td>
+              </tr>
+              <tr>
+                <td><strong>Chi phí, Quản trị &amp; 13F:</strong> Noninterest exp. $27,3B (+12% YoY); Buybacks giảm còn ~$1,06B ở 2,89x P/TBV; Rohrbaugh (CCB) &amp; Petno (CIB) kế nhiệm (M. Lake nghỉ hưu); 13F ~$1,84T.</td>
+                <td>Chi tiêu công nghệ &amp; nhân sự tạo lợi thế cạnh tranh dài hạn, và bộ đôi Co-Presidents chuyển giao êm thấm hậu Jamie Dimon.</td>
+                <td>Chính Dimon cảnh báo thâm hụt, lạm phát, địa chính trị &amp; giá tài sản phồng, đồng thời hãm mua cổ phiếu quỹ vì giá cổ phiếu đắt.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham (7,5 / 10)</h4>
+            <p><strong>Bộ xương Pháo đài:</strong> Thanh khoản &gt;$1,5T, CET1 13,9%, tổng ACL $11,49B phủ tới <strong>231% NPL</strong> ($4,97B) và tỷ lệ NCO chỉ 0,14%. <strong>Dòng máu:</strong> NII $27,1B vững chắc (sau lỗ CK một lần $658M pre-tax). Điểm trừ duy nhất theo Graham là tại <strong>2,46x P/B và 2,89x P/TBV</strong>, không còn biên an toàn tài sản giá rẻ.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>2. Irving Fisher (7,0 / 10)</h4>
+            <p><strong>Hiện giá Dòng tiền &amp; Khiêm tốn Bảng tính:</strong> Guidance NII FY26 ~$106,2B, 2027 ex-Markets ~$107B và cổ tức $6,60/năm (+10%) dễ dự phóng. Tuy nhiên mô hình Justified P/TBV tại $325,10 đang đòi hỏi <strong>~19,9% ROTCE vĩnh viễn</strong> (tại Ke 9,5%, g 4%), rất nhạy cảm nếu ROTCE điều chỉnh.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>3. Philip Fisher (8,0 / 10)</h4>
+            <p><strong>Sức mạnh 5-10 Năm &amp; Lãnh đạo:</strong> Chi phí +12% cho nhân sự và công nghệ mang lại &gt;650k tài khoản checking mới, $51B net inflows vào AWM ($5,2T AUM) và Equities +49%. Dimon thẳng thắn về rủi ro vĩ mô và định hình rõ cặp kế nhiệm <strong>Troy Rohrbaugh / Doug Petno</strong> sau khi Marianne Lake nghỉ hưu.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>4. Warren Buffett (8,5 / 10)</h4>
+            <p><strong>Con hào Kinh tế &amp; Phân bổ Vốn:</strong> Hào vốn giá rẻ <strong>$655,1B CASA (24,3%)</strong> trên nền $2,7T tiền gửi giúp tạo ROTCE 20%-21%. Hành động phân bổ vốn xuất sắc nhất là <strong>giảm buybacks xuống ~$1,06B</strong> khi P/TBV chạm 2,89x, tránh phá hủy giá trị cổ đông dài hạn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>5. Charlie Munger (7,0 / 10)</h4>
+            <p><strong>Động lực &amp; Phản đề:</strong> Cần tránh thiên kiến bằng chứng xã hội từ việc Big Three nắm ~22,3% qua 13F (chậm 45 ngày). <strong>4 Lý do KHÔNG NÊN MUA đuổi:</strong> (1) Đắt ở 2,89x P/TBV (chính Dimon ngừng buyback mạnh); (2) Chi phí +12% vượt doanh thu +8%; (3) CET1 giảm -30 bps &amp; rủi ro tín dụng đảo chiều từ NCO 0,14%; (4) Chờ kiểm chứng chuyển giao hậu Marianne Lake.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--c5);">
+            <h4>6. Peter Lynch (7,5 / 10)</h4>
+            <p><strong>Fortress Stalwart:</strong> EPS +10% YoY ($5,57; $5,75 ĐC) và cổ tức +10% ($6,60/năm). Tại $325,10, thị giá phản ánh phần lớn chất lượng vượt trội, chỉ phù hợp nắm giữ cốt lõi hoặc giải ngân khi thị trường chung điều chỉnh đưa P/TBV về vùng hấp dẫn hơn (~2,2x-2,5x).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>7. Ray Dalio (7,0 / 10)</h4>
+            <p><strong>Chu kỳ Vĩ mô &amp; Chính sách:</strong> Thanh khoản &gt;$1,5T và NII ~$107B năm 2027 chịu đòn tốt. Tuy nhiên, 4 cảnh báo của Dimon (thâm hụt ngân sách, lạm phát dai dẳng, địa chính trị, giá tài sản phồng) khớp hoàn toàn với khung rủi ro vĩ mô của Dalio.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>8. Morgan Housel (7,5 / 10)</h4>
+            <p><strong>Sống sót &amp; Khoảng trống Sai số:</strong> Pháo đài bảng cân đối bảo đảm <code>JPM</code> sống sót và thậm chí hưởng lợi khi đối thủ yếu gặp khủng hoảng (như các chu kỳ trước). Song tại 2,89x P/TBV, dư địa sai số về mặt định giá khá mỏng nếu bội số co lại.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>Ngưỡng Phủ quyết Luận điểm (Falsification Triggers) &amp; Câu hỏi Thực địa Scuttlebutt (Phi MNPI):</strong><br/>
+          <strong>Ngưỡng Phủ quyết:</strong> (1) ROTCE rơi dưới 16,5%-17,0% trong 2 quý liên tiếp; (2) NCO vượt 0,60%-0,80% hoặc NPL vượt 0,75% dư nợ; (3) Chi phí ngoài lãi tiếp tục vượt tốc độ tăng doanh thu &gt;400 bps hoặc CET1 xuống dưới 13,0%; (4) CASA sụt dưới $600B.<br/>
+          <strong>Scuttlebutt Checklist:</strong> (a) Tỷ lệ giữ chân tiền gửi thực của &gt;650k tài khoản checking mới; (b) Nguồn gốc tăng trưởng Equities +49% (thị phần cấu trúc hay biến động nhất thời); (c) Ổn định đội ngũ CCB sau khi Marianne Lake nghỉ hưu; (d) Cơ cấu phí của $51B net inflows tại AWM; (e) Hiệu quả tự động hóa thực tế từ chi tiêu công nghệ (+12% exp.).
+        </div>
+
+        <!-- DIAGRAM LEGEND: 8-LEGEND AUDIT -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 7 / Kiểm toán 8 Huyền thoại &amp; Đặc thù Ngân hàng (JPM @ $325,10)</div>
+              <h4 class="diagram-title">Thẻ điểm 8 Huyền thoại (Tổng hợp 7,5 / 10) · 4 Lý do Không Mua đuổi &amp; Ngưỡng Phủ quyết</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','jpm-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','jpm-8-legends-audit.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f1f5f9"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#0284c7"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#0284c7"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0d9488")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    /* DIAGRAM 1: Q3/2026 INCOME BRIDGE & CASA TRAJECTORY */
+    function renderD1(T) {
+      const W = 1080, H = 450;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">JPMORGAN CHASE Q3/2026: DOANH THU $50,9B, NII $27,1B &amp; PHỤC HỒI CASA ($655,1B)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Managed Revenue +8% YoY · LN Ròng $15,3B ($15,8B ĐC) · EPS $5,57 ($5,75 ĐC) · ROTCE 20% (21% ĐC)</text>`;
+
+      // Left: Q3/26 Revenue to Net Income Bridge
+      const lx = 28, ly = 72, lw = 516, lh = 354;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Cơ cấu Doanh thu &amp; Lợi nhuận Q3/2026 ($ Tỷ)</text>`;
+
+      const items = [
+        { k: "Managed NII", v: 27.1, lbl: "$27,1B (+13%)", note: "NII ex-Markets $24,7B (+6% YoY)", col: T.c1 },
+        { k: "Noninterest Rev.", v: 23.8, lbl: "$23,8B", note: "CIB Equities +49%, IB +14%, AWM +14%", col: T.c6 },
+        { k: "Managed Revenue", v: 50.9, lbl: "$50,9B (+8%)", note: "+9% YoY nếu loại lỗ CK đầu tư $658M", col: T.primary },
+        { k: "Noninterest Exp.", v: 27.3, lbl: "$27,3B (+12%)", note: "Chi phí nhân sự & công nghệ tăng +12%", col: T.warning },
+        { k: "Credit Costs", v: 2.7, lbl: "$2,7B", note: "$2,2B NCO (0,14%) + $539M reserve build", col: T.error },
+        { k: "Net Income (ĐC)", v: 15.8, lbl: "$15,3B ($15,8B)", note: "Loại $498M after-tax lỗ CK ở Corporate", col: T.success }
+      ];
+      items.forEach((it, i) => {
+        const y = ly + 42 + i * 50;
+        const w = Math.max(16, (it.v / 55) * (lw - 235));
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.8" font-weight="700">${it.k}</text>`;
+        out += `<rect x="${lx + 145}" y="${y + 2}" width="${w}" height="18" rx="4" fill="${it.col}" class="interactive-node" data-tip="${esc(it.k + ' (' + it.lbl + '): ' + it.note)}"/>`;
+        out += `<text x="${lx + 153 + w}" y="${y + 15}" fill="${it.col}" font-size="11" font-weight="800">${it.lbl}</text>`;
+        out += `<text x="${lx + 145}" y="${y + 33}" fill="${T.muted}" font-size="9.2">${it.note}</text>`;
+      });
+
+      // Right: Noninterest-bearing Deposits (CASA) & NII Guidance
+      const rx = 562, ry = 72, rw = 490, rh = 354;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Quỹ đạo CASA (Noninterest-Bearing) &amp; NII Guidance</text>`;
+
+      const casa = [
+        { k: "Q3/2025", v: 610.6, col: T.muted },
+        { k: "Q2/2026", v: 637.8, col: T.c1 },
+        { k: "Q3/2026", v: 655.1, col: T.success }
+      ];
+      const baseY = ry + 225;
+      casa.forEach((c, i) => {
+        const bx = rx + 58 + i * 136, bw = 82;
+        const h = ((c.v - 540) / 140) * 140 + 35;
+        out += `<rect x="${bx}" y="${baseY - h}" width="${bw}" height="${h}" rx="5" fill="${c.col}" class="interactive-node" data-tip="${c.k}: Noninterest-bearing deposits $${c.v.toFixed(1).replace('.', ',')}B"/>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY - h - 8}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="800">$${c.v.toFixed(1).replace('.', ',')}B</text>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY + 18}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="700">${c.k}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + 258}" width="${rw - 32}" height="80" rx="7" fill="${T.bgPage}" stroke="${T.primary}"/>`;
+      out += `<text x="${rx + 28}" y="${ry + 279}" fill="${T.primary}" font-size="10.8" font-weight="800">ĐỆM HUY ĐỘNG &amp; TRIỂN VỌNG NII:</text>`;
+      out += `<text x="${rx + 28}" y="${ry + 298}" fill="${T.fg}" font-size="10">• Tiền gửi TB: $2,7T (+8% YoY, +2% QoQ) · CASA $655,1B (~24,3%) · &gt;650k TK checking mới</text>`;
+      out += `<text x="${rx + 28}" y="${ry + 318}" fill="${T.muted}" font-size="10">• Guidance NII FY26 ~$106,2B · Kịch bản trung tâm NII ex-Markets 2027 ~$107B</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    /* DIAGRAM 2: CREDIT QUALITY & CAPITAL FORTRESS */
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">PHÁO ĐÀI CHẤT LƯỢNG TÍN DỤNG &amp; AN TOÀN VỐN (Q3/2026)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Dư nợ $1.584,6B (+10% YoY) · NPL giảm -8% về $4,97B (~0,31%) · ACL $11,49B phủ 231% NPL · CET1 13,9% · Thanh khoản &gt;$1,5T</text>`;
+
+      // Left: NPL vs ACL Coverage
+      const lx = 28, ly = 72, lw = 510, lh = 334;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Nợ xấu (NPL/NPA) vs. Bộ đệm Dự phòng ACL ($ Tỷ)</text>`;
+
+      const bars = [
+        { k: "Nonaccrual Loans (NPL)", v: 4.97, sub: "Giảm -8% YoY từ $5,37B (~0,31% tổng dư nợ)", col: T.error },
+        { k: "Nonperforming Assets (NPAs)", v: 5.50, sub: "Tổng tài sản không sinh lời toàn hàng", col: T.warning },
+        { k: "Loan Allowance (ACL cho vay)", v: 8.30, sub: "1,38% dư nợ giữ lại · Phủ ~167% NPL", col: T.c1 },
+        { k: "Lending Commitments ACL", v: 3.19, sub: "Dự phòng cho các cam kết tín dụng chưa giải ngân", col: T.c6 },
+        { k: "Total ACL (Tổng Dự phòng)", v: 11.49, sub: "Tăng +10% YoY từ $10,41B · Phủ ~231% NPL", col: T.success }
+      ];
+      bars.forEach((b, i) => {
+        const y = ly + 44 + i * 54;
+        const w = (b.v / 13.5) * (lw - 210);
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${b.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 17}" width="${w}" height="17" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.k + ': $' + b.v.toFixed(2) + 'B - ' + b.sub)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 30}" fill="${b.col}" font-size="11.5" font-weight="800">$${b.v.toFixed(2).replace('.', ',')}B</text>`;
+        out += `<text x="${lx + 16}" y="${y + 46}" fill="${T.muted}" font-size="9.2">${b.sub}</text>`;
+      });
+
+      // Right: Capital & Liquidity Metrics
+      const rx = 556, ry = 72, rw = 496, rh = 334;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Chỉ tiêu Thanh khoản, Rủi ro &amp; Bộ đệm Vốn (Q3/2026)</text>`;
+
+      const cards = [
+        { k: "Tổng Dư nợ (Total Loans)", v: "$1.584,6B", s: "+10% YoY ($1,585T) | Tỷ lệ NPL chỉ ~0,31%", col: T.c1 },
+        { k: "Tỷ lệ Xóa nợ ròng (NCO)", v: "0,14%", s: "$2,2B NCO + $539M reserve build = $2,7B credit costs", col: T.success },
+        { k: "Standardized CET1 Ratio", v: "13,9%", s: "Giảm -30 bps QoQ do RWA tăng cùng tăng trưởng cho vay", col: T.c4 },
+        { k: "Tiền mặt &amp; CK Khả mại", v: "&gt;$1,5T", s: "Đệm thanh khoản pháo đài bảo vệ mọi kịch bản căng thẳng", col: T.c6 }
+      ];
+      cards.forEach((c, idx) => {
+        const cy = ry + 44 + idx * 68;
+        out += `<rect x="${rx + 16}" y="${cy}" width="${rw - 32}" height="58" rx="7" fill="${T.bgPage}" stroke="${T.border}" class="interactive-node" data-tip="${esc(c.k + ': ' + c.v + ' - ' + c.s)}"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 21}" fill="${T.muted}" font-size="10.2" font-weight="700">${c.k}</text>`;
+        out += `<text x="${rx + rw - 28}" y="${cy + 24}" text-anchor="end" fill="${c.col}" font-size="17" font-weight="800">${c.v}</text>`;
+        out += `<text x="${rx + 28}" y="${cy + 44}" fill="${T.fg}" font-size="9.8">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    /* DIAGRAM 3: SEGMENT BREAKDOWN (CIB, CCB, AWM) */
+    function renderD3(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BÓC TÁCH 3 MẢNG KINH DOANH Q3/2026: CIB ($22,7B), CCB ($21,2B) &amp; AWM ($6,9B)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Động cơ đa năng: Equities Trading +49% · IB Fees +14% · Card Spend +10% · AWM AUM $5,2T (+13% YoY, $51B net inflows)</text>`;
+
+      const segs = [
+        {
+          title: "1. COMMERCIAL &amp; INVESTMENT BANK (CIB)",
+          rev: "$22,7 tỷ",
+          yoy: "+14% YoY",
+          col: T.c1,
+          b1: "Equities Trading tăng bứt phá +49% YoY",
+          b2: "Phí Ngân hàng Đầu tư (IB Fees) +14% YoY",
+          b3: "Hưởng lợi trực tiếp từ thanh khoản &amp; M&amp;A",
+          foot: "Đóng góp ~44,6% Doanh thu Managed"
+        },
+        {
+          title: "2. CONSUMER &amp; COMMUNITY BANKING (CCB)",
+          rev: "$21,2 tỷ",
+          yoy: "+9% YoY",
+          col: T.success,
+          b1: "Chi tiêu thẻ tín dụng (Card Spend) +10% YoY",
+          b2: "Mở mới ròng &gt;650.000 tài khoản checking",
+          b3: "Nền tảng hút tiền gửi CASA chi phí bằng 0",
+          foot: "Đóng góp ~41,7% Doanh thu Managed"
+        },
+        {
+          title: "3. ASSET &amp; WEALTH MANAGEMENT (AWM)",
+          rev: "$6,9 tỷ",
+          yoy: "+14% YoY",
+          col: T.c4,
+          b1: "Tổng tài sản quản lý (AUM): $5,2 nghìn tỷ (+13%)",
+          b2: "Dòng vốn ròng dài hạn Q3: $51 tỷ net inflows",
+          b3: "Ít thâm dụng vốn pháp định RWA, ROTCE cao",
+          foot: "Đóng góp ~13,6% Doanh thu Managed"
+        }
+      ];
+
+      segs.forEach((s, i) => {
+        const px = 28 + i * 348, py = 74, pw = 328, ph = 266;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="9" fill="${T.bg}" stroke="${s.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(s.title + ': ' + s.rev + ' (' + s.yoy + ') - ' + s.b1)}"/>`;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="34" rx="9" fill="${s.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${px + 14}" y="${py + 22}" fill="${s.col}" font-size="11" font-weight="800">${s.title}</text>`;
+        out += `<text x="${px + 14}" y="${py + 68}" fill="${T.fg}" font-size="25" font-weight="800">${s.rev}</text>`;
+        out += `<text x="${px + pw - 14}" y="${py + 66}" text-anchor="end" fill="${s.col}" font-size="14" font-weight="800">${s.yoy}</text>`;
+        out += `<line x1="${px + 14}" y1="${py + 84}" x2="${px + pw - 14}" y2="${py + 84}" stroke="${T.border}"/>`;
+        out += `<text x="${px + 14}" y="${py + 114}" fill="${T.fg}" font-size="10.8">• ${s.b1}</text>`;
+        out += `<text x="${px + 14}" y="${py + 146}" fill="${T.fg}" font-size="10.8">• ${s.b2}</text>`;
+        out += `<text x="${px + 14}" y="${py + 178}" fill="${T.fg}" font-size="10.8">• ${s.b3}</text>`;
+        out += `<rect x="${px + 14}" y="${py + 214}" width="${pw - 28}" height="34" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${px + pw / 2}" y="${py + 235}" text-anchor="middle" fill="${s.col}" font-size="10.2" font-weight="700">${s.foot}</text>`;
+      });
+
+      out += `<rect x="28" y="356" width="1024" height="52" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="378" fill="${T.warning}" font-size="11" font-weight="800">CORPORATE &amp; HỢP NHẤT ($50,9B MANAGED):</text>`;
+      out += `<text x="315" y="378" fill="${T.fg}" font-size="10.5">CIB ($22,7B) + CCB ($21,2B) + AWM ($6,9B) = $50,8B (+ phần Corporate/bù trừ = $50,9B).</text>`;
+      out += `<text x="44" y="397" fill="${T.muted}" font-size="10">Khoản lỗ ròng chứng khoán đầu tư $658M pre-tax ($498M after-tax) ghi nhận tại Corporate để tái cơ cấu lợi suất bảng cân đối.</text>`;
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    /* DIAGRAM 4: GOVERNANCE, SUCCESSION & CAPITAL ALLOCATION */
+    function renderD4(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">QUẢN TRỊ, KẾ NHIỆM 2026 &amp; KỶ LUẬT MUA LẠI CỔ PHIẾU TẠI 2,89x P/TBV</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Jamie Dimon (Thận trọng Vĩ mô) → Troy Rohrbaugh (CCB) &amp; Doug Petno (CIB) | Marianne Lake nghỉ hưu | Buyback chậm lại ~$1,06B</text>`;
+
+      // Left: Executive Succession Org Chart
+      const lx = 28, ly = 72, lw = 512, lh = 334;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Kiến trúc Kế nhiệm Ban Điều hành (2026)</text>`;
+
+      out += `<rect x="${lx + 96}" y="${ly + 42}" width="320" height="62" rx="8" fill="${T.bgPage}" stroke="${T.primary}" stroke-width="1.6"/>`;
+      out += `<text x="${lx + 256}" y="${ly + 64}" text-anchor="middle" fill="${T.primary}" font-size="12.5" font-weight="800">JAMIE DIMON (Chairman &amp; CEO)</text>`;
+      out += `<text x="${lx + 256}" y="${ly + 84}" text-anchor="middle" fill="${T.muted}" font-size="9.8">Cảnh báo thâm hụt, lạm phát dai dẳng, địa chính trị &amp; giá TS phồng</text>`;
+
+      out += `<line x1="${lx + 256}" y1="${ly + 104}" x2="${lx + 256}" y2="${ly + 126}" stroke="${T.border}" stroke-width="2"/>`;
+      out += `<line x1="${lx + 135}" y1="${ly + 126}" x2="${lx + 377}" y2="${ly + 126}" stroke="${T.border}" stroke-width="2"/>`;
+      out += `<line x1="${lx + 135}" y1="${ly + 126}" x2="${lx + 135}" y2="${ly + 144}" stroke="${T.border}" stroke-width="2"/>`;
+      out += `<line x1="${lx + 377}" y1="${ly + 126}" x2="${lx + 377}" y2="${ly + 144}" stroke="${T.border}" stroke-width="2"/>`;
+
+      out += `<rect x="${lx + 22}" y="${ly + 144}" width="226" height="86" rx="7" fill="${T.bgPage}" stroke="${T.success}" stroke-width="1.4" class="interactive-node" data-tip="Troy Rohrbaugh: Co-President & CEO of CCB ($21,2B doanh thu, >650k TK mới)"/>`;
+      out += `<text x="${lx + 135}" y="${ly + 167}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="800">TROY ROHRBAUGH</text>`;
+      out += `<text x="${lx + 135}" y="${ly + 186}" text-anchor="middle" fill="${T.fg}" font-size="10.2" font-weight="700">Co-President &amp; CEO of CCB</text>`;
+      out += `<text x="${lx + 135}" y="${ly + 206}" text-anchor="middle" fill="${T.muted}" font-size="9.5">Cầm lái mảng Bán lẻ ($21,2B)</text>`;
+
+      out += `<rect x="${lx + 264}" y="${ly + 144}" width="226" height="86" rx="7" fill="${T.bgPage}" stroke="${T.c1}" stroke-width="1.4" class="interactive-node" data-tip="Doug Petno: Co-President & sole CEO of CIB ($22,7B doanh thu, Equities +49%)"/>`;
+      out += `<text x="${lx + 377}" y="${ly + 167}" text-anchor="middle" fill="${T.c1}" font-size="12" font-weight="800">DOUG PETNO</text>`;
+      out += `<text x="${lx + 377}" y="${ly + 186}" text-anchor="middle" fill="${T.fg}" font-size="10.2" font-weight="700">Co-President &amp; Sole CEO CIB</text>`;
+      out += `<text x="${lx + 377}" y="${ly + 206}" text-anchor="middle" fill="${T.muted}" font-size="9.5">Cầm lái toàn bộ CIB ($22,7B)</text>`;
+
+      out += `<rect x="${lx + 22}" y="${ly + 248}" width="${lw - 44}" height="68" rx="7" fill="${T.bgPage}" stroke="${T.warning}"/>`;
+      out += `<text x="${lx + 34}" y="${ly + 271}" fill="${T.warning}" font-size="10.8" font-weight="800">BIẾN ĐỘNG NHÂN SỰ LỚN: MARIANNE LAKE NGHỈ HƯU SAU 25 NĂM</text>`;
+      out += `<text x="${lx + 34}" y="${ly + 291}" fill="${T.fg}" font-size="9.8">Ứng viên kế nhiệm lâu năm rời ghế giúp lộ trình kế nhiệm tập trung vào cặp Rohrbaugh - Petno.</text>`;
+
+      // Right: Capital Allocation & Buyback Discipline at 2.89x P/TBV
+      const rx = 558, ry = 72, rw = 494, rh = 334;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Kỷ luật Phân bổ Vốn tại Vùng Giá 2,89x P/TBV</text>`;
+
+      const capItems = [
+        { k: "TBVPS vs. Thị giá $325,10", v: "2,89x P/TBV", s: "TBVPS ~$112,64 | BVPS $132,30 (P/B 2,46x, +6% YoY)", col: T.warning },
+        { k: "Gross Share Buybacks Q3/26", v: "~$1,06B", s: "Giảm tốc mạnh vì Dimon tránh mua lại ồ ạt ở gần 2,89x P/TBV", col: T.error },
+        { k: "Cổ tức Tiền mặt Quý / Năm", v: "$1,65 / $6,60", s: "Tăng +10% (từ $1,50 đầu năm 2026) · Yield ~2,03% (payout ~30%)", col: T.success },
+        { k: "Tái đầu tư Tăng trưởng Hữu cơ", v: "Loans +10%", s: "Dư nợ $1.584,6B (+10% YoY) · Chi phí công nghệ &amp; nhân sự +12%", col: T.c1 }
+      ];
+      capItems.forEach((c, idx) => {
+        const cy = ry + 44 + idx * 68;
+        out += `<rect x="${rx + 16}" y="${cy}" width="${rw - 32}" height="58" rx="7" fill="${T.bgPage}" stroke="${T.border}" class="interactive-node" data-tip="${esc(c.k + ': ' + c.v + ' - ' + c.s)}"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 21}" fill="${T.muted}" font-size="10.2" font-weight="700">${c.k}</text>`;
+        out += `<text x="${rx + rw - 28}" y="${cy + 24}" text-anchor="end" fill="${c.col}" font-size="16" font-weight="800">${c.v}</text>`;
+        out += `<text x="${rx + 28}" y="${cy + 44}" fill="${T.fg}" font-size="9.8">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    /* DIAGRAM 5 (svg-13f): INSTITUTIONAL HOLDERS & Q3 2026 FORM 13F */
+    function render13F(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SỞ HỮU TỔ CHỨC &amp; HỒ SƠ SEC FORM 13F (Q3/2026 - TỔNG ~$1,84 NGHÌN TỶ)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Nộp giữa tháng 11/2026 (chốt 30/09/2026) · Big Three (~22,3%) + Cuộc tranh luận P/TBV ~2,89x của nhóm quỹ chủ động &amp; giá trị</text>`;
+
+      // Left: Horizontal Bar Chart of Top 3 Institutional Holders
+      const lx = 28, ly = 72, lw = 516, lh = 334;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Tỷ lệ Sở hữu Top 3 Quản lý Tài sản &amp; Chỉ số (% Cổ phần)</text>`;
+
+      const holders = [
+        { name: "The Vanguard Group", pct: 9.9, lbl: "~9,9%", note: "Cổ đông chỉ số & ETF lớn nhất tại JPM", col: T.primary },
+        { name: "BlackRock, Inc.", pct: 7.75, lbl: "~7,7%-7,8%", note: "Tái cân bằng giảm nhẹ ~1% trong Q3/2026", col: T.c6 },
+        { name: "State Street Corp", pct: 4.7, lbl: "~4,7%", note: "Chủ yếu qua hệ sinh thái SPDR / XLF Tài chính", col: T.c4 },
+        { name: "Tổng cộng Big Three", pct: 22.35, lbl: "~22,3%-22,4%", note: "Dòng vốn thụ động dài hạn (không phản ánh view giá ngắn hạn)", col: T.success }
+      ];
+      holders.forEach((h, i) => {
+        const y = ly + 46 + i * 66;
+        const w = (h.pct / 26) * (lw - 170);
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="11" font-weight="700">${h.name}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 20}" width="${w}" height="20" rx="4" fill="${h.col}" class="interactive-node" data-tip="${esc(h.name + ' (' + h.lbl + '): ' + h.note)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 34}" fill="${h.col}" font-size="11.5" font-weight="800">${h.lbl}</text>`;
+        out += `<text x="${lx + 16}" y="${y + 54}" fill="${T.muted}" font-size="9.5">${h.note}</text>`;
+      });
+
+      // Right: Notable Superinvestors & Value Funds in Q3 2026 13F
+      const rx = 562, ry = 72, rw = 490, rh = 334;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Quỹ Chủ động &amp; Value Funds Nổi bật (13F Q3/2026)</text>`;
+
+      const funds = [
+        { k: "Viking Global Investors (Ole Andreas Halvorsen)", s: "Quỹ Tiger Cub chọn lọc chất lượng cao, đặt cược thị phần CIB/NII", col: T.c1 },
+        { k: "Matrix Advisors Value Fund (David Katz)", s: "Quỹ giá trị cân bằng giữa bảng cân đối G-SIB và mức 2,89x P/TBV", col: T.c4 },
+        { k: "Parnassus Endeavor Fund", s: "Đầu tư cổ phiếu chất lượng &amp; quản trị rủi ro bền vững", col: T.c6 },
+        { k: "Cullen Value Fund (Jim Cullen)", s: "Tập trung cổ tức (+10% lên $6,60/năm) &amp; kỷ luật định giá", col: T.warning },
+        { k: "Mairs &amp; Power Growth Fund", s: "Tăng trưởng kép dài hạn trên nền ROTCE 20%-21%", col: T.success }
+      ];
+      funds.forEach((f, idx) => {
+        const fy = ry + 42 + idx * 54;
+        out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="46" rx="6" fill="${T.bgPage}" stroke="${T.border}" class="interactive-node" data-tip="${esc(f.k + ' - ' + f.s)}"/>`;
+        out += `<rect x="${rx + 14}" y="${fy}" width="6" height="46" rx="3" fill="${f.col}"/>`;
+        out += `<text x="${rx + 28}" y="${fy + 19}" fill="${T.fg}" font-size="10.8" font-weight="700">${f.k}</text>`;
+        out += `<text x="${rx + 28}" y="${fy + 36}" fill="${T.muted}" font-size="9.3">${f.s}</text>`;
+      });
+
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    /* DIAGRAM 6: VALUATION ANCHORS & FOOTBALL FIELD */
+    function renderD6(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">PHỔ NEO ĐỊNH GIÁ JPMORGAN CHASE ($325,10 VS. TBVPS, 52W &amp; ĐỒNG THUẬN)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">TBVPS ~$112,64 · BVPS $132,30 · Thị giá $325,10 (2,89x P/TBV | 2,46x P/B) · Đồng thuận Buy $371,42 - $374,13 (đỉnh $420)</text>`;
+
+      const tx = 28, ty = 72, tw = 1024, th = 236;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const minP = 90, maxP = 440;
+      const plotL = tx + 245, plotR = tx + tw - 40;
+      const px = p => plotL + ((p - minP) / (maxP - minP)) * (plotR - plotL);
+
+      [100, 150, 200, 250, 300, 350, 400].forEach(t => {
+        const x = px(t);
+        out += `<line x1="${x}" y1="${ty + 26}" x2="${x}" y2="${ty + th - 28}" stroke="${T.border}" stroke-dasharray="3,4"/>`;
+        out += `<text x="${x}" y="${ty + th - 10}" text-anchor="middle" fill="${T.muted}" font-size="10">$${t}</text>`;
+      });
+
+      const rows = [
+        { name: "Sổ sách Hữu hình &amp; BVPS", lo: 112.64, hi: 132.30, mid: 112.64, col: T.c4, lbl: "TBVPS $112,64 | BVPS $132,30" },
+        { name: "Biên độ 52 Tuần (NYSE)", lo: 279.10, hi: 366.50, mid: 325.10, col: T.muted, lbl: "$279,10 - $366,50" },
+        { name: "Justified P/TBV (Stress - Base)", lo: 225.28, hi: 337.92, mid: 337.92, col: T.c1, lbl: "$225,28 (15,5% ROTCE) - $337,92 (20,5%)" },
+        { name: "Bull Case &amp; Đồng thuận Phố Wall", lo: 371.42, hi: 420.00, mid: 374.13, col: T.success, lbl: "$371,42 - $374,13 (Buy, đỉnh tới $420)" }
+      ];
+
+      rows.forEach((r, i) => {
+        const y = ty + 48 + i * 42;
+        const x1 = px(r.lo), x2 = px(r.hi), xm = px(r.mid);
+        out += `<text x="${plotL - 14}" y="${y + 4}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="700">${r.name}</text>`;
+        out += `<rect x="${x1}" y="${y - 9}" width="${Math.max(10, x2 - x1)}" height="18" rx="4" fill="${r.col}" fill-opacity="0.28" stroke="${r.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(r.name + ': ' + r.lbl)}"/>`;
+        out += `<circle cx="${xm}" cy="${y}" r="4.5" fill="${r.col}"/>`;
+        const lblX = Math.min(plotR - 175, x2 + 8);
+        out += `<text x="${lblX}" y="${y + 4}" fill="${r.col}" font-size="10" font-weight="700">${r.lbl}</text>`;
+      });
+
+      const xCur = px(325.10);
+      out += `<line x1="${xCur}" y1="${ty + 22}" x2="${xCur}" y2="${ty + th - 26}" stroke="${T.error}" stroke-width="2.2" stroke-dasharray="5,3"/>`;
+      out += `<rect x="${xCur - 64}" y="${ty + 6}" width="128" height="20" rx="4" fill="${T.error}"/>`;
+      out += `<text x="${xCur}" y="${ty + 20}" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="800">THỊ GIÁ: $325,10</text>`;
+
+      const by = 324;
+      const kpis = [
+        { k: "P/TBV &amp; P/B Hiện tại", v: "2,89x / 2,46x", s: "TBVPS $112,64 | BVPS $132,30 (+6% YoY)", col: T.c4 },
+        { k: "ROTCE Ngầm định tại $325,10", v: "~19,9% (Ke 9,5%)", s: "Giá hiện tại đã phản ánh ROTCE gần 20%", col: T.warning },
+        { k: "Đồng thuận Phố Wall (Buy)", v: "$371,42 - $374,13", s: "Upside +14% đến +15% (đỉnh mục tiêu $420)", col: T.success },
+        { k: "Cổ tức Tiền mặt &amp; Buybacks", v: "$6,60/năm (~2,03%)", s: "Cổ tức +10%; Buyback chậm lại ~$1,06B", col: T.primary }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="84" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 21}" fill="${T.muted}" font-size="10" font-weight="600">${c.k}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 49}" fill="${c.col}" font-size="17" font-weight="800">${c.v}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 70}" fill="${T.muted}" font-size="9.3">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    /* DIAGRAM 7 (svg-legend): 8-LEGEND AUDIT & MUNGER INVERSION */
+    function renderLegend(T) {
+      const W = 1080, H = 640;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="700">KIỂM TOÁN 8 HUYỀN THOẠI &amp; ĐẶC THÙ NGÀNH (JPM @ $325,10) - SCORECARD &amp; PHẢN ĐỀ</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.2">Điểm tổng hợp 8 Huyền thoại: 7,5/10 · Sub-Sector: G-SIB Money Center Bank · Lynch: Fortress Stalwart</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 546;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 23}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 8 Huyền thoại (TB: 7,5 / 10)</text>`;
+      out += `<rect x="${lx + lw - 210}" y="${ly + 8}" width="196" height="20" rx="10" fill="${T.c1}" fill-opacity="0.14" stroke="${T.c1}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 112}" y="${ly + 22}" text-anchor="middle" fill="${T.c1}" font-size="9.0" font-weight="700">G-SIB Money Center Bank</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "CET1 13,9%, ACL 231% NPL, NCO 0,14% vs. 2,89x P/TBV đắt", score: 7.5, col: T.c1, tip: "Graham (7,5/10): Pháo đài cân đối hoàn hảo, nhưng P/B 2,46x và P/TBV 2,89x không có biên an toàn tài sản giá rẻ." },
+        { name: "Irving Fisher", sub: "NII ~$107B (2027), cổ tức $6,60 vs. đòi hỏi ~19,9% ROTCE mãi mãi", score: 7.0, col: T.c6, tip: "I. Fisher (7,0/10): Giá trị rất nhạy với ROTCE dài hạn và Ke; nếu ROTCE giảm còn 15,5%, hợp lý chỉ ~$225." },
+        { name: "Philip Fisher", sub: "AWM $5,2T ($51B inflows), &gt;650k TK mới, Rohrbaugh/Petno kế nhiệm", score: 8.0, col: T.c2, tip: "P. Fisher (8,0/10): Chi tiêu công nghệ/nhân sự +12% tạo tăng trưởng thực chất; kế nhiệm rõ sau khi M. Lake nghỉ hưu." },
+        { name: "Warren Buffett", sub: "Hào $655,1B CASA (24,3%), 20%-21% ROTCE &amp; hãm buyback tại 2,89x", score: 8.5, col: T.c3, tip: "Buffett (8,5/10): Con hào vốn giá rẻ lớn nhất Mỹ và kỷ luật ngừng mua cổ phiếu quỹ mạnh (~$1,06B) khi giá cao." },
+        { name: "Charlie Munger", sub: "Kỷ luật tốt vs. 13F lag 45 ngày, chi phí +12% &amp; bội số 2,89x P/TBV", score: 7.0, col: T.c4, tip: "Munger (7,0/10): Tránh thiên kiến xã hội từ Big Three (22,3%); 4 lý do không mua đuổi ở gần đỉnh 52W." },
+        { name: "Peter Lynch", sub: "Fortress Stalwart · EPS +10% ($5,75 ĐC) · Cổ tức +10% · Giá đầy đặn", score: 7.5, col: T.c5, tip: "Lynch (7,5/10): Trụ cột vững chắc với cổ tức $6,60/năm, nhưng quy mô ~$870B và 2,89x P/TBV khó bứt phá gấp đôi nhanh." },
+        { name: "Ray Dalio", sub: "Thanh khoản &gt;$1,5T vs. Dimon cảnh báo thâm hụt, lạm phát, địa chính trị", score: 7.0, col: T.warning, tip: "Dalio (7,0/10): Cân bằng tốt trước lãi suất, nhưng chính Dimon cảnh báo rủi ro vĩ mô và giá tài sản bị thổi phồng." },
+        { name: "Morgan Housel", sub: "Khả năng sống sót tuyệt đối vs. dư địa sai số định giá mỏng ở 2,89x", score: 7.5, col: T.success, tip: "Housel (7,5/10): Không bao giờ bị ép phá sản, nhưng người mua mới ở 2,89x P/TBV cần sẵn sàng cho nhịp co bội số -15-25%." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 38 + idx * 62;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="55" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 18}" text-anchor="end" fill="${lg.col}" font-size="12" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 24}" width="${barW}" height="6.5" rx="3.25" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 24}" width="${fillW.toFixed(1)}" height="6.5" rx="3.25" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 45}" fill="${T.muted}" font-size="9.0">${lg.sub}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 546;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 23}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger: 4 Lý do Không Mua đuổi &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Định giá Đắt ở 2,89x P/TBV ($325,10)", desc: "Giá hiện tại ngầm định ~19,9% ROTCE vĩnh viễn; Dimon hãm buybacks xuống ~$1,06B." },
+        { code: "NB2", col: T.warning, title: "Chi phí Ngoài lãi tăng +12% > Doanh thu +8%", desc: "$27,3B chi phí nhân sự &amp; công nghệ sẽ ép biên nếu CIB Equities (+49%) hạ nhiệt." },
+        { code: "NB3", col: T.error, title: "Rủi ro Chu kỳ Tín dụng &amp; CET1 giảm -30 bps", desc: "Dư nợ +10% kéo CET1 về 13,9%; NCO 0,14% khó giữ mãi nếu vĩ mô suy yếu." },
+        { code: "NB4", col: T.c4, title: "Chuyển giao Lãnh đạo hậu Marianne Lake", desc: "Bà Lake nghỉ hưu sau 25 năm; cần kiểm chứng phối hợp giữa Rohrbaugh &amp; Petno." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 38 + idx * 58;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="40" height="52" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 34}" y="${y + 30}" text-anchor="middle" fill="${nb.col}" font-size="11" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 19}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(nb.title)}</text>`;
+        out += `<text x="${rx + 64}" y="${y + 39}" fill="${T.muted}" font-size="9.2">${nb.desc}</text>`;
+        out += `</g>`;
+      });
+
+      const lyBox = ry + 276;
+      out += `<rect x="${rx + 14}" y="${lyBox}" width="${rw - 28}" height="98" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 19}" fill="${T.primary}" font-size="10.8" font-weight="800">TỔNG HỢP KỶ LUẬT BUFFETT · DALIO · HOUSEL</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 38}" fill="${T.fg}" font-size="9.6">· Buffett: Giữ cổ phiếu lõi nếu đã mua rẻ; không giải ngân mạnh khi P/TBV gần 3,0x.</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 57}" fill="${T.fg}" font-size="9.6">· Dalio: Chuẩn bị cho 4 rủi ro Dimon (thâm hụt, lạm phát dai dẳng, địa chính trị, TS phồng).</text>`;
+      out += `<text x="${rx + 26}" y="${lyBox + 76}" fill="${T.fg}" font-size="9.6">· Housel: Chờ nhịp điều chỉnh thị trường chung (về gần 2,2x-2,5x P/TBV) để có room for error.</text>`;
+
+      const fy = ry + 386;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="146" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 21}" fill="${T.error}" font-size="11" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 44}" fill="${T.fg}" font-size="9.8">1. ROTCE trượt bền vững dưới 16,5%-17,0% trong 2 quý liên tiếp (mất nền P/TBV &gt;2,5x).</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 67}" fill="${T.fg}" font-size="9.8">2. NCO vượt 0,60%-0,80% hoặc NPL vượt 0,75% dư nợ kéo ACL/NPL xuống dưới 150%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 90}" fill="${T.fg}" font-size="9.8">3. Chi phí ngoài lãi vượt tăng trưởng doanh thu &gt;400 bps kéo dài hoặc CET1 &lt; 13,0%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 113}" fill="${T.fg}" font-size="9.8">4. Tiền gửi không trả lãi (CASA) sụt giảm liên tiếp dưới ngưỡng $600 tỷ.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 134}" fill="${T.muted}" font-size="9.3" font-weight="600">Tâm điểm kiểm tra: NII ex-Markets 2027 (~$107B), chi phí công nghệ &amp; chuyển giao CCB/CIB.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 440;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* BANK JUSTIFIED P/TBV SIMULATOR */
+    const BASE_PRICE = 325.10;
+    const BASE_TBVPS = 112.64;
+    const BASE_PTBV = 2.89;
+
+    const simPairs = [
+      ["rng-rotce", "sim-rotce"],
+      ["rng-ke", "sim-ke"],
+      ["rng-g", "sim-g"],
+      ["rng-shock", "sim-shock"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function calcJustifiedPTBV(adjRotce, ke, g) {
+      const denom = Math.max(1.5, ke - g);
+      return Math.max(0.5, (adjRotce - g) / denom);
+    }
+
+    function updateSimulator() {
+      const rotce = parseFloat(document.getElementById("sim-rotce").value) || 20.5;
+      const ke = parseFloat(document.getElementById("sim-ke").value) || 9.5;
+      const g = parseFloat(document.getElementById("sim-g").value) || 4.0;
+      const shockRaw = parseFloat(document.getElementById("sim-shock").value);
+      const shock = Number.isNaN(shockRaw) ? 0.0 : shockRaw;
+
+      const adjRotce = Math.max(4.0, rotce - shock);
+      const effG = Math.min(g, ke - 1.5);
+      const justPTBV = calcJustifiedPTBV(adjRotce, ke, effG);
+      const fairVal = BASE_TBVPS * justPTBV;
+      const upsidePct = ((fairVal / BASE_PRICE) - 1) * 100;
+      const impliedRotce = BASE_PTBV * Math.max(1.5, ke - effG) + effG;
+
+      document.getElementById("lbl-rotce").textContent = fmtNum(rotce, 2).replace(/,00$/, ",0") + "%";
+      document.getElementById("lbl-ke").textContent = fmtNum(ke, 2).replace(/,00$/, ",0") + "%";
+      document.getElementById("lbl-g").textContent = fmtNum(g, 2).replace(/,00$/, ",0") + "%";
+      document.getElementById("lbl-shock").textContent = fmtNum(shock, 2).replace(/,00$/, ",0") + "%";
+
+      const adjEl = document.getElementById("out-adj-rotce");
+      adjEl.textContent = fmtNum(adjRotce, 2) + "%";
+      adjEl.className = "sim-kpi-val " + (adjRotce >= 19.0 ? "text-pos" : (adjRotce >= 15.0 ? "text-warn" : "text-neg"));
+      document.getElementById("out-adj-rotce-sub").textContent = "Nền " + fmtNum(rotce, 2) + "% trừ sốc " + fmtNum(shock, 2) + "%";
+
+      const ptbvEl = document.getElementById("out-ptbv");
+      ptbvEl.textContent = fmtNum(justPTBV, 2) + "x";
+      ptbvEl.className = "sim-kpi-val " + (justPTBV >= BASE_PTBV ? "text-pos" : (justPTBV >= 2.4 ? "text-warn" : "text-neg"));
+      document.getElementById("out-ptbv-sub").textContent = "So với thị trường hiện tại: " + fmtNum(BASE_PTBV, 2) + "x";
+
+      const fairEl = document.getElementById("out-fair");
+      fairEl.textContent = "$" + fmtNum(fairVal, 2) + " (" + (upsidePct >= 0 ? "+" : "") + fmtNum(upsidePct, 1) + "%)";
+      fairEl.className = "sim-kpi-val " + (upsidePct >= 10 ? "text-pos" : (upsidePct >= -5 ? "text-warn" : "text-neg"));
+      document.getElementById("out-fair-sub").textContent = "Trên TBVPS $" + fmtNum(BASE_TBVPS, 2) + " vs. $" + fmtNum(BASE_PRICE, 2);
+
+      document.getElementById("out-imp-rotce").textContent = fmtNum(impliedRotce, 2) + "%";
+      document.getElementById("out-imp-rotce-sub").textContent = "Mức ROTCE thị trường đòi hỏi tại 2,89x P/TBV";
+
+      let verdict = "";
+      if (upsidePct >= 12) {
+        verdict = "<strong>Kết luận Mô hình (Hấp dẫn / Đồng thuận Bull):</strong> Tại ROTCE sau sốc <strong>" + fmtNum(adjRotce, 2) + "%</strong>, JPM xứng đáng giao dịch ở <strong>" + fmtNum(justPTBV, 2) + "x P/TBV ($" + fmtNum(fairVal, 2) + ")</strong>, tạo biên tăng <strong>+" + fmtNum(upsidePct, 1) + "%</strong> so với $325,10.";
+      } else if (upsidePct >= -5) {
+        verdict = "<strong>Kết luận Mô hình (Định giá Hợp lý - Đầy đặn):</strong> Với ROTCE <strong>" + fmtNum(adjRotce, 2) + "%</strong> và Ke <strong>" + fmtNum(ke, 2) + "%</strong>, giá trị hợp lý <strong>$" + fmtNum(fairVal, 2) + "</strong> bám rất sát thị giá $325,10. Đây là lý do Jamie Dimon hãm buybacks xuống ~$1,06B quanh 2,89x P/TBV.";
+      } else {
+        verdict = "<strong>Kết luận Mô hình (Chiết khấu Rủi ro / Đắt so với Kịch bản Xấu):</strong> Nếu sốc tín dụng hoặc chu kỳ hạ lãi suất đẩy ROTCE về <strong>" + fmtNum(adjRotce, 2) + "%</strong>, Justified P/TBV co về <strong>" + fmtNum(justPTBV, 2) + "x ($" + fmtNum(fairVal, 2) + ")</strong>, hàm ý rủi ro điều chỉnh <strong>" + fmtNum(upsidePct, 1) + "%</strong>.";
+      }
+      document.getElementById("sim-verdict").innerHTML = verdict;
+
+      // Sensitivity Table: Ke x Adjusted ROTCE
+      const keVals = [ke - 1.0, ke - 0.5, ke, ke + 0.5, ke + 1.0];
+      const rotceVals = [adjRotce - 3.0, adjRotce - 1.5, adjRotce, adjRotce + 1.5];
+      let st = `<thead><tr><th>ROTCE \\ Ke</th>${keVals.map(kv => `<th>${fmtNum(kv, 2).replace(/,00$/, ",0")}%</th>`).join("")}</tr></thead><tbody>`;
+      rotceVals.forEach((rv, rIdx) => {
+        st += `<tr><th>${fmtNum(rv, 1)}%</th>`;
+        keVals.forEach((kv, cIdx) => {
+          const eg = Math.min(effG, kv - 1.5);
+          const p = BASE_TBVPS * calcJustifiedPTBV(rv, kv, eg);
+          const cls = p >= BASE_PRICE * 1.08 ? "cell-pos" : (p >= BASE_PRICE * 0.92 ? "cell-warn" : "cell-neg");
+          const baseCls = (rIdx === 2 && cIdx === 2) ? " cell-base" : "";
+          st += `<td class="${cls}${baseCls}">$${fmtNum(p, 0)}</td>`;
+        });
+        st += `</tr>`;
+      });
+      st += `</tbody>`;
+      document.getElementById("jpm-sens-table").innerHTML = st;
+    }
+
+    simPairs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") setSimValues({ rotce: 20.5, ke: 9.5, g: 4.0, shock: 0.0 });
+        else if (p === "bull") setSimValues({ rotce: 21.0, ke: 9.5, g: 4.5, shock: 0.0 });
+        else if (p === "norm") setSimValues({ rotce: 17.5, ke: 9.5, g: 3.5, shock: 0.0 });
+        else if (p === "stress") setSimValues({ rotce: 18.0, ke: 9.5, g: 3.5, shock: 2.5 });
+      });
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      setSimValues({ rotce: 20.5, ke: 9.5, g: 4.0, shock: 0.0 });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      render13F(T);
+      renderD6(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "jpm-q3-scorecard-casa.png"],
+        ["svg-d2", "jpm-credit-capital-fortress.png"],
+        ["svg-d3", "jpm-segments-awm-q3.png"],
+        ["svg-d4", "jpm-governance-capital-2026.png"],
+        ["svg-13f", "jpm-institutional-13f-q3-2026.png"],
+        ["svg-d6", "jpm-valuation-anchors.png"],
+        ["svg-legend", "jpm-8-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    const tocLinks = Array.from(document.querySelectorAll(".toc-list a"));
+    const tocTargets = tocLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    function updateTocActive() {
+      let current = tocTargets[0];
+      const offset = 120;
+      for (const el of tocTargets) {
+        if (el.getBoundingClientRect().top <= offset) current = el;
+      }
+      tocLinks.forEach(a => {
+        a.classList.toggle("toc-active", current && a.getAttribute("href") === "#" + current.id);
+      });
+    }
+    window.addEventListener("scroll", updateTocActive, { passive: true });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+    updateTocActive();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key":"jpm","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"jpm","ticker":"JPM","symbol":"JPM","exchange":"NYSE","currency":"USD","price":319.66,"prevClose":325.1,"changeAbs":-5.44,"changePct":-1.67,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 10:51 EST","quoteHourLocal":"10:51 EST","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":279.1,"week52High":366.5,"basePrice":325.1,"baseDate":"03/12/2026","baseLabel":"03/12","vsBasePct":-1.67},"googl":null,"abbn":null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), 2);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) {
+      var prevStr = fmtMoney(q.prevClose, q.currency, false);
+      if (q.key === 'goog' && googlQ) {
+        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else if (q.key === 'abb' && abbnQ) {
+        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else {
+        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
+      }
+    }
+    if (elDot) {
+      elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    }
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) {
+      elSess.textContent = q.exchange === 'Nasdaq Stockholm' ? (q.sessionStatus + ' ' + q.exchange) : (q.quoteHourLocal + ' · ' + q.sessionStatus + ' ' + q.exchange);
+    }
+    if (el52w) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

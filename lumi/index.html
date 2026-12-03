@@ -434,23 +434,23 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: LUMI)</div>
-      <div class="mpb-v"><span id="mpb-price">186,20 SEK</span><span id="mpb-chg" class="mpb-pill neg">-0,50 SEK / -0,27%</span></div>
+      <div class="mpb-v"><span id="mpb-price">192,95 SEK</span><span id="mpb-chg" class="mpb-pill pos">+6,25 SEK / +3,35%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 186,70 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 14:07 CET</span></div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 16:51 CET</span></div>
       <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">158,45 SEK - 301,80 SEK</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 14:07 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 16:51 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">172,55 SEK (29/11/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +7,9% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +11,8% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -1642,7 +1642,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key":"lumi","fetchedAtCET":"03/12/2026 14:07 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"lumi","ticker":"LUMI","symbol":"LUMI.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":186.2,"prevClose":186.7,"changeAbs":-0.5,"changePct":-0.27,"quoteEpoch":1796303241,"quoteTimeCET":"03/12/2026 14:07 CET","quoteTimeLocal":"03/12/2026 14:07 CET","quoteHourLocal":"14:07 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":158.45,"week52High":301.8,"basePrice":172.55,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":7.91},"googl":null};
+  var fallback = {"key":"lumi","fetchedAtCET":"03/12/2026 16:51 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"lumi","ticker":"LUMI","symbol":"LUMI.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":192.95,"prevClose":186.7,"changeAbs":6.25,"changePct":3.35,"quoteEpoch":1796313108,"quoteTimeCET":"03/12/2026 16:51 CET","quoteTimeLocal":"03/12/2026 16:51 CET","quoteHourLocal":"16:51 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":158.45,"week52High":301.8,"basePrice":172.55,"baseDate":"29/11/2026","baseLabel":"29/11","vsBasePct":11.82},"googl":null,"abbn":null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
@@ -1658,7 +1658,7 @@
     var absStr = fmtVi(Math.abs(n), dec);
     return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
   }
-  function applyQuote(q, fetchedAt, source, googlQ) {
+  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {
     if (!q) return;
     var elPrice = document.getElementById('mpb-price');
     var elChg = document.getElementById('mpb-chg');
@@ -1679,6 +1679,8 @@
       var prevStr = fmtMoney(q.prevClose, q.currency, false);
       if (q.key === 'goog' && googlQ) {
         elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else if (q.key === 'abb' && abbnQ) {
+        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;
       } else {
         elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
       }
@@ -1695,13 +1697,13 @@
     if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
     if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
   }
-  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl);
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);
   if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
     fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
       .then(function (res) { return res.ok ? res.json() : null; })
       .then(function (data) {
         if (data && data.quotes && data.quotes[fallback.key]) {
-          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null);
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);
         }
       })
       .catch(function () {});

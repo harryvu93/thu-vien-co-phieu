@@ -31,6 +31,11 @@ $StockRegistry = @(
     @{ key = 'lug';   slug = 'lug';  dir = 'lundin-gold-q3-fy26-web';   symbol = 'LUG.ST';    displayTicker = 'LUG';    exchangeLabel = 'Nasdaq Stockholm'; currency = 'SEK'; basePrice = 604.00; baseDate = '28/11/2026'; baseLabel = '28/11' }
     @{ key = 'mtrs';  slug = 'mtrs'; dir = 'munters-q3-fy26-web';       symbol = 'MTRS.ST';   displayTicker = 'MTRS';   exchangeLabel = 'Nasdaq Stockholm'; currency = 'SEK'; basePrice = 133.60; baseDate = '29/11/2026'; baseLabel = '29/11' }
     @{ key = 'lumi';  slug = 'lumi'; dir = 'lundin-mining-q3-fy26-web'; symbol = 'LUMI.ST';   displayTicker = 'LUMI';   exchangeLabel = 'Nasdaq Stockholm'; currency = 'SEK'; basePrice = 172.55; baseDate = '29/11/2026'; baseLabel = '29/11' }
+    @{ key = 'unh';   slug = 'unh';  dir = 'unh-q3-fy26-web';           symbol = 'UNH';       displayTicker = 'UNH';    exchangeLabel = 'NYSE';             currency = 'USD'; basePrice = 359.25; baseDate = '03/12/2026'; baseLabel = '03/12' }
+    @{ key = 'jpm';   slug = 'jpm';  dir = 'jpm-q3-fy26-web';           symbol = 'JPM';       displayTicker = 'JPM';    exchangeLabel = 'NYSE';             currency = 'USD'; basePrice = 325.10; baseDate = '03/12/2026'; baseLabel = '03/12' }
+    @{ key = 'sand';  slug = 'sand'; dir = 'sandvik-q3-fy26-web';       symbol = 'SAND.ST';   displayTicker = 'SAND';   exchangeLabel = 'Nasdaq Stockholm'; currency = 'SEK'; basePrice = 343.30; baseDate = '03/12/2026'; baseLabel = '03/12' }
+    @{ key = 'abb';   slug = 'abb';  dir = 'abb-q3-fy26-web';           symbol = 'ABB.ST';    displayTicker = 'ABB';    exchangeLabel = 'Nasdaq Stockholm'; currency = 'SEK'; basePrice = 869.40; baseDate = '03/12/2026'; baseLabel = '03/12' }
+    @{ key = 'abbn';  slug = $null;  dir = $null;                       symbol = 'ABBN.SW';   displayTicker = 'ABBN';   exchangeLabel = 'SIX Swiss';        currency = 'CHF'; basePrice = 71.00;  baseDate = '03/12/2026'; baseLabel = '03/12' }
 )
 
 function Format-ViNumber {
@@ -254,6 +259,17 @@ if (Test-Path $HubHtmlPath) {
                 $hubHtml = $updatedGl
             }
         }
+
+        if ($k -eq 'abb' -and $null -ne $priceData.quotes.abbn) {
+            $qa = $priceData.quotes.abbn
+            $abPx = Format-Money -Value ([double]$qa.price) -Currency $qa.currency
+            $abChg = Format-SignedPct -Value ([double]$qa.changePct)
+            $abBlock = "<!-- ABBN_CELL_START --><div class=`"metric-v`" data-abbn-val>$abPx ($abChg)</div><!-- ABBN_CELL_END -->"
+            $updatedAb = Replace-MarkedBlock -Content $hubHtml -StartMarker '<!-- ABBN_CELL_START -->' -EndMarker '<!-- ABBN_CELL_END -->' -NewBlock $abBlock
+            if ($null -ne $updatedAb) {
+                $hubHtml = $updatedAb
+            }
+        }
     }
 
     [System.IO.File]::WriteAllText($HubHtmlPath, $hubHtml, $utf8NoBom)
@@ -392,6 +408,12 @@ foreach ($item in $StockRegistry) {
         $glChg = Format-SignedPct -Value ([double]$qg.changePct)
         $cell1Sub = "GOOGL: $glPx ($glChg) · Trước: $prevStr"
     }
+    if ($k -eq 'abb' -and $null -ne $priceData.quotes.abbn) {
+        $qa = $priceData.quotes.abbn
+        $abPx = Format-Money -Value ([double]$qa.price) -Currency $qa.currency
+        $abChg = Format-SignedPct -Value ([double]$qa.changePct)
+        $cell1Sub = "ABBN (SIX): $abPx ($abChg) · Trước: $prevStr"
+    }
 
     $mpbHtml = @(
         "<!-- MARKET_PRICE_BAR_START -->"
@@ -443,6 +465,7 @@ foreach ($item in $StockRegistry) {
         source = [string]$priceData.source
         quote = $q
         googl = if ($k -eq 'goog') { $priceData.quotes.googl } else { $null }
+        abbn  = if ($k -eq 'abb')  { $priceData.quotes.abbn  } else { $null }
     }
     $fallbackJson = ($fallbackObj | ConvertTo-Json -Depth 6 -Compress).Replace('</', '<\/')
 
@@ -466,7 +489,7 @@ foreach ($item in $StockRegistry) {
         "    var absStr = fmtVi(Math.abs(n), dec);"
         "    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';"
         "  }"
-        "  function applyQuote(q, fetchedAt, source, googlQ) {"
+        "  function applyQuote(q, fetchedAt, source, googlQ, abbnQ) {"
         "    if (!q) return;"
         "    var elPrice = document.getElementById('mpb-price');"
         "    var elChg = document.getElementById('mpb-chg');"
@@ -487,6 +510,8 @@ foreach ($item in $StockRegistry) {
         "      var prevStr = fmtMoney(q.prevClose, q.currency, false);"
         "      if (q.key === 'goog' && googlQ) {"
         "        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;"
+        "      } else if (q.key === 'abb' && abbnQ) {"
+        "        elPrev.textContent = 'ABBN (SIX): ' + fmtMoney(abbnQ.price, abbnQ.currency, false) + ' (' + fmtPct(abbnQ.changePct, 2) + ') · Trước: ' + prevStr;"
         "      } else {"
         "        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;"
         "      }"
@@ -503,13 +528,13 @@ foreach ($item in $StockRegistry) {
         "    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';"
         "    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';"
         "  }"
-        "  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl);"
+        "  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl, fallback.abbn);"
         "  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {"
         "    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })"
         "      .then(function (res) { return res.ok ? res.json() : null; })"
         "      .then(function (data) {"
         "        if (data && data.quotes && data.quotes[fallback.key]) {"
-        "          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null);"
+        "          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null, data.quotes.abbn || null);"
         "        }"
         "      })"
         "      .catch(function () {});"
@@ -530,6 +555,12 @@ foreach ($item in $StockRegistry) {
 
     # Write standalone file (must NOT have hub-back-link)
     [System.IO.File]::WriteAllText($standalonePath, $html, $utf8NoBom)
+
+    # Ensure repo slug directory exists before writing repo copy
+    $repoSlugDir = Split-Path -Parent $repoSlugPath
+    if (-not (Test-Path $repoSlugDir)) {
+        New-Item -ItemType Directory -Path $repoSlugDir -Force | Out-Null
+    }
 
     # Write GitHub Pages repo copy (must preserve #hub-back-link before </body>)
     $backLinkSnippet = "<style>@media print{#hub-back-link{display:none!important;}}</style>`n<a id=`"hub-back-link`" href=`"../index.html`" style=`"position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);`">&lt;- Thu vien Co phieu</a>"
