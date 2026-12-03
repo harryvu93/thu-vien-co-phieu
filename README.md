@@ -1,6 +1,6 @@
-# Thư viện Phân tích Cổ phiếu (Mỹ & Thụy Điển - Q3/Q4 2026 - 6 Huyền thoại)
+# Thư viện Phân tích Cổ phiếu (Mỹ & Thụy Điển - Q3/Q4 2026 - 8 Huyền thoại & Sub-Sector)
 
-Kho lưu trữ tĩnh 100% (không phụ thuộc CDN bên ngoài), tích hợp **Kiểm toán 6 Huyền thoại Đầu tư Giá trị** (Benjamin Graham, Philip Fisher, Warren Buffett, Charlie Munger, Irving Fisher, **Peter Lynch**), chạy trực tiếp trên **GitHub Pages** tại `https://harryvu93.github.io/thu-vien-co-phieu/` hoặc mở thẳng file `index.html` offline trên máy tính.
+Kho lưu trữ tĩnh 100% (không phụ thuộc CDN bên ngoài), tích hợp **Kiểm toán 8 Huyền thoại Đầu tư Giá trị** (Benjamin Graham, Irving Fisher, Philip Fisher, Warren Buffett, Charlie Munger, Peter Lynch, **Ray Dalio**, **Morgan Housel**) &amp; **Đặc thù Ngành / Sub-sector (Mục 9)**, chạy trực tiếp trên **GitHub Pages** tại `https://harryvu93.github.io/thu-vien-co-phieu/` hoặc mở thẳng file `index.html` offline trên máy tính.
 
 ## Danh sách 9 Mã Cổ phiếu
 - **Sàn Mỹ (NASDAQ / NYSE):** `NVDA` (NVIDIA), `AMZN` (Amazon), `GOOG` (Alphabet), `MU` (Micron Technology), `OSCR` (Oscar Health)
