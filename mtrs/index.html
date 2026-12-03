@@ -1,0 +1,1505 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Munters Group AB (MTRS): Báo cáo Phân tích Q3 2026 &amp; CMD 11/11/2026</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 248px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 300px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">MTRS · NASDAQ STOCKHOLM</span>
+        <span class="brand-title">Munters Group AB - Phân tích Q3 2026 &amp; CMD 11/11/2026</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 7 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#exec-summary">Tóm tắt Điều hành</a></li>
+        <li><a href="#sec-1">1. Q3 2026 &amp; 3 Mảng Kinh doanh</a></li>
+        <li><a href="#sec-2">2. Dòng tiền, Nợ 3,4x &amp; CMD</a></li>
+        <li><a href="#sec-3">3. Tân CEO &amp; Hạ tầng Làm mát AI</a></li>
+        <li><a href="#sec-4">4. Định giá &amp; Kịch bản 12T</a></li>
+        <li><a href="#sim-mtrs" class="toc-sub">4.3. Bộ Mô phỏng Biên DCT &amp; Nợ</a></li>
+        <li><a href="#sec-5">5. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-6">6. Bình luận Độc lập &amp; Đọc Offline</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>MUNTERS GROUP AB (MTRS): BÁO CÁO PHÂN TÍCH Q3 2026 &amp; CẬP NHẬT CMD 11/11/2026</h1>
+        <p class="hero-sub">Đơn hàng tồn đọng (Backlog) lập kỷ lục 27,85 tỷ SEK (+178% YoY) nhờ làn sóng AI Data Center, nhưng trễ tiến độ nhà máy Virginia khiến biên DCT giảm về 9,7% và đòn bẩy nợ ròng tăng lên 3,4x - đưa thị giá về ~133,60 SEK</p>
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 29/11/2026</span>
+          <span class="chip">MTRS: ~133,60 SEK (52W: 123,65 - 212,40)</span>
+          <span class="chip">Vốn hóa: ~24,8 tỷ SEK | EV: ~32,2 tỷ SEK</span>
+          <span class="chip">Backlog: 27.851 MSEK (+178% YoY)</span>
+          <span class="chip">Nợ ròng: 7.412 MSEK (3,4x)</span>
+          <span class="chip">Mục tiêu Phố Wall: ~199,13 SEK (+49%)</span>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="exec-summary" class="section-card">
+        <h2>Tóm tắt Điều hành (Executive Summary)</h2>
+        <p>
+          <strong>Munters Group AB (`MTRS` - Nasdaq Stockholm)</strong> đang trải qua nghịch lý điển hình của giai đoạn tăng tốc quy mô công nghiệp: <strong>cầu bùng nổ lịch sử đi kèm áp lực thực thi ngắn hạn</strong>. Theo BCTC Q3 2026 (công bố 23/10/2026), đơn hàng mới đạt <strong>7.070 MSEK</strong> (+70% YoY, Book-to-Bill <strong>1,6x</strong>), đưa lượng đơn hàng tồn đọng lên kỷ lục <strong>27.851 MSEK</strong> (+178% YoY). Doanh thu thuần Q3 tăng <strong>+18% YoY</strong> (+17% hữu cơ) lên <strong>4.473 MSEK</strong>, với Adjusted EBITA đạt <strong>546 MSEK</strong> (biên <strong>12,2%</strong>, hồi phục từ 11,0% ở Q2/26 nhưng còn dưới mức 13,5% của Q3/25).
+        </p>
+        <p>
+          Lý do khiến cổ phiếu chiết khấu <strong>-37,1%</strong> từ đỉnh 52 tuần (212,40 SEK) xuống quanh <strong>133,60 SEK</strong> nằm ở mảng mũi nhọn <strong>Data Center Technologies (DCT)</strong>: biên Adjusted EBITA giảm từ 19,5% về <strong>9,7%</strong> do nhà máy tại Virginia (Mỹ) vận hành trễ tiến độ khoảng 1 quý, thiếu linh kiện và chịu tác động thuế quan. Việc gom tồn kho chuẩn bị giao hàng đẩy dòng tiền hoạt động Q3 âm <strong>-216 MSEK</strong> và kéo đòn bẩy <strong>Net Debt/EBITDA lên 3,4x</strong> (nợ ròng 7.412 MSEK).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Trọng tâm (Q3 2026 / Cập nhật cuối T11/2026)</th>
+                <th>Giá trị Thực tế</th>
+                <th>Diễn biến &amp; Ghi chú Vận hành</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Đơn hàng mới (Order Intake Q3)</strong></td><td><strong>7.070 MSEK</strong></td><td class="text-pos">+70% YoY (+69% hữu cơ); Book-to-Bill đạt 1,6x</td></tr>
+              <tr><td><strong>Đơn hàng tồn đọng (Order Backlog)</strong></td><td><strong>27.851 MSEK</strong></td><td class="text-pos">+178% YoY - bảo đảm tầm nhìn doanh thu nhiều năm</td></tr>
+              <tr><td><strong>Doanh thu thuần (Net Sales Q3)</strong></td><td><strong>4.473 MSEK</strong></td><td class="text-pos">+18% YoY (+17% hữu cơ) so với 3.798 MSEK Q3/25</td></tr>
+              <tr><td><strong>Adjusted EBITA / Biên Adj. EBITA</strong></td><td><strong>546 MSEK / 12,2%</strong></td><td class="text-warn">Tăng từ 11,0% (Q2/26), thấp hơn 13,5% (Q3/25)</td></tr>
+              <tr><td><strong>EBIT / Lợi nhuận ròng Q3</strong></td><td><strong>391 / 211 MSEK</strong></td><td>Q3/25 đạt 381 / 194 MSEK</td></tr>
+              <tr><td><strong>EPS Q3 / TTM EPS</strong></td><td><strong>1,16 SEK / ~2,91 SEK</strong></td><td>EPS Q3 tăng từ 1,05 SEK; Trailing P/E ~41-46x</td></tr>
+              <tr><td><strong>Dòng tiền hoạt động Q3 (OCF)</strong></td><td class="text-neg"><strong>-216 MSEK</strong></td><td>Âm do tích trữ tồn kho DCT (Q2/26 dương +573 MSEK)</td></tr>
+              <tr><td><strong>Nợ ròng / Đòn bẩy (30/09/2026)</strong></td><td class="text-neg"><strong>7.412 MSEK / 3,4x</strong></td><td>Tăng từ 3,1x (Q1) → 3,2x (Q2) → 3,4x (Q3)</td></tr>
+              <tr><td><strong>Mục tiêu CMD 11/11/2026 (Trung hạn)</strong></td><td><strong>DT &gt;14% | EBITA &gt;14% | ROCE &gt;15%</strong></td><td>Thay chỉ tiêu OWC bằng Adjusted ROCE &gt;15%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Kết quả Q3 2026 &amp; Sự phân hóa 3 Mảng Kinh doanh</h2>
+        <p>Q3 2026 cho thấy bức tranh đối lập rõ rệt giữa tốc độ bùng nổ đơn hàng của Data Center Technologies và khả năng phục hồi biên lợi nhuận ở AirTech cùng biên cao ổn định ở FoodTech:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mảng Kinh doanh (Q3 2026)</th>
+                <th>Đơn hàng mới</th>
+                <th>Doanh thu thuần</th>
+                <th>Biên Adj. EBITA</th>
+                <th>Điểm nhấn Vận hành Chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Data Center Technologies (DCT)</strong></td><td class="text-pos"><strong>4.910 MSEK</strong> (+127% YoY)</td><td><strong>~1.794 MSEK</strong> (+15% YoY)</td><td class="text-neg"><strong>9,7%</strong> <em>(Q3/25: 19,5%)</em></td><td>Adj. EBITA 174 MSEK (-43% YoY) do trễ ramp-up Virginia (~1 quý), thiếu linh kiện, cơ cấu &amp; thuế quan</td></tr>
+              <tr><td><strong>AirTech</strong></td><td><strong>1.774 MSEK</strong> (+11% hữu cơ)</td><td class="text-pos"><strong>2.191 MSEK</strong> (+23% hữu cơ)</td><td class="text-pos"><strong>12,9%</strong> <em>(Q3/25: 7,0%)</em></td><td>Mạnh ở châu Mỹ &amp; APAC; biên chuẩn hóa ~10,4% nếu loại trừ phí hủy đơn một lần</td></tr>
+              <tr><td><strong>FoodTech</strong></td><td>Ổn định / tăng nhẹ</td><td><strong>502 MSEK</strong> (+3% YoY)</td><td class="text-pos"><strong>17,5%</strong> <em>(Q3/25: 19,4%)</em></td><td>Biên cao nhất nhờ phần mềm số hóa; đã bán mảng thiết bị vật lý (Equipment)</td></tr>
+              <tr class="row-highlight"><td>Tổng Tập đoàn (gồm loại trừ nội bộ)</td><td>7.070 MSEK (+70%)</td><td>4.473 MSEK (+18%)</td><td>12,2% (546 MSEK)</td><td>Book-to-Bill đạt 1,6x; Backlog kỷ lục 27.851 MSEK (+178%)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Báo cáo Thu nhập Q3 2026</div>
+              <h4 class="diagram-title">Dòng chảy Sankey Q3 2026: 4.473 MSEK Doanh thu → 546 MSEK Adj. EBITA → 391 MSEK EBIT → 211 MSEK LN Ròng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','munters-sankey-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','munters-sankey-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Nổ Đơn hàng DCT &amp; Phân hóa Biên Lợi nhuận</div>
+              <h4 class="diagram-title">Đơn hàng 7.070 MSEK (Backlog 27.851 MSEK) vs. Biên Adj. EBITA 3 Mảng (Q3/25 → Q3/26)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','munters-orders-margins-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','munters-orders-margins-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Dòng tiền, Đòn bẩy Nợ 3,4x &amp; Mục tiêu Tài chính CMD 11/11/2026</h2>
+        <ul>
+          <li><strong>Dao động dòng tiền &amp; Vốn lưu động:</strong> Nhờ tiền ứng trước lớn từ khách hàng DCT (<em>customer advances</em>), vốn lưu động hoạt động (OWC/Doanh thu) từng giảm về 5,2% ở Q2/2026 với OCF dương <strong>+573 MSEK</strong>. Sang Q3/2026, việc tích trữ tồn kho chuẩn bị ramp-up khiến OCF tạm âm <strong>-216 MSEK</strong>.</li>
+          <li><strong>Đòn bẩy nợ ròng leo thang:</strong> Nợ ròng tăng từ 6.684 MSEK (Q2) lên <strong>7.412 MSEK</strong> (30/09/2026), đẩy <strong>Net Debt / LTM Adjusted EBITDA</strong> từ ~2,8-3,0x (cuối 2025) → 3,1x (Q1) → 3,2x (Q2) → <strong>3,4x (Q3)</strong> do EBITDA ngắn hạn bị nén trong lúc tập đoàn chi mạnh CapEx mở rộng nhà máy Mỹ/Ý và nghĩa vụ M&amp;A (Geoclima).</li>
+          <li><strong>Chính sách cổ tức:</strong> Mục tiêu chi trả <strong>30%-50% lợi nhuận ròng</strong> hàng năm (lịch sử gần nhất ~53% từ hoạt động liên tục), song ưu tiên giảm nợ sẽ giới hạn dư địa tăng cổ tức ngắn hạn.</li>
+          <li><strong>Cập nhật Capital Markets Day (11/11/2026):</strong> Munters đặt mục tiêu trung hạn 3-5 năm gồm: (1) tăng trưởng doanh thu bình quân <strong>&gt;14%</strong>, (2) biên Adj. EBITA <strong>&gt;14%</strong> (siết định nghĩa - không cộng ngược khấu hao tài sản vô hình hoạt động), và (3) <strong>Adjusted ROCE &gt;15%</strong> (mục tiêu mới thay thế chỉ tiêu OWC/Doanh thu 13-10%).</li>
+        </ul>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Dòng tiền, Đòn bẩy Nợ &amp; Khung Mục tiêu CMD 11/11/2026</div>
+              <h4 class="diagram-title">Biến động OCF (Q2 +573M → Q3 -216M), Quỹ đạo Đòn bẩy (2,9x → 3,4x) &amp; Mục tiêu Trung hạn</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','munters-cashflow-leverage-cmd.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','munters-cashflow-leverage-cmd.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Tân CEO Stefan Aspman, Hạ tầng Làm mát AI &amp; Bản đồ Công suất Mỹ-Ý</h2>
+        <ul>
+          <li><strong>Chuyển giao CEO đúng trọng tâm (14/09/2026):</strong> <strong>Stefan Aspman</strong> - nguyên Chủ tịch mảng DCT - chính thức kế nhiệm Klas Forsström sớm hơn lịch dự kiến. Động thái này khẳng định ưu tiên tối thượng của HĐQT là giải quyết nút thắt thực thi và giao hàng tại mảng Data Center.</li>
+          <li><strong>Hợp đồng AI &amp; Hệ sinh thái làm mát chất lỏng:</strong> Munters thắng hợp đồng làm mát AI dạng mô-đun trị giá <strong>~2,0 tỷ SEK tại Mỹ</strong> gồm bộ phân phối làm mát chất lỏng (<strong>CDU</strong>) công suất lớn và thiết bị xử lý không khí trên rack (<strong>CRAH</strong>), cùng dòng chiller hiệu suất cao <strong>Geoclima Circlemiser</strong> và tấm bay hơi pre-cooling từ AirTech.</li>
+          <li><strong>Mở rộng nhà máy &amp; tự chủ chuỗi cung ứng:</strong> Tập đoàn đang tăng công suất chiller tại <strong>Virginia</strong> &amp; <strong>Selma (Texas, Mỹ)</strong>, đầu tư <strong>~25 triệu EUR</strong> mở rộng nhà máy chiller ở miền Bắc Ý, và lập liên doanh <strong>Lordan</strong> tại Mỹ để tự chủ cuộn trao đổi nhiệt, giảm rủi ro thuế quan xuyên biên giới.</li>
+          <li><strong>Tinh gọn danh mục FoodTech:</strong> Hoàn tất bán mảng thiết bị vật lý (FoodTech Equipment) cho Grain &amp; Protein Technologies (AIP) và tiếp tục đánh giá lựa chọn chiến lược cho phần còn lại để tập trung vốn vào làm mát công nghiệp và AI Data Center.</li>
+        </ul>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 4 / Hạ tầng Làm mát AI &amp; Chuỗi Công suất Toàn cầu</div>
+              <h4 class="diagram-title">4 Tầng Công nghệ Làm mát (AirTech Pre-Cooling, CDU, CRAH, Chiller) &amp; Mở rộng Nhà máy Mỹ-Ý</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','munters-ai-cooling-footprint.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','munters-ai-cooling-footprint.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Định giá, Kịch bản 12 Tháng &amp; Bộ Mô phỏng Tương tác MTRS</h2>
+        <p>
+          Tại thị giá <strong>~133,60 SEK</strong> (vốn hóa ~24,8 tỷ SEK, EV ~32,2 tỷ SEK), hệ số Trailing P/E (~41-46x trên TTM EPS ~2,91 SEK) bị méo bởi đáy lợi nhuận tạm thời của DCT. Nhìn theo tốc độ chuyển hóa backlog 27.851 MSEK, ước tính thị trường cho thấy <strong>Forward EV/EBITDA nén mạnh từ ~12,2x (2026E) về ~8,2x (2027E)</strong>. Đồng thuận phân tích duy trì khuyến nghị <em>Strong Buy</em> với mục tiêu bình quân <strong>~199,13 SEK</strong> (+49%).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản 12 Tháng</th>
+                <th>Vùng giá Mục tiêu (SEK)</th>
+                <th>Tiềm năng từ 133,60 SEK</th>
+                <th>Điều kiện Kích hoạt Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bull Case</strong></td><td class="text-pos">200 - 215 SEK</td><td class="text-pos">+50% đến +61%</td><td>Nhà máy Virginia &amp; Ý chạy đủ công suất từ Q1/2027; biên DCT bật lại &gt;15-17%; đòn bẩy hạ về &lt;2,5x</td></tr>
+              <tr class="row-highlight"><td>Base Case (Đồng thuận ~199 SEK)</td><td class="text-pos">165 - 185 SEK</td><td class="text-pos">+24% đến +38%</td><td>Chuyển hóa đều backlog 27,85 tỷ SEK; biên tập đoàn hồi về 13,5-14,5%; OCF dương lại từ Q4/2026</td></tr>
+              <tr><td><strong>Bear Case</strong></td><td class="text-neg">105 - 120 SEK</td><td class="text-neg">-10% đến -21%</td><td>Tiếp tục trễ tiến độ nhà máy Mỹ, thuế quan ép biên DCT &lt;10%, đòn bẩy vượt 3,5-3,8x</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 5 / Biến động Giá 52 Tuần &amp; Khung Định giá 12 Tháng</div>
+              <h4 class="diagram-title">Chiết khấu -37,1% (212,40 → 133,60 SEK), Kịch bản Giá Mục tiêu &amp; Nén EV/EBITDA (12,2x → 8,2x)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d5','munters-valuation-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d5','munters-valuation-scenarios.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+
+        <!-- INTERACTIVE SIMULATOR -->
+        <div id="sim-mtrs" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">4.3. Bộ Mô phỏng Độ nhạy Biên DCT, Doanh thu 2027E &amp; Đòn bẩy Nợ → Giá Mục tiêu</div>
+              <h4 class="diagram-title">Kiểm tra Định giá EV/EBITDA 2027E của Munters (`MTRS` - Đơn vị: SEK / MSEK)</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-lock-sim" class="btn" type="button">Khóa thông số nền</button>
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base27" type="button">Base 2027E (DCT 15% | 11x)</button>
+            <button class="btn sim-preset-btn" data-preset="bull18" type="button">Bull (DCT 18% | 12,5x)</button>
+            <button class="btn sim-preset-btn" data-preset="bear10" type="button">Bear Trễ Nhà máy (DCT 10% | 10,5x)</button>
+            <button class="btn sim-preset-btn" data-preset="cmd14" type="button">Mục tiêu CMD (EBITA ~14% | 11,5x)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-price">
+                <span>Thị giá MTRS hiện tại (SEK)</span>
+                <span id="lbl-price">133,60 SEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-price" type="range" min="90" max="220" step="0.2" value="133.60" />
+                <input id="sim-price" class="sim-num" type="number" min="50" max="400" step="0.1" value="133.60" />
+              </div>
+              <small>Thị giá tham chiếu cuối tháng 11/2026 (bị khóa khi bật "Khóa thông số nền").</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-shares">
+                <span>Số cổ phiếu lưu hành (Triệu cp)</span>
+                <span id="lbl-shares">185,6M</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-shares" type="range" min="175" max="205" step="0.2" value="185.6" />
+                <input id="sim-shares" class="sim-num" type="number" min="100" max="300" step="0.1" value="185.6" />
+              </div>
+              <small>Vốn hóa ~24,8 tỷ SEK / 133,60 SEK ≈ 185,6 triệu cổ phiếu (bị khóa khi bật "Khóa thông số nền").</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-netdebt">
+                <span>Nợ ròng Dự phóng 2027E (MSEK)</span>
+                <span id="lbl-netdebt">7.412 MSEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-netdebt" type="range" min="3500" max="9500" step="50" value="7412" />
+                <input id="sim-netdebt" class="sim-num" type="number" min="0" max="15000" step="50" value="7412" />
+              </div>
+              <small>Nền Q3/2026: 7.412 MSEK. Nếu OCF hồi phục mạnh trong 2027, nợ ròng có thể giảm về 5.500-6.500 MSEK.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-rev27">
+                <span>Doanh thu Dự phóng 2027E (MSEK)</span>
+                <span id="lbl-rev27">22.500 MSEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-rev27" type="range" min="17000" max="28000" step="250" value="22500" />
+                <input id="sim-rev27" class="sim-num" type="number" min="10000" max="40000" step="100" value="22500" />
+              </div>
+              <small>Phản ánh tốc độ chuyển hóa backlog 27.851 MSEK (tương đương ~5,6 tỷ SEK/quý trong năm 2027).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-dct-margin">
+                <span>Biên Adj. EBITA mảng DCT (%)</span>
+                <span id="lbl-dct-margin">15,0%</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-dct-margin" type="range" min="8.0" max="21.0" step="0.5" value="15.0" />
+                <input id="sim-dct-margin" class="sim-num" type="number" min="5" max="30" step="0.1" value="15.0" />
+              </div>
+              <small>Q3/2026: 9,7% (đáy ramp-up) | Q3/2025: 19,5%. Giả định phần còn lại (AirTech/FoodTech) giữ biên 13,0%.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-ev-mult">
+                <span>Bội số EV/EBITDA Mục tiêu (lần)</span>
+                <span id="lbl-ev-mult">11,0x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-ev-mult" type="range" min="7.5" max="15.5" step="0.5" value="11.0" />
+                <input id="sim-ev-mult" class="sim-num" type="number" min="5" max="20" step="0.1" value="11.0" />
+              </div>
+              <small>Mức nền lịch sử công nghiệp tăng trưởng châu Âu: 10,5x - 13,0x (trước khi tính tăng trưởng AI dài hạn).</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Biên &amp; EBITDA 2027E</div>
+              <div id="kpi-ebitda" class="sim-kpi-val">3.870 MSEK</div>
+              <div id="kpi-ebitda-sub" class="sim-kpi-sub">Biên Adj. EBITA: 14,0%</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Đòn bẩy (ND / EBITDA)</div>
+              <div id="kpi-lev" class="sim-kpi-val">1,92x</div>
+              <div id="kpi-lev-sub" class="sim-kpi-sub">So với 3,4x tại Q3/2026</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Mục tiêu MTRS</div>
+              <div id="kpi-target" class="sim-kpi-val">189,43 SEK</div>
+              <div id="kpi-target-sub" class="sim-kpi-sub">EV Mục tiêu: 42.570 MSEK</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Tiềm năng Tăng / Giảm</div>
+              <div id="kpi-upside" class="sim-kpi-val text-pos">+41,8%</div>
+              <div id="kpi-upside-sub" class="sim-kpi-sub">Từ thị giá 133,60 SEK</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Ma trận 6 Rủi ro Trọng yếu &amp; Watchlist Q4/2026 - 2027</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Rủi ro Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Chỉ báo Cảnh báo Cần Theo dõi (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>R1</strong></td><td>Trễ tiến độ Nhà máy Virginia &amp; Biên DCT 9,7%</td><td class="text-neg">Rất cao | Ngắn hạn</td><td>Biên DCT tiếp tục dưới 11-12% sang Q1/2027 hoặc phát sinh chậm giao hàng lớn</td></tr>
+              <tr><td><strong>R2</strong></td><td>Đòn bẩy Nợ 3,4x &amp; OCF âm (-216 MSEK)</td><td class="text-neg">Rất cao | Ngắn-Trung hạn</td><td>ND/EBITDA vượt 3,5-3,8x hoặc khách hàng DCT giảm ứng trước tiền mặt</td></tr>
+              <tr><td><strong>R3</strong></td><td>Thuế quan Mỹ &amp; Chuỗi cung ứng Ý / châu Á</td><td class="text-warn">Cao | Trung hạn</td><td>Thuế nhập khẩu mới lên linh kiện HVAC/chiller trước khi liên doanh Lordan đạt công suất</td></tr>
+              <tr><td><strong>R4</strong></td><td>Chu kỳ Pin EV / Battery tại mảng AirTech</td><td>Trung-Cao | Trung hạn</td><td>Đơn hàng công nghiệp pin tại Bắc Mỹ &amp; APAC suy yếu trở lại</td></tr>
+              <tr><td><strong>R5</strong></td><td>Biến động Tỷ giá (SEK/USD/EUR) &amp; Chi phí Lãi vay</td><td>Trung bình | Ngắn-Trung hạn</td><td>SEK tăng giá mạnh làm giảm quy đổi doanh thu USD hoặc lãi suất duy trì cao</td></tr>
+              <tr><td><strong>R6</strong></td><td>Rủi ro giãn tiến độ giao Backlog 27,85 tỷ SEK</td><td>Trung-Cao | Dài hạn</td><td>Khách hàng Data Center xin dời lịch nhận CDU/Chiller sang 2028</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 6 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 6 / Ma trận Rủi ro &amp; Watchlist MTRS (2026-2027)</div>
+              <h4 class="diagram-title">Bản đồ 6 Rủi ro Trọng yếu (R1-R6) &amp; Ngưỡng Cảnh báo Định lượng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','munters-risk-matrix-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','munters-risk-matrix-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Bình luận Độc lập, Chiến lược Giải ngân &amp; Hướng dẫn Đọc Offline</h2>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>1. Nút thắt nằm ở Cung (Execution), không phải Cầu</h4>
+            <p>Lượng đơn hàng tồn đọng tăng +178% lên 27,85 tỷ SEK chứng minh nhu cầu làm mát AI là có thật và kéo dài nhiều năm. Việc cổ phiếu rớt 37% hoàn toàn đến từ chi phí thực thi khi nhà máy Virginia trễ 1 quý.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>2. Đòn bẩy 3,4x thu hẹp biên sai số</h4>
+            <p>Với 7.412 MSEK nợ ròng và OCF Q3 âm -216 MSEK, Munters không có nhiều dư địa cho thêm một quý trễ tiến độ. Tiêu chuẩn ROCE mới &gt;15% tại CMD là lời cam kết siết chặt vốn cần được kiểm chứng.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>3. Bổ nhiệm Stefan Aspman là tín hiệu thực dụng</h4>
+            <p>Đưa người đứng đầu trực tiếp mảng DCT lên ghế CEO sớm vào 14/09/2026 giúp rút ngắn khoảng cách từ chiến lược tới nhà máy, tập trung hóa quyền quyết định để tháo gỡ điểm nghẽn giao hàng.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>4. Kỷ luật Giải ngân 3 Điểm Kiểm chứng</h4>
+            <p>Tại vùng 131-134 SEK (sát đáy 123,65 SEK), nên chia phần giải ngân và chỉ tăng tỷ trọng khi Q4/2026 xác nhận: (1) biên DCT vượt 12-13%, (2) OCF dương kéo ND/EBITDA dưới 3,0x, (3) doanh thu vượt 5 tỷ SEK/quý.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Hướng dẫn Đọc Dự phòng khi Netlify gặp Sự cố (100% Offline):</strong> Toàn bộ giao diện, số liệu, 7 sơ đồ SVG và Bộ Mô phỏng của trang này được đóng gói nội tuyến trong 1 tệp duy nhất (không phụ thuộc máy chủ bên ngoài). Nếu liên kết Netlify tạm gián đoạn, bạn có thể: (1) mở thẳng tệp <code>index.html</code> trong thư mục dự án cục bộ bằng bất kỳ trình duyệt nào (Chrome/Edge), (2) đọc tệp báo cáo Markdown <code>munters_q3_fy26_report.md</code> trong thư mục Artifact, hoặc (3) bấm nút <strong>"In / Lưu PDF"</strong> ngay trên thanh công cụ để lưu bản PDF ngoại tuyến.
+        </div>
+      </section>
+
+      <!-- SECTION 7: LEGEND EQUITY AUDIT -->
+      <section id="legend-audit" class="section-card">
+        <h2>7. Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Legend Equity Audit)</h2>
+        <p>
+          Kiểm toán tổ chức đối với <strong>Munters Group AB (MTRS)</strong> tại thị giá ~<strong>133,60 SEK</strong> (vốn hóa ~24,8 tỷ SEK, EV ~32,2 tỷ SEK, chiết khấu -37,1% từ đỉnh 52W 212,40 SEK) nhằm đối chiếu giữa kỷ lục tồn đọng AI Data Center và rủi ro đòn bẩy 3,4x trong giai đoạn mở rộng nhà máy.
+        </p>
+
+        <h3>7.1. Tách bạch Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật (Filings Q3/2026 &amp; CMD 11/11/2026)</th>
+                <th>Giả định (Assumptions trong Định giá)</th>
+                <th>Phản đề (Counter-thesis / Rủi ro Phủ quyết)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Đơn hàng mới Q3 đạt <strong>7.070 MSEK</strong> (+70% YoY, Book-to-Bill 1,6x); Backlog kỷ lục <strong>27.851 MSEK</strong> (+178% YoY); DCT chiếm 4.910 MSEK đơn hàng (+127% YoY).</td>
+                <td>Backlog 27,85 tỷ SEK chuyển hóa đều thành doanh thu &gt;5 tỷ SEK/quý trong năm 2027, giúp nén Forward EV/EBITDA từ 12,2x (2026E) xuống ~8,2x (2027E).</td>
+                <td>Khách hàng Data Center giãn lịch nhận hàng CDU/Chiller sang 2028 hoặc siết tiến độ giải ngân CapEx AI, làm tốc độ chuyển hóa backlog chậm hơn dự phóng.</td>
+              </tr>
+              <tr>
+                <td>Biên Adj. EBITA DCT rớt từ 19,5% (Q3/25) xuống <strong>9,7%</strong> (Adj. EBITA 174 MSEK, -43% YoY) do trễ ramp-up Virginia ~1 quý, thiếu linh kiện &amp; thuế quan; AirTech đạt 12,9% (chuẩn hóa ~10,4% nếu loại phí hủy đơn một lần).</td>
+                <td>Tân CEO <strong>Stefan Aspman</strong> (nhậm chức 14/09/2026) đưa nhà máy Virginia, Selma (Texas), miền Bắc Ý (~25M EUR) &amp; liên doanh Lordan đạt công suất ổn định từ Q1/2027, kéo biên DCT về 15-17%.</td>
+                <td>Trễ tiến độ nhà máy Mỹ kéo dài sang 2027 hoặc thuế quan nhập khẩu ép biên DCT kẹt ở vùng 9-11%, trong khi biên AirTech lùi về mức chuẩn hóa ~10,4% sau khi hết phí hủy đơn một lần.</td>
+              </tr>
+              <tr>
+                <td>OCF Q3 âm <strong>-216 MSEK</strong> do gom tồn kho (sau +573 MSEK ở Q2 nhờ ứng trước khách hàng); Nợ ròng tăng lên <strong>7.412 MSEK</strong> (<strong>3,4x</strong> LTM Adj. EBITDA vs 3,1x Q1 và 3,2x Q2); mục tiêu mới CMD: ROCE &gt;15%.</td>
+                <td>Vốn lưu động đảo chiều giải phóng tồn kho từ Q4/2026-H1/2027, đưa OCF dương mạnh và kéo đòn bẩy ND/EBITDA về dưới 2,5x mà không cần tăng vốn.</td>
+                <td>Hàng tồn kho tiếp tục ứ đọng nếu giao hàng trễ, kết hợp CapEx Mỹ-Ý &amp; nghĩa vụ Geoclima đẩy đòn bẩy vượt 3,5-3,8x, làm tăng chi phí lãi vay và đóng băng cổ tức (30%-50% LN ròng).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>7.2. Kiểm toán Chuyên sâu 6 Trường phái</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>1. Benjamin Graham (Survival &amp; Forensic) - Điểm: 5,5 / 10</h4>
+            <p><strong>Kiểm toán thu nhập &amp; Tồn kho:</strong> Biên Adj. EBITA tập đoàn 12,2% (546 MSEK) che giấu hai tín hiệu đối lập: DCT sụt về 9,7% và AirTech được nâng đỡ bởi phí hủy đơn một lần (biên thực chuẩn hóa ~10,4%, không phải 12,9%). Doanh thu tăng +18% YoY trong khi gom tồn kho đẩy OCF Q3 âm <strong>-216 MSEK</strong> (trái ngược +573 MSEK ở Q2 vốn dựa vào customer advances).</p>
+            <p><strong>Đòn bẩy &amp; Margin of Safety:</strong> Nợ ròng leo thang liên tục từ ~2,9x (cuối 2025) lên 3,1x (Q1) -&gt; 3,2x (Q2) -&gt; <strong>3,4x LTM Adj. EBITDA (7.412 MSEK)</strong> trong lúc Trailing P/E vẫn ở mức 41-46x. Theo kỷ luật Graham, MTRS không có biên an toàn tĩnh trên bảng cân đối và nhạy cảm với rủi ro tái cấp vốn nếu OCF chậm hồi phục.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Philip Fisher (Tăng trưởng 5-10Y &amp; Scuttlebutt) - Điểm: 8,3 / 10</h4>
+            <p><strong>Năng lực tái đầu tư &amp; Lãnh đạo:</strong> Backlog <strong>27.851 MSEK (+178% YoY)</strong> và hợp đồng làm mát AI mô-đun <strong>~2,0 tỷ SEK tại Mỹ</strong> (CDU chất lỏng + CRAH) chứng minh vị thế sản phẩm ở tầng mật độ nhiệt GPU cao. Việc đưa cựu Chủ tịch DCT <strong>Stefan Aspman</strong> lên ghế CEO sớm (14/09/2026), mở rộng Virginia/Selma/Ý (~25M EUR), tích hợp chiller Geoclima Circlemiser và lập liên doanh <strong>Lordan</strong> tự chủ cuộn trao đổi nhiệt là các bước đi thực dụng cho chu kỳ 5-10 năm.</p>
+            <p><strong>5 Câu hỏi Scuttlebutt (Không MNPI):</strong> (1) <em>Kỹ sư Data Center / Hyperscaler:</em> Tỷ lệ lỗi lắp đặt, thời gian giao hàng CDU/CRAH thực tế của Munters so với Vertiv/Modine? (2) <em>Nhà cung cấp linh kiện bơm/van &amp; cuộn đồng tại Mỹ:</em> Nút thắt thiếu linh kiện tại Virginia đã tháo gỡ bao nhiêu % và tiến độ chạy tải liên doanh Lordan? (3) <em>Đối thủ AirTech &amp; pin EV:</em> Mức độ bền vững của đơn hàng AirTech tại Mỹ/APAC sau khi loại bỏ phí hủy đơn? (4) <em>Cựu quản lý nhà máy Virginia:</em> Vấn đề trễ ramp-up 1 quý đến từ tuyển dụng/vận hành dây chuyền hay thiết kế kỹ thuật? (5) <em>Khách hàng FoodTech phần mềm:</em> Định hướng giữ lại hay thoái vốn nốt mảng số sau khi bán FoodTech Equipment cho AIP?</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>3. Warren Buffett (Moat &amp; Phân bổ Vốn) - Điểm: 7,4 / 10</h4>
+            <p><strong>Chất lượng Moat:</strong> Trong hạ tầng AI Data Center, làm mát là hạng mục mission-critical với chi phí chuyển đổi (switching costs) cao khi đã thiết kế đồng bộ từ AirTech pre-cooling, CRAH đến CDU và chiller Geoclima. Tuy nhiên, đây không phải mô hình nhẹ vốn: tập đoàn phải bỏ CapEx lớn xây nhà máy trước khi thu lợi nhuận.</p>
+            <p><strong>Phân bổ vốn &amp; Siết chuẩn CMD:</strong> Điểm cộng lớn tại CMD 11/11/2026 là bỏ chỉ tiêu OWC/Doanh thu để thay bằng <strong>Adjusted ROCE &gt;15%</strong> và siết định nghĩa biên Adj. EBITA &gt;14% (không cộng ngược khấu hao tài sản vô hình hoạt động). Sau thương vụ M&amp;A Geoclima đẩy nợ lên 3,4x, ưu tiên số 1 phải là giảm nợ thay vì mua lại doanh nghiệp mới.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>5. Irving Fisher (PV Dòng tiền &amp; Khiêm tốn Dự báo) - Điểm: 6,4 / 10</h4>
+            <p><strong>Nhạy cảm WACC &amp; Định giá 2027E:</strong> Đồng thuận 199,13 SEK và định giá EV/EBITDA 8,2x (2027E) phụ thuộc nặng nề vào kịch bản doanh thu tăng tốc ~22.500 MSEK và biên DCT hồi từ 9,7% về 15%+. Nếu chi phí vốn (WACC) nhích lên do đòn bẩy 3,4x hoặc biên DCT chỉ hồi về 11-12%, hiện giá dòng tiền tự do (PV) cho cổ đông sẽ co hẹp mạnh về vùng Bear 105-120 SEK - nhắc nhở rằng bảng tính 2027E không xóa được rủi ro thực thi 2026.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>6. Peter Lynch (Fast Grower + Turnaround | GARP) - Điểm: 7,3 / 10</h4>
+            <p><strong>(a) Phân loại 6 nhóm:</strong> <strong>Fast Grower (Data Center Tech) + Turnaround (AirTech)</strong>. Đơn hàng DCT tăng +127% YoY (4.910 MSEK, đẩy backlog lên 27.851 MSEK), song hành quá trình phục hồi biên AirTech từ 7,0% (Q3/25) lên 12,9% (chuẩn hóa 10,4%) và bán mảng FoodTech Equipment.</p>
+            <p><strong>(b) GARP / PEG Audit:</strong> Trailing P/E <strong>41x-46x</strong> (TTM EPS ~2,91 SEK) bị méo bởi đáy lợi nhuận DCT 9,7%. Tính trên động lực chuyển hóa backlog 2027E (EV/EBITDA nén từ 12,2x xuống <strong>8,2x</strong>) với mục tiêu CMD doanh thu &gt;14%/năm và biên Adj. EBITA &gt;14% (EPS phục hồi &gt;25%-30%), PEG dự phóng về vùng hấp dẫn (~0,7x-1,0x) nếu xử lý xong nút thắt cung.</p>
+            <p><strong>(c) 2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> Munters sở hữu công nghệ làm mát AI (CDU, CRAH, chiller Geoclima) với backlog kỷ lục 27,85 tỷ SEK và tân CEO Stefan Aspman trực tiếp tháo nút thắt nhà máy Mỹ. Câu chuyện thắng khi nhà máy Virginia, Selma (Texas) &amp; miền Bắc Ý chạy đủ tải từ Q1/2027 đưa biên DCT &gt;15% và giảm nợ về &lt;2,5x; gãy nếu trễ tiến độ kéo đòn bẩy vượt 3,5x-3,8x.</p>
+            <p><strong>(d) Diworsification, Nhân bản &amp; Tồn kho / Nợ:</strong> Mở rộng "cookie-cutter" nhà máy tại <strong>Virginia, Selma (Texas), miền Bắc Ý (~25M EUR)</strong> và liên doanh <strong>Lordan</strong> đi đúng lõi AI (tránh diworsification khi bán FoodTech Equipment), nhưng gom tồn kho làm OCF Q3 <strong>-216 MSEK</strong> và <strong>Nợ ròng 7.412 MSEK (3,4x, ~39,9 SEK/cp nợ ròng)</strong> đòi hỏi tồn kho phải sớm chuyển hóa thành doanh thu.</p>
+            <p><strong>(e) Nguyên tắc Chốt lời / Thoát vị thế:</strong> Thoát ngay nếu turnaround biên DCT thất bại (&lt;11%-12% sang Q1/2027) hoặc ND/EBITDA &gt;3,5x-3,8x; chốt lời khi Fast Grower tái định giá lên vùng Bull 200-215 SEK hoặc Book-to-Bill rớt dưới 1,0x.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>4. CHARLIE MUNGER - LATTICEWORK, ĐẢO NGƯỢC (INVERSION) &amp; NGƯỠNG PHỦ QUYẾT:</strong><br />
+          <em>Tâm lý học &amp; Thiên kiến nhận thức:</em> Cần tránh <strong>Social Proof / Narrative Bias</strong> quanh chủ đề "AI Data Center" (đồng nhất Backlog +178% với tiền mặt chắc chắn) và <strong>Anchoring Bias</strong> vào mức đỉnh 212,40 SEK hay biên quá khứ 19,5% của DCT. Dưới lăng kính hệ thống công nghiệp, tăng trưởng nóng song hành thuế quan Mỹ-Ý và thiếu linh kiện dễ biến đòn bẩy hoạt động thành đòn bẩy âm cho EBITDA.<br />
+          <strong>Đảo ngược ("Điều gì đảm bảo thất bại?") - 4 Lý do CỤ THỂ KHÔNG NÊN MUA MTRS:</strong><br />
+          (1) <strong>Đòn bẩy 3,4x trùng đáy biên lợi nhuận:</strong> Nợ ròng 7.412 MSEK và OCF âm -216 MSEK tạo biên sai số rất hẹp nếu lãi suất duy trì cao hoặc giao hàng chậm thêm 1-2 quý.<br />
+          (2) <strong>Rủi ro tập trung khách hàng &amp; giãn lịch AI CapEx:</strong> DCT chiếm ~69% đơn hàng mới (4.910/7.070 MSEK); bất kỳ sự điều chỉnh nhịp đầu tư nào từ nhóm hyperscaler đều tác động trực diện.<br />
+          (3) <strong>Nhiễu chất lượng biên AirTech &amp; Thuế quan:</strong> Biên 12,9% của AirTech có đóng góp một lần từ phí hủy đơn (thực chất ~10,4%), trong khi liên doanh Lordan cần thời gian để trung hòa thuế quan Mỹ.<br />
+          (4) <strong>Trailing P/E ~41-46x không tha thứ cho sai sót:</strong> Giá cổ phiếu chỉ rẻ trên bội số kỳ vọng 2027E (8,2x EV/EBITDA), hoàn toàn phụ thuộc việc thực thi đúng hẹn.<br />
+          <strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers) &amp; Biện pháp Bảo vệ:</strong> Hạ tỷ trọng/thoát vị thế nếu: (i) Biên Adj. EBITA DCT dưới <strong>11%-12%</strong> kéo dài sang Q1/2027; (ii) <strong>ND/EBITDA vượt 3,5x-3,8x</strong> hoặc OCF tiếp tục âm sang H1/2027; (iii) Doanh thu quý chậm chuyển hóa dưới <strong>4,8 tỷ SEK</strong> trong H1/2027. <em>Bảo vệ cấu trúc:</em> Chỉ giải ngân từng phần (tránh all-in trước BCTC Q4/2026) và không dùng đòn bẩy tài chính.
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 7 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (MTRS)</div>
+              <h4 class="diagram-title">Thẻ Điểm 6 Trường Phái (Graham - P. Fisher - Buffett - Munger - I. Fisher - P. Lynch) &amp; Ngưỡng Phủ Quyết</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','munters-legend-audit-scorecard.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','munters-legend-audit-scorecard.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f8fafc"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#1d4ed8"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function renderD1(T) {
+      const W = 1080, H = 520, scale = 0.066, topY = 82;
+      const segs = [
+        { name: "AirTech", val: 2191, pct: "49,0%", yoy: "+23% hữu cơ", col: T.c1, sub: "Biên Adj. EBITA 12,9% (chuẩn hóa ~10,4%)" },
+        { name: "Data Center Tech (DCT)", val: 1794, pct: "40,1%", yoy: "+15% YoY", col: T.success, sub: "Biên nén về 9,7% do trễ Virginia & thiếu linh kiện" },
+        { name: "FoodTech (sau điều chỉnh)", val: 488, pct: "10,9%", yoy: "+3% YoY (502M)", col: T.c4, sub: "502 MSEK trừ 14 MSEK loại trừ nội bộ; biên 17,5%" }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MUNTERS Q3 2026 - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT (ĐƠN VỊ: TRIỆU SEK)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 23/10/2026 · Doanh thu 4.473 MSEK (+18% YoY) · Adj. EBITA 546 MSEK (12,2%) · LN ròng 211 MSEK · EPS 1,16 SEK</text>`;
+
+      const x1 = 230, wBar = 16, x2 = 420, x3 = 620, x4 = 805, x5 = 975;
+      const revH = 4473 * scale;
+      let curY1 = topY + 6, curY2 = topY + 20;
+
+      segs.forEach(s => {
+        const h = s.val * scale, gap = 14;
+        const y1a = curY1, y1b = curY1 + h, y2a = curY2, y2b = curY2 + h;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${s.col}" fill-opacity="0.28" class="interactive-node" data-tip="${esc(s.name + ': ' + s.val + ' MSEK (' + s.pct + ') - ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${s.col}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 3}" text-anchor="end" fill="${T.fg}" font-size="11.5" font-weight="600">${esc(s.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${s.val} MSEK (${s.pct}) · ${esc(s.yoy)}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 20;
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu thuần Q3 2026: 4.473 MSEK (+18% YoY / +17% hữu cơ)"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Doanh thu thuần</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="700">4.473 MSEK</text>`;
+
+      const ebitaH = Math.max(546 * scale * 2.2, 78), costH = revH - ebitaH;
+      const ebitaTop = topY + 12, costTop = ebitaTop + ebitaH + 30;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + ebitaH * 0.45, x3, ebitaTop, ebitaTop + ebitaH)}" fill="${T.success}" fill-opacity="0.30" class="interactive-node" data-tip="Adjusted EBITA: 546 MSEK (Biên 12,2%, vs 511 MSEK Q3/25)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop + ebitaH * 0.45, revTop + revH, x3, costTop, costTop + costH)}" fill="${T.muted}" fill-opacity="0.22" class="interactive-node" data-tip="Giá vốn &amp; OpEx chuẩn hóa: ~3.927 MSEK (87,8% DT)"/>`;
+      out += `<rect x="${x3}" y="${ebitaTop}" width="${wBar}" height="${ebitaH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${ebitaTop - 18}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">Adj. EBITA</text>`;
+      out += `<text x="${x3 + 8}" y="${ebitaTop - 5}" text-anchor="middle" fill="${T.fg}" font-size="11">546 MSEK (12,2%)</text>`;
+      out += `<rect x="${x3}" y="${costTop}" width="${wBar}" height="${costH}" rx="3" fill="${T.muted}"/>`;
+      out += `<text x="${x3 + 8}" y="${costTop + costH + 16}" text-anchor="middle" fill="${T.muted}" font-size="11">Chi phí SX &amp; Vận hành (~3.927M)</text>`;
+
+      const ebitH = 58, iacH = ebitaH - ebitH, ebitTop = topY + 12, iacTop = ebitTop + ebitH + 18;
+      out += `<path d="${ribbonPath(x3 + wBar, ebitaTop, ebitaTop + ebitaH * 0.72, x4, ebitTop, ebitTop + ebitH)}" fill="${T.c6}" fill-opacity="0.32" class="interactive-node" data-tip="EBIT (Lợi nhuận hoạt động): 391 MSEK (Biên 8,7%)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, ebitaTop + ebitaH * 0.72, ebitaTop + ebitaH, x4, iacTop, iacTop + iacH)}" fill="${T.warning}" fill-opacity="0.30" class="interactive-node" data-tip="Khấu hao vô hình &amp; IAC (~155 MSEK)"/>`;
+      out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c6}"/>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 18}" text-anchor="middle" fill="${T.c6}" font-size="12" font-weight="700">EBIT Q3</text>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 5}" text-anchor="middle" fill="${T.fg}" font-size="11">391 MSEK (8,7%)</text>`;
+      out += `<rect x="${x4}" y="${iacTop}" width="${wBar}" height="${iacH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x4 + wBar + 8}" y="${iacTop + iacH/2 + 4}" fill="${T.warning}" font-size="10.5" font-weight="600">IAC &amp; Khấu hao: -155M</text>`;
+
+      const netH = 34, finH = ebitH - netH, netTop = topY + 10, finTop = netTop + netH + 16;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + ebitH * 0.54, x5, netTop, netTop + netH)}" fill="${T.success}" fill-opacity="0.38" class="interactive-node" data-tip="Lợi nhuận ròng Q3: 211 MSEK | EPS 1,16 SEK (vs 1,05 SEK Q3/25)"/>`;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop + ebitH * 0.54, ebitTop + ebitH, x5, finTop, finTop + finH)}" fill="${T.error}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí tài chính ròng &amp; Thuế: -180 MSEK"/>`;
+      out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${netH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x5 - 8}" y="${netTop + 13}" text-anchor="end" fill="${T.success}" font-size="12" font-weight="700">LN Ròng: 211 MSEK</text>`;
+      out += `<text x="${x5 - 8}" y="${netTop + 28}" text-anchor="end" fill="${T.fg}" font-size="10.5">Biên 4,7% · EPS 1,16 SEK</text>`;
+      out += `<rect x="${x5}" y="${finTop}" width="${wBar}" height="${finH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x5 - 8}" y="${finTop + finH/2 + 4}" text-anchor="end" fill="${T.error}" font-size="10.5" font-weight="600">Lãi vay &amp; Thuế: -180M</text>`;
+
+      const sy = 456;
+      out += `<rect x="28" y="${sy}" width="1024" height="42" rx="6" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 25}" fill="${T.fg}" font-size="11.5" font-weight="700">Điểm nhấn Q3:</text>`;
+      out += `<text x="160" y="${sy + 25}" fill="${T.success}" font-size="11.5" font-weight="600">Order Intake 7.070 MSEK (+70%)</text>`;
+      out += `<text x="405" y="${sy + 25}" fill="${T.c1}" font-size="11.5" font-weight="600">Backlog 27.851 MSEK (+178%)</text>`;
+      out += `<text x="650" y="${sy + 25}" fill="${T.warning}" font-size="11.5" font-weight="600">Book-to-Bill 1,6x</text>`;
+      out += `<text x="815" y="${sy + 25}" fill="${T.error}" font-size="11.5" font-weight="600">OCF -216M | Đòn bẩy 3,4x</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BÙNG NỔ ĐƠN HÀNG DCT (BOOK-TO-BILL 1,6X) &amp; PHÂN HÓA BIÊN ADJ. EBITA 3 MẢNG</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Đơn hàng tồn đọng tăng từ ~10 tỷ lên 27,85 tỷ SEK (+178% YoY); biên DCT bị nén tạm từ 19,5% về 9,7% trong khi AirTech hồi phục mạnh</text>`;
+
+      const lx = 28, ly = 72, lw = 504, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Đơn hàng mới (MSEK) &amp; Tồn đọng Q3/25 → Q3/26</text>`;
+
+      const orders = [
+        { k: "Order Intake Q3/25", v: 4160, col: T.muted },
+        { k: "Order Intake Q3/26", v: 7070, col: T.primary },
+        { k: "Backlog Q3/25", v: 10018, col: T.c6 },
+        { k: "Backlog Q3/26", v: 27851, col: T.success }
+      ];
+      orders.forEach((o, i) => {
+        const y = ly + 50 + i * 64, bw = Math.max((o.v / 30000) * (lw - 140), 16);
+        out += `<text x="${lx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.5" font-weight="600">${o.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 20}" width="${lw - 36}" height="22" rx="4" fill="${T.border}" fill-opacity="0.35"/>`;
+        out += `<rect x="${lx + 16}" y="${y + 20}" width="${bw}" height="22" rx="4" fill="${o.col}" class="interactive-node" data-tip="${o.k + ': ' + o.v + ' MSEK'}"/>`;
+        out += `<text x="${lx + 24 + bw}" y="${y + 35}" fill="${o.col}" font-size="11" font-weight="700">${o.v.toLocaleString('de-DE')} MSEK</text>`;
+      });
+      out += `<text x="${lx + 16}" y="${ly + lh - 12}" fill="${T.success}" font-size="10" font-weight="700">Riêng DCT đạt 4.910 MSEK đơn hàng mới Q3 (+127% YoY), chiếm 69% tập đoàn</text>`;
+
+      const rx = 552, ry = 72, rw = 500, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Biên Adj. EBITA (%) theo Mảng: Q3/25 vs. Q3/26</text>`;
+
+      const margins = [
+        { seg: "DCT", m25: 19.5, m26: 9.7, note: "Trễ nhà máy Virginia (-980 bps)" },
+        { seg: "AirTech", m25: 7.0, m26: 12.9, note: "+590 bps (chuẩn hóa 10,4%)" },
+        { seg: "FoodTech", m25: 19.4, m26: 17.5, note: "Biên cao nhất tập đoàn" },
+        { seg: "Tập đoàn", m25: 13.5, m26: 12.2, note: "Cải thiện từ 11,0% ở Q2/26" }
+      ];
+      const baseR = ry + rh - 52, stepR = (rw - 60) / 4;
+      margins.forEach((m, i) => {
+        const cx = rx + 36 + i * stepR;
+        const h25 = (m.m25 / 22) * 195, h26 = (m.m26 / 22) * 195;
+        out += `<rect x="${cx}" y="${baseR - h25}" width="30" height="${h25}" rx="3" fill="${T.muted}" fill-opacity="0.45" class="interactive-node" data-tip="${m.seg} Q3/25: ${m.m25}%"/>`;
+        out += `<text x="${cx + 15}" y="${baseR - h25 - 6}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">${m.m25}%</text>`;
+        const col26 = m.m26 >= m.m25 ? T.success : T.error;
+        out += `<rect x="${cx + 36}" y="${baseR - h26}" width="30" height="${h26}" rx="3" fill="${col26}" class="interactive-node" data-tip="${m.seg} Q3/26: ${m.m26}% - ${m.note}"/>`;
+        out += `<text x="${cx + 51}" y="${baseR - h26 - 6}" text-anchor="middle" fill="${col26}" font-size="10.5" font-weight="700">${m.m26}%</text>`;
+        out += `<text x="${cx + 33}" y="${baseR + 16}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="700">${m.seg}</text>`;
+      });
+      out += `<text x="${rx + 16}" y="${ry + 46}" fill="${T.muted}" font-size="10" font-weight="600">■ Q3/2025</text>`;
+      out += `<text x="${rx + 96}" y="${ry + 46}" fill="${T.success}" font-size="10" font-weight="600">■ Q3/2026 (Tăng)</text>`;
+      out += `<text x="${rx + 218}" y="${ry + 46}" fill="${T.error}" font-size="10" font-weight="600">■ Q3/2026 (Nén biên)</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    function renderD3(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">DÒNG TIỀN HOẠT ĐỘNG, QUỸ ĐẠO ĐÒN BẨY (3,4X) &amp; MỤC TIÊU CMD 11/11/2026</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Nợ ròng tăng lên 7.412 MSEK · Mục tiêu ROCE mới &gt;15% thay thế chỉ tiêu vốn lưu động OWC để siết kỷ luật đầu tư</text>`;
+
+      const lx = 28, ly = 72, lw = 510, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. OCF theo Quý (MSEK) &amp; Quỹ đạo Đòn bẩy (ND/EBITDA)</text>`;
+
+      const base = ly + lh - 120;
+      const ocfData = [
+        { q: "Q3/2025", v: 389, col: T.c1 },
+        { q: "Q2/2026", v: 573, col: T.success },
+        { q: "Q3/2026", v: -216, col: T.error }
+      ];
+      out += `<line x1="${lx + 24}" y1="${base}" x2="${lx + 270}" y2="${base}" stroke="${T.border}" stroke-width="1.5"/>`;
+      ocfData.forEach((d, i) => {
+        const bx = lx + 34 + i * 80, h = Math.abs(d.v) / 620 * 115;
+        const yTop = d.v >= 0 ? base - h : base;
+        out += `<rect x="${bx}" y="${yTop}" width="52" height="${h}" rx="3" fill="${d.col}" class="interactive-node" data-tip="${d.q} OCF: ${d.v} MSEK"/>`;
+        out += `<text x="${bx + 26}" y="${d.v >= 0 ? yTop - 6 : yTop + h + 14}" text-anchor="middle" fill="${d.col}" font-size="10.5" font-weight="700">${d.v > 0 ? "+" : ""}${d.v}M</text>`;
+        out += `<text x="${bx + 26}" y="${ly + lh - 22}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="600">${d.q}</text>`;
+      });
+
+      const levPts = [
+        { q: "Cuối 25", v: 2.9 },
+        { q: "Q1/26", v: 3.1 },
+        { q: "Q2/26", v: 3.2 },
+        { q: "Q3/26", v: 3.4 }
+      ];
+      const lx0 = lx + 300, ly0 = ly + 66, lw0 = 190, lh0 = 180;
+      out += `<rect x="${lx0 - 12}" y="${ly0 - 16}" width="${lw0 + 24}" height="${lh0 + 62}" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+      out += `<text x="${lx0}" y="${ly0}" fill="${T.fg}" font-size="10.5" font-weight="700">Net Debt / EBITDA (x)</text>`;
+      let pts = [];
+      levPts.forEach((p, i) => {
+        const px = lx0 + 18 + i * 52, py = ly0 + 140 - ((p.v - 2.4) / 1.4) * 105;
+        pts.push(`${px},${py.toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.error}" stroke-width="2.5" points="${pts.join(" ")}"/>`;
+      levPts.forEach((p, i) => {
+        const [px, py] = pts[i].split(",");
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${T.error}" stroke="${T.bgPage}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) - 10}" text-anchor="middle" fill="${T.error}" font-size="10" font-weight="700">${p.v}x</text>`;
+        out += `<text x="${px}" y="${ly0 + 168}" text-anchor="middle" fill="${T.muted}" font-size="9">${p.q}</text>`;
+      });
+
+      const rx = 556, ry = 72, rw = 496, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Mục tiêu Tài chính Trung hạn (CMD 11/11/2026)</text>`;
+
+      const cards = [
+        { tag: "TĂNG TRƯỞNG DOANH THU", val: "> 14% / năm", desc: "Giữ nguyên (trên nền cao từ bùng nổ hạ tầng AI & Data Center)", col: T.c1 },
+        { tag: "BIÊN ADJUSTED EBITA", val: "> 14%", desc: "Siết định nghĩa mới: KHÔNG cộng ngược khấu hao tài sản vô hình hoạt động", col: T.success },
+        { tag: "ADJUSTED ROCE (MỚI)", val: "> 15%", desc: "Thay chỉ tiêu OWC/DT 13-10% để đo trực tiếp hiệu quả vốn đầu tư nhà máy & M&A", col: T.c4 },
+        { tag: "CHÍNH SÁCH CỔ TỨC", val: "30% - 50% LN ròng", desc: "Linh hoạt theo đòn bẩy nợ ròng (7.412 MSEK) & tiến độ CapEx mở rộng", col: T.warning }
+      ];
+      cards.forEach((c, i) => {
+        const cy = ry + 42 + i * 70;
+        out += `<rect x="${rx + 16}" y="${cy}" width="${rw - 32}" height="58" rx="7" fill="${T.bgPage}" stroke="${c.col}" stroke-width="1.2"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 20}" fill="${c.col}" font-size="10" font-weight="700">${esc(c.tag)}</text>`;
+        out += `<text x="${rx + rw - 28}" y="${cy + 24}" text-anchor="end" fill="${c.col}" font-size="15" font-weight="800">${esc(c.val)}</text>`;
+        out += `<text x="${rx + 28}" y="${cy + 42}" fill="${T.muted}" font-size="10">${esc(c.desc)}</text>`;
+      });
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    function renderD4(T) {
+      const W = 1080, H = 480;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">HẠ TẦNG LÀM MÁT AI, CHUỖI NHÀ MÁY MỸ-Ý &amp; LỘ TRÌNH CHUYỂN HÓA BACKLOG</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Tân CEO Stefan Aspman (nhậm chức 14/09/2026) dẫn dắt mở rộng công suất CDU, CRAH &amp; Chiller để giải ngân 27,85 tỷ SEK Backlog</text>`;
+
+      const layers = [
+        { y: 74, h: 86, label: "TẦNG 1\nCHUỖI CUNG ỨNG", col: T.warning },
+        { y: 178, h: 90, label: "TẦNG 2\nNHÀ MÁY MỸ &amp; Ý", col: T.c1 },
+        { y: 286, h: 86, label: "TẦNG 3\nGIẢI PHÁP LÀM MÁT", col: T.success },
+        { y: 390, h: 72, label: "TẦNG 4\nCHUYỂN HÓA BACKLOG", col: T.c4 }
+      ];
+      layers.forEach(l => {
+        out += `<rect x="28" y="${l.y}" width="146" height="${l.h}" rx="8" fill="${l.col}" fill-opacity="0.12" stroke="${l.col}" stroke-width="1.2"/>`;
+        const lines = l.label.split("\n");
+        out += `<text x="101" y="${l.y + l.h/2 - 5}" text-anchor="middle" fill="${l.col}" font-size="10.8" font-weight="700">${lines[0]}</text>`;
+        out += `<text x="${101}" y="${l.y + l.h/2 + 12}" text-anchor="middle" fill="${T.fg}" font-size="9.8" font-weight="600">${lines[1]}</text>`;
+      });
+
+      function nodeBox(x, y, w, h, title, b1, b2, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${T.bg}" stroke="${col}" stroke-width="1.4"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="23" rx="8" fill="${col}" fill-opacity="0.15"/>`;
+        s += `<text x="${x + 12}" y="${y + 15.5}" fill="${col}" font-size="11.2" font-weight="700">${esc(title)}</text>`;
+        s += `<text x="${x + 12}" y="${y + 41}" fill="${T.fg}" font-size="10">${esc(b1)}</text>`;
+        if (b2) s += `<text x="${x + 12}" y="${y + 58}" fill="${T.muted}" font-size="9.6">${esc(b2)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += nodeBox(190, 74, 280, 86, "Liên doanh Lordan tại Mỹ", "Tự chủ cuộn trao đổi nhiệt nội địa Mỹ", "Giảm thiểu tác động thuế quan nhập khẩu", T.warning, "Liên doanh chiến lược giảm rủi ro chuỗi cung ứng");
+      out += nodeBox(486, 74, 276, 86, "Linh kiện & Tồn kho Chiến lược", "Đẩy mạnh gom tồn kho ngay từ Q3/2026", "Làm OCF tạm âm -216M để đảm bảo giao 2027", T.c3, "Giải quyết tình trạng thiếu hụt linh kiện");
+      out += nodeBox(778, 74, 274, 86, "Tinh gọn Danh mục FoodTech", "Hoàn tất bán mảng thiết bị vật lý (Equipment)", "Tập trung 100% vốn vào DCT & AirTech", T.c6, "Chuyển hướng thành chuyên gia khí hậu chính xác");
+
+      out += nodeBox(190, 178, 280, 90, "Nhà máy Virginia (Mỹ)", "Trễ tiến độ ~1 quý gây nén biên DCT về 9,7%", "Trọng tâm khắc phục hàng đầu của Tân CEO", T.error, "Khắc phục ramp-up Virginia là chìa khóa Q4-2027");
+      out += nodeBox(486, 178, 276, 90, "Cơ sở Selma, Texas (Mỹ)", "Mở rộng dây chuyền chiller & hệ thống AI lớn", "Phục vụ các hợp đồng tỷ SEK tại Bắc Mỹ", T.c1, "Tăng công suất nội địa tại thị trường Mỹ");
+      out += nodeBox(778, 178, 274, 90, "Nhà máy Geoclima (Bắc Ý)", "Đầu tư ~25 triệu EUR mở rộng dây chuyền chiller", "Sản xuất dòng Circlemiser hiệu suất năng lượng cao", T.success, "Cửa ngõ cung ứng chiller cho châu Âu & toàn cầu");
+
+      out += nodeBox(190, 286, 424, 86, "Làm mát Chất lỏng AI: CDU + CRAH Mô-đun", "Hợp đồng AI ~2,0 tỷ SEK tại Mỹ giao qua 2026-2027", "Xử lý mật độ nhiệt cực cao của tủ rack GPU AI", T.success, "Đơn hàng đơn lẻ lớn kỷ lục của DCT");
+      out += nodeBox(630, 286, 422, 86, "AirTech Pre-Cooling & Kiểm soát Độ ẩm", "Tấm bay hơi pre-cooling Data Center + ứng dụng công nghiệp", "Doanh thu Q3 đạt 2.191 MSEK (+23% hữu cơ)", T.c1, "Mảng trụ cột tạo dòng tiền ổn định song hành DCT");
+
+      out += nodeBox(190, 390, 862, 72, "Lộ trình Chuyển hóa Backlog 27.851 MSEK (+178% YoY) dưới sự điều hành của Tân CEO Stefan Aspman", "Đẩy sản lượng giao hàng vượt ngưỡng 5.000+ MSEK/quý trong năm 2027 → Đưa biên DCT trở lại 14%-17% và nén ND/EBITDA về dưới 2,5x", "", T.c4, "Chuyển hóa Backlog là động lực chính kéo EV/EBITDA về 8,2x năm 2027E");
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    function renderD5(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BIẾN ĐỘNG GIÁ 52 TUẦN MTRS (133,60 SEK) &amp; KHUNG ĐỊNH GIÁ EV/EBITDA 2027E</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Chiết khấu -37,1% từ đỉnh 52W (212,40 SEK) · Đồng thuận mục tiêu ~199,13 SEK (+49%) · EV/EBITDA nén từ 12,2x (26E) về 8,2x (27E)</text>`;
+
+      const tx = 28, ty = 68, tw = 1024, th = 286;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const pMin = 95, pMax = 228;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 58);
+      const splitX = tx + 490;
+
+      [105, 123.65, 133.6, 175, 199.13, 212.4].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 28}" y1="${y}" x2="${tx + tw - 256}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4"/>`;
+      });
+
+      const pts = [
+        [tx + 54, py(212.40), "Đỉnh 52W: 212,40 SEK", T.muted],
+        [tx + 170, py(168), "Áp lực biên H1/26", T.warning],
+        [tx + 285, py(145), "23/10: Q3 DCT 9,7%", T.c1],
+        [tx + 385, py(123.65), "Đáy 52W: 123,65 SEK", T.error],
+        [splitX, py(133.60), "Cuối T11: 133,60 SEK", T.primary]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.5"/>`;
+      pts.forEach((p, i) => {
+        out += `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${p[3]}" stroke="${T.bgPage}" stroke-width="1.5"/>`;
+        const dy = (i === 3 || i === 4) ? 16 : -10;
+        out += `<text x="${p[0]}" y="${p[1] + dy}" text-anchor="middle" fill="${p[3]}" font-size="9.5" font-weight="700">${p[2]}</text>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 14}" stroke="${T.muted}" stroke-dasharray="4,4"/>`;
+      const endX = tx + tw - 266;
+      const targets = [
+        { p: 207.5, label: "BULL: 200-215 SEK (+50%-61%)", col: T.success, pillY: py(210) - 11 },
+        { p: 199.13, label: "ĐỒNG THUẬN PHỐ WALL: 199,13 (+49%)", col: T.primary, pillY: py(192) - 11 },
+        { p: 175, label: "BASE CASE: 165-185 SEK (+24%-38%)", col: T.c6, pillY: py(172) - 11 },
+        { p: 133.6, label: "THỊ GIÁ HIỆN TẠI: 133,60 SEK", col: T.c4, pillY: py(136) - 11 },
+        { p: 112.5, label: "BEAR: 105-120 SEK (-10%-21%)", col: T.error, pillY: py(112) - 11 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(133.60)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="246" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.4" font-weight="700">${tg.label}</text>`;
+      });
+
+      const by = 370;
+      const kpis = [
+        { k: "Trailing P/E (TTM EPS ~2,91)", v: "41x - 46x", s: "Bị méo bởi đáy biên DCT Q2-Q3/2026", col: T.warning },
+        { k: "Forward EV/EBITDA (26E → 27E)", v: "12,2x → 8,2x", s: "Nén nhanh khi chuyển hóa 27,85B Backlog", col: T.success },
+        { k: "Chiết khấu từ Đỉnh 52W", v: "-37,1%", s: "Đỉnh 212,40 → 133,60 (Đáy 123,65 SEK)", col: T.error },
+        { k: "Đồng thuận Phân tích (12T)", v: "~199,13 SEK", s: "Khuyến nghị Strong Buy (+49% upside)", col: T.primary }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="114" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 26}" fill="${T.muted}" font-size="10.8" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 64}" fill="${c.col}" font-size="22" font-weight="700">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 94}" fill="${T.muted}" font-size="9.8">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    function renderD6(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MA TRẬN 6 RỦI RO TRỌNG YẾU &amp; WATCHLIST MTRS (Q4/2026 → 2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Trọng tâm rủi ro nằm ở tiến độ nhà máy Virginia, đòn bẩy nợ 3,4x &amp; thuế quan Mỹ - không nằm ở cầu khách hàng</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 414;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Bản đồ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 100;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Ngắn hạn (Q4/26 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Trung &amp; Dài hạn (2027+)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="600">Trung-Cao</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.22, y: 0.18, r: 22, col: T.error, short: "Virginia & DCT 9,7%", desc: "Trễ tiến độ nhà máy Virginia (~1 quý) & biên DCT chạm đáy" },
+        { id: "R2", x: 0.34, y: 0.32, r: 21, col: T.error, short: "Nợ 3,4x & OCF -216M", desc: "Nợ ròng 7.412 MSEK & OCF âm do tích trữ tồn kho" },
+        { id: "R3", x: 0.55, y: 0.34, r: 19, col: T.warning, short: "Thuế quan & Ý/Mỹ", desc: "Thuế nhập khẩu Mỹ & áp lực chi phí chuỗi cung ứng" },
+        { id: "R4", x: 0.68, y: 0.58, r: 17, col: T.c4, short: "Pin EV (AirTech)", desc: "Chu kỳ nhu cầu phân khúc pin lithium-ion không đồng đều" },
+        { id: "R5", x: 0.42, y: 0.66, r: 16, col: T.c6, short: "FX SEK & Lãi suất", desc: "Quy đổi tỷ giá SEK/USD/EUR & chi phí lãi vay trên 7,4B nợ ròng" },
+        { id: "R6", x: 0.78, y: 0.28, r: 18, col: T.warning, short: "Giãn lịch Backlog", desc: "Khách hàng trung tâm dữ liệu dời lịch nhận CDU/Chiller" }
+      ];
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="700">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="600">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 414;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Trễ tiến độ Nhà máy Virginia & Biên DCT (9,7%)", line: "Ngưỡng xấu: Biên Adj. EBITA DCT dưới 11-12% sang Q1/2027" },
+        { id: "R2", col: T.error, title: "Đòn bẩy Nợ 3,4x (7.412 MSEK) & OCF âm (-216M)", line: "Ngưỡng xấu: ND/EBITDA vượt 3,5-3,8x hoặc giảm tiền khách hàng ứng trước" },
+        { id: "R3", col: T.warning, title: "Thuế quan Mỹ & Chuỗi cung ứng Ý / châu Á", line: "Ngưỡng xấu: Áp thuế mới trước khi liên doanh Lordan vận hành ổn định" },
+        { id: "R4", col: T.c4, title: "Chu kỳ Pin EV / Battery tại AirTech", line: "Ngưỡng xấu: Đơn hàng ứng dụng công nghiệp pin suy giảm tại Mỹ & APAC" },
+        { id: "R5", col: T.c6, title: "Biến động Tỷ giá SEK & Chi phí Lãi vay", line: "Ngưỡng xấu: SEK tăng giá mạnh kéo tụt doanh thu quy đổi từ USD/EUR" },
+        { id: "R6", col: T.warning, title: "Tiến độ giao Backlog 27.851 MSEK (+178%)", line: "Ngưỡng xấu: Doanh thu quý chậm chuyển hóa dưới 4,8 tỷ SEK sang H1/2027" }
+      ];
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 60;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="52" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 30}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="700">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 19}" fill="${T.fg}" font-size="11" font-weight="700">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 38}" fill="${T.muted}" font-size="9.8">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 315) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 90) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 520;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* INTERACTIVE SIMULATOR MTRS */
+    const simState = { locked: false };
+    const simInputs = [
+      ["rng-price", "sim-price"],
+      ["rng-shares", "sim-shares"],
+      ["rng-netdebt", "sim-netdebt"],
+      ["rng-rev27", "sim-rev27"],
+      ["rng-dct-margin", "sim-dct-margin"],
+      ["rng-ev-mult", "sim-ev-mult"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const price = Math.max(0.1, parseFloat(document.getElementById("sim-price").value) || 133.60);
+      const shares = Math.max(1, parseFloat(document.getElementById("sim-shares").value) || 185.6);
+      const netDebt = parseFloat(document.getElementById("sim-netdebt").value) || 0;
+      const rev27 = parseFloat(document.getElementById("sim-rev27").value) || 22500;
+      const dctMargin = parseFloat(document.getElementById("sim-dct-margin").value) || 15.0;
+      const evMult = parseFloat(document.getElementById("sim-ev-mult").value) || 11.0;
+
+      const groupEbitaMargin = 0.50 * dctMargin + 0.50 * 13.0;
+      const ebita27 = rev27 * groupEbitaMargin / 100;
+      const ebitda27 = ebita27 + rev27 * 0.032;
+      const leverage = ebitda27 > 0 ? netDebt / ebitda27 : 0;
+      const targetEV = ebitda27 * evMult;
+      const targetPrice = Math.max(0, (targetEV - netDebt) / shares);
+      const upside = ((targetPrice - price) / price) * 100;
+
+      document.getElementById("lbl-price").textContent = fmtNum(price, 2) + " SEK";
+      document.getElementById("lbl-shares").textContent = fmtNum(shares, 1) + "M";
+      document.getElementById("lbl-netdebt").textContent = Math.round(netDebt).toLocaleString("de-DE") + " MSEK";
+      document.getElementById("lbl-rev27").textContent = Math.round(rev27).toLocaleString("de-DE") + " MSEK";
+      document.getElementById("lbl-dct-margin").textContent = fmtNum(dctMargin, 1) + "%";
+      document.getElementById("lbl-ev-mult").textContent = fmtNum(evMult, 1) + "x";
+
+      document.getElementById("kpi-ebitda").textContent = Math.round(ebitda27).toLocaleString("de-DE") + " MSEK";
+      document.getElementById("kpi-ebitda-sub").textContent = "Biên Adj. EBITA: " + fmtNum(groupEbitaMargin, 1) + "% (" + Math.round(ebita27).toLocaleString("de-DE") + "M)";
+
+      const levEl = document.getElementById("kpi-lev");
+      levEl.textContent = fmtNum(leverage, 2) + "x";
+      levEl.className = "sim-kpi-val " + (leverage <= 2.5 ? "text-pos" : (leverage <= 3.2 ? "text-warn" : "text-neg"));
+      document.getElementById("kpi-lev-sub").textContent = "Nền Q3/2026: 3,40x";
+
+      document.getElementById("kpi-target").textContent = fmtNum(targetPrice, 2) + " SEK";
+      document.getElementById("kpi-target-sub").textContent = "EV Mục tiêu: " + Math.round(targetEV).toLocaleString("de-DE") + " MSEK";
+
+      const upEl = document.getElementById("kpi-upside");
+      upEl.textContent = (upside >= 0 ? "+" : "") + fmtNum(upside, 1) + "%";
+      upEl.className = "sim-kpi-val " + (upside >= 0 ? "text-pos" : "text-neg");
+      document.getElementById("kpi-upside-sub").textContent = "Từ thị giá " + fmtNum(price, 2) + " SEK";
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base27") {
+          setSimValues({ netdebt: 7412, rev27: 22500, "dct-margin": 15.0, "ev-mult": 11.0 });
+        } else if (p === "bull18") {
+          setSimValues({ netdebt: 6000, rev27: 24500, "dct-margin": 18.0, "ev-mult": 12.5 });
+        } else if (p === "bear10") {
+          setSimValues({ netdebt: 8000, rev27: 19500, "dct-margin": 10.0, "ev-mult": 10.5 });
+        } else if (p === "cmd14") {
+          setSimValues({ netdebt: 6500, rev27: 23000, "dct-margin": 15.0, "ev-mult": 11.5 });
+        }
+      });
+    });
+
+    document.getElementById("btn-lock-sim").addEventListener("click", () => {
+      simState.locked = !simState.locked;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = simState.locked;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = simState.locked ? "Đã khóa thông số nền" : "Khóa thông số nền";
+      b.classList.toggle("btn-active", simState.locked);
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      simState.locked = false;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = false;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = "Khóa thông số nền";
+      b.classList.remove("btn-active");
+      setSimValues({ price: 133.60, shares: 185.6, netdebt: 7412, rev27: 22500, "dct-margin": 15.0, "ev-mult": 11.0 });
+    });
+
+    function renderLegend(T) {
+      const W = 1080, H = 540;
+      let out = `<text x="28" y="32" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ - MUNTERS GROUP (MTRS)</text>`;
+      out += `<text x="28" y="50" fill="${T.muted}" font-size="11.2">Nhóm Lynch: Fast Grower (DCT) + Turnaround (AirTech) | Composite: 7,0/10 | Backlog 27,85B SEK vs. Nợ 3,4x &amp; Virginia</text>`;
+
+      const lx = 28, ly = 68, lw = 510, lh = 448;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Thẻ Điểm 6 Huyền Thoại (Composite: 7,0 / 10)</text>`;
+
+      const scores = [
+        { name: "Benjamin Graham (Survival & Forensic)", val: 5.5, note: "ND/EBITDA 3,4x (7.412M), OCF -216M, P/E 41-46x, AirTech 10,4% chuẩn hóa", col: T.error },
+        { name: "Philip Fisher (5-10Y & Scuttlebutt)", val: 8.3, note: "Backlog 27,85B SEK, gói AI ~2B SEK, CEO Stefan Aspman, Lordan JV", col: T.success },
+        { name: "Warren Buffett (Moat & Capital Alloc)", val: 7.4, note: "Switching cost làm mát AI + chuẩn CMD ROCE >15% vs. nặng vốn CapEx", col: T.primary },
+        { name: "Charlie Munger (Inversion & Bias)", val: 6.8, note: "Tránh bẫy Narrative AI; nút thắt cung Virginia vs. 69% đơn hàng DCT", col: T.c4 },
+        { name: "Irving Fisher (PV & Forecast Humility)", val: 6.4, note: "Định giá phụ thuộc 2027E EV/EBITDA 8,2x & phục hồi biên DCT >15%", col: T.warning },
+        { name: "Peter Lynch (Fast Grower + Turnaround)", val: 7.3, note: "EV/EBITDA 12,2x->8,2x; nhân bản Virginia/Selma/Ý vs. tồn kho OCF -216M", col: T.c6 }
+      ];
+
+      scores.forEach((s, i) => {
+        const y = ly + 44 + i * 64;
+        const bw = (s.val / 10) * (lw - 110);
+        out += `<g class="interactive-node" data-tip="${esc(s.name + ': ' + s.val.toFixed(1).replace('.', ',') + '/10 - ' + s.note)}">`;
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="11" font-weight="700">${esc(s.name)}</text>`;
+        out += `<text x="${lx + lw - 18}" y="${y + 12}" text-anchor="end" fill="${s.col}" font-size="12" font-weight="800">${s.val.toFixed(1).replace(".", ",")}/10</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${lw - 32}" height="16" rx="4" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${bw}" height="16" rx="4" fill="${s.col}"/>`;
+        out += `<text x="${lx + 16}" y="${y + 47}" fill="${T.muted}" font-size="9.5">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 556, ry = 68, rw = 496, rh = 448;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="700">2. Munger Inversion, Lynch Sell Rule &amp; Lằn Ranh Đỏ</text>`;
+
+      const items = [
+        { tag: "KHÔNG MUA #1", title: "Đòn bẩy 3,4x trùng Đáy biên DCT (9,7%) & OCF -216M", desc: "Biên sai số hẹp nếu tồn kho tiếp tục kẹt hoặc lãi suất duy trì cao", col: T.error },
+        { tag: "KHÔNG MUA #2", title: "Phụ thuộc 69% Đơn hàng vào DCT / AI Hyperscaler", desc: "Bất kỳ nhịp giãn lịch CDU/Chiller nào sang 2028 đều bẻ gãy định giá 2027E", col: T.error },
+        { tag: "KHÔNG MUA #3", title: "AirTech 12,9% có phí hủy đơn & Thuế quan Mỹ", desc: "Biên chuẩn hóa AirTech chỉ ~10,4%; P/E 41-46x không tha thứ sai sót", col: T.warning },
+        { tag: "LYNCH SELL", title: "Fast Grower + Turnaround: Theo sát Virginia & Tồn kho", desc: "Bán nếu DCT <11%-12% sang Q1/27, ND/EBITDA >3,5x, hoặc đạt Bull 200-215", col: T.c6 },
+        { tag: "LẰN RANH ĐỎ", title: "Ngưỡng Phủ Quyết Định Lượng (Falsification)", desc: "Biên DCT <11%-12% sang Q1/27 | ND/EBITDA >3,5x-3,8x | DT <4,8B SEK/Q", col: T.c4 }
+      ];
+
+      items.forEach((it, idx) => {
+        const cy = ry + 42 + idx * 78;
+        out += `<g class="interactive-node" data-tip="${esc(it.tag + ' - ' + it.title + ': ' + it.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="68" rx="6" fill="${T.bgPage}" stroke="${it.col}" stroke-width="1.2"/>`;
+        out += `<rect x="${rx + 22}" y="${cy + 9}" width="98" height="18" rx="4" fill="${it.col}"/>`;
+        out += `<text x="${rx + 71}" y="${cy + 21.5}" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="800">${esc(it.tag)}</text>`;
+        out += `<text x="${rx + 128}" y="${cy + 22}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(it.title)}</text>`;
+        out += `<text x="${rx + 22}" y="${cy + 47}" fill="${T.muted}" font-size="9.6">${esc(it.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "munters-sankey-q3-2026.png"],
+        ["svg-d2", "munters-orders-margins-q3-2026.png"],
+        ["svg-d3", "munters-cashflow-leverage-cmd.png"],
+        ["svg-d4", "munters-ai-cooling-footprint.png"],
+        ["svg-d5", "munters-valuation-scenarios.png"],
+        ["svg-d6", "munters-risk-matrix-q3-2026.png"],
+        ["svg-legend", "munters-legend-audit-scorecard.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

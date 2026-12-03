@@ -1,0 +1,2307 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lundin Gold (LUG - Stockholm): Báo Cáo Tài Chính Q3 2026, Cổ Tức 11,67 SEK &amp; Tác Động USD/SEK → EPS</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --primary: #b45309;
+      --primary-soft: #fef3c7;
+      --primary-ink: #78350f;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --warning: #d97706;
+      --warning-soft: #fffbeb;
+      --error: #dc2626;
+      --error-soft: #fef2f2;
+      --c1: #d97706;
+      --c2: #059669;
+      --c3: #2563eb;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #cbd5e1;
+      --soft: #94a3b8;
+      --primary: #f59e0b;
+      --primary-soft: rgba(245, 158, 11, 0.16);
+      --primary-ink: #fcd34d;
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #fbbf24;
+      --warning-soft: rgba(251, 191, 36, 0.14);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.14);
+      --c1: #f59e0b;
+      --c2: #10b981;
+      --c3: #3b82f6;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--c3); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg-card) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #d97706, #b45309);
+      color: #ffffff;
+      letter-spacing: 0.03em;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .brand-sub { font-size: 12px; color: var(--soft); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); border-color: var(--primary); color: var(--primary); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); color: #ffffff; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+    /* Layout */
+    .layout {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 264px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static !important; }
+    }
+
+    /* Sidebar TOC */
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--soft);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 3px; }
+    .toc-list a {
+      display: block;
+      padding: 6px 9px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+      transition: background 0.14s, color 0.14s;
+    }
+    .toc-list a:hover, .toc-list a.active {
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .toc-list .toc-sub { padding-left: 20px; font-size: 12px; }
+    .toc-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--soft);
+      line-height: 1.55;
+    }
+
+    /* Main Content Cards */
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 80px;
+    }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #d97706, #059669, #2563eb);
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary-ink);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.24; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 11px;
+      margin: 16px 0 18px;
+    }
+    .kpi-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .kpi-val { font-size: 20px; font-weight: 800; margin: 3px 0 2px; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 12px; color: var(--muted); }
+
+    .pos { color: var(--success); font-weight: 700; }
+    .neg { color: var(--error); font-weight: 700; }
+    .warn { color: var(--warning); font-weight: 700; }
+    .info-c { color: var(--c3); font-weight: 700; }
+
+    /* Headings & Prose */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 11px;
+      margin-bottom: 16px;
+    }
+    .section-card h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+    .section-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--soft);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; color: var(--muted); }
+    .section-card ul { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
+    .section-card li { margin-bottom: 7px; }
+    .section-card strong { color: var(--fg); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    /* Callouts */
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--bg-subtle);
+      border-radius: 0 10px 10px 0;
+      padding: 13px 16px;
+      margin: 16px 0;
+      font-size: 14.3px;
+      color: var(--muted);
+    }
+    .callout.info { border-left-color: var(--c3); }
+    .callout.good { border-left-color: var(--success); }
+    .callout.danger { border-left-color: var(--error); }
+    .callout.warn-b { border-left-color: var(--warning); }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 620px;
+    }
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--soft);
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td {
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    /* Two-column grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .channel-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+    }
+    .channel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .channel-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+    }
+    .channel-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--fg); }
+    .channel-card p { margin: 0; font-size: 13.3px; }
+
+    /* FX Simulator */
+    .sim-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 18px 20px;
+      margin: 18px 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .sim-box.is-locked {
+      border-color: var(--success);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--success) 20%, transparent);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .sim-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .sim-title { font-size: 15.5px; font-weight: 800; color: var(--fg); }
+    .lock-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+    }
+    .sim-box.is-locked .lock-pill {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: color-mix(in srgb, var(--success) 35%, transparent);
+    }
+    .sim-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .sim-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 12px; }
+    .sim-presets-lbl { font-size: 11.5px; font-weight: 700; color: var(--soft); margin-right: 4px; }
+    .base-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .base-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--soft);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .base-field input, .num-inline {
+      width: 100%;
+      padding: 6px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+    }
+    .base-field input:focus, .num-inline:focus { border-color: var(--primary); background: var(--bg-card); }
+    .num-inline { width: 86px; padding: 3px 7px; font-size: 12.5px; text-align: right; }
+    .sim-box.is-locked input:disabled,
+    .sim-box.is-locked .sim-presets button:disabled { opacity: 0.72; cursor: not-allowed; }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .slider-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .slider-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      color: var(--fg);
+    }
+    input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+    .slider-hint { font-size: 11.5px; color: var(--soft); margin-top: 4px; }
+    .sim-formula {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+    }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .sim-kpi-k { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--soft); }
+    .sim-kpi-v { font-size: 18.5px; font-weight: 800; margin: 3px 0 1px; font-variant-numeric: tabular-nums; }
+    .sim-kpi-s { font-size: 11.5px; color: var(--muted); }
+    .pinned-wrap {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-strong);
+      display: none;
+    }
+    .pinned-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--fg);
+    }
+    .pinned-wrap table { min-width: 560px; font-size: 12.5px; background: var(--bg-card); }
+
+    /* Diagram Cards */
+    .diagram-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 16px;
+      margin: 20px 0 4px;
+    }
+    .diagram-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .diagram-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+    }
+    .diagram-title { font-size: 15.5px; font-weight: 800; color: var(--fg); margin: 2px 0; }
+    .diagram-sub { font-size: 12.2px; color: var(--muted); }
+    .diagram-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .svg-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      padding: 6px;
+    }
+    .svg-container svg {
+      width: 100%;
+      min-width: 760px;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    .interactive-node { cursor: pointer; transition: opacity 0.14s ease; }
+    .interactive-node:hover { opacity: 0.84; }
+
+    /* Tooltip */
+    #tooltip {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      display: none;
+      max-width: 310px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #f8fafc;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+      font-size: 12px;
+      line-height: 1.48;
+    }
+
+    footer {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      font-size: 12.5px;
+      color: var(--soft);
+      text-align: center;
+    }
+
+    @media print {
+      .topbar, .sidebar, .diagram-actions, .sim-presets, .sim-toolbar { display: none !important; }
+      .layout { grid-template-columns: 1fr; padding: 0; }
+      .section-card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">LUG · STO</span>
+        <div>
+          <div class="brand-title">LUNDIN GOLD INC. (Nasdaq Stockholm) - Báo Cáo Q3 2026, Cổ Tức 11,67 SEK &amp; Tác Động USD/SEK</div>
+          <div class="brand-sub">Mỏ Fruta del Norte (Ecuador) · Kỷ lục 153.736 oz (AISC $1.037/oz) · Cập nhật 28/11/2026 · 8 Sơ đồ Tương tác</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="theme-toggle" type="button">🌙 Giao diện Tối</button>
+        <button class="btn btn-primary" id="export-all-btn" type="button">⬇ Tải tất cả 8 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Nghiên cứu</h3>
+      <ul class="toc-list">
+        <li><a href="#exec">Tóm tắt Điều hành &amp; KPI</a></li>
+        <li><a href="#sec-1">1. BCTC Q3 2026 &amp; Chuỗi 4 Quý</a></li>
+        <li><a href="#sec-1-q4" class="toc-sub">1.1 Chuỗi Q4'25 → Q3'26 &amp; R12M</a></li>
+        <li><a href="#sec-2">2. Giá Vàng + USD/SEK → SEK EPS</a></li>
+        <li><a href="#sec-2-sim" class="toc-sub">2.1 Bộ Mô phỏng Vàng &amp; USD/SEK</a></li>
+        <li><a href="#sec-3">3. Cổ tức $1,14 (~11,67 SEK) &amp; FCF</a></li>
+        <li><a href="#sec-4">4. Bonza Sur, LunR &amp; Thuế $154M</a></li>
+        <li><a href="#sec-5">5. Định giá ~604 SEK &amp; Kịch bản 12T</a></li>
+        <li><a href="#sec-6">6. 6 Rủi ro (R1-R6) &amp; So sánh SAAB</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+      <div class="toc-meta">
+        <strong>Sàn Thụy Điển:</strong> Nasdaq Stockholm (LUG)<br />
+        <strong>Giá cuối 11/2026:</strong> ~604 SEK (592-616)<br />
+        <strong>Tỷ giá USD/SEK:</strong> ~10,24 (Nov: 9,73-10,31)<br />
+        <strong>Vốn hóa:</strong> ~146-152 tỷ SEK (~$15-16B)<br />
+        <strong>Cổ tức Q3 (30/12):</strong> $1,14 (~11,67 SEK)<br />
+        <strong>P/E Trailing / Fwd:</strong> ~15,8x / ~15,3-16,0x
+      </div>
+    </aside>
+
+    <main class="article">
+      <!-- HERO & EXEC SUMMARY -->
+      <section class="hero" id="exec">
+        <div class="hero-kicker">Báo Cáo Phân Tích Tổ Chức · Nasdaq Stockholm (LUG) · 28/11/2026</div>
+        <h1>Lundin Gold (LUG): Kỷ Lục 153.736 oz (AISC $1.037), Cổ Tức 11,67 SEK/Quý (~7,7% Yield) &amp; Bài Toán Thuế $154M Ecuador</h1>
+        <p class="hero-sub">
+          Phân tích toàn diện Q3 &amp; 9M 2026 của Lundin Gold tại mỏ Fruta del Norte (Ecuador): doanh thu thuần $633M (giá vàng thực hiện $4.299/oz), FCF kỷ lục $331M ($1,37/cp), không nợ vay ($574M tiền mặt), cơ chế quy đổi USD/SEK (~10,24) + thuế khấu trừ Canada lên cổ tức thực nhận trên Euroclear Sweden, cùng mũi khoan kỷ lục 242,6 g/t tại Bonza Sur.
+        </p>
+
+        <div class="meta-chips">
+          <span class="chip">Giá LUG Stockholm: ~604 SEK (~$59 USD)</span>
+          <span class="chip">Cổ tức Q3 (Trả 30/12): US$1,14 (~11,67 SEK gộp)</span>
+          <span class="chip">Lợi suất cổ tức gộp: ~7,7%/năm</span>
+          <span class="chip">P/E ~15,8x | R12M FCF Yield ~7,3%</span>
+          <span class="chip">Tiền mặt $574M | 0 Nợ vay</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Sản lượng Vàng Q3 / 9M</div>
+            <div class="kpi-value pos">153.736 oz</div>
+            <div class="kpi-sub">9M: 392.472 oz | Mục tiêu 26: 475k-525k</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Doanh thu Thuần / Giá Bán</div>
+            <div class="kpi-value">$633,0M</div>
+            <div class="kpi-sub">148.326 oz @ <strong>$4.299/oz</strong> (Gộp $638M)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Cash Cost / AISC Q3</div>
+            <div class="kpi-value pos">$1.037/oz</div>
+            <div class="kpi-sub">Cash Cost $862 | Biên AISC <strong>75,9%</strong></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Adj EBITDA &amp; Thu nhập Mỏ</div>
+            <div class="kpi-value">$480,0M</div>
+            <div class="kpi-sub">Biên <strong>75,8%</strong> | Mining Ops $467,7M</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">LN Ròng / Diluted EPS Q3</div>
+            <div class="kpi-value pos">$293,8M</div>
+            <div class="kpi-sub">EPS <strong>$1,21</strong> (ĐC: $296,8M / $1,23)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">FCF Q3 &amp; Tiền mặt (0 Nợ)</div>
+            <div class="kpi-value pos">$331,0M</div>
+            <div class="kpi-sub"><strong>$1,37/cp</strong> | Tiền mặt $574M (OCF $377M)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Cổ tức Q3 (Euroclear 30/12)</div>
+            <div class="kpi-value warn">11,67 SEK</div>
+            <div class="kpi-sub">US$1,14 ($0,30+$0,84) | Ròng 15%: ~9,92</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Tranh chấp Thuế Ecuador (09/26)</div>
+            <div class="kpi-value neg">$154M</div>
+            <div class="kpi-sub">SRI truy thu 2023 (Quy tắc 50% NPV)</div>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <strong>Điểm cốt lõi cho nhà đầu tư Stockholm:</strong> Không giống các doanh nghiệp công nghiệp châu Âu vay nợ lớn, <strong>Lundin Gold (LUG)</strong> là "mỏ in tiền không nợ" với biên lợi nhuận AISC đạt tới <strong>75,9% ($3.262/oz)</strong> và trả <strong>100% FCF chuẩn hóa</strong> bằng cổ tức hàng quý (~<strong>7,7% lợi suất gộp</strong> tại ~604 SEK). Rủi ro lớn nhất khiến cổ phiếu giảm ~20% từ đỉnh chính là <strong>trát thuế ~$154M của Ecuador hồi tháng 9/2026</strong> và độ nhạy 1:1 với <strong>giá vàng &amp; tỷ giá USD/SEK</strong>.
+        </div>
+      </section>
+
+      <!-- SECTION 1: Q3 2026 P&L -->
+      <section class="section-card" id="sec-1">
+        <div class="section-header">
+          <h2>1. Bức Tranh Tài Chính Q3 2026 (Mỏ Fruta del Norte) &amp; Chuỗi 4 Quý</h2>
+          <span class="section-tag">Đơn vị gốc: Triệu USD ($M) · ~241,6M cổ phiếu</span>
+        </div>
+
+        <p>
+          Quý 3/2026 (kết thúc 30/09/2026) ghi nhận đỉnh cao vận hành mới của mỏ Fruta del Norte: sản lượng khai thác đạt <strong>153.736 oz</strong> nhờ công suất nghiền cao và hàm lượng vàng cải thiện, tiêu thụ <strong>148.326 oz</strong> (99.331 oz tinh quặng + 48.995 oz doré) ở mức giá bình quân <strong>$4.299/oz</strong>. Nhờ kiểm soát AISC ở mức <strong>$1.037/oz</strong> (thấp hơn hẳn khung hướng dẫn cả năm $1.110-$1.170/oz), Lundin Gold đạt <strong>$480,0M Adjusted EBITDA</strong> (biên 75,8%) và <strong>$331,0M FCF</strong> ($1,37/cp).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Khoản mục Báo cáo KQKD &amp; Dòng tiền (Q3 2026)</th>
+                <th class="num">Giá trị ($M)</th>
+                <th class="num">% DT Thuần / Mỗi oz</th>
+                <th>Ghi chú Vận hành &amp; Tài chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Doanh thu Gộp (Gross Revenues)</td>
+                <td class="num">$638,0M</td>
+                <td class="num">$4.301/oz</td>
+                <td>Chốt giá tạm tính cao hơn ước tính hợp lý cuối kỳ</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Doanh thu Thuần (Net Revenues)</td>
+                <td class="num pos">$633,0M</td>
+                <td class="num">100,0%</td>
+                <td>148.326 oz × $4.299/oz trừ phí TC/RC (~$5M)</td>
+              </tr>
+              <tr>
+                <td>Chi phí Vận hành mỏ, Royalty 5% &amp; Khấu hao (Ngụ ý)</td>
+                <td class="num">-$165,3M</td>
+                <td class="num">26,1%</td>
+                <td>Cash cost <strong>$862/oz</strong>; AISC <strong>$1.037/oz</strong> (Biên AISC 75,9%)</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Thu nhập Khai thác Mỏ (Income from Mining Ops)</td>
+                <td class="num pos">$467,7M</td>
+                <td class="num pos">73,9%</td>
+                <td>Mức biên gộp mỏ hiếm có trong ngành khai khoáng vàng</td>
+              </tr>
+              <tr>
+                <td>Thuế TNDN (22%), Chia sẻ LN Ecuador (12%) &amp; G&amp;A</td>
+                <td class="num">-$173,9M</td>
+                <td class="num">-27,5%</td>
+                <td>Tuân thủ khung chia sẻ lợi ích khai thác tại Ecuador</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Lợi nhuận Ròng GAAP / Adjusted Earnings</td>
+                <td class="num pos">$293,8M / $296,8M</td>
+                <td class="num">46,4% / 46,9%</td>
+                <td>EPS: <strong>$1,21</strong> (GAAP) | <strong>$1,23</strong> (Adjusted) trên ~241,6M cp</td>
+              </tr>
+              <tr>
+                <td>Adjusted EBITDA</td>
+                <td class="num pos">$480,0M</td>
+                <td class="num">75,8%</td>
+                <td>EBITDA chuẩn: $475,9M</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Dòng tiền HĐ (OCF) / Dòng tiền Tự do (FCF)</td>
+                <td class="num pos">$377,0M / $331,0M</td>
+                <td class="num pos">FCF $1,37/cp</td>
+                <td>Tiền mặt cuối kỳ: <strong>$574M</strong> (0 nợ vay); hoàn trả $264M Q3</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sec-1-q4">1.1. Chuỗi Tiến triển 4 Quý (Q4 2025 → Q3 2026) &amp; Tổng Trượt 12 Tháng</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kỳ Báo cáo</th>
+                <th class="num">Sản lượng (oz)</th>
+                <th class="num">DT Thuần ($M)</th>
+                <th class="num">Cash Cost / AISC ($/oz)</th>
+                <th class="num">LN Ròng ($M)</th>
+                <th class="num">EPS ($/cp)</th>
+                <th class="num">FCF ($M)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Q4 2025</strong> *(FY25: 498.315 oz)*</td>
+                <td class="num">119.483</td>
+                <td class="num">$526,6M</td>
+                <td class="num">$947 / $1.193</td>
+                <td class="num">$234,2M</td>
+                <td class="num">$0,97</td>
+                <td class="num">$328,2M</td>
+              </tr>
+              <tr>
+                <td><strong>Q1 2026</strong> *(5.520 tpd kỷ lục)*</td>
+                <td class="num">119.742</td>
+                <td class="num">$567,4M</td>
+                <td class="num">$987 / $1.114</td>
+                <td class="num">$273,3M</td>
+                <td class="num">$1,13</td>
+                <td class="num">$348,5M</td>
+              </tr>
+              <tr>
+                <td><strong>Q2 2026</strong> *(Nộp thuế năm $221M)*</td>
+                <td class="num">118.994</td>
+                <td class="num">$478,0M</td>
+                <td class="num">$1.016 / $1.176</td>
+                <td class="num">$202,0M <em>(ĐC)</em></td>
+                <td class="num">~$0,84</td>
+                <td class="num warn">$96,0M</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Q3 2026 (Kỷ lục Lịch sử)</strong></td>
+                <td class="num pos">153.736</td>
+                <td class="num pos">$633,0M</td>
+                <td class="num pos">$862 / $1.037</td>
+                <td class="num pos">$293,8M</td>
+                <td class="num pos">$1,21</td>
+                <td class="num pos">$331,0M</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Trượt 12 Tháng (R12M)</strong></td>
+                <td class="num">511.955</td>
+                <td class="num">$2.205,0M</td>
+                <td class="num">-</td>
+                <td class="num">~$1.003M</td>
+                <td class="num">~$4,15</td>
+                <td class="num pos">$1.103,7M (~7,3% Yield)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 1 / Báo cáo Thu nhập Q3 2026 Sankey</div>
+              <div class="diagram-title">Dòng chảy P&amp;L Lundin Gold Q3 2026: $638M DT Gộp → $467,7M Thu nhập Mỏ → $293,8M LN Ròng &amp; $331M FCF</div>
+              <div class="diagram-sub">Giá vàng $4.299/oz trừ AISC $1.037/oz tạo ra biên lợi nhuận AISC tới 75,9% ($3.262/oz)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d1','lug-sankey-q3-2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d1','lug-sankey-q3-2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 2 / Chuỗi Vận hành 4 Quý (Q4'25 → Q3'26)</div>
+              <div class="diagram-title">Bước Nhảy Sản lượng (153.736 oz), Hạ Nhiệt AISC ($1.037/oz) &amp; Phục Hồi FCF ($331M)</div>
+              <div class="diagram-sub">Giải thích nhịp hụt FCF tạm thời trong Q2 ($96M) do lịch nộp $221M thuế &amp; chia sẻ lợi nhuận hàng năm tại Ecuador</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d2','lug-4q-production-aisc.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d2','lug-4q-production-aisc.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: USD/SEK + GOLD + WHT -> SEK EPS & DIVIDEND -->
+      <section class="section-card" id="sec-2">
+        <div class="section-header">
+          <h2>2. Phân Tích Chuyên Sâu: Tỷ Giá USD/SEK, Giá Vàng &amp; Thuế Canada → EPS &amp; Cổ Tức SEK</h2>
+          <span class="section-tag">Cơ chế Euroclear Sweden SDR &amp; Bộ Mô phỏng</span>
+        </div>
+
+        <p>
+          Với nhà đầu tư giao dịch <strong>LUG trên sàn Stockholm (bằng SEK)</strong>, hiệu suất đầu tư phụ thuộc vào bộ ba biến số đặc thù: <strong>mỏ vận hành 100% bằng USD</strong>, <strong>tỷ giá quy đổi USD/SEK (~10,24)</strong> và <strong>thuế khấu trừ cổ tức của Canada</strong> qua hệ thống Euroclear Sweden:
+        </p>
+
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 1 · MỎ ĐÔ LA HÓA TẠI ECUADOR (USD)</span>
+              <span class="pos">~0% Nhiễu FX tại Mỏ</span>
+            </div>
+            <h4>Doanh thu vàng và chi phí vận hành cùng neo theo USD</h4>
+            <p>
+              Ecuador sử dụng <strong>USD</strong> làm đồng tiền chính thức. Vì vậy cả giá bán vàng ($4.299/oz) lẫn chi phí nhân công, điện và vật tư địa phương (AISC $1.037/oz) đều tính bằng USD, giúp EPS báo cáo bằng USD không bị nhiễu chuyển đổi ngoại tệ.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 2 · QUY ĐỔI 1:1 USD/SEK (~10,24)</span>
+              <span class="info-c">±1% USD/SEK = ±1% EPS SEK</span>
+            </div>
+            <h4>Cổ phiếu LUG &amp; Cổ tức trả tại Stockholm chịu đòn bẩy tỷ giá trực tiếp</h4>
+            <p>
+              Trong tháng 11/2026, tỷ giá <strong>USD/SEK</strong> tăng từ vùng 9,73 đầu tháng lên <strong>~10,24</strong> cuối tháng (+5,2%). Mỗi ±1% dịch chuyển của USD/SEK làm thay đổi đúng ±1% giá trị EPS và cổ tức thực nhận bằng SEK (nâng cổ tức Q3 $1,14 từ ~11,09 SEK lên <strong>~11,67 SEK</strong>).
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 3 · ĐÒN BẨY GIÁ VÀNG SAU THUẾ ECUADOR</span>
+              <span class="warn">±$100/oz = ±0,40 SEK EPS/Q</span>
+            </div>
+            <h4>Thuế suất biên Ecuador ~36,5% (5% NSR + 12% Chia sẻ + 22% TNDN)</h4>
+            <p>
+              Trên sản lượng bán ~148.326 oz/quý, mỗi <strong>±$100/oz</strong> biến động giá vàng làm thay đổi doanh thu thuần quý <strong>±$14,83M</strong> và lợi nhuận sau thuế khoảng <strong>±$9,4M</strong> (~±$0,039 USD EPS hay <strong>±0,40 SEK/cp mỗi quý</strong> = ±1,60 SEK/năm).
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 4 · THUẾ KHẤU TRỪ CANADA (15% - 25%)</span>
+              <span class="neg">11,67 SEK gộp → 9,92 SEK ròng</span>
+            </div>
+            <h4>Cổ tức Euroclear Sweden chịu thuế khấu trừ tại nguồn của Canada</h4>
+            <p>
+              Vì Lundin Gold là pháp nhân Canada, cổ tức tiền mặt Q3 ($1,14 ≈ 11,67 SEK) trả ngày <strong>30/12/2026</strong> qua Euroclear Sweden chịu thuế khấu trừ Canada <strong>25% theo luật định</strong> hoặc <strong>15% theo hiệp định thuế Thụy Điển-Canada</strong> (còn <strong>~9,92 SEK/quý</strong> thực nhận).
+            </p>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE GOLD + USD/SEK -> SEK EPS & DIVIDEND SIMULATOR -->
+        <div class="sim-box" id="sec-2-sim">
+          <div class="sim-header">
+            <div>
+              <div class="sim-title-row">
+                <div class="sim-title">⚡ Bộ Mô Phỏng Tương Tác: Giá Vàng + Tỷ Giá USD/SEK + Thuế Canada → EPS &amp; Cổ Tức SEK (<span id="sim-base-summary">Nền Q3: $4.299/oz | USD/SEK 10,24 | Thuế WHT 15%</span>)</div>
+                <span id="sim-lock-badge" class="lock-pill">🔓 Đang mở chỉnh sửa</span>
+              </div>
+              <div style="font-size:12px; color:var(--muted);">Chỉnh trực tiếp giả định nền (Giá vàng, AISC, Sản lượng bán, Cổ phiếu, USD/SEK) và kéo thanh trượt; bấm <strong>Khóa cố định</strong> để lưu vĩnh viễn hoặc <strong>Copy link cố định</strong> để chia sẻ.</div>
+            </div>
+            <div class="sim-toolbar">
+              <button class="btn btn-sm btn-primary" id="btn-lock-sim" type="button">🔒 Khóa cố định</button>
+              <button class="btn btn-sm" id="btn-pin-sim" type="button">📌 Ghim kịch bản</button>
+              <button class="btn btn-sm" id="btn-share-sim" type="button">🔗 Copy link cố định</button>
+              <button class="btn btn-sm" id="btn-reset-sim" type="button">↺ Mặc định Q3 2026</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <span class="sim-presets-lbl">Kịch bản nhanh Vàng &amp; USD/SEK:</span>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(0, 0, 15)">Thực tế Q3'26 ($4.299 | 10,24)</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(500, 8, 15)">Vàng $4.800 + USD/SEK +8%</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(-800, -8, 15)">Vàng $3.500 + SEK mạnh -8%</button>
+          </div>
+
+          <div class="base-grid">
+            <div class="base-field">
+              <label for="base-gold">Giá Vàng Nền ($/oz)</label>
+              <input id="base-gold" type="number" step="10" min="1500" value="4299" />
+            </div>
+            <div class="base-field">
+              <label for="base-aisc">AISC Q3 Nền ($/oz)</label>
+              <input id="base-aisc" type="number" step="10" min="400" value="1037" />
+            </div>
+            <div class="base-field">
+              <label for="base-oz">Sản lượng Bán (Nghìn oz/Q)</label>
+              <input id="base-oz" type="number" step="1" min="50" value="148.326" />
+            </div>
+            <div class="base-field">
+              <label for="base-shares">Số Cổ phiếu (Triệu cp)</label>
+              <input id="base-shares" type="number" step="0.1" min="50" value="241.6" />
+            </div>
+            <div class="base-field">
+              <label for="base-fx">Tỷ giá USD/SEK Nền</label>
+              <input id="base-fx" type="number" step="0.05" min="5" value="10.24" />
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>1. Biến động Giá Vàng so với Nền ($/oz)</span>
+                <input class="num-inline" id="sim-gold-num" type="number" min="-1500" max="1500" step="25" value="0" />
+              </div>
+              <input id="sim-gold-slider" type="range" min="-1500" max="1500" step="25" value="0" />
+              <div class="slider-hint">Q3 thực hiện $4.299/oz; mỗi ±$100/oz sau thuế Ecuador (~36,5%) đổi ±$0,039 USD EPS.</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>2. Biến động Tỷ giá USD/SEK (%)</span>
+                <input class="num-inline" id="sim-fx-num" type="number" min="-20" max="20" step="0.5" value="0" />
+              </div>
+              <input id="sim-fx-slider" type="range" min="-20" max="20" step="0.5" value="0" />
+              <div class="slider-hint">Dương = USD tăng giá / SEK yếu đi (tăng giá trị cổ tức SEK); Âm = SEK mạnh lên.</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>3. Thuế Khấu trừ Cổ tức Canada (%)</span>
+                <input class="num-inline" id="sim-wht-num" type="number" min="0" max="25" step="1" value="15" />
+              </div>
+              <input id="sim-wht-slider" type="range" min="0" max="25" step="1" value="15" />
+              <div class="slider-hint">15% theo hiệp định Thụy Điển-Canada; 25% mức luật định Canada nếu chưa khai báo miễn giảm.</div>
+            </div>
+          </div>
+
+          <div class="sim-formula" id="sim-formula-bar">
+            <strong>Kịch bản hiện tại:</strong> Giá vàng <strong>$4.299/oz</strong> | Tỷ giá <strong>10,24 USD/SEK</strong> → Mỗi ±$100/oz vàng = <strong>±0,40 SEK/cp mỗi quý</strong>.
+          </div>
+
+          <div class="sim-results">
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Giá Vàng &amp; Biên AISC</div>
+              <div class="sim-kpi-v" id="out-gold">$4.299/oz</div>
+              <div class="sim-kpi-s" id="out-margin">Biên AISC: $3.262/oz (75,9%)</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">EPS Dự kiến (USD / SEK)</div>
+              <div class="sim-kpi-v pos" id="out-eps-sek">12,39 SEK</div>
+              <div class="sim-kpi-s" id="out-eps-usd">USD EPS: $1,21/cp</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Cổ tức Gộp Quý (100% FCF)</div>
+              <div class="sim-kpi-v" id="out-div-gross">11,67 SEK</div>
+              <div class="sim-kpi-s" id="out-div-usd">US$1,14/cp (Cố định $0,30 + Biến đổi)</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k" id="out-wht-k">Cổ tức Ròng Thực nhận (15%)</div>
+              <div class="sim-kpi-v pos" id="out-div-net">9,92 SEK</div>
+              <div class="sim-kpi-s">Sau thuế khấu trừ tại nguồn Canada</div>
+            </div>
+            <div class="sim-kpi" style="border-color: var(--primary);">
+              <div class="sim-kpi-k">Lợi suất Cổ tức Quy năm (604 SEK)</div>
+              <div class="sim-kpi-v" id="out-yield">7,7% gộp</div>
+              <div class="sim-kpi-s" id="out-yield-net">Lợi suất ròng: 6,6%/năm</div>
+            </div>
+          </div>
+
+          <div class="pinned-wrap" id="pinned-scenarios-wrap">
+            <div class="pinned-head">
+              <span>📌 Các Kịch Bản Đã Ghim Cố Định Để Đối Chiếu</span>
+              <button class="btn btn-sm" id="btn-clear-pins" type="button">Xóa tất cả ghim</button>
+            </div>
+            <div class="table-wrap" style="margin:0;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Kịch bản</th>
+                    <th class="num">Giá Vàng / USD-SEK</th>
+                    <th class="num">WHT %</th>
+                    <th class="num">EPS (USD / SEK)</th>
+                    <th class="num">Cổ tức Gộp / Ròng (Q)</th>
+                    <th class="num">Lợi suất Năm</th>
+                    <th class="num">Xóa</th>
+                  </tr>
+                </thead>
+                <tbody id="pinned-scenarios-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 3 / Truyền dẫn Giá Vàng + USD/SEK + Thuế Canada → Cổ tức SEK</div>
+              <div class="diagram-title">Cơ chế Đô la hóa Ecuador, Đòn bẩy Vàng (±$100/oz) &amp; Thuế Khấu trừ Canada trên Euroclear Sweden</div>
+              <div class="diagram-sub">Từ doanh số $4.299/oz qua khung thu 36,5% của Ecuador, quy đổi tỷ giá 10,24 USD/SEK và trừ WHT 15% cho cổ đông Stockholm</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d3','lug-fx-gold-dividend-sek.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d3','lug-fx-gold-dividend-sek.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: DIVIDENDS & BALANCE SHEET -->
+      <section class="section-card" id="sec-3">
+        <div class="section-header">
+          <h2>3. Chính Sách Cổ Tức Cố Định + Biến Đổi (100% FCF) &amp; Bảng Cân Đối Không Nợ Vay</h2>
+          <span class="section-tag">Thanh toán tại Stockholm 30/12/2026</span>
+        </div>
+        <ul>
+          <li><strong>Cổ tức Q3 đạt US$1,14/cp (~11,67 SEK gộp / ~9,92 SEK ròng):</strong> Gồm phần cố định <strong>$0,30/cp</strong> và phần biến đổi <strong>$0,84/cp</strong> (chia 100% FCF chuẩn hóa). Tổng hoàn trả Q3 đạt <strong>$264M</strong> ($261M cổ tức + $3M mua lại cổ phiếu quỹ NCIB).</li>
+          <li><strong>Lịch chi trả Euroclear Sweden:</strong> Chốt danh sách cổ đông (Record date) ngày <strong>08/12/2026</strong>; thanh toán tại Canada ngày 23/12/2026 và chuyển đổi sang <strong>SEK</strong> thanh toán tại <strong>Nasdaq Stockholm ngày 30/12/2026</strong>. Quy năm đạt <strong>~46,7 SEK/cp (~7,7% lợi suất gộp)</strong> tại vùng giá 604 SEK.</li>
+          <li><strong>Tiền mặt $574M &amp; 0 nợ vay:</strong> Giúp công ty hoàn toàn tự chủ tài chính cho quyết định mở rộng nhà máy lên 6.500-7.000 tpd trong Q4/2026 mà không làm suy giảm tỷ lệ chi trả cổ tức.</li>
+        </ul>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 4 / Dòng tiền FCF, Cổ tức &amp; Tiền mặt Không Nợ</div>
+              <div class="diagram-title">R12M FCF $1,10 Tỷ (~7,3% Yield) Tài Trợ Trực Tiếp Cổ Tức $1,14/Quý (~7,7% Yield) &amp; Đệm $574M Tiền Mặt</div>
+              <div class="diagram-sub">Cấu trúc cổ tức hai tầng ($0,30 cố định + $0,84 biến đổi) cùng bảng cân đối sạch bóng nợ vay</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d4','lug-dividend-cashflow.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d4','lug-dividend-cashflow.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: BONZA SUR, LUNR & ECUADOR TAX DISPUTE -->
+      <section class="section-card" id="sec-4">
+        <div class="section-header">
+          <h2>4. Khám Phá Bonza Sur (242,6 g/t), Luồng Bạc LunR ($670M) &amp; Tranh Chấp Thuế $154M</h2>
+          <span class="section-tag">Động lực Mở rộng vs. Rủi ro Pháp lý</span>
+        </div>
+        <ul>
+          <li><strong>Kỷ lục khoan tại Bonza Sur &amp; Dải quặng &gt;8 km:</strong> Lỗ khoan <code>BLP-2026-559</code> cắt trúng hàm lượng cao nhất lịch sử mỏ: <strong>242,64 g/t vàng trên 3,30m</strong> (gồm <strong>1.090 g/t trên 0,70m</strong>). Công ty đẩy mạnh khoan chuyển đổi tại <strong>FDN East</strong> (&lt;100m cách mỏ chính), mở đường hầm <strong>FDNS</strong> tiếp cận phần bắc Bonza Sur từ dưới lòng đất, và phát hiện mạch mới <strong>Quebrada Dorada</strong> kéo dài hành lang khoáng hóa lên <strong>hơn 8 km</strong>.</li>
+          <li><strong>Mở rộng Nhà máy Q4/2026 (5.500 → 6.500-7.000 tpd):</strong> Dự kiến công bố quyết định đầu tư tích hợp ngay trong Q4/2026 để giữ vững công suất sản xuất ~500.000 oz vàng/năm dài hạn.</li>
+          <li><strong>Tách luồng bạc $670M sang LunR Royalties:</strong> Đổi 100% bạc trả tiền của FDN (hướng dẫn 500k-600k oz/năm; giao 225k-275k oz nửa cuối 2026) lấy cổ phiếu LunR chia cho cổ đông (xử lý qua Euroclear/Pareto sau khi khấu trừ thuế Canada).</li>
+          <li><strong>Tranh chấp Thuế Ecuador ~$154M (~CAD $215M - Tháng 9/2026):</strong> Cơ quan Thuế Ecuador (SRI) đánh giá truy thu năm tài chính 2023 dựa trên điều khoản đảm bảo nhà nước hưởng tối thiểu <strong>50% NPV dòng tiền tự do lũy kế</strong>. Lundin Gold phản đối gay gắt phương pháp tính và đã khởi kiện bảo vệ quyền lợi hợp đồng.</li>
+        </ul>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 5 / Hệ sinh thái Tài sản Fruta del Norte &amp; Trục Mở rộng 8+ km</div>
+              <div class="diagram-title">Động lực Tăng Trữ Lượng (Bonza Sur, FDNS, Quebrada Dorada) vs. Tranh Chấp Thuế SRI ($154M)</div>
+              <div class="diagram-sub">Tổng hợp các trụ cột kéo dài tuổi thọ mỏ (LOM) và bài toán phân chia lợi ích 50% với Chính phủ Ecuador</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d5','lug-exploration-tax-overhang.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d5','lug-exploration-tax-overhang.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: VALUATION -->
+      <section class="section-card" id="sec-5">
+        <div class="section-header">
+          <h2>5. Định Giá trên Nasdaq Stockholm (~604 SEK) &amp; Khung Kịch Bản 12 Tháng</h2>
+          <span class="section-tag">P/E ~15,8x | Lợi suất FCF ~7,3%</span>
+        </div>
+        <p>
+          Tại <strong>~604 SEK</strong> (biên độ ngày 592-616 SEK; vốn hóa ~146-152 tỷ SEK), LUG giao dịch ở mức <strong>Trailing P/E ~15,8x</strong> (Forward P/E 15,3x-16,0x) và đã điều chỉnh khoảng <strong>-20% đến -22%</strong> trong năm qua (sàn Toronto từng chạm đỉnh 52 tuần ~CAD $130). Giới phân tích tại Canada duy trì giá mục tiêu bình quân <strong>CAD $96,64</strong> (dải CAD $84 - $104+), hàm ý dư địa phục hồi nếu bất ổn thuế Ecuador được tháo gỡ.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản Định giá (12 Tháng - LUG Stockholm)</th>
+                <th class="num">Mục tiêu (SEK)</th>
+                <th class="num">Biên độ từ 604 SEK</th>
+                <th>Điều kiện Kích hoạt &amp; Động lực Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bull Case (Vàng &gt;$4.500 + Dàn xếp thuế SRI)</strong></td>
+                <td class="num pos">720 - 770 SEK</td>
+                <td class="num pos">+19% → +27%</td>
+                <td>Thắng/dàn xếp êm đẹp vụ $154M; chốt nâng công suất 6.500-7.000 tpd &amp; trữ lượng Bonza Sur</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Base Case (Đồng thuận TSX CAD $96,64)</strong></td>
+                <td class="num info-c">660 - 700 SEK</td>
+                <td class="num pos">+9% → +16%</td>
+                <td>Giá vàng giữ $4.000-$4.300/oz; sản lượng ~500k oz/năm; duy trì cổ tức ~40-47 SEK/năm</td>
+              </tr>
+              <tr>
+                <td><strong>Bear Case (Bất lợi thuế + Vàng hạ nhiệt)</strong></td>
+                <td class="num neg">480 - 530 SEK</td>
+                <td class="num neg">-12% → -21%</td>
+                <td>Phải trích lập toàn bộ $154M+ hoặc giá vàng lùi về dưới $3.500/oz kéo cổ tức biến đổi giảm sâu</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 6 / Định giá &amp; Kịch bản 12 Tháng (Stockholm SEK)</div>
+              <div class="diagram-title">LUG (~604 SEK | P/E ~15,8x) - Khung Mục tiêu Base 660-700 SEK &amp; Bull 720-770 SEK</div>
+              <div class="diagram-sub">Chiết khấu -20% đến -22% YoY đã phản ánh phần lớn phần bù rủi ro từ trát thuế $154M tại Ecuador</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d6','lug-valuation-scenarios.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d6','lug-valuation-scenarios.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: RISKS & SAAB COMPARISON -->
+      <section class="section-card" id="sec-6">
+        <div class="section-header">
+          <h2>6. Sáu Rủi Ro Trọng Yếu (R1-R6) &amp; Đối Chiếu Với Cổ Phiếu Thụy Điển (SAAB B)</h2>
+          <span class="section-tag">Quản trị Rủi ro Khai khoáng Đơn mỏ</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Vấn đề Tồn đọng Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Ngưỡng Cảnh báo Sớm (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>R1</strong></td>
+                <td>Tranh chấp Thuế Ecuador ~$154M (Quy tắc 50% Lợi ích Lũy kế)</td>
+                <td><span class="neg">Rất cao</span> · Ngắn-Trung hạn</td>
+                <td>Tòa/SRI buộc nộp tiền hoặc trích lập dự phòng ngay, cắt giảm cổ tức biến đổi 1-2 quý</td>
+              </tr>
+              <tr>
+                <td><strong>R2</strong></td>
+                <td>Rủi ro Tập trung Đơn mỏ (Single-Asset FDN tại Ecuador) &amp; Hạ tầng Điện</td>
+                <td><span class="neg">Cao</span> · Trung-Dài hạn</td>
+                <td>Sự cố cắt điện quốc gia Ecuador, đình công hoặc thay đổi chính sách khai khoáng</td>
+              </tr>
+              <tr>
+                <td><strong>R3</strong></td>
+                <td>Độ nhạy Cao với Giá Vàng ($4.299/oz Q3) &amp; Lãi suất Thực Mỹ</td>
+                <td><span class="warn">Cao</span> · Ngắn-Trung hạn</td>
+                <td>Giá vàng thủng vùng $3.500/oz làm phần cổ tức biến đổi ($0,84) thu hẹp dưới $0,35/Q</td>
+              </tr>
+              <tr>
+                <td><strong>R4</strong></td>
+                <td>Tỷ giá USD/SEK (Đối với NĐT Stockholm) &amp; Thuế Khấu trừ Canada (15-25%)</td>
+                <td><span class="warn">Trung-Cao</span> · Ngắn hạn</td>
+                <td>Đồng SEK tăng giá mạnh (USD/SEK &lt; 9,3) làm bốc hơi 8-10% cổ tức quy đổi sang SEK</td>
+              </tr>
+              <tr>
+                <td><strong>R5</strong></td>
+                <td>Suy giảm Hàm lượng Quặng Tự nhiên &amp; Chi phí Mở rộng 6.500-7.000 tpd</td>
+                <td><span class="info-c">Trung bình</span> · Trung hạn</td>
+                <td>Hàm lượng quặng giảm nhanh hơn tiến độ mở rộng công suất hoặc AISC vượt $1.250/oz</td>
+              </tr>
+              <tr>
+                <td><strong>R6</strong></td>
+                <td>Thanh khoản Kép TSX/SDR &amp; Thủ tục Thuế qua Euroclear Sweden</td>
+                <td><span class="info-c">Thấp-TB</span> · Ngắn hạn</td>
+                <td>Trễ hoàn thuế hoặc chênh lệch giá giữa SDR Stockholm và cổ phiếu gốc tại Toronto</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 7 / Ma trận 6 Rủi ro Tồn đọng (2026-2027)</div>
+              <div class="diagram-title">Bản Đồ Rủi Ro Trọng Yếu (R1-R6) &amp; Chỉ Báo Cảnh Báo Sớm Cho Lundin Gold (LUG)</div>
+              <div class="diagram-sub">Trọng tâm rủi ro ngắn hạn là vụ thuế $154M (R1) &amp; giá vàng/USD-SEK (R3-R4); dài hạn là rủi ro đơn mỏ (R2)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d7','lug-risk-matrix-nov2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d7','lug-risk-matrix-nov2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d7" class="svg-container"></div>
+        </div>
+
+        <h3>Đối Chiếu Hai Đại Diện Tiêu Biểu Trên Sàn Nasdaq Stockholm: LUG vs. SAAB B</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí Đối chiếu (11/2026)</th>
+                <th>Lundin Gold (LUG · Vàng / Ecuador)</th>
+                <th>Saab AB (SAAB B · Quốc phòng NATO)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Giá &amp; Vốn hóa Stockholm</strong></td>
+                <td><strong>~604 SEK</strong> | ~146-152 tỷ SEK</td>
+                <td><strong>~643,10 SEK</strong> | ~327-336 tỷ SEK</td>
+              </tr>
+              <tr>
+                <td><strong>Động lực Cốt lõi</strong></td>
+                <td>AISC cực thấp $1.037/oz · Biên AISC 75,9%</td>
+                <td>Order Backlog kỷ lục 364,2 tỷ SEK (3,92 năm)</td>
+              </tr>
+              <tr>
+                <td><strong>Bội số P/E</strong></td>
+                <td class="pos"><strong>~15,8x</strong> (Trailing &amp; Forward)</td>
+                <td class="warn">Trailing ~44,8x | Forward ~34,3x</td>
+              </tr>
+              <tr>
+                <td><strong>Lợi suất Cổ tức &amp; Tiền mặt</strong></td>
+                <td class="pos"><strong>~7,7% gộp (~46,7 SEK/năm)</strong> | $574M Cash / 0 Nợ</td>
+                <td>Tái đầu tư mở rộng nhà máy | Net Cash +8,68B SEK</td>
+              </tr>
+              <tr>
+                <td><strong>Rủi ro Chính &amp; Tỷ giá</strong></td>
+                <td>Thuế Ecuador $154M + USD/SEK + WHT Canada</td>
+                <td>Nén P/E khi hạ nhiệt địa chính trị + Chi phí SEK vs USD/EUR</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout good">
+          <strong>Kết luận Dành cho Nhà đầu tư Sàn Thụy Điển:</strong> Tại <strong>~604 SEK (P/E ~15,8x, lợi suất cổ tức gộp ~7,7%, 0 nợ vay)</strong>, <strong>Lundin Gold (LUG)</strong> là mã cổ tức tiền mặt và phòng vệ lạm phát rất hấp dẫn trên sàn Stockholm - rẻ hơn đáng kể về bội số định giá so với SAAB B (Fwd 34,3x). Với ngày chốt quyền cổ tức <strong>08/12/2026</strong> ($1,14/cp ≈ 11,67 SEK gộp / 9,92 SEK ròng trả ngày 30/12), LUG phù hợp cho chiến lược thu nhập cổ tức kết hợp theo dõi sát diễn biến pháp lý của vụ truy thu thuế $154M tại Ecuador.
+        </div>
+      </section>
+
+      <!-- SECTION 7: LEGEND EQUITY AUDIT -->
+      <section class="section-card" id="legend-audit">
+        <div class="section-header">
+          <h2>7. Kiểm Toán 6 Huyền Thoại Đầu Tư Giá Trị (Legend Equity Audit)</h2>
+          <span class="section-tag">Graham · P. Fisher · Buffett · Munger · I. Fisher · Peter Lynch</span>
+        </div>
+
+        <p>
+          Kiểm toán tổ chức đối với <strong>Lundin Gold (LUG)</strong> tại vùng giá ~<strong>604 SEK</strong> (~146-152 tỷ SEK vốn hóa, ~241,6 triệu cổ phiếu) nhằm tách bạch rạch ròi giữa dữ kiện đã công bố trong BCTC Q3/2026, các giả định định giá đang hàm chứa và phản đề rủi ro trọng yếu.
+        </p>
+
+        <h3>7.1. Tách Bạch Sự Thật (Filings) - Giả Định (Assumptions) - Phản Đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật (Filings Q3/9M 2026)</th>
+                <th>Giả định (Assumptions trong Định giá)</th>
+                <th>Phản đề (Counter-thesis / Rủi ro Phủ quyết)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Sản lượng Q3 kỷ lục <strong>153.736 oz</strong> (9M: 392.472 oz; R12M: 511.955 oz); tiêu thụ 148.326 oz @ <strong>$4.299/oz</strong>; doanh thu thuần <strong>$633,0M</strong>; AISC Q3 <strong>$1.037/oz</strong> (biên AISC 75,9%).</td>
+                <td>Sản lượng duy trì ~500.000 oz/năm sau quyết định Q4/2026 mở rộng nhà máy từ ~5.500 lên <strong>6.500-7.000 tpd</strong>; AISC giữ quanh khung 2026 ($1.110-$1.170/oz).</td>
+                <td>Hàm lượng vàng tự nhiên tại Fruta del Norte (FDN) suy giảm nhanh hơn tốc độ nâng công suất nghiền, hoặc lạm phát vật tư/năng lượng đẩy AISC vượt $1.250/oz đúng lúc giá vàng lùi về dưới $3.500/oz.</td>
+              </tr>
+              <tr>
+                <td>Tiền mặt cuối kỳ <strong>$574M</strong>, <strong>0 nợ vay</strong>; FCF Q3 đạt <strong>$331,0M ($1,37/cp)</strong>; R12M FCF đạt <strong>$1.103,7M (~7,3% Yield)</strong>; cổ tức Q3 công bố <strong>US$1,14/cp</strong> ($0,30 cố định + $0,84 biến đổi).</td>
+                <td>Chính sách trả 100% FCF chuẩn hóa tiếp tục duy trì (11,67 SEK/quý gộp hay ~7,7%/năm ở USD/SEK 10,24) và mở rộng nhà máy tự tài trợ hoàn toàn bằng tiền mặt nội bộ.</td>
+                <td>Trát truy thu <strong>~$154M (~CAD $215M)</strong> của SRI Ecuador cho năm 2023 (quy tắc 50% NPV lũy kế) nếu thua kiện có thể buộc trích lập/nộp tiền ngay, xóa sổ phần cổ tức biến đổi ($0,84/Q) trong 1-2 quý và tạo tiền lệ cho các năm 2024-2026.</td>
+              </tr>
+              <tr>
+                <td>Hoàn tất tách luồng bạc <strong>~$670M</strong> sang <strong>LunR Royalties</strong> (500k-600k oz bạc/năm); lỗ khoan <code>BLP-2026-559</code> tại Bonza Sur đạt <strong>242,64 g/t</strong> trên 3,30m dọc hành lang &gt;8 km.</td>
+                <td>Bonza Sur, FDN East (&lt;100m) và Quebrada Dorada chuyển đổi thành công sang trữ lượng khai thác hiệu quả, kéo dài tuổi thọ mỏ (LOM) mà không làm đội CapEx.</td>
+                <td>100% dòng tiền vẫn tập trung tại <strong>1 mỏ ngầm duy nhất tại Ecuador</strong>; bất kỳ sự cố lưới điện quốc gia, đình công tại Zamora-Chinchipe hoặc thay đổi luật khoáng sản nào đều làm gián đoạn toàn bộ doanh thu.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>7.2. Kiểm Toán Chuyên Sâu Theo 6 Huyền Thoại</h3>
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">1. BENJAMIN GRAHAM · SURVIVAL &amp; FORENSIC</span>
+              <span class="pos">Điểm: 7,5 / 10</span>
+            </div>
+            <h4>Bảng cân đối pháo đài ($574M tiền mặt, 0 nợ) nhưng không có "Net-Net"</h4>
+            <p>
+              <strong>Chất lượng thu nhập &amp; Tách một lần:</strong> Lợi nhuận ròng GAAP Q3 $293,8M ($1,21/cp) và Adj. Earnings $296,8M ($1,23/cp) khớp chặt với dòng tiền thực (OCF $377M, FCF $331M). Riêng thương vụ tách luồng bạc <strong>~$670M LunR Royalties</strong> là giao dịch tái cấu trúc tài sản một lần, không được gộp vào thu nhập cốt lõi tái diễn. Lưu ý tính mùa vụ thuế: FCF Q2/2026 tụt về $96M do lịch nộp thuế năm &amp; chia sẻ lợi nhuận $221M tại Ecuador.<br />
+              <strong>Sống sót bảng cân đối:</strong> Với <strong>$574M tiền mặt và $0 nợ vay</strong>, LUG không đối mặt rủi ro tái cấp vốn hay bán tháo ép buộc. Khoản tranh chấp thuế <strong>$154M</strong> chỉ chiếm ~26,8% lượng tiền mặt sẵn có và ~46,5% FCF một quý. Tuy nhiên, tại P/E ~15,8x (vốn hóa ~146-152 tỷ SEK), LUG không giao dịch dưới giá trị thanh lý ròng (NCAV); biên an toàn nằm ở chi phí khai thác cực thấp ($1.037/oz) chứ không phải tài sản đa dạng hóa.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">2. PHILIP FISHER · TĂNG TRƯỞNG &amp; SCUTTLEBUTT</span>
+              <span class="pos">Điểm: 8,2 / 10</span>
+            </div>
+            <h4>Khám phá Bonza Sur 242,64 g/t &amp; Nâng công suất 6.500-7.000 tpd</h4>
+            <p>
+              <strong>Hiệu quả tái đầu tư 5-10 năm:</strong> Thay vì mua M&amp;A đắt đỏ bên ngoài, ban lãnh đạo dồn vốn khoan thăm dò sát hạ tầng sẵn có: <strong>FDN East</strong> (&lt;100m), đường hầm ngầm <strong>FDNS</strong> nối bắc Bonza Sur (lỗ khoan kỷ lục 242,64 g/t trên 3,30m) và mạch <strong>Quebrada Dorada</strong> kéo dài hành lang vàng &gt;8 km. Quyết định Q4/2026 nâng công suất nghiền từ ~5.500 lên <strong>6.500-7.000 tpd</strong> giúp giữ sản lượng ~500k oz/năm dù hàm lượng tự nhiên giảm nhẹ.<br />
+              <strong>5 Câu hỏi Scuttlebutt (Không MNPI):</strong> (1) <em>Kỹ sư địa chất độc lập:</em> Tính liên tục của mạch siêu giàu Bonza Sur và tỷ lệ pha loãng đất đá khi đào hầm FDNS? (2) <em>Nhà thầu khoan &amp; thiết bị nghiền tại Zamora-Chinchipe:</em> Tiến độ giao thiết bị cho gói mở rộng 6.500-7.000 tpd và độ ổn định điện lưới? (3) <em>Luyện kim / khách hàng tinh quặng (Concentrate 67% sản lượng):</em> Biến động phí tinh luyện TC/RC và điều khoản chốt giá tạm tính? (4) <em>Cựu nhân sự quan hệ cộng đồng &amp; luật sư thuế Ecuador:</em> Quan điểm thực tế của SRI về công thức 50% NPV lũy kế qua các đời chính phủ? (5) <em>Lưu ký Euroclear Sweden / Pareto:</em> Quy trình hoàn/giảm thuế WHT Canada từ 25% xuống 15% cho cổ tức tiền mặt và cổ tức cổ phiếu LunR?
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">3. WARREN BUFFETT · MOAT &amp; PHÂN BỔ VỐN</span>
+              <span class="pos">Điểm: 8,0 / 10</span>
+            </div>
+            <h4>Lợi thế chi phí thập phân vị thấp nhất ($1.037 AISC) &amp; Kỷ luật 100% FCF</h4>
+            <p>
+              <strong>Lọc kép Chất lượng trước - Định giá sau:</strong> Doanh nghiệp khai thác vàng là người nhận giá (price-taker) không có quyền định giá sản phẩm; con hào kinh tế duy nhất bền vững là <strong>vị thế chi phí đáy đường cong ngành</strong>. Với Cash Cost $862/oz và AISC <strong>$1.037/oz</strong> (biên AISC $3.262/oz hay <strong>75,9%</strong> ở vàng $4.299/oz), FDN vẫn tạo dòng tiền dương ngay cả trong kịch bản giá vàng giảm sâu.<br />
+              <strong>Kỷ luật phân bổ vốn:</strong> Thay vì tích trữ tiền mặt làm M&amp;A phô trương, LUG trả <strong>100% FCF chuẩn hóa</strong> ($264M trả trong Q3: $261M cổ tức + $3M NCIB), giữ bảng cân đối $0 nợ, và tách luồng bạc $670M sang LunR để mở khóa giá trị phụ phẩm cho cổ đông.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">5. IRVING FISHER · CHIẾT KHẤU DÒNG TIỀN &amp; KHIÊM TỐN</span>
+              <span class="warn">Điểm: 6,8 / 10</span>
+            </div>
+            <h4>Hiện giá dòng tiền (PV) nhạy cực mạnh với Giá vàng, Hàm lượng &amp; Ke</h4>
+            <p>
+              <strong>Toán học PV vs. Độ bất định dự báo:</strong> Tại R12M FCF $1.103,7M (~7,3% FCF Yield) và lợi suất cổ tức gộp ~7,7%, định giá LUG trông rất rẻ nếu giả định vàng giữ $4.000-$4.300/oz và sản lượng 500k oz/năm kéo dài. Tuy nhiên, mỗi ±$100/oz vàng làm thay đổi lợi nhuận sau thuế Ecuador (~36,5% biên thu) khoảng <strong>±$9,4M/quý (~±0,40 SEK/cp/quý)</strong>. Hơn nữa, việc áp mức chiết khấu (WACC/Ke) 8% hay 11-12% cho rủi ro quốc gia Ecuador và bất định tuổi thọ mỏ sau năm 2034 làm giá trị nội tại biến động hơn ±30% dù bảng tính Excel khớp tới hai chữ số thập phân.
+            </p>
+          </div>
+
+          <div class="channel-card" style="grid-column: 1 / -1;">
+            <div class="channel-head">
+              <span class="channel-badge">6. PETER LYNCH · CYCLICAL (GOLD) + ASSET PLAY · GARP / PEG</span>
+              <span class="pos">Điểm: 7,8 / 10</span>
+            </div>
+            <h4>Nhóm Cyclical (Vàng) + Asset Play (Bonza Sur 242,6 g/t &amp; $574M Tiền mặt)</h4>
+            <p>
+              <strong>(a) Phân loại 6 nhóm:</strong> <strong>Cyclical (Khai thác Vàng) + Asset Play</strong>. Doanh thu $633,0M Q3 và biên AISC 75,9% ($4.299 vs. $1.037/oz) mang tính chu kỳ cao theo giá vàng, đồng thời ẩn chứa tài sản mở rộng ngay sát mỏ FDN (lỗ khoan kỷ lục <strong>242,64 g/t trên 3,30m</strong> tại Bonza Sur, dải &gt;8 km) và $574M tiền mặt sạch nợ.<br />
+              <strong>(b) GARP &amp; Cảnh báo PEG cho Cyclical:</strong> Tại Trailing P/E <strong>~15,8x</strong> (Fwd ~15,3x-16,0x), cổ tức gộp <strong>~7,7%/năm</strong> (~46,7 SEK ở 604 SEK) cùng tăng trưởng sản lượng hữu cơ ~5%-8%/năm khi nâng công suất lên 6.500-7.000 tpd, tỷ số P/E trên (tăng trưởng EPS + lợi suất cổ tức) đạt <strong>~1,15x</strong>. Tuy nhiên, <em>cảnh báo kinh điển của Lynch</em>: P/E ~15,8x hiện nay nằm trên nền giá vàng đỉnh $4.299/oz; nếu vàng lùi về &lt;$3.500/oz, lợi nhuận co hẹp sẽ làm P/E thực tế bật tăng.<br />
+              <strong>(c) 2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> Lundin Gold là "cỗ máy tiền mặt không nợ vay" sở hữu mỏ vàng chi phí đáy ngành Fruta del Norte ($1.037/oz AISC) tại Ecuador, chi trả 100% FCF chuẩn hóa (~7,7% cổ tức gộp). Luận điểm thắng khi vàng trụ trên $3.800-$4.000/oz, nhà máy nâng công suất 6.500-7.000 tpd khai mở Bonza Sur và vụ thuế $154M được kiểm soát; luận điểm gãy nếu Ecuador thắng kiện mở rộng truy thu 50% NPV hoặc vàng thủng $3.500/oz.<br />
+              <strong>(d) Diworsification, Nhân bản &amp; Tiền mặt ròng/cp:</strong> Không có diworsification - ban lãnh đạo tách luồng bạc <strong>$670M sang LunR Royalties</strong> chia cho cổ đông và dồn khoan sát hạ tầng có sẵn (FDN East &lt;100m, hầm FDNS). Tiền mặt ròng <strong>$574M / 241,6M cp ≈ $2,38/cp (~24,3 SEK/cp)</strong> với <strong>$0 nợ vay</strong>.<br />
+              <strong>(e) Nguyên tắc Chốt lời / Thoát vị thế (Sell Discipline):</strong> Chốt lời/hạ tỷ trọng khi giá vàng vào pha hưng phấn đỉnh chu kỳ trong lúc hàm lượng quặng giảm đẩy AISC &gt;$1.250/oz, hoặc giá cổ phiếu chạm vùng Bull 720-770 SEK (P/E &gt;22x-25x cho Cyclical) hoặc khi tranh chấp SRI mở rộng sang các năm 2024-2026.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout danger">
+          <strong>4. CHARLIE MUNGER - LATTICEWORK, ĐẢO NGƯỢC (INVERSION) &amp; NGƯỠNG PHỦ QUYẾT:</strong><br />
+          <em>Hệ quy chiếu đa ngành &amp; Thiên kiến nhận thức:</em> Cần cảnh giác thiên kiến <strong>Ngoại suy tuyến tính (Extrapolation / Recency Bias)</strong> khi lấy quý kỷ lục $4.299/oz vàng và AISC $1.037/oz làm chuẩn vĩnh viễn, cùng <strong>Thiên kiến neo giá (Anchoring)</strong> vào lợi suất cổ tức 7,7% mà quên rằng $0,84/Q là phần biến đổi có thể co hẹp lập tức. Dưới góc độ sinh thái chính trị (Political Ecology), mỏ siêu lợi nhuận (biên gộp mỏ 73,9%) tại quốc gia đang cần ngân sách như Ecuador luôn chịu lực hấp dẫn tái phân phối qua thuế.<br />
+          <strong>Đảo ngược ("Điều gì đảm bảo thất bại?") - 4 Lý do CỤ THỂ KHÔNG NÊN MUA LUG:</strong><br />
+          (1) <strong>Rủi ro đơn mỏ (Single-Asset):</strong> 100% dòng tiền đến từ Fruta del Norte tại Ecuador; không có mỏ thứ hai để bù đắp nếu gặp sự cố địa kỹ thuật, đình công hay mất điện lưới.<br />
+          (2) <strong>Bất định pháp lý &amp; Tiền lệ thuế SRI ($154M):</strong> Nếu tòa/trọng tài công nhận cách tính quy tắc 50% NPV lũy kế của SRI cho năm 2023, các năm 2024-2026 (khi giá vàng còn cao hơn 2023) có thể đối mặt truy thu lớn hơn nhiều.<br />
+          (3) <strong>Rủi ro kép cho NĐT Stockholm (Vàng x USD/SEK x WHT 15-25%):</strong> Cổ tức thực nhận tính bằng SEK bị bào mòn đồng thời nếu vàng điều chỉnh và SEK tăng giá mạnh so với USD, cộng thêm 15-25% thuế khấu trừ Canada.<br />
+          (4) <strong>Chu kỳ hàm lượng &amp; Mục tiêu giá ngắn hạn:</strong> Sau quý kỷ lục 153.736 oz, hàm lượng quặng đi qua nhà máy có thể bình thường hóa về hướng dẫn AISC $1.110-$1.170/oz.<br />
+          <strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers) &amp; Biện pháp Bảo vệ:</strong> Cắt/giảm tỷ trọng ngay nếu: (i) SRI thắng kiện và áp dụng truy thu mở rộng sang các năm sau hoặc thuế suất biên thực tế vượt &gt;42%; (ii) AISC 2 quý liên tiếp vượt <strong>$1.250/oz</strong>; (iii) Giá vàng thủng <strong>$3.500/oz</strong> kéo cổ tức biến đổi dưới $0,35/Q; hoặc (iv) Gián đoạn vận hành FDN &gt;7 ngày. <em>Bảo vệ cấu trúc:</em> Không dùng đòn bẩy ký quỹ (margin), giới hạn tỷ trọng đơn mỏ ≤5-7% danh mục và giữ đệm tiền mặt riêng.
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 8 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (LUG)</div>
+              <div class="diagram-title">Thẻ Điểm 6 Trường Phái (Graham - P. Fisher - Buffett - Munger - I. Fisher - P. Lynch) &amp; Ngưỡng Phủ Quyết</div>
+              <div class="diagram-sub">Tổng hợp điểm mạnh pháo đài $574M tiền mặt / AISC $1.037, phân loại Lynch Cyclical + Asset Play &amp; lằn ranh đỏ tại Ecuador</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-legend','lug-legend-audit-scorecard.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-legend','lug-legend-audit-scorecard.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    Báo cáo Phân tích Tài chính &amp; Chiến lược Lundin Gold Inc. (Nasdaq Stockholm: LUG / TSX: LUG) - Dữ liệu Q3/9M 2026 &amp; Cập nhật Thị trường 28/11/2026. Tài liệu phục vụ nghiên cứu thông tin, không phải khuyến nghị đầu tư cá nhân.
+  </footer>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-card", "#ffffff"),
+        bgPage: v("--bg-page", "#f8fafc"),
+        bgSubtle: v("--bg-subtle", "#f1f5f9"),
+        border: v("--border-strong", "#cbd5e1"),
+        grid: v("--border", "#e2e8f0"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        soft: v("--soft", "#64748b"),
+        primary: v("--primary", "#b45309"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#d97706"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#d97706"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#2563eb"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    // ---------- D1: SANKEY Q3 2026 ($638M -> $293.8M NI / $331M FCF) ----------
+    function renderD1(T) {
+      const W = 1080, H = 535, scale = 0.48, topY = 82;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">LUNDIN GOLD Q3 2026 - DÒNG CHẢY P&amp;L MỎ FRUTA DEL NORTE (ĐƠN VỊ: TRIỆU USD)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">148.326 oz bán @ $4.299/oz · DT thuần $633M · Thu nhập mỏ $467,7M (73,9%) · LN ròng $293,8M ($1,21/cp) · FCF $331M ($1,37/cp)</text>`;
+
+      const x1 = 235, wBar = 16, x2 = 445, x3 = 700, x4 = 955;
+      const netH = 633 * scale, netTop = topY + 26;
+
+      const mix = [
+        { name: "Vàng Tinh quặng (Concentrate)", val: 424, pct: "99.331 oz (67,0%)", col: T.c1, sub: "99.331 oz bán dưới dạng tinh quặng" },
+        { name: "Vàng Thỏi Doré (Bullion)", val: 209, pct: "48.995 oz (33,0%)", col: T.c6, sub: "48.995 oz bán dưới dạng doré" }
+      ];
+      let cy1 = topY + 14, cy2 = netTop;
+      mix.forEach(s => {
+        const h = s.val * scale, gap = 14;
+        out += `<path d="${ribbonPath(x1 + wBar, cy1, cy1 + h, x2, cy2, cy2 + h)}" fill="${s.col}" fill-opacity="0.26" class="interactive-node" data-tip="${esc(s.name + ': ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${cy1}" width="${wBar}" height="${h}" rx="3" fill="${s.col}"/>`;
+        const my = cy1 + h / 2;
+        out += `<text x="${x1 - 8}" y="${my - 2}" text-anchor="end" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(s.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${my + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${esc(s.pct)}</text>`;
+        cy1 += h + gap;
+        cy2 += h;
+      });
+
+      out += `<rect x="${x2}" y="${netTop}" width="${wBar}" height="${netH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Doanh thu thuần Q3 2026: $633M (Doanh thu gộp $638M trừ phí TC/RC ~$5M)"/>`;
+      out += `<text x="${x2 + 8}" y="${netTop - 22}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Doanh thu Thuần</text>`;
+      out += `<text x="${x2 + 8}" y="${netTop - 8}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="800">$633,0M ($4.299/oz)</text>`;
+
+      const opsH = 467.7 * scale, costH = 165.3 * scale;
+      const opsTop = topY + 6, costTop = opsTop + opsH + 28;
+      out += `<path d="${ribbonPath(x2 + wBar, netTop, netTop + opsH, x3, opsTop, opsTop + opsH)}" fill="${T.success}" fill-opacity="0.34" class="interactive-node" data-tip="Thu nhập từ Khai thác mỏ: $467,7M (Biên 73,9% · Adj EBITDA $480M / 75,8%)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, netTop + opsH, netTop + netH, x3, costTop, costTop + costH)}" fill="${T.error}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Mỏ, Royalty 5% &amp; Khấu hao: ~$165,3M (Cash Cost $862/oz | AISC $1.037/oz)"/>`;
+      out += `<rect x="${x3}" y="${opsTop}" width="${wBar}" height="${opsH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${opsTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="800">Thu nhập Khai thác Mỏ</text>`;
+      out += `<text x="${x3 + 8}" y="${opsTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">$467,7M (Biên 73,9%)</text>`;
+      out += `<rect x="${x3}" y="${costTop}" width="${wBar}" height="${costH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x3 + 8}" y="${costTop + costH + 16}" text-anchor="middle" fill="${T.error}" font-size="11" font-weight="700">Chi phí Mỏ, Royalty &amp; D&amp;A: ~$165,3M (26,1%)</text>`;
+
+      const niH = 293.8 * scale, taxH = 173.9 * scale;
+      const niTop = topY - 4, taxTop = niTop + niH + 20;
+      out += `<path d="${ribbonPath(x3 + wBar, opsTop, opsTop + niH, x4, niTop, niTop + niH)}" fill="${T.success}" fill-opacity="0.38" class="interactive-node" data-tip="LN Ròng GAAP: $293,8M ($1,21/cp) | Adjusted Earnings: $296,8M ($1,23/cp)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, opsTop + niH, opsTop + opsH, x4, taxTop, taxTop + taxH)}" fill="${T.warning}" fill-opacity="0.32" class="interactive-node" data-tip="Thuế TNDN 22%, Chia sẻ LN Ecuador 12% &amp; G&amp;A: ~$173,9M"/>`;
+      out += `<rect x="${x4}" y="${niTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x4 - 8}" y="${niTop + niH / 2 - 4}" text-anchor="end" fill="${T.success}" font-size="12.5" font-weight="800">LN Ròng $293,8M (46,4%)</text>`;
+      out += `<text x="${x4 - 8}" y="${niTop + niH / 2 + 12}" text-anchor="end" fill="${T.fg}" font-size="10.8">EPS $1,21 (Adj: $296,8M / $1,23)</text>`;
+      out += `<rect x="${x4}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x4 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${T.warning}" font-size="10.5" font-weight="700">Thuế 22%, Chia sẻ 12% &amp; G&amp;A: -$173,9M</text>`;
+
+      const sy = 478;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="7" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="800">Hiệu quả Dòng tiền Q3:</text>`;
+      out += `<text x="210" y="${sy + 24}" fill="${T.c3}" font-size="11.5" font-weight="700">OCF $377M</text>`;
+      out += `<text x="330" y="${sy + 24}" fill="${T.success}" font-size="11.5" font-weight="700">FCF $331M ($1,37/cp)</text>`;
+      out += `<text x="515" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="700">Cổ tức Q3: $1,14 (~11,67 SEK)</text>`;
+      out += `<text x="765" y="${sy + 24}" fill="${T.c4}" font-size="11.5" font-weight="700">Tiền mặt: $574M (0 Nợ vay)</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    // ---------- D2: 4-QUARTER PRODUCTION, AISC & FCF ----------
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      const qs = [
+        { q: "Q4'25", oz: 119.5, aisc: 1193, fcf: 328.2 },
+        { q: "Q1'26", oz: 119.7, aisc: 1114, fcf: 348.5 },
+        { q: "Q2'26", oz: 119.0, aisc: 1176, fcf: 96.0 },
+        { q: "Q3'26", oz: 153.7, aisc: 1037, fcf: 331.0 }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CHUỖI 4 QUÝ (Q4 2025 → Q3 2026): SẢN LƯỢNG KỶ LỤC (153,7K OZ), AISC ($1.037) &amp; FCF ($331M)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Sản lượng R12M đạt 511.955 oz · R12M FCF đạt $1.103,7M (~7,3% FCF Yield) · FCF Q2 giảm tạm thời do nộp thuế năm $221M tại Ecuador</text>`;
+
+      const lx = 28, ly = 72, lw = 500, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Sản lượng Vàng (Nghìn oz) &amp; Chi phí AISC ($/oz)</text>`;
+
+      const baseL = ly + lh - 42, stepL = (lw - 60) / 4;
+      let aPts = [];
+      qs.forEach((d, i) => {
+        const bx = lx + 48 + i * stepL, bh = (d.oz / 170) * 180;
+        out += `<rect x="${bx}" y="${baseL - bh}" width="58" height="${bh}" rx="4" fill="${i === 3 ? T.success : T.c1}" fill-opacity="${i === 3 ? 1 : 0.8}" class="interactive-node" data-tip="${d.q} Sản lượng: ${d.oz.toFixed(1)}k oz | AISC: $${d.aisc}/oz"/>`;
+        out += `<text x="${bx + 29}" y="${baseL - bh - 6}" text-anchor="middle" fill="${T.fg}" font-size="10.8" font-weight="800">${d.oz.toFixed(1)}k</text>`;
+        out += `<text x="${bx + 29}" y="${baseL + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+        const ay = ly + 52 + ((1260 - d.aisc) / (1260 - 960)) * 90;
+        aPts.push(`${bx + 29},${ay.toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.error}" stroke-width="2.5" points="${aPts.join(" ")}"/>`;
+      aPts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${T.error}" stroke="${T.bg}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) - 8}" text-anchor="middle" fill="${T.error}" font-size="10" font-weight="800">$${qs[i].aisc}</text>`;
+      });
+
+      const rx = 548, ry = 72, rw = 504, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Dòng tiền Tự do (FCF) Hàng quý ($M)</text>`;
+
+      const baseR = ry + rh - 42, stepR = (rw - 60) / 4;
+      qs.forEach((d, i) => {
+        const bx = rx + 48 + i * stepR, bh = (d.fcf / 380) * 215;
+        const col = d.fcf < 150 ? T.warning : T.success;
+        out += `<rect x="${bx}" y="${baseR - bh}" width="58" height="${bh}" rx="4" fill="${col}" fill-opacity="0.9" class="interactive-node" data-tip="${d.q} FCF: $${d.fcf.toFixed(1)}M"/>`;
+        out += `<text x="${bx + 29}" y="${baseR - bh - 6}" text-anchor="middle" fill="${col}" font-size="10.8" font-weight="800">$${d.fcf.toFixed(1)}M</text>`;
+        out += `<text x="${bx + 29}" y="${baseR + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+      });
+      out += `<text x="${rx + 16}" y="${ry + lh - 10}" fill="${T.muted}" font-size="9.5">*Q2/2026 nộp $221M thuế TNDN &amp; chia sẻ lợi nhuận hàng năm tại Ecuador; R12M FCF đạt $1.103,7M</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    // ---------- D3: USD/SEK + GOLD + WHT -> SEK EPS & DIVIDEND ----------
+    function renderD3(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CƠ CHẾ TÁC ĐỘNG GIÁ VÀNG, TỶ GIÁ USD/SEK &amp; THUẾ CANADA → EPS &amp; CỔ TỨC SEK</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Vàng $4.299/oz · Tỷ giá USD/SEK ~10,24 · Cổ tức Q3 $1,14 (11,67 SEK gộp → ~9,92 SEK ròng sau thuế WHT Canada 15%)</text>`;
+
+      const lx = 28, ly = 72, lw = 560, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Đường Truyền Dẫn 4 Tầng Đến Cổ Đông Nasdaq Stockholm</text>`;
+
+      const flows = [
+        { y: ly + 44, col: T.success, title: "Kênh 1 - Kinh tế Đô la hóa tại Ecuador", val: "~0% Nhiễu FX tại Mỏ", sub: "Cả giá vàng ($4.299/oz) lẫn chi phí FDN (AISC $1.037) đều hạch toán bằng USD" },
+        { y: ly + 116, col: T.c1, title: "Kênh 2 - Đòn bẩy Vàng sau Thuế Ecuador (36,5%)", val: "±$100/oz = ±0,40 SEK/Q", sub: "148,3k oz/quý → Mỗi ±$100/oz đổi ±$0,039 USD EPS (±1,60 SEK/năm)" },
+        { y: ly + 188, col: T.c3, title: "Kênh 3 - Quy đổi 1:1 qua USD/SEK (~10,24)", val: "±1% USD/SEK = ±1% SEK", sub: "Đà tăng USD/SEK tháng 11 (9,73 → 10,24) nâng cổ tức Q3 thêm +0,58 SEK" },
+        { y: ly + 260, col: T.error, title: "Kênh 4 - Thuế Khấu trừ Canada trên Euroclear", val: "15% Hiệp định (25% Luật)", sub: "Cổ tức gộp 11,67 SEK trừ 15% WHT → ~9,92 SEK/quý thực nhận ngày 30/12" }
+      ];
+      flows.forEach((f, idx) => {
+        out += `<g class="interactive-node" data-tip="${esc(f.title + ': ' + f.val + ' - ' + f.sub)}">`;
+        out += `<rect x="${lx + 16}" y="${f.y}" width="${lw - 32}" height="56" rx="7" fill="${T.bg}" stroke="${f.col}" stroke-width="1.4"/>`;
+        out += `<text x="${lx + 28}" y="${f.y + 19}" fill="${T.fg}" font-size="11.2" font-weight="800">${esc(f.title)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${f.y + 19}" text-anchor="end" fill="${f.col}" font-size="10.8" font-weight="800">${esc(f.val)}</text>`;
+        out += `<text x="${lx + 28}" y="${f.y + 39}" fill="${T.muted}" font-size="9.8">${esc(f.sub)}</text>`;
+        out += `</g>`;
+        if (idx < 3) {
+          out += `<line x1="${lx + lw / 2}" y1="${f.y + 56}" x2="${lx + lw / 2}" y2="${f.y + 72}" stroke="${T.soft}" stroke-width="1.5"/>`;
+        }
+      });
+
+      const rx = 608, ry = 72, rw = 444, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. So Sánh Cổ Tức Ròng Mỗi Quý (SEK/cp)</text>`;
+
+      const bars = [
+        { label: "Vàng $3.500 + SEK mạnh -8% (9,42 | WHT 15%)", val: 6.65, txt: "6,65 SEK/Q (4,4% ròng)", col: T.error },
+        { label: "Thực tế Q3 (Nếu áp thuế WHT Canada 25%)", val: 8.75, txt: "8,75 SEK/Q (5,8% ròng)", col: T.warning },
+        { label: "Thực tế Q3 ($4.299 | 10,24 | WHT 15%)", val: 9.92, txt: "9,92 SEK/Q (6,6% ròng)", col: T.c3 },
+        { label: "Vàng $4.800 + USD/SEK +8% (11,06 | WHT 15%)", val: 12.60, txt: "12,60 SEK/Q (8,3% ròng)", col: T.success }
+      ];
+      bars.forEach((b, i) => {
+        const by = ry + 56 + i * 66;
+        const bw = Math.max((b.val / 14) * (rw - 48), 14);
+        out += `<text x="${rx + 18}" y="${by + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${by + 19}" width="${rw - 36}" height="22" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 18}" y="${by + 19}" width="${bw}" height="22" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bw > 185 ? rx + 26 : rx + 26 + bw}" y="${by + 34}" fill="${bw > 185 ? '#ffffff' : b.col}" font-size="10" font-weight="800">${esc(b.txt)}</text>`;
+      });
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    // ---------- D4: DIVIDENDS & BALANCE SHEET ----------
+    function renderD4(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CHÍNH SÁCH CỔ TỨC 100% FCF ($1,14/Q) &amp; BẢNG CÂN ĐỐI KHÔNG NỢ VAY ($574M TIỀN MẶT)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Hoàn trả $264M trong Q3 ($261M cổ tức + $3M mua lại CP) · Tổng tiền mặt $574M · R12M FCF $1,10 tỷ (~7,3% FCF Yield)</text>`;
+
+      const lx = 28, ly = 72, lw = 480, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Cơ cấu Cổ tức Q3 ($1,14/cp) &amp; Nguồn FCF ($1,37/cp)</text>`;
+
+      const zeroY = ly + 286, scale = 140;
+      out += `<line x1="${lx + 24}" y1="${zeroY}" x2="${lx + lw - 24}" y2="${zeroY}" stroke="${T.border}" stroke-width="1.4"/>`;
+      const wf = [
+        { label: "FCF Q3 / cp", val: 1.37, col: T.success, txt: "$1,37" },
+        { label: "Cố định / cp", val: 0.30, col: T.c3, txt: "$0,30" },
+        { label: "Biến đổi / cp", val: 0.84, col: T.c1, txt: "$0,84" },
+        { label: "Tổng Cổ tức Q3", val: 1.14, col: T.c4, txt: "$1,14 (11,67 SEK)" }
+      ];
+      wf.forEach((b, i) => {
+        const bx = lx + 34 + i * 108, h = b.val * scale, top = zeroY - h;
+        out += `<rect x="${bx}" y="${top}" width="72" height="${h}" rx="5" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bx + 36}" y="${top - 8}" text-anchor="middle" fill="${b.col}" font-size="11" font-weight="800">${b.txt}</text>`;
+        out += `<text x="${bx + 36}" y="${ly + lh - 16}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="700">${esc(b.label)}</text>`;
+      });
+
+      const rx = 528, ry = 72, rw = 524, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Vị thế Tài chính &amp; Lịch Chi trả Cổ tức Cuối năm ($M)</text>`;
+
+      const bars = [
+        { label: "R12M Free Cash Flow (Q4'25 + 9M'26)", val: 1103.7, max: 1200, col: T.success, txt: "$1.103,7M (~7,3% Yield)" },
+        { label: "Dòng tiền HĐ 9M 2026 (vs $665M 9M'25)", val: 872, max: 1200, col: T.c3, txt: "$872M (+31% YoY)" },
+        { label: "Tiền mặt & Tương đương tiền (0 Nợ vay)", val: 574, max: 1200, col: T.c1, txt: "$574M (Net Cash +$574M)" },
+        { label: "Hoàn trả Cổ đông Riêng Q3 (Cổ tức + NCIB)", val: 264, max: 1200, col: T.c4, txt: "$264M ($261M div + $3M NCIB)" }
+      ];
+      bars.forEach((b, i) => {
+        const by = ry + 48 + i * 56, bw = Math.max((b.val / b.max) * (rw - 44), 16);
+        out += `<text x="${rx + 18}" y="${by + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${by + 18}" width="${rw - 36}" height="20" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 18}" y="${by + 18}" width="${bw}" height="20" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bw > 195 ? rx + 26 : rx + 24 + bw}" y="${by + 32}" fill="${bw > 195 ? '#ffffff' : b.col}" font-size="10" font-weight="800">${esc(b.txt)}</text>`;
+      });
+
+      out += `<rect x="${rx + 18}" y="${ry + 276}" width="${rw - 36}" height="52" rx="6" fill="${T.bg}" stroke="${T.primary}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 30}" y="${ry + 297}" fill="${T.primary}" font-size="11" font-weight="800">LỊCH CỔ TỨC Q3/2026 (US$1,14/CP):</text>`;
+      out += `<text x="${rx + 30}" y="${ry + 315}" fill="${T.fg}" font-size="10.2">Record Date: 08/12/2026 · Trả TSX: 23/12/2026 · Trả Stockholm (bằng SEK): 30/12/2026</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    // ---------- D5: EXPLORATION, LUNR STREAM & ECUADOR TAX DISPUTE ----------
+    function renderD5(T) {
+      const W = 1080, H = 480;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">ĐỘNG LỰC MỎ VỆ TINH BONZA SUR, LUỒNG BẠC LUNR ($670M) &amp; RỦI RO THUẾ $154M</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Dải khoáng hóa vàng kéo dài &gt;8 km · Quyết định nâng công suất 6.500-7.000 tpd trong Q4/2026 · Tranh chấp quy tắc 50% NPV với SRI Ecuador</text>`;
+
+      function card(x, y, w, h, title, badge, b1, b2, b3, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${T.bgSubtle}" stroke="${col}" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${32}" rx="10" fill="${col}" fill-opacity="0.14"/>`;
+        s += `<text x="${x + 14}" y="${y + 21}" fill="${col}" font-size="12.5" font-weight="800">${esc(title)}</text>`;
+        s += `<rect x="${x + w - 150}" y="${y + 6}" width="138" height="20" rx="4" fill="${col}"/>`;
+        s += `<text x="${x + w - 81}" y="${y + 20}" text-anchor="middle" fill="#ffffff" font-size="9.4" font-weight="800">${esc(badge)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 56}" fill="${T.fg}" font-size="10.8" font-weight="700">• ${esc(b1)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 80}" fill="${T.muted}" font-size="10.4">• ${esc(b2)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 104}" fill="${T.muted}" font-size="10.4">• ${esc(b3)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += card(28, 76, 504, 136, "1. Khám Phá Bonza Sur & Dải 8+ km", "242,64 g/t Au (Kỷ lục)",
+        "BLP-2026-559 cắt 242,64 g/t trên 3,30m (gồm 1.090 g/t trên 0,70m)",
+        "Đường hầm FDNS hướng nam mở tùy chọn tiếp cận Bonza Sur dưới lòng đất",
+        "FDN East (<100m) & Quebrada Dorada kéo dài dải vàng vượt >8 km",
+        T.success, "Tiềm năng bổ sung trữ lượng lớn sát hạ tầng sẵn có của FDN");
+
+      out += card(548, 76, 504, 136, "2. Mở Rộng Nhà Máy Q4/2026 (FDN + FDNS)", "5.500 → 7.000 tpd",
+        "Hướng dẫn sản lượng 2026 đạt 475k-525k oz (9M đã đạt 392,5k oz)",
+        "Quyết định đầu tư tích hợp Q4 nâng công suất nghiền lên 6.500-7.000 tpd",
+        "Mục tiêu duy trì sản lượng ~500.000 oz/năm trong nhiều năm tiếp theo",
+        T.c1, "Tăng công suất nghiền để giữ sản lượng dù hàm lượng tự nhiên giảm nhẹ");
+
+      out += card(28, 232, 504, 136, "3. Tách Luồng Bạc $670M (LunR Royalties)", "500k-600k oz Bạc/năm",
+        "Bán 100% bạc trả tiền của FDN đổi lấy cổ phần LunR (~$670M)",
+        "Chia cổ tức hiện vật LunR cho cổ đông (2H'26 giao 225k-275k oz bạc)",
+        "Phân phối qua Euroclear Sweden / Pareto sau thuế khấu trừ Canada",
+        T.c4, "Mở khóa giá trị phụ phẩm bạc mà không ảnh hưởng sản lượng vàng");
+
+      out += card(548, 232, 504, 136, "4. Tranh Chấp Thuế Ecuador (Tháng 9/2026)", "SRI Truy Thu ~$154M",
+        "Cơ quan Thuế SRI gửi thông báo ~$154M (~CAD $215M) cho năm 2023",
+        "Tranh cãi về công thức điều chỉnh quy tắc 50% NPV lợi ích lũy kế",
+        "LUG phản đối & kháng nghị pháp lý; khung thuế: 22% TNDN + 12% + 5% NSR",
+        T.error, "Rủi ro lớn nhất lý giải chiết khấu -20% của LUG tại Stockholm");
+
+      out += `<rect x="28" y="388" width="1024" height="72" rx="8" fill="${T.bgSubtle}" stroke="${T.primary}" stroke-width="1.2"/>`;
+      out += `<text x="46" y="416" fill="${T.primary}" font-size="12" font-weight="800">TỔNG KẾT CÁN CÂN TÀI SẢN vs. RỦI RO TẠI ECUADOR:</text>`;
+      out += `<text x="46" y="440" fill="${T.fg}" font-size="11">Khám phá 242,6 g/t tại Bonza Sur &amp; kế hoạch 7.000 tpd củng cố giá trị nội tại, trong khi vụ truy thu thuế $154M đóng vai trò bộ lọc giá ngắn hạn.</text>`;
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    // ---------- D6: VALUATION & 12M SCENARIOS ----------
+    function renderD6(T) {
+      const W = 1080, H = 520;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">ĐỊNH GIÁ LUG (~604 SEK) &amp; KHUNG KỊCH BẢN 12 THÁNG TRÊN NASDAQ STOCKHOLM</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Giá cuối 11/2026: ~604 SEK (592-616) · Vốn hóa ~146-152 tỷ SEK · P/E ~15,8x · Đồng thuận TSX: CAD $96,64 (Dải CAD $84-$104+)</text>`;
+
+      const tx = 28, ty = 68, tw = 1024, th = 296;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+
+      const pMin = 420, pMax = 810;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 56);
+      const splitX = tx + 520;
+
+      [480, 530, 604, 680, 745, 770].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 44}" y1="${y}" x2="${tx + tw - 256}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      });
+
+      const pts = [
+        [tx + 60, py(765)], [tx + 150, py(710)], [tx + 245, py(785)],
+        [tx + 345, py(650)], [tx + 435, py(592)], [splitX, py(604)]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.6"/>`;
+      out += `<circle cx="${pts[2][0]}" cy="${pts[2][1]}" r="4.5" fill="${T.c3}"/><text x="${pts[2][0]}" y="${pts[2][1] - 10}" text-anchor="middle" fill="${T.c3}" font-size="9.8" font-weight="800">Vùng đỉnh năm (~785 SEK)</text>`;
+      out += `<circle cx="${pts[4][0]}" cy="${pts[4][1]}" r="4.5" fill="${T.error}"/><text x="${pts[4][0]}" y="${pts[4][1] + 16}" text-anchor="middle" fill="${T.error}" font-size="9.8" font-weight="800">592 SEK</text>`;
+      out += `<circle cx="${splitX}" cy="${py(604)}" r="5.5" fill="${T.primary}" stroke="${T.bg}" stroke-width="2"/>`;
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 16}" stroke="${T.soft}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      out += `<text x="${splitX}" y="${ty + th - 6}" text-anchor="middle" fill="${T.muted}" font-size="9.8" font-weight="700">Cuối 11/2026 (~604 SEK) → Phóng chiếu 12 tháng</text>`;
+
+      const endX = tx + tw - 258;
+      const targets = [
+        { p: 745.0, label: "BULL CASE: 720-770 SEK (+23%)", col: T.success, pillY: py(760) - 11 },
+        { p: 680.0, label: "BASE CASE (PW): 660-700 (+13%)", col: T.c3, pillY: py(682) - 11 },
+        { p: 604.0, label: "GIÁ 11/26: ~604 SEK (P/E ~15,8x)", col: T.warning, pillY: py(604) - 11 },
+        { p: 505.0, label: "BEAR CASE: 480-530 SEK (-16%)", col: T.error, pillY: py(505) - 10 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(604)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="238" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.4" font-weight="800">${esc(tg.label)}</text>`;
+      });
+
+      const by = 382;
+      const kpis = [
+        { k: "Trailing / Forward P/E", v: "15,8x / ~15,6x", s: "Thấp hơn hẳn SAAB B (Fwd 34,3x)", col: T.c3 },
+        { k: "Lợi suất Cổ tức Quy năm", v: "~7,7% gộp", s: "11,67 SEK/quý (~9,92 SEK ròng sau WHT 15%)", col: T.success },
+        { k: "Đồng thuận TSX (CAD)", v: "CAD $96,64", s: "Dải mục tiêu: CAD $84 - $104+", col: T.c4 },
+        { k: "Thanh khoản & Nợ vay", v: "$574M / $0 Nợ", s: "R12M FCF Yield ~7,3% (1,10 tỷ USD)", col: T.warning }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="120" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 28}" fill="${T.muted}" font-size="11" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 68}" fill="${c.col}" font-size="21" font-weight="800">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 98}" fill="${T.muted}" font-size="10">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    // ---------- D7: RISK MATRIX ----------
+    function renderD7(T) {
+      const W = 1080, H = 510;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">MA TRẬN RỦI RO &amp; 6 VẤN ĐỀ TỒN ĐỌNG TRỌNG YẾU (LUNDIN GOLD 2026-2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Tranh chấp thuế $154M tại Ecuador, rủi ro đơn mỏ FDN, độ nhạy giá vàng, tỷ giá USD/SEK &amp; thuế khấu trừ Canada</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 424;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">Bản đồ Mức độ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 102;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Ngắn hạn (Q4/26 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Trung &amp; Dài hạn (2027 - 2029)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="800">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="700">Trung bình</text>`;
+      out += `<text x="${gx + gw - 8}" y="${gy + 16}" text-anchor="end" fill="${T.error}" font-size="9.5" font-weight="800">VÙNG ƯU TIÊN THEO DÕI SÁT</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.30, y: 0.14, r: 22, col: T.error, short: "Thuế Ecuador $154M", desc: "Tranh chấp quy tắc 50% NPV với SRI cho năm tài chính 2023" },
+        { id: "R2", x: 0.72, y: 0.22, r: 20, col: T.error, short: "Đơn mỏ FDN & Điện", desc: "Phụ thuộc 1 mỏ duy nhất tại Ecuador & hạ tầng lưới điện quốc gia" },
+        { id: "R3", x: 0.24, y: 0.34, r: 19, col: T.warning, short: "Độ nhạy Giá Vàng", desc: "Cổ tức biến đổi $0,84 nhạy trực tiếp với chu kỳ giá vàng thế giới" },
+        { id: "R4", x: 0.44, y: 0.40, r: 17, col: T.c3, short: "USD/SEK & WHT 15%", desc: "SEK mạnh lên làm giảm cổ tức SEK; chịu thuế khấu trừ Canada" },
+        { id: "R5", x: 0.74, y: 0.56, r: 16, col: T.c4, short: "Hàm lượng & 7.000 tpd", desc: "Chi phí nâng công suất nghiền nếu hàm lượng vàng tự nhiên giảm" },
+        { id: "R6", x: 0.32, y: 0.74, r: 15, col: T.c6, short: "Euroclear SDR & TSX", desc: "Chênh lệch thanh khoản kép & thủ tục thuế cổ tức xuyên biên giới" }
+      ];
+
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="800">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="700">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 424;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Tranh chấp Thuế SRI Ecuador (~$154M / Quy tắc 50%)", line: "Ngưỡng xấu: Phải nộp ngay hoặc trích lập $154M+ làm hụt cổ tức biến đổi" },
+        { id: "R2", col: T.error, title: "Rủi ro Tập trung Đơn mỏ (FDN) & Điện lưới Ecuador", line: "Ngưỡng xấu: Gián đoạn sản lượng >5-7 ngày do điện hoặc thay đổi luật mỏ" },
+        { id: "R3", col: T.warning, title: "Biến động Giá Vàng Thế giới (Nền Q3: $4.299/oz)", line: "Ngưỡng xấu: Giá vàng lùi dưới $3.500/oz khiến cổ tức biến đổi rơi <$0,35/Q" },
+        { id: "R4", col: T.c3, title: "Tỷ giá USD/SEK (10,24) & Thuế Khấu trừ Canada (15-25%)", line: "Ngưỡng xấu: USD/SEK tụt dưới 9,30 (-9%) làm giảm cổ tức quy đổi sang SEK" },
+        { id: "R5", col: T.c4, title: "Suy giảm Hàm lượng Quặng & Mở rộng 6.500-7.000 tpd", line: "Ngưỡng xấu: AISC tăng vượt $1.250/oz hoặc trễ tiến độ nối hầm Bonza Sur" },
+        { id: "R6", col: T.c6, title: "Thanh khoản Kép SDR Stockholm & Thủ tục Euroclear", line: "Ngưỡng xấu: Phí chuyển đổi SDR hoặc trễ hoàn thuế khấu trừ cổ tức 25%→15%" }
+      ];
+
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="54" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 31}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="800">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 20}" fill="${T.fg}" font-size="10.8" font-weight="800">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 39}" fill="${T.muted}" font-size="9.6">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d7").innerHTML = svgWrap("svg-d7", W, H, out, T);
+    }
+
+    // ---------- INTERACTIVE GOLD + USD/SEK -> SEK EPS & DIVIDEND SIMULATOR ----------
+    const SIM_STATE_KEY = "lug_fx_sim_state_v1";
+    const SIM_PINS_KEY = "lug_fx_sim_pins_v1";
+    const DEFAULT_SIM = {
+      gold: 4299, aisc: 1037, oz: 148.326, shares: 241.6, fx: 10.24,
+      dGold: 0, dFx: 0, wht: 15, locked: false
+    };
+
+    const simBox = document.getElementById("sec-2-sim");
+    const baseGoldIn = document.getElementById("base-gold");
+    const baseAiscIn = document.getElementById("base-aisc");
+    const baseOzIn = document.getElementById("base-oz");
+    const baseSharesIn = document.getElementById("base-shares");
+    const baseFxIn = document.getElementById("base-fx");
+    const goldSlider = document.getElementById("sim-gold-slider");
+    const goldNum = document.getElementById("sim-gold-num");
+    const fxSlider = document.getElementById("sim-fx-slider");
+    const fxNum = document.getElementById("sim-fx-num");
+    const whtSlider = document.getElementById("sim-wht-slider");
+    const whtNum = document.getElementById("sim-wht-num");
+    const lockBtn = document.getElementById("btn-lock-sim");
+    const lockBadge = document.getElementById("sim-lock-badge");
+    const shareBtn = document.getElementById("btn-share-sim");
+    const pinBtn = document.getElementById("btn-pin-sim");
+    const resetBtn = document.getElementById("btn-reset-sim");
+    const clearPinsBtn = document.getElementById("btn-clear-pins");
+
+    let simLocked = false;
+    let pinnedScenarios = [];
+    let lastCalc = null;
+
+    function numVal(el, fb, minV, maxV) {
+      let v = parseFloat(el.value);
+      if (!Number.isFinite(v)) return fb;
+      if (minV !== undefined) v = Math.max(minV, v);
+      if (maxV !== undefined) v = Math.min(maxV, v);
+      return v;
+    }
+
+    function readSimState() {
+      return {
+        gold: numVal(baseGoldIn, DEFAULT_SIM.gold, 1500, 10000),
+        aisc: numVal(baseAiscIn, DEFAULT_SIM.aisc, 400, 3500),
+        oz: numVal(baseOzIn, DEFAULT_SIM.oz, 50, 500),
+        shares: numVal(baseSharesIn, DEFAULT_SIM.shares, 50, 2000),
+        fx: numVal(baseFxIn, DEFAULT_SIM.fx, 5, 25),
+        dGold: numVal(goldNum, DEFAULT_SIM.dGold, -1500, 1500),
+        dFx: numVal(fxNum, DEFAULT_SIM.dFx, -20, 20),
+        wht: numVal(whtNum, DEFAULT_SIM.wht, 0, 25),
+        locked: simLocked
+      };
+    }
+
+    function writeInputs(st) {
+      baseGoldIn.value = st.gold;
+      baseAiscIn.value = st.aisc;
+      baseOzIn.value = st.oz;
+      baseSharesIn.value = st.shares;
+      baseFxIn.value = st.fx;
+      goldSlider.value = st.dGold;
+      goldNum.value = st.dGold;
+      fxSlider.value = st.dFx;
+      fxNum.value = st.dFx;
+      whtSlider.value = st.wht;
+      whtNum.value = st.wht;
+    }
+
+    function saveSimState(st) {
+      try { localStorage.setItem(SIM_STATE_KEY, JSON.stringify(st)); } catch (_) {}
+    }
+
+    function applyLockState(locked) {
+      simLocked = Boolean(locked);
+      simBox.classList.toggle("is-locked", simLocked);
+      const controls = [baseGoldIn, baseAiscIn, baseOzIn, baseSharesIn, baseFxIn, goldSlider, goldNum, fxSlider, fxNum, whtSlider, whtNum];
+      controls.forEach(c => { c.disabled = simLocked; });
+      document.querySelectorAll(".sim-presets button").forEach(b => { b.disabled = simLocked; });
+      lockBadge.textContent = simLocked ? "🔒 Đã khóa cố định (Chỉ xem)" : "🔓 Đang mở chỉnh sửa";
+      lockBtn.textContent = simLocked ? "🔓 Mở khóa chỉnh sửa" : "🔒 Khóa cố định";
+      lockBtn.className = simLocked ? "btn btn-sm" : "btn btn-sm btn-primary";
+      saveSimState(readSimState());
+    }
+
+    function updateFxSim() {
+      const st = readSimState();
+      const effGold = Math.max(1000, st.gold + st.dGold);
+      const effFx = st.fx * (1 + st.dFx / 100);
+      const unitMargin = effGold - st.aisc;
+      const marginPct = (unitMargin / effGold) * 100;
+
+      // Baseline Q3: $4299 gold, $1037 AISC, 148.326 koz, 241.6M shares => Net Income $293.8M ($1.21/sh), Div $1.14/sh
+      // Marginal Ecuador fiscal take ~36.5% (5% NSR + 12% profit sharing + 22% CIT) -> 0.635 keep ratio
+      const baseNetM = 293.8;
+      const baseDivUsd = 1.14;
+      const keepRatio = 0.635;
+      const preTaxDeltaM = (effGold - 4299 - (st.aisc - 1037)) * (st.oz / 1000);
+      const afterTaxDeltaM = preTaxDeltaM * keepRatio;
+      const usdNetM = Math.max(0, baseNetM + afterTaxDeltaM);
+      const epsUsd = usdNetM / st.shares;
+      const epsSek = epsUsd * effFx;
+
+      const divUsd = Math.max(0.30, baseDivUsd + (afterTaxDeltaM / st.shares));
+      const divGrossSek = divUsd * effFx;
+      const divNetSek = divGrossSek * (1 - st.wht / 100);
+      const grossYield = ((divGrossSek * 4) / 604) * 100;
+      const netYield = ((divNetSek * 4) / 604) * 100;
+      const sekPer100Gold = ((100 * (st.oz / 1000) * keepRatio) / st.shares) * effFx;
+
+      lastCalc = { ...st, effGold, effFx, epsUsd, epsSek, divGrossSek, divNetSek, grossYield, netYield };
+
+      document.getElementById("sim-base-summary").textContent =
+        `Nền: $${Math.round(st.gold).toLocaleString("vi-VN")}/oz | USD/SEK ${st.fx.toFixed(2).replace(".", ",")} | WHT ${st.wht}%`;
+      document.getElementById("sim-formula-bar").innerHTML =
+        `<strong>Kịch bản hiện tại:</strong> Giá vàng <strong>$${Math.round(effGold).toLocaleString("vi-VN")}/oz</strong> | Tỷ giá <strong>${effFx.toFixed(2).replace(".", ",")} USD/SEK</strong> → Mỗi ±$100/oz vàng = <strong>±${sekPer100Gold.toFixed(2).replace(".", ",")} SEK/cp mỗi quý</strong>.`;
+
+      document.getElementById("out-gold").textContent = `$${Math.round(effGold).toLocaleString("vi-VN")}/oz`;
+      document.getElementById("out-margin").textContent = `Biên AISC: $${Math.round(unitMargin).toLocaleString("vi-VN")}/oz (${marginPct.toFixed(1).replace(".", ",")}%)`;
+      document.getElementById("out-eps-sek").textContent = `${epsSek.toFixed(2).replace(".", ",")} SEK`;
+      document.getElementById("out-eps-usd").textContent = `USD EPS: $${epsUsd.toFixed(2).replace(".", ",")}/cp`;
+      document.getElementById("out-div-gross").textContent = `${divGrossSek.toFixed(2).replace(".", ",")} SEK`;
+      document.getElementById("out-div-usd").textContent = `US$${divUsd.toFixed(2).replace(".", ",")}/cp (Cố định $0,30 + Biến đổi)`;
+      document.getElementById("out-wht-k").textContent = `Cổ tức Ròng Thực nhận (${st.wht}%)`;
+      document.getElementById("out-div-net").textContent = `${divNetSek.toFixed(2).replace(".", ",")} SEK`;
+      document.getElementById("out-yield").textContent = `${grossYield.toFixed(1).replace(".", ",")}% gộp`;
+      document.getElementById("out-yield-net").textContent = `Lợi suất ròng: ${netYield.toFixed(1).replace(".", ",")}%/năm`;
+
+      saveSimState(st);
+    }
+
+    function renderPins() {
+      const wrap = document.getElementById("pinned-scenarios-wrap");
+      const tbody = document.getElementById("pinned-scenarios-body");
+      if (!pinnedScenarios.length) {
+        wrap.style.display = "none";
+        tbody.innerHTML = "";
+        return;
+      }
+      wrap.style.display = "block";
+      tbody.innerHTML = pinnedScenarios.map((p, idx) => {
+        return `<tr>
+          <td><strong>#${idx + 1}</strong> · ${esc(p.time)}</td>
+          <td class="num">$${Math.round(p.effGold)}/oz · ${p.effFx.toFixed(2)} SEK</td>
+          <td class="num">${p.wht}%</td>
+          <td class="num">$${p.epsUsd.toFixed(2)} / <strong>${p.epsSek.toFixed(2)} SEK</strong></td>
+          <td class="num">${p.divGrossSek.toFixed(2)} / <strong class="pos">${p.divNetSek.toFixed(2)} SEK</strong></td>
+          <td class="num">${p.grossYield.toFixed(1)}% (${p.netYield.toFixed(1)}% ròng)</td>
+          <td class="num"><button class="btn btn-sm" type="button" onclick="removePinnedScenario(${idx})">✕</button></td>
+        </tr>`;
+      }).join("");
+    }
+
+    window.removePinnedScenario = function (idx) {
+      pinnedScenarios.splice(idx, 1);
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    };
+
+    window.setFxPreset = function (dg, df, w) {
+      if (simLocked) return;
+      goldSlider.value = dg; goldNum.value = dg;
+      fxSlider.value = df; fxNum.value = df;
+      whtSlider.value = w; whtNum.value = w;
+      updateFxSim();
+    };
+
+    function bindSyncPair(slider, numInput) {
+      slider.addEventListener("input", () => { numInput.value = slider.value; updateFxSim(); });
+      numInput.addEventListener("input", () => {
+        const v = parseFloat(numInput.value);
+        if (Number.isFinite(v)) slider.value = v;
+        updateFxSim();
+      });
+    }
+    bindSyncPair(goldSlider, goldNum);
+    bindSyncPair(fxSlider, fxNum);
+    bindSyncPair(whtSlider, whtNum);
+    [baseGoldIn, baseAiscIn, baseOzIn, baseSharesIn, baseFxIn].forEach(el => {
+      el.addEventListener("input", updateFxSim);
+    });
+
+    lockBtn.addEventListener("click", () => applyLockState(!simLocked));
+
+    pinBtn.addEventListener("click", () => {
+      updateFxSim();
+      if (!lastCalc) return;
+      const now = new Date();
+      const time = now.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+      pinnedScenarios.push({ ...lastCalc, time });
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    });
+
+    clearPinsBtn.addEventListener("click", () => {
+      pinnedScenarios = [];
+      try { localStorage.removeItem(SIM_PINS_KEY); } catch (_) {}
+      renderPins();
+    });
+
+    shareBtn.addEventListener("click", () => {
+      const st = readSimState();
+      const params = new URLSearchParams({
+        gold: st.gold, aisc: st.aisc, oz: st.oz, shares: st.shares, fx: st.fx,
+        dGold: st.dGold, dFx: st.dFx, wht: st.wht, locked: "1"
+      });
+      const shareUrl = `${location.origin}${location.pathname}?${params.toString()}#sec-2-sim`;
+      try { history.replaceState(null, "", shareUrl); } catch (_) {}
+      applyLockState(true);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).catch(() => {});
+      }
+      shareBtn.textContent = "✓ Đã khóa & copy link!";
+      setTimeout(() => { shareBtn.textContent = "🔗 Copy link cố định"; }, 2200);
+    });
+
+    resetBtn.addEventListener("click", () => {
+      simLocked = false;
+      writeInputs(DEFAULT_SIM);
+      applyLockState(false);
+      try {
+        localStorage.removeItem(SIM_STATE_KEY);
+        history.replaceState(null, "", `${location.pathname}#sec-2-sim`);
+      } catch (_) {}
+      updateFxSim();
+    });
+
+    (function initSimState() {
+      let st = { ...DEFAULT_SIM };
+      try {
+        const saved = localStorage.getItem(SIM_STATE_KEY);
+        if (saved) st = { ...st, ...JSON.parse(saved) };
+        const savedPins = localStorage.getItem(SIM_PINS_KEY);
+        if (savedPins) pinnedScenarios = JSON.parse(savedPins) || [];
+      } catch (_) {}
+      const q = new URLSearchParams(location.search);
+      if (q.has("gold") || q.has("dGold") || q.has("locked")) {
+        const pick = (k, fb) => (q.has(k) && Number.isFinite(parseFloat(q.get(k)))) ? parseFloat(q.get(k)) : fb;
+        st = {
+          gold: pick("gold", st.gold),
+          aisc: pick("aisc", st.aisc),
+          oz: pick("oz", st.oz),
+          shares: pick("shares", st.shares),
+          fx: pick("fx", st.fx),
+          dGold: pick("dGold", st.dGold),
+          dFx: pick("dFx", st.dFx),
+          wht: pick("wht", st.wht),
+          locked: q.get("locked") === "1"
+        };
+      }
+      writeInputs(st);
+      applyLockState(st.locked);
+      renderPins();
+    })();
+
+    // ---------- TOOLTIPS & EXPORTS ----------
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          let x = e.clientX + 14;
+          let y = e.clientY + 14;
+          if (x + 310 > window.innerWidth) x = e.clientX - 315;
+          if (y + 90 > window.innerHeight) y = e.clientY - 95;
+          tip.style.left = x + "px";
+          tip.style.top = y + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    window.exportSVG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1200);
+    };
+
+    window.exportPNG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 500;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1200);
+        }, "image/png");
+      };
+      img.src = url;
+    };
+
+    // ---------- LEGEND AUDIT SCORECARD & INVERSION ----------
+    function renderLegend(T) {
+      const W = 1080, H = 540;
+      let out = `<text x="28" y="32" fill="${T.fg}" font-size="15.5" font-weight="800">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ - LUNDIN GOLD (LUG)</text>`;
+      out += `<text x="28" y="50" fill="${T.muted}" font-size="11.2">Nhóm Lynch: Cyclical (Vàng) + Asset Play | Composite: 7,6/10 | $574M Cash ($0 Nợ) &amp; AISC $1.037/oz vs. Thuế $154M Ecuador</text>`;
+
+      const lx = 28, ly = 68, lw = 510, lh = 448;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Thẻ Điểm 6 Huyền Thoại (Composite: 7,6 / 10)</text>`;
+
+      const scores = [
+        { name: "Benjamin Graham (Survival & Forensic)", val: 7.5, note: "$574M Cash / $0 nợ; không có NCAV discount (~15,8x P/E)", col: T.c3 },
+        { name: "Philip Fisher (5-10Y & Scuttlebutt)", val: 8.2, note: "Bonza Sur 242,6 g/t, >8km, nâng công suất 6,5k-7k tpd", col: T.success },
+        { name: "Warren Buffett (Moat & Capital Alloc)", val: 8.0, note: "Biên AISC 75,9% đáy ngành; trả 100% FCF ($264M Q3)", col: T.c1 },
+        { name: "Charlie Munger (Inversion & Bias)", val: 7.2, note: "Rủi ro ngoại suy $4.299/oz vàng & quy tắc 50% NPV SRI", col: T.c4 },
+        { name: "Irving Fisher (PV & Forecast Humility)", val: 6.8, note: "±$100/oz vàng = ±0,40 SEK/Q; nhạy Ke quốc gia Ecuador", col: T.warning },
+        { name: "Peter Lynch (Cyclical + Asset Play | GARP)", val: 7.8, note: "P/E 15,8x + Yield 7,7% (~1,15x); Net Cash ~$2,38/cp; Bonza Sur", col: T.c6 }
+      ];
+
+      scores.forEach((s, i) => {
+        const y = ly + 44 + i * 64;
+        const bw = (s.val / 10) * (lw - 110);
+        out += `<g class="interactive-node" data-tip="${esc(s.name + ': ' + s.val.toFixed(1).replace('.', ',') + '/10 - ' + s.note)}">`;
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="11" font-weight="800">${esc(s.name)}</text>`;
+        out += `<text x="${lx + lw - 18}" y="${y + 12}" text-anchor="end" fill="${s.col}" font-size="12" font-weight="800">${s.val.toFixed(1).replace(".", ",")}/10</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${lw - 32}" height="16" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${bw}" height="16" rx="4" fill="${s.col}"/>`;
+        out += `<text x="${lx + 16}" y="${y + 47}" fill="${T.muted}" font-size="9.5">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 556, ry = 68, rw = 496, rh = 448;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="800">2. Munger Inversion, Lynch Sell Rule &amp; Lằn Ranh Đỏ</text>`;
+
+      const items = [
+        { tag: "KHÔNG MUA #1", title: "Tập trung 100% Đơn mỏ tại Ecuador (Single-Asset)", desc: "Không có mỏ thay thế nếu cắt điện lưới, đình công hoặc thay đổi luật mỏ", col: T.error },
+        { tag: "KHÔNG MUA #2", title: "Tiền lệ Thuế SRI $154M (Quy tắc 50% NPV Lũy kế)", desc: "Thua kiện năm 2023 có thể kích hoạt truy thu lớn hơn cho giai đoạn 2024-2026", col: T.error },
+        { tag: "KHÔNG MUA #3", title: "Kép Tỷ giá USD/SEK + WHT Canada 15%-25%", desc: "SEK mạnh lên (<9,30) + vàng điều chỉnh bóp nghẹt cổ tức biến đổi SEK", col: T.warning },
+        { tag: "LYNCH SELL", title: "Cyclical + Asset Play: Bẫy P/E Đỉnh Vàng", desc: "Chốt khi vàng đỉnh hưng phấn, P/E >22x-25x, hoặc Bonza Sur phản ánh đủ", col: T.c6 },
+        { tag: "LẰN RANH ĐỎ", title: "Ngưỡng Phủ Quyết Định Lượng (Falsification)", desc: "AISC >$1.250/oz (2 quý) | Vàng <$3.500/oz | Thuế biên >42% | Dừng mỏ >7 ngày", col: T.c4 }
+      ];
+
+      items.forEach((it, idx) => {
+        const cy = ry + 42 + idx * 78;
+        out += `<g class="interactive-node" data-tip="${esc(it.tag + ' - ' + it.title + ': ' + it.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="68" rx="6" fill="${T.bg}" stroke="${it.col}" stroke-width="1.2"/>`;
+        out += `<rect x="${rx + 22}" y="${cy + 9}" width="98" height="18" rx="4" fill="${it.col}"/>`;
+        out += `<text x="${rx + 71}" y="${cy + 21.5}" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="800">${esc(it.tag)}</text>`;
+        out += `<text x="${rx + 128}" y="${cy + 22}" fill="${T.fg}" font-size="10.8" font-weight="800">${esc(it.title)}</text>`;
+        out += `<text x="${rx + 22}" y="${cy + 47}" fill="${T.muted}" font-size="9.6">${esc(it.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderD7(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "lug-sankey-q3-2026.png"],
+        ["svg-d2", "lug-4q-production-aisc.png"],
+        ["svg-d3", "lug-fx-gold-dividend-sek.png"],
+        ["svg-d4", "lug-dividend-cashflow.png"],
+        ["svg-d5", "lug-exploration-tax-overhang.png"],
+        ["svg-d6", "lug-valuation-scenarios.png"],
+        ["svg-d7", "lug-risk-matrix-nov2026.png"],
+        ["svg-legend", "lug-legend-audit-scorecard.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => window.exportPNG(id, fn), idx * 250));
+    });
+
+    const themeBtn = document.getElementById("theme-toggle");
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      themeBtn.textContent = isDark ? "☀ Giao diện Sáng" : "🌙 Giao diện Tối";
+      renderAll();
+    });
+
+    const tocLinks = document.querySelectorAll(".toc-list a");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          tocLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll("section[id], h3[id], div[id='sec-2-sim']").forEach(el => observer.observe(el));
+
+    updateFxSim();
+    renderAll();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

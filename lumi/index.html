@@ -1,0 +1,1512 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lundin Mining (LUMI): Báo cáo Phân tích Q3 2026 &amp; Siêu khu mỏ Vicuña</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--warning);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 248px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 300px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">LUMI · NASDAQ STOCKHOLM</span>
+        <span class="brand-title">Lundin Mining Corporation - Phân tích Q3 2026 &amp; Siêu mỏ Vicuña</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 7 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#exec-summary">Tóm tắt Điều hành</a></li>
+        <li><a href="#sec-1">1. KQKD Q3 2026 &amp; 3 Mỏ Cốt lõi</a></li>
+        <li><a href="#sec-2">2. Pháo đài Net Cash &amp; Cổ đông</a></li>
+        <li><a href="#sec-3">3. Siêu khu mỏ Vicuña (50/50 BHP)</a></li>
+        <li><a href="#sec-4">4. Định giá &amp; Kịch bản 12T</a></li>
+        <li><a href="#sim-lumi" class="toc-sub">4.3. Bộ Mô phỏng SOTP LUMI</a></li>
+        <li><a href="#sec-5">5. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-6">6. Bình luận Độc lập &amp; Đọc Offline</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>LUNDIN MINING (LUMI): BÁO CÁO PHÂN TÍCH Q3 2026 &amp; SIÊU KHU MỎ VICUÑA</h1>
+        <p class="hero-sub">Giá đồng thực hiện kỷ lục $6,85/lb đẩy FCF 9 tháng lên $1,2 tỷ và vị thế tiền mặt ròng +$237M (nợ dài hạn $0), nhưng nỗi lo CapEx Vicuña ($7,1 tỷ GĐ1) &amp; bão tuyết Caserones khiến LUMI chiết khấu -42,8% về ~172,55 SEK (P/E ~9,8x)</p>
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 29/11/2026</span>
+          <span class="chip">LUMI: ~172,55 SEK (52W: 158,45 - 301,80)</span>
+          <span class="chip">Vốn hóa: ~144 tỷ SEK (~851M cp)</span>
+          <span class="chip">Trailing P/E: ~9,8x</span>
+          <span class="chip">Net Cash: +$237M (Nợ dài hạn $0)</span>
+          <span class="chip">Mục tiêu Đồng thuận: ~297 SEK (+72%)</span>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="exec-summary" class="section-card">
+        <h2>Tóm tắt Điều hành (Executive Summary)</h2>
+        <p>
+          <strong>Lundin Mining (`LUMI` - Nasdaq Stockholm / `LUN` - TSX)</strong> vừa công bố kết quả Q3 2026 (ngày 04/11/2026) đánh dấu <strong>quý thứ 4 liên tiếp doanh thu vượt mốc $1 tỷ</strong> (đạt <strong>$1.109 triệu</strong>) nhờ giá đồng thực hiện đạt mức kỷ lục <strong>$6,85/lb</strong> (Q3/25: $4,61/lb). Adjusted EBITDA Q3 đạt <strong>$648 triệu</strong> (biên ~<strong>58,4%</strong>), đưa Adjusted EBITDA 9 tháng đầu năm lên <strong>$1,9 tỷ</strong> và Free Cash Flow 9 tháng lên <strong>$1,2 tỷ</strong> (riêng Q3 đạt <strong>$418 triệu</strong>, +16% QoQ) - cả hai chỉ số 9 tháng đều đã vượt tổng cả năm 2025.
+        </p>
+        <p>
+          Dù dòng tiền cực mạnh giúp Lundin Mining đảo ngược hoàn toàn cấu trúc nợ sang <strong>tiền mặt ròng +$237,0 triệu</strong> (nợ dài hạn = $0), thị giá cổ phiếu `LUMI` trên sàn Stockholm vẫn chiết khấu <strong>-42,8%</strong> từ đỉnh 52 tuần (301,80 SEK) xuống quanh <strong>172,55 SEK</strong> (P/E trượt ~<strong>9,8x-9,9x</strong>). Nguyên nhân chính đến từ việc phải hạ hướng dẫn sản lượng đồng năm 2026 về 285-310 kt sau khi mỏ Caserones dừng ~30 ngày vì bão tuyết Super El Niño, cộng với nỗi lo chuẩn bị bước vào chu kỳ chi tiêu vốn khổng lồ (CapEx) tại siêu khu mỏ đồng-vàng-bạc <strong>Vicuña</strong> (liên doanh 50/50 với BHP).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Trọng tâm (Q3 2026 / 30-09-2026)</th>
+                <th>Giá trị Thực tế</th>
+                <th>Ghi chú &amp; Diễn biến</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu Q3 2026</strong></td><td><strong>$1.109 triệu</strong></td><td class="text-pos">Quý thứ 4 liên tiếp &gt;$1 tỷ; giá đồng thực hiện $6,85/lb</td></tr>
+              <tr><td><strong>Adjusted EBITDA Q3 / 9T 2026</strong></td><td><strong>$648M / $1,9 tỷ</strong></td><td class="text-pos">Biên Q3 đạt ~58,4%; 9T đã vượt cả năm 2025</td></tr>
+              <tr><td><strong>Dòng tiền Hoạt động (OCF) / FCF Q3</strong></td><td><strong>$531,6M / $418M</strong></td><td class="text-pos">FCF +16% QoQ; 9T FCF đạt $1,2 tỷ vượt cả năm 2025</td></tr>
+              <tr><td><strong>Lợi nhuận điều chỉnh / GAAP Q3</strong></td><td><strong>$277M ($0,32) / $271,8M</strong></td><td>Đòn bẩy vận hành rất cao khi giá đồng &gt;$6/lb</td></tr>
+              <tr><td><strong>Vị thế Tiền mặt ròng (30/09/2026)</strong></td><td class="text-pos"><strong>+$237,0 triệu</strong></td><td>Tiền mặt $344,3M vs. Nợ ngắn hạn $107,3M (Nợ dài hạn $0)</td></tr>
+              <tr><td><strong>Sản lượng Đồng Q3 / Guidance 2026</strong></td><td><strong>~63,4 kt / 285-310 kt</strong></td><td class="text-warn">Hạ do bão tuyết Super El Niño tại Caserones</td></tr>
+              <tr><td><strong>Chi phí tiền mặt C1 (Q3 / Guidance)</strong></td><td><strong>$2,01/lb / $1,95-$2,15/lb</strong></td><td>Loại trừ $65,9M chi phí chờ bão tại Caserones</td></tr>
+              <tr><td><strong>CapEx Guidance 2026</strong></td><td><strong>$980 triệu</strong></td><td>$530M duy trì | $55M mở rộng | $395M cho 50% Vicuña</td></tr>
+              <tr><td><strong>Hoàn trả Cổ đông Q3</strong></td><td><strong>CAD 0,0275/cp + $62M Buyback</strong></td><td>Mua lại 2,4 triệu cp trong Q3 (chương trình NCIB)</td></tr>
+              <tr><td><strong>Thị giá Stockholm / Mục tiêu 12T</strong></td><td><strong>~172,55 SEK / ~297 SEK</strong></td><td>Trailing P/E ~9,8x | Dải mục tiêu IB: 259 - 340 SEK</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Kết quả Q3 2026 &amp; Hiệu suất 3 Mỏ Cốt lõi</h2>
+        <p>Ba mỏ đang khai thác tại Chile và Brazil tiếp tục là "cỗ máy in tiền" nuôi dưỡng kế hoạch mở rộng Vicuña, trong đó <strong>Candelaria</strong> và <strong>Chapada</strong> bù đắp tích cực cho sự cố thời tiết bất khả kháng tại <strong>Caserones</strong>:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mỏ Cốt lõi (Quốc gia / Tỷ lệ sở hữu)</th>
+                <th>Sản lượng Q3 2026</th>
+                <th>Guidance 2026 (Mới)</th>
+                <th>Điểm nhấn Vận hành Chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Candelaria</strong> <em>(Chile / 80%)</em></td><td class="text-pos"><strong>35 kt đồng</strong> (+13% QoQ)</td><td><strong>135 - 145 kt</strong> <em>(giữ nguyên)</em></td><td>Hàm lượng quặng cao hơn tại Phase 12; tín dụng vàng phụ phẩm hỗ trợ giảm C1</td></tr>
+              <tr><td><strong>Caserones</strong> <em>(Chile / 70%)</em></td><td class="text-warn"><strong>15 kt đồng</strong></td><td class="text-neg"><strong>105 - 115 kt</strong> <em>(hạ từ 120-130 kt)</em></td><td>Bão tuyết Super El Niño dừng ~30 ngày + $65,9M chi phí chờ (sản lượng hoãn, không mất)</td></tr>
+              <tr><td><strong>Chapada</strong> <em>(Brazil / 100%)</em></td><td class="text-pos"><strong>12,6 kt đồng</strong> + 16,9 koz vàng</td><td><strong>45 - 50 kt</strong> <em>(giữ nguyên)</em></td><td>Sản lượng quý cao nhất năm 2026; hưởng lợi kép từ giá đồng và giá vàng cao</td></tr>
+              <tr class="row-highlight"><td>Tổng Hợp nhất (C1 $2,01/lb)</td><td>~63,4 kt đồng</td><td>285 - 310 kt đồng</td><td>Giữ guidance C1 Cash Cost $1,95-$2,15/lb; tổng CapEx 2026 = $980M</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Báo cáo Thu nhập &amp; Dòng tiền Q3 2026</div>
+              <h4 class="diagram-title">Dòng chảy Q3 2026: $1.109M Doanh thu → $648M Adj. EBITDA (58,4%) → $418M FCF &amp; $277M LN Điều chỉnh</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','lumi-sankey-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','lumi-sankey-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Hiệu suất 3 Mỏ &amp; Phân bổ CapEx 2026 ($980M)</div>
+              <h4 class="diagram-title">Sản lượng Q3 &amp; Guidance 2026 (285-310 kt Cu) · Phân bổ $980M CapEx (3 Mỏ vs. 50% Vicuña)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','lumi-mines-capex-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','lumi-mines-capex-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Pháo đài Tiền mặt Ròng (+$237M) &amp; Đặc thù Sàn Stockholm</h2>
+        <ul>
+          <li><strong>Bảng cân đối không còn nợ dài hạn:</strong> Tiền mặt và tương đương tiền đạt <strong>$344,3 triệu</strong>, tổng nợ dài hạn giảm về <strong>$0</strong> (từ $56,3M cuối 2025), chỉ còn $107,3M nợ ngắn hạn → <strong>Tiền mặt ròng đạt +$237,0 triệu</strong> (tăng gấp 3 lần so với mức +$79,0M cuối Q2/2026). Đây là nền tảng thanh khoản hiếm có trước khi bước vào chu kỳ đầu tư Vicuña.</li>
+          <li><strong>Chiến lược hoàn trả cổ đông:</strong> Cổ tức tiền mặt quý duy trì ổn định ở mức <strong>CAD 0,0275/cp</strong> (~US$0,028/cp, lợi suất ~0,6-0,7%/năm), trong khi phần lớn dòng tiền hoàn trả được đẩy vào <strong>mua lại cổ phiếu (NCIB)</strong> với <strong>2,4 triệu cổ phiếu trị giá $62 triệu</strong> được mua lại chỉ riêng trong Q3/2026 - tận dụng trực tiếp vùng chiết khấu sâu của thị giá.</li>
+          <li><strong>Hai lưu ý kỹ thuật cho nhà đầu tư mua `LUMI` bằng SEK:</strong> (1) Toàn bộ doanh thu, chi phí và dòng tiền tính theo <strong>USD</strong> nhưng cổ phiếu `LUMI` giao dịch theo <strong>SEK</strong>, nên sức mạnh đồng SEK so với USD là biến số tỷ giá trực tiếp; (2) Là pháp nhân Canada (TSX: `LUN`), cổ tức tiền mặt chịu thuế khấu trừ tại nguồn 15% của Canada, song tác động lên tài khoản ISK/KF rất nhỏ vì tỷ trọng cổ tức tiền mặt thấp.</li>
+        </ul>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Quỹ đạo Tiền mặt Ròng &amp; Động lực 9T 2026</div>
+              <h4 class="diagram-title">Net Cash tăng lên +$237,0M (Nợ dài hạn $0) · 9T 2026: $1,9B EBITDA &amp; $1,2B FCF</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','lumi-netcash-9m2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','lumi-netcash-9m2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Siêu khu mỏ Vicuña (Liên doanh 50/50 với BHP): Tài sản Thay đổi Cuộc chơi</h2>
+        <p>
+          <strong>Vicuña Corp.</strong> (liên doanh 50/50 giữa Lundin Mining và <strong>BHP</strong>) hợp nhất hai siêu mỏ liền kề <strong>Filo del Sol</strong> và <strong>Josemaría</strong> trên biên giới Argentina - Chile. Theo <strong>Nghiên cứu Kỹ thuật Tích hợp (PEA)</strong> công bố ngày <strong>16/02/2026</strong> (số liệu 100% dự án):
+        </p>
+        <ul>
+          <li><strong>Quy mô sản xuất &amp; Tuổi thọ mỏ (&gt;70 năm):</strong> Tổng sản lượng toàn vòng đời ước đạt <strong>22,3 triệu tấn đồng</strong>, <strong>37,2 triệu oz vàng</strong> và <strong>763 triệu oz bạc</strong>. Trung bình 25 năm vận hành đầy đủ đầu tiên đạt <strong>~400 kt đồng + 700 koz vàng + 22 Moz bạc/năm</strong>; giai đoạn đỉnh 10 năm vượt <strong>500 kt đồng/năm (~800 kt CuEq/năm)</strong>.</li>
+          <li><strong>Khung pháp lý RIGI Argentina:</strong> Vicuña trở thành dự án đồng đầu tiên gia nhập cơ chế ưu đãi đầu tư lớn <strong>RIGI</strong>, khóa ổn định thuế suất và quyền chuyển ngoại tệ xuất khẩu trong nhiều thập kỷ - triệt tiêu một phần lớn rủi ro vĩ mô lịch sử của Argentina.</li>
+          <li><strong>Lộ trình 3 Giai đoạn &amp; CapEx:</strong> Giai đoạn 1 (mỏ lộ thiên &amp; nhà máy tuyển sunfua Josemaría) cần <strong>$7,1 tỷ</strong> (phần 50% của LUMI = <strong>$3,55 tỷ</strong>); Giai đoạn 2 (Filo del Sol oxit &amp; SX/EW) và Giai đoạn 3 (mở rộng tuyển nổi &amp; sunfua Filo del Sol) đưa tổng đầu tư cả 3 giai đoạn lên <strong>$18,1 tỷ</strong>. Năm 2026, LUMI đã chi $395M cho công tác chuẩn bị và hạ tầng trại/đường sớm.</li>
+          <li><strong>Nhảy vọt Giá trị Hiện tại Ròng (NPV8% sau thuế):</strong> Tại giá cơ sở ($4,60/lb Cu, $3.300/oz Au, $40/oz Ag), NPV8% đạt <strong>$9,5 tỷ</strong> (IRR 14,8%; 50% LUMI = $4,75 tỷ). Nhưng tại mặt bằng giá giao ngay ($6,00/lb Cu, $5.000/oz Au, $80/oz Ag), NPV8% vọt lên <strong>$28,8 tỷ</strong> (IRR <strong>25,5%</strong>), đưa riêng 50% phần của Lundin Mining lên <strong>$14,4 tỷ</strong> - tương đương toàn bộ vốn hóa hiện tại (~144 tỷ SEK).</li>
+        </ul>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 4 / Siêu khu mỏ Vicuña (50/50 BHP) - PEA Tháng 02/2026</div>
+              <h4 class="diagram-title">Lộ trình 3 Giai đoạn ($7,1B → $18,1B CapEx, Khung RIGI) &amp; Đòn bẩy NPV8% ($9,5B → $28,8B)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','lumi-vicuna-bhp-roadmap.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','lumi-vicuna-bhp-roadmap.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Định giá, Kịch bản 12 Tháng &amp; Bộ Mô phỏng SOTP Tương tác</h2>
+        <p>
+          Ở mức giá <strong>~172,55 SEK</strong> (Trailing P/E <strong>~9,8x</strong>), thị trường đang gần như chưa tính đủ giá trị phát triển dài hạn của 50% siêu mỏ Vicuña (NAV $4,75B - $14,4B) mà tập trung chiết khấu rủi ro chu kỳ giá đồng và nỗi lo vốn đầu tư Stage 1 ($3,55B). Đồng thuận 12 tháng của các ngân hàng đầu tư neo tại <strong>~297 SEK</strong> (+72%, dải 259 - 340 SEK).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản 12 Tháng</th>
+                <th>Giá Mục tiêu (SEK)</th>
+                <th>Tiềm năng từ 172,55 SEK</th>
+                <th>Điều kiện Kích hoạt Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bull Case</strong></td><td class="text-pos">270 - 310 SEK</td><td class="text-pos">+56% đến +80%</td><td>Giá đồng giữ trên $5,80-$6,50/lb; Caserones phục hồi hoàn toàn; thu xếp vốn Stage 1 Vicuña không pha loãng</td></tr>
+              <tr class="row-highlight"><td>Base Case (Đồng thuận ~297 SEK)</td><td class="text-pos">220 - 255 SEK</td><td class="text-pos">+27% đến +48%</td><td>Giá đồng ổn định vùng $5,00-$5,50/lb; FCF 3 mỏ hiện hữu tự gánh phần lớn CapEx ban đầu</td></tr>
+              <tr><td><strong>Bear Case</strong></td><td class="text-neg">135 - 155 SEK</td><td class="text-neg">-10% đến -22%</td><td>Giá đồng rơi dưới $4,50/lb trùng lúc CapEx Vicuña đội vốn hoặc tái diễn sự cố thời tiết Andes</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 5 / Biến động Giá 52 Tuần LUMI &amp; Dải Kịch bản 12 Tháng</div>
+              <h4 class="diagram-title">Chiết khấu -42,8% (301,80 → 172,55 SEK, P/E ~9,8x) &amp; Khung Định giá Mục tiêu</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d5','lumi-valuation-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d5','lumi-valuation-scenarios.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+
+        <!-- INTERACTIVE SIMULATOR -->
+        <div id="sim-lumi" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">4.3. Bộ Mô phỏng Tổng các Thành phần (SOTP): Giá Đồng, C1, Tỷ giá USD/SEK &amp; Vicuña NAV</div>
+              <h4 class="diagram-title">Độ nhạy Định giá Lundin Mining (`LUMI` - Quy đổi từ USD sang SEK)</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-lock-sim" class="btn" type="button">Khóa thông số nền</button>
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base55" type="button">Base (Đồng $5,50 | USD/SEK 9,8)</button>
+            <button class="btn sim-preset-btn" data-preset="spot685" type="button">Giá Spot Q3 (Đồng $6,85 | Vicuña $10B)</button>
+            <button class="btn sim-preset-btn" data-preset="bear44" type="button">Bear (Đồng $4,40 | Vicuña $3,5B)</button>
+            <button class="btn sim-preset-btn" data-preset="super70" type="button">Siêu chu kỳ Vicuña ($6,50 | $12B NAV)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-price">
+                <span>Thị giá LUMI hiện tại (SEK)</span>
+                <span id="lbl-price">172,55 SEK</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-price" type="range" min="110" max="320" step="0.5" value="172.55" />
+                <input id="sim-price" class="sim-num" type="number" min="50" max="600" step="0.05" value="172.55" />
+              </div>
+              <small>Thị giá đóng cửa sàn Nasdaq Stockholm (bị khóa khi bật "Khóa thông số nền").</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-shares">
+                <span>Số cổ phiếu lưu hành (Triệu cp)</span>
+                <span id="lbl-shares">851,0M</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-shares" type="range" min="780" max="900" step="1" value="851" />
+                <input id="sim-shares" class="sim-num" type="number" min="500" max="1200" step="1" value="851" />
+              </div>
+              <small>Số cổ phiếu lưu hành sau mua lại NCIB Q3 (bị khóa khi bật "Khóa thông số nền").</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-cu-price">
+                <span>Giá Đồng Thực hiện Giả định ($/lb)</span>
+                <span id="lbl-cu-price">$5,50/lb</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-cu-price" type="range" min="3.80" max="7.50" step="0.05" value="5.50" />
+                <input id="sim-cu-price" class="sim-num" type="number" min="2.50" max="10.0" step="0.05" value="5.50" />
+              </div>
+              <small>Q3/2026 đạt kỷ lục $6,85/lb; PEA cơ sở Vicuña dùng $4,60/lb.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-c1">
+                <span>Chi phí tiền mặt C1 Hợp nhất ($/lb)</span>
+                <span id="lbl-c1">$2,05/lb</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-c1" type="range" min="1.60" max="2.60" step="0.05" value="2.05" />
+                <input id="sim-c1" class="sim-num" type="number" min="1.00" max="4.00" step="0.05" value="2.05" />
+              </div>
+              <small>Q3/2026 thực tế $2,01/lb; hướng dẫn cả năm $1,95 - $2,15/lb.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-vol">
+                <span>Sản lượng Đồng Hợp nhất/năm (kt)</span>
+                <span id="lbl-vol">300 kt</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-vol" type="range" min="260" max="340" step="5" value="300" />
+                <input id="sim-vol" class="sim-num" type="number" min="200" max="450" step="5" value="300" />
+              </div>
+              <small>Guidance 2026: 285 - 310 kt (hạ từ ~315 kt do Caserones).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-fx">
+                <span>Tỷ giá USD/SEK</span>
+                <span id="lbl-fx">9,80</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-fx" type="range" min="8.20" max="11.50" step="0.05" value="9.80" />
+                <input id="sim-fx" class="sim-num" type="number" min="6.00" max="14.00" step="0.05" value="9.80" />
+              </div>
+              <small>USD mạnh lên giúp tăng giá trị quy đổi sang SEK trên sàn Stockholm.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-ev-mult">
+                <span>Bội số EV/EBITDA 3 Mỏ hiện hữu (x)</span>
+                <span id="lbl-ev-mult">6,5x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-ev-mult" type="range" min="4.5" max="8.5" step="0.25" value="6.5" />
+                <input id="sim-ev-mult" class="sim-num" type="number" min="3.0" max="12.0" step="0.25" value="6.5" />
+              </div>
+              <small>Mặt bằng định giá khối mỏ đang khai thác (Candelaria, Caserones, Chapada).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-vicuna-nav">
+                <span>Giá trị 50% Vicuña gán vào SOTP ($ Tỷ)</span>
+                <span id="lbl-vicuna-nav">$6,50B</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-vicuna-nav" type="range" min="2.5" max="14.4" step="0.25" value="6.5" />
+                <input id="sim-vicuna-nav" class="sim-num" type="number" min="0" max="20" step="0.25" value="6.5" />
+              </div>
+              <small>50% NPV8% PEA: $4,75B (@ $4,60/lb) đến $14,4B (@ $6,00/lb).</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">EBITDA 3 Mỏ / Năm</div>
+              <div id="kpi-ebitda" class="sim-kpi-val">$2.054M</div>
+              <div id="kpi-ebitda-sub" class="sim-kpi-sub">Biên gộp: $3,45/lb trên 300 kt</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">FCF Trước Vicuña</div>
+              <div id="kpi-fcf" class="sim-kpi-val">$894M</div>
+              <div id="kpi-fcf-sub" class="sim-kpi-sub">Sau ~$585M CapEx duy trì/mỏ</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Mục tiêu SOTP</div>
+              <div id="kpi-target" class="sim-kpi-val">231,32 SEK</div>
+              <div id="kpi-target-sub" class="sim-kpi-sub">Vốn hóa SOTP: $20,09B (Net Cash $0,24B)</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Tiềm năng Tăng / Giảm</div>
+              <div id="kpi-upside" class="sim-kpi-val text-pos">+34,1%</div>
+              <div id="kpi-upside-sub" class="sim-kpi-sub">Từ thị giá 172,55 SEK</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Ma trận 6 Rủi ro Trọng yếu &amp; Watchlist 2026-2027</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Rủi ro Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Chỉ báo Cảnh báo Cần Theo dõi (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>R1</strong></td><td>Vách đá CapEx Vicuña Stage 1 ($7,1B / 50%: $3,55B)</td><td class="text-neg">Rất cao | Trung-Dài hạn</td><td>Đội vốn xây dựng vượt 15-20% hoặc phải phát hành cổ phiếu pha loãng</td></tr>
+              <tr><td><strong>R2</strong></td><td>Độ nhạy cao với Đỉnh giá Đồng ($6,85/lb)</td><td class="text-neg">Rất cao | Ngắn-Trung hạn</td><td>Giá đồng rơi xuống dưới $4,50/lb làm FCF thu hẹp đúng lúc chi CapEx lớn</td></tr>
+              <tr><td><strong>R3</strong></td><td>Thời tiết cực đoan Andes (Caserones &amp; Vicuña)</td><td class="text-warn">Cao | Ngắn hạn</td><td>Bão tuyết Super El Niño tái diễn làm gián đoạn sản lượng &amp; tăng chi phí chờ</td></tr>
+              <tr><td><strong>R4</strong></td><td>Pháp lý, thuế tài nguyên &amp; lao động Chile / Argentina</td><td class="text-warn">Trung-Cao | Dài hạn</td><td>Trục trặc triển khai khung RIGI hoặc đình công công đoàn tại Candelaria/Caserones</td></tr>
+              <tr><td><strong>R5</strong></td><td>Tỷ giá kép USD/SEK &amp; Thuế cổ tức Canada</td><td class="text-warn">Trung bình | Ngắn-Trung hạn</td><td>Đồng SEK tăng giá mạnh so với USD làm giảm quy đổi lợi nhuận/giá mục tiêu</td></tr>
+              <tr><td><strong>R6</strong></td><td>Biến động hàm lượng quặng &amp; Chi phí điện/nước</td><td>Trung bình | Dài hạn</td><td>Chi phí C1 vượt mốc $2,25-$2,35/lb dù đã tính tín dụng vàng phụ phẩm</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 6 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 6 / Ma trận Rủi ro &amp; Watchlist LUMI (2026-2027)</div>
+              <h4 class="diagram-title">Bản đồ 6 Rủi ro Trọng yếu (R1-R6) &amp; Ngưỡng Cảnh báo Định lượng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','lumi-risk-matrix-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','lumi-risk-matrix-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Bình luận Độc lập, Chiến lược Hành động &amp; Đọc Dự phòng Offline</h2>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>1. Pháo đài Net Cash $237M giảm sốc cho Chu kỳ CapEx</h4>
+            <p>Khác với nhiều doanh nghiệp khai khoáng bước vào xây đại dự án với gánh nặng nợ, Lundin Mining đang có $0 nợ dài hạn, +$237M tiền mặt ròng và $1,2 tỷ FCF trong 9 tháng để chủ động tài trợ giai đoạn đầu của Vicuña.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Đòn bẩy kỹ thuật &amp; vốn khi đồng hành 50/50 cùng BHP</h4>
+            <p>Liên doanh cùng BHP không chỉ chia đôi nghĩa vụ vốn $3,55 tỷ cho Stage 1 mà còn bổ sung năng lực thi công đại dự án trên cao nguyên Andes và giảm thiểu rủi ro đội vốn đơn phương.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>3. Biên an toàn tại P/E ~9,8x sát đáy 52 tuần</h4>
+            <p>Tại ~172,55 SEK (sát đáy 158,45 SEK), thị trường gần như mới định giá khối 3 mỏ đang khai thác mà chiết khấu gần hết phần quyền chọn trị giá $4,75B-$14,4B tại Vicuña.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>4. Ba chất xúc tác cần kiểm chứng sang 2027</h4>
+            <p>Nhà đầu tư theo dõi `LUMI` cần bám sát: (1) khôi phục sản lượng Q4/2026 tại Caserones, (2) mặt bằng giá đồng giữ trên ngưỡng $5,00/lb, và (3) cấu trúc tài trợ vốn không pha loãng cho Stage 1 Vicuña.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Đọc Dự phòng Offline (Không cần Netlify):</strong> Toàn bộ nội dung, 7 sơ đồ SVG và Bộ Mô phỏng SOTP của trang này nằm gọn trong 1 tệp <code>index.html</code> độc lập (0 kết nối CDN ngoài). Bạn luôn có thể mở trực tiếp tệp cục bộ tại máy tính, đọc tệp Markdown <code>lundin_mining_q3_fy26_report.md</code>, hoặc bấm nút <strong>"In / Lưu PDF"</strong> ngay trên thanh công cụ.
+        </div>
+      </section>
+
+      <!-- SECTION 7: LEGEND EQUITY AUDIT -->
+      <section id="legend-audit" class="section-card">
+        <h2>7. Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Legend Equity Audit)</h2>
+        <p>
+          Kiểm toán tổ chức đối với <strong>Lundin Mining (LUMI)</strong> tại thị giá ~<strong>172,55 SEK</strong> (vốn hóa ~143,5-144 tỷ SEK, ~851 triệu cp, Trailing P/E ~9,8x, chiết khấu -42,8% từ đỉnh 52W 301,80 SEK) nhằm cân đo giữa pháo đài tiền mặt ròng +$237M, siêu dự án Vicuña 50/50 cùng BHP và rủi ro chu kỳ giá đồng / vách đá CapEx.
+        </p>
+
+        <h3>7.1. Tách bạch Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật (Filings Q3/2026 &amp; PEA Vicuña 16/02/2026)</th>
+                <th>Giả định (Assumptions trong Định giá)</th>
+                <th>Phản đề (Counter-thesis / Rủi ro Phủ quyết)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Doanh thu Q3 <strong>$1.109M</strong> (quý thứ 4 &gt;$1B) tại giá đồng kỷ lục <strong>$6,85/lb</strong>; Adj. EBITDA Q3 <strong>$648M</strong> (biên 58,4%; 9T $1,9B); FCF Q3 <strong>$418M</strong> (9T $1,2B); C1 Cash Cost <strong>$2,01/lb</strong> (loại trừ $65,9M chi phí chờ bão tại Caserones).</td>
+                <td>Giá đồng duy trì vùng $5,00-$6,00/lb trong giai đoạn xây dựng Vicuña (2027-2029), giúp dòng tiền 3 mỏ hiện hữu (Candelaria, Caserones, Chapada) tự gánh phần lớn CapEx ban đầu mà không pha loãng cổ phiếu.</td>
+                <td>P/E ~9,8x tại đỉnh giá đồng $6,85/lb là <em>bội số ảo đỉnh chu kỳ</em>: nếu giá đồng lùi về dưới $4,50/lb, FCF 3 mỏ co hẹp mạnh đúng lúc phải giải ngân CapEx lớn.</td>
+              </tr>
+              <tr>
+                <td>Vị thế <strong>Net Cash +$237,0M</strong> tại 30/09/2026 (Tiền mặt $344,3M, <strong>nợ dài hạn $0</strong>, nợ ngắn hạn $107,3M); Guidance CapEx 2026 là <strong>$980M</strong> ($530M duy trì + $55M mở rộng + $395M cho 50% Vicuña); NCIB Q3 mua lại $62M (2,4M cp).</td>
+                <td>Bảng cân đối sạch nợ dài hạn và sự đồng hành 50/50 của <strong>BHP</strong> cho phép thu xếp vốn Stage 1 Vicuña (<strong>$7,1B</strong> tổng / phần 50% LUMI = <strong>$3,55B</strong>) bằng nợ dự án và dòng tiền nội bộ.</td>
+                <td>Vách đá CapEx 3 giai đoạn lên tới <strong>$18,1B</strong> (50% LUMI = <strong>$9,05B</strong>) có nguy cơ đội vốn trên cao nguyên Andes (+15%-20%), đẩy LUMI từ Net Cash sang nợ ròng lớn hoặc buộc phát hành cổ phiếu pha loãng.</td>
+              </tr>
+              <tr>
+                <td>Bão tuyết Super El Niño buộc Caserones dừng ~30 ngày, phát sinh <strong>$65,9M</strong> chi phí chờ và hạ guidance sản lượng đồng 2026 xuống 285-310 kt; PEA Vicuña công bố tuổi thọ &gt;70 năm (~400 kt Cu + 700 koz Au/năm), gia nhập khung <strong>RIGI</strong> Argentina.</td>
+                <td>Caserones khôi phục sản lượng bình thường từ Q4/2026 (sản lượng hoãn, không mất trữ lượng) và chính phủ Argentina tuân thủ cam kết thuế/ngoại hối đa thập kỷ của khung RIGI.</td>
+                <td>Thời tiết cực đoan Andes tái diễn thường xuyên hơn làm gián đoạn cả Caserones lẫn tiến độ thi công Vicuña, hoặc biến động chính trị/thuế tài nguyên tại Chile &amp; Argentina làm suy yếu bảo hộ RIGI.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>7.2. Kiểm toán Chuyên sâu 6 Trường phái</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>1. Benjamin Graham (Survival &amp; Forensic) - Điểm: 7,8 / 10</h4>
+            <p><strong>Kiểm toán thu nhập &amp; Chi phí loại trừ:</strong> Q3 ghi nhận $648M Adj. EBITDA và $418M FCF (9T $1,2B), nhưng nhà phân tích thận trọng phải lưu ý con số C1 Cash Cost $2,01/lb đã <em>loại trừ $65,9M chi phí chờ bão tuyết</em> tại Caserones - đây là dòng tiền thực phải chi dù không làm mất trữ lượng dài hạn.</p>
+            <p><strong>Pháo đài bảng cân đối:</strong> Kết thúc Q3 với <strong>+$237,0M Net Cash</strong> ($344,3M tiền mặt, <strong>$0 nợ dài hạn</strong>, chỉ $107,3M nợ ngắn hạn), tăng gấp 3 lần so với +$79,0M cuối Q2. Tại P/E ~9,8x, LUMI sống sót tốt ở chu kỳ hiện tại nhưng Graham cảnh báo không nhầm lẫn bảng cân đối hôm nay với nghĩa vụ vốn <strong>$3,55 tỷ</strong> (Stage 1) sắp tới tại Vicuña.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Philip Fisher (Tăng trưởng 5-10Y &amp; Scuttlebutt) - Điểm: 8,6 / 10</h4>
+            <p><strong>Quy mô đa thế hệ &amp; Tái đầu tư:</strong> Liên doanh 50/50 cùng <strong>BHP</strong> tại Vicuña (Filo del Sol + Josemaría) sở hữu tuổi thọ mỏ <strong>&gt;70 năm</strong> (22,3 triệu tấn đồng, 37,2 triệu oz vàng, 763 triệu oz bạc; đỉnh &gt;500 kt Cu/năm) và là dự án đồng đầu tiên vào khung ưu đãi <strong>RIGI</strong> của Argentina. LUMI đã chi $395M trong 2026 cho hạ tầng sớm để khóa lợi thế quy mô thập kỷ tới.</p>
+            <p><strong>5 Câu hỏi Scuttlebutt (Không MNPI):</strong> (1) <em>Kỹ sư cao nguyên Andes &amp; nhà thầu Caserones:</em> Mức độ sẵn sàng hạ tầng chống bão tuyết và tuyến đường tiếp vận cho cả Caserones lẫn Vicuña? (2) <em>Chuyên gia thủy điện &amp; khử muối tại Chile (Candelaria/Caserones):</em> Biến động chi phí điện/nước và triển vọng giữ C1 quanh $1,95-$2,15/lb? (3) <em>Ngân hàng dự án &amp; tư vấn cấu trúc vốn JV BHP:</em> Khẩu vị cấp nợ dự án (project finance) cho Stage 1 $7,1B dưới khung RIGI Argentina? (4) <em>Cựu nhân sự luyện kim Chapada:</em> Độ ổn định hàm lượng vàng phụ phẩm (16,9 koz Q3) qua năm 2027-2028? (5) <em>Luật sư ngoại hối Argentina:</em> Quy trình chuyển lợi nhuận xuất khẩu thực tế của cơ chế RIGI khi vận hành thương mại?</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>3. Warren Buffett (Moat &amp; Phân bổ Vốn) - Điểm: 7,6 / 10</h4>
+            <p><strong>Moat chi phí &amp; Phụ phẩm vàng:</strong> Doanh nghiệp khai khoáng không có quyền định giá đồng, nên lợi thế cạnh tranh nằm ở chi phí khai thác C1 <strong>$2,01/lb</strong> được hỗ trợ mạnh bởi tín dụng vàng phụ phẩm tại Candelaria và Chapada (tạo biên tiền mặt Q3 tới $4,84/lb tại đồng $6,85/lb).</p>
+            <p><strong>Phân bổ vốn thông minh:</strong> Thay vì trả cổ tức tiền mặt lớn chịu 15% WHT Canada (chỉ giữ CAD 0,0275/Q), LUMI dồn <strong>$62M mua lại 2,4 triệu cổ phiếu (NCIB)</strong> ngay vùng giá chiết khấu -42,8% và chia sẻ 50% rủi ro kỹ thuật/vốn với đối tác hàng đầu thế giới là <strong>BHP</strong> thay vì tự ôm đại dự án một mình.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>5. Irving Fisher (PV Dòng tiền &amp; Khiêm tốn Dự báo) - Điểm: 6,7 / 10</h4>
+            <p><strong>Độ nhạy khổng lồ của NPV8%:</strong> Theo PEA Vicuña (16/02/2026), cùng một mỏ nhưng NPV8% sau thuế (100% dự án) nhảy gấp <strong>3 lần</strong> từ <strong>$9,5 tỷ</strong> (IRR 14,8%; 50% LUMI = $4,75B) ở giá cơ sở ($4,60/lb Cu, $3.300/oz Au) lên <strong>$28,8 tỷ</strong> (IRR 25,5%; 50% LUMI = $14,4B) ở giá giao ngay ($6,00/lb Cu, $5.000/oz Au). Sai số 1-2% trên WACC hay $1/lb giá đồng dài hạn làm thay đổi hàng tỷ USD hiện giá - đòi hỏi biên an toàn cực rộng.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c6);">
+            <h4>6. Peter Lynch (Cyclical + Asset Play | GARP) - Điểm: 8,1 / 10</h4>
+            <p><strong>(a) Phân loại 6 nhóm:</strong> <strong>Cyclical (Đồng) + Asset Play (Vicuña 50/50 BHP)</strong>. Ba mỏ hiện hữu (Candelaria, Caserones, Chapada) biến động theo chu kỳ đồng ($6,85/lb Q3), song hành tài sản ẩn khổng lồ 50% Vicuña (tuổi thọ &gt;70 năm, NPV8% phần LUMI $4,75B-$14,4B) và vị thế Net Cash +$237M.</p>
+            <p><strong>(b) GARP / PEG &amp; Cảnh báo Cyclical:</strong> Trailing P/E <strong>~9,8x-9,9x</strong> ở 172,55 SEK trông như PEG &lt;0,5x, nhưng đây là <em>cảnh báo sách giáo khoa của Lynch về Cyclical</em>: P/E thấp nhất thường xuất hiện ở đỉnh giá hàng hóa ($6,85/lb Cu, biên tiền mặt $4,84/lb). Thay vì dùng PEG tĩnh, cần định giá SOTP tách 3 mỏ (5,5x-7,0x EV/EBITDA) + quyền chọn tài sản Vicuña.</p>
+            <p><strong>(c) 2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> Lundin Mining dùng dòng tiền kỷ lục từ 3 mỏ đồng chi phí thấp C1 $2,01/lb ($1,2 tỷ FCF 9 tháng, $0 nợ dài hạn) để cùng BHP xây siêu mỏ Vicuña (&gt;70 năm, khung RIGI Argentina). Câu chuyện thắng nếu Caserones phục hồi, đồng giữ &gt;$5,00/lb và tài trợ Stage 1 ($3,55B) không pha loãng; gãy nếu đồng &lt;$4,50/lb trùng lúc Vicuña đội vốn &gt;15%-20%.</p>
+            <p><strong>(d) Diworsification, Nhân bản &amp; Tiền mặt ròng/cp:</strong> Không có diworsification: tập trung lõi đồng-vàng châu Mỹ, bắt tay 50/50 với BHP chia đôi rủi ro CapEx và dùng <strong>$62M mua lại 2,4 triệu cổ phiếu (NCIB)</strong> ở vùng chiết khấu -42,8%. Tiền mặt ròng <strong>+$237,0M / 851M cp ≈ +$0,28/cp (~2,7 SEK/cp)</strong> với <strong>$0 nợ dài hạn</strong>.</p>
+            <p><strong>(e) Nguyên tắc Chốt lời / Thoát vị thế:</strong> Chốt lời từng phần khi chu kỳ đồng hưng phấn đẩy giá cổ phiếu lên vùng Bull 270-310 SEK / đồng thuận ~297 SEK hoặc sau khi tài sản Vicuña hoàn tất thu xếp vốn và được thị trường định giá đầy đủ; thoát ngay nếu đồng &lt;$4,50/lb kèm phát hành cổ phiếu pha loãng.</p>
+          </div>
+        </div>
+
+        <div class="callout" style="border-left-color: var(--error); background: var(--error-soft);">
+          <strong>4. CHARLIE MUNGER - LATTICEWORK, ĐẢO NGƯỢC (INVERSION) &amp; NGƯỠNG PHỦ QUYẾT:</strong><br />
+          <em>Hệ quy chiếu đa ngành &amp; Thiên kiến nhận thức:</em> Cảnh giác tối đa <strong>Cyclical Peak Multiple Illusion</strong> (thấy P/E ~9,8x tại giá đồng kỷ lục $6,85/lb và tưởng rẻ vĩnh viễn) cùng <strong>Sunk-Cost / Megaproject Optimism Bias</strong> khi nhìn vào tuổi thọ mỏ &gt;70 năm của Vicuña. Trong lịch sử khai khoáng Andes, đại dự án ở độ cao lớn luôn chịu rủi ro trễ tiến độ, đội vốn và thời tiết cực đoan.<br />
+          <strong>Đảo ngược ("Điều gì đảm bảo thất bại?") - 4 Lý do CỤ THỂ KHÔNG NÊN MUA LUMI:</strong><br />
+          (1) <strong>Va chạm Chu kỳ Đồng x Vách đá CapEx Vicuña:</strong> Giá đồng rơi về dưới $4,50/lb đúng giai đoạn giải ngân $3,55B Stage 1 (và $9,05B cả 3 giai đoạn) sẽ bóp nghẹt FCF 3 mỏ hiện hữu và buộc vay nợ nặng hoặc phát hành cổ phiếu pha loãng.<br />
+          (2) <strong>Rủi ro khí hậu Andes &amp; Tập trung Chile-Argentina:</strong> Bão tuyết Super El Niño tại Caserones ($65,9M chi phí chờ) chứng minh tính dễ tổn thương của hoạt động khai thác núi cao; cộng thêm rủi ro công đoàn Chile &amp; thay đổi chính sách tại Argentina.<br />
+          (3) <strong>Độ nhạy kép USD/SEK cho NĐT Thụy Điển:</strong> Toàn bộ tài sản tạo tiền bằng USD nhưng LUMI định giá bằng SEK; SEK mạnh lên kéo giảm trực tiếp giá mục tiêu SEK.<br />
+          (4) <strong>Thời gian chờ thu hồi vốn kéo dài nhiều năm:</strong> FCF hiện hữu phần lớn phải tái đầu tư ($980M CapEx 2026 gồm $395M Vicuña), nên lợi suất cổ tức tiền mặt chỉ ~0,6%-0,7%/năm.<br />
+          <strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers) &amp; Biện pháp Bảo vệ:</strong> Hạ tỷ trọng/cắt lỗ luận điểm nếu: (i) Giá đồng duy trì dưới <strong>$4,50/lb</strong> kèm kế hoạch phát hành cổ phiếu tài trợ Vicuña; (ii) Dự toán CapEx Stage 1 Vicuña đội vốn <strong>&gt;15%-20%</strong> (vượt ~$8,2B-$8,5B trên 100%); (iii) Chi phí C1 hợp nhất vượt <strong>$2,30/lb</strong>; hoặc (iv) Trục trặc thực thi khung RIGI Argentina / tái diễn dừng mỏ Caserones. <em>Bảo vệ cấu trúc:</em> Chỉ nắm giữ bằng tiền mặt nhàn rỗi (0% margin), chia điểm mua theo giá đồng và xác nhận tài trợ vốn Stage 1 năm 2027.
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--primary)">Sơ đồ 7 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (LUMI)</div>
+              <h4 class="diagram-title">Thẻ Điểm 6 Trường Phái (Graham - P. Fisher - Buffett - Munger - I. Fisher - P. Lynch) &amp; Ngưỡng Phủ Quyết</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','lumi-legend-audit-scorecard.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','lumi-legend-audit-scorecard.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f8fafc"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#1d4ed8"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function renderD1(T) {
+      const W = 1080, H = 510, scale = 0.28, topY = 82;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">LUNDIN MINING Q3 2026 - DÒNG CHẢY TÀI CHÍNH &amp; TIỀN MẶT TỰ DO (TRIỆU USD)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 04/11/2026 · Doanh thu $1.109M · Giá đồng kỷ lục $6,85/lb · Adj. EBITDA $648M (58,4%) · FCF $418M</text>`;
+
+      const x1 = 215, wBar = 16, x2 = 415, x3 = 625, x4 = 835;
+      const revH = 1109 * scale;
+      const revTop = topY + 14;
+
+      const mines = [
+        { name: "Candelaria (35 kt Cu)", share: 590, col: T.c1, sub: "+13% QoQ (Phase 12) + Tín dụng vàng" },
+        { name: "Caserones (15 kt Cu)", share: 269, col: T.warning, sub: "Bão tuyết dừng ~30 ngày (+$65,9M chi phí)" },
+        { name: "Chapada (12,6 kt Cu + Au)", share: 250, col: T.success, sub: "Quý cao nhất năm 2026 (16,9 koz Au)" }
+      ];
+      let yCur1 = topY + 6, yCur2 = revTop;
+      mines.forEach(m => {
+        const h = m.share * scale, gap = 12;
+        out += `<path d="${ribbonPath(x1 + wBar, yCur1, yCur1 + h, x2, yCur2, yCur2 + h)}" fill="${m.col}" fill-opacity="0.25" class="interactive-node" data-tip="${esc(m.name + ' - ' + m.sub)}"/>`;
+        out += `<rect x="${x1}" y="${yCur1}" width="${wBar}" height="${h}" rx="3" fill="${m.col}"/>`;
+        const mid = yCur1 + h / 2;
+        out += `<text x="${x1 - 8}" y="${mid - 3}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="600">${esc(m.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${mid + 11}" text-anchor="end" fill="${T.muted}" font-size="9.5">${esc(m.sub)}</text>`;
+        yCur1 += h + gap;
+        yCur2 += h;
+      });
+
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Doanh thu Q3</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="700">$1.109M</text>`;
+
+      const ebitdaH = 648 * scale, costH = 461 * scale, ebTop = topY + 8, csTop = ebTop + ebitdaH + 26;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + ebitdaH, x3, ebTop, ebTop + ebitdaH)}" fill="${T.success}" fill-opacity="0.30" class="interactive-node" data-tip="Adjusted EBITDA Q3: $648M (Biên 58,4%)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop + ebitdaH, revTop + revH, x3, csTop, csTop + costH)}" fill="${T.muted}" fill-opacity="0.22" class="interactive-node" data-tip="Chi phí SX &amp; Chờ bão Caserones ($65,9M): ~$461M"/>`;
+      out += `<rect x="${x3}" y="${ebTop}" width="${wBar}" height="${ebitdaH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${ebTop - 18}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">Adj. EBITDA</text>`;
+      out += `<text x="${x3 + 8}" y="${ebTop - 5}" text-anchor="middle" fill="${T.fg}" font-size="11">$648M (58,4%)</text>`;
+      out += `<rect x="${x3}" y="${csTop}" width="${wBar}" height="${costH}" rx="3" fill="${T.muted}"/>`;
+      out += `<text x="${x3 + 8}" y="${csTop + costH + 16}" text-anchor="middle" fill="${T.muted}" font-size="11">Chi phí SX &amp; Caserones (~$461M)</text>`;
+
+      const niH = 277 * scale, daTaxH = (648 - 277) * scale, niTop = topY + 6, dtTop = niTop + niH + 22;
+      out += `<path d="${ribbonPath(x3 + wBar, ebTop, ebTop + niH, x4, niTop, niTop + niH)}" fill="${T.c1}" fill-opacity="0.34" class="interactive-node" data-tip="LN Điều chỉnh: $277M ($0,32/cp) | LN GAAP: $271,8M"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, ebTop + niH, ebTop + ebitdaH, x4, dtTop, dtTop + daTaxH)}" fill="${T.error}" fill-opacity="0.24" class="interactive-node" data-tip="Khấu hao DD&amp;A, Thuế &amp; Khác: ~$371M"/>`;
+      out += `<rect x="${x4}" y="${niTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+      out += `<text x="${x4 + wBar + 10}" y="${niTop + 26}" fill="${T.c1}" font-size="12" font-weight="700">LN Điều chỉnh: $277M</text>`;
+      out += `<text x="${x4 + wBar + 10}" y="${niTop + 42}" fill="${T.fg}" font-size="10.5">GAAP $271,8M · Adj. EPS $0,32</text>`;
+      out += `<rect x="${x4}" y="${dtTop}" width="${wBar}" height="${daTaxH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x4 + wBar + 10}" y="${dtTop + daTaxH/2 + 4}" fill="${T.error}" font-size="10.5" font-weight="600">DD&amp;A, Thuế &amp; Khác (~$371M)</text>`;
+
+      const sy = 442;
+      out += `<rect x="28" y="${sy}" width="1024" height="46" rx="6" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 27}" fill="${T.fg}" font-size="11.5" font-weight="700">Chuyển hóa Tiền mặt Q3:</text>`;
+      out += `<text x="235" y="${sy + 27}" fill="${T.c1}" font-size="11.5" font-weight="600">OCF: $531,6M</text>`;
+      out += `<text x="385" y="${sy + 27}" fill="${T.success}" font-size="11.5" font-weight="700">FCF: $418M (+16% QoQ)</text>`;
+      out += `<text x="585" y="${sy + 27}" fill="${T.c4}" font-size="11.5" font-weight="600">9T FCF: $1,2B (&gt; cả năm 2025)</text>`;
+      out += `<text x="840" y="${sy + 27}" fill="${T.warning}" font-size="11.5" font-weight="600">Buyback Q3: $62M</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">HIỆU SUẤT 3 MỎ ĐỒNG (285-310 KT GUIDANCE) &amp; PHÂN BỔ CAPEX 2026 ($980M)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Candelaria &amp; Chapada giữ vững đà tăng trưởng, Caserones hạ kế hoạch do bão tuyết · 40% tổng CapEx 2026 đổ vào Vicuña</text>`;
+
+      const lx = 28, ly = 72, lw = 520, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Sản lượng Q3 2026 vs. Guidance Cả năm (kt Đồng)</text>`;
+
+      const mines = [
+        { name: "Candelaria (80%)", q3: 35.0, gMid: 140, gTxt: "135-145 kt", col: T.c1 },
+        { name: "Caserones (70%)", q3: 15.0, gMid: 110, gTxt: "105-115 kt (hạ)", col: T.warning },
+        { name: "Chapada (100%)", q3: 12.6, gMid: 47.5, gTxt: "45-50 kt (+Vàng)", col: T.success }
+      ];
+      mines.forEach((m, i) => {
+        const y = ly + 52 + i * 86;
+        const wG = (m.gMid / 160) * (lw - 140);
+        const wQ = (m.q3 / 160) * (lw - 140);
+        out += `<text x="${lx + 16}" y="${y + 14}" fill="${T.fg}" font-size="11" font-weight="700">${m.name}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 22}" width="${wG}" height="18" rx="4" fill="${m.col}" fill-opacity="0.30" class="interactive-node" data-tip="${m.name} Guidance 2026: ${m.gTxt}"/>`;
+        out += `<text x="${lx + 24 + wG}" y="${y + 35}" fill="${m.col}" font-size="10" font-weight="700">2026E: ${m.gTxt}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 44}" width="${wQ}" height="18" rx="4" fill="${m.col}" class="interactive-node" data-tip="${m.name} Q3/2026: ${m.q3} kt"/>`;
+        out += `<text x="${lx + 24 + wQ}" y="${y + 57}" fill="${T.fg}" font-size="10" font-weight="700">Q3/26: ${m.q3} kt</text>`;
+      });
+
+      const rx = 568, ry = 72, rw = 484, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Phân bổ Guidance CapEx 2026 ($980M) &amp; Chi phí C1</text>`;
+
+      const capex = [
+        { k: "CapEx Duy trì 3 Mỏ (Sustaining)", v: 530, pct: "54,1%", col: T.c1 },
+        { k: "CapEx Vicuña (Phần 50% của LUMI)", v: 395, pct: "40,3%", col: T.c4 },
+        { k: "CapEx Mở rộng tại Mỏ hiện hữu", v: 55, pct: "5,6%", col: T.success }
+      ];
+      capex.forEach((c, i) => {
+        const y = ry + 52 + i * 68, bw = Math.max((c.v / 560) * (rw - 40), 16);
+        out += `<text x="${rx + 18}" y="${y + 12}" fill="${T.fg}" font-size="10.5" font-weight="600">${c.k}</text>`;
+        out += `<rect x="${rx + 18}" y="${y + 18}" width="${rw - 36}" height="22" rx="4" fill="${T.border}" fill-opacity="0.35"/>`;
+        out += `<rect x="${rx + 18}" y="${y + 18}" width="${bw}" height="22" rx="4" fill="${c.col}" class="interactive-node" data-tip="${c.k}: $${c.v}M (${c.pct})"/>`;
+        out += `<text x="${bw > 130 ? rx + 26 : rx + 24 + bw}" y="${y + 33}" fill="${bw > 130 ? '#ffffff' : c.col}" font-size="10.5" font-weight="700">$${c.v}M (${c.pct})</text>`;
+      });
+
+      out += `<rect x="${rx + 18}" y="${ry + 266}" width="${rw - 36}" height="54" rx="6" fill="${T.primarySoft}" stroke="${T.primary}" stroke-width="0.9"/>`;
+      out += `<text x="${rx + 30}" y="${ry + 286}" fill="${T.primary}" font-size="10.5" font-weight="700">BIÊN LỢI NHUẬN TIỀN MẶT KỶ LỤC Q3 2026:</text>`;
+      out += `<text x="${rx + 30}" y="${ry + 306}" fill="${T.fg}" font-size="10.5" font-weight="700">Giá thực hiện $6,85/lb  −  Chi phí C1 $2,01/lb  =  Biên gộp tiền mặt $4,84/lb</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    function renderD3(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">PHÁO ĐÀI TIỀN MẶT RÒNG (+$237M), ĐỘNG LỰC 9T 2026 &amp; HOÀN TRẢ CỔ ĐÔNG</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Nợ dài hạn giảm về $0 · Tiền mặt ròng tăng gấp 3 lần trong Q3 · 9T EBITDA ($1,9B) &amp; FCF ($1,2B) đã vượt cả năm 2025</text>`;
+
+      const lx = 28, ly = 72, lw = 510, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Quỹ đạo Vị thế Tiền mặt Ròng (Net Cash, Triệu USD)</text>`;
+
+      const base = ly + lh - 64;
+      const nc = [
+        { d: "31/12/2025", v: 77.4, col: T.muted },
+        { d: "30/06/2026 (Q2)", v: 79.0, col: T.c1 },
+        { d: "30/09/2026 (Q3)", v: 237.0, col: T.success }
+      ];
+      nc.forEach((n, i) => {
+        const bx = lx + 48 + i * 150, h = (n.v / 260) * 185;
+        out += `<rect x="${bx}" y="${base - h}" width="84" height="${h}" rx="5" fill="${n.col}" class="interactive-node" data-tip="${n.d}: Net Cash +$${n.v}M"/>`;
+        out += `<text x="${bx + 42}" y="${base - h - 8}" text-anchor="middle" fill="${n.col}" font-size="13" font-weight="800">+$${n.v}M</text>`;
+        out += `<text x="${bx + 42}" y="${base + 18}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="600">${n.d}</text>`;
+      });
+      out += `<text x="${lx + 16}" y="${ly + lh - 14}" fill="${T.muted}" font-size="10">Cơ cấu 30/09/2026: Tiền mặt $344,3M | Nợ ngắn hạn $107,3M | Nợ dài hạn $0</text>`;
+
+      const rx = 556, ry = 72, rw = 496, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Thành tích 9T 2026 &amp; Phân bổ Hoàn trả Cổ đông</text>`;
+
+      const cards = [
+        { t: "9T 2026 ADJUSTED EBITDA", v: "$1,9 Tỷ", d: "Đã vượt toàn bộ tổng năm 2025 (Q3 đóng góp $648M)", col: T.c1 },
+        { t: "9T 2026 FREE CASH FLOW", v: "$1,2 Tỷ", d: "Đã vượt toàn bộ tổng năm 2025 (Q3 đóng góp $418M)", col: T.success },
+        { t: "MUA LẠI CỔ PHIẾU (NCIB Q3)", v: "$62 Triệu", d: "Mua lại ~2,4 triệu cổ phiếu ngay vùng định giá chiết khấu", col: T.c4 },
+        { t: "CỔ TỨC TIỀN MẶT QUÝ", v: "CAD 0,0275", d: "Tương đương ~US$0,028/cp (chịu thuế nguồn 15% Canada)", col: T.warning }
+      ];
+      cards.forEach((c, i) => {
+        const cy = ry + 42 + i * 70;
+        out += `<rect x="${rx + 16}" y="${cy}" width="${rw - 32}" height="58" rx="7" fill="${T.bgPage}" stroke="${c.col}" stroke-width="1.2"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 20}" fill="${c.col}" font-size="10" font-weight="700">${c.t}</text>`;
+        out += `<text x="${rx + rw - 28}" y="${cy + 24}" text-anchor="end" fill="${c.col}" font-size="15" font-weight="800">${c.v}</text>`;
+        out += `<text x="${rx + 28}" y="${cy + 42}" fill="${T.muted}" font-size="10">${c.d}</text>`;
+      });
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    function renderD4(T) {
+      const W = 1080, H = 490;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SIÊU KHU MỎ VICUÑA (50/50 BHP): LỘ TRÌNH 3 GIAI ĐOẠN &amp; ĐÒN BẨY NPV8%</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">PEA 16/02/2026 (100% dự án): Tuổi thọ &gt;70 năm · Dự án đồng đầu tiên vào khung ưu đãi RIGI Argentina</text>`;
+
+      const stages = [
+        { title: "GIAI ĐOẠN 1: JOSEMARÍA", cap: "CapEx $7,1B (50% LUMI: $3,55B)", d1: "Mỏ lộ thiên & Nhà máy tuyển sunfua", d2: "Tạo dòng tiền sớm cho toàn khu mỏ", col: T.c1 },
+        { title: "GIAI ĐOẠN 2: FILO OXIDES", cap: "Xử lý quặng oxit & SX/EW", d1: "Khai thác tầng oxit Filo del Sol", d2: "Mở rộng công suất thu hồi đồng/vàng", col: T.c4 },
+        { title: "GIAI ĐOẠN 3: FILO SULPHIDES", cap: "Tổng 3 GĐ: $18,1B (50%: $9,05B)", d1: "Mở rộng nhà máy tuyển nổi quy mô lớn", d2: "Đạt đỉnh >500 kt Cu/năm (~800 kt CuEq)", col: T.success }
+      ];
+      stages.forEach((st, i) => {
+        const sx = 28 + i * 348, sy = 72, sw = 328, sh = 148;
+        out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="8" fill="${T.bg}" stroke="${st.col}" stroke-width="1.5"/>`;
+        out += `<rect x="${sx}" y="${sy}" width="${sw}" height="28" rx="8" fill="${st.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${sx + 14}" y="${sy + 19}" fill="${st.col}" font-size="11.5" font-weight="700">${st.title}</text>`;
+        out += `<text x="${sx + 14}" y="${sy + 52}" fill="${T.fg}" font-size="11" font-weight="700">${st.cap}</text>`;
+        out += `<text x="${sx + 14}" y="${sy + 78}" fill="${T.muted}" font-size="10.2">• ${st.d1}</text>`;
+        out += `<text x="${sx + 14}" y="${sy + 98}" fill="${T.muted}" font-size="10.2">• ${st.d2}</text>`;
+        if (i < 2) {
+          out += `<line x1="${sx + sw + 2}" y1="${sy + sh/2}" x2="${sx + sw + 18}" y2="${sy + sh/2}" stroke="${T.muted}" stroke-width="2"/>`;
+          out += `<polygon points="${sx + sw + 14},${sy + sh/2 - 4} ${sx + sw + 20},${sy + sh/2} ${sx + sw + 14},${sy + sh/2 + 4}" fill="${T.muted}"/>`;
+        }
+      });
+
+      const by = 240, bw = 500, bh = 228;
+      out += `<rect x="28" y="${by}" width="${bw}" height="${bh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${by + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Sản lượng Toàn vòng đời (&gt;70 Năm) &amp; Bình quân 25 Năm Đầu</text>`;
+      const prod = [
+        { k: "Đồng (Copper)", a: "~400.000 tấn/năm", l: "Tổng 22,3 triệu tấn (Đỉnh >500 kt/năm)", col: T.warning },
+        { k: "Vàng (Gold)", a: "~700.000 oz/năm", l: "Tổng 37,2 triệu oz (Tín dụng phụ phẩm khổng lồ)", col: T.c3 },
+        { k: "Bạc (Silver)", a: "~22 triệu oz/năm", l: "Tổng 763 triệu oz bạc", col: T.c6 }
+      ];
+      prod.forEach((p, i) => {
+        const y = by + 44 + i * 58;
+        out += `<rect x="44" y="${y}" width="${bw - 32}" height="48" rx="6" fill="${T.bgPage}" stroke="${p.col}" stroke-width="1"/>`;
+        out += `<text x="58" y="${y + 20}" fill="${p.col}" font-size="11.5" font-weight="700">${p.k}: ${p.a}</text>`;
+        out += `<text x="58" y="${y + 37}" fill="${T.muted}" font-size="10">${p.l}</text>`;
+      });
+
+      const rx = 552;
+      out += `<rect x="${rx}" y="${by}" width="${bw}" height="${bh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${by + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Nhảy vọt NPV8% Sau thuế (100% Dự án vs. 50% LUMI)</text>`;
+      const npv = [
+        { k: "Kịch bản Cơ sở ($4,60/lb Cu | $3.300 Au | IRR 14,8%)", tot: 9.5, half: 4.75, col: T.c1 },
+        { k: "Kịch bản Giá Giao ngay ($6,00/lb Cu | $5.000 Au | IRR 25,5%)", tot: 28.8, half: 14.4, col: T.success }
+      ];
+      npv.forEach((n, i) => {
+        const y = by + 48 + i * 84;
+        out += `<text x="${rx + 18}" y="${y + 12}" fill="${T.fg}" font-size="10" font-weight="700">${n.k}</text>`;
+        const w1 = (n.tot / 32) * (bw - 40);
+        out += `<rect x="${rx + 18}" y="${y + 18}" width="${w1}" height="24" rx="4" fill="${n.col}" class="interactive-node" data-tip="NPV8% 100%: $${n.tot}B | Phần 50% của LUMI: $${n.half}B"/>`;
+        out += `<text x="${w1 > 190 ? rx + 26 : rx + 24 + w1}" y="${y + 34}" fill="${w1 > 190 ? '#ffffff' : n.col}" font-size="10.5" font-weight="700">100%: $${n.tot}B  (50% LUMI: $${n.half}B)</text>`;
+      });
+      out += `<text x="${rx + 18}" y="${by + bh - 14}" fill="${T.success}" font-size="10" font-weight="700">Ở kịch bản Spot, riêng 50% Vicuña ($14,4B) ≈ toàn bộ vốn hóa hiện tại (~144 tỷ SEK)</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    function renderD5(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BIẾN ĐỘNG GIÁ 52 TUẦN LUMI (172,55 SEK) &amp; KHUNG KỊCH BẢN 12 THÁNG</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Chiết khấu -42,8% từ đỉnh 52W (301,80 SEK) · Trailing P/E ~9,8x · Mục tiêu đồng thuận IB ~297 SEK (+72%)</text>`;
+
+      const tx = 28, ty = 68, tw = 1024, th = 286;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const pMin = 120, pMax = 325;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 58);
+      const splitX = tx + 490;
+
+      [145, 158.45, 172.55, 237.5, 297, 301.8].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 28}" y1="${y}" x2="${tx + tw - 256}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4"/>`;
+      });
+
+      const pts = [
+        [tx + 54, py(301.80), "Đỉnh 52W: 301,80 SEK", T.muted],
+        [tx + 175, py(242), "Lo ngại CapEx Vicuña", T.warning],
+        [tx + 295, py(188), "04/11: Bão Caserones", T.c1],
+        [tx + 390, py(158.45), "Đáy 52W: 158,45 SEK", T.error],
+        [splitX, py(172.55), "Cuối T11: 172,55 SEK", T.primary]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.5"/>`;
+      pts.forEach((p, i) => {
+        out += `<circle cx="${p[0]}" cy="${p[1]}" r="4.5" fill="${p[3]}" stroke="${T.bgPage}" stroke-width="1.5"/>`;
+        const dy = (i === 3 || i === 4) ? 16 : -10;
+        out += `<text x="${p[0]}" y="${p[1] + dy}" text-anchor="middle" fill="${p[3]}" font-size="9.5" font-weight="700">${p[2]}</text>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 14}" stroke="${T.muted}" stroke-dasharray="4,4"/>`;
+      const endX = tx + tw - 266;
+      const targets = [
+        { p: 297, label: "ĐỒNG THUẬN IB: ~297 SEK (+72%)", col: T.success, pillY: py(306) - 11 },
+        { p: 280, label: "BULL: 270-310 SEK (+56%-80%)", col: T.c6, pillY: py(274) - 11 },
+        { p: 237.5, label: "BASE CASE: 220-255 SEK (+27%-48%)", col: T.primary, pillY: py(236) - 11 },
+        { p: 172.55, label: "THỊ GIÁ HIỆN TẠI: 172,55 SEK (9,8x)", col: T.c4, pillY: py(176) - 11 },
+        { p: 145, label: "BEAR: 135-155 SEK (-10%-22%)", col: T.error, pillY: py(144) - 11 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(172.55)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="246" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.4" font-weight="700">${tg.label}</text>`;
+      });
+
+      const by = 370;
+      const kpis = [
+        { k: "Trailing P/E (Nasdaq Stockholm)", v: "9,8x - 9,9x", s: "Định giá thấp giữa đỉnh chu kỳ đồng", col: T.success },
+        { k: "Chiết khấu từ Đỉnh 52W", v: "-42,8%", s: "Đỉnh 301,80 → 172,55 (Đáy 158,45 SEK)", col: T.error },
+        { k: "Đồng thuận Phân tích (12T)", v: "~297 SEK", s: "Dải định giá các IB: 259 - 340 SEK", col: T.primary },
+        { k: "Vị thế Tiền mặt Ròng (Q3)", v: "+$237 Triệu", s: "Nợ dài hạn $0 | Sẵn sàng cho Vicuña", col: T.c4 }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="114" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 26}" fill="${T.muted}" font-size="10.8" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 64}" fill="${c.col}" font-size="22" font-weight="700">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 94}" fill="${T.muted}" font-size="9.8">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    function renderD6(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MA TRẬN 6 RỦI RO TRỌNG YẾU &amp; WATCHLIST LUMI (2026-2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Rủi ro tập trung vào chu kỳ giá đồng, quy mô CapEx Vicuña &amp; thời tiết cao nguyên Andes - không nằm ở đòn bẩy nợ</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 414;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Bản đồ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 100;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Ngắn hạn (Q4/26 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Trung &amp; Dài hạn (2027 - 2030)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="600">Trung-Cao</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.72, y: 0.20, r: 23, col: T.error, short: "CapEx Vicuña $3,55B", desc: "Đội vốn Stage 1 hoặc rủi ro thu xếp vốn 2027-2029" },
+        { id: "R2", x: 0.36, y: 0.20, r: 22, col: T.error, short: "Đỉnh giá Đồng $6,85", desc: "Điều chỉnh chu kỳ giá đồng về dưới $4,50/lb" },
+        { id: "R3", x: 0.24, y: 0.42, r: 19, col: T.warning, short: "Bão tuyết Andes", desc: "Super El Niño tại Caserones ($65,9M chi phí chờ)" },
+        { id: "R4", x: 0.76, y: 0.48, r: 18, col: T.c4, short: "Chile / RIGI Argentina", desc: "Thuế tài nguyên, lao động và chính sách ngoại hối" },
+        { id: "R5", x: 0.38, y: 0.68, r: 16, col: T.c6, short: "Tỷ giá USD/SEK", desc: "SEK tăng giá làm giảm lợi nhuận quy đổi trên sàn Stockholm" },
+        { id: "R6", x: 0.62, y: 0.68, r: 16, col: T.warning, short: "Chi phí C1 & Hàm lượng", desc: "Chi phí năng lượng, nước khử muối tại Chile & hàm lượng quặng" }
+      ];
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="700">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="600">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 414;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Vách đá CapEx Vicuña Stage 1 ($3,55B phần 50%)", line: "Ngưỡng xấu: Đội vốn >15-20% hoặc phát sinh kế hoạch phát hành cổ phần" },
+        { id: "R2", col: T.error, title: "Điều chỉnh từ Đỉnh giá Đồng ($6,85/lb)", line: "Ngưỡng xấu: Giá đồng rơi dưới $4,50/lb thu hẹp FCF tài trợ xây mỏ" },
+        { id: "R3", col: T.warning, title: "Thời tiết cực đoan Andes (Caserones / Vicuña)", line: "Ngưỡng xấu: Tái diễn dừng mỏ kéo dài hoặc tiếp tục hạ guidance 2027" },
+        { id: "R4", col: T.c4, title: "Chính sách Chile / Khung RIGI Argentina", line: "Ngưỡng xấu: Thay đổi điều khoản thuế/tỷ giá hoặc đình công mỏ" },
+        { id: "R5", col: T.c6, title: "Biến động Tỷ giá USD/SEK (Sàn Stockholm)", line: "Ngưỡng xấu: SEK mạnh lên dưới 8,8 SEK/USD kéo giảm giá mục tiêu SEK" },
+        { id: "R6", col: T.warning, title: "Chi phí tiền mặt C1 (Guidance $1,95-$2,15/lb)", line: "Ngưỡng xấu: C1 vọt trên $2,30/lb do hàm lượng giảm hoặc thiếu tín dụng vàng" }
+      ];
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 60;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="52" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 30}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="700">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 19}" fill="${T.fg}" font-size="11" font-weight="700">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 38}" fill="${T.muted}" font-size="9.8">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 315) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 90) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 510;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* INTERACTIVE SIMULATOR LUMI */
+    const simState = { locked: false };
+    const simInputs = [
+      ["rng-price", "sim-price"],
+      ["rng-shares", "sim-shares"],
+      ["rng-cu-price", "sim-cu-price"],
+      ["rng-c1", "sim-c1"],
+      ["rng-vol", "sim-vol"],
+      ["rng-fx", "sim-fx"],
+      ["rng-ev-mult", "sim-ev-mult"],
+      ["rng-vicuna-nav", "sim-vicuna-nav"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const price = Math.max(0.1, parseFloat(document.getElementById("sim-price").value) || 172.55);
+      const shares = Math.max(10, parseFloat(document.getElementById("sim-shares").value) || 851.0);
+      const cuPrice = parseFloat(document.getElementById("sim-cu-price").value) || 5.50;
+      const c1 = parseFloat(document.getElementById("sim-c1").value) || 2.05;
+      const vol = parseFloat(document.getElementById("sim-vol").value) || 300;
+      const fx = parseFloat(document.getElementById("sim-fx").value) || 9.80;
+      const evMult = parseFloat(document.getElementById("sim-ev-mult").value) || 6.5;
+      const vicunaNav = parseFloat(document.getElementById("sim-vicuna-nav").value) || 6.5;
+
+      const lbsM = vol * 2.20462;
+      const marginPerLb = Math.max(0.2, cuPrice - c1);
+      const ebitdaM = lbsM * marginPerLb * 0.90;
+      const fcfPreVicuna = ebitdaM * 0.72 - 585;
+      const evOpsB = (ebitdaM / 1000) * evMult;
+      const equityUSDB = evOpsB + vicunaNav + 0.237;
+      const targetSEK = (equityUSDB * 1000 * fx) / shares;
+      const upside = ((targetSEK - price) / price) * 100;
+
+      document.getElementById("lbl-price").textContent = fmtNum(price, 2) + " SEK";
+      document.getElementById("lbl-shares").textContent = fmtNum(shares, 1) + "M";
+      document.getElementById("lbl-cu-price").textContent = "$" + fmtNum(cuPrice, 2) + "/lb";
+      document.getElementById("lbl-c1").textContent = "$" + fmtNum(c1, 2) + "/lb";
+      document.getElementById("lbl-vol").textContent = Math.round(vol) + " kt";
+      document.getElementById("lbl-fx").textContent = fmtNum(fx, 2);
+      document.getElementById("lbl-ev-mult").textContent = fmtNum(evMult, 2).replace(/,00$/, ",0") + "x";
+      document.getElementById("lbl-vicuna-nav").textContent = "$" + fmtNum(vicunaNav, 2) + "B";
+
+      document.getElementById("kpi-ebitda").textContent = "$" + Math.round(ebitdaM).toLocaleString("de-DE") + "M";
+      document.getElementById("kpi-ebitda-sub").textContent = "Biên gộp: $" + fmtNum(marginPerLb, 2) + "/lb trên " + Math.round(vol) + " kt";
+
+      const fcfEl = document.getElementById("kpi-fcf");
+      fcfEl.textContent = (fcfPreVicuna >= 0 ? "$" : "-$") + Math.abs(Math.round(fcfPreVicuna)).toLocaleString("de-DE") + "M";
+      fcfEl.className = "sim-kpi-val " + (fcfPreVicuna >= 500 ? "text-pos" : (fcfPreVicuna >= 0 ? "text-warn" : "text-neg"));
+      document.getElementById("kpi-fcf-sub").textContent = "Sau ~$585M CapEx 3 mỏ hiện hữu";
+
+      document.getElementById("kpi-target").textContent = fmtNum(targetSEK, 2) + " SEK";
+      document.getElementById("kpi-target-sub").textContent = "Vốn hóa SOTP: $" + fmtNum(equityUSDB, 2) + "B (Net Cash $0,24B)";
+
+      const upEl = document.getElementById("kpi-upside");
+      upEl.textContent = (upside >= 0 ? "+" : "") + fmtNum(upside, 1) + "%";
+      upEl.className = "sim-kpi-val " + (upside >= 0 ? "text-pos" : "text-neg");
+      document.getElementById("kpi-upside-sub").textContent = "Từ thị giá " + fmtNum(price, 2) + " SEK";
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base55") {
+          setSimValues({ "cu-price": 5.50, c1: 2.05, vol: 300, fx: 9.80, "ev-mult": 6.5, "vicuna-nav": 6.5 });
+        } else if (p === "spot685") {
+          setSimValues({ "cu-price": 6.85, c1: 2.01, vol: 300, fx: 9.80, "ev-mult": 6.5, "vicuna-nav": 10.0 });
+        } else if (p === "bear44") {
+          setSimValues({ "cu-price": 4.40, c1: 2.15, vol: 285, fx: 9.40, "ev-mult": 5.5, "vicuna-nav": 3.5 });
+        } else if (p === "super70") {
+          setSimValues({ "cu-price": 6.50, c1: 2.00, vol: 315, fx: 10.00, "ev-mult": 7.0, "vicuna-nav": 12.0 });
+        }
+      });
+    });
+
+    document.getElementById("btn-lock-sim").addEventListener("click", () => {
+      simState.locked = !simState.locked;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = simState.locked;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = simState.locked ? "Đã khóa thông số nền" : "Khóa thông số nền";
+      b.classList.toggle("btn-active", simState.locked);
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      simState.locked = false;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = false;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = "Khóa thông số nền";
+      b.classList.remove("btn-active");
+      setSimValues({ price: 172.55, shares: 851, "cu-price": 5.50, c1: 2.05, vol: 300, fx: 9.80, "ev-mult": 6.5, "vicuna-nav": 6.5 });
+    });
+
+    function renderLegend(T) {
+      const W = 1080, H = 540;
+      let out = `<text x="28" y="32" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ - LUNDIN MINING (LUMI)</text>`;
+      out += `<text x="28" y="50" fill="${T.muted}" font-size="11.2">Nhóm Lynch: Cyclical (Đồng) + Asset Play (Vicuña) | Composite: 7,7/10 | Net Cash +$237M vs. CapEx $3,55B</text>`;
+
+      const lx = 28, ly = 68, lw = 510, lh = 448;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Thẻ Điểm 6 Huyền Thoại (Composite: 7,7 / 10)</text>`;
+
+      const scores = [
+        { name: "Benjamin Graham (Survival & Forensic)", val: 7.8, note: "Net Cash +$237M ($0 nợ dài hạn), 9T FCF $1,2B; trừ $65,9M bão Caserones", col: T.primary },
+        { name: "Philip Fisher (5-10Y & Scuttlebutt)", val: 8.6, note: "Vicuña >70 năm (50/50 BHP), khung RIGI Argentina, $395M CapEx sớm 2026", col: T.success },
+        { name: "Warren Buffett (Moat & Capital Alloc)", val: 7.6, note: "C1 $2,01/lb nhờ tín dụng vàng + mua lại $62M NCIB vùng chiết khấu -42,8%", col: T.c3 },
+        { name: "Charlie Munger (Inversion & Bias)", val: 7.3, note: "Cảnh giác bẫy P/E 9,8x tại đỉnh đồng $6,85/lb & đội vốn Andes $3,55B", col: T.c4 },
+        { name: "Irving Fisher (PV & Forecast Humility)", val: 6.7, note: "NPV8% Vicuña nhảy 3x ($9,5B -> $28,8B) theo giá đồng & giả định WACC", col: T.warning },
+        { name: "Peter Lynch (Cyclical + Asset Play | GARP)", val: 8.1, note: "Cảnh báo P/E 9,8x đỉnh đồng; 50% Vicuña $4,75B-$14,4B + Net Cash $0,28/cp", col: T.c6 }
+      ];
+
+      scores.forEach((s, i) => {
+        const y = ly + 44 + i * 64;
+        const bw = (s.val / 10) * (lw - 110);
+        out += `<g class="interactive-node" data-tip="${esc(s.name + ': ' + s.val.toFixed(1).replace('.', ',') + '/10 - ' + s.note)}">`;
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="11" font-weight="700">${esc(s.name)}</text>`;
+        out += `<text x="${lx + lw - 18}" y="${y + 12}" text-anchor="end" fill="${s.col}" font-size="12" font-weight="800">${s.val.toFixed(1).replace(".", ",")}/10</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${lw - 32}" height="16" rx="4" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${bw}" height="16" rx="4" fill="${s.col}"/>`;
+        out += `<text x="${lx + 16}" y="${y + 47}" fill="${T.muted}" font-size="9.5">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 556, ry = 68, rw = 496, rh = 448;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="700">2. Munger Inversion, Lynch Sell Rule &amp; Lằn Ranh Đỏ</text>`;
+
+      const items = [
+        { tag: "KHÔNG MUA #1", title: "Ảo giác P/E 9,8x tại Đỉnh giá Đồng ($6,85/lb)", desc: "Nếu đồng lùi về <$4,50/lb, FCF co hẹp đúng lúc bước vào chu kỳ CapEx lớn", col: T.error },
+        { tag: "KHÔNG MUA #2", title: "Vách đá CapEx Vicuña ($3,55B GĐ1 / $9,05B 3 GĐ)", desc: "Nguy cơ đội vốn trên cao nguyên Andes hoặc phát hành cổ phiếu pha loãng", col: T.error },
+        { tag: "KHÔNG MUA #3", title: "Thời tiết Caserones ($65,9M), RIGI & Tỷ giá USD/SEK", desc: "Bão tuyết Super El Niño, đình công Chile & rủi ro quy đổi SEK (Div yield ~0,7%)", col: T.warning },
+        { tag: "LYNCH SELL", title: "Cyclical + Asset Play: Chốt khi P/E mở rộng & Định giá đủ", desc: "Bán dần ở Bull 270-310 SEK / IB ~297 SEK hoặc khi Vicuña phản ánh vào giá", col: T.c6 },
+        { tag: "LẰN RANH ĐỎ", title: "Ngưỡng Phủ Quyết Định Lượng (Falsification)", desc: "Cu <$4,50/lb + pha loãng CP | Đội vốn Vicuña >15%-20% | C1 >$2,30/lb", col: T.c4 }
+      ];
+
+      items.forEach((it, idx) => {
+        const cy = ry + 42 + idx * 78;
+        out += `<g class="interactive-node" data-tip="${esc(it.tag + ' - ' + it.title + ': ' + it.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="68" rx="6" fill="${T.bgPage}" stroke="${it.col}" stroke-width="1.2"/>`;
+        out += `<rect x="${rx + 22}" y="${cy + 9}" width="98" height="18" rx="4" fill="${it.col}"/>`;
+        out += `<text x="${rx + 71}" y="${cy + 21.5}" text-anchor="middle" fill="#ffffff" font-size="9.2" font-weight="800">${esc(it.tag)}</text>`;
+        out += `<text x="${rx + 128}" y="${cy + 22}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(it.title)}</text>`;
+        out += `<text x="${rx + 22}" y="${cy + 47}" fill="${T.muted}" font-size="9.6">${esc(it.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "lumi-sankey-q3-2026.png"],
+        ["svg-d2", "lumi-mines-capex-2026.png"],
+        ["svg-d3", "lumi-netcash-9m2026.png"],
+        ["svg-d4", "lumi-vicuna-bhp-roadmap.png"],
+        ["svg-d5", "lumi-valuation-scenarios.png"],
+        ["svg-d6", "lumi-risk-matrix-q3-2026.png"],
+        ["svg-legend", "lumi-legend-audit-scorecard.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

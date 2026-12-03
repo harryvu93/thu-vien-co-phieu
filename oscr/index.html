@@ -1,0 +1,2181 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oscar Health (OSCR): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 10px;
+      margin: 14px 0 18px;
+    }
+    @media (max-width: 820px) {
+      .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    .pmpm-item {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 19px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+      border-bottom: 1px solid var(--border-strong);
+      padding-bottom: 12px;
+    }
+    .sim-tab-btn {
+      padding: 8px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+    .sim-tab-btn.active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 96px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled, input[type="range"]:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 21px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+    .sim-note {
+      margin-top: 12px;
+      padding: 10px 14px;
+      border-radius: 8px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .dcf-subgrid {
+      display: grid;
+      grid-template-columns: 1.35fr 1fr;
+      gap: 14px;
+      margin-top: 16px;
+    }
+    @media (max-width: 880px) {
+      .dcf-subgrid { grid-template-columns: 1fr; }
+    }
+    .dcf-panel {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 14px;
+      overflow-x: auto;
+    }
+    .dcf-panel h5 { margin: 0 0 10px; font-size: 13px; color: var(--fg); }
+    .cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; text-align: center; }
+    .cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 700; text-align: center; }
+    .cell-neg { background: var(--error-soft); color: var(--error); font-weight: 700; text-align: center; }
+    .cell-base { outline: 2px solid var(--primary); outline-offset: -2px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">OSCR · NYSE</span>
+        <span class="brand-title">Oscar Health, Inc. - Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="print-pdf-btn" class="btn" type="button">In / Lưu PDF</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 9 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#exec-summary">Tóm tắt Điều hành</a></li>
+        <li><a href="#sec-1">1. Lịch sử 6 Năm, Q3/26 &amp; PMPM</a></li>
+        <li><a href="#sec-2">2. Mùa vụ Q1-Q4, OCF $3,5B &amp; Vốn</a></li>
+        <li><a href="#sec-3">3. Hào AI Oswell &amp; Chiến lược 2027</a></li>
+        <li><a href="#sec-4">4. Người đứng đầu, Ban ĐH &amp; Quản trị</a></li>
+        <li><a href="#sec-5">5. Định giá 4 Phương pháp &amp; Peers</a></li>
+        <li><a href="#sim-oscr" class="toc-sub">5.5. Mô hình DCF &amp; Độ nhạy MLR</a></li>
+        <li><a href="#sec-6">6. Ma trận 6 Rủi ro &amp; Watchlist</a></li>
+        <li><a href="#sec-7">7. Góc nhìn Độc lập &amp; Đọc Offline</a></li>
+        <li><a href="#legend-audit">8. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>OSCAR HEALTH (NYSE: OSCR): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Doanh thu Q3 bùng nổ +72% lên $5,14B, nâng Guidance EBIT 2026 lần thứ 3 ($850M-$950M) và OCF 9T đạt $3,50B - nhưng thị giá $27,20 (P/E ~10-11x) vẫn chiết khấu 29% từ đỉnh vì ký ức cú sốc FY25 (-$443M), ẩn số OEP 2027 &amp; cấu trúc Controlled Company (Class B 20:1)</p>
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 01/12/2026</span>
+          <span class="chip">OSCR: ~$27,20 (52W: $10,69 - $38,50)</span>
+          <span class="chip">Vốn hóa: ~$8,41B CB / ~$9,25B PL</span>
+          <span class="chip">Vốn CSH: $2,226B (BVPS $6,55 PL)</span>
+          <span class="chip">Giá trị Hợp lý 4 PP: $33,50 - $37,50</span>
+          <span class="chip">Phố Wall: $36,21-$37,00 (&gt;60% Hold)</span>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="exec-summary" class="section-card">
+        <h2>Tóm tắt Điều hành &amp; Thẻ điểm Tổ chức (Executive Summary)</h2>
+        <p>
+          <strong>Oscar Health, Inc. (NYSE: <code>OSCR</code>)</strong> bước vào cuối năm 2026 với nền tảng tài chính mạnh nhất từ khi niêm yết: doanh thu Q3/2026 tăng <strong>+72% YoY lên $5,14 tỷ</strong>, <strong>2.691.885 hội viên (+27% YoY)</strong>, SG&amp;A lập đáy kỷ lục <strong>14,0%</strong> nhờ trợ lý AI <code>Oswell</code> (hợp tác OpenAI), và nâng dự báo EBIT cả năm 2026 lên <strong>$850M - $950M</strong> (lần nâng thứ 3 trong năm). Tuy nhiên, khác với báo cáo tóm tắt thông thường, nhà đầu tư tổ chức cần đặt bước nhảy vọt này cạnh 4 thực tế cân bằng: (1) cú sốc lỗ ròng <strong>-$443,2M năm 2025</strong>, (2) khoản <strong>+$250M Risk Adjustment</strong> trong Q3, (3) cấu trúc cổ phần <strong>Dual-Class 20:1</strong> tập trung quyền lực vào nhóm Joshua Kushner / Thrive Capital, và (4) sự khác biệt giữa dòng tiền nổi ($3,50B OCF) với lợi nhuận phân phối thực tế.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Trụ cột Đánh giá</th>
+                <th>Điểm Số</th>
+                <th>Chỉ số Thực chứng (Q3/26 &amp; 10-Q)</th>
+                <th>Luận điểm Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Tăng trưởng &amp; Quy mô</strong></td><td class="text-pos">9,0 / 10</td><td>DT Q3 $5,14B (+72%); 2,69M hội viên</td><td>Động cơ tăng trưởng nhanh nhất nhóm ACA; mở rộng +24% lên 713 hạt năm 2027</td></tr>
+              <tr><td><strong>Hiệu quả Chi phí &amp; AI</strong></td><td class="text-pos">8,5 / 10</td><td>MLR 84,0% | SG&amp;A 14,0% | Combined 98,0%</td><td><code>Oswell</code> (OpenAI) &amp; <code>+Oscar</code> nén SG&amp;A từ 19,1% (FY24) → 14,0%</td></tr>
+              <tr><td><strong>Pháo đài Vốn &amp; Nợ</strong></td><td class="text-pos">8,5 / 10</td><td>Tiền &amp; ĐT ~$9,0B | Vốn dư $1,4B | Equity $2,23B</td><td>$0 nợ rút Revolver $475M; tất toán nốt $35M trái phiếu chuyển đổi 31/12/2026</td></tr>
+              <tr><td><strong>Quản trị &amp; Cổ đông nhỏ</strong></td><td class="text-warn">6,0 / 10</td><td>Class B 20 phiếu (~67-75% quyền bầu) | CP PL 346,5M</td><td>CEO Mark Bertolini xuất sắc, nhưng Controlled Company &amp; độ pha loãng cao tạo chiết khấu</td></tr>
+              <tr class="row-highlight"><td>Định giá 4 Phương pháp</td><td class="text-pos">Hấp dẫn (+23-38%)</td><td>DCF $35,15 | P/B $31,5-39,5 | Peers $32,5-37,5 | SOTP $35-36,9</td><td>Khung giá trị hợp lý $33,50-$37,50 vs. $27,20 (Beta 2,18-2,51; cần giữ kỷ luật OEP 2027)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 1: 6-YEAR HISTORY & PMPM -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Lịch sử Tài chính 6 Năm (FY22-FY28E), Cú sốc FY25 &amp; Kinh tế Đơn vị PMPM</h2>
+        <p>
+          Lịch sử 6 năm cho thấy lý do Phố Wall vừa ghi nhận năng lực tái cấu trúc của CEO Mark Bertolini, vừa dè chừng tính chu kỳ của bệnh suất ACA (thể hiện qua tỷ lệ <strong>&gt;60% khuyến nghị Hold</strong> dù P/E chỉ ~10-11x):
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Năm Tài chính</th>
+                <th>Tổng Doanh thu</th>
+                <th>Hội viên (Cuối kỳ)</th>
+                <th>MLR (%)</th>
+                <th>SG&amp;A (%)</th>
+                <th>EBIT (HĐKD)</th>
+                <th>Lợi nhuận Ròng</th>
+                <th>Adj. EBITDA</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>FY2022 (Thực tế)</strong></td><td>-</td><td>-</td><td>-</td><td>-</td><td>-</td><td class="text-neg">-$606,3M</td><td>-</td></tr>
+              <tr><td><strong>FY2023 (Thực tế)</strong></td><td>$5,86 tỷ</td><td>-</td><td>Cao (chuyển tiếp)</td><td>G&amp;A ~$339,7M</td><td>-</td><td class="text-neg">-$270,7M</td><td>-</td></tr>
+              <tr><td><strong>FY2024 (Năm đầu có lãi)</strong></td><td>$9,18 tỷ (+56,5%)</td><td>~1,68 triệu</td><td>81,7%</td><td>19,1%</td><td class="text-pos">+$57,3M</td><td class="text-pos">+$25,4M</td><td class="text-pos">+$199,2M</td></tr>
+              <tr><td><strong>FY2025 (Cú sốc ACA Reset)</strong></td><td>$11,70 tỷ (+27,5%)</td><td>~2,04 triệu</td><td class="text-neg">87,4%</td><td>17,5%</td><td class="text-neg">-$396,4M</td><td class="text-neg">-$443,2M</td><td class="text-neg">-$279,8M</td></tr>
+              <tr class="row-highlight"><td>FY2026E (Guidance nâng lần 3)</td><td>$19,0B - $19,3B</td><td>2,69M (Q3)</td><td class="text-pos">80,5-81,5%</td><td class="text-pos">15,1-15,6%</td><td class="text-pos">+$850M-$950M</td><td class="text-pos">~$800M-$890M</td><td>-</td></tr>
+              <tr><td><strong>FY2027E (Đồng thuận Phố Wall)</strong></td><td>$21,09B - $21,57B</td><td>Mở rộng 713 hạt</td><td>-</td><td>-</td><td>Mục tiêu &gt;5%</td><td class="text-pos">EPS $2,45-$2,55</td><td>-</td></tr>
+              <tr><td><strong>FY2028E (Đồng thuận Phố Wall)</strong></td><td>Hướng tới ~$26,0B</td><td>ACA + ICHRA</td><td>-</td><td>-</td><td>Mở rộng đòn bẩy</td><td>-</td><td>-</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>1.1. Kinh tế Đơn vị theo Hội viên/Tháng (PMPM - Q3/2026, ~8,08 triệu Member-Months)</h3>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>Doanh thu PMPM</small><strong style="color:var(--primary)">~$636</strong><span>Cốt lõi ~$605 + $31 Risk Adj.</span></div>
+          <div class="pmpm-item"><small>Bồi thường Y tế (MLR 84%)</small><strong style="color:var(--error)">-$534</strong><span>Giảm 450 bps YoY nhờ tái định giá</span></div>
+          <div class="pmpm-item"><small>Biên Gộp Y tế PMPM</small><strong style="color:var(--c6)">+$102</strong><span>Đệm chi trả chi phí vận hành</span></div>
+          <div class="pmpm-item"><small>Chi phí SG&amp;A (14%)</small><strong style="color:var(--warning)">-$89</strong><span>Đáy lịch sử nhờ <code>Oswell</code> AI</span></div>
+          <div class="pmpm-item"><small>EBIT Q3 PMPM</small><strong style="color:var(--success)">+$22</strong><span>+$178M EBIT trên 2,69M hội viên</span></div>
+        </div>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Báo cáo Thu nhập Q3/2026 (Sankey) &amp; Kinh tế Đơn vị PMPM</div>
+              <h4 class="diagram-title">Dòng chảy $5,14B Doanh thu (gồm +$250M Risk Adj.) → $178,0M EBIT (+$22 PMPM) &amp; $167,3M LN Ròng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','oscr-sankey-pmpm-q3-2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','oscr-sankey-pmpm-q3-2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Chu kỳ 6 Năm (FY23-FY28E) &amp; Tính mùa vụ ACA Q1-Q4/2026</div>
+              <h4 class="diagram-title">Từ cú sốc FY25 (-$443M) đến bật tăng FY26 (+$900M EBIT) &amp; Đường cong MLR mùa vụ Q1→Q4</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','oscr-6yr-seasonality.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','oscr-6yr-seasonality.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: SEASONALITY, CASH FLOW QUALITY & BALANCE SHEET -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Tính mùa vụ Q1-Q4, Chất lượng Dòng tiền ($3,50B OCF) &amp; Pháo đài Vốn</h2>
+        <ul>
+          <li><strong>Bóc tách Chất lượng Dòng tiền Hoạt động (9T/2026 OCF = $3,50 tỷ vs. $423M cùng kỳ 2025):</strong> Con số OCF $3,50 tỷ rất ấn tượng nhưng nhà phân tích định giá <strong>không được nhầm lẫn toàn bộ là Free Cash Flow tự do</strong>. Trong $3,50 tỷ đó, lợi nhuận ròng kế toán 9 tháng đóng góp <strong>$1,21 tỷ</strong>; phần chênh lệch <strong>~$2,29 tỷ</strong> là <em>dòng tiền nổi (insurance float)</em> phát sinh từ phí thu trước, dự phòng IBNR và khoản phải trả Risk Adjustment khi quy mô hội viên tăng +27% YoY. Đây là lý do định giá bảo hiểm phải dùng <strong>Distributable Earnings (FCFE)</strong> chứ không dùng OCF thô.</li>
+          <li><strong>Tính mùa vụ Q4/2026E (-$321M đến -$421M EBIT hàm ý):</strong> 9T/2026 đã ghi nhận <strong>$1.270,7M EBIT</strong> (Q1: +$704,1M | Q2: +$388,6M | Q3: +$178,0M) so với Guidance cả năm $850M-$950M. Việc Q4 lỗ hàm ý là toán học cấu trúc của bảo hiểm ACA (hội viên đã vượt trần <em>deductible</em> nên MLR Q4 vọt lên ~90%+, cộng chi phí OEP).</li>
+          <li><strong>Pháo đài Bảng cân đối &amp; Vốn chủ sở hữu (30/09/2026 Form 10-Q):</strong> Vốn chủ sở hữu đạt <strong>$2.225,8 triệu</strong> (tăng gấp &gt;2 lần từ $1.027,0M; BVPS $7,20 cơ bản / $6,55 pha loãng). Tổng tiền mặt &amp; đầu tư toàn tập đoàn đạt <strong>~$9,0 tỷ</strong> ($4,47B tiền mặt + $4,46B đầu tư; 9T giải ngân ròng $1,8B vào trái phiếu). Vốn pháp định tại các công ty con bảo hiểm đạt <strong>$2,3 tỷ</strong> (gồm <strong>~$1,4 tỷ vốn thặng dư</strong>), thanh khoản công ty mẹ đạt <strong>~$360M</strong> + <strong>$475M Revolver ($0 rút)</strong>, và tất toán sạch <strong>$35M Trái phiếu chuyển đổi 2031</strong> vào 31/12/2026.</li>
+        </ul>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Bảng Cân đối Kế toán &amp; Phân tách Chất lượng OCF 9T/2026</div>
+              <h4 class="diagram-title">~$9,0B Tiền &amp; ĐT · $2,23B Vốn CSH · $1,4B Vốn dư RBC &amp; Tách biệt $1,21B LN Ròng vs. $2,29B Float trong $3,50B OCF</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','oscr-balance-cashflow-q3.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','oscr-balance-cashflow-q3.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: AI MOAT & 2027 STRATEGY -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Hào Kinh tế AI (<code>Oswell</code> / <code>+Oscar</code>) &amp; Chiến lược Hậu Trợ cấp ACA 2027</h2>
+        <p>
+          Sự khác biệt cốt lõi giúp Oscar Health đạt tỷ lệ SG&amp;A <strong>14,0%</strong> trong Q3/2026 (nén gần 510 bps so với 19,1% năm 2024) nằm ở kiến trúc công nghệ tự xây dựng chứ không phải cắt giảm nhân sự cơ học:
+        </p>
+        <ul>
+          <li><strong>Trợ lý Y tế Cá nhân <code>Oswell</code> (Hợp tác OpenAI - Chuẩn HIPAA):</strong> Khác với chatbot trả lời chung chung, <code>Oswell</code> kết nối trực tiếp vào cơ sở dữ liệu yêu cầu bồi thường, hồ sơ bệnh án, chứng từ EOB, đơn thuốc và lịch sử Care Guides của từng hội viên 24/7. Nhờ vậy, hội viên tự kiểm tra hóa đơn, tìm bác sĩ đúng tuyến chi phí thấp và kiểm tra tương tác thuốc ngay trên ứng dụng - giảm chi phí vận hành/chăm sóc khách hàng trên mỗi hội viên.</li>
+          <li><strong>4 Trụ cột Hậu hết hạn Trợ cấp ACA 2027 (OEP 01/11/2026 - 15/01/2027):</strong> Khi trợ cấp tăng cường (enhanced APTCs) hết hạn cuối 2025 làm thị trường ACA chung đối mặt rủi ro co cụm, Oscar chọn mở rộng <strong>+24% lên 713 hạt / 21 bang</strong> (thêm South Carolina, mở sâu Ohio), nâng giá <strong>~14%</strong>, tung các gói ngách biên cao (<strong>RetireEase</strong> tuổi 55-64, <strong>HelloMeno</strong> mãn kinh, tiểu đường, hen/COPD, CKM), và đẩy mạnh kênh doanh nghiệp <strong>ICHRA (<em>CHOICE Arrangement</em>)</strong> tại AZ, FL, NJ, TX, OH để hút tệp lao động khỏe mạnh.</li>
+        </ul>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 4 / Kiến trúc Hào AI (Oswell / +Oscar) &amp; 4 Trụ cột Tăng trưởng 2027</div>
+              <h4 class="diagram-title">AI Nén SG&amp;A (19,1% → 14,0%) · Mở rộng 713 Hạt (+24%) · +14% Định phí &amp; Động cơ Phản chu kỳ ICHRA</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','oscr-ai-moat-strategy-2027.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','oscr-ai-moat-strategy-2027.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: LEADERSHIP, BOARD & CORPORATE GOVERNANCE -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Người đứng đầu, Ban Điều hành, Hội đồng Quản trị &amp; Cấu trúc Dual-Class (20:1)</h2>
+        <p>
+          Bước ngoặt lợi nhuận của <code>OSCR</code> gắn liền với việc hội tụ dàn lãnh đạo kỳ cựu từ <strong>Aetna, Kaiser Permanente, Capital One, CVS Health và Bộ Y tế Mỹ (HHS)</strong>, đặt trên nền tảng sở hữu kiểm soát bởi nhóm sáng lập <strong>Joshua Kushner / Thrive Capital</strong>:
+        </p>
+
+        <div class="callout">
+          <strong>Chân dung Người đứng đầu - CEO Mark T. Bertolini (sinh 1956, 70 tuổi | nhậm chức từ 04/2023):</strong><br/>
+          Cựu President/Chairman/CEO của <strong>Aetna (2007-2018)</strong> - người dẫn dắt thương vụ sáp nhập lịch sử <strong>$69 tỷ vào CVS Health</strong> - trước khi giữ chức Đồng CEO quỹ phòng hộ lớn nhất thế giới <strong>Bridgewater Associates (2022-2023)</strong> và từng làm Chủ tịch HĐQT <strong>Verizon Communications</strong>.<br/>
+          <strong>Cam kết lợi ích ("Skin-in-the-Game" 2026):</strong> Tháng 03/2026 nhận gói giữ chân 3 năm trị giá <strong>~$45 triệu</strong> (50% RSU + 50% PSU gắn chặt hiệu suất TSR); tháng 04/2026 tự bỏ tiền mua khớp lệnh <strong>~$11,9 triệu</strong> trên sàn. Dù có bán tự động theo kế hoạch Rule 10b5-1 (~$35,8M) để nộp thuế khi PSU đáo hạn, ông vẫn đang nắm giữ <strong>~7,75 triệu cổ phiếu (~$210 triệu tại giá $27,20)</strong>. <em>Điểm cần theo dõi: Rủi ro kế nhiệm khi ông bước sang tuổi 70 (ứng viên sáng giá nội bộ: Janet Liang).</em>
+        </div>
+
+        <h3>4.1. Hồ sơ Ban Điều hành Cấp cao (Full C-Suite Roster)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhân sự &amp; Chức vụ</th>
+                <th>Tiểu sử &amp; Dấu ấn Trước đây</th>
+                <th>Vai trò Chiến lược tại Oscar Health</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight"><td>Mark T. Bertolini<br/><small>Chief Executive Officer</small></td><td>Cựu Chủ tịch/CEO <strong>Aetna</strong> (thương vụ $69B CVS); cựu Đồng CEO <strong>Bridgewater</strong>; cựu Chủ tịch <strong>Verizon</strong></td><td>Xoay trục có lãi, định hướng AI/ICHRA; sở hữu ~7,75M cp (~$210M); gói 2026 gắn TSR</td></tr>
+              <tr><td><strong>R. Scott Blackley</strong><br/><small>Chief Financial Officer (08/2023)</small></td><td>Cựu <strong>CFO Capital One Financial</strong> (2016-2021) &amp; Controller; từng giữ vị trí cấp cao tại <strong>Fannie Mae, SEC, KPMG</strong></td><td>Kiến trúc sư pháo đài $9B tiền/đầu tư, $1,4B vốn dư RBC &amp; xóa sạch $35M TP chuyển đổi</td></tr>
+              <tr><td><strong>Janet Liang</strong><br/><small>President of Oscar Insurance (EVP)</small></td><td>&gt;30 năm ngành y tế; <strong>18 năm tại Kaiser Permanente</strong> (cựu <strong>Group President &amp; COO Care Delivery</strong> đến 02/2025)</td><td>Điều hành lõi bảo hiểm &amp; mạng lưới bệnh viện/MLR; <strong>ứng viên kế nhiệm CEO hàng đầu</strong></td></tr>
+              <tr><td><strong>Steve Kelmar</strong><br/><small>Chief Strategy Officer</small></td><td>Cựu <strong>Chief of Staff &amp; EVP Chiến lược Aetna</strong>; SVP <strong>CVS Health</strong>; lãnh đạo <strong>Novartis, Medtronic</strong>; cựu <strong>Trợ lý Bộ trưởng HHS</strong></td><td>Chiến lược mở rộng 713 hạt, đối ngoại chính sách Washington / CMS / ACA</td></tr>
+              <tr><td><strong>Adam McAnaney</strong><br/><small>Chief Legal Officer</small></td><td>Cựu <strong>General Counsel Signify Health</strong>; cựu <strong>VP Legal &amp; Secretary Aetna</strong>; cựu luật sư M&amp;A tại <strong>Sullivan &amp; Cromwell</strong></td><td>Tuân thủ SEC, cấp phép bảo hiểm 21 bang, cấu trúc giao dịch vốn &amp; quản trị</td></tr>
+              <tr><td><strong>Rebecca Krouse</strong><br/><small>Chief People Officer</small></td><td>Lãnh đạo chiến lược nhân sự &amp; phát triển tổ chức công nghệ y tế</td><td>Tuyển dụng kỹ sư AI/dữ liệu &amp; mở rộng quy mô vận hành phục vụ 2,69M hội viên</td></tr>
+              <tr><td><strong>Mario Schlosser</strong><br/><small>Đồng sáng lập, HĐQT &amp; Cố vấn AI</small></td><td>Cựu CEO sáng lập &amp; Chủ tịch Công nghệ/CTO (gói thù lao cũ ~$7,3M/năm)</td><td>Giữa 2026 chuyển sang Cố vấn AI (<code>Oswell</code>): lương cắt về <strong>$370K/năm, cắt thưởng &amp; CP mới</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>4.2. Hội đồng Quản trị (2026 Refresh) &amp; Cấu trúc Quản trị</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhóm Thành viên HĐQT (2026)</th>
+                <th>Họ tên &amp; Vai trò</th>
+                <th>Trạng thái / Ủy ban &amp; Đóng góp Chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Chủ tịch HĐQT (Độc lập)</strong></td><td><strong>Siddhartha Sankaran</strong> <em>(từ giữa 2026)</em></td><td class="text-pos">Independent Chair (NYSE/SEC) · Cựu CFO AIG, giám sát rủi ro vốn &amp; định phí</td></tr>
+              <tr><td><strong>Phó Chủ tịch &amp; Kiểm soát</strong></td><td><strong>Joshua Kushner</strong> <em>(Thrive Capital)</em></td><td class="text-warn">Non-Independent · Nắm quyền chi phối ~67%-75% biểu quyết qua Class B (20:1)</td></tr>
+              <tr><td><strong>Thành viên Nội bộ / Sáng lập</strong></td><td><strong>Mark Bertolini</strong> (CEO) &amp; <strong>Mario Schlosser</strong></td><td>Non-Independent · Gắn kết trực tiếp điều hành kinh doanh và công nghệ lõi</td></tr>
+              <tr><td><strong>Ủy ban Giám sát Độc lập</strong></td><td><strong>Laura Lang</strong> · <strong>Vanessa A. Wittman</strong> · <strong>David Plouffe</strong> · <strong>Bill Gassen</strong></td><td>Phủ các ủy ban Kiểm toán, Thù lao &amp; Đề cử (kết hợp tài chính, bệnh viện &amp; chính sách công)</td></tr>
+              <tr class="row-highlight"><td>Bổ nhiệm Mới Cuối 2026</td><td><strong>Tomer Cohen</strong> · <strong>Eric Larsen</strong> · <strong>Rajat Taneja</strong></td><td>Tăng cường chiều sâu sản phẩm số, thanh toán/fintech và AI ở cấp HĐQT</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>1. Cấu trúc Dual-Class &amp; Quy chế "Controlled Company"</h4>
+            <p><strong>Class A (<code>OSCR</code>):</strong> 1 phiếu/cp. <strong>Class B:</strong> 20 phiếu/cp do nhóm <strong>Joshua Kushner / Thrive Capital</strong> và đồng sáng lập nắm giữ (~67%-75% quyền biểu quyết). Giúp giữ tầm nhìn dài hạn qua cú sốc FY25 nhưng tạo chiết khấu cho cổ đông thiểu số.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>2. Pha loãng Cổ phần (346,5M) &amp; Rủi ro Giao dịch High-Beta</h4>
+            <p>Cổ phiếu pha loãng tăng từ <strong>259,27M (Q3/25)</strong> lên <strong>346,46M (Q3/26)</strong> khi có lãi kích hoạt quyền chọn/SBC/chuyển đổi (xóa $35M Notes 2031 cuối 2026 giúp hãm đà). <strong>Beta 5Y: 2,18-2,51 | Short Interest: ~17,68M cp (5,7%-6,9% float)</strong>.</p>
+          </div>
+        </div>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 5 / Lãnh đạo, Skin-in-the-Game CEO, Quyền biểu quyết 20:1 &amp; Thẻ điểm Quản trị</div>
+              <h4 class="diagram-title">Mark Bertolini (~$210M CP) &amp; Dàn C-Suite Aetna/Kaiser/Capital One · Quyền bầu Class B (~71%) &amp; 5 Trụ cột Quản trị</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d5','oscr-governance-ownership.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d5','oscr-governance-ownership.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: MULTI-METHOD VALUATION -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Định giá Doanh nghiệp Đa phương pháp (4 Mô hình, Ngang ngành &amp; Football Field)</h2>
+        <p>
+          Thay vì chỉ nhìn P/E đơn lẻ, bộ khung dưới đây định giá <code>OSCR</code> trên cơ sở <strong>340 triệu cổ phiếu pha loãng</strong> (thị giá <strong>$27,20</strong>, vốn hóa pha loãng <strong>~$9,25 tỷ</strong>, Vốn CSH <strong>$2,226 tỷ</strong>) bằng 4 phương pháp tổ chức chuẩn mực:
+        </p>
+
+        <h3>5.1. So sánh Ngang ngành Bảo hiểm Y tế Mỹ (Cuối 2026)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Doanh nghiệp (Mã)</th>
+                <th>Phân khúc Lõi</th>
+                <th>Forward P/E</th>
+                <th>EV / EBITDA</th>
+                <th>P / S</th>
+                <th>Bối cảnh Định giá &amp; Tăng trưởng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight"><td>Oscar Health (OSCR)</td><td>ACA Cá nhân &amp; ICHRA</td><td class="text-pos">~10,9x (TTM 9,9-11,4x)</td><td>~9,5-10,5x</td><td>~0,48x (PL)</td><td>DT Q3 +72% YoY; 2027E +10-13%; tất toán sạch nợ chuyển đổi</td></tr>
+              <tr><td><strong>Centene (CNC)</strong></td><td>Medicaid &amp; ACA</td><td>~9,4x - 12,4x</td><td>Bóp méo (~0x TTM)</td><td>~0,20x</td><td>Quy mô lớn nhất ACA/Medicaid; nâng EPS guidance nhưng tăng trưởng thấp</td></tr>
+              <tr><td><strong>Molina Healthcare (MOH)</strong></td><td>Medicaid / Medicare / ACA</td><td>~13,0x - 15,0x</td><td>~13,0x</td><td>&lt;0,30x</td><td>Biên lợi nhuận ổn định, hồi phục sau biến động chi phí y tế</td></tr>
+              <tr><td><strong>Elevance Health (ELV)</strong></td><td>Commercial / Blues</td><td>~14,3x</td><td>~9,0x</td><td>~0,40-0,50x</td><td>Đa dạng hóa cao cấp, cổ tức ổn định</td></tr>
+              <tr><td><strong>Alignment Health (ALHC)</strong></td><td>Tech-enabled Medicare Adv.</td><td>~17,0x (~46x TTM)</td><td>~12,8x</td><td>~0,22x (Fwd)</td><td>Insurtech tăng trưởng cao; đang chịu áp lực Star Rating &amp; điều tra</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 6 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 6 / So sánh Định giá Ngang ngành (OSCR vs. CNC, MOH, ELV, ALHC)</div>
+              <h4 class="diagram-title">OSCR tăng trưởng vượt trội (+72% DT Q3) nhưng Forward P/E (~10,9x) đang chiết khấu so với MOH (13-15x) &amp; ELV (14,3x)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','oscr-peer-valuation.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','oscr-peer-valuation.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+
+        <h3>5.2. Tổng hợp Định giá 4 Phương pháp &amp; Đồng thuận Phố Wall (Football Field)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Phương pháp Định giá</th>
+                <th>Giả định Cốt lõi (trên 340M CP pha loãng)</th>
+                <th>Dải Giá trị Hợp lý</th>
+                <th>Trung tâm / Ghi chú</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1. FCFE / Distributable DCF (5 Năm)</strong></td><td>CAPM <code>Ke=12,5%</code>, <code>g=3,5%</code>, giữ lại 15% vốn RBC, cộng $1,0B vốn dư</td><td>$28,50 - $43,80</td><td class="text-pos"><strong>$35,15</strong> (+29,2% vs. $27,20)</td></tr>
+              <tr><td><strong>2. Justified P/B (Residual Income)</strong></td><td>ROE chuẩn hóa 28%-32%, <code>Ke=12,5%</code>, <code>g=3,5%</code> trên BVPS 2027E (~$10,2-11,5)</td><td>$31,50 - $39,50</td><td class="text-pos">Justified P/B ~2,7x-3,2x</td></tr>
+              <tr><td><strong>3. So sánh Peer Forward P/E</strong></td><td>Áp dụng bội số trung vị nhóm MOH/ELV (13,0x-15,0x) × EPS 2027E $2,50</td><td>$32,50 - $37,50</td><td class="text-pos">Trung tâm $35,00</td></tr>
+              <tr><td><strong>4. Sum-of-the-Parts (SOTP)</strong></td><td>Lõi BH ($29,41) + Vốn dư RBC ($3,09 @ 0,75x) + Quyền chọn ICHRA/AI ($2,50-$4,41)</td><td>$35,00 - $36,91</td><td class="text-pos">Tổng $11,90B - $12,55B</td></tr>
+              <tr class="row-highlight"><td>Tổng hợp Phố Wall &amp; Tổ chức</td><td>27-30% Mua · &gt;60% Giữ · ~10% Bán (Phân bổ đồng thuận thận trọng)</td><td><strong>$27,00 - $49,00</strong></td><td class="text-pos"><strong>TB Phố Wall: $36,21-$37,00</strong> (Hợp lý: $33,5-$37,5)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 7 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 7 / Biểu đồ Định giá Football Field (4 Phương pháp vs. Thị giá $27,20)</div>
+              <h4 class="diagram-title">So sánh Dải Giá trị Hợp lý từ DCF, Justified P/B, Peers, SOTP &amp; Mục tiêu Phố Wall ($36,21-$37,00)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d7','oscr-valuation-football-field.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d7','oscr-valuation-football-field.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d7" class="svg-container"></div>
+        </div>
+
+        <!-- DUAL-TAB INTERACTIVE WORKBENCH -->
+        <div id="sim-oscr" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">5.5. Bàn làm việc Định giá Tương tác (2 Chế độ: Độ nhạy Vận hành &amp; Mô hình DCF 5 Năm)</div>
+              <h4 class="diagram-title">Tự kiểm chứng Định giá <code>OSCR</code> theo MLR/SG&amp;A hoặc Chiết khấu Dòng tiền Vốn chủ (FCFE DCF)</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-lock-sim" class="btn" type="button">Khóa thông số nền</button>
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định</button>
+            </div>
+          </div>
+
+          <div class="sim-tabs">
+            <button id="tab-btn-ops" class="sim-tab-btn active" type="button">1. Độ nhạy MLR / SG&amp;A &amp; P/E</button>
+            <button id="tab-btn-dcf" class="sim-tab-btn" type="button">2. Định giá Doanh nghiệp: DCF (FCFE 5 Năm) &amp; Justified P/B</button>
+          </div>
+
+          <!-- TAB 1: OPS SENSITIVITY -->
+          <div id="tab-ops" class="tab-pane active">
+            <div class="sim-presets">
+              <button class="btn sim-preset-btn" data-preset="base" type="button">FY26E Guidance Base</button>
+              <button class="btn sim-preset-btn" data-preset="bull27" type="button">2027E &gt;5% Margin Bull</button>
+              <button class="btn sim-preset-btn" data-preset="bear" type="button">Morbidity Bear (Post-APTC)</button>
+              <button class="btn sim-preset-btn" data-preset="stress" type="button">Ex-Risk-Adj Stress</button>
+            </div>
+
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label for="sim-price">
+                  <span>Thị giá OSCR hiện tại ($)</span>
+                  <span id="lbl-price">$27,20</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-price" type="range" min="10" max="55" step="0.10" value="27.20" />
+                  <input id="sim-price" class="sim-num" type="number" min="5" max="100" step="0.10" value="27.20" />
+                </div>
+                <small>Áp dụng chung cho cả Tab 1 và Tab 2 DCF (bị khóa khi bật "Khóa thông số nền").</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-shares">
+                  <span>Số cổ phiếu pha loãng (Triệu cp)</span>
+                  <span id="lbl-shares">340M</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-shares" type="range" min="280" max="400" step="1" value="340" />
+                  <input id="sim-shares" class="sim-num" type="number" min="200" max="500" step="1" value="340" />
+                </div>
+                <small>9T/2026: 339,28M PL (Q3: 346,46M PL vs. 309,34M CB). Đồng bộ sang mô hình DCF.</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-rev">
+                  <span>Doanh thu cả năm giả định ($ Tỷ)</span>
+                  <span id="lbl-rev">$19,15B</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-rev" type="range" min="14.0" max="28.0" step="0.05" value="19.15" />
+                  <input id="sim-rev" class="sim-num" type="number" min="10.0" max="40.0" step="0.05" value="19.15" />
+                </div>
+                <small>Guidance FY26E: $19,0B - $19,3B (2027E đồng thuận: ~$21,3B).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-mlr">
+                  <span>Medical Loss Ratio - MLR (%)</span>
+                  <span id="lbl-mlr">81,0%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-mlr" type="range" min="76.0" max="88.0" step="0.1" value="81.0" />
+                  <input id="sim-mlr" class="sim-num" type="number" min="70.0" max="95.0" step="0.1" value="81.0" />
+                </div>
+                <small>Guidance FY26E: 80,5% - 81,5% (FY25 từng tăng lên 87,4%).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-sga">
+                  <span>SG&amp;A Expense Ratio (%)</span>
+                  <span id="lbl-sga">15,3%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-sga" type="range" min="12.0" max="18.5" step="0.1" value="15.3" />
+                  <input id="sim-sga" class="sim-num" type="number" min="10.0" max="25.0" step="0.1" value="15.3" />
+                </div>
+                <small>Guidance FY26E: 15,1% - 15,6% (Q3/26 lập đáy 14,0% nhờ AI <code>Oswell</code>).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-other">
+                  <span>Thu nhập đầu tư / ĐC ròng (% DT)</span>
+                  <span id="lbl-other">+1,0%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-other" type="range" min="-2.0" max="3.0" step="0.1" value="1.0" />
+                  <input id="sim-other" class="sim-num" type="number" min="-5.0" max="6.0" step="0.1" value="1.0" />
+                </div>
+                <small>Chênh lệch giữa (100% − Combined Ratio) và Biên EBIT (lãi đầu tư ~$9B).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-tax">
+                  <span>Thuế suất &amp; Tài chính ròng (%)</span>
+                  <span id="lbl-tax">6,0%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-tax" type="range" min="0.0" max="25.0" step="0.5" value="6.0" />
+                  <input id="sim-tax" class="sim-num" type="number" min="0.0" max="35.0" step="0.5" value="6.0" />
+                </div>
+                <small>9T/2026: LN ròng $1.208M / EBIT $1.271M ≈ khấu trừ ròng ~5%-6%.</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="sim-pe">
+                  <span>Bội số P/E Mục tiêu (x)</span>
+                  <span id="lbl-pe">14,0x</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-pe" type="range" min="6.0" max="25.0" step="0.5" value="14.0" />
+                  <input id="sim-pe" class="sim-num" type="number" min="4.0" max="40.0" step="0.5" value="14.0" />
+                </div>
+                <small>Trung vị nhóm MOH/ELV là 13,0x - 15,0x.</small>
+              </div>
+            </div>
+
+            <div class="sim-kpis">
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">EBIT &amp; Biên Hoạt động</div>
+                <div id="out-ebit" class="sim-kpi-val">$900M (4,7%)</div>
+                <div id="out-ebit-sub" class="sim-kpi-sub">Combined Ratio: 96,3%</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">LN Ròng &amp; EPS Pha loãng</div>
+                <div id="out-ni" class="sim-kpi-val">$846M ($2,49)</div>
+                <div id="out-ni-sub" class="sim-kpi-sub">Trên 340M cổ phiếu pha loãng</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Giá Mục tiêu &amp; Upside</div>
+                <div id="out-target" class="sim-kpi-val text-pos">$34,84 (+28,1%)</div>
+                <div id="out-target-sub" class="sim-kpi-sub">Tại P/E 14,0x vs. thị giá $27,20</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Forward P/E &amp; Vốn hóa PL</div>
+                <div id="out-pe" class="sim-kpi-val">10,9x</div>
+                <div id="out-pe-sub" class="sim-kpi-sub">Vốn hóa pha loãng: $9,25B</div>
+              </div>
+            </div>
+            <div id="sim-sensitivity-note" class="sim-note"></div>
+          </div>
+
+          <!-- TAB 2: 5Y FCFE DCF & JUSTIFIED P/B -->
+          <div id="tab-dcf" class="tab-pane">
+            <div class="sim-presets">
+              <button class="btn dcf-preset-btn" data-dcf="base" type="button">Base DCF (CAGR 13,5% | Ke 12,5%)</button>
+              <button class="btn dcf-preset-btn" data-dcf="cons" type="button">Thận trọng Post-APTC (CAGR 7,5% | Ke 13,5%)</button>
+              <button class="btn dcf-preset-btn" data-dcf="bull" type="button">Lạc quan ICHRA + AI (CAGR 17,0% | Ke 11,5%)</button>
+            </div>
+
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label for="dcf-cagr">
+                  <span>Tăng trưởng Doanh thu 5 Năm CAGR (%)</span>
+                  <span id="lbl-dcf-cagr">13,5%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-cagr" type="range" min="4.0" max="22.0" step="0.5" value="13.5" />
+                  <input id="dcf-cagr" class="sim-num" type="number" min="0.0" max="35.0" step="0.5" value="13.5" />
+                </div>
+                <small>Từ nền FY26E $19,15B → FY28E đồng thuận ~$26B hàm ý CAGR ~16% giai đoạn đầu.</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="dcf-margin">
+                  <span>Biên EBIT Mục tiêu Năm 5 (FY30E, %)</span>
+                  <span id="lbl-dcf-margin">5,5%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-margin" type="range" min="2.5" max="8.0" step="0.1" value="5.5" />
+                  <input id="dcf-margin" class="sim-num" type="number" min="1.0" max="12.0" step="0.1" value="5.5" />
+                </div>
+                <small>Từ 4,7% (FY26E) tiến dần lên mục tiêu quản trị &gt;5% (FY27-FY30E).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="dcf-retain">
+                  <span>Giữ lại Vốn Pháp định RBC (% LN Ròng)</span>
+                  <span id="lbl-dcf-retain">15,0%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-retain" type="range" min="5.0" max="35.0" step="1.0" value="15.0" />
+                  <input id="dcf-retain" class="sim-num" type="number" min="0.0" max="50.0" step="1.0" value="15.0" />
+                </div>
+                <small>Phần LN giữ lại tại công ty con để đáp ứng tỷ lệ vốn an toàn RBC khi mở rộng hội viên.</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="dcf-ke">
+                  <span>Chi phí Vốn chủ CAPM - Ke (%)</span>
+                  <span id="lbl-dcf-ke">12,5%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-ke" type="range" min="9.5" max="16.5" step="0.25" value="12.5" />
+                  <input id="dcf-ke" class="sim-num" type="number" min="7.0" max="22.0" step="0.25" value="12.5" />
+                </div>
+                <small>Rf 4,2% + Beta điều chỉnh 1,50 × ERP 5,5% ≈ 12,5% (tăng lên 13,5-14,5% để phản ánh rủi ro OEP).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="dcf-g">
+                  <span>Tăng trưởng Vĩnh viễn Terminal g (%)</span>
+                  <span id="lbl-dcf-g">3,5%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-g" type="range" min="1.5" max="5.0" step="0.25" value="3.5" />
+                  <input id="dcf-g" class="sim-num" type="number" min="0.0" max="6.0" step="0.25" value="3.5" />
+                </div>
+                <small>Nên giữ ≤ tăng trưởng GDP danh nghĩa dài hạn của Mỹ (3,0% - 4,0%).</small>
+              </div>
+
+              <div class="sim-field">
+                <label for="dcf-excess">
+                  <span>Cộng giá trị Vốn Thặng dư hiện hữu ($B)</span>
+                  <span id="lbl-dcf-excess">$1,00B</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-excess" type="range" min="0.0" max="1.40" step="0.05" value="1.00" />
+                  <input id="dcf-excess" class="sim-num" type="number" min="0.0" max="2.0" step="0.05" value="1.00" />
+                </div>
+                <small>Tổng vốn dư tại công ty con là $1,4B; áp dụng thận trọng $1,0B do cần bang duyệt cổ tức.</small>
+              </div>
+
+              <div class="sim-field" style="grid-column: 1 / -1;">
+                <label for="dcf-roe">
+                  <span>ROE Chuẩn hóa Dài hạn cho Mô hình Justified P/B (%)</span>
+                  <span id="lbl-dcf-roe">30,0%</span>
+                </label>
+                <div class="sim-row">
+                  <input id="rng-dcf-roe" type="range" min="15.0" max="42.0" step="0.5" value="30.0" />
+                  <input id="dcf-roe" class="sim-num" type="number" min="10.0" max="50.0" step="0.5" value="30.0" />
+                </div>
+                <small>Vốn CSH hiện tại $2,226B (FY26E ROE ~38%); khi vốn CSH tích lũy lên ~$3,9B (BVPS ~$11,5), ROE chuẩn hóa ~28-32%.</small>
+              </div>
+            </div>
+
+            <div class="sim-kpis">
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Giá trị Hợp lý FCFE DCF</div>
+                <div id="dcf-out-fair" class="sim-kpi-val text-pos">$35,15</div>
+                <div id="dcf-out-fair-sub" class="sim-kpi-sub">Vốn hóa DCF: $11,95B (340M CP)</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Biên An toàn vs. $27,20</div>
+                <div id="dcf-out-mos" class="sim-kpi-val text-pos">+29,2%</div>
+                <div id="dcf-out-mos-sub" class="sim-kpi-sub">Định giá thị trường đang chiết khấu</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Justified P/B &amp; Giá Hợp lý</div>
+                <div id="dcf-out-pb" class="sim-kpi-val">2,94x ($33,86)</div>
+                <div id="dcf-out-pb-sub" class="sim-kpi-sub">Trên BVPS tích lũy FY27E (~$11,50)</div>
+              </div>
+              <div class="sim-kpi">
+                <div class="sim-kpi-label">Tỷ trọng PV(Terminal Value)</div>
+                <div id="dcf-out-tv-share" class="sim-kpi-val">63,1%</div>
+                <div id="dcf-out-tv-sub" class="sim-kpi-sub">PV(FCFE 5Y) vs. PV(TV) + Vốn dư</div>
+              </div>
+            </div>
+
+            <div class="dcf-subgrid">
+              <div class="dcf-panel">
+                <h5>Bảng Dự phóng FCFE 5 Năm (FY26E - FY30E, ĐV: Triệu USD)</h5>
+                <table>
+                  <thead>
+                    <tr><th>Năm</th><th>DT ($B)</th><th>Biên EBIT</th><th>LN Ròng</th><th>Giữ RBC</th><th>FCFE</th><th>PV(FCFE)</th></tr>
+                  </thead>
+                  <tbody id="dcf-proj-body"></tbody>
+                </table>
+              </div>
+              <div class="dcf-panel">
+                <h5>Ma trận Độ nhạy DCF: Ke × g (USD / CP Pha loãng)</h5>
+                <table id="dcf-sensitivity-table"></table>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: RISK MATRIX -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Ma trận 6 Rủi ro Trọng yếu &amp; Danh sách Theo dõi OEP 2027</h2>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Rủi ro Cốt lõi</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Chỉ báo Cảnh báo Cần Theo dõi (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>R1</strong></td><td>Bệnh suất cao &amp; Co hẹp ACA hậu hết hạn trợ cấp (OEP 2027)</td><td class="text-neg">Rất cao | Q4/26 - Q1/27</td><td>Số liệu chốt OEP (sau 15/01/27) sụt mạnh hoặc lặp lại MLR &gt;85% như FY25</td></tr>
+              <tr><td><strong>R2</strong></td><td>Đảo chiều Risk Adjustment (+$250M trong Q3/2026)</td><td class="text-neg">Cao | Ngắn-Trung hạn</td><td>Thanh quyết toán CMS giữa năm 2027 chuyển thành khoản phải trả</td></tr>
+              <tr><td><strong>R3</strong></td><td>Xác minh hồ sơ CMS &amp; Lạm phát chi phí y tế &gt;14%</td><td class="text-warn">Trung-Cao | Năm 2027</td><td>Tỷ lệ mất hiệu lực hợp đồng tăng hoặc MLR Q1-Q2/27 tăng &gt;150 bps YoY</td></tr>
+              <tr><td><strong>R4</strong></td><td>Độ lệch Thanh khoản HoldCo ($360M) vs. Công ty con ($2,3B)</td><td class="text-warn">Trung bình | Năm 2027</td><td>Bang hạn chế phê duyệt chia cổ tức từ công ty con bảo hiểm về HoldCo</td></tr>
+              <tr><td><strong>R5</strong></td><td>Quản trị Dual-Class (20:1) &amp; Pha loãng cổ phần (346,5M)</td><td class="text-warn">Trung-Cao | Dài hạn</td><td>Class B áp đặt thương vụ bất lợi hoặc SBC tiếp tục tăng nhanh hơn DT</td></tr>
+              <tr><td><strong>R6</strong></td><td>Biến động cực lớn (Beta 2,18-2,51 | Short 5,7-6,9% | 52W $10,7-$38,5)</td><td class="text-neg">Cao | Liên tục</td><td>Rung lắc 20-30% quanh tin chính sách; tránh dùng đòn bẩy margin quá cao</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 8 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 8 / Ma trận 6 Rủi ro (Gồm Quản trị &amp; High Beta) &amp; Watchlist OEP 2027</div>
+              <h4 class="diagram-title">Bản đồ Mức độ Tác động vs. Xác suất &amp; 6 Điểm Kích hoạt Cảnh báo OSCR (2026-2027)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d8','oscr-risk-matrix-2027.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d8','oscr-risk-matrix-2027.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d8" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: INDEPENDENT VIEW & OFFLINE -->
+      <section id="sec-7" class="section-card">
+        <h2>7. Góc nhìn Độc lập, Chiến lược Giải ngân &amp; Đọc Dự phòng Offline</h2>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>1. Định giá đã phản ánh cả chiết khấu OEP lẫn Quản trị</h4>
+            <p>Vùng giá $27,20 (P/E ~10,9x FY26E) đang thấp hơn 20%-35% so với dải giá trị hợp lý $33,50-$37,50 từ cả 4 phương pháp (FCFE DCF, Justified P/B, Peers, SOTP). Cửa tăng lớn nhưng cần chất xúc tác OEP 2027.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--success);">
+            <h4>2. Kỷ luật vốn &amp; Hào AI đang chứng minh bằng số thực</h4>
+            <p>Việc xóa sạch $35M trái phiếu chuyển đổi cuối 2026, cắt thưởng cổ phiếu của cựu CTO và duy trì SG&amp;A 14% nhờ <code>Oswell</code> cho thấy đội ngũ Mark Bertolini vận hành cực kỳ nghiêm túc.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>3. Không nhầm $3,50B OCF với dòng tiền phân phối &amp; Lỗ mùa vụ Q4</h4>
+            <p>Nhà đầu tư chỉ nên định giá trên FCFE/Distributable Earnings (~$720M-$1,17B/năm), đồng thời chuẩn bị tâm lý cho khoản lỗ mùa vụ Q4/2026 (-$321M đến -$421M) đã nằm trong Guidance.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>4. Kỷ luật giải ngân với cổ phiếu Beta &gt;2,2</h4>
+            <p>Với biên độ 52W $10,69-$38,50 và Short Interest ~6-7%, nên chia nhiều đợt giải ngân theo 2 mốc xác thực: (1) số liệu OEP 2027 sau 15/01/2027 và (2) BCTC Q4/2026 tháng 02/2027; hạn chế dùng margin.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Đọc Dự phòng Offline (Không cần Netlify):</strong> Toàn bộ nội dung, 9 sơ đồ SVG và Bàn làm việc Định giá (Độ nhạy MLR + Mô hình FCFE DCF 5 Năm) nằm gọn trong 1 tệp <code>index.html</code> độc lập (0 kết nối CDN ngoài). Bạn có thể mở trực tiếp trên trình duyệt máy tính, đọc bản sao <code>oscar_q3_fy26_report.md</code>, hoặc bấm <strong>"In / Lưu PDF"</strong> ngay trên thanh công cụ.
+        </div>
+      </section>
+
+      <!-- SECTION 8: 6-LEGEND VALUE INVESTING AUDIT -->
+      <section id="legend-audit" class="section-card">
+        <h2>8. Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Legend Equity Audit)</h2>
+        <p>
+          Đánh giá <code>OSCR</code> tại vùng giá <strong>$27,20</strong> (vốn hóa pha loãng ~$9,25B trên 340M cổ phiếu; Q3/26 là 346,46M cp) dưới lăng kính độc lập của 6 bậc thầy đầu tư: <strong>Benjamin Graham, Philip Fisher, Warren Buffett, Charlie Munger, Irving Fisher và Peter Lynch</strong> - tách bạch hoàn toàn dữ liệu kiểm chứng trên Form 10-Q với giả định dự phóng và luận điểm phản đề.
+        </p>
+
+        <h3>8.1. Tách bạch Kỷ luật: Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Form 10-Q &amp; Filings)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Doanh thu &amp; Chi phí Q3/26:</strong> $5,14B (+72% YoY), 2.691.885 hội viên (+27% YoY); MLR 84,0%, SG&amp;A 14,0%, Combined Ratio 98,0%; EBIT +$178,0M, LN ròng +$167,3M.</td>
+                <td>MLR FY26E đạt 80,5%-81,5%, SG&amp;A 15,1%-15,6%, EBIT đạt $850M-$950M và giữ biên EBIT 2027E &gt;5% (FY30E 5,5%).</td>
+                <td>Q3 hưởng lợi <strong>+$250M Risk Adjustment</strong> (+$31 PMPM); nếu tách khoản này, lợi nhuận thuần Q3 gần hòa vốn, gợi nhắc bài học MLR vọt lên 87,4% ở FY25 (-$443,2M).</td>
+              </tr>
+              <tr>
+                <td><strong>Dòng tiền &amp; Vốn (30/09/26):</strong> 9T OCF $3,50B gồm $1,21B LN ròng và ~$2,29B float; Tiền &amp; ĐT ~$9,0B; Vốn CSH $2,226B; Vốn dư RBC ~$1,4B; HoldCo $360M + $475M Revolver ($0 rút); xóa $35M Notes 31/12/26.</td>
+                <td>Giữ lại 15% lợi nhuận ròng cho tăng trưởng RBC, công ty con chia cổ tức đều về HoldCo; cộng $1,0B vốn dư vào FCFE DCF (<code>Ke=12,5%</code>, <code>g=3,5%</code>).</td>
+                <td>Cơ chế rút cổ tức từ công ty con bảo hiểm về HoldCo ($360M) phụ thuộc phê duyệt bang; Risk Adjustment là trò chơi tổng bằng 0 và có thể đảo chiều thành khoản phải trả giữa 2027.</td>
+              </tr>
+              <tr>
+                <td><strong>Quản trị &amp; Cấu trúc Vốn:</strong> Dual-Class 20:1 (Joshua Kushner / Thrive Capital kiểm soát ~67%-75% quyền bầu); CP pha loãng tăng từ 259,3M (Q3/25) lên 346,5M (Q3/26); CEO Mark Bertolini (70 tuổi) giữ ~7,75M cp (~$210M).</td>
+                <td>Thị trường tái định giá từ ~10,9x Forward P/E lên 13x-15x (trung vị MOH/ELV) sau khi OEP 2027 (chốt 15/01/27) chứng minh tăng trưởng bền nhờ tăng giá +14% và ICHRA.</td>
+                <td>Hết hạn enhanced APTCs cuối 2025 đẩy người trẻ/khỏe rời ACA sau OEP 2027; cộng pha loãng SBC và Beta 2,18-2,51 khiến cổ đông thiểu số Class A chịu rủi ro chiết khấu kéo dài.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Sống sót &amp; Kiểm toán Bảng cân đối (7,5/10)</h4>
+            <p><strong>Kiểm toán "Bộ xương" (Balance Sheet):</strong> Trên mặt nổi, <code>OSCR</code> sở hữu pháo đài tiền mặt và đầu tư ~$9,0B ($4,47B tiền mặt + $4,46B trái phiếu sinh lời), $2,3B vốn pháp định ($1,4B vốn dư RBC), $0 nợ rút trên hạn mức $475M và sạch nợ chuyển đổi sau khi tất toán $35M Notes 2031 ngày 31/12/2026. Vốn CSH đạt $2,226B (BVPS $7,20 cơ bản / $6,42-$6,55 pha loãng) nên P/B hiện tại ~4,15x không phải cổ phiếu "net-net", buộc nhà đầu tư dựa vào sức sinh lời và vốn dư.</p>
+            <p><strong>Kiểm toán "Dòng máu" (Recurring vs. One-off):</strong> Tuyệt đối không dùng OCF 9T $3,50B để định giá vì <strong>~$2,29B (65%) là insurance float</strong> (phí thu trước, dự phòng IBNR và phải trả Risk Adjustment). Lợi nhuận kế toán thực chỉ là $1,21B, và riêng Q3/26 ($167,3M LN ròng) phụ thuộc lớn vào khoản <strong>+$250M Risk Adjustment</strong> (+$31 PMPM). Thanh khoản HoldCo ở mức $360M đòi hỏi kiểm soát nghiêm ngặt tốc độ mở rộng 713 hạt.</p>
+            <p><strong>Biên an toàn &amp; Đòn bẩy:</strong> Tại $27,20 (P/E FY26E ~10,9x), biên an toàn ~23%-38% so với dải hợp lý $33,50-$37,50 là khá tốt nhưng chưa chống chịu hết kịch bản lặp lại FY25. Với Beta 5Y 2,18-2,51 và biên độ 52W $10,69-$38,50, nguyên tắc Graham cấm tuyệt đối dùng đòn bẩy margin làm mất quyền chờ đợi qua mùa OEP 2027.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>2. Philip Fisher - Sức mạnh 5-10 Năm, R&amp;D &amp; Scuttlebutt (8,0/10)</h4>
+            <p><strong>Hiệu suất R&amp;D &amp; Đòn bẩy Tái đầu tư:</strong> Khác với hãng bảo hiểm truyền thống chỉ cắt giảm nhân sự cơ học, trợ lý AI <code>Oswell</code> (tích hợp HIPAA BAA với OpenAI vào bệnh án, EOB, đơn thuốc) và nền tảng <code>+Oscar</code> đã nén SG&amp;A thực chất từ <strong>19,1% (FY24) -&gt; 17,5% (FY25) -&gt; 14,0% (Q3/26)</strong>. Việc mở rộng +24% lên 713 hạt/21 bang, gói ngách biên cao (<em>RetireEase</em>, <em>HelloMeno</em>) và kênh doanh nghiệp phản chu kỳ <strong>ICHRA</strong> tại AZ, FL, NJ, TX, OH mở ra dư địa tăng trưởng doanh thu tới ~$26B vào FY28E.</p>
+            <p><strong>Sự chính trực &amp; Năng lực Lãnh đạo:</strong> CEO Mark Bertolini (cựu CEO Aetna, dẫn dắt thương vụ $69B CVS; cựu Đồng CEO Bridgewater) giữ kỷ luật cực cao: công khai dự báo khoản lỗ mùa vụ Q4/26 (-$321M đến -$421M EBIT) thay vì tô hồng từng quý, bỏ tiền túi mua ~$11,9M cổ phiếu tháng 04/2026 (~7,75M cp / ~$210M), và đồng sáng lập Mario Schlosser tự nguyện chuyển sang cố vấn AI với lương cắt từ ~$7,3M xuống $370K/năm. Điểm trừ theo dõi là rủi ro kế nhiệm khi ông Bertolini bước sang tuổi 70 (ứng viên số 1: Janet Liang từ Kaiser Permanente).</p>
+            <p><strong>5 Câu hỏi Scuttlebutt (Phi MNPI):</strong> (1) <em>Khách hàng/Hội viên:</em> Tỷ lệ tự giải quyết hóa đơn và điều hướng bác sĩ qua <code>Oswell</code> có thực sự giúp giảm cuộc gọi tổng đài Care Guides mà không làm tụt điểm hài lòng NPS? (2) <em>Nhà cung cấp/Bệnh viện:</em> Các hệ thống bệnh viện tại 713 hạt (đặc biệt Ohio và South Carolina) đánh giá tốc độ thanh toán bồi thường và độ chặt mạng lưới của Oscar ra sao? (3) <em>Đối thủ (CNC/MOH/ELV):</em> Các hãng lớn có ghi nhận tình trạng mất tệp hội viên trẻ hoặc doanh nghiệp SMB chuyển sang ICHRA của Oscar không? (4) <em>Cựu nhân viên vận hành:</em> Áp lực kiểm soát MLR sau cú sốc FY25 có tạo ra ma sát trong quy trình phê duyệt trước (prior authorization)? (5) <em>Chuyên gia định phí/Chính sách:</em> Tác động thực tế của việc hết hạn enhanced APTCs lên tỷ lệ rời bỏ của nhóm thu nhập 150%-400% FPL sau mốc 15/01/2027 là bao nhiêu?</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>3. Warren Buffett - Bộ lọc Kép, Hào Kinh tế &amp; Phân bổ Vốn (6,5/10)</h4>
+            <p><strong>Chất lượng Doanh nghiệp &amp; Độ bền Hào (Lọc 1):</strong> Trong ngành bảo hiểm y tế cá nhân ACA, sản phẩm có tính hàng hóa cao và chịu chi phối lớn bởi quy định CMS; do đó Oscar không có hào kinh tế bất khả xâm phạm kiểu thương hiệu độc quyền. Hào thực chất của <code>OSCR</code> là <strong>lợi thế chi phí vận hành dẫn đầu nhờ công nghệ (SG&amp;A 14,0% vs. 19,1%)</strong> và trải nghiệm số giúp Combined Ratio đạt 98,0%. Tuy nhiên, sức mạnh định giá (+14% phí năm 2027) luôn bị thử thách bởi chu kỳ bệnh suất ngành như FY25 đã chứng minh.</p>
+            <p><strong>Phân bổ Vốn &amp; ROIC (Lọc 2):</strong> Ban lãnh đạo mới đạt điểm cao ở kỷ luật phân bổ vốn: cắt bỏ các bang thua lỗ năm 2023, giải ngân ròng $1,8B vào danh mục trái phiếu sinh lời (~$9B tiền &amp; ĐT), tránh các thương vụ M&amp;A phô trương, và tất toán dứt điểm $35M trái phiếu chuyển đổi 2031 cuối năm 2026 để hãm pha loãng. ROE kế toán 2026 đạt ~38% (trên nền vốn thấp), chuẩn hóa dài hạn ước 28%-32% trên vốn chủ tích lũy, hỗ trợ định giá hấp dẫn tại ~10,9x Forward P/E nếu kỷ luật bảo lãnh được giữ vững.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>4. Charlie Munger - Đa ngành, Thiên kiến &amp; Đảo ngược (7,0/10)</h4>
+            <p><strong>Mô hình Đa ngành (Latticework):</strong> <em>Kinh tế bảo hiểm</em> (trò chơi tổng bằng 0 của Risk Adjustment khiến +$250M Q3 dễ gây ảo giác); <em>Tâm lý &amp; Động cơ</em> (gói $45M 50% PSU gắn TSR giúp gắn kết CEO, nhưng cấu trúc Class B 20 phiếu/cp trao 67%-75% quyền kiểm soát cho Thrive Capital); <em>Hệ sinh thái chính sách</em> (trợ cấp ACA hết hạn tạo chọn lọc bất lợi khi người khỏe rời đi trước người bệnh).</p>
+            <p><strong>Thiên kiến Cần Cảnh giác:</strong> (1) <em>Thiên kiến Xác nhận &amp; Gần đây (Recency):</em> Nhìn 3 lần nâng guidance 2026 mà quên mất FY25 vừa lỗ -$443,2M; (2) <em>Bằng chứng Xã hội / Neo giá:</em> Neo vào đỉnh 52W $38,50 để coi $27,20 chắc chắn rẻ; (3) <em>Thiên kiến Tác động Động cơ:</em> Cổ phiếu pha loãng nhảy từ 259,3M lên 346,5M cho thấy chi phí SBC/chuyển đổi đáng kể khi có lãi.</p>
+            <p><strong>Đảo ngược ("Điều gì đảm bảo Thất bại?") - 4 Lý do KHÔNG NÊN MUA:</strong></p>
+            <ul>
+              <li><strong>Lý do 1 (Chọn lọc bất lợi hậu APTC):</strong> Nếu khách hàng trẻ/khỏe rút lui ồ ạt ở OEP 2027 (sau 15/01/27), MLR lặp lại ngưỡng 85%-87,4% sẽ xóa sạch toàn bộ lợi nhuận FY27E.</li>
+              <li><strong>Lý do 2 (Đảo chiều Risk Adjustment):</strong> Khoản +$250M Q3/26 chuyển thành khoản phải trả CMS giữa năm 2027, bóc trần biên lợi nhuận cốt lõi mỏng hơn kỳ vọng.</li>
+              <li><strong>Lý do 3 (Thế yếu Cổ đông Class A &amp; Pha loãng):</strong> Cổ đông nhỏ chỉ có 1 phiếu vs. 20 phiếu Class B (Controlled Company) và phải hấp thụ độ pha loãng lên 346,5M cổ phiếu.</li>
+              <li><strong>Lý do 4 (Rủi ro Kế nhiệm &amp; High Beta):</strong> CEO Bertolini (70 tuổi) nếu chuyển giao sớm hoặc vướng biến động chính sách Washington có thể kích hoạt sụt giảm 30%-40% trên cổ phiếu Beta 2,2-2,5.</li>
+            </ul>
+            <p><strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers):</strong> Thoát hoặc hạ tỷ trọng nếu: (a) số liệu chốt OEP sau 15/01/27 cho thấy hội viên ròng sụt giảm mạnh; (b) MLR năm 2027 vượt <strong>82,5%-83,0%</strong> bóp nghẹt mục tiêu EBIT &gt;5%; (c) thanh quyết toán CMS giữa 2027 đảo chiều âm lớn; hoặc (d) cổ phiếu pha loãng vượt 360M. <strong>Chốt chặn an toàn:</strong> Chia đợt giải ngân, tuyệt đối 0% margin.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>5. Irving Fisher - Toán học Hiện giá &amp; Khiêm tốn Dự báo (7,5/10):</strong> Mô hình FCFE DCF 5 năm định giá <code>OSCR</code> tại <strong>$35,15/cp</strong> (Ke 12,5%, g 3,5%, giữ lại 15% vốn RBC, cộng $1,0B vốn dư), tương đương +29,2% biên an toàn so với $27,20. Tuy nhiên, bài học của Irving Fisher cảnh báo rằng <strong>~63% tổng giá trị ($7.467M / $11.722M) nằm ở Giá trị Kết thúc (Terminal Value)</strong> sau năm 5. Chỉ cần thị trường nâng chi phí vốn chủ <code>Ke</code> từ 12,5% lên <strong>14,5%</strong> do bất ổn OEP 2027, giá trị hợp lý DCF rơi ngay về <strong>$25,75 - $27,65</strong> (xóa sạch biên an toàn). Do đó, $27,20 không phải "bẫy thanh khoản" nhưng đòi hỏi 2 chất xúc tác xác thực rõ ràng: chốt sổ OEP 2027 (sau 15/01/2027) và kiểm chứng lỗ mùa vụ Q4/26 nằm gọn trong -$321M đến -$421M (tháng 02/2027).
+        </div>
+
+        <div class="commentary-card" style="border-top-color: var(--c5); margin: 16px 0 20px;">
+          <h4>6. Peter Lynch - Phân loại 6 Nhóm, GARP/PEG &amp; 2-Minute Drill (8,0/10)</h4>
+          <p><strong>Phân loại Lynch: Fast Grower + Turnaround (Tăng trưởng nhanh + Xoay chuyển tình thế):</strong> Doanh thu Q3/2026 vọt <strong>+72% YoY lên $5,14B</strong> (2,69M hội viên, +27% YoY; mở rộng +24% lên 713 hạt/21 bang năm 2027), đồng thời hoàn tất cú xoay chuyển từ lỗ ròng <strong>-$606,3M (FY22)</strong> và cú sốc ACA <strong>-$443,2M (FY25, MLR 87,4%)</strong> sang quỹ đạo Guidance EBIT <strong>$850M-$950M (FY26E)</strong>.</p>
+          <p><strong>Kiểm toán GARP &amp; PEG Ratio:</strong> Tại $27,20, Forward P/E FY26E và FY27E (EPS đồng thuận $2,50) đều quanh mức <strong>~10,9x</strong> (Trailing P/E 9,89x-11,36x). Tuyệt đối không tính PEG từ bước nhảy xoay chuyển FY25-&gt;FY26 (gây ảo giác PEG siêu thấp); neo trên tốc độ tăng trưởng EPS bình thường hóa hậu tái cấu trúc giai đoạn FY26-FY30E (CAGR doanh thu ~13,5% kết hợp mở rộng biên EBIT từ 4,7% lên &gt;5,0%-5,5%, tương ứng tăng trưởng EPS bền vững <strong>~14%-16%/năm</strong>), hệ số <strong>PEG chuẩn hóa đạt ~0,68x - 0,78x</strong> (vùng GARP hấp dẫn &lt;1,0x, với lưu ý loại trừ nhiễu +$250M Risk Adjustment Q3).</p>
+          <p><strong>2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> "Tôi sở hữu hãng bảo hiểm y tế cá nhân ACA &amp; nền tảng ICHRA tăng trưởng nhanh nhất nước Mỹ (+72% doanh thu Q3), đã lật ngược từ lỗ sang lãi ~$900M EBIT nhờ tái định phí và AI <code>Oswell</code> nén SG&amp;A xuống đáy 14,0%. Điều phải đúng là chốt sổ OEP 2027 (sau 15/01/27) giữ vững hội viên và biên EBIT &gt;5% nhờ tăng phí +14% cùng động cơ ICHRA; điều phá vỡ câu chuyện là người trẻ/khỏe rút khỏi ACA sau hết hạn trợ cấp đẩy MLR vọt lại 85%-87,4%."</p>
+          <p><strong>Kiểm tra Diworsification, Nhân bản &amp; Đệm Tiền mặt/CP:</strong> Không có M&amp;A dàn trải ngoài ngành; Oscar nhân bản chuẩn "cookie-cutter" hạ tầng công nghệ <code>Oswell</code> / <code>+Oscar</code> sang 713 hạt (+24%) và các gói ngách (<em>RetireEase</em>, <em>HelloMeno</em>) giúp SG&amp;A giảm 510 bps (19,1% -&gt; 14,0%). Sau tất toán $35M trái phiếu chuyển đổi 31/12/2026, công ty mẹ có <strong>$0 nợ</strong>, ~$360M thanh khoản HoldCo (~$1,06/cp) + $475M Revolver chưa rút và <strong>~$1,4B vốn dư RBC (~$4,12/cp pha loãng)</strong> làm đệm phòng thủ (tiền &amp; ĐT ~$9,0B chủ yếu bảo chứng dự phòng bồi thường).</p>
+          <p><strong>Nguyên tắc Chốt lời / Thoát vị thế (Fast Grower + Turnaround):</strong> Chân Turnaround sắp hoàn tất, chuyển sang kỷ luật Fast Grower: chốt lời hoặc thoát khi (1) mở rộng hạt/ICHRA bão hòa hoặc hội viên ròng OEP 2027 sụt giảm; (2) MLR vượt 82,5%-83,0% mất kỷ luật định phí; (3) Forward P/E tái định giá lên 18x-20x+ (PEG &gt;1,3x-1,5x) mà biên EBIT không vượt 5,5%; hoặc (4) phát sinh M&amp;A ngoài lõi làm loãng vốn.</p>
+        </div>
+
+        <!-- DIAGRAM LEGEND: 6-LEGEND SCORECARD & MUNGER INVERSION -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 9 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (OSCR)</div>
+              <h4 class="diagram-title">Thẻ điểm 6 Huyền thoại (/10), Phân loại Peter Lynch, 4 Lý do Không Mua &amp; Ngưỡng Phủ quyết</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','oscr-6-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','oscr-6-legends-audit.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f1f5f9"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#0284c7"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#0284c7"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0d9488")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    /* DIAGRAM 1: SANKEY Q3/2026 + PMPM UNIT ECONOMICS */
+    function renderD1(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">OSCAR HEALTH Q3/2026 - DÒNG CHẢY DOANH THU ($5,14B) &amp; KINH TẾ ĐƠN VỊ (PMPM)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">2.691.885 hội viên (+27% YoY | ~8,08M member-months) · Combined Ratio 98,0% (-800 bps) · Adj. EBITDA +$206,9M</text>`;
+
+      const x1 = 235, wBar = 18, x2 = 450, x3 = 730;
+      const topY = 86, scale = 0.060;
+      const revH = 5140 * scale;
+
+      const src = [
+        { label: "Phí BH &amp; Thu khác (~$4,89B)", sub: "~$605 PMPM cốt lõi", val: 4890, col: T.c1 },
+        { label: "Risk Adjustment (+$250M)", sub: "+$31 PMPM thuận lợi trong Q3", val: 250, col: T.c6 }
+      ];
+      let yL = topY, yR = topY + 12;
+      src.forEach(s => {
+        const h = Math.max(22, s.val * scale);
+        out += `<path d="${ribbonPath(x1, yL, yL + h, x2, yR, yR + h)}" fill="${s.col}" fill-opacity="0.24" class="interactive-node" data-tip="${esc(s.label + ': ' + s.sub)}"/>`;
+        out += `<rect x="${x1 - wBar}" y="${yL}" width="${wBar}" height="${h}" rx="3" fill="${s.col}"/>`;
+        out += `<text x="${x1 - wBar - 10}" y="${yL + h / 2 - 3}" text-anchor="end" fill="${T.fg}" font-size="11.5" font-weight="700">${s.label}</text>`;
+        out += `<text x="${x1 - wBar - 10}" y="${yL + h / 2 + 12}" text-anchor="end" fill="${T.muted}" font-size="10">${s.sub}</text>`;
+        yL += h + 22;
+        yR += h;
+      });
+
+      const revTop = topY + 12;
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="4" fill="${T.primary}"/>`;
+      out += `<text x="${x2 + wBar / 2}" y="${revTop - 10}" text-anchor="middle" fill="${T.primary}" font-size="12.5" font-weight="800">DOANH THU: $5,14B (~$636 PMPM)</text>`;
+
+      const outflows = [
+        { label: "Bồi thường Y tế (MLR 84,0%)", sub: "~$4,32 tỷ (~$534 PMPM | -450 bps YoY)", val: 4242, col: T.error, hMin: 222 },
+        { label: "Chi phí SG&amp;A (14,0% - Đáy kỷ lục)", sub: "~$720M (~$89 PMPM | Nhờ AI Oswell)", val: 720, col: T.warning, hMin: 54 },
+        { label: "EBIT Hoạt động: +$178,0M (+$22 PMPM)", sub: "Đảo chiều +$307,3M vs. -$129,3M (Q3/25)", val: 178, col: T.success, hMin: 34 }
+      ];
+      let ySrc = revTop, yDst = topY + 6;
+      outflows.forEach(o => {
+        const hSrc = o.val * scale;
+        const hDst = o.hMin;
+        out += `<path d="${ribbonPath(x2 + wBar, ySrc, ySrc + hSrc, x3, yDst, yDst + hDst)}" fill="${o.col}" fill-opacity="0.22" class="interactive-node" data-tip="${esc(o.label + ': ' + o.sub)}"/>`;
+        out += `<rect x="${x3}" y="${yDst}" width="${wBar}" height="${hDst}" rx="3" fill="${o.col}"/>`;
+        out += `<text x="${x3 + wBar + 10}" y="${yDst + hDst / 2 - 4}" fill="${o.col}" font-size="12" font-weight="700">${o.label}</text>`;
+        out += `<text x="${x3 + wBar + 10}" y="${yDst + hDst / 2 + 12}" fill="${T.muted}" font-size="10">${o.sub}</text>`;
+        ySrc += hSrc;
+        yDst += hDst + 14;
+      });
+
+      const by = 418;
+      const boxes = [
+        { t: "KINH TẾ ĐƠN VỊ PMPM (Q3/26)", v: "$636 → $102 GP → $22 EBIT", s: "Biên gộp y tế $102/người/tháng trừ $89 SG&A", col: T.c1 },
+        { t: "ADJUSTED EBITDA Q3/26", v: "+$206,9M", s: "Đảo chiều +$308,4M so với Q3/2025 (-$101,5M)", col: T.c6 },
+        { t: "LỢI NHUẬN RÒNG &amp; DILUTED EPS", v: "+$167,3M ($0,49)", s: "346,46M CP pha loãng (vs. -$0,53 Q3/25)", col: T.success }
+      ];
+      boxes.forEach((b, i) => {
+        const bx = 28 + i * 348;
+        out += `<rect x="${bx}" y="${by}" width="328" height="64" rx="8" fill="${T.bg}" stroke="${b.col}" stroke-width="1.2"/>`;
+        out += `<text x="${bx + 14}" y="${by + 20}" fill="${T.muted}" font-size="10" font-weight="700">${b.t}</text>`;
+        out += `<text x="${bx + 14}" y="${by + 42}" fill="${b.col}" font-size="15.5" font-weight="800">${b.v}</text>`;
+        out += `<text x="${bx + 14}" y="${by + 56}" fill="${T.muted}" font-size="9.5">${b.s}</text>`;
+      });
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    /* DIAGRAM 2: 6-YEAR ARC (FY22-FY28E) & 2026 SEASONALITY */
+    function renderD2(T) {
+      const W = 1080, H = 480;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHU KỲ 6 NĂM (FY22-FY28E), CÚ SỐC FY25 (-$443M) &amp; MÙA VỤ Q1-Q4/2026</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Giải mã sự thận trọng của Phố Wall sau cú sốc MLR 87,4% (2025) &amp; quy luật lỗ mùa vụ Q4 trong kế hoạch EBIT $850M-$950M</text>`;
+
+      // Left: Multi-Year Revenue Bars & Net Income / EBIT badges (FY23 -> FY28E)
+      const lx = 28, ly = 72, lw = 516, lh = 382;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Quỹ đạo Doanh thu ($ Tỷ) &amp; LN Ròng FY23-FY28E</text>`;
+
+      const yrs = [
+        { k: "FY23", rev: 5.86, ni: "-$271M", col: T.muted, niCol: T.error },
+        { k: "FY24", rev: 9.18, ni: "+$25M", col: T.c1, niCol: T.success },
+        { k: "FY25*", rev: 11.70, ni: "-$443M", col: T.error, niCol: T.error },
+        { k: "FY26E", rev: 19.15, ni: "+$900M EBIT", col: T.success, niCol: T.success },
+        { k: "FY27E", rev: 21.33, ni: "EPS ~$2,50", col: T.c6, niCol: T.success },
+        { k: "FY28E", rev: 26.00, ni: "Mục tiêu", col: T.c4, niCol: T.c4 }
+      ];
+      const baseY = ly + 292, maxRev = 28;
+      yrs.forEach((y, i) => {
+        const bx = lx + 32 + i * 78, bw = 48;
+        const h = (y.rev / maxRev) * 205;
+        out += `<rect x="${bx}" y="${baseY - h}" width="${bw}" height="${h}" rx="4" fill="${y.col}" class="interactive-node" data-tip="${y.k}: Doanh thu $${y.rev}B | ${y.ni}"/>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY - h - 7}" text-anchor="middle" fill="${y.col}" font-size="10.5" font-weight="800">$${y.rev.toFixed(1).replace('.', ',')}B</text>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY + 18}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${y.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${baseY + 34}" text-anchor="middle" fill="${y.niCol}" font-size="9.2" font-weight="700">${y.ni}</text>`;
+      });
+      out += `<text x="${lx + 16}" y="${ly + lh - 16}" fill="${T.error}" font-size="9.8" font-weight="700">*FY25 Reset Shock: MLR vọt lên 87,4% gây lỗ -$443,2M (FY22 từng lỗ -$606,3M)</text>`;
+
+      // Right: 2026 Quarterly EBIT & MLR Seasonality
+      const rx = 562, ry = 72, rw = 490, rh = 382;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Tính mùa vụ Q1-Q4/2026E: EBIT ($M) &amp; Đường cong MLR</text>`;
+
+      const zeroY = ry + 210;
+      out += `<line x1="${rx + 22}" y1="${zeroY}" x2="${rx + rw - 22}" y2="${zeroY}" stroke="${T.muted}" stroke-width="1.2"/>`;
+      const qData = [
+        { k: "Q1/26", ebit: 704.1, mlr: "MLR 70,5%", sga: "SG&A 15,2%", col: T.success },
+        { k: "Q2/26", ebit: 388.6, mlr: "MLR 79,2%", sga: "SG&A 14,2%", col: T.c1 },
+        { k: "Q3/26", ebit: 178.0, mlr: "MLR 84,0%", sga: "SG&A 14,0%", col: T.c6 },
+        { k: "Q4/26E*", ebit: -371.0, mlr: "MLR ~91%", sga: "Cao điểm OEP", col: T.error },
+        { k: "FY26E", ebit: 900.0, mlr: "MLR 81,0%", sga: "SG&A 15,3%", col: T.c4 }
+      ];
+      const barScale = 148 / 950;
+      qData.forEach((d, i) => {
+        const bx = rx + 34 + i * 88, bw = 52;
+        const h = Math.abs(d.ebit) * barScale;
+        const by = d.ebit >= 0 ? zeroY - h : zeroY;
+        out += `<rect x="${bx}" y="${by}" width="${bw}" height="${h}" rx="4" fill="${d.col}" class="interactive-node" data-tip="${d.k}: EBIT ${d.ebit >= 0 ? '+' : '-'}$${Math.round(Math.abs(d.ebit))}M | ${d.mlr} | ${d.sga}"/>`;
+        const lblY = d.ebit >= 0 ? by - 7 : by + h + 14;
+        out += `<text x="${bx + bw / 2}" y="${lblY}" text-anchor="middle" fill="${d.col}" font-size="10.5" font-weight="800">${d.ebit >= 0 ? '+' : '-'}$${Math.round(Math.abs(d.ebit))}M</text>`;
+        out += `<text x="${bx + bw / 2}" y="${ry + 306}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${ry + 322}" text-anchor="middle" fill="${T.muted}" font-size="9">${d.mlr}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + rh - 44}" width="${rw - 32}" height="32" rx="6" fill="${T.bgPage}" stroke="${T.primary}"/>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 24}" fill="${T.primary}" font-size="9.8" font-weight="700">9T/26 đã đạt +$1.271M EBIT → Lỗ hàm ý Q4 (-$321M đến -$421M) đã tính sẵn trong Guidance</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    /* DIAGRAM 3: BALANCE SHEET & CASH FLOW FLOAT BRIDGE */
+    function renderD3(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">PHÁO ĐÀI BẢNG CÂN ĐỐI ($9,0B TIỀN &amp; ĐT) &amp; CHẤT LƯỢNG OCF 9T/2026 ($3,50B)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Form 10-Q 30/09/2026 · Vốn CSH $2,23B · Vốn pháp định $2,3B ($1,4B dư) · Tách $1,21B LN Ròng vs. $2,29B Float trong OCF</text>`;
+
+      // Left: Balance Sheet Capital Stack
+      const lx = 28, ly = 72, lw = 512, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Cấu trúc Vốn &amp; Thanh khoản (30/09/2026)</text>`;
+
+      const bars = [
+        { lbl: "Tiền mặt &amp; Tương đương", val: 4.47, sub: "+61% từ $2,77B cuối 2025", col: T.success },
+        { lbl: "Danh mục Đầu tư", val: 4.46, sub: "9T/26 giải ngân ròng $1,8B vào trái phiếu", col: T.c1 },
+        { lbl: "Vốn Pháp định (Subsidiaries)", val: 2.30, sub: "Gồm ~$1,4B Vốn thặng dư vượt chuẩn RBC", col: T.c4 },
+        { lbl: "Vốn Chủ sở hữu (Equity)", val: 2.23, sub: "Tăng &gt;2x từ $1,03B | BVPS $7,20 CB ($6,55 PL)", col: T.c6 },
+        { lbl: "Tiền mặt Công ty mẹ (HoldCo)", val: 0.36, sub: "+$475M Revolver ($0 rút) | 31/12 trả hết $35M Notes", col: T.warning }
+      ];
+      bars.forEach((b, i) => {
+        const y = ly + 42 + i * 58;
+        const w = Math.max(20, (b.val / 4.8) * (lw - 140));
+        out += `<text x="${lx + 16}" y="${y + 11}" fill="${T.fg}" font-size="10.5" font-weight="700">${b.lbl}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 16}" width="${w}" height="18" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.lbl + ': $' + b.val.toFixed(2) + 'B - ' + b.sub)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 29}" fill="${b.col}" font-size="11.5" font-weight="800">$${b.val.toFixed(2).replace('.', ',')}B</text>`;
+        out += `<text x="${lx + 16}" y="${y + 47}" fill="${T.muted}" font-size="9.2">${b.sub}</text>`;
+      });
+
+      // Right: 9M/2026 Cash Flow Quality Bridge ($3.50B OCF -> $1.21B True Earnings vs $2.29B Float)
+      const rx = 558, ry = 72, rw = 494, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Phân tách Chất lượng Dòng tiền 9T/2026 (OCF $3,50B)</text>`;
+
+      const cfCols = [
+        { k: "OCF 9T/25", v: 0.42, sub: "$423M", col: T.muted },
+        { k: "OCF 9T/26", v: 3.50, sub: "$3,50B (×8,3)", col: T.c1 },
+        { k: "LN Ròng 9T/26", v: 1.21, sub: "$1,21B Lợi nhuận thật", col: T.success },
+        { k: "Float / IBNR / RA", v: 2.29, sub: "$2,29B Phải trả &amp; Dự phòng", col: T.warning }
+      ];
+      const cfBase = ry + 242;
+      cfCols.forEach((c, i) => {
+        const bx = rx + 36 + i * 112, bw = 64;
+        const h = Math.max(16, (c.v / 3.8) * 165);
+        out += `<rect x="${bx}" y="${cfBase - h}" width="${bw}" height="${h}" rx="4" fill="${c.col}" class="interactive-node" data-tip="${esc(c.k + ': ' + c.sub)}"/>`;
+        out += `<text x="${bx + bw / 2}" y="${cfBase - h - 7}" text-anchor="middle" fill="${c.col}" font-size="11.5" font-weight="800">$${c.v.toFixed(2).replace('.', ',')}B</text>`;
+        out += `<text x="${bx + bw / 2}" y="${cfBase + 16}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="700">${c.k}</text>`;
+        out += `<text x="${bx + bw / 2}" y="${cfBase + 31}" text-anchor="middle" fill="${T.muted}" font-size="8.8">${c.sub}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + rh - 54}" width="${rw - 32}" height="42" rx="6" fill="${T.bgPage}" stroke="${T.warning}"/>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 35}" fill="${T.warning}" font-size="10" font-weight="700">NGUYÊN TẮC ĐỊNH GIÁ DCF BẢO HIỂM:</text>`;
+      out += `<text x="${rx + 26}" y="${ry + rh - 20}" fill="${T.muted}" font-size="9.5">Không dùng $3,50B OCF thô (gồm $2,29B float phải trả) - chỉ chiết khấu FCFE sau giữ vốn RBC</text>`;
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    /* DIAGRAM 4: AI MOAT (OSWELL) & 2027 4-PILLAR STRATEGY */
+    function renderD4(T) {
+      const W = 1080, H = 450;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">HÀO KINH TẾ AI (OSWELL / OPENAI) &amp; CHIẾN LƯỢC TĂNG TRƯỞNG 2027 (4 TRỤ CỘT)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Oswell nén SG&amp;A từ 19,1% → 14,0% · OEP 2027 (01/11/26 - 15/01/27): Mở rộng +24% lên 713 hạt &amp; động cơ ICHRA</text>`;
+
+      const pillars = [
+        { t: "1. HÀO AI OSWELL (OPENAI)", k: "SG&amp;A 19,1% → 14,0%", b1: "Trợ lý y tế 24/7 chuẩn HIPAA", b2: "Kết nối Claims, EOB, đơn thuốc", b3: "Giảm mạnh chi phí Care Guides", col: T.c4 },
+        { t: "2. MỞ RỘNG ĐỊA BÀN (+24%)", k: "713 Hạt / 21 Bang", b1: "Gia nhập mới bang South Carolina", b2: "Mở rộng sâu tại Ohio (2,69M HV)", b3: "Tận dụng $1,4B vốn thặng dư RBC", col: T.success },
+        { t: "3. ĐỊNH GIÁ &amp; GÓI NGÁCH", k: "+14% Phí &amp; Sản phẩm", b1: "RetireEase (tuổi 55-64 tiền Medicare)", b2: "HelloMeno, Tiểu đường, Hen, CKM", b3: "Mạng lưới hẹp kiểm soát MLR", col: T.c1 },
+        { t: "4. ĐỘNG CƠ ICHRA (SMB)", k: "CHOICE Arrangement", b1: "Triển khai tại AZ, FL, NJ, TX, OH", b2: "DN cấp ngân sách miễn thuế cho NV", b3: "Hút tệp khỏe, giảm lệ thuộc ACA", col: T.warning }
+      ];
+      pillars.forEach((p, i) => {
+        const px = 28 + i * 260, py = 74, pw = 244, ph = 248;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="${ph}" rx="9" fill="${T.bg}" stroke="${p.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(p.k + ' - ' + p.b1)}"/>`;
+        out += `<rect x="${px}" y="${py}" width="${pw}" height="32" rx="9" fill="${p.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${px + 12}" y="${py + 21}" fill="${p.col}" font-size="10.8" font-weight="800">${p.t}</text>`;
+        out += `<text x="${px + 12}" y="${py + 62}" fill="${T.fg}" font-size="15.5" font-weight="800">${p.k}</text>`;
+        out += `<line x1="${px + 12}" y1="${py + 76}" x2="${px + pw - 12}" y2="${py + 76}" stroke="${T.border}"/>`;
+        out += `<text x="${px + 12}" y="${py + 102}" fill="${T.muted}" font-size="10.5">• ${p.b1}</text>`;
+        out += `<text x="${px + 12}" y="${py + 136}" fill="${T.muted}" font-size="10.5">• ${p.b2}</text>`;
+        out += `<text x="${px + 12}" y="${py + 170}" fill="${T.muted}" font-size="10.5">• ${p.b3}</text>`;
+        out += `<rect x="${px + 12}" y="${py + 202}" width="${pw - 24}" height="32" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${px + pw / 2}" y="${py + 222}" text-anchor="middle" fill="${p.col}" font-size="10" font-weight="700">Mục tiêu 2027: Biên EBIT &gt;5%</text>`;
+      });
+
+      out += `<rect x="28" y="342" width="1024" height="84" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="366" fill="${T.error}" font-size="11.5" font-weight="700">THỬ THÁCH NGÀNH (POST-APTC):</text>`;
+      out += `<text x="285" y="366" fill="${T.fg}" font-size="11">Trợ cấp ACA tăng cường hết hạn cuối 2025 → Giá niêm yết tăng → Rủi ro bệnh suất (morbidity) nhóm ở lại tăng.</text>`;
+      out += `<text x="44" y="394" fill="${T.success}" font-size="11.5" font-weight="700">PHẢN ĐÒN CỦA OSCAR:</text>`;
+      out += `<text x="285" y="394" fill="${T.fg}" font-size="11">Chi phí SG&amp;A thấp hơn đối thủ truyền thống + dữ liệu Risk Adjustment (+$250M Q3) + kênh SMB ICHRA mới.</text>`;
+      out += `<text x="44" y="414" fill="${T.muted}" font-size="10">Cột mốc kiểm chứng quan trọng nhất: Số liệu chốt sổ OEP 2027 công bố sau ngày 15/01/2027.</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    /* DIAGRAM 5: LEADERSHIP, CEO SKIN-IN-THE-GAME & CORPORATE GOVERNANCE */
+    function renderD5(T) {
+      const W = 1080, H = 530;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">LÃNH ĐẠO, CAM KẾT LỢI ÍCH CEO &amp; QUẢN TRỊ DUAL-CLASS (20:1)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Mark Bertolini (~7,75M cp / ~$210M) &amp; Dàn C-Suite Aetna/Kaiser/Capital One · Quyền bầu Class B (~71%) · HĐQT 2026</text>`;
+
+      // Left Panel: CEO Skin-in-the-Game + Voting Power + Dilution Trend
+      const lx = 28, ly = 72, lw = 510, lh = 434;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Cam kết CEO, Quyền Biểu quyết 20:1 &amp; Đà Pha loãng</text>`;
+
+      // CEO Skin-in-the-Game Highlight Box
+      out += `<rect x="${lx + 16}" y="${ly + 36}" width="${lw - 32}" height="64" rx="7" fill="${T.bgPage}" stroke="${T.primary}" stroke-width="1.4" class="interactive-node" data-tip="Mark Bertolini (70 tuổi): Sở hữu ~7,75M cp (~$210M), mua mở $11,9M (04/26), gói TSR $45M (03/26)"/>`;
+      out += `<text x="${lx + 26}" y="${ly + 54}" fill="${T.primary}" font-size="11" font-weight="800">CEO MARK T. BERTOLINI (EX-AETNA / BRIDGEWATER / VERIZON)</text>`;
+      out += `<text x="${lx + 26}" y="${ly + 72}" fill="${T.fg}" font-size="10.2" font-weight="700">Nắm giữ: ~7,75M cp (~$210M) · Mua trên sàn: $11,9M (04/2026)</text>`;
+      out += `<text x="${lx + 26}" y="${ly + 88}" fill="${T.muted}" font-size="9.5">Gói giữ chân 03/2026: ~$45M (50% RSU 3 năm + 50% PSU gắn TSR)</text>`;
+
+      // Dual-Class Voting Bar
+      out += `<text x="${lx + 16}" y="${ly + 122}" fill="${T.fg}" font-size="11" font-weight="700">Quyền Biểu quyết Controlled Company (Class B ~67%-75%):</text>`;
+      const barW = lw - 32;
+      const wB = barW * 0.71, wA = barW * 0.29;
+      out += `<rect x="${lx + 16}" y="${ly + 132}" width="${wB}" height="30" rx="4" fill="${T.error}" class="interactive-node" data-tip="Class B (20 phiếu/cp): Joshua Kushner / Thrive Capital &amp; Mario Schlosser kiểm soát ~67%-75%"/>`;
+      out += `<rect x="${lx + 16 + wB}" y="${ly + 132}" width="${wA}" height="30" rx="4" fill="${T.c1}" class="interactive-node" data-tip="Class A (1 phiếu/cp): Cổ đông đại chúng nắm ~25%-33% quyền biểu quyết"/>`;
+      out += `<text x="${lx + 16 + wB / 2}" y="${ly + 151}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">Class B (20 phiếu): ~71%</text>`;
+      out += `<text x="${lx + 16 + wB + wA / 2}" y="${ly + 151}" text-anchor="middle" fill="#ffffff" font-size="10" font-weight="700">Class A: ~29%</text>`;
+      out += `<text x="${lx + 16}" y="${ly + 178}" fill="${T.muted}" font-size="9.3">Chủ tịch Độc lập: S. Sankaran (ex-AIG CFO) · Phó CT: J. Kushner · Tân TV 2026: Cohen, Larsen, Taneja</text>`;
+
+      // Dilution Bars
+      out += `<text x="${lx + 16}" y="${ly + 206}" fill="${T.fg}" font-size="11" font-weight="700">Đà tăng Cổ phiếu Bình quân Gia quyền (Form 10-Q, Triệu CP):</text>`;
+      const dil = [
+        { k: "Q3/25 (Lỗ → Chống PL)", v: 259.27, col: T.muted },
+        { k: "Q3/26 Cơ bản (Basic)", v: 309.34, col: T.c1 },
+        { k: "9T/26 Pha loãng", v: 339.28, col: T.warning },
+        { k: "Q3/26 Pha loãng", v: 346.46, col: T.error }
+      ];
+      dil.forEach((d, i) => {
+        const y = ly + 220 + i * 44;
+        const w = (d.v / 380) * (lw - 190);
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="10" font-weight="600">${d.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 17}" width="${w}" height="15" rx="3" fill="${d.col}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 29}" fill="${d.col}" font-size="11" font-weight="800">${d.v.toFixed(2).replace('.', ',')}M</text>`;
+      });
+      out += `<text x="${lx + 16}" y="${ly + lh - 14}" fill="${T.success}" font-size="9.5" font-weight="700">Điểm tích cực: 31/12/2026 tất toán $35M TP chuyển đổi 2031 + cắt thưởng CP mới của M. Schlosser</text>`;
+
+      // Right Panel: 5 Governance & Executive Pillars Scorecard
+      const rx = 556, ry = 72, rw = 496, rh = 434;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Chấm điểm Biệt đội C-Suite, HĐQT 2026 &amp; Quản trị</text>`;
+
+      const scores = [
+        { t: "Thực thi Lãnh đạo (Bertolini / Liang / Blackley / Kelmar)", s: 9.2, d: "Hội tụ Aetna, Kaiser, Capital One &amp; HHS; xoay trục có lãi kỷ lục", col: T.success },
+        { t: "Gắn kết Cổ đông CEO &amp; Kỷ luật Thù lao mới", s: 8.8, d: "CEO giữ ~$210M CP; cắt lương M. Schlosser về $370K &amp; ngừng thưởng CP", col: T.c1 },
+        { t: "Hội đồng Quản trị &amp; Bổ sung Tech Cuối 2026", s: 8.2, d: "Independent Chair S. Sankaran + tân TV Tomer Cohen, E. Larsen, R. Taneja", col: T.c6 },
+        { t: "Rủi ro Kế nhiệm (Tuổi 70) &amp; Pha loãng (346,5M)", s: 6.2, d: "Bertolini 70 tuổi (Janet Liang kế cận?); tất toán $35M Notes 2031", col: T.warning },
+        { t: "Quyền Lợi Cổ đông Thiểu số (Dual-Class 20:1)", s: 4.0, d: "Chiết khấu Controlled Company - Class B giữ ~67%-75% quyền bầu", col: T.error }
+      ];
+      scores.forEach((sc, i) => {
+        const cy = ry + 44 + i * 74;
+        out += `<rect x="${rx + 16}" y="${cy}" width="${rw - 32}" height="64" rx="7" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 20}" fill="${T.fg}" font-size="10.5" font-weight="700">${sc.t}</text>`;
+        out += `<text x="${rx + rw - 28}" y="${cy + 21}" text-anchor="end" fill="${sc.col}" font-size="12" font-weight="800">${sc.s.toFixed(1).replace('.', ',')}/10</text>`;
+        out += `<rect x="${rx + 28}" y="${cy + 28}" width="${rw - 56}" height="8" rx="4" fill="${T.bg}"/>`;
+        out += `<rect x="${rx + 28}" y="${cy + 28}" width="${((rw - 56) * sc.s) / 10}" height="8" rx="4" fill="${sc.col}"/>`;
+        out += `<text x="${rx + 28}" y="${cy + 52}" fill="${T.muted}" font-size="9.3">${sc.d}</text>`;
+      });
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    /* DIAGRAM 6: PEER VALUATION COMPARISON */
+    function renderD6(T) {
+      const W = 1080, H = 430;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">SO SÁNH ĐỊNH GIÁ NGANG NGÀNH (Mỹ - Cuối năm 2026)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">OSCR giao dịch tại Forward P/E ~10,9x dù tăng trưởng doanh thu vượt trội so với Centene (CNC), Molina (MOH), Elevance (ELV) &amp; Alignment (ALHC)</text>`;
+
+      // Left: Forward P/E horizontal bar chart
+      const lx = 28, ly = 72, lw = 515, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Forward P/E (x) - OSCR Chiết khấu Sâu so với Trung vị ~14x</text>`;
+
+      const peers = [
+        { k: "Oscar Health (OSCR)", pe: 10.9, lbl: "~10,9x", note: "DT Q3 +72% YoY | ACA + ICHRA + AI", col: T.primary },
+        { k: "Centene (CNC)", pe: 10.9, lbl: "9,4-12,4x", note: "Quy mô lớn nhất ACA/Medicaid | Tăng trưởng chậm", col: T.muted },
+        { k: "Molina Healthcare (MOH)", pe: 14.0, lbl: "13,0-15,0x", note: "Medicaid/ACA ổn định (EV/EBITDA ~13,0x)", col: T.c6 },
+        { k: "Elevance Health (ELV)", pe: 14.3, lbl: "~14,3x", note: "Chất lượng cao, đa dạng hóa Blues (EV/EBITDA 9x)", col: T.success },
+        { k: "Alignment Health (ALHC)", pe: 17.0, lbl: "~17,0x", note: "Tech Medicare Advantage (~46x TTM; rủi ro Star)", col: T.c4 }
+      ];
+      peers.forEach((p, i) => {
+        const y = ly + 48 + i * 54;
+        const w = (p.pe / 20) * (lw - 210);
+        out += `<text x="${lx + 16}" y="${y + 12}" fill="${T.fg}" font-size="11" font-weight="700">${p.k}</text>`;
+        out += `<rect x="${lx + 16}" y="${y + 18}" width="${w}" height="18" rx="4" fill="${p.col}" class="interactive-node" data-tip="${esc(p.k + ' Fwd P/E ' + p.lbl + ': ' + p.note)}"/>`;
+        out += `<text x="${lx + 24 + w}" y="${y + 31}" fill="${p.col}" font-size="11.5" font-weight="800">${p.lbl}</text>`;
+        out += `<text x="${lx + 16}" y="${y + 47}" fill="${T.muted}" font-size="9.2">${p.note}</text>`;
+      });
+
+      // Right: Price-to-Sales (P/S) & Valuation Re-rating Matrix
+      const rx = 561, ry = 72, rw = 491, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. P/S (x) &amp; Đòn bẩy Định giá Lại (Re-rating) từ Ngang ngành</text>`;
+
+      const psPeers = [
+        { k: "Centene (CNC)", ps: 0.20, lbl: "~0,20x", col: T.muted },
+        { k: "Alignment (ALHC Fwd)", ps: 0.22, lbl: "~0,22x", col: T.c4 },
+        { k: "Molina (MOH)", ps: 0.28, lbl: "&lt;0,30x", col: T.c6 },
+        { k: "Elevance (ELV)", ps: 0.45, lbl: "0,40-0,50x", col: T.success },
+        { k: "Oscar Health (OSCR PL)", ps: 0.48, lbl: "~0,48x ($9,25B/$19,15B)", col: T.primary }
+      ];
+      psPeers.forEach((p, i) => {
+        const y = ry + 48 + i * 38;
+        const w = (p.ps / 0.65) * (rw - 230);
+        out += `<text x="${rx + 16}" y="${y + 13}" fill="${T.fg}" font-size="10.2" font-weight="600">${p.k}</text>`;
+        out += `<rect x="${rx + 150}" y="${y + 2}" width="${w}" height="15" rx="3" fill="${p.col}"/>`;
+        out += `<text x="${rx + 158 + w}" y="${y + 13}" fill="${p.col}" font-size="10.2" font-weight="700">${p.lbl}</text>`;
+      });
+
+      out += `<rect x="${rx + 16}" y="${ry + 246}" width="${rw - 32}" height="74" rx="7" fill="${T.bgPage}" stroke="${T.primary}"/>`;
+      out += `<text x="${rx + 28}" y="${ry + 266}" fill="${T.primary}" font-size="11" font-weight="800">HÀM Ý ĐỊNH GIÁ TƯƠNG ĐỐI (PEER MULTIPLE = $32,50 - $37,50):</text>`;
+      out += `<text x="${rx + 28}" y="${ry + 286}" fill="${T.fg}" font-size="10.2">• Nếu OSCR giao dịch bằng trung vị MOH/ELV (13,0x-15,0x) × EPS 2027E $2,50 → $32,50-$37,50.</text>`;
+      out += `<text x="${rx + 28}" y="${ry + 305}" fill="${T.muted}" font-size="10">• P/S 0,48x của OSCR phản ánh kỳ vọng biên EBIT 2027 &gt;5% (vượt biên lợi nhuận nhóm Medicaid).</text>`;
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    /* DIAGRAM 7: VALUATION FOOTBALL FIELD (4 METHODS + CONSENSUS + 52W) */
+    function renderD7(T) {
+      const W = 1080, H = 480;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BIỂU ĐỒ ĐỊNH GIÁ FOOTBALL FIELD: 4 PHƯƠNG PHÁP VS. THỊ GIÁ $27,20</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Dải giá trị hợp lý tổng hợp $33,50 - $37,50 (+23% đến +38%) · Khớp chặt với mục tiêu trung bình Phố Wall $36,21-$37,00</text>`;
+
+      const tx = 28, ty = 72, tw = 1024, th = 278;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+
+      const minP = 8, maxP = 52;
+      const plotL = tx + 245, plotR = tx + tw - 40;
+      const px = p => plotL + ((p - minP) / (maxP - minP)) * (plotR - plotL);
+
+      [10, 15, 20, 25, 30, 35, 40, 45, 50].forEach(t => {
+        const x = px(t);
+        out += `<line x1="${x}" y1="${ty + 28}" x2="${x}" y2="${ty + th - 32}" stroke="${T.border}" stroke-dasharray="3,4"/>`;
+        out += `<text x="${x}" y="${ty + th - 14}" text-anchor="middle" fill="${T.muted}" font-size="10">$${t}</text>`;
+      });
+
+      const rows = [
+        { name: "Biên độ 52 Tuần (Thị trường)", lo: 10.69, hi: 38.50, mid: 27.20, col: T.muted, lbl: "$10,69 - $38,50" },
+        { name: "1. FCFE DCF 5 Năm (Ke 12,5%)", lo: 28.50, hi: 43.80, mid: 35.15, col: T.primary, lbl: "$28,50 - $43,80 (Base $35,15)" },
+        { name: "2. Justified P/B (ROE 28-32%)", lo: 31.50, hi: 39.50, mid: 35.50, col: T.c4, lbl: "$31,50 - $39,50" },
+        { name: "3. Peer Fwd P/E (13x-15x)", lo: 32.50, hi: 37.50, mid: 35.00, col: T.c6, lbl: "$32,50 - $37,50" },
+        { name: "4. Sum-of-the-Parts (SOTP)", lo: 35.00, hi: 36.91, mid: 35.95, col: T.warning, lbl: "$35,00 - $36,91" },
+        { name: "Đồng thuận Phố Wall (12T)", lo: 27.00, hi: 49.00, mid: 36.60, col: T.success, lbl: "$27,00 - $49,00 (TB ~$36,60)" }
+      ];
+
+      rows.forEach((r, i) => {
+        const y = ty + 46 + i * 36;
+        const x1 = px(r.lo), x2 = px(r.hi), xm = px(r.mid);
+        out += `<text x="${plotL - 14}" y="${y + 4}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="700">${r.name}</text>`;
+        out += `<rect x="${x1}" y="${y - 9}" width="${Math.max(8, x2 - x1)}" height="18" rx="4" fill="${r.col}" fill-opacity="0.28" stroke="${r.col}" stroke-width="1.5" class="interactive-node" data-tip="${esc(r.name + ': ' + r.lbl)}"/>`;
+        out += `<circle cx="${xm}" cy="${y}" r="4.5" fill="${r.col}"/>`;
+        const lblX = Math.min(plotR - 140, x2 + 8);
+        out += `<text x="${lblX}" y="${y + 4}" fill="${r.col}" font-size="10" font-weight="700">${r.lbl}</text>`;
+      });
+
+      // Vertical reference line at Current Price $27.20
+      const xCur = px(27.20);
+      out += `<line x1="${xCur}" y1="${ty + 22}" x2="${xCur}" y2="${ty + th - 30}" stroke="${T.error}" stroke-width="2.2" stroke-dasharray="5,3"/>`;
+      out += `<rect x="${xCur - 58}" y="${ty + 6}" width="116" height="20" rx="4" fill="${T.error}"/>`;
+      out += `<text x="${xCur}" y="${ty + 20}" text-anchor="middle" fill="#ffffff" font-size="10.2" font-weight="800">THỊ GIÁ: $27,20</text>`;
+
+      // Bottom KPI Strip
+      const by = 364;
+      const kpis = [
+        { k: "Giá trị Hợp lý Tổng hợp (4 PP)", v: "$33,50 - $37,50", s: "Upside +23% đến +38% vs. $27,20", col: T.success },
+        { k: "Base FCFE DCF (Ke 12,5% | g 3,5%)", v: "$35,15 / cp", s: "Độ nhạy biên: $28,50 - $43,80", col: T.primary },
+        { k: "Phân bổ Khuyến nghị Phố Wall", v: ">60% Hold", s: "27-30% Buy | ~10% Sell | TB $36,2-37", col: T.warning },
+        { k: "BVPS &amp; P/B Hiện tại (30/09/26)", v: "$6,55 PL (4,15x)", s: "Vốn CSH $2,226B | CB $7,20 (3,78x)", col: T.c4 }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="98" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 24}" fill="${T.muted}" font-size="10.2" font-weight="600">${c.k}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 56}" fill="${c.col}" font-size="19" font-weight="800">${c.v}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 80}" fill="${T.muted}" font-size="9.5">${c.s}</text>`;
+      });
+
+      document.getElementById("wrap-d7").innerHTML = svgWrap("svg-d7", W, H, out, T);
+    }
+
+    /* DIAGRAM 8: 6-RISK MATRIX & OEP 2027 WATCHLIST */
+    function renderD8(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MA TRẬN 6 RỦI RO TRỌNG YẾU (GỒM QUẢN TRỊ &amp; HIGH BETA) &amp; WATCHLIST OEP 2027</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Beta 5Y ở mức 2,18-2,51 &amp; Short Interest ~5,7-6,9% khuếch đại biến động quanh mốc chốt OEP 2027 (15/01/2027)</text>`;
+
+      const mx = 28, my = 70, mw = 504, mh = 410;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Bản đồ Tác động vs. Xác suất (2026-2027)</text>`;
+
+      const gx = mx + 62, gy = my + 46, gw = mw - 86, gh = mh - 98;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Xác suất Trung bình</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Xác suất Cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">Tác động Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="600">Tác động TB-Cao</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.76, y: 0.20, r: 23, col: T.error, short: "OEP 2027 &amp; Morbidity", desc: "Hết hạn enhanced APTCs làm thu hẹp tệp khỏe, đe dọa lặp lại FY25" },
+        { id: "R2", x: 0.58, y: 0.34, r: 20, col: T.error, short: "Risk Adj. ($250M Q3)", desc: "Cơ chế bù trừ tổng bằng 0 có thể đảo chiều giữa năm 2027" },
+        { id: "R3", x: 0.34, y: 0.40, r: 18, col: T.c4, short: "CMS &amp; Lạm phát Y tế", desc: "Siết xác minh thu nhập hoặc chi phí y tế vượt +14% giá" },
+        { id: "R4", x: 0.24, y: 0.72, r: 16, col: T.c1, short: "HoldCo $360M vs. RBC", desc: "Rút cổ tức từ công ty con bảo hiểm cần bang phê duyệt" },
+        { id: "R5", x: 0.62, y: 0.68, r: 19, col: T.warning, short: "Dual-Class &amp; Pha loãng", desc: "Class B 20:1 áp đảo cổ đông nhỏ; CP pha loãng lên 346,5M" },
+        { id: "R6", x: 0.84, y: 0.72, r: 21, col: T.error, short: "Beta 2,2-2,5 &amp; Short 6,9%", desc: "Dao động 20-30% nhanh; rủi ro rất cao với đòn bẩy margin" }
+      ];
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="800">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.2" font-weight="600">${rk.short}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 550, ry = 70, rw = 502, rh = 410;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Chốt sổ OEP 2027 (sau 15/01/2027)", line: "Ngưỡng xấu: Hội viên ròng giảm mạnh dù đã mở rộng +24% lên 713 hạt" },
+        { id: "R2", col: T.error, title: "Biến động Risk Adjustment (+$250M Q3/26)", line: "Ngưỡng xấu: Ước tính CMS giữa năm 2027 đảo chiều thành khoản phải trả" },
+        { id: "R3", col: T.c4, title: "Xác minh CMS &amp; Lạm phát Y tế (&gt;14%)", line: "Ngưỡng xấu: MLR năm 2027 vượt 82,5%-83% bóp nghẹt mục tiêu EBIT &gt;5%" },
+        { id: "R4", col: T.c1, title: "Thanh khoản HoldCo ($360M) vs. Vốn dư ($1,4B)", line: "Ngưỡng xấu: Chậm phê duyệt cổ tức từ công ty con bảo hiểm về HoldCo" },
+        { id: "R5", col: T.warning, title: "Quản trị Dual-Class (20:1) &amp; Pha loãng (346,5M)", line: "Ngưỡng xấu: SBC tăng nhanh hoặc phát sinh thương vụ bất lợi cho Class A" },
+        { id: "R6", col: T.error, title: "High Beta (2,18-2,51) &amp; Short Interest (5,7-6,9%)", line: "Quản trị vị thế: Không dùng margin lớn, chia đợt theo mốc OEP &amp; Q4" }
+      ];
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 60;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="52" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="52" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 30}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="800">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 19}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 38}" fill="${T.muted}" font-size="9.5">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d8").innerHTML = svgWrap("svg-d8", W, H, out, T);
+    }
+
+    /* DIAGRAM 9: 6-LEGEND VALUE AUDIT & MUNGER INVERSION */
+    function renderLegend(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ (OSCR @ $27,20) - SCORECARD &amp; ĐẢO NGƯỢC MUNGER</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Điểm tổng hợp 6 Huyền thoại: 7,4/10 · Lynch: Fast Grower + Turnaround (PEG ~0,7x) · Hợp lý: $33,50-$37,50</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 466;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 6 Huyền thoại (/10)</text>`;
+      out += `<rect x="${lx + lw - 196}" y="${ly + 9}" width="182" height="20" rx="10" fill="${T.c5}" fill-opacity="0.16" stroke="${T.c5}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 105}" y="${ly + 23}" text-anchor="middle" fill="${T.c5}" font-size="9.5" font-weight="700">Lynch: Fast Grower + Turnaround</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "Pháo đài $9B & $1,4B RBC vs. $2,29B Float & +$250M Risk Adj.", score: 7.5, col: T.c1, tip: "Graham (7,5/10): $0 nợ rút, tất toán $35M Notes 31/12/26, nhưng 65% OCF ($2,29B/$3,50B) là float và Q3 phụ thuộc +$250M Risk Adjustment." },
+        { name: "Philip Fisher", sub: "AI Oswell nén SG&A 14,0%, 713 hạt, ICHRA & Bertolini $11,9M", score: 8.0, col: T.c2, tip: "Fisher (8,0/10): SG&A giảm 510 bps từ 19,1% lên 14,0%, dàn lãnh đạo Aetna/Kaiser & Bertolini mua $11,9M; theo dõi kế nhiệm tuổi 70." },
+        { name: "Warren Buffett", sub: "Lợi thế chi phí số 1 ACA, nhưng ngành nhạy bệnh suất & 20:1", score: 6.5, col: T.c3, tip: "Buffett (6,5/10): Hào công nghệ nén chi phí tốt và phân bổ vốn kỷ luật, nhưng ACA vẫn nhạy chu kỳ bệnh suất (MLR 87,4% FY25)." },
+        { name: "Charlie Munger", sub: "Skin-in-game tốt vs. Dual-Class 20:1, pha loãng 346,5M & Beta 2,3", score: 7.0, col: T.c4, tip: "Munger (7,0/10): Cắt lương Schlosser $7,3M->$370K kỷ luật cao, nhưng Class B (67-75% phiếu) và pha loãng đòi hỏi biên an toàn rộng." },
+        { name: "Irving Fisher", sub: "FCFE DCF $35,15 (+29% MoS) vs. 63% TV & Ke 14,5% -> $25,75", score: 7.5, col: T.c6, tip: "Irving Fisher (7,5/10): PV FCFE cho +29% upside tại Ke=12,5%, nhưng 63% giá trị nằm ở Terminal Value và nhạy cảm mạnh với Ke." },
+        { name: "Peter Lynch", sub: "Fast Grower +72% & Turnaround $900M EBIT · PEG ~0,7x · Nhân bản 713 hạt", score: 8.0, col: T.c5, tip: "Lynch (8,0/10): Forward P/E ~10,9x vs 14-16% EPS CAGR chuẩn hóa (PEG ~0,68-0,78x), 0 diworsification, $1,4B vốn dư RBC ($4,12/cp)." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 40 + idx * 69;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="60" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 19}" fill="${T.fg}" font-size="11.5" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 19}" text-anchor="end" fill="${lg.col}" font-size="12.5" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${barW}" height="7" rx="3.5" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${fillW.toFixed(1)}" height="7" rx="3.5" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 50}" fill="${T.muted}" font-size="9.3">${esc(lg.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 466;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger: 4 Lý do KHÔNG MUA &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Chọn lọc Bất lợi OEP 2027 (Hết hạn enhanced APTCs)", desc: "Người trẻ/khỏe rời sàn sau 15/01/27 có thể kéo MLR lặp lại mức 85-87,4% như FY25." },
+        { code: "NB2", col: T.error, title: "Đảo chiều Risk Adjustment (+$250M Q3/26)", desc: "Nếu tách +$250M, lợi nhuận Q3 gần hòa vốn; quyết toán CMS giữa 2027 dễ đảo chiều." },
+        { code: "NB3", col: T.warning, title: "Dual-Class 20:1 & Pha loãng lên 346,5M CP", desc: "Class A chịu thế yếu (67-75% quyền bầu thuộc Class B) và gánh pha loãng từ 259,3M cp." },
+        { code: "NB4", col: T.warning, title: "Kế nhiệm CEO 70 Tuổi & High Beta (2,18-2,51)", desc: "Biến động 52W $10,69-$38,50 & Short 5,7-6,9% dễ gây sập 30% nếu chính sách đảo chiều." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 40 + idx * 71;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="62" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="42" height="62" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 35}" y="${y + 35}" text-anchor="middle" fill="${nb.col}" font-size="11.5" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 23}" fill="${T.fg}" font-size="11" font-weight="700">${esc(nb.title)}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 44}" fill="${T.muted}" font-size="9.6">${esc(nb.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      const fy = ry + 332;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="120" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 22}" fill="${T.error}" font-size="11.2" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 43}" fill="${T.fg}" font-size="10">1. OEP 2027 (sau 15/01/27): Hội viên ròng giảm mạnh dù mở rộng 713 hạt.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 62}" fill="${T.fg}" font-size="10">2. MLR năm 2027 vượt 82,5%-83,0% hoặc Q4/26 lỗ vượt vùng -$321M đến -$421M.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 81}" fill="${T.fg}" font-size="10">3. Thanh quyết toán CMS Risk Adj. giữa 2027 âm lớn / pha loãng vượt 360M cp.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 102}" fill="${T.muted}" font-size="9.6" font-weight="600">Chốt Lynch &amp; Graham: 0% margin; chốt nếu bão hòa 713 hạt hoặc PEG &gt;1,5x.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 480;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* DUAL-TAB SIMULATOR & DCF ENGINE */
+    const simState = { locked: false };
+    const simInputs = [
+      ["rng-price", "sim-price"],
+      ["rng-shares", "sim-shares"],
+      ["rng-rev", "sim-rev"],
+      ["rng-mlr", "sim-mlr"],
+      ["rng-sga", "sim-sga"],
+      ["rng-other", "sim-other"],
+      ["rng-tax", "sim-tax"],
+      ["rng-pe", "sim-pe"]
+    ];
+    const dcfInputs = [
+      ["rng-dcf-cagr", "dcf-cagr"],
+      ["rng-dcf-margin", "dcf-margin"],
+      ["rng-dcf-retain", "dcf-retain"],
+      ["rng-dcf-ke", "dcf-ke"],
+      ["rng-dcf-g", "dcf-g"],
+      ["rng-dcf-excess", "dcf-excess"],
+      ["rng-dcf-roe", "dcf-roe"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const price = Math.max(0.1, parseFloat(document.getElementById("sim-price").value) || 27.20);
+      const shares = Math.max(50, parseFloat(document.getElementById("sim-shares").value) || 340);
+      const rev = Math.max(1, parseFloat(document.getElementById("sim-rev").value) || 19.15);
+      const mlr = parseFloat(document.getElementById("sim-mlr").value) || 81.0;
+      const sga = parseFloat(document.getElementById("sim-sga").value) || 15.3;
+      const otherRaw = parseFloat(document.getElementById("sim-other").value);
+      const otherVal = Number.isNaN(otherRaw) ? 1.0 : otherRaw;
+      const taxRaw = parseFloat(document.getElementById("sim-tax").value);
+      const taxVal = Number.isNaN(taxRaw) ? 6.0 : taxRaw;
+      const pe = Math.max(1, parseFloat(document.getElementById("sim-pe").value) || 14.0);
+
+      const combined = mlr + sga;
+      const opMarginPct = 100 - combined + otherVal;
+      const ebitM = rev * 1000 * (opMarginPct / 100);
+      const netIncomeM = ebitM > 0 ? ebitM * (1 - taxVal / 100) : ebitM;
+      const eps = netIncomeM / shares;
+      const targetPrice = Math.max(0, eps * pe);
+      const upsidePct = ((targetPrice / price) - 1) * 100;
+      const fwdPE = eps > 0 ? (price / eps) : null;
+      const dilutedCapB = (price * shares) / 1000;
+
+      const deltaEbit100bps = rev * 10;
+      const deltaEps100bps = (deltaEbit100bps * (1 - taxVal / 100)) / shares;
+
+      document.getElementById("lbl-price").textContent = "$" + fmtNum(price, 2);
+      document.getElementById("lbl-shares").textContent = Math.round(shares) + "M";
+      document.getElementById("lbl-rev").textContent = "$" + fmtNum(rev, 2) + "B";
+      document.getElementById("lbl-mlr").textContent = fmtNum(mlr, 1) + "%";
+      document.getElementById("lbl-sga").textContent = fmtNum(sga, 1) + "%";
+      document.getElementById("lbl-other").textContent = (otherVal >= 0 ? "+" : "") + fmtNum(otherVal, 1) + "%";
+      document.getElementById("lbl-tax").textContent = fmtNum(taxVal, 1) + "%";
+      document.getElementById("lbl-pe").textContent = fmtNum(pe, 1) + "x";
+
+      const ebitEl = document.getElementById("out-ebit");
+      ebitEl.textContent = (ebitM >= 0 ? "" : "-") + "$" + Math.round(Math.abs(ebitM)).toLocaleString("de-DE") + "M (" + fmtNum(opMarginPct, 1) + "%)";
+      ebitEl.className = "sim-kpi-val " + (opMarginPct >= 4.5 ? "text-pos" : (opMarginPct >= 0 ? "text-warn" : "text-neg"));
+      document.getElementById("out-ebit-sub").textContent = "Combined Ratio: " + fmtNum(combined, 1) + "%";
+
+      const niEl = document.getElementById("out-ni");
+      niEl.textContent = (netIncomeM >= 0 ? "" : "-") + "$" + Math.round(Math.abs(netIncomeM)).toLocaleString("de-DE") + "M (" + (eps >= 0 ? "" : "-") + "$" + fmtNum(Math.abs(eps), 2) + ")";
+      niEl.className = "sim-kpi-val " + (netIncomeM >= 0 ? "text-pos" : "text-neg");
+      document.getElementById("out-ni-sub").textContent = "Trên " + Math.round(shares) + "M cổ phiếu pha loãng";
+
+      const tgtEl = document.getElementById("out-target");
+      tgtEl.textContent = "$" + fmtNum(targetPrice, 2) + " (" + (upsidePct >= 0 ? "+" : "") + fmtNum(upsidePct, 1) + "%)";
+      tgtEl.className = "sim-kpi-val " + (upsidePct >= 0 ? "text-pos" : "text-neg");
+      document.getElementById("out-target-sub").textContent = "Tại P/E " + fmtNum(pe, 1) + "x vs. thị giá $" + fmtNum(price, 2);
+
+      const peEl = document.getElementById("out-pe");
+      peEl.textContent = fwdPE ? fmtNum(fwdPE, 1) + "x" : "N/A (Âm)";
+      peEl.className = "sim-kpi-val " + (fwdPE && fwdPE <= 13 ? "text-pos" : (fwdPE ? "text-warn" : "text-neg"));
+      document.getElementById("out-pe-sub").textContent = "Vốn hóa pha loãng: $" + fmtNum(dilutedCapB, 2) + "B";
+
+      document.getElementById("sim-sensitivity-note").innerHTML =
+        `Độ nhạy tức thời: Trên quy mô doanh thu <strong>$${fmtNum(rev, 2)} tỷ</strong>, mỗi <strong>100 bps (1,0 điểm %)</strong> thay đổi của MLR hoặc SG&amp;A làm biến động <strong>±$${fmtNum(deltaEbit100bps, 1)} triệu EBIT</strong> (~<strong>±$${fmtNum(deltaEps100bps, 2)}/cp EPS</strong>).`;
+    }
+
+    function computeDCFPrice(cagrPct, targetMarginPct, retainPct, kePct, gPct, excessCapB, shares) {
+      const ke = kePct / 100;
+      const g = Math.min(gPct / 100, ke - 0.015);
+      const rev0 = 19.15;
+      const m0 = 4.70;
+      const taxes = [0.06, 0.12, 0.15, 0.18, 0.20];
+      let pvSum = 0;
+      let lastFcfe = 0;
+      const rows = [];
+      for (let yr = 1; yr <= 5; yr++) {
+        const revY = rev0 * Math.pow(1 + cagrPct / 100, yr - 1);
+        const mY = m0 + ((targetMarginPct - m0) * (yr - 1)) / 4;
+        const ebitM = revY * 1000 * (mY / 100);
+        const niM = ebitM * (1 - taxes[yr - 1]);
+        const rbcM = niM * (retainPct / 100);
+        const fcfeM = niM - rbcM;
+        const pvM = fcfeM / Math.pow(1 + ke, yr);
+        pvSum += pvM;
+        lastFcfe = fcfeM;
+        rows.push({ yr: 2025 + yr, revY, mY, niM, rbcM, fcfeM, pvM });
+      }
+      const tvM = (lastFcfe * (1 + g)) / (ke - g);
+      const pvTvM = tvM / Math.pow(1 + ke, 5);
+      const totalEqM = pvSum + pvTvM + excessCapB * 1000;
+      const fairPrice = totalEqM / shares;
+      return { fairPrice, totalEqB: totalEqM / 1000, pvSum, pvTvM, tvSharePct: (pvTvM / totalEqM) * 100, rows };
+    }
+
+    function updateDCF() {
+      const price = Math.max(0.1, parseFloat(document.getElementById("sim-price").value) || 27.20);
+      const shares = Math.max(50, parseFloat(document.getElementById("sim-shares").value) || 340);
+      const cagr = parseFloat(document.getElementById("dcf-cagr").value) || 13.5;
+      const margin = parseFloat(document.getElementById("dcf-margin").value) || 5.5;
+      const retain = parseFloat(document.getElementById("dcf-retain").value);
+      const retainVal = Number.isNaN(retain) ? 15.0 : retain;
+      const ke = parseFloat(document.getElementById("dcf-ke").value) || 12.5;
+      const g = parseFloat(document.getElementById("dcf-g").value) || 3.5;
+      const excessRaw = parseFloat(document.getElementById("dcf-excess").value);
+      const excessVal = Number.isNaN(excessRaw) ? 1.00 : excessRaw;
+      const roe = parseFloat(document.getElementById("dcf-roe").value) || 30.0;
+
+      document.getElementById("lbl-dcf-cagr").textContent = fmtNum(cagr, 1) + "%";
+      document.getElementById("lbl-dcf-margin").textContent = fmtNum(margin, 1) + "%";
+      document.getElementById("lbl-dcf-retain").textContent = fmtNum(retainVal, 0) + "%";
+      document.getElementById("lbl-dcf-ke").textContent = fmtNum(ke, 2).replace(/,00$/, ",0") + "%";
+      document.getElementById("lbl-dcf-g").textContent = fmtNum(g, 2).replace(/,00$/, ",0") + "%";
+      document.getElementById("lbl-dcf-excess").textContent = "$" + fmtNum(excessVal, 2) + "B";
+      document.getElementById("lbl-dcf-roe").textContent = fmtNum(roe, 1) + "%";
+
+      const res = computeDCFPrice(cagr, margin, retainVal, ke, g, excessVal, shares);
+      const mosPct = ((res.fairPrice / price) - 1) * 100;
+
+      // Justified P/B = (ROE - g) / (Ke - g) applied to 2027E compounded BVPS (~$11.50 scaled to shares)
+      const bvps27 = (2225.8 + 846 + 840) / shares; // ~$11.50 on 340M shares
+      const effG = Math.min(g, ke - 1.5);
+      const justPB = Math.max(0.5, (roe - effG) / (ke - effG));
+      const pbFair = bvps27 * justPB;
+
+      const fairEl = document.getElementById("dcf-out-fair");
+      fairEl.textContent = "$" + fmtNum(res.fairPrice, 2);
+      fairEl.className = "sim-kpi-val " + (res.fairPrice >= price ? "text-pos" : "text-neg");
+      document.getElementById("dcf-out-fair-sub").textContent = "Vốn hóa DCF: $" + fmtNum(res.totalEqB, 2) + "B (" + Math.round(shares) + "M CP)";
+
+      const mosEl = document.getElementById("dcf-out-mos");
+      mosEl.textContent = (mosPct >= 0 ? "+" : "") + fmtNum(mosPct, 1) + "%";
+      mosEl.className = "sim-kpi-val " + (mosPct >= 15 ? "text-pos" : (mosPct >= 0 ? "text-warn" : "text-neg"));
+      document.getElementById("dcf-out-mos-sub").textContent = "So với thị giá $" + fmtNum(price, 2);
+
+      document.getElementById("dcf-out-pb").textContent = fmtNum(justPB, 2) + "x ($" + fmtNum(pbFair, 2) + ")";
+      document.getElementById("dcf-out-pb-sub").textContent = "Trên BVPS 27E ~$" + fmtNum(bvps27, 2);
+
+      document.getElementById("dcf-out-tv-share").textContent = fmtNum(res.tvSharePct, 1) + "%";
+      document.getElementById("dcf-out-tv-sub").textContent = "PV(5Y): $" + fmtNum(res.pvSum / 1000, 2) + "B | PV(TV): $" + fmtNum(res.pvTvM / 1000, 2) + "B";
+
+      // 5Y Projection Table
+      const tbody = document.getElementById("dcf-proj-body");
+      tbody.innerHTML = res.rows.map(r =>
+        `<tr><td><strong>FY${r.yr}E</strong></td><td>$${fmtNum(r.revY, 2)}B</td><td>${fmtNum(r.mY, 2)}%</td><td>$${Math.round(r.niM)}M</td><td>-$${Math.round(r.rbcM)}M</td><td class="text-pos">$${Math.round(r.fcfeM)}M</td><td>$${Math.round(r.pvM)}M</td></tr>`
+      ).join("");
+
+      // 3x3 Sensitivity Table (Ke x g)
+      const keVals = [ke - 1.0, ke, ke + 1.0];
+      const gVals = [g - 0.5, g, g + 0.5];
+      let st = `<thead><tr><th>Ke \\ g</th>${gVals.map(gv => `<th>${fmtNum(gv, 1)}%</th>`).join("")}</tr></thead><tbody>`;
+      keVals.forEach((kv, rIdx) => {
+        st += `<tr><th>${fmtNum(kv, 2).replace(/,00$/, ",0")}%</th>`;
+        gVals.forEach((gv, cIdx) => {
+          const val = computeDCFPrice(cagr, margin, retainVal, kv, gv, excessVal, shares).fairPrice;
+          const cls = val >= price * 1.15 ? "cell-pos" : (val >= price * 0.95 ? "cell-warn" : "cell-neg");
+          const baseCls = (rIdx === 1 && cIdx === 1) ? " cell-base" : "";
+          st += `<td class="${cls}${baseCls}">$${fmtNum(val, 2)}</td>`;
+        });
+        st += `</tr>`;
+      });
+      st += `</tbody>`;
+      document.getElementById("dcf-sensitivity-table").innerHTML = st;
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); updateDCF(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); updateDCF(); });
+    });
+
+    dcfInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateDCF(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateDCF(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k) || document.getElementById(k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+      updateDCF();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") setSimValues({ rev: 19.15, mlr: 81.0, sga: 15.3, other: 1.0, tax: 6.0, pe: 14.0 });
+        else if (p === "bull27") setSimValues({ rev: 21.50, mlr: 80.5, sga: 14.6, other: 0.6, tax: 12.0, pe: 14.5 });
+        else if (p === "bear") setSimValues({ rev: 18.20, mlr: 82.8, sga: 15.0, other: 0.8, tax: 12.0, pe: 12.0 });
+        else if (p === "stress") setSimValues({ rev: 19.15, mlr: 82.2, sga: 15.3, other: 0.5, tax: 12.0, pe: 12.5 });
+      });
+    });
+
+    document.querySelectorAll(".dcf-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-dcf");
+        if (p === "base") setSimValues({ "dcf-cagr": 13.5, "dcf-margin": 5.5, "dcf-retain": 15.0, "dcf-ke": 12.5, "dcf-g": 3.5, "dcf-excess": 1.00, "dcf-roe": 30.0 });
+        else if (p === "cons") setSimValues({ "dcf-cagr": 7.5, "dcf-margin": 4.2, "dcf-retain": 20.0, "dcf-ke": 13.5, "dcf-g": 2.5, "dcf-excess": 0.70, "dcf-roe": 22.0 });
+        else if (p === "bull") setSimValues({ "dcf-cagr": 17.0, "dcf-margin": 6.3, "dcf-retain": 12.0, "dcf-ke": 11.5, "dcf-g": 4.0, "dcf-excess": 1.25, "dcf-roe": 34.0 });
+      });
+    });
+
+    document.getElementById("tab-btn-ops").addEventListener("click", () => {
+      document.getElementById("tab-btn-ops").classList.add("active");
+      document.getElementById("tab-btn-dcf").classList.remove("active");
+      document.getElementById("tab-ops").classList.add("active");
+      document.getElementById("tab-dcf").classList.remove("active");
+    });
+
+    document.getElementById("tab-btn-dcf").addEventListener("click", () => {
+      document.getElementById("tab-btn-dcf").classList.add("active");
+      document.getElementById("tab-btn-ops").classList.remove("active");
+      document.getElementById("tab-dcf").classList.add("active");
+      document.getElementById("tab-ops").classList.remove("active");
+    });
+
+    document.getElementById("btn-lock-sim").addEventListener("click", () => {
+      simState.locked = !simState.locked;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = simState.locked;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = simState.locked ? "Đã khóa thông số nền" : "Khóa thông số nền";
+      b.classList.toggle("btn-active", simState.locked);
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      simState.locked = false;
+      ["rng-price", "sim-price", "rng-shares", "sim-shares"].forEach(id => {
+        document.getElementById(id).disabled = false;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = "Khóa thông số nền";
+      b.classList.remove("btn-active");
+      setSimValues({
+        price: 27.20, shares: 340, rev: 19.15, mlr: 81.0, sga: 15.3, other: 1.0, tax: 6.0, pe: 14.0,
+        "dcf-cagr": 13.5, "dcf-margin": 5.5, "dcf-retain": 15.0, "dcf-ke": 12.5, "dcf-g": 3.5, "dcf-excess": 1.00, "dcf-roe": 30.0
+      });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderD7(T);
+      renderD8(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("print-pdf-btn").addEventListener("click", () => {
+      window.print();
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "oscr-sankey-pmpm-q3-2026.png"],
+        ["svg-d2", "oscr-6yr-seasonality.png"],
+        ["svg-d3", "oscr-balance-cashflow-q3.png"],
+        ["svg-d4", "oscr-ai-moat-strategy-2027.png"],
+        ["svg-d5", "oscr-governance-ownership.png"],
+        ["svg-d6", "oscr-peer-valuation.png"],
+        ["svg-d7", "oscr-valuation-football-field.png"],
+        ["svg-d8", "oscr-risk-matrix-2027.png"],
+        ["svg-legend", "oscr-6-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    const tocLinks = Array.from(document.querySelectorAll(".toc-list a"));
+    const tocTargets = tocLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    function updateTocActive() {
+      let current = tocTargets[0];
+      const offset = 120;
+      for (const el of tocTargets) {
+        if (el.getBoundingClientRect().top <= offset) current = el;
+      }
+      tocLinks.forEach(a => {
+        a.classList.toggle("toc-active", current && a.getAttribute("href") === "#" + current.id);
+      });
+    }
+    window.addEventListener("scroll", updateTocActive, { passive: true });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+    updateDCF();
+    updateTocActive();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

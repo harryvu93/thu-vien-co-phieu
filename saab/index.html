@@ -1,0 +1,2443 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Saab AB (SAAB B): Báo Cáo Phân Tích Toàn Diện Q3 2026, Tác Động FX → EPS &amp; Cập Nhật Tháng 11/2026</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --primary-ink: #1e3a8a;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --error: #dc2626;
+      --error-soft: #fef2f2;
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #cbd5e1;
+      --soft: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.16);
+      --primary-ink: #93c5fd;
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.14);
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--c1); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg-card) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #2563eb, #1d4ed8);
+      color: #ffffff;
+      letter-spacing: 0.03em;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .brand-sub { font-size: 12px; color: var(--soft); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); border-color: var(--primary); color: var(--primary); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); color: #ffffff; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+    /* Layout */
+    .layout {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 264px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static !important; }
+    }
+
+    /* Sidebar TOC */
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--soft);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 3px; }
+    .toc-list a {
+      display: block;
+      padding: 6px 9px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+      transition: background 0.14s, color 0.14s;
+    }
+    .toc-list a:hover, .toc-list a.active {
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .toc-list .toc-sub { padding-left: 20px; font-size: 12px; }
+    .toc-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--soft);
+      line-height: 1.55;
+    }
+
+    /* Main Content Cards */
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 80px;
+    }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #1d4ed8, #059669, #d97706);
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary-ink);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.24; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 11px;
+      margin: 16px 0 18px;
+    }
+    .kpi-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .kpi-val { font-size: 20px; font-weight: 800; margin: 3px 0 2px; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 12px; color: var(--muted); }
+
+    .pos { color: var(--success); font-weight: 700; }
+    .neg { color: var(--error); font-weight: 700; }
+    .warn { color: var(--warning); font-weight: 700; }
+    .info-c { color: var(--c1); font-weight: 700; }
+
+    /* Headings & Prose */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 11px;
+      margin-bottom: 16px;
+    }
+    .section-card h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+    .section-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--soft);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; color: var(--muted); }
+    .section-card ul { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
+    .section-card li { margin-bottom: 7px; }
+    .section-card strong { color: var(--fg); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    /* Callouts */
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--bg-subtle);
+      border-radius: 0 10px 10px 0;
+      padding: 13px 16px;
+      margin: 16px 0;
+      font-size: 14.3px;
+      color: var(--muted);
+    }
+    .callout.info { border-left-color: var(--c1); }
+    .callout.good { border-left-color: var(--success); }
+    .callout.danger { border-left-color: var(--error); }
+    .callout.warn-b { border-left-color: var(--warning); }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 620px;
+    }
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--soft);
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td {
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    /* Two-column grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .channel-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+    }
+    .channel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .channel-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+    }
+    .channel-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--fg); }
+    .channel-card p { margin: 0; font-size: 13.3px; }
+
+    /* FX Simulator */
+    .sim-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 18px 20px;
+      margin: 18px 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .sim-box.is-locked {
+      border-color: var(--success);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--success) 20%, transparent);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .sim-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .sim-title { font-size: 15.5px; font-weight: 800; color: var(--fg); }
+    .lock-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+    }
+    .sim-box.is-locked .lock-pill {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: color-mix(in srgb, var(--success) 35%, transparent);
+    }
+    .sim-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+    .sim-presets { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; margin-bottom: 12px; }
+    .sim-presets-lbl { font-size: 11.5px; font-weight: 700; color: var(--soft); margin-right: 4px; }
+    .base-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .base-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--soft);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .base-field input, .num-inline {
+      width: 100%;
+      padding: 6px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+    }
+    .base-field input:focus, .num-inline:focus { border-color: var(--primary); background: var(--bg-card); }
+    .num-inline { width: 86px; padding: 3px 7px; font-size: 12.5px; text-align: right; }
+    .sim-box.is-locked input:disabled,
+    .sim-box.is-locked .sim-presets button:disabled { opacity: 0.72; cursor: not-allowed; }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .slider-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .slider-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      color: var(--fg);
+    }
+    input[type="range"] { width: 100%; accent-color: var(--primary); cursor: pointer; }
+    .slider-hint { font-size: 11.5px; color: var(--soft); margin-top: 4px; }
+    .sim-formula {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+    }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .sim-kpi-k { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--soft); }
+    .sim-kpi-v { font-size: 18.5px; font-weight: 800; margin: 3px 0 1px; font-variant-numeric: tabular-nums; }
+    .sim-kpi-s { font-size: 11.5px; color: var(--muted); }
+    .pinned-wrap {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-strong);
+      display: none;
+    }
+    .pinned-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--fg);
+    }
+    .pinned-wrap table { min-width: 560px; font-size: 12.5px; background: var(--bg-card); }
+
+    /* Diagram Cards */
+    .diagram-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 16px;
+      margin: 20px 0 4px;
+    }
+    .diagram-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .diagram-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+    }
+    .diagram-title { font-size: 15.5px; font-weight: 800; color: var(--fg); margin: 2px 0; }
+    .diagram-sub { font-size: 12.2px; color: var(--muted); }
+    .diagram-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .svg-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      padding: 6px;
+    }
+    .svg-container svg {
+      width: 100%;
+      min-width: 760px;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    .interactive-node { cursor: pointer; transition: opacity 0.14s ease; }
+    .interactive-node:hover { opacity: 0.84; }
+
+    /* Tooltip */
+    #tooltip {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      display: none;
+      max-width: 310px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #f8fafc;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+      font-size: 12px;
+      line-height: 1.48;
+    }
+
+    footer {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      font-size: 12.5px;
+      color: var(--soft);
+      text-align: center;
+    }
+
+    @media print {
+      .topbar, .sidebar, .diagram-actions, .sim-presets, .sim-toolbar { display: none !important; }
+      .layout { grid-template-columns: 1fr; padding: 0; }
+      .section-card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">SAAB B · STO</span>
+        <div>
+          <div class="brand-title">SAAB AB - Báo Cáo Phân Tích Tài Chính Toàn Diện Q3 2026 &amp; Tác Động FX → EPS</div>
+          <div class="brand-sub">BCTC Q3 2026 (công bố 23/10/2026) &amp; Cập nhật Đơn hàng NATO Tháng 10-11/2026 · 8 Sơ đồ Vector Tương tác</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="theme-toggle" type="button">🌙 Giao diện Tối</button>
+        <button class="btn btn-primary" id="export-all-btn" type="button">⬇ Tải tất cả 8 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Nghiên cứu</h3>
+      <ul class="toc-list">
+        <li><a href="#exec">Tóm tắt Điều hành &amp; KPI</a></li>
+        <li><a href="#sec-1">1. BCTC Q3 &amp; 9M 2026 (5 Mảng)</a></li>
+        <li><a href="#sec-1-seg" class="toc-sub">1.1 Năm Mảng &amp; Chuỗi 5 Quý</a></li>
+        <li><a href="#sec-2">2. Phân tích FX → EPS &amp; Hedge 2026</a></li>
+        <li><a href="#sec-2-sim" class="toc-sub">2.1 Bộ Mô phỏng FX → EPS Live</a></li>
+        <li><a href="#sec-3">3. Dòng tiền &amp; Backlog 364,2B SEK</a></li>
+        <li><a href="#sec-4">4. Đơn hàng NATO Tháng 10-11/2026</a></li>
+        <li><a href="#sec-5">5. Định giá &amp; Kịch bản 12 Tháng</a></li>
+        <li><a href="#sec-6">6. 6 Rủi ro (R1-R6) &amp; So sánh Big Tech</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại (Legend Audit)</a></li>
+      </ul>
+      <div class="toc-meta">
+        <strong>Sàn niêm yết:</strong> Nasdaq Stockholm<br />
+        <strong>Giá (Cuối 11/2026):</strong> ~643,10 SEK<br />
+        <strong>Vốn hóa / 52W:</strong> ~327-336B | 445,1-748,8<br />
+        <strong>CP pha loãng Q3:</strong> 541,47M cp<br />
+        <strong>Thuế suất 9M ngụ ý:</strong> ~21,6%<br />
+        <strong>Đồng thuận 12T:</strong> Hold (656-690 SEK)
+      </div>
+    </aside>
+
+    <main class="article">
+      <!-- HERO & EXEC SUMMARY -->
+      <section class="hero" id="exec">
+        <div class="hero-kicker">Báo Cáo Phân Tích Tổ Chức · Cập Nhật 28/11/2026</div>
+        <h1>Saab AB (SAAB B): Đơn Hàng Q3 Bùng Nổ +216% (65,8 Tỷ SEK), Backlog Kỷ Lục 364,2 Tỷ SEK &amp; Chuẩn Kế Toán FX Mới</h1>
+        <p class="hero-sub">
+          Phân tích toàn diện báo cáo tài chính Quý 3 &amp; 9 tháng 2026 (công bố ngày 23/10/2026): tăng trưởng hữu cơ đạt +30,6%, Surveillance bứt phá +111% EBIT, bước ngoặt Hedge Accounting 2026 cho danh mục đấu thầu (đưa biến động vào OCI thay vì Financial Net) cùng bộ mô phỏng độ nhạy tỷ giá SEK → Diluted EPS.
+        </p>
+
+        <div class="meta-chips">
+          <span class="chip">Giá 11/2026: ~643,10 SEK (-14,1% từ đỉnh 52W)</span>
+          <span class="chip">Vốn hóa: ~327-336 tỷ SEK (~$32-33B)</span>
+          <span class="chip">Backlog: 364.223M SEK (3,92 năm doanh thu)</span>
+          <span class="chip">Trailing P/E ~44,8x | Forward P/E ~34,3x</span>
+          <span class="chip">Mục tiêu Đồng thuận: 656-690 SEK (Hold)</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Đơn Hàng Mới Q3 / 9M</div>
+            <div class="kpi-value pos">65,83B</div>
+            <div class="kpi-sub"><span class="pos">+216% YoY</span> (BtB 3,20x) | 9M: 152,5B</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Order Backlog Kỷ Lục</div>
+            <div class="kpi-value">364,22B</div>
+            <div class="kpi-sub"><span class="pos">+80% YoY</span> (~$36,7B | 3,92 năm DT)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Doanh Thu Thuần Q3</div>
+            <div class="kpi-value">20.553M</div>
+            <div class="kpi-sub"><span class="pos">+30,6% hữu cơ</span> (+29,5% báo cáo)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Lợi Nhuận Gộp / Biên Gộp</div>
+            <div class="kpi-value">4.813M</div>
+            <div class="kpi-sub">Biên gộp <span class="pos">23,4%</span> (vs 22,9% Q3/25)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Core EBIT Q3 / 9M</div>
+            <div class="kpi-value pos">1.945M</div>
+            <div class="kpi-sub"><span class="pos">+42% YoY</span> (Biên 9,5%) | 9M: 6.659M</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">LN Ròng / Diluted EPS Q3</div>
+            <div class="kpi-value">1.432M</div>
+            <div class="kpi-sub">EPS <strong>2,57 SEK</strong> (<span class="pos">+45%</span> | 541,47M cp)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Dòng Tiền HĐ Q3 / Net Cash</div>
+            <div class="kpi-value pos">6.785M</div>
+            <div class="kpi-sub">Net Cash: <span class="pos">8.679M SEK</span> (Conv. 77%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Mục Tiêu CAGR 2023-2027</div>
+            <div class="kpi-value info-c">~22%/năm</div>
+            <div class="kpi-sub">Đã nâng cấp từ Backlog 364,2B SEK</div>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <strong>Điểm cốt lõi cần nắm nhanh:</strong> Saab đang vận hành như một "cỗ máy tăng trưởng hữu cơ" với đơn hàng 9 tháng đầu 2026 đạt <strong>152,5 tỷ SEK (+123%)</strong> và dòng tiền ròng dương <strong>8,68 tỷ SEK</strong>. Đặc biệt về mặt kế toán FX, từ Q1/2026 Saab đã áp dụng <strong>Hedge Accounting cho danh mục đấu thầu (Tender Portfolio)</strong> - đưa lãi/lỗ tỷ giá của hồ sơ thầu sang OCI thay vì làm nhiễu Financial Net, giúp EPS sạch hơn hẳn dù mỗi <strong>±69M SEK</strong> tỷ giá thực hiện trước thuế vẫn dịch chuyển <strong>±0,10 SEK EPS</strong>.
+        </div>
+      </section>
+
+      <!-- SECTION 1: Q3 & 9M P&L -->
+      <section class="section-card" id="sec-1">
+        <div class="section-header">
+          <h2>1. Bức Tranh Tài Chính Q3 &amp; 9M 2026, Bóc Tách 5 Mảng &amp; Chuỗi 5 Quý</h2>
+          <span class="section-tag">Đơn vị: Triệu SEK (MSEK)</span>
+        </div>
+
+        <p>
+          Trong Quý 3/2026 (kết thúc 30/09/2026), Saab đạt tốc độ tăng trưởng doanh thu hữu cơ <strong>+30,6% YoY</strong> (báo cáo +29,5% lên <strong>20.553M SEK</strong>) nhờ tiến độ bàn giao dồn dập trên cả bốn trụ cột Không - Biển - Radar - Bộ binh. Biên lợi nhuận gộp cải thiện lên <strong>23,4%</strong> (4.813M SEK), giúp đòn bẩy hoạt động đẩy EBIT tăng <strong>+41,6% lên 1.945M SEK</strong> (biên 9,5%) và Lợi nhuận ròng vọt <strong>+46,9% lên 1.432M SEK</strong> (Diluted EPS đạt <strong>2,57 SEK</strong>).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Báo cáo KQKD Hợp nhất (Triệu SEK)</th>
+                <th class="num">Q3 2026</th>
+                <th class="num">Q3 2025</th>
+                <th class="num">% YoY</th>
+                <th class="num">9M 2026 (Jan-Sep)</th>
+                <th class="num">9M 2025</th>
+                <th>Ghi chú &amp; Tỷ trọng</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td>Đơn đặt hàng mới (Order Bookings)</td>
+                <td class="num pos">65.825</td>
+                <td class="num">20.861</td>
+                <td class="num pos">+216%</td>
+                <td class="num pos">152.461</td>
+                <td class="num">68.408</td>
+                <td>Book-to-Bill: <strong>3,20x</strong> (Q3) | <strong>2,34x</strong> (9M)</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Doanh thu thuần (Net Sales)</td>
+                <td class="num">20.553</td>
+                <td class="num">15.871</td>
+                <td class="num pos">+29,5%</td>
+                <td class="num">65.170</td>
+                <td class="num">51.449</td>
+                <td>Hữu cơ: <strong>+30,6%</strong> (Q3) | <strong>+27,5%</strong> (9M)</td>
+              </tr>
+              <tr>
+                <td>Giá vốn hàng bán (Ngụ ý)</td>
+                <td class="num">-15.740</td>
+                <td class="num">-12.229</td>
+                <td class="num">+28,7%</td>
+                <td class="num">-50.134</td>
+                <td class="num"> - </td>
+                <td>76,6% doanh thu Q3</td>
+              </tr>
+              <tr>
+                <td>Lợi nhuận gộp (Gross Income)</td>
+                <td class="num pos">4.813</td>
+                <td class="num">3.642</td>
+                <td class="num pos">+32,2%</td>
+                <td class="num">15.036</td>
+                <td class="num"> - </td>
+                <td>Biên gộp: <strong>23,4%</strong> (Q3) | <strong>23,1%</strong> (9M)</td>
+              </tr>
+              <tr>
+                <td>Chi phí HĐ (R&amp;D, S&amp;M, Admin ròng)</td>
+                <td class="num">-2.868</td>
+                <td class="num">-2.268</td>
+                <td class="num">+26,5%</td>
+                <td class="num">-8.377</td>
+                <td class="num"> - </td>
+                <td>14,0% doanh thu Q3 (Đòn bẩy vận hành dương)</td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Lợi nhuận Hoạt động (Core EBIT)</td>
+                <td class="num pos">1.945</td>
+                <td class="num">1.374</td>
+                <td class="num pos">+41,6%</td>
+                <td class="num pos">6.659</td>
+                <td class="num">4.805</td>
+                <td>Biên EBIT: <strong>9,5%</strong> (Q3) | <strong>10,2%</strong> (9M)</td>
+              </tr>
+              <tr>
+                <td>Tài chính ròng (Financial Net)</td>
+                <td class="num"> - </td>
+                <td class="num"> - </td>
+                <td class="num"> - </td>
+                <td class="num neg">-193</td>
+                <td class="num pos">+40</td>
+                <td>Từ Q1/26 đưa hedge danh mục thầu sang OCI</td>
+              </tr>
+              <tr>
+                <td>Thuế &amp; Khác (Ngụ ý Q3 / EBT 9M)</td>
+                <td class="num">-513</td>
+                <td class="num">-399</td>
+                <td class="num"> - </td>
+                <td class="num">EBT 6.466</td>
+                <td class="num"> - </td>
+                <td>Thuế suất hiệu dụng 9M/26 ngụ ý <strong>~21,6%</strong></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Lợi nhuận Ròng (Net Income)</td>
+                <td class="num pos">1.432</td>
+                <td class="num">975</td>
+                <td class="num pos">+46,9%</td>
+                <td class="num pos">5.068</td>
+                <td class="num">3.788</td>
+                <td>9M thuộc Cổ đông Công ty mẹ: 4.968M SEK</td>
+              </tr>
+              <tr>
+                <td>Diluted EPS &amp; Cổ phiếu Pha loãng</td>
+                <td class="num"><strong>2,57 SEK</strong></td>
+                <td class="num">1,77 SEK</td>
+                <td class="num pos">+45,2%</td>
+                <td class="num"> - </td>
+                <td class="num"> - </td>
+                <td>541.466.492 cổ phiếu (vs 540,74M Q3/25)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sec-1-seg">1.1. Hiệu suất 5 Mảng Kinh doanh (Business Areas) &amp; Chuỗi 5 Quý</h3>
+        <ul>
+          <li><strong>Surveillance (Giám sát, Radar &amp; EW) - Đầu tàu lợi nhuận:</strong> EBIT tăng vọt <strong>+111% YoY lên 939M SEK</strong> (vs 446M Q3/25), đóng góp tới <strong>48,3%</strong> tổng EBIT toàn tập đoàn nhờ bàn giao dồn dập radar Giraffe và chương trình GlobalEye.</li>
+          <li><strong>Dynamics (Vũ khí bộ binh &amp; Tên lửa):</strong> Doanh thu đạt <strong>3.770M SEK</strong>, nhưng EBIT giảm <strong>-18% xuống 537M SEK</strong> (biên giảm từ 19,3% xuống <strong>14,3%</strong>) do cơ cấu bàn giao sản phẩm và chi phí R&amp;D mở rộng năng lực.</li>
+          <li><strong>Aeronautics (Gripen E &amp; Hàng không):</strong> Doanh thu tăng ~9% lên <strong>~4.840M SEK</strong>; EBIT tăng <strong>+56% lên 331M SEK</strong> (vs 212M Q3/25; biên <strong>6,8%</strong>) khi dây chuyền Gripen đẩy mạnh công suất.</li>
+          <li><strong>Naval / Kockums (Tàu ngầm &amp; Hải quân):</strong> EBIT tăng <strong>+15% lên 275M SEK</strong> (vs 240M Q3/25) nhờ tiến độ tàu ngầm ổn định và khởi động hợp đồng khinh hạm Đức.</li>
+          <li><strong>Combitech &amp; Tập đoàn/Loại trừ:</strong> Combitech tăng trưởng ổn định ở mảng tư vấn an ninh mạng Bắc Âu; phần chi phí tập đoàn chưa phân bổ &amp; loại trừ hợp nhất ròng ở mức <strong>-137M SEK</strong>.</li>
+        </ul>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kỳ Báo cáo</th>
+                <th class="num">Đơn hàng Mới (M SEK)</th>
+                <th class="num">Doanh thu (M SEK)</th>
+                <th class="num">Tăng trưởng Hữu cơ</th>
+                <th class="num">EBIT (M SEK)</th>
+                <th class="num">Biên EBIT</th>
+                <th>Ghi chú Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Q3 2025</strong></td>
+                <td class="num">20.861</td>
+                <td class="num">15.871</td>
+                <td class="num"> - </td>
+                <td class="num">1.374</td>
+                <td class="num">8,7%</td>
+                <td>Diluted EPS: 1,77 SEK</td>
+              </tr>
+              <tr>
+                <td><strong>Q4 2025</strong></td>
+                <td class="num">100.111</td>
+                <td class="num">27.697</td>
+                <td class="num pos">+34,5%</td>
+                <td class="num">3.261 <em>(Adj 2.925)</em></td>
+                <td class="num">11,8% <em>(10,6%)</em></td>
+                <td>Gồm +336M lãi bán TransponderTech AB</td>
+              </tr>
+              <tr>
+                <td><strong>Q1 2026</strong></td>
+                <td class="num">18.243</td>
+                <td class="num">19.164</td>
+                <td class="num pos">+23,6%</td>
+                <td class="num">1.920</td>
+                <td class="num">10,0%</td>
+                <td>Áp dụng Hedge Accounting; nộp thuế bù 2025</td>
+              </tr>
+              <tr>
+                <td><strong>Q2 2026</strong></td>
+                <td class="num">68.393</td>
+                <td class="num">25.453</td>
+                <td class="num pos">+29,8%</td>
+                <td class="num">2.794</td>
+                <td class="num">11,0%</td>
+                <td>Đơn hàng tàu ngầm &amp; hải quân quy mô lớn</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Q3 2026 (Thực tế)</strong></td>
+                <td class="num pos">65.825</td>
+                <td class="num">20.553</td>
+                <td class="num pos">+30,6%</td>
+                <td class="num pos">1.945</td>
+                <td class="num">9,5%</td>
+                <td><strong>EPS 2,57 SEK</strong>; Book-to-Bill <strong>3,20x</strong></td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Trượt 12T (R12M)</strong></td>
+                <td class="num pos">252.572</td>
+                <td class="num">92.867</td>
+                <td class="num"> - </td>
+                <td class="num">9.920 <em>(Adj 9.584)</em></td>
+                <td class="num">10,7% <em>(10,3%)</em></td>
+                <td>Book-to-Bill 12T: <strong>2,72x</strong> | Backlog: <strong>3,92 năm</strong></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 1 / Báo cáo Thu nhập Q3 2026 Sankey</div>
+              <div class="diagram-title">Dòng chảy P&amp;L Saab Q3 2026: 20.553M Doanh thu → 4.813M LN Gộp → 1.945M Core EBIT → 1.432M LN Ròng (EPS 2,57 SEK)</div>
+              <div class="diagram-sub">Surveillance tạo ra 939M SEK EBIT (48,3% toàn tập đoàn), bù đắp phần thu hẹp biên ngắn hạn tại Dynamics (14,3%)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d1','saab-sankey-q3-2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d1','saab-sankey-q3-2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 2 / Chuỗi Tăng tốc 5 Quý (Q3 2025 → Q3 2026)</div>
+              <div class="diagram-title">Đơn hàng Bùng nổ 65,8 Tỷ SEK (+216% YoY) &amp; Tăng trưởng Hữu cơ 30,6%</div>
+              <div class="diagram-sub">Lũy kế 9M/26 đạt 152,5 tỷ SEK đơn hàng mới (Book-to-Bill 2,34x) và 65,2 tỷ SEK doanh thu (+27,5% hữu cơ)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d2','saab-5q-orders-ebit.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d2','saab-5q-orders-ebit.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: FX -> EPS + INTERACTIVE SIMULATOR -->
+      <section class="section-card" id="sec-2">
+        <div class="section-header">
+          <h2>2. Phân Tích Chuyên Sâu: Tác Động Tỷ Giá (FX) Lên Doanh Thu, Hedge Accounting 2026 &amp; Diluted EPS</h2>
+          <span class="section-tag">Mô hình 4 Kênh FX → EPS (SEK vs. EUR/USD/BRL)</span>
+        </div>
+
+        <p>
+          Nếu Amazon có cấu trúc chi phí địa phương hóa cao ở nước ngoài, thì <strong>Saab AB</strong> mang cấu trúc điển hình của nhà xuất khẩu quốc phòng châu Âu: phần lớn chi phí R&amp;D và sản xuất đặt tại Thụy Điển (trả bằng <strong>SEK</strong>) trong khi hơn nửa Backlog <strong>364,2 tỷ SEK</strong> ký bằng <strong>USD, EUR, BRL</strong> và ngoại tệ khác. Dưới đây là 4 kênh truyền dẫn FX xuống <strong>Diluted EPS (2,57 SEK trên 541,47 triệu cổ phiếu, thuế suất ~21,6%)</strong>:
+        </p>
+
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 1 · CHUYỂN ĐỔI DOANH THU (TRANSLATION)</span>
+              <span class="neg">Q3: -1,1% (~ -222M SEK)</span>
+            </div>
+            <h4>Khấu trừ doanh thu từ các công ty con nước ngoài</h4>
+            <p>
+              Trong Q3 2026, doanh thu báo cáo tăng <strong>+29,5% YoY</strong>, thấp hơn <strong>-1,1 điểm phần trăm</strong> so với tăng trưởng hữu cơ <strong>+30,6%</strong> - tương đương lực cản quy đổi tỷ giá khoảng <strong>~-175M đến -225M SEK</strong> khi quy đổi doanh số công ty con ngoài Thụy Điển về SEK.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 2 · LỆCH PHA CHI PHÍ SEK vs. XUẤT KHẨU</span>
+              <span class="warn">Natural Hedge ~45-60%</span>
+            </div>
+            <h4>Phải dựa vào FX Forwards để khóa biên hợp đồng dài hạn</h4>
+            <p>
+              Do kỹ sư và dây chuyền chế tạo Gripen, GlobalEye, tàu ngầm và tên lửa tập trung tại Linköping, Karlskoga, Karlskrona (chi phí <strong>SEK</strong>), tỷ lệ phòng vệ tự nhiên thấp hơn nhóm bán lẻ toàn cầu. Saab sử dụng danh mục hợp đồng kỳ hạn (FX Forwards) để khóa tỷ giá thực hiện (thường nâng tổng mức phòng vệ ngắn hạn lên ~80%-90%), bảo vệ biên EBIT hợp đồng kéo dài tới 2029-2030.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 3 · ĐỘT PHÁ HEDGE ACCOUNTING 2026</span>
+              <span class="pos">Đẩy biến động thầu vào OCI</span>
+            </div>
+            <h4>Loại bỏ hoàn toàn nhiễu tỷ giá danh mục thầu khỏi Financial Net</h4>
+            <p>
+              Từ <strong>Q1/2026</strong>, Saab chính thức áp dụng kế toán phòng ngừa rủi ro (Hedge Accounting) cho các công cụ phái sinh tiền tệ trong <strong>danh mục hồ sơ dự thầu (Tender Portfolio)</strong>. Mọi khoản lãi/lỗ đánh giá lại phái sinh dự thầu giờ được ghi thẳng vào <strong>Thu nhập Toàn diện Khác (OCI)</strong> thay vì chảy vào Financial Net (<code>-193M SEK</code> trong 9M/26) - giúp EPS sạch và ổn định hơn hẳn so với các năm trước.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 4 · ĐỘ NHẠY TRỰC TIẾP LÊN DILUTED EPS</span>
+              <span class="info-c">±69M SEK = ±0,10 SEK EPS</span>
+            </div>
+            <h4>Quy đổi chính xác sang lợi nhuận mỗi cổ phiếu pha loãng</h4>
+            <p>
+              Trên nền <strong>541,47 triệu cổ phiếu pha loãng</strong> và thuế suất hiệu dụng 9M ngụ ý <strong>~21,6%</strong>, <strong>mỗi ±69 triệu SEK biến động tỷ giá trước thuế chưa phòng vệ chảy xuống EBT sẽ làm dịch chuyển ±0,10 SEK Diluted EPS</strong> (tương ứng <code>±100M SEK = ±0,145 SEK/cp</code>, hay ~5,6% EPS Q3 là 2,57 SEK).
+            </p>
+          </div>
+        </div>
+
+        <!-- INTERACTIVE FX TO EPS SIMULATOR (EDITABLE BASE + LOCK + PIN + SHARE) -->
+        <div class="sim-box" id="sec-2-sim">
+          <div class="sim-header">
+            <div>
+              <div class="sim-title-row">
+                <div class="sim-title">⚡ Bộ Mô Phỏng Tương Tác: Độ Nhạy Tỷ Giá (FX) → Diluted EPS Saab (<span id="sim-base-summary">Nền Q3 2026: 2,57 SEK / 541,47M cp / Thuế 21,6%</span>)</div>
+                <span id="sim-lock-badge" class="lock-pill">🔓 Đang mở chỉnh sửa</span>
+              </div>
+              <div style="font-size:12px; color:var(--muted);">Chỉnh trực tiếp giả định nền (EPS, Cổ phiếu, Thuế, Doanh thu xuất khẩu/ngoại tệ) và các tham số FX; bấm <strong>Khóa cố định</strong> để lưu vĩnh viễn trên trình duyệt hoặc <strong>Copy link cố định</strong> để chia sẻ kịch bản.</div>
+            </div>
+            <div class="sim-toolbar">
+              <button class="btn btn-sm btn-primary" id="btn-lock-sim" type="button">🔒 Khóa cố định</button>
+              <button class="btn btn-sm" id="btn-pin-sim" type="button">📌 Ghim kịch bản</button>
+              <button class="btn btn-sm" id="btn-share-sim" type="button">🔗 Copy link cố định</button>
+              <button class="btn btn-sm" id="btn-reset-sim" type="button">↺ Mặc định Q3 2026</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <span class="sim-presets-lbl">Kịch bản nhanh FX (SEK):</span>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(-1.8, 85, 0)">Thực tế Q3'26 (OCI Hedge)</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(-5.0, 75, -45)">SEK mạnh sốc +5%</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(4.0, 80, 35)">SEK suy yếu -4%</button>
+          </div>
+
+          <!-- EDITABLE BASE ASSUMPTIONS -->
+          <div class="base-grid">
+            <div class="base-field">
+              <label for="base-eps">EPS Pha loãng Nền (SEK)</label>
+              <input id="base-eps" type="number" step="0.01" min="0.01" value="2.57" />
+            </div>
+            <div class="base-field">
+              <label for="base-shares">CP Pha loãng (Triệu cp)</label>
+              <input id="base-shares" type="number" step="0.1" min="10" value="541.47" />
+            </div>
+            <div class="base-field">
+              <label for="base-tax">Thuế suất Hiệu dụng (%)</label>
+              <input id="base-tax" type="number" step="0.1" min="0" max="60" value="21.6" />
+            </div>
+            <div class="base-field">
+              <label for="base-fx-rev">DT Ngoại tệ / Quốc tế (MSEK)</label>
+              <input id="base-fx-rev" type="number" step="50" min="100" value="12330" />
+            </div>
+            <div class="base-field">
+              <label for="base-total">Tổng Doanh thu (MSEK)</label>
+              <input id="base-total" type="number" step="50" min="100" value="20553" />
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>1. Biến động Tỷ giá trên DT Ngoại tệ (%)</span>
+                <input class="num-inline" id="fx-sek-num" type="number" min="-15" max="15" step="0.1" value="-1.8" />
+              </div>
+              <input id="fx-sek-slider" type="range" min="-15" max="15" step="0.1" value="-1.8" />
+              <div class="slider-hint">Âm = SEK mạnh lên làm giảm doanh thu quy đổi (-1,8% trên ~60% DT quốc tế ≈ -1,1% tổng DT).</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>2. Tỷ lệ Phòng vệ Tổng hợp (Natural + Forward %)</span>
+                <input class="num-inline" id="fx-hedge-num" type="number" min="40" max="98" step="1" value="85" />
+              </div>
+              <input id="fx-hedge-slider" type="range" min="40" max="98" step="1" value="85" />
+              <div class="slider-hint">Không có Forward: ~45-60% (lệch pha chi phí SEK); có Forward ngắn hạn: ~85%.</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>3. Lãi / (Lỗ) FX hở trong Financial Net (MSEK)</span>
+                <input class="num-inline" id="fx-fin-num" type="number" min="-400" max="400" step="5" value="0" />
+              </div>
+              <input id="fx-fin-slider" type="range" min="-400" max="400" step="5" value="0" />
+              <div class="slider-hint">Từ 2026 = 0 MSEK cho danh mục thầu (đưa vào OCI); chỉnh nếu giả định phần tái định giá hở ngoài OCI.</div>
+            </div>
+          </div>
+
+          <div class="sim-formula" id="sim-formula-bar">
+            <strong>Quy đổi theo giả định hiện tại:</strong> Mỗi <strong>69M SEK</strong> chênh lệch FX trước thuế = <strong>±0,100 SEK Diluted EPS</strong> (tương ứng ±100M SEK = ±0,145 SEK/cp).
+          </div>
+
+          <div class="sim-results">
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Tác động Doanh Thu</div>
+              <div class="sim-kpi-v" id="out-rev">-222M</div>
+              <div class="sim-kpi-s" id="out-rev-pct">-1,1% tổng doanh thu</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Tác động Core EBIT</div>
+              <div class="sim-kpi-v" id="out-ebit">-33M</div>
+              <div class="sim-kpi-s" id="out-ebit-sub">Phần chưa phòng vệ 15%</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Financial Net FX (Ngoài OCI)</div>
+              <div class="sim-kpi-v" id="out-fin">0M</div>
+              <div class="sim-kpi-s">Tender Portfolio đã đưa vào OCI</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k" id="out-ni-k">LN Ròng Sau Thuế (21,6%)</div>
+              <div class="sim-kpi-v" id="out-ni">-26M</div>
+              <div class="sim-kpi-s" id="out-ni-sub">Sau thuế suất hiệu dụng 21,6%</div>
+            </div>
+            <div class="sim-kpi" style="border-color: var(--primary);">
+              <div class="sim-kpi-k">Tác Động Ròng Lên EPS</div>
+              <div class="sim-kpi-v" id="out-eps">-0,048</div>
+              <div class="sim-kpi-s" id="out-eps-new">EPS ngụ ý: 2,52 vs 2,57 SEK</div>
+            </div>
+          </div>
+
+          <div class="pinned-wrap" id="pinned-scenarios-wrap">
+            <div class="pinned-head">
+              <span>📌 Các Kịch Bản Đã Ghim Cố Định Để Đối Chiếu</span>
+              <button class="btn btn-sm" id="btn-clear-pins" type="button">Xóa tất cả ghim</button>
+            </div>
+            <div class="table-wrap" style="margin:0;">
+              <table>
+                <thead>
+                  <tr>
+                    <th>Kịch bản</th>
+                    <th class="num">Nền (EPS / CP / Thuế)</th>
+                    <th class="num">FX DT / Hedge / FinNet</th>
+                    <th class="num">Tác động DT &amp; EBIT</th>
+                    <th class="num">Tác động EPS</th>
+                    <th class="num">EPS Ngụ ý</th>
+                    <th class="num">Xóa</th>
+                  </tr>
+                </thead>
+                <tbody id="pinned-scenarios-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 3 / Truyền dẫn FX → EPS &amp; Chuẩn Kế toán Hedge 2026</div>
+              <div class="diagram-title">Cơ chế FX (SEK vs. USD/EUR/BRL) &amp; Đột phá Đưa Phái sinh Danh mục Thầu Vào OCI Từ Q1/2026</div>
+              <div class="diagram-sub">Từ lực cản doanh thu Q3 (-1,1%) qua tấm đệm Forward, loại bỏ nhiễu danh mục thầu khỏi Financial Net và tính toán độ nhạy ±69M SEK = ±0,10 EPS</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d3','saab-fx-to-eps.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d3','saab-fx-to-eps.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: CASH FLOW & BACKLOG -->
+      <section class="section-card" id="sec-3">
+        <div class="section-header">
+          <h2>3. Sức Mạnh Dòng Tiền (6.785M SEK), Thanh Khoản Ròng &amp; Backlog Kỷ Lục 364,2 Tỷ SEK</h2>
+          <span class="section-tag">Bảng Cân đối Siêu sạch &amp; Mục tiêu 2023-2027</span>
+        </div>
+        <ul>
+          <li><strong>Chuyển đổi tiền mặt vượt chuẩn (77% vs mục tiêu ≥60%):</strong> Dòng tiền từ hoạt động kinh doanh (Operational Cash Flow) riêng Q3 vọt lên <strong>6.785M SEK</strong> (so với 142M Q3/25), đưa OCF 9 tháng lên <strong>7.740M SEK</strong> (đảo chiều từ -1.008M cùng kỳ 2025) nhờ các khoản thanh toán ứng trước từ hợp đồng quốc tế lớn, dù Q1/26 đã chi nộp bổ sung thuế TNDN 2025.</li>
+          <li><strong>Thanh khoản ròng dương (Net Cash) tăng 2,18× lên 8.679M SEK:</strong> Khác với nhóm Big Tech Mỹ phải vay nợ ròng hàng trăm tỷ USD cho CapEx AI, Saab giữ trạng thái <strong>tiền mặt ròng dương 8,68 tỷ SEK</strong> (so với 3,99 tỷ cuối 2025), tự chủ tài chính khi mở rộng dây chuyền sản xuất tại Thụy Điển, Mỹ và Ba Lan.</li>
+          <li><strong>Order Backlog 364.223M SEK (~$36,7B) &amp; Nâng mục tiêu 2023-2027:</strong> Mức tồn đọng tăng +80% YoY (từ 274,5 tỷ SEK cuối 2025), tương đương <strong>~3,92 năm doanh thu trượt 12 tháng (92,87 tỷ SEK)</strong>. Ban lãnh đạo đã nâng mục tiêu tăng trưởng doanh thu hữu cơ CAGR 2023-2027 lên <strong>~22%/năm</strong> (ngụ ý ~20%/năm cho 2 năm cuối 2026-2027), đồng thời bỏ hướng dẫn riêng lẻ năm 2026 để neo theo lộ trình giao hàng trung hạn.</li>
+        </ul>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 4 / Dòng tiền, Thanh khoản Ròng &amp; Order Backlog</div>
+              <div class="diagram-title">OCF Q3 6.785M SEK (Chuyển đổi 77%), Tiền mặt Ròng 8.679M SEK &amp; Backlog 364,2 Tỷ SEK</div>
+              <div class="diagram-sub">Đối chiếu tốc độ chuyển đổi dòng tiền với cú nhảy +80% YoY của tổng đơn hàng tồn đọng (3,92 năm doanh thu)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d4','saab-cashflow-backlog.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d4','saab-cashflow-backlog.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: OCT-NOV 2026 STRATEGIC UPDATES -->
+      <section class="section-card" id="sec-4">
+        <div class="section-header">
+          <h2>4. Động Lực NATO &amp; Cập Nhật Hợp Đồng Tháng 10-11/2026</h2>
+          <span class="section-tag">Không - Biển - Radar - Bộ binh</span>
+        </div>
+        <ul>
+          <li><strong>Gripen E Ukraine (24,6 tỷ SEK) &amp; AI Agents bay thực tế (11/2026):</strong> Bao gồm gói 16 tiêm kích Gripen E trị giá ~$2,5B (giao 2029-2030), đơn hàng máy tính điều khiển bay thế hệ mới từ FMV Thụy Điển (15/10/2026), và cột mốc <strong>tháng 11/2026 thử nghiệm bay thành công các AI Agents tự phát triển ngay trên Gripen E</strong>.</li>
+          <li><strong>GlobalEye AEW&amp;C (10,1 tỷ SEK Q3) &amp; Chuẩn NATO NSPA:</strong> Nối tiếp quyết định chọn GlobalEye hồi tháng 7/2026 cho năng lực cảnh báo sớm thế hệ mới của NATO (tới 10 máy bay), tháng 10-11 đẩy mạnh đồng bộ qua cơ quan mua sắm <strong>NSPA</strong> cùng hợp đồng từ Pháp (~$1,3B) và Trung Đông.</li>
+          <li><strong>Naval Group FDI (2 tỷ SEK ngày 06/11) &amp; Tác chiến Ngầm MANGROVE:</strong> Saab nhận đơn hàng từ Naval Group tích hợp hệ thống kiểm soát hỏa lực (Ceros, EOS 500), tên lửa chống hạm <strong>RBS15</strong>, ngư lôi nhẹ và radar <strong>Sea Giraffe 1X</strong> cho khinh hạm FDI Thụy Điển; tiếp nối hợp đồng khinh hạm Đức <strong>8,7 tỷ SEK</strong> (Q3), tàu ngầm <em>Orka</em> Ba Lan và hoàn thành <strong>Giai đoạn 1 mạng ngầm NATO MANGROVE (AUWB-MN)</strong>.</li>
+          <li><strong>Mở rộng Chuỗi Vũ khí Bộ binh &amp; Huấn luyện:</strong> Ký thỏa thuận cấp phép sản xuất đạn súng cối tại <strong>Ba Lan</strong> và thắng hợp đồng huấn luyện tác chiến trực tiếp <strong>350 triệu SEK</strong> từ <strong>Đan Mạch</strong> trong tháng 11/2026.</li>
+        </ul>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 5 / Hệ sinh thái Chiến lược 4 Trụ cột (Tháng 10-11/2026)</div>
+              <div class="diagram-title">Bốn Mũi Nhọn NATO: Gripen E AI, GlobalEye NSPA, Hải quân FDI/Orka &amp; Đạn dược Sườn Đông</div>
+              <div class="diagram-sub">Tổng hợp các hợp đồng trọng điểm tháng 10-11/2026 tạo dòng tiền ứng trước và khóa doanh thu đến 2030</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d5','saab-ecosystem-nov2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d5','saab-ecosystem-nov2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: VALUATION -->
+      <section class="section-card" id="sec-5">
+        <div class="section-header">
+          <h2>5. Định Giá Thị Trường &amp; Khung Kịch Bản 12 Tháng (SAAB B - Cuối Tháng 11/2026)</h2>
+          <span class="section-tag">Giá ~643,10 SEK | Fwd P/E ~34,3x</span>
+        </div>
+        <p>
+          Tại mức giá <strong>~643,10 SEK</strong> (vốn hóa ~327-336 tỷ SEK, biên độ 52 tuần <strong>445,10 - 748,80 SEK</strong>), cổ phiếu SAAB B đã chiết khấu khoảng <strong>-14,1%</strong> từ đỉnh 52 tuần. Tuy nhiên, mức định giá <strong>Trailing P/E ~44,8x</strong> và <strong>Forward P/E ~34,3x</strong> vẫn cao hơn đáng kể mặt bằng nhà thầu quốc phòng truyền thống (~18x-22x), lý giải vì sao đồng thuận Phố Wall giữ khuyến nghị <strong>Hold / Neutral</strong> với mục tiêu trung bình <strong>656 - 690 SEK</strong> (tăng nhẹ +2% → +7%).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản Định giá (12 Tháng)</th>
+                <th class="num">Mục tiêu (SEK)</th>
+                <th class="num">Biên độ từ 643,10 SEK</th>
+                <th>Điều kiện Kích hoạt &amp; Động lực Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Đỉnh 52 Tuần (Full Recovery)</strong></td>
+                <td class="num pos">748,80 SEK</td>
+                <td class="num pos">+16,4%</td>
+                <td>Chốt thêm hợp đồng NSPA GlobalEye &amp; tàu ngầm Orka; biên Dynamics hồi phục &gt;17%</td>
+              </tr>
+              <tr>
+                <td><strong>Bull Case (Tích cực Phố Wall)</strong></td>
+                <td class="num pos">725,00 SEK</td>
+                <td class="num pos">+12,7%</td>
+                <td>Tăng trưởng hữu cơ duy trì &gt;25%-30%, biên EBIT vượt 10,5%-11,0% khi giao hàng tăng tốc</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Base Case (Đồng thuận Hold)</strong></td>
+                <td class="num info-c">656 - 690 SEK</td>
+                <td class="num pos">+2,0% → +7,3%</td>
+                <td>Thực thi đúng lộ trình CAGR ~22% (2023-2027), giữ vững chuyển đổi tiền mặt &gt;60%</td>
+              </tr>
+              <tr>
+                <td><strong>Bear Case (Thận trọng)</strong></td>
+                <td class="num neg">610 - 635 SEK</td>
+                <td class="num neg">-1,3% → -5,1%</td>
+                <td>Nút thắt chuỗi cung ứng làm chậm bàn giao hoặc thị trường nén P/E khi địa chính trị hạ nhiệt</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 6 / Định giá &amp; Kịch bản 12 Tháng (Cuối 11/2026)</div>
+              <div class="diagram-title">SAAB B (~643,10 SEK) - Đồng thuận Hold 656-690 SEK, Bull 725 SEK &amp; Đỉnh 52W 748,80 SEK</div>
+              <div class="diagram-sub">Forward P/E 34,3x đặt ra yêu cầu thực thi không sai sót đối với khối đơn hàng 364,2 tỷ SEK</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d6','saab-valuation-scenarios.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d6','saab-valuation-scenarios.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: RISKS & CROSS-SECTOR COMPARISON -->
+      <section class="section-card" id="sec-6">
+        <div class="section-header">
+          <h2>6. Sáu Rủi Ro Trọng Yếu (R1-R6) &amp; Đối Chiếu Với Nhóm Big Tech Mỹ (AMZN / GOOG / NVDA)</h2>
+          <span class="section-tag">Quản trị Rủi ro &amp; Phân bổ Danh mục</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Vấn đề Tồn đọng Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Ngưỡng Cảnh báo Sớm (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>R1</strong></td>
+                <td>Định giá P/E cao (~34,3x Fwd / 44,8x Trailing) &amp; Rủi ro Hạ nhiệt Địa chính trị</td>
+                <td><span class="neg">Rất cao</span> · Ngắn-Trung hạn</td>
+                <td>Đình chiến bất ngờ khiến dòng tiền rút khỏi cổ phiếu quốc phòng châu Âu; P/E nén về 25x-28x</td>
+              </tr>
+              <tr>
+                <td><strong>R2</strong></td>
+                <td>Nút thắt Chuỗi cung ứng &amp; Năng lực Mở rộng Nhà máy (Backlog 364,2B SEK)</td>
+                <td><span class="neg">Cao</span> · Trung hạn</td>
+                <td>Tăng trưởng hữu cơ lùi dưới 18% hoặc trễ tiến độ giao GlobalEye / Gripen / Kockums</td>
+              </tr>
+              <tr>
+                <td><strong>R3</strong></td>
+                <td>Suy giảm Biên Mảng Dynamics (19,3% → 14,3%) &amp; Chi phí R&amp;D tăng</td>
+                <td><span class="warn">Cao</span> · Ngắn-Trung hạn</td>
+                <td>Biên EBIT Dynamics kẹt dưới 14% trong các quý tới do cơ cấu sản phẩm &amp; chi R&amp;D</td>
+              </tr>
+              <tr>
+                <td><strong>R4</strong></td>
+                <td>Lệch pha Tỷ giá (Chi phí SEK vs. Doanh thu USD/EUR/BRL) khi Hedge đáo hạn</td>
+                <td><span class="warn">Trung-Cao</span> · Trung-Dài hạn</td>
+                <td>Đồng SEK tăng giá mạnh &gt;5%-7% làm thu hẹp biên hợp đồng xuất khẩu dài hạn</td>
+              </tr>
+              <tr>
+                <td><strong>R5</strong></td>
+                <td>Phân kỳ Mùa vụ Dòng tiền &amp; Gián đoạn Tiền ứng trước (Advances)</td>
+                <td><span class="info-c">Trung bình</span> · Ngắn hạn</td>
+                <td>Dòng tiền HĐ quay đầu âm nhiều quý khiến tỷ lệ chuyển đổi tiền rơi xuống dưới 60%</td>
+              </tr>
+              <tr>
+                <td><strong>R6</strong></td>
+                <td>Rủi ro Thực thi Hợp đồng Dài hạn 2029-2030 (Gripen Ukraine &amp; Tàu ngầm)</td>
+                <td><span class="info-c">Trung bình</span> · Dài hạn</td>
+                <td>Thay đổi chính sách ngân sách mua sắm chính phủ hoặc đội chi phí trên hợp đồng giá cố định</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 7 / Ma trận 6 Rủi ro Tồn đọng (2026-2027)</div>
+              <div class="diagram-title">Bản Đồ Rủi Ro Trọng Yếu (R1-R6) &amp; Chỉ Báo Cảnh Báo Sớm</div>
+              <div class="diagram-sub">Trọng tâm rủi ro ngắn hạn nằm ở R1 (Nén định giá 34,3x Fwd) và R3 (Biên Dynamics); trung hạn ở R2 (Chuỗi cung ứng) và R4 (Tỷ giá SEK)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d7','saab-risk-matrix-nov2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d7','saab-risk-matrix-nov2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d7" class="svg-container"></div>
+        </div>
+
+        <h3>Đặt Saab AB Cạnh Nhóm Big Tech AI (Kỳ Q3/2026 &amp; Cuối Tháng 11/2026)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí Đối chiếu</th>
+                <th>Saab AB (SAAB B)</th>
+                <th>Amazon (AMZN)</th>
+                <th>Alphabet (GOOG)</th>
+                <th>NVIDIA (NVDA)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Ngành &amp; Động lực</strong></td>
+                <td>Quốc phòng NATO · Backlog <strong>364,2B SEK</strong></td>
+                <td>Cloud AI &amp; TMĐT · AWS +39,3%</td>
+                <td>Search &amp; Cloud (+103%)</td>
+                <td>Chip AI &amp; Hạ tầng GPU</td>
+              </tr>
+              <tr>
+                <td><strong>Chiết khấu từ Đỉnh 52W</strong></td>
+                <td>-14,1% (643,10 vs 748,80 SEK)</td>
+                <td class="pos">-11,5% ($254,12 vs $287,20)</td>
+                <td>-32%</td>
+                <td>-38%</td>
+              </tr>
+              <tr>
+                <td><strong>Dòng tiền Tự do / Vị thế Nợ</strong></td>
+                <td class="pos">Net Cash +8,68B SEK | Conv. 77%</td>
+                <td class="neg">TTM FCF -$42,4B | Nợ $173,1B</td>
+                <td class="neg">Q3 FCF -$9,07B</td>
+                <td class="pos">Q3 FCF +$43,8B</td>
+              </tr>
+              <tr>
+                <td><strong>Forward / Trailing P/E</strong></td>
+                <td class="warn">Fwd ~34,3x | Trailing ~44,8x</td>
+                <td>Fwd ~23,6x | Trailing ~19,6-20,5x</td>
+                <td>Trailing ~14,2x</td>
+                <td>Trailing ~16,16x</td>
+              </tr>
+              <tr>
+                <td><strong>Chính sách Kế toán FX nổi bật</strong></td>
+                <td>Đưa hedge danh mục thầu vào OCI (2026+)</td>
+                <td>Nợ đa tiền tệ $180,9B tái định giá OI&amp;E</td>
+                <td>Lỗ OI&amp;E đầu tư -$8,7B</td>
+                <td>Phí rủi ro địa chính trị</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout good">
+          <strong>Kết luận Đầu tư:</strong> <strong>Saab AB (643,10 SEK)</strong> bổ sung yếu tố phòng thủ - tái vũ trang NATO hoàn hảo bên cạnh danh mục AI Mỹ (AMZN / GOOG / NVDA), nhờ bảng cân đối <strong>tiền mặt ròng dương +8,68 tỷ SEK</strong> và tầm nhìn doanh thu <strong>3,92 năm</strong>. Dù vậy, với <strong>Forward P/E ~34,3x</strong> và đồng thuận Phố Wall ở mức <em>Hold</em> (<strong>656-690 SEK</strong>), chiến lược hợp lý là nắm giữ theo tiến độ giao hàng Backlog và ưu tiên giải ngân tích lũy ở các nhịp điều chỉnh kỹ thuật về vùng <strong>580-615 SEK</strong>.
+        </div>
+      </section>
+
+      <!-- SECTION 7: 6-LEGEND VALUE INVESTING AUDIT -->
+      <section class="section-card" id="legend-audit">
+        <div class="section-header">
+          <h2>7. Kiểm Toán 6 Huyền Thoại Đầu Tư Giá Trị (Legend Equity Audit)</h2>
+          <span class="section-tag">Graham · P. Fisher · Buffett · Munger · I. Fisher · Peter Lynch</span>
+        </div>
+
+        <p>
+          Áp dụng bộ lọc tổ chức kết hợp 6 trường phái đầu tư giá trị kinh điển lên <strong>Saab AB (SAAB B - ~643,10 SEK)</strong> nhằm kiểm chứng chất lượng thực sự của kỷ lục Backlog <strong>364,2 tỷ SEK</strong>, định giá GARP/PEG, dòng tiền ứng trước và rủi ro trả giá quá cao tại mức <strong>Forward P/E ~34,3x</strong>.
+        </p>
+
+        <h3>A. Tách Bạch Tuyệt Đối: Sự Thật (Filings) - Giả Định (Assumptions) - Phản Đề (Counter-Thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:34%;">Sự thật (Filings - BCTC Q3/9M 2026 &amp; Tháng 11/2026)</th>
+                <th style="width:33%;">Giả định (Assumptions trong Luận điểm Tăng giá)</th>
+                <th style="width:33%;">Phản đề (Counter-Thesis / Điểm Phản biện)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Doanh thu Q3 2026 đạt <strong>20.553M SEK</strong> (+30,6% hữu cơ); Core EBIT <strong>1.945M SEK</strong> (biên 9,5%; 9M 10,2%); Surveillance đóng góp <strong>939M SEK (48,3% EBIT)</strong>; Dynamics giảm EBIT -18% về biên <strong>14,3%</strong>.</td>
+                <td>Đà tăng trưởng hữu cơ CAGR ~22% giai đoạn 2023-2027 (hàm ý ~20%/năm cho 2026-2027) đi kèm biên EBIT vượt 10,5%-11,0% khi mở rộng công suất.</td>
+                <td>Nút thắt chuỗi cung ứng và thiếu kỹ sư quốc phòng có thể kìm hãm tốc độ bàn giao; mảng Dynamics thu hẹp biên từ 19,3% xuống 14,3% do R&amp;D tăng cao.</td>
+              </tr>
+              <tr>
+                <td>Đơn hàng Q3 đạt <strong>65.825M SEK</strong> (+216% YoY, Book-to-Bill 3,20x); <strong>Backlog 364.223M SEK</strong> (~3,92 năm DT R12M 92,87B SEK) với các gói lớn Gripen E Ukraine (24,6B SEK) &amp; GlobalEye (10,1B SEK).</td>
+                <td>Backlog 364,2 tỷ SEK bảo chứng tăng trưởng nhiều năm đến 2030, ít chịu ảnh hưởng bởi chu kỳ kinh tế vĩ mô thông thường.</td>
+                <td>Các hợp đồng dài hạn (2029-2030) có rủi ro thay đổi ngân sách chính phủ hoặc đội chi phí lạm phát trên phần hợp đồng giá cố định.</td>
+              </tr>
+              <tr>
+                <td>OCF Q3 vọt lên <strong>6.785M SEK</strong> (9M 7.740M SEK vs -1.008M 9M/25); chuyển đổi tiền mặt <strong>77%</strong> (mục tiêu ≥60%); <strong>Thanh khoản ròng +8.679M SEK</strong>; Hedge danh mục thầu đưa vào OCI từ Q1/26.</td>
+                <td>Tiền ứng trước hợp đồng và thanh khoản ròng 8,68B SEK giúp Saab tự tài trợ 100% mở rộng nhà máy tại Thụy Điển, Mỹ và Ba Lan mà không cần vay nợ.</td>
+                <td>Dòng tiền OCF Q3 nhảy vọt chủ yếu do tiền ứng trước của khách hàng (customer advances), vốn có tính mùa vụ mạnh và có thể đảo chiều khi bước vào pha chế tạo nặng vốn lưu động.</td>
+              </tr>
+              <tr>
+                <td>Tại <strong>~643,10 SEK</strong> (-14,1% từ đỉnh 52W 748,80 SEK), Trailing P/E <strong>~44,8x</strong>, Forward P/E <strong>~34,3x</strong>; đồng thuận Phố Wall giữ <strong>Hold</strong> với mục tiêu 656-690 SEK.</td>
+                <td>Saab xứng đáng định giá tăng trưởng cấu trúc (Secular Compounder) nhờ chuẩn GlobalEye NATO NSPA và tái vũ trang châu Âu kéo dài 10 năm.</td>
+                <td>Bội số Fwd P/E 34,3x cao gấp gần đôi nhóm nhà thầu quốc phòng truyền thống (~18x-22x); bất kỳ tín hiệu đình chiến nào đều có thể kích hoạt nén P/E mạnh về 22x-25x.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>B. Phân Tích Chuyên Sâu Theo 6 Huyền Thoại</h3>
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">1. BENJAMIN GRAHAM · BẢNG CÂN ĐỐI &amp; BIÊN AN TOÀN</span>
+              <span class="info-c">6,5 / 10 (Sạch Nợ, Giá Cao)</span>
+            </div>
+            <h4>Lọc Lãi Bán Công Ty Con, Tiền Ứng Trước &amp; Chuẩn Hedge OCI</h4>
+            <p>
+              <strong>Mạch máu (Chất lượng thu nhập &amp; Dòng tiền):</strong> Graham lưu ý loại trừ khoản lãi một lần <strong>+336M SEK bán TransponderTech AB</strong> trong EBIT R12M (đưa R12M Adj EBIT từ 9.920M về 9.584M SEK, biên 10,3%). Điểm tích cực là từ Q1/2026, chuẩn <strong>Hedge Accounting</strong> đưa biến động phái sinh danh mục thầu vào <strong>OCI</strong>, làm sạch hoàn toàn Financial Net (-193M SEK trong 9M) và EPS (2,57 SEK). Tuy nhiên, OCF Q3 nhảy lên <strong>6.785M SEK</strong> nhờ tiền ứng trước hợp đồng quốc tế (vốn lưu động), nên cần kiểm tra tính ổn định chuyển đổi tiền (77%) qua nhiều quý thay vì nhân rộng Q3.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Bộ khung (Sinh tồn &amp; Định giá Graham):</strong> Với <strong>Thanh khoản ròng +8.679M SEK</strong> (tăng 2,18x so với 3.989M cuối 2025), Saab miễn nhiễm hoàn toàn với rủi ro nợ vay hay ép bán. Nhưng ở mức <strong>Trailing P/E 44,8x / Forward P/E 34,3x</strong> tại 643,10 SEK, cổ phiếu hoàn toàn không có biên an toàn cổ điển của Graham nếu tăng trưởng giao hàng chững lại.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">2. PHILIP FISHER · R&amp;D QUỐC PHÒNG &amp; SCUTTLEBUTT</span>
+              <span class="pos">8,5 / 10 (Động Cơ Tăng Trưởng Đỉnh)</span>
+            </div>
+            <h4>AI Agents Trên Gripen E, GlobalEye NSPA &amp; 5 Câu Hỏi Scuttlebutt</h4>
+            <p>
+              <strong>Tầm nhìn 5-10 năm &amp; R&amp;D:</strong> Saab chuyển hóa R&amp;D trực tiếp thành đơn hàng tỷ USD: bay thử thành công <strong>AI Agents tự phát triển trên Gripen E</strong> (11/2026), đưa <strong>GlobalEye</strong> thành chuẩn cảnh báo sớm mới của NATO qua NSPA, và dẫn đầu mạng tác chiến ngầm <strong>MANGROVE</strong>. Việc ban lãnh đạo nâng mục tiêu CAGR 2023-2027 lên ~22% và thẳng thắn chỉ ra biên Dynamics thu hẹp (19,3% xuống 14,3%) do đầu tư mở rộng năng lực thể hiện sự minh bạch tốt.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>5 Câu hỏi Scuttlebutt chuẩn mực (Không MNPI):</strong> (1) <em>Khách hàng quốc phòng NATO (FMV/NSPA/Đức/Ba Lan):</em> Tỷ lệ hài lòng về tiến độ bàn giao radar Giraffe và tích hợp hệ thống khinh hạm Đức/FDI thực tế đang đúng hạn hay trễ mốc? (2) <em>Nhà cung cấp linh kiện hàng không &amp; động cơ:</em> Nguồn cung động cơ, cảm biến bán dẫn quân sự và vật liệu nổ tại châu Âu có đủ đáp ứng mức Backlog 364,2 tỷ SEK không? (3) <em>Đối thủ cạnh tranh (Lockheed/Dassault/Kongsberg):</em> Lợi thế TCO và vận hành đường băng ngắn của Gripen E + AI Agents so với F-35 tại các quốc gia trung và nhỏ ra sao? (4) <em>Cựu kỹ sư Linköping/Karlskoga/Kockums:</em> Tốc độ tuyển dụng và đào tạo kỹ sư phần mềm/hệ thống có theo kịp quy mô tăng trưởng +30% hữu cơ mà không làm phình chi phí bảo hành? (5) <em>Chuyên gia ngân sách quốc phòng EU:</em> Cơ chế tài trợ gói Gripen Ukraine 2029-2030 phụ thuộc ngân sách quốc gia hay quỹ chung châu Âu với rủi ro điều chỉnh pháp lý nào?
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">3. WARREN BUFFETT · HÀO CHỦ QUYỀN &amp; PHÂN BỔ VỐN</span>
+              <span class="info-c">7,5 / 10 (Hào Sâu, Giá Đắt)</span>
+            </div>
+            <h4>Hào Chi Phí Chuyển Đổi NATO vs. Bộ Lọc Giá Thứ Hai</h4>
+            <p>
+              <strong>Bộ lọc 1 (Chất lượng Moat):</strong> Một khi quốc gia NATO chọn nền tảng GlobalEye (NSPA), tiêm kích Gripen E, tàu ngầm Kockums hay hệ thống kiểm soát hỏa lực Naval/RBS15, họ bị khóa vào hệ sinh thái bảo trì, nâng cấp phần mềm và đạn dược suốt 30-40 năm. Chi phí chuyển đổi (switching costs) và rào cản an ninh quốc gia tạo nên hào kinh tế hiếm có tại châu Âu, giúp Surveillance đạt biên EBIT cực cao (48,3% EBIT Q3).
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Bộ lọc 2 (Phân bổ vốn &amp; Giá):</strong> Sử dụng dòng tiền ứng trước và Net Cash +8,68B SEK để tự tài trợ mở rộng nhà máy tại Thụy Điển, Mỹ và Ba Lan là bước phân bổ vốn có kỷ luật (không mua M&amp;A phô trương hay vay nợ đắt đỏ). Tuy nhiên, bộ lọc thứ hai của Buffett nhắc nhở: mua một doanh nghiệp tuyệt vời ở <strong>34,3x Forward P/E</strong> làm triệt tiêu phần lớn biên an toàn, phù hợp hơn với việc chờ nhịp chiết khấu sâu hơn (vùng 580-615 SEK hoặc thấp hơn).
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">4. CHARLIE MUNGER · ĐẢO NGƯỢC &amp; THIÊN KIẾN TÁI VŨ TRANG</span>
+              <span class="warn">6,5 / 10 (Cẩn Trọng Nén Bội Số)</span>
+            </div>
+            <h4>4 Lý Do KHÔNG Mua SAAB B Ở 643,10 SEK &amp; Ngưỡng Phủ Định</h4>
+            <p>
+              <strong>Latticework &amp; Thiên kiến cần tránh:</strong> Cảnh giác <em>Recency Bias</em> &amp; <em>Trend Extrapolation</em> (ngoại suy tốc độ đơn hàng +216% YoY hay Book-to-Bill 3,20x kéo dài vô tận), và <em>Social Proof</em> trong cơn sốt cổ phiếu quốc phòng châu Âu.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Đảo ngược (Inversion) - 4 Lý do KHÔNG mua SAAB B ở 643,10 SEK:</strong> (1) <strong>Định giá đắt đỏ:</strong> Forward P/E 34,3x (Trailing 44,8x) không có dư địa cho sai sót thực thi trên Backlog 364,2B SEK; (2) <strong>Rủi ro hạ nhiệt địa chính trị:</strong> Một thỏa thuận đình chiến bất ngờ tại Đông Âu có thể kích hoạt dòng tiền thoát khỏi nhóm quốc phòng, nén P/E từ 34x về 22x-25x dù Backlog còn nguyên; (3) <strong>Biên Dynamics suy giảm &amp; Nút thắt sản xuất:</strong> EBIT Dynamics đã rơi từ 19,3% xuống 14,3%; (4) <strong>Lệch pha tỷ giá SEK:</strong> Đồng SEK mạnh lên >5%-7% khi các hợp đồng kỳ hạn đáo hạn sẽ ăn mòn biên các hợp đồng xuất khẩu USD/EUR/BRL dài hạn (mỗi ±69M SEK = ±0,10 SEK EPS).
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Ngưỡng Phủ Định &amp; Bảo Vệ:</strong> Cắt giảm nếu: (a) Tăng trưởng hữu cơ lùi dưới <strong>18%</strong> (trượt mục tiêu CAGR ~22%); (b) Biên EBIT Dynamics kẹt dưới <strong>14,0%</strong> thêm 2 quý hoặc biên EBIT hợp nhất tụt dưới <strong>8,5%</strong>; (c) Tỷ lệ chuyển đổi tiền mặt rơi dưới mục tiêu <strong>60%</strong> do tắc nghiệm thu chính phủ; (d) Đồng SEK tăng giá >7% làm bào mòn biên xuất khẩu khi tái ký hợp đồng.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout warn-b">
+          <strong>5. IRVING FISHER · TOÁN HỌC CHIẾT KHẤU &amp; KIỂM CHỨNG ĐỊNH GIÁ 34,3X (6,0 / 10):</strong> Tại giá 643,10 SEK, phần lớn giá trị hiện tại (PV) từ kế hoạch tăng trưởng hữu cơ ~22% CAGR đến năm 2027 đã được thị trường định giá trước. Bảng tính DCF của Saab nhạy cảm mạnh với hai biến số: (1) giả định biên EBIT sau 2027 có giữ được vùng 10,5%-12,0% hay bị lạm phát chuỗi cung ứng kéo lùi, và (2) tỷ suất chiết khấu WACC khi chi phí vốn châu Âu biến động. Đây không phải bẫy thanh khoản nhờ Backlog 3,92 năm và Net Cash +8,68B SEK, nhưng chất xúc tác vượt đồng thuận 656-690 SEK đòi hỏi tiến độ giao hàng vượt kỳ vọng và thêm hợp đồng NSPA GlobalEye / tàu ngầm Orka.
+        </div>
+
+        <div class="channel-card" style="margin-top:14px;">
+          <div class="channel-head">
+            <span class="channel-badge">6. PETER LYNCH · PHÂN LOẠI 6 NHÓM, GARP/PEG &amp; 2-MINUTE DRILL</span>
+            <span class="info-c">7,0 / 10 (Fast Grower + Cyclical Policy Tail)</span>
+          </div>
+          <h4>Hiểu Rõ Backlog 364,2B SEK, PEG 1,22x-1,56x &amp; Kỷ Luật Bán Khi Bão Hòa Đơn Hàng</h4>
+          <p>
+            <strong>(a) Phân loại 6 nhóm Lynch:</strong> Saab AB thuộc nhóm <strong>Fast Grower (Quốc phòng) + Cyclical Policy Tail (Đuôi chu kỳ chính sách NATO)</strong>. Doanh thu Q3 tăng hữu cơ <strong>+30,6% YoY</strong> (9M +27,5%), đơn hàng mới tăng <strong>+216% lên 65.825M SEK (Book-to-Bill 3,20x)</strong> và mục tiêu CAGR 2023-2027 được nâng lên ~22%, nhưng động lực đơn hàng phụ thuộc trực tiếp vào chu kỳ ngân sách tái vũ trang NATO.
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(b) Thẩm định GARP &amp; PEG Ratio:</strong> Tại 643,10 SEK, <strong>Forward P/E ~34,3x</strong> (Trailing ~44,8x). Với lộ trình CAGR doanh thu ~22% và cam kết EBIT tăng nhanh hơn doanh thu (Q3 EBIT +41,6%, EPS +45,2%; 9M EBIT +39%), tốc độ tăng trưởng EPS bền vững kỳ vọng <strong>~22%-28%/năm</strong> cho <strong>PEG Ratio ~1,22x-1,56x</strong>. Mức PEG này nằm ở biên trên chuẩn GARP, phản ánh kỳ vọng cao và không có dư địa giảm giá nếu tốc độ bàn giao chậm lại.
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(c) 2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> "Saab là nhà thầu quốc phòng trụ cột của Thụy Điển và NATO (GlobalEye NSPA, tiêm kích Gripen E tích hợp AI Agents, tàu ngầm Kockums, vũ khí Dynamics), nắm kỷ lục 364,2 tỷ SEK Backlog (~3,92 năm doanh thu) và +8,68B SEK tiền mặt ròng. Cổ phiếu tăng giá khi Saab giao hàng đúng hẹn theo CAGR ~22%, giữ chuyển đổi tiền mặt &gt;60% (hiện 77%) và phục hồi biên Dynamics (&gt;17%). Câu chuyện gãy nếu đình chiến địa chính trị kéo P/E từ 34,3x về 22x-25x, hoặc nút thắt sản xuất làm chậm bàn giao."
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(d) Kiểm tra Diworsification, Nhân bản &amp; Tiền mặt ròng/cp:</strong> Không có <em>diworsification</em>: Saab nhân bản công suất cốt lõi tại Thụy Điển, Mỹ và cấp phép sản xuất đạn dược tại Ba Lan thay vì M&amp;A ngoài ngành. <strong>Tiền mặt ròng/cổ phiếu:</strong> +8.679M SEK trên 541,47M cp pha loãng đạt <strong>+16,03 SEK/cp (~2,5% thị giá)</strong>. Vốn lưu động Q3 tích cực nhờ tiền ứng trước (OCF 6.785M SEK), cần theo dõi tồn kho dở dang (WIP) trong các quý chế tạo cao điểm.
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(e) Nguyên tắc Chốt lời / Thoát vị thế (Sell Discipline):</strong> Bán hoặc hạ tỷ trọng theo Lynch khi: (1) Book-to-Bill R12M (hiện 2,72x) trượt về dưới 1,0x báo hiệu bão hòa chu kỳ tái vũ trang; (2) tăng trưởng hữu cơ lùi dưới 18% trong khi Forward P/E vẫn &gt;30x (PEG vọt &gt;1,8x-2,0x); hoặc (3) biên Dynamics (&lt;14%) tiếp tục kéo lùi khiến EBIT không còn tăng nhanh hơn doanh thu.
+          </p>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 8 / Legend Value Investing Audit Scorecard &amp; Munger Inversion</div>
+              <div class="diagram-title">Kiểm Toán 6 Huyền Thoại Cho SAAB B (~643,10 SEK | Fwd P/E ~34,3x) - Điểm Số (7,0/10) &amp; Ngưỡng Phủ Định</div>
+              <div class="diagram-sub">Chất lượng hào kinh tế, Backlog 364,2 tỷ SEK &amp; PEG 1,22x-1,56x tốt, nhưng định giá 34,3x Fwd đòi hỏi kiên nhẫn vùng 580-615 SEK</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-legend','saab-legend-audit.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-legend','saab-legend-audit.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    Báo cáo Phân tích Tài chính &amp; Chiến lược Saab AB (Nasdaq Stockholm: SAAB B) - Dữ liệu Q3/9M 2026 (công bố 23/10/2026) &amp; Cập nhật Thị trường 28/11/2026. Tài liệu phục vụ nghiên cứu thông tin, không phải khuyến nghị đầu tư cá nhân.
+  </footer>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-card", "#ffffff"),
+        bgPage: v("--bg-page", "#f8fafc"),
+        bgSubtle: v("--bg-subtle", "#f1f5f9"),
+        border: v("--border-strong", "#cbd5e1"),
+        grid: v("--border", "#e2e8f0"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        soft: v("--soft", "#64748b"),
+        primary: v("--primary", "#1d4ed8"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    // ---------- D1: SANKEY Q3 2026 ----------
+    function renderD1(T) {
+      const W = 1080, H = 530, scale = 0.0155, topY = 82;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">SAAB AB Q3 2026 - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT (ĐƠN VỊ: TRIỆU SEK)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 23/10/2026 · Doanh thu 20.553M SEK (+30,6% hữu cơ) · LN gộp 4.813M (23,4%) · EBIT 1.945M (9,5%) · LN ròng 1.432M (EPS 2,57)</text>`;
+
+      const x1 = 235, wBar = 16, x2 = 460, x3 = 720, x4 = 955;
+      const revH = 20553 * scale;
+      const revTop = topY + 26;
+
+      const sources = [
+        { name: "Surveillance & GlobalEye", val: 5800, pct: "Biên EBIT cao nhất", col: T.success, sub: "EBIT 939M SEK (+111% YoY - 48,3% EBIT tập đoàn)" },
+        { name: "Aeronautics (Gripen E)", val: 4840, pct: "~23,5% DT", col: T.c1, sub: "DT ~4.840M (+9%), EBIT 331M (biên 6,8%)" },
+        { name: "Dynamics (Vũ khí & Tên lửa)", val: 3770, pct: "18,3% DT", col: T.c3, sub: "DT 3.770M, EBIT 537M (biên 14,3% vs 19,3%)" },
+        { name: "Naval (Kockums) & Khác", val: 6143, pct: "~29,9% DT", col: T.c4, sub: "Naval EBIT 275M (+15%); Combitech & Tập đoàn -137M" }
+      ];
+      let cy1 = topY + 8, cy2 = revTop;
+      sources.forEach(s => {
+        const h = s.val * scale, gap = 10;
+        out += `<path d="${ribbonPath(x1 + wBar, cy1, cy1 + h, x2, cy2, cy2 + h)}" fill="${s.col}" fill-opacity="0.25" class="interactive-node" data-tip="${esc(s.name + ': ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${cy1}" width="${wBar}" height="${h}" rx="3" fill="${s.col}"/>`;
+        const my = cy1 + h / 2;
+        out += `<text x="${x1 - 8}" y="${my - 3}" text-anchor="end" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(s.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${my + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${esc(s.pct)}</text>`;
+        cy1 += h + gap;
+        cy2 += h;
+      });
+
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Doanh thu thuần Q3 2026: 20.553M SEK (+29,5% báo cáo | +30,6% hữu cơ | -1,1% FX)"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 22}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Doanh thu Thuần</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 8}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="800">20.553M (+30,6% org)</text>`;
+
+      const gpH = 4813 * scale;
+      const cogsH = 15740 * scale;
+      const gpTop = topY + 6;
+      const cogsTop = gpTop + gpH + 34;
+
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.success}" fill-opacity="0.34" class="interactive-node" data-tip="Lợi nhuận Gộp: 4.813M SEK (Biên gộp 23,4% vs 22,9% Q3/25)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.error}" fill-opacity="0.22" class="interactive-node" data-tip="Giá vốn ngụ ý: ~15.740M SEK (76,6% doanh thu)"/>`;
+
+      out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="800">Lợi nhuận Gộp</text>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">4.813M (Biên 23,4%)</text>`;
+
+      out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 16}" text-anchor="middle" fill="${T.error}" font-size="11.5" font-weight="700">Giá vốn Hàng bán (~15.740M · 76,6%)</text>`;
+
+      const ebitH = Math.max(1945 * scale, 36);
+      const opexH = Math.max(2868 * scale, 48);
+      const ebitTop = topY - 2;
+      const opexTop = ebitTop + ebitH + 22;
+
+      const gpSplit = gpTop + gpH * (1945 / 4813);
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpSplit, x4, ebitTop, ebitTop + ebitH)}" fill="${T.primary}" fill-opacity="0.36" class="interactive-node" data-tip="Core EBIT: 1.945M SEK (+42% YoY, biên 9,5%) → LN Ròng: 1.432M SEK (EPS 2,57 SEK)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, gpSplit, gpTop + gpH, x4, opexTop, opexTop + opexH)}" fill="${T.warning}" fill-opacity="0.3" class="interactive-node" data-tip="Chi phí HĐ (R&amp;D, S&amp;M, Admin ròng): ~2.868M SEK (14,0% DT)"/>`;
+
+      out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.primary}"/>`;
+      out += `<text x="${x4 - 8}" y="${ebitTop + 14}" text-anchor="end" fill="${T.primary}" font-size="12" font-weight="800">EBIT 1.945M (Biên 9,5%)</text>`;
+      out += `<text x="${x4 - 8}" y="${ebitTop + 30}" text-anchor="end" fill="${T.success}" font-size="11" font-weight="700">LN Ròng 1.432M · EPS 2,57 SEK</text>`;
+
+      out += `<rect x="${x4}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x4 - 8}" y="${opexTop + opexH / 2 + 4}" text-anchor="end" fill="${T.warning}" font-size="10.8" font-weight="700">Chi phí R&amp;D / SG&amp;A: ~2.868M (14,0%)</text>`;
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="7" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="800">Cấu trúc EBIT (1.945M):</text>`;
+      out += `<text x="200" y="${sy + 24}" fill="${T.success}" font-size="11.5" font-weight="700">Surveillance 939M (48,3%)</text>`;
+      out += `<text x="415" y="${sy + 24}" fill="${T.c3}" font-size="11.5" font-weight="700">Dynamics 537M (14,3%)</text>`;
+      out += `<text x="615" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="700">Aeronautics 331M (6,8%)</text>`;
+      out += `<text x="815" y="${sy + 24}" fill="${T.c4}" font-size="11.5" font-weight="700">Naval 275M | Khác -137M</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    // ---------- D2: 5-QUARTER TRAJECTORY & ORDER SURGE ----------
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      const qs = [
+        { q: "Q3'25", orders: 20.9, sales: 15.9, ebitM: 8.7 },
+        { q: "Q4'25", orders: 100.1, sales: 27.7, ebitM: 11.8 },
+        { q: "Q1'26", orders: 18.2, sales: 19.2, ebitM: 10.0 },
+        { q: "Q2'26", orders: 68.4, sales: 25.5, ebitM: 11.0 },
+        { q: "Q3'26", orders: 65.8, sales: 20.6, ebitM: 9.5 }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CHUỖI 5 QUÝ (Q3 2025 → Q3 2026): ĐƠN HÀNG BÙNG NỔ &amp; BIÊN LỢI NHUẬN EBIT</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Đơn hàng R12M đạt 252,6 tỷ SEK (Book-to-Bill 2,72x) · Tăng trưởng hữu cơ duy trì 23,6% - 34,5% qua 4 quý liên tiếp</text>`;
+
+      const lx = 28, ly = 72, lw = 500, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Đơn đặt hàng Mới Hàng quý (Tỷ SEK)</text>`;
+
+      const baseL = ly + lh - 42, stepL = (lw - 60) / 5;
+      qs.forEach((d, i) => {
+        const bx = lx + 38 + i * stepL, bh = Math.max((d.orders / 108) * 200, 12);
+        const col = d.orders > 60 ? T.success : T.c1;
+        out += `<rect x="${bx}" y="${baseL - bh}" width="50" height="${bh}" rx="4" fill="${col}" fill-opacity="${i === 4 ? 1 : 0.8}" class="interactive-node" data-tip="${d.q} Order Bookings: ${d.orders.toFixed(1)}B SEK"/>`;
+        out += `<text x="${bx + 25}" y="${baseL - bh - 6}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="800">${d.orders.toFixed(1)}B</text>`;
+        out += `<text x="${bx + 25}" y="${baseL + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + 38}" width="234" height="22" rx="4" fill="${T.success}" fill-opacity="0.15"/>`;
+      out += `<text x="${lx + 24}" y="${ly + 53}" fill="${T.success}" font-size="10.2" font-weight="800">Q3/26 Book-to-Bill đạt 3,20x (+216% YoY)</text>`;
+
+      const rx = 548, ry = 72, rw = 504, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Doanh thu (Tỷ SEK) &amp; Biên Lợi nhuận EBIT (%)</text>`;
+
+      const baseR = ry + rh - 42, stepR = (rw - 60) / 5;
+      let mPts = [];
+      qs.forEach((d, i) => {
+        const bx = rx + 38 + i * stepR, bh = (d.sales / 32) * 170;
+        out += `<rect x="${bx}" y="${baseR - bh}" width="50" height="${bh}" rx="4" fill="${T.c1}" fill-opacity="${i === 4 ? 1 : 0.78}" class="interactive-node" data-tip="${d.q} Sales: ${d.sales.toFixed(1)}B SEK | Biên EBIT: ${d.ebitM.toFixed(1)}%"/>`;
+        out += `<text x="${bx + 25}" y="${baseR - bh - 6}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="800">${d.sales.toFixed(1)}B</text>`;
+        out += `<text x="${bx + 25}" y="${baseR + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+        const my = ry + 54 + ((12.8 - d.ebitM) / (12.8 - 8.0)) * 84;
+        mPts.push(`${bx + 25},${my.toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.c3}" stroke-width="2.5" points="${mPts.join(" ")}"/>`;
+      mPts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${T.c3}" stroke="${T.bg}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) - 8}" text-anchor="middle" fill="${T.warning}" font-size="10.2" font-weight="800">${qs[i].ebitM.toFixed(1)}%</text>`;
+      });
+      out += `<text x="${rx + 16}" y="${ry + lh - 10}" fill="${T.muted}" font-size="9.5">*Q4'25 biên EBIT 11,8% gồm lãi thoái vốn TransponderTech AB 336M SEK (điều chỉnh: 10,6%)</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    // ---------- D3: FX -> EPS MECHANICS & 2026 HEDGE ACCOUNTING ----------
+    function renderD3(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CƠ CHẾ TÁC ĐỘNG TỶ GIÁ (FX) LÊN DOANH THU, OCI &amp; DILUTED EPS CỦA SAAB (2026)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Nền Q3/26: 541,47M cp pha loãng · Thuế suất ~21,6% → Mỗi ±69M SEK chênh lệch FX trước thuế = ±0,10 SEK EPS</text>`;
+
+      const lx = 28, ly = 72, lw = 560, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Đường đi Tỷ giá SEK vs. USD/EUR/BRL Qua Báo cáo Tài chính</text>`;
+
+      const flows = [
+        { y: ly + 44, col: T.c1, title: "Kênh 1 - Chuyển đổi Doanh thu (Q3: -1,1%)", val: "~ -175M → -225M SEK", sub: "DT báo cáo +29,5% vs +30,6% hữu cơ tại các công ty con ngoài Thụy Điển" },
+        { y: ly + 116, col: T.warning, title: "Kênh 2 - Lệch pha Chi phí SEK vs. Xuất khẩu", val: "Hedge tự nhiên ~45-60%", sub: "Sản xuất tại Thụy Điển (SEK) nhưng Backlog 364B ký nhiều bằng USD/EUR/BRL" },
+        { y: ly + 188, col: T.success, title: "Kênh 3 - Đột phá Hedge Accounting Q1/2026", val: "Đẩy vào OCI (0đ vào P&L)", sub: "Phái sinh danh mục đấu thầu (Tender Portfolio) không còn làm nhiễu Financial Net (-193M)" },
+        { y: ly + 260, col: T.c4, title: "Kênh 4 - Độ nhạy EPS Pha loãng (541,47M cp)", val: "±69M trước thuế = ±0,10 EPS", sub: "Mỗi ±100M SEK tỷ giá hở chảy xuống EBT làm dịch chuyển ±0,145 SEK/cp (~5,6% EPS)" }
+      ];
+      flows.forEach((f, idx) => {
+        out += `<g class="interactive-node" data-tip="${esc(f.title + ': ' + f.val + ' - ' + f.sub)}">`;
+        out += `<rect x="${lx + 16}" y="${f.y}" width="${lw - 32}" height="56" rx="7" fill="${T.bg}" stroke="${f.col}" stroke-width="1.4"/>`;
+        out += `<text x="${lx + 28}" y="${f.y + 19}" fill="${T.fg}" font-size="11.2" font-weight="800">${esc(f.title)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${f.y + 19}" text-anchor="end" fill="${f.col}" font-size="10.8" font-weight="800">${esc(f.val)}</text>`;
+        out += `<text x="${lx + 28}" y="${f.y + 39}" fill="${T.muted}" font-size="9.8">${esc(f.sub)}</text>`;
+        out += `</g>`;
+        if (idx < 3) {
+          out += `<line x1="${lx + lw / 2}" y1="${f.y + 56}" x2="${lx + lw / 2}" y2="${f.y + 72}" stroke="${T.soft}" stroke-width="1.5"/>`;
+        }
+      });
+
+      const rx = 608, ry = 72, rw = 444, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Độ nhạy Tỷ giá lên EPS Q3 (Nền 2,57 SEK)</text>`;
+
+      const sens = [
+        { label: "Thực tế Q3/26 (-1,1% FX DT, Hedge cao)", val: 0.05, txt: "~ -0,04 → -0,06 SEK (-2%)", col: T.c1 },
+        { label: "SEK Mạnh +3% (Phần xuất khẩu chưa hedge)", val: 0.17, txt: "-0,14 → -0,20 SEK (-6,6%)", col: T.error },
+        { label: "SEK Yếu -3% (Trợ lực xuất khẩu USD/EUR)", val: 0.17, txt: "+0,14 → +0,20 SEK (+6,6%)", col: T.success },
+        { label: "Biến động Phái sinh Danh mục Thầu (2026+)", val: 0.01, txt: "0,00 SEK (Vào OCI thay vì EPS)", col: T.c4 }
+      ];
+      sens.forEach((s, i) => {
+        const sy = ry + 56 + i * 66;
+        const bw = Math.max((s.val / 0.22) * (rw - 48), 10);
+        out += `<text x="${rx + 18}" y="${sy + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${esc(s.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${sy + 19}" width="${rw - 36}" height="22" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 18}" y="${sy + 19}" width="${bw}" height="22" rx="4" fill="${s.col}" class="interactive-node" data-tip="${esc(s.label + ': ' + s.txt)}"/>`;
+        out += `<text x="${bw > 195 ? rx + 26 : rx + 26 + bw}" y="${sy + 34}" fill="${bw > 195 ? '#ffffff' : s.col}" font-size="10" font-weight="800">${esc(s.txt)}</text>`;
+      });
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    // ---------- D4: CASH FLOW, NET LIQUIDITY & BACKLOG ----------
+    function renderD4(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">DÒNG TIỀN TĂNG VỌT (6.785M SEK), THANH KHOẢN RÒNG (8.679M) &amp; BACKLOG 364,2 TỶ SEK</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Tỷ lệ chuyển đổi tiền đạt 77% (mục tiêu ≥60%) · Saab nâng mục tiêu CAGR hữu cơ 2023-2027 lên ~22%</text>`;
+
+      const lx = 28, ly = 72, lw = 480, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Chuyển đổi Dòng tiền &amp; Vị thế Tiền mặt Ròng (Triệu SEK)</text>`;
+
+      const zeroY = ly + 248, scale = 0.022;
+      out += `<line x1="${lx + 20}" y1="${zeroY}" x2="${lx + lw - 20}" y2="${zeroY}" stroke="${T.border}" stroke-width="1.4"/>`;
+      const cf = [
+        { label: "9M/25 OCF", val: -1008, col: T.error, txt: "-1.008M" },
+        { label: "Q3/26 OCF", val: 6785, col: T.c1, txt: "+6.785M" },
+        { label: "9M/26 OCF", val: 7740, col: T.success, txt: "+7.740M" },
+        { label: "Net Cash Q3", val: 8679, col: T.c4, txt: "+8.679M" }
+      ];
+      cf.forEach((b, i) => {
+        const bx = lx + 34 + i * 108;
+        const h = Math.abs(b.val) * scale;
+        const top = b.val >= 0 ? zeroY - h : zeroY;
+        out += `<rect x="${bx}" y="${top}" width="72" height="${h}" rx="5" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt + ' SEK')}"/>`;
+        out += `<text x="${bx + 36}" y="${b.val >= 0 ? top - 8 : top + h + 16}" text-anchor="middle" fill="${b.col}" font-size="11" font-weight="800">${b.txt}</text>`;
+        out += `<text x="${bx + 36}" y="${ly + lh - 16}" text-anchor="middle" fill="${T.fg}" font-size="10.2" font-weight="700">${b.label}</text>`;
+      });
+
+      const rx = 528, ry = 72, rw = 524, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Cú nhảy Vọt Đơn hàng Tồn đọng - Order Backlog (Tỷ SEK)</text>`;
+
+      const bk = [
+        { label: "Backlog Cuối Năm 2025", val: 274.5, col: T.soft, txt: "274,5 tỷ SEK" },
+        { label: "Đơn hàng Mới Lũy kế 9M 2026 (Book-to-Bill 2,34x)", val: 152.5, col: T.c1, txt: "152,5 tỷ SEK" },
+        { label: "Order Backlog Cuối Q3 2026 (+80% YoY)", val: 364.2, col: T.success, txt: "364,2 tỷ SEK (~$36,7B | 3,92 năm DT)" }
+      ];
+      bk.forEach((b, i) => {
+        const by = ry + 54 + i * 68, bw = (b.val / 380) * (rw - 40);
+        out += `<text x="${rx + 18}" y="${by + 12}" fill="${T.fg}" font-size="10.8" font-weight="700">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${by + 19}" width="${rw - 36}" height="24" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 18}" y="${by + 19}" width="${bw}" height="24" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bw > 205 ? rx + 26 : rx + 26 + bw}" y="${by + 35}" fill="${bw > 205 ? '#ffffff' : b.col}" font-size="10.2" font-weight="800">${esc(b.txt)}</text>`;
+      });
+      out += `<rect x="${rx + 18}" y="${ry + 272}" width="${rw - 36}" height="54" rx="6" fill="${T.bg}" stroke="${T.success}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 30}" y="${ry + 294}" fill="${T.success}" font-size="11" font-weight="800">MỤC TIÊU TRUNG HẠN 2023-2027 (ĐÃ NÂNG CẤP):</text>`;
+      out += `<text x="${rx + 30}" y="${ry + 313}" fill="${T.fg}" font-size="10.2">CAGR Hữu cơ ~22% · Tăng trưởng EBIT &gt; Doanh thu · Chuyển đổi tiền ≥60% (Đang đạt 77%)</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    // ---------- D5: STRATEGIC DEFENSE ECOSYSTEM NOV 2026 ----------
+    function renderD5(T) {
+      const W = 1080, H = 480;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">HỆ SINH THÁI QUỐC PHÒNG SAAB &amp; CÁC HỢP ĐỒNG NATO - THÁNG 10-11/2026</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Order Backlog 364,2 tỷ SEK (~3,92 năm doanh thu) được hậu thuẫn bởi cả 4 trụ cột Không - Biển - Radar - Bộ binh</text>`;
+
+      function card(x, y, w, h, title, badge, b1, b2, b3, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${T.bgSubtle}" stroke="${col}" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="32" rx="10" fill="${col}" fill-opacity="0.14"/>`;
+        s += `<text x="${x + 14}" y="${y + 21}" fill="${col}" font-size="12.5" font-weight="800">${esc(title)}</text>`;
+        s += `<rect x="${x + w - 138}" y="${y + 6}" width="126" height="20" rx="4" fill="${col}"/>`;
+        s += `<text x="${x + w - 75}" y="${y + 20}" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="800">${esc(badge)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 56}" fill="${T.fg}" font-size="10.8" font-weight="700">• ${esc(b1)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 80}" fill="${T.muted}" font-size="10.4">• ${esc(b2)}</text>`;
+        s += `<text x="${x + 14}" y="${y + 104}" fill="${T.muted}" font-size="10.4">• ${esc(b3)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += card(28, 76, 504, 136, "1. AERONAUTICS (Gripen E & AI)", "EBIT +56% | 331M",
+        "Đơn hàng Gripen E Ukraine 24,6 tỷ SEK (16 chiếc, giao 2029-2030)",
+        "Bay thử thành công AI Agents nội bộ trên Gripen E (Tháng 11/2026)",
+        "Đơn hàng máy tính điều khiển bay thế hệ mới từ FMV (15/10/2026)",
+        T.c1, "Gripen E vừa mở rộng thị trường vừa nâng cấp năng lực tác chiến AI");
+
+      out += card(548, 76, 504, 136, "2. SURVEILLANCE (GlobalEye & Radar)", "48,3% Tổng EBIT",
+        "EBIT Q3 vọt +111% lên 939M SEK - đầu tàu lợi nhuận của toàn tập đoàn",
+        "Đơn hàng GlobalEye 10,1 tỷ SEK Q3 (Pháp $1,3B + khách hàng Trung Đông)",
+        "Đồng bộ chuẩn NATO AEW&C thế hệ mới (tới 10 chiếc) qua cơ quan NSPA",
+        T.success, "Surveillance dẫn dắt tăng trưởng biên lợi nhuận toàn Saab");
+
+      out += card(28, 232, 504, 136, "3. NAVAL / KOCKUMS (Hải quân & Ngầm)", "EBIT +15% | 275M",
+        "Hợp đồng hệ thống khinh hạm Đức 8,7 tỷ SEK trong Q3/2026",
+        "Thắng gói 2 tỷ SEK từ Naval Group (06/11) cho khinh hạm FDI Thụy Điển",
+        "Hoàn tất Giai đoạn 1 mạng ngầm NATO MANGROVE + tàu ngầm Orka Ba Lan",
+        T.c4, "Kockums mở rộng mạnh cả mảng tàu mặt nước lẫn tác chiến ngầm NATO");
+
+      out += card(548, 232, 504, 136, "4. DYNAMICS & COMBITECH (Vũ khí & Cyber)", "Biên 14,3% | 537M",
+        "Doanh thu Q3 đạt 3.770M SEK; EBIT giảm -18% do cơ cấu & tăng chi R&D",
+        "Cấp phép sản xuất đạn súng cối tại Ba Lan (11/2026) mở rộng công suất",
+        "Đơn hàng hệ thống huấn luyện trực tiếp 350M SEK cho Đan Mạch (11/2026)",
+        T.c3, "Nhu cầu Carl-Gustaf & AT4 duy trì cao dọc sườn Đông NATO");
+
+      out += `<rect x="28" y="388" width="1024" height="72" rx="8" fill="${T.bgSubtle}" stroke="${T.primary}" stroke-width="1.2"/>`;
+      out += `<text x="46" y="416" fill="${T.primary}" font-size="12" font-weight="800">ĐỘNG LỰC CHUYỂN HÓA BACKLOG (364,2 TỶ SEK) → DOANH THU &amp; TIỀN MẶT 2027:</text>`;
+      out += `<text x="46" y="440" fill="${T.fg}" font-size="11">4 trụ cột độc lập bổ trợ lẫn nhau giúp Saab giữ tăng trưởng hữu cơ ~30,6% mà vẫn duy trì vị thế tiền mặt ròng +8.679M SEK.</text>`;
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    // ---------- D6: VALUATION & 12M SCENARIOS ----------
+    function renderD6(T) {
+      const W = 1080, H = 520;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">ĐỊNH GIÁ SAAB B (~643,10 SEK) &amp; KHUNG KỊCH BẢN 12 THÁNG (CUỐI THÁNG 11/2026)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Giá 11/2026: ~643,10 SEK · Biên độ 52W: 445,10 - 748,80 SEK · Vốn hóa ~327-336 tỷ SEK · Thấp hơn đỉnh 52W -14,1%</text>`;
+
+      const tx = 28, ty = 68, tw = 1024, th = 296;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+
+      const pMin = 420, pMax = 780;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 56);
+      const splitX = tx + 520;
+
+      [445.1, 622.5, 643.1, 675, 725, 748.8].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 44}" y1="${y}" x2="${tx + tw - 256}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      });
+
+      const pts = [
+        [tx + 60, py(445.1)], [tx + 145, py(510)], [tx + 230, py(595)],
+        [tx + 320, py(670)], [tx + 410, py(748.8)], [splitX, py(643.1)]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.6"/>`;
+      out += `<circle cx="${pts[0][0]}" cy="${pts[0][1]}" r="4.5" fill="${T.error}"/><text x="${pts[0][0] + 8}" y="${pts[0][1] - 8}" fill="${T.error}" font-size="9.8" font-weight="800">Đáy 52W 445,10</text>`;
+      out += `<circle cx="${pts[4][0]}" cy="${pts[4][1]}" r="4.5" fill="${T.c1}"/><text x="${pts[4][0]}" y="${pts[4][1] - 9}" text-anchor="middle" fill="${T.c1}" font-size="9.8" font-weight="800">Đỉnh 52W 748,80</text>`;
+      out += `<circle cx="${splitX}" cy="${py(643.1)}" r="5.5" fill="${T.primary}" stroke="${T.bg}" stroke-width="2"/>`;
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 16}" stroke="${T.soft}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      out += `<text x="${splitX}" y="${ty + th - 6}" text-anchor="middle" fill="${T.muted}" font-size="9.8" font-weight="700">Cuối 11/2026 (643,10 SEK) → Phóng chiếu 12 tháng</text>`;
+
+      const endX = tx + tw - 258;
+      const targets = [
+        { p: 748.80, label: "ĐỈNH 52W: 748,80 SEK (+16,4%)", col: T.c4, pillY: py(760) - 11 },
+        { p: 725.00, label: "BULL CASE: 725,00 SEK (+12,7%)", col: T.success, pillY: py(726) - 11 },
+        { p: 675.00, label: "ĐỒNG THUẬN HOLD: 656-690 (+5%)", col: T.c1, pillY: py(682) - 11 },
+        { p: 643.10, label: "GIÁ HIỆN TẠI: 643,10 (Fwd 34,3x)", col: T.warning, pillY: py(642) - 11 },
+        { p: 622.50, label: "BEAR CASE: 610-635 SEK (-3,2%)", col: T.error, pillY: py(600) - 10 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(643.1)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="238" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.4" font-weight="800">${esc(tg.label)}</text>`;
+      });
+
+      const by = 382;
+      const kpis = [
+        { k: "Trailing P/E / Forward P/E", v: "44,8x / 34,3x", s: "Định giá cao so với lịch sử quốc phòng (~20x)", col: T.c4 },
+        { k: "Đồng thuận Phố Wall", v: "Hold (656-690)", s: "Dải dự báo: 610 - 725 SEK", col: T.c1 },
+        { k: "Bảo chứng Doanh thu", v: "3,92 Năm", s: "Backlog 364,2 tỷ SEK / 92,9B DT trượt", col: T.success },
+        { k: "Chiết khấu từ Đỉnh 52W", v: "-14,1%", s: "Đỉnh 748,80 SEK → Đáy 445,10 SEK", col: T.warning }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="120" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 28}" fill="${T.muted}" font-size="11" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 68}" fill="${c.col}" font-size="21" font-weight="800">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 98}" fill="${T.muted}" font-size="10">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    // ---------- D7: RISK MATRIX ----------
+    function renderD7(T) {
+      const W = 1080, H = 510;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">MA TRẬN RỦI RO &amp; 6 VẤN ĐỀ TỒN ĐỌNG TRỌNG YẾU (SAAB AB 2026-2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Định giá Forward P/E 34,3x, nút thắt giao hàng Backlog 364,2B, biên Dynamics &amp; độ nhạy tỷ giá SEK</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 424;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">Bản đồ Mức độ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 102;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Ngắn hạn (2026 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Trung &amp; Dài hạn (2027 - 2030)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="800">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="700">Trung bình</text>`;
+      out += `<text x="${gx + gw - 8}" y="${gy + 16}" text-anchor="end" fill="${T.error}" font-size="9.5" font-weight="800">VÙNG ƯU TIÊN THEO DÕI SÁT</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.28, y: 0.14, r: 22, col: T.error, short: "P/E 34,3x & Địa chính trị", desc: "Định giá cao dễ bị nén nếu kỳ vọng chi tiêu quốc phòng hạ nhiệt" },
+        { id: "R2", x: 0.62, y: 0.22, r: 20, col: T.error, short: "Nút thắt Backlog 364B", desc: "Thiếu kỹ sư/vật tư làm chậm chuyển hóa doanh thu các lô lớn" },
+        { id: "R3", x: 0.30, y: 0.35, r: 18, col: T.warning, short: "Biên Dynamics 14,3%", desc: "Giảm từ 19,3% do cơ cấu bàn giao & chi phí R&D tăng" },
+        { id: "R4", x: 0.72, y: 0.38, r: 18, col: T.c4, short: "Lệch pha Tỷ giá SEK", desc: "Chi phí SEK tại Thụy Điển vs doanh thu USD/EUR khi hedge đáo hạn" },
+        { id: "R5", x: 0.34, y: 0.68, r: 16, col: T.c1, short: "Biến động Tiền ứng trước", desc: "Dòng tiền có thể lệch theo mốc thanh toán từng quý" },
+        { id: "R6", x: 0.78, y: 0.66, r: 16, col: T.c6, short: "Dự án dài 2029-2030", desc: "Rủi ro trễ lịch/đội chi phí trên Gripen Ukraine & tàu ngầm" }
+      ];
+
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="800">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="700">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 424;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Nén Định giá P/E (~34,3x Fwd) & Rủi ro Đình chiến", line: "Ngưỡng xấu: Bội số P/E ngành nén về 25x-28x khiến giá lùi vùng 550-580 SEK" },
+        { id: "R2", col: T.error, title: "Điểm nghẽn Chuỗi cung ứng & Giao hàng Backlog 364B", line: "Ngưỡng xấu: Tăng trưởng hữu cơ lùi dưới 18% hoặc trễ tiến độ GlobalEye/Gripen" },
+        { id: "R3", col: T.warning, title: "Suy giảm Biên Mảng Dynamics (19,3% → 14,3%)", line: "Ngưỡng xấu: Biên Dynamics duy trì dưới 14% trong các quý tới do chi phí R&D" },
+        { id: "R4", col: T.c4, title: "Lệch pha Tỷ giá SEK vs. Hợp đồng USD/EUR/BRL", line: "Ngưỡng xấu: SEK tăng >5-7% sau khi hedge đáo hạn (±69M FX = ±0,10 SEK EPS)" },
+        { id: "R5", col: T.c1, title: "Biến động Tiền Ứng trước Hợp đồng (Advances)", line: "Ngưỡng xấu: Dòng tiền HĐ quay lại âm liên tiếp làm chuyển đổi tiền giảm <60%" },
+        { id: "R6", col: T.c6, title: "Rủi ro Thực thi Hợp đồng Giá cố định 2029-2030", line: "Ngưỡng xấu: Đội chi phí vật liệu trên đơn hàng Gripen Ukraine & tàu ngầm Orka" }
+      ];
+
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="54" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 31}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="800">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 20}" fill="${T.fg}" font-size="10.8" font-weight="800">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 39}" fill="${T.muted}" font-size="9.6">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d7").innerHTML = svgWrap("svg-d7", W, H, out, T);
+    }
+
+    // ---------- INTERACTIVE FX -> EPS SIMULATOR (EDITABLE BASE + LOCK + PIN + SHARE) ----------
+    const SIM_STATE_KEY = "saab_fx_sim_state_v1";
+    const SIM_PINS_KEY = "saab_fx_sim_pins_v1";
+    const DEFAULT_SIM = {
+      eps: 2.57, shares: 541.47, tax: 21.6, fxRev: 12330, total: 20553,
+      sek: -1.8, hedge: 85, fin: 0, locked: false
+    };
+
+    const simBox = document.getElementById("sec-2-sim");
+    const baseEpsIn = document.getElementById("base-eps");
+    const baseSharesIn = document.getElementById("base-shares");
+    const baseTaxIn = document.getElementById("base-tax");
+    const baseFxRevIn = document.getElementById("base-fx-rev");
+    const baseTotalIn = document.getElementById("base-total");
+    const sekSlider = document.getElementById("fx-sek-slider");
+    const sekNum = document.getElementById("fx-sek-num");
+    const hedgeSlider = document.getElementById("fx-hedge-slider");
+    const hedgeNum = document.getElementById("fx-hedge-num");
+    const finSlider = document.getElementById("fx-fin-slider");
+    const finNum = document.getElementById("fx-fin-num");
+    const lockBtn = document.getElementById("btn-lock-sim");
+    const lockBadge = document.getElementById("sim-lock-badge");
+    const shareBtn = document.getElementById("btn-share-sim");
+    const pinBtn = document.getElementById("btn-pin-sim");
+    const resetBtn = document.getElementById("btn-reset-sim");
+    const clearPinsBtn = document.getElementById("btn-clear-pins");
+
+    let simLocked = false;
+    let pinnedScenarios = [];
+    let lastCalc = null;
+
+    function numVal(el, fb, minV, maxV) {
+      let v = parseFloat(el.value);
+      if (!Number.isFinite(v)) return fb;
+      if (minV !== undefined) v = Math.max(minV, v);
+      if (maxV !== undefined) v = Math.min(maxV, v);
+      return v;
+    }
+
+    function readSimState() {
+      return {
+        eps: numVal(baseEpsIn, DEFAULT_SIM.eps, 0.01, 500),
+        shares: numVal(baseSharesIn, DEFAULT_SIM.shares, 10, 50000),
+        tax: numVal(baseTaxIn, DEFAULT_SIM.tax, 0, 60),
+        fxRev: numVal(baseFxRevIn, DEFAULT_SIM.fxRev, 100, 500000),
+        total: numVal(baseTotalIn, DEFAULT_SIM.total, 100, 500000),
+        sek: numVal(sekNum, DEFAULT_SIM.sek, -15, 15),
+        hedge: numVal(hedgeNum, DEFAULT_SIM.hedge, 40, 98),
+        fin: numVal(finNum, DEFAULT_SIM.fin, -400, 400),
+        locked: simLocked
+      };
+    }
+
+    function writeInputs(st) {
+      baseEpsIn.value = st.eps;
+      baseSharesIn.value = st.shares;
+      baseTaxIn.value = st.tax;
+      baseFxRevIn.value = st.fxRev;
+      baseTotalIn.value = st.total;
+      sekSlider.value = st.sek;
+      sekNum.value = st.sek;
+      hedgeSlider.value = st.hedge;
+      hedgeNum.value = st.hedge;
+      finSlider.value = st.fin;
+      finNum.value = st.fin;
+    }
+
+    function saveSimState(st) {
+      try { localStorage.setItem(SIM_STATE_KEY, JSON.stringify(st)); } catch (_) {}
+    }
+
+    function applyLockState(locked) {
+      simLocked = Boolean(locked);
+      simBox.classList.toggle("is-locked", simLocked);
+      const controls = [baseEpsIn, baseSharesIn, baseTaxIn, baseFxRevIn, baseTotalIn, sekSlider, sekNum, hedgeSlider, hedgeNum, finSlider, finNum];
+      controls.forEach(c => { c.disabled = simLocked; });
+      document.querySelectorAll(".sim-presets button").forEach(b => { b.disabled = simLocked; });
+      lockBadge.textContent = simLocked ? "🔒 Đã khóa cố định (Chỉ xem)" : "🔓 Đang mở chỉnh sửa";
+      lockBtn.textContent = simLocked ? "🔓 Mở khóa chỉnh sửa" : "🔒 Khóa cố định";
+      lockBtn.className = simLocked ? "btn btn-sm" : "btn btn-sm btn-primary";
+      saveSimState(readSimState());
+    }
+
+    function updateFxSim() {
+      const st = readSimState();
+      const revImpactM = st.fxRev * (st.sek / 100);
+      const revPctTotal = (revImpactM / st.total) * 100;
+      const ebitImpactM = revImpactM * (1 - st.hedge / 100);
+      const preTaxM = ebitImpactM + st.fin;
+      const taxFactor = Math.max(0.01, 1 - st.tax / 100);
+      const netIncomeImpactM = preTaxM * taxFactor;
+      const epsImpact = netIncomeImpactM / st.shares;
+      const adjEps = st.eps + epsImpact;
+      const preTaxPerTenCents = (0.10 * st.shares) / taxFactor;
+
+      lastCalc = { ...st, revImpactM, revPctTotal, ebitImpactM, netIncomeImpactM, epsImpact, adjEps };
+
+      document.getElementById("sim-base-summary").textContent =
+        `Nền: ${st.eps.toFixed(2).replace(".", ",")} SEK / ${st.shares.toFixed(2).replace(".", ",")}M cp / Thuế ${st.tax.toFixed(1).replace(".", ",")}%`;
+      document.getElementById("sim-formula-bar").innerHTML =
+        `<strong>Quy đổi theo giả định hiện tại:</strong> Mỗi <strong>${Math.round(preTaxPerTenCents)}M SEK</strong> chênh lệch FX trước thuế = <strong>±0,100 SEK Diluted EPS</strong> (tương ứng ±100M SEK = ±${(100 * taxFactor / st.shares).toFixed(3).replace(".", ",")} SEK/cp).`;
+
+      const fmtM = (v) => (v >= 0 ? "+" : "-") + Math.round(Math.abs(v)) + "M";
+      const fmtEps = (v) => (v >= 0 ? "+" : "-") + Math.abs(v).toFixed(3).replace(".", ",");
+
+      const setEl = (id, text, cls) => {
+        const el = document.getElementById(id);
+        el.textContent = text;
+        el.className = "sim-kpi-v " + (cls || "");
+      };
+
+      setEl("out-rev", fmtM(revImpactM), revImpactM >= 0 ? "pos" : "neg");
+      document.getElementById("out-rev-pct").textContent = (revPctTotal >= 0 ? "+" : "") + revPctTotal.toFixed(1).replace(".", ",") + "% tổng doanh thu";
+      setEl("out-ebit", fmtM(ebitImpactM), ebitImpactM >= 0 ? "pos" : "neg");
+      document.getElementById("out-ebit-sub").textContent = `Phần chưa phòng vệ ${(100 - st.hedge).toFixed(0)}%`;
+      setEl("out-fin", fmtM(st.fin), st.fin > 0 ? "pos" : (st.fin < 0 ? "neg" : ""));
+      document.getElementById("out-ni-k").textContent = `LN Ròng Sau Thuế (${st.tax.toFixed(1).replace(".", ",")}%)`;
+      document.getElementById("out-ni-sub").textContent = `Sau thuế suất hiệu dụng ${st.tax.toFixed(1).replace(".", ",")}%`;
+      setEl("out-ni", fmtM(netIncomeImpactM), netIncomeImpactM >= 0 ? "pos" : "neg");
+      setEl("out-eps", fmtEps(epsImpact), epsImpact >= 0 ? "pos" : "neg");
+      document.getElementById("out-eps-new").textContent = `EPS ngụ ý: ${adjEps.toFixed(2).replace(".", ",")} vs ${st.eps.toFixed(2).replace(".", ",")} SEK`;
+
+      saveSimState(st);
+    }
+
+    function renderPins() {
+      const wrap = document.getElementById("pinned-scenarios-wrap");
+      const tbody = document.getElementById("pinned-scenarios-body");
+      if (!pinnedScenarios.length) {
+        wrap.style.display = "none";
+        tbody.innerHTML = "";
+        return;
+      }
+      wrap.style.display = "block";
+      tbody.innerHTML = pinnedScenarios.map((p, idx) => {
+        const epsCls = p.epsImpact >= 0 ? "pos" : "neg";
+        const fmtM = (v) => (v >= 0 ? "+" : "-") + Math.round(Math.abs(v)) + "M";
+        const fmtE = (v) => (v >= 0 ? "+" : "-") + Math.abs(v).toFixed(3).replace(".", ",");
+        return `<tr>
+          <td><strong>#${idx + 1}</strong> · ${esc(p.time)}</td>
+          <td class="num">${p.eps.toFixed(2)} / ${p.shares.toFixed(1)}M / ${p.tax.toFixed(1)}%</td>
+          <td class="num">${p.sek.toFixed(1)}% / ${p.hedge}% / ${fmtM(p.fin)}</td>
+          <td class="num">${fmtM(p.revImpactM)} · ${fmtM(p.ebitImpactM)}</td>
+          <td class="num ${epsCls}">${fmtE(p.epsImpact)} SEK</td>
+          <td class="num"><strong>${p.adjEps.toFixed(2)} SEK</strong></td>
+          <td class="num"><button class="btn btn-sm" type="button" onclick="removePinnedScenario(${idx})">✕</button></td>
+        </tr>`;
+      }).join("");
+    }
+
+    window.removePinnedScenario = function (idx) {
+      pinnedScenarios.splice(idx, 1);
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    };
+
+    window.setFxPreset = function (s, h, f) {
+      if (simLocked) return;
+      sekSlider.value = s; sekNum.value = s;
+      hedgeSlider.value = h; hedgeNum.value = h;
+      finSlider.value = f; finNum.value = f;
+      updateFxSim();
+    };
+
+    function bindSyncPair(slider, numInput) {
+      slider.addEventListener("input", () => { numInput.value = slider.value; updateFxSim(); });
+      numInput.addEventListener("input", () => {
+        const v = parseFloat(numInput.value);
+        if (Number.isFinite(v)) slider.value = v;
+        updateFxSim();
+      });
+    }
+    bindSyncPair(sekSlider, sekNum);
+    bindSyncPair(hedgeSlider, hedgeNum);
+    bindSyncPair(finSlider, finNum);
+    [baseEpsIn, baseSharesIn, baseTaxIn, baseFxRevIn, baseTotalIn].forEach(el => {
+      el.addEventListener("input", updateFxSim);
+    });
+
+    lockBtn.addEventListener("click", () => applyLockState(!simLocked));
+
+    pinBtn.addEventListener("click", () => {
+      updateFxSim();
+      if (!lastCalc) return;
+      const now = new Date();
+      const time = now.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+      pinnedScenarios.push({ ...lastCalc, time });
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    });
+
+    clearPinsBtn.addEventListener("click", () => {
+      pinnedScenarios = [];
+      try { localStorage.removeItem(SIM_PINS_KEY); } catch (_) {}
+      renderPins();
+    });
+
+    shareBtn.addEventListener("click", () => {
+      const st = readSimState();
+      const params = new URLSearchParams({
+        eps: st.eps, shares: st.shares, tax: st.tax, fxRev: st.fxRev, total: st.total,
+        sek: st.sek, hedge: st.hedge, fin: st.fin, locked: "1"
+      });
+      const shareUrl = `${location.origin}${location.pathname}?${params.toString()}#sec-2-sim`;
+      try { history.replaceState(null, "", shareUrl); } catch (_) {}
+      applyLockState(true);
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).catch(() => {});
+      }
+      shareBtn.textContent = "✓ Đã khóa & copy link!";
+      setTimeout(() => { shareBtn.textContent = "🔗 Copy link cố định"; }, 2200);
+    });
+
+    resetBtn.addEventListener("click", () => {
+      simLocked = false;
+      writeInputs(DEFAULT_SIM);
+      applyLockState(false);
+      try {
+        localStorage.removeItem(SIM_STATE_KEY);
+        history.replaceState(null, "", `${location.pathname}#sec-2-sim`);
+      } catch (_) {}
+      updateFxSim();
+    });
+
+    (function initSimState() {
+      let st = { ...DEFAULT_SIM };
+      try {
+        const saved = localStorage.getItem(SIM_STATE_KEY);
+        if (saved) st = { ...st, ...JSON.parse(saved) };
+        const savedPins = localStorage.getItem(SIM_PINS_KEY);
+        if (savedPins) pinnedScenarios = JSON.parse(savedPins) || [];
+      } catch (_) {}
+      const q = new URLSearchParams(location.search);
+      if (q.has("eps") || q.has("sek") || q.has("locked")) {
+        const pick = (k, fb) => (q.has(k) && Number.isFinite(parseFloat(q.get(k)))) ? parseFloat(q.get(k)) : fb;
+        st = {
+          eps: pick("eps", st.eps),
+          shares: pick("shares", st.shares),
+          tax: pick("tax", st.tax),
+          fxRev: pick("fxRev", st.fxRev),
+          total: pick("total", st.total),
+          sek: pick("sek", st.sek),
+          hedge: pick("hedge", st.hedge),
+          fin: pick("fin", st.fin),
+          locked: q.get("locked") === "1"
+        };
+      }
+      writeInputs(st);
+      applyLockState(st.locked);
+      renderPins();
+    })();
+
+    // ---------- TOOLTIPS & EXPORTS ----------
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          let x = e.clientX + 14;
+          let y = e.clientY + 14;
+          if (x + 310 > window.innerWidth) x = e.clientX - 315;
+          if (y + 90 > window.innerHeight) y = e.clientY - 95;
+          tip.style.left = x + "px";
+          tip.style.top = y + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    window.exportSVG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1200);
+    };
+
+    window.exportPNG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 500;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1200);
+        }, "image/png");
+      };
+      img.src = url;
+    };
+
+    // ---------- D8: 6-LEGEND VALUE INVESTING SCORECARD & INVERSION ----------
+    function renderLegend(T) {
+      const W = 1080, H = 620;
+      const scores = [
+        { name: "1. Benjamin Graham", lens: "Sinh tồn & Bảng cân đối", score: 6.5, col: T.c1, note: "Net Cash +8.679M SEK sạch nợ, Hedge vào OCI; P/E 34,3x-44,8x thiếu biên an toàn.", tip: "Graham (6,5/10): Bảng cân đối rất an toàn (+8,68B SEK tiền ròng), loại lãi bán TransponderTech +336M và tách bạch OCF Q3 (6.785M SEK) có phần tiền ứng trước. Định giá 34,3x Fwd không đạt chuẩn rẻ cổ điển." },
+        { name: "2. Philip Fisher", lens: "5-10Y & Scuttlebutt NATO", score: 8.5, col: T.success, note: "Backlog 364,2B SEK (3,92 năm), CAGR ~22%, AI Agents Gripen E & GlobalEye NSPA.", tip: "P. Fisher (8,5/10): Đường băng tăng trưởng 5-10 năm cực rõ với chuẩn GlobalEye NATO và đơn hàng +216% YoY. Cần Scuttlebutt kiểm chứng chuỗi cung ứng và tốc độ tuyển kỹ sư." },
+        { name: "3. Warren Buffett", lens: "Hào Kinh tế & Phân bổ Vốn", score: 7.5, col: T.c1, note: "Hào chi phí chuyển đổi quốc phòng NATO 30-40 năm; tự chủ vốn mở rộng nhà máy.", tip: "Buffett (7,5/10): Hào chủ quyền và vòng đời bảo trì dài hạn xuất sắc; dùng dòng tiền tự thân mở rộng Thụy Điển/Mỹ/Ba Lan có kỷ luật. Chờ chiết khấu sâu hơn từ vùng 643 SEK." },
+        { name: "4. Charlie Munger", lens: "Latticework & Đảo ngược", score: 6.5, col: T.c4, note: "Tránh ngoại suy Book-to-Bill 3,20x vĩnh viễn; rủi ro đình chiến nén P/E 34x -> 22x.", tip: "Munger (6,5/10): Cảnh giác Recency Bias từ làn sóng tái vũ trang châu Âu. Nếu địa chính trị hạ nhiệt hoặc nút thắt sản xuất nổ ra, bội số 34,3x sẽ chịu áp lực nén rất mạnh." },
+        { name: "5. Irving Fisher", lens: "PV Dòng tiền & Khiêm nhường", score: 6.0, col: T.warning, note: "Giá 643,10 SEK đã phản ánh sẵn ~22% CAGR; nhạy với WACC & tiến độ giao 2027-2030.", tip: "I. Fisher (6,0/10): PV dòng tiền phụ thuộc vào khả năng mở rộng biên EBIT vượt 10,5%-11% và chuyển hóa Backlog 364,2B SEK thành FCF thực không bị đội chi phí giá cố định." },
+        { name: "6. Peter Lynch", lens: "Fast Grower + Policy Tail", score: 7.0, col: T.primary, note: "PEG ~1,22x-1,56x trên Fwd P/E 34,3x; Net Cash +16,03 SEK/cp; theo dõi Book-to-Bill.", tip: "P. Lynch (7,0/10): Fast Grower quốc phòng gắn chu kỳ chính sách NATO. Không diworsification, nhân bản công suất Ba Lan/Mỹ tốt, nhưng PEG ở biên trên nên cần kỷ luật Book-to-Bill." }
+      ];
+      const noBuy = [
+        { k: "NB1", title: "Bội số Forward P/E ~34,3x (Trailing 44,8x) quá cao", desc: "Đắt gần gấp đôi nhà thầu quốc phòng truyền thống (~18x-22x); không có chỗ cho sai sót.", tip: "Lý do 1 không mua: Đồng thuận Phố Wall chỉ giữ Hold (656-690 SEK), dư địa tăng ngắn hạn hẹp (+2% đến +7%)." },
+        { k: "NB2", title: "Rủi ro hạ nhiệt địa chính trị & nén P/E", desc: "Thỏa thuận đình chiến bất ngờ có thể kéo dòng tiền rút khỏi nhóm quốc phòng EU.", tip: "Lý do 2 không mua: Nếu thị trường định giá lại từ 34,3x về 22x-25x, giá cổ phiếu có thể giảm mạnh dù Backlog còn nguyên." },
+        { k: "NB3", title: "Biên Dynamics tụt 19,3% -> 14,3% & Nút thắt sản xuất", desc: "Thiếu kỹ sư & linh kiện đe dọa tốc độ giao khối Backlog khổng lồ 364,2 tỷ SEK.", tip: "Lý do 3 không mua: EBIT Dynamics giảm -18% YoY; mở rộng đồng thời ở Thụy Điển, Mỹ, Ba Lan dễ đội chi phí." },
+        { k: "NB4", title: "Lệch pha FX (Chi phí SEK vs HĐ USD/EUR/BRL)", desc: "Natural hedge chỉ 45%-60%; đồng SEK tăng giá khi hedge đáo hạn sẽ ép biên hợp đồng dài.", tip: "Lý do 4 không mua: Mỗi ±69M SEK chênh lệch tỷ giá hở làm dịch chuyển ±0,10 SEK EPS trên 541,47M cp." }
+      ];
+      const triggers = [
+        { code: "T1", sev: "CRITICAL", text: "Tăng trưởng hữu cơ tụt dưới 18% YoY (phá vỡ mục tiêu CAGR ~22%).", tip: "Kích hoạt T1: Chứng tỏ nút thắt chuỗi cung ứng đang chặn đứng tốc độ chuyển hóa Backlog." },
+        { code: "T2", sev: "CRITICAL", text: "Biên EBIT Dynamics kẹt dưới 14,0% thêm 2 quý hoặc EBIT hợp nhất <8,5%.", tip: "Kích hoạt T2: Chi phí R&D hoặc hợp đồng giá cố định đang ăn mòn cấu trúc sinh lời." },
+        { code: "T3", sev: "HIGH", text: "Chuyển đổi tiền mặt rơi dưới mục tiêu 60% do gián đoạn tiền ứng trước.", tip: "Kích hoạt T3: Báo hiệu khách hàng chính phủ chậm thanh toán mốc nghiệm thu." },
+        { code: "T4", sev: "HIGH", text: "Đồng SEK tăng giá >7% làm thu hẹp biên hợp đồng khi FX Forwards đáo hạn.", tip: "Kích hoạt T4: Bào mòn lợi thế xuất khẩu trên phân nửa Backlog ngoại tệ USD/EUR/BRL." }
+      ];
+
+      let out = `<text x="28" y="32" fill="${T.fg}" font-size="15.5" font-weight="800">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ - SAAB AB (643,10 SEK | FWD P/E ~34,3x)</text>`;
+      out += `<text x="28" y="51" fill="${T.muted}" font-size="11.5">Điểm tổng hợp: 7,0 / 10 · Nhóm Lynch: Fast Grower + Cyclical Policy Tail · Backlog 364,2B SEK, chờ vùng 580-615 SEK</text>`;
+
+      out += `<rect x="28" y="68" width="496" height="524" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="46" y="90" fill="${T.fg}" font-size="12.5" font-weight="800">BẢNG ĐIỂM 6 LĂNG KÍNH ĐẦU TƯ (/10)</text>`;
+      scores.forEach((s, i) => {
+        const y = 104 + i * 71;
+        const barW = 300;
+        const fillW = (s.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(s.tip)}">`;
+        out += `<rect x="42" y="${y}" width="468" height="63" rx="8" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<text x="54" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="800">${esc(s.name)}</text>`;
+        out += `<text x="210" y="${y + 18}" fill="${T.soft}" font-size="10.2">${esc(s.lens)}</text>`;
+        out += `<rect x="444" y="${y + 5}" width="54" height="20" rx="5" fill="${s.col}" fill-opacity="0.16"/>`;
+        out += `<text x="471" y="${y + 19}" text-anchor="middle" fill="${s.col}" font-size="11.2" font-weight="800">${s.score.toFixed(1)}/10</text>`;
+        out += `<rect x="54" y="${y + 27}" width="${barW}" height="8" rx="4" fill="${T.grid}"/>`;
+        out += `<rect x="54" y="${y + 27}" width="${fillW}" height="8" rx="4" fill="${s.col}"/>`;
+        out += `<text x="54" y="${y + 51}" fill="${T.muted}" font-size="10.1">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+      out += `<rect x="42" y="536" width="468" height="42" rx="8" fill="${T.primary}" fill-opacity="0.12" stroke="${T.primary}" stroke-width="1"/>`;
+      out += `<text x="54" y="555" fill="${T.fg}" font-size="11.5" font-weight="800">ĐIỂM TỔNG HỢP 6 HUYỀN THOẠI: 7,0 / 10</text>`;
+      out += `<text x="54" y="570" fill="${T.muted}" font-size="10.2">Lynch Category: Fast Grower + Policy Tail · Net Cash +16,03 SEK/cp · PEG ~1,2x-1,6x</text>`;
+
+      out += `<rect x="542" y="68" width="510" height="254" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="560" y="90" fill="${T.error}" font-size="12.5" font-weight="800">ĐẢO NGƯỢC MUNGER: 4 LÝ DO KHÔNG MUA Ở 643,10 SEK</text>`;
+      noBuy.forEach((n, i) => {
+        const y = 104 + i * 52;
+        out += `<g class="interactive-node" data-tip="${esc(n.tip)}">`;
+        out += `<rect x="556" y="${y}" width="482" height="44" rx="7" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<rect x="564" y="${y + 10}" width="32" height="22" rx="5" fill="${T.error}" fill-opacity="0.14"/>`;
+        out += `<text x="580" y="${y + 25}" text-anchor="middle" fill="${T.error}" font-size="10.5" font-weight="800">${esc(n.k)}</text>`;
+        out += `<text x="606" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(n.title)}</text>`;
+        out += `<text x="606" y="${y + 34}" fill="${T.muted}" font-size="10">${esc(n.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      out += `<rect x="542" y="336" width="510" height="256" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="560" y="358" fill="${T.warning}" font-size="12.5" font-weight="800">NGƯỠNG PHỦ ĐỊNH ĐỊNH LƯỢNG (FALSIFICATION TRIGGERS)</text>`;
+      triggers.forEach((tr, i) => {
+        const y = 372 + i * 52;
+        const sevCol = tr.sev === "CRITICAL" ? T.error : T.warning;
+        out += `<g class="interactive-node" data-tip="${esc(tr.tip)}">`;
+        out += `<rect x="556" y="${y}" width="482" height="44" rx="7" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<rect x="564" y="${y + 10}" width="64" height="22" rx="5" fill="${sevCol}" fill-opacity="0.16"/>`;
+        out += `<text x="596" y="${y + 25}" text-anchor="middle" fill="${sevCol}" font-size="9.5" font-weight="800">${esc(tr.code + " · " + tr.sev)}</text>`;
+        out += `<text x="638" y="${y + 26}" fill="${T.fg}" font-size="10.7" font-weight="600">${esc(tr.text)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderD7(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "saab-sankey-q3-2026.png"],
+        ["svg-d2", "saab-5q-orders-ebit.png"],
+        ["svg-d3", "saab-fx-to-eps.png"],
+        ["svg-d4", "saab-cashflow-backlog.png"],
+        ["svg-d5", "saab-ecosystem-nov2026.png"],
+        ["svg-d6", "saab-valuation-scenarios.png"],
+        ["svg-d7", "saab-risk-matrix-nov2026.png"],
+        ["svg-legend", "saab-legend-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => window.exportPNG(id, fn), idx * 250));
+    });
+
+    const themeBtn = document.getElementById("theme-toggle");
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      themeBtn.textContent = isDark ? "☀ Giao diện Sáng" : "🌙 Giao diện Tối";
+      renderAll();
+    });
+
+    const tocLinks = document.querySelectorAll(".toc-list a");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          tocLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll("section[id], h3[id], div[id='sec-2-sim']").forEach(el => observer.observe(el));
+
+    updateFxSim();
+    renderAll();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

@@ -1,0 +1,1686 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ALPHABET (GOOG / GOOGL): Báo cáo Phân tích Toàn diện Q3 FY26 &amp; Tháng 11/2026</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #059669;
+      --warning: #b45309;
+      --error: #dc2626;
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --success: #10b981;
+      --warning: #f59e0b;
+      --error: #ef4444;
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.4);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .brand-title {
+      font-weight: 700;
+      font-size: 15px;
+      color: var(--fg);
+    }
+    .actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 240px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: clamp(22px, 2.6vw, 30px);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .hero-sub {
+      margin: 0 0 16px;
+      font-size: 15.5px;
+      font-style: italic;
+      color: var(--muted);
+    }
+    .meta-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .section-card h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 10px;
+    }
+    .section-card h3 {
+      margin: 22px 0 10px;
+      font-size: 16.5px;
+      color: var(--fg);
+    }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      margin: 14px 0 18px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13px;
+      text-align: left;
+    }
+    thead {
+      background: var(--bg-subtle);
+      border-bottom: 1px solid var(--border-strong);
+    }
+    th, td {
+      padding: 9px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+
+    .diagram-box {
+      margin: 18px 0;
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 16px;
+      background: var(--bg-subtle);
+    }
+    .diagram-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .diagram-tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+    }
+    .diagram-title {
+      margin: 2px 0 0;
+      font-size: 15px;
+      font-weight: 700;
+    }
+    .svg-container svg {
+      width: 100%;
+      height: auto;
+      display: block;
+      border-radius: 8px;
+    }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .insight-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 12px;
+      font-size: 12.5px;
+    }
+    @media (max-width: 768px) { .insight-grid { grid-template-columns: 1fr; } }
+    .insight-item {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 12px;
+    }
+    .insight-item strong { display: block; margin-bottom: 4px; }
+
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--primary-soft);
+      border-radius: 8px;
+      padding: 16px 18px;
+      margin: 12px 0 16px;
+    }
+    .callout-warn {
+      border-left-color: var(--warning);
+      background: rgba(180, 83, 9, 0.10);
+    }
+    html.dark .callout-warn {
+      background: rgba(245, 158, 11, 0.12);
+    }
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+    .note-small { font-size: 12.5px; color: var(--muted); font-style: italic; }
+
+    #tooltip {
+      position: fixed;
+      z-index: 60;
+      pointer-events: none;
+      display: none;
+      max-width: 280px;
+      padding: 8px 11px;
+      border-radius: 8px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">GOOG / GOOGL</span>
+        <span class="brand-title">ALPHABET - Báo cáo Phân tích Toàn diện Q3 FY26 &amp; Tháng 11/2026</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 8 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#exec-summary">Tóm tắt Điều hành</a></li>
+        <li><a href="#sec-1">1. Bức tranh Tài chính Q3 FY26</a></li>
+        <li><a href="#sec-1-1" class="toc-sub">1.1. Báo cáo Thu nhập &amp; Sankey</a></li>
+        <li><a href="#sec-1-2" class="toc-sub">1.2. Chu kỳ 12 Quý &amp; CapEx AI</a></li>
+        <li><a href="#sec-2">2. Bản đồ 3 Khu vực Địa lý</a></li>
+        <li><a href="#sec-3">3. Chiến lược Tháng 11/2026</a></li>
+        <li><a href="#sec-3-1" class="toc-sub">3.1. Chip TPU v8 &amp; Chuỗi cung ứng</a></li>
+        <li><a href="#sec-3-2" class="toc-sub">3.2. Anthropic IPO &amp; Cổ phần 13,7%</a></li>
+        <li><a href="#sec-3-3" class="toc-sub">3.3. Gemini 4 &amp; Waymo</a></li>
+        <li><a href="#sec-4">4. Nội bộ, BCTC &amp; Định giá</a></li>
+        <li><a href="#sec-4-1" class="toc-sub">4.1. Giao dịch Nội bộ (Form 4)</a></li>
+        <li><a href="#sec-4-2" class="toc-sub">4.2. Phản ứng sau 4 Kỳ BCTC</a></li>
+        <li><a href="#sec-4-3" class="toc-sub">4.3. Kỹ thuật &amp; Định giá 12T</a></li>
+        <li><a href="#sec-5">5. Rủi ro &amp; Vấn đề Tồn đọng</a></li>
+        <li><a href="#sec-6">6. Đánh giá Tổng quan</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>ALPHABET (GOOG / GOOGL): BÁO CÁO PHÂN TÍCH TOÀN DIỆN Q3 FY26 &amp; CẬP NHẬT CUỐI THÁNG 11/2026</h1>
+        <p class="hero-sub">Cán mốc doanh thu quy năm 500 tỷ USD, lợi nhuận Google Cloud tăng gấp 12,9 lần sau 12 quý và bài toán siêu chu kỳ CapEx AI</p>
+        <div class="meta-chips">
+          <span class="chip">Cập nhật: 27/11/2026</span>
+          <span class="chip">GOOG: $272,44 | GOOGL: $274,88</span>
+          <span class="chip">Vốn hóa: ~3,34 - 3,37 nghìn tỷ USD</span>
+          <span class="chip">P/E trượt: 14,2x - 14,5x</span>
+          <span class="chip">Mục tiêu Phố Wall: $405,31 (+48,7%)</span>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="exec-summary" class="section-card">
+        <h2>Tóm tắt Điều hành (Executive Summary)</h2>
+        <p>
+          Theo <a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm" target="_blank" rel="noopener">báo cáo tài chính Quý 3/2026 của Alphabet</a> (công bố ngày 28/10/2026), lợi nhuận ròng trên sổ sách kế toán (GAAP) đã đảo chiều mạnh đúng như cảnh báo ở Quý 2: từ mức lãi chưa thực hiện +98,8 tỷ USD ở Q2 chuyển sang khoản lỗ đánh giá lại chứng khoán vốn chưa thực hiện -8,7 tỷ USD trong Q3 (chủ yếu do biến động cổ phiếu SpaceX sau IPO, cộng với -5,6 tỷ USD thuế thu nhập, kéo nhánh Thu nhập/Chi phí khác [OI&amp;E] và thuế xuống âm -14,3 tỷ USD). Diễn biến này kéo GAAP EPS xuống <strong>2,12 USD</strong> (thấp hơn dự báo đồng thuận GAAP ~3,02 USD, tương đương -29,8%), trong khi Operating/Non-GAAP EPS đạt <strong>2,67 USD</strong> (thấp hơn dự báo Operating 3,04 USD, tương đương -12,2%).
+        </p>
+        <p>
+          Tuy nhiên, khi bóc tách nhiễu kế toán phi hoạt động, cỗ máy kinh doanh cốt lõi của Alphabet đang vận hành ở đỉnh cao lịch sử: tổng doanh thu đạt <strong>127,58 tỷ USD</strong> (+25% YoY) - chính thức chạm quy mô doanh thu quy năm nửa nghìn tỷ USD (500 tỷ USD) - cùng lợi nhuận hoạt động cốt lõi (Core EBIT) đạt <strong>40,58 tỷ USD</strong> (+30% YoY, biên 31,8%). Dù vậy, việc giải ngân CapEx kỷ lục <strong>51,36 tỷ USD</strong> trong quý đã đẩy dòng tiền tự do (FCF) tạm thời xuống <strong>-9,07 tỷ USD</strong>. Kết hợp với làn sóng rút vốn khỏi nhóm cổ phiếu công nghệ quanh thương vụ IPO của Anthropic, cổ phiếu GOOG đã chiết khấu hơn 32% từ đỉnh năm về vùng định giá P/E trượt <strong>~14,2x - 14,5x</strong> tính đến cuối tháng 11/2026.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Trọng tâm (Q3 FY26 / 27/11/2026)</th>
+                <th>Giá trị Thực tế</th>
+                <th>So sánh / Ghi chú</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Tổng doanh thu hợp nhất</strong></td><td><strong>127,58 tỷ USD</strong></td><td>+25% YoY; quý thứ 13 liên tiếp tăng trưởng hai chữ số</td></tr>
+              <tr><td><strong>Lợi nhuận gộp / Biên gộp</strong></td><td><strong>77,58 tỷ USD</strong></td><td>Biên gộp 60,8% - 60,9% (Giá vốn ~50,00 tỷ USD)</td></tr>
+              <tr><td><strong>Lợi nhuận hoạt động (Core EBIT)</strong></td><td><strong>40,58 tỷ USD</strong></td><td>+30% YoY; biên hoạt động đạt 31,8%</td></tr>
+              <tr><td><strong>Google Cloud (Doanh thu / EBIT)</strong></td><td><strong>30,71 tỷ USD / 11,12 tỷ USD</strong></td><td>Doanh thu +103% YoY; EBIT +209% YoY (biên lập đỉnh 36,2%)</td></tr>
+              <tr><td><strong>CapEx AI Q3 / Dòng tiền tự do (FCF)</strong></td><td><strong>51,36 tỷ USD / -9,07 tỷ USD</strong></td><td>Dòng tiền hoạt động (OCF) đạt 42,29 tỷ USD</td></tr>
+              <tr><td><strong>GAAP EPS / Operating EPS</strong></td><td><strong>$2,12 / $2,67</strong></td><td>Miss dự báo GAAP (~$3,02) và Operating ($3,04)</td></tr>
+              <tr><td><strong>Định giá P/E trượt / Forward P/E</strong></td><td><strong>14,2x - 14,5x / ~17,5x - 18,3x</strong></td><td>Chiết khấu sâu so với trung bình ~24x của nhóm công nghệ lớn</td></tr>
+              <tr><td><strong>Mục tiêu 12 tháng (Đồng thuận Phố Wall)</strong></td><td><strong>$405,31</strong> (+48,7% từ $272,44)</td><td>Kịch bản Tích cực: $460,00 | Thận trọng (UBS): $320,00 - $340,00</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Bức tranh Tài chính Q3 FY26, Cấu trúc Chi phí &amp; Chu kỳ 12 Quý</h2>
+
+        <h3 id="sec-1-1">1.1. Bóc tách Báo cáo Thu nhập &amp; Biên lợi nhuận Q3 FY26</h3>
+        <p>Tổng doanh thu hợp nhất Q3 FY26 đạt <strong>127,58 tỷ USD</strong> (+25% YoY), đánh dấu quý thứ 13 liên tiếp tăng trưởng hai chữ số:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mảng Kinh doanh (Segment)</th>
+                <th>Doanh thu Q3 FY26</th>
+                <th>Tăng trưởng (YoY)</th>
+                <th>Tỷ trọng DT</th>
+                <th>Điểm nhấn Vận hành Chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Google Search &amp; Khác</strong></td><td><strong>63,35 tỷ USD</strong></td><td class="text-pos">+12,0%</td><td>49,7%</td><td>Tốc độ tăng trưởng lượng truy vấn cao nhất 5 năm nhờ AI Mode</td></tr>
+              <tr><td><strong>Google Cloud (AI / TPU / Wiz)</strong></td><td><strong>30,71 tỷ USD</strong></td><td class="text-pos">+103,0%</td><td>24,1%</td><td>Tăng tốc mạnh từ mức +82% của Q2; biên EBIT lập đỉnh 36,2%</td></tr>
+              <tr><td><strong>Thuê bao, Nền tảng &amp; Thiết bị</strong></td><td><strong>14,29 tỷ USD</strong></td><td class="text-pos">+11,0%</td><td>11,2%</td><td>Vượt mốc 150 triệu thuê bao YouTube Music &amp; Premium</td></tr>
+              <tr><td><strong>YouTube Advertising</strong></td><td><strong>11,21 tỷ USD</strong></td><td class="text-pos">+9,2%</td><td>8,8%</td><td>Màn hình TV phòng khách đóng góp hơn 1/3 doanh thu quảng cáo</td></tr>
+              <tr><td><strong>Google Network</strong></td><td><strong>7,46 tỷ USD</strong></td><td>+1,4%</td><td>5,8%</td><td>Duy trì ổn định dòng tiền quảng cáo mạng lưới đối tác</td></tr>
+              <tr><td><strong>Other Bets &amp; Phòng ngừa tỷ giá</strong></td><td><strong>0,56 tỷ USD</strong></td><td>+8,1% (Other Bets)</td><td>0,4%</td><td>Other Bets (Waymo, Isomorphic Labs) 372 triệu USD + ~0,19 tỷ USD lãi Hedging</td></tr>
+              <tr class="row-highlight"><td>Tổng Doanh thu Hợp nhất</td><td>127,58 tỷ USD</td><td class="text-pos">+25,0%</td><td>100,0%</td><td>Cán mốc quy mô doanh thu quy năm 500 tỷ USD</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Giá vốn hàng bán (Cost of Revenue):</strong> ~<strong>50,00 tỷ USD</strong> (39,2% doanh thu, bao gồm 16,37 tỷ USD chi phí thu hút lưu lượng TAC và khấu hao hạ tầng AI) → <strong>Lợi nhuận gộp đạt 77,58 tỷ USD</strong> (biên gộp <strong>60,8% - 60,9%</strong>).</li>
+          <li><strong>Chi phí hoạt động (Operating Expenses):</strong> ~<strong>36,98 tỷ USD</strong> (29,0% doanh thu), gồm <strong>Nghiên cứu &amp; Phát triển (R&amp;D)</strong> đạt <strong>20,15 tỷ USD</strong> (15,8%) và <strong>Bán hàng &amp; Quản lý (SG&amp;A)</strong> đạt <strong>16,83 tỷ USD</strong> (13,2%).</li>
+          <li><strong>Lợi nhuận hoạt động cốt lõi (Core EBIT):</strong> Đạt <strong>40,58 tỷ USD</strong> (+30% YoY, biên <strong>31,8%</strong>), gồm: Google Services <strong>+39,16 tỷ USD</strong> (biên phân khúc 40,7% trước phân bổ; tương ứng +34,3 tỷ USD sau phân bổ chi phí chung), Google Cloud <strong>+11,12 tỷ USD</strong> (+209% YoY, biên 36,2%), Other Bets lỗ <strong>-2,05 tỷ USD</strong> và chi phí R&amp;D AI cấp tập đoàn <strong>-7,66 tỷ USD</strong>.</li>
+        </ul>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 1 / Báo cáo Thu nhập Q3 FY26</div>
+              <h4 class="diagram-title">Dòng chảy Sankey: $127,58B Doanh thu → $77,58B Lãi gộp → $40,58B Core EBIT → ~$26,28B LN Ròng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','alphabet-sankey-q3-fy26.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','alphabet-sankey-q3-fy26.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+          <div class="insight-grid">
+            <div class="insight-item">
+              <strong style="color:var(--error)">MISS GAAP EPS ($2,12 vs ~$3,02 ĐỒNG THUẬN)</strong>
+              <span>Operating EPS đạt $2,67 (Est $3,04; -12,2%). GAAP EPS giảm -29,8% do lỗ chứng khoán SpaceX chưa thực hiện -$8,70B + thuế -$5,60B.</span>
+            </div>
+            <div class="insight-item">
+              <strong style="color:var(--success)">GOOGLE CLOUD BÙNG NỔ +103% YoY ($30,71B)</strong>
+              <span>Tăng tốc từ +82% Q2. Cloud EBIT đạt $11,12B (+209% YoY, biên lập đỉnh 36,2%), đóng góp 27,4% Core EBIT toàn tập đoàn.</span>
+            </div>
+            <div class="insight-item">
+              <strong style="color:var(--warning)">CAPEX AI KỶ LỤC $51,36B &amp; FCF -$9,07B</strong>
+              <span>OCF đạt $42,29B nhưng giải ngân CapEx $51,36B (tồn kho TPU $13,31B) đẩy FCF âm tạm thời. Hướng dẫn CapEx FY26: $195-$205B.</span>
+            </div>
+          </div>
+        </div>
+
+        <h3 id="sec-1-2">1.2. Dòng tiền, Bảng cân đối kế toán &amp; 4 Chuyển dịch Cấu trúc qua 12 Quý (Q4 FY23 → Q3 FY26)</h3>
+        <ol>
+          <li><strong>Lợi nhuận Google Cloud tăng gấp 12,9 lần:</strong> Doanh thu Cloud tăng <strong>+234%</strong> (9,2 tỷ USD → 30,7 tỷ USD), trong khi EBIT bùng nổ từ <strong>+0,86 tỷ USD</strong> (biên 9,4%) lên <strong>+11,12 tỷ USD</strong> (biên 36,2%) - hiện đóng góp <strong>27,4%</strong> Core EBIT toàn tập đoàn.</li>
+          <li><strong>EPS trượt 12 tháng (R12m GAAP EPS) vọt lên 19,15 USD:</strong> Tăng mạnh từ mức 7,54 USD (Q3/24) lên 19,15 USD (Q3/26) nhờ cả tăng trưởng cốt lõi lẫn các khoản lãi đầu tư vốn hồi đầu năm, kéo P/E trượt lùi về vùng <strong>14,2x - 14,6x</strong>.</li>
+          <li><strong>Tổng tài sản vượt 1 nghìn tỷ USD &amp; Đòn bẩy nợ tăng tốc:</strong> Tổng tài sản chạm mốc <strong>1.003,3 tỷ USD</strong>. Tiền mặt và chứng khoán khả mại đạt <strong>265,1 tỷ USD</strong> (gồm hơn 90 tỷ USD cổ phiếu SpaceX hạn chế chuyển nhượng ngắn hạn), nợ dài hạn tăng từ <strong>46,55 tỷ USD</strong> (cuối 2025) lên <strong>125,10 tỷ USD</strong>.</li>
+          <li><strong>Siêu chu kỳ CapEx AI (11,0 tỷ → 51,4 tỷ USD/quý):</strong> Dòng tiền hoạt động Q3 đạt <strong>42,29 tỷ USD</strong>, nhưng CapEx vọt lên <strong>51,36 tỷ USD</strong> (tồn kho TPU <strong>13,31 tỷ USD</strong>) khiến FCF âm <strong>-9,07 tỷ USD</strong>. Alphabet giữ nguyên hướng dẫn CapEx 2026 ở mức <strong>195 - 205 tỷ USD</strong>, ngừng hoàn toàn mua cổ phiếu quỹ (<strong>$0 buyback</strong>; cổ phiếu pha loãng 12,37 tỷ cp) và dự báo CapEx 2027 tiếp tục tăng đáng kể.</li>
+        </ol>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Chu kỳ 12 Quý (Q4 FY23 → Q3 FY26)</div>
+              <h4 class="diagram-title">Google Cloud Tăng 12,9× Lợi nhuận &amp; Siêu chu kỳ CapEx AI ($11,0B → $51,4B/quý)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','alphabet-12q-cloud-capex.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','alphabet-12q-cloud-capex.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Quý</th>
+                <th>Tổng DT (YoY)</th>
+                <th>Cloud DT</th>
+                <th>Cloud EBIT (Biên)</th>
+                <th>Services EBIT*</th>
+                <th>Core EBIT (Biên)</th>
+                <th>Net Profit (GAAP EPS)</th>
+                <th>CapEx | FCF</th>
+              </tr>
+            </thead>
+            <tbody id="table-12q-body"></tbody>
+          </table>
+        </div>
+        <p class="note-small">*Ghi chú: Trong bảng chuỗi 12 quý, Services EBIT phản ánh kết quả sau khi phân bổ một phần chi phí chung tập đoàn (tương đương +34,3 tỷ USD ở Q3 FY26 so với +39,16 tỷ USD trước phân bổ).</p>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Bản đồ Đóng góp Doanh thu, Lợi nhuận &amp; CapEx theo 3 Khu vực Địa lý (Q3 FY26)</h2>
+        <p>
+          Bóc tách theo khu vực địa lý cho thấy <strong>Americas</strong> tiếp tục là đầu tàu lợi nhuận và tâm điểm giải ngân hạ tầng AI (chiếm 67% tổng CapEx), trong khi <strong>APAC</strong> là khu vực tăng trưởng doanh thu nhanh nhất (+34% YoY) và bứt phá lợi nhuận mạnh nhất qua chu kỳ 12 quý (+111%):
+        </p>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Bản đồ Địa lý &amp; Xu hướng 10 Quý</div>
+              <h4 class="diagram-title">Đóng góp Doanh thu, Chi phí, Core EBIT &amp; CapEx AI theo 3 Khu vực (Q3 FY26)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','alphabet-regional-q3-fy26.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','alphabet-regional-q3-fy26.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Khu vực Địa lý</th>
+                <th>Doanh thu Q3'26 (% / YoY)</th>
+                <th>Chi phí HĐ</th>
+                <th>Lợi nhuận HĐ - EBIT (% / Biên)</th>
+                <th>Tập trung CapEx AI (% / YoY)</th>
+                <th>Trọng điểm Hạ tầng Khu vực</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Americas</strong> <em>(Mỹ &amp; Mỹ Latinh)</em></td><td><strong>$67,9B</strong> (53,2% / +22%)</td><td>$44,0B</td><td class="text-pos">+$23,9B (58,9% / 35,2%)</td><td><strong>$34,5B</strong> (67% / +92%)</td><td>Siêu cụm Data Center AI &amp; TPU Bắc Mỹ (Iowa, Ohio, Texas, Virginia)</td></tr>
+              <tr><td><strong>EMEA</strong> <em>(Châu Âu, TĐ &amp; Phi)</em></td><td><strong>$36,6B</strong> (28,7% / +24%)</td><td>$25,8B</td><td class="text-pos">+$10,8B (26,6% / 29,5%)</td><td><strong>$10,3B</strong> (20% / +68%)</td><td>Sovereign Cloud EU (Dublin, Frankfurt, Phần Lan); EBIT +77% sau 12 quý</td></tr>
+              <tr><td><strong>APAC</strong> <em>(Châu Á - TBD)</em></td><td><strong>$23,1B</strong> (18,1% / +34%)</td><td>$17,2B</td><td class="text-pos">+$5,9B (14,5% / 25,5%)</td><td><strong>$6,6B</strong> (13% / +75%)</td><td>Trung tâm AI &amp; cáp quang ngầm tại Singapore, Nhật Bản, Đài Loan; EBIT +111% sau 12 quý</td></tr>
+              <tr class="row-highlight"><td>Toàn Tập đoàn</td><td>$127,58B (100% / +25%)</td><td>$87,0B</td><td>+$40,60B (100% / 31,8%)</td><td>$51,40B (100% / +114%)</td><td>Cloud Backlog đạt $561B - $567,7B (&gt;55% ghi nhận trong 24 tháng)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Cập nhật Sự kiện Chiến lược Tháng 11/2026: Chip TPU Thế hệ 8, Anthropic IPO &amp; Hệ sinh thái Gemini</h2>
+
+        <h3 id="sec-3-1">3.1. Ra mắt bộ đôi chip AI TPU 8tx &amp; TPU 8i Max cùng cú xoay trục chuỗi cung ứng (09/11 - 20/11/2026)</h3>
+        <ul>
+          <li><strong>Mở rộng danh mục TPU thế hệ thứ 8</strong> (<a href="https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/tpu-8i-max-and-8tx/" target="_blank" rel="noopener">Google Blog 09/11/2026</a>): Bên cạnh TPU 8t (huấn luyện quy mô lớn) và TPU 8i (suy luận độ trễ thấp), Google tung ra <strong>TPU 8tx</strong> (Điện toán bảo mật cấp phần cứng cho suy luận dữ liệu nhạy cảm) và <strong>TPU 8i Max (tên mã Whalefish)</strong> (ghép nối 2 chip TPU 8i nhằm nhân đôi SRAM &amp; HBM cho ngữ cảnh hàng triệu token).</li>
+          <li><strong>Mở khóa phần mềm với TorchTPU:</strong> Ra mắt nhánh mã nguồn mở TorchTPU giúp mã lệnh PyTorch, mô hình Hugging Face cùng các engine suy luận vLLM và SGLang chạy trực tiếp trên TPU nhằm đối đầu trực diện với rào cản CUDA của NVIDIA.</li>
+          <li><strong>Điều chỉnh đơn hàng giữa Broadcom và MediaTek (20/11/2026):</strong> Theo báo cáo chuỗi cung ứng của Ming-Chi Kuo (<a href="https://dataconomy.com/2026/11/27/broadcom-loses-191-billion-after-report-of-google-tpu/" target="_blank" rel="noopener">Dataconomy</a>), do giới hạn công suất điện Data Center và ưu tiên huấn luyện mô hình tiên phong, Google đã cắt giảm khoảng 1 triệu đơn vị (~20%) kế hoạch xuất xưởng năm 2027 đối với chip suy luận <strong>TPU 8i</strong> (Broadcom), đồng thời tăng đơn đặt hàng chip huấn luyện <strong>TPU 8t</strong> hợp tác cùng MediaTek.</li>
+        </ul>
+
+        <h3 id="sec-3-2">3.2. Rót thêm 10 tỷ USD vào Anthropic &amp; Hưởng lợi kép từ thương vụ IPO lịch sử (11/11 - 27/11/2026)</h3>
+        <ul>
+          <li><strong>Chuyển đổi cam kết vốn sang cổ phiếu Class N</strong> (<a href="https://www.anthropic.com/news/ipo-close" target="_blank" rel="noopener">Hồ sơ S-1 &amp; Đóng đợt IPO ngày 20/11/2026</a>): Alphabet thực hiện mua thêm <strong>10 tỷ USD</strong> cổ phiếu phổ thông Class N ngay tại mức giá IPO thông qua phát hành riêng lẻ đồng thời (chuyển từ cam kết tháng 3/2026 thành cổ phần trực tiếp).</li>
+          <li><strong>Tác động tài chính trực tiếp lên Q4/2026:</strong> Sau IPO ngày 20/11/2026 (vượt vùng 70-78 USD), cổ phiếu Anthropic (NASDAQ: ANT) tăng lên quanh mốc <strong>90,91 USD/cp</strong> ngày 27/11/2026, vốn hóa chạm <strong>~1,09 nghìn tỷ USD</strong> (<a href="https://www.fool.com/investing/2026/11/26/2-ways-anthropic-s-ipo-pays-off-for-alphabet-investors/" target="_blank" rel="noopener">The Motley Fool</a>). Với tỷ lệ nắm giữ <strong>~13,7%</strong> (giá trị thị trường ước tính vượt <strong>145 - 150 tỷ USD</strong>), Alphabet vừa chuẩn bị ghi nhận khoản lãi đánh giá lại lớn trong Q4/2026, vừa khóa chặt doanh thu Cloud/TPU khi doanh thu Q3 của Anthropic tăng 47% lên 17 tỷ USD.</li>
+        </ul>
+
+        <h3 id="sec-3-3">3.3. Hệ sinh thái Gemini 4, Search Central Live &amp; Waymo tự chủ tài chính</h3>
+        <ul>
+          <li><strong>Gemini 4 Argon &amp; Carbon dẫn đầu hiệu năng:</strong> Gemini 4 Carbon dẫn đầu <em>Artificial Analysis Intelligence Index</em>; Gemini 4 Argon giúp kỹ sư nội bộ tăng 35% sản lượng code và giảm 30% lỗi. Ứng dụng Gemini cán mốc <strong>1 tỷ MAU</strong>, lưu lượng API đạt <strong>32 tỷ token/phút</strong> (+45% QoQ), và gần <strong>90%</strong> doanh nghiệp Fortune 100 đã triển khai Gemini Enterprise.</li>
+          <li><strong>Tác nhân tự hành trên thiết bị (November Pixel Drop 10-11/11/2026):</strong> Kích hoạt <em>Gemini Intelligence</em> trên Pixel 10/11 (cùng Galaxy S26/Z Fold8) cho phép AI chạy ngầm thực thi tác vụ đa bước, đồng thời cập nhật kiểm soát AI Mode tại Google Search Central Live.</li>
+          <li><strong>Waymo tự chủ tài chính:</strong> Vượt <strong>300 triệu dặm</strong> tự hành (&gt;500.000 chuyến trả phí/tuần tại 15 thành phố Mỹ) và lần đầu ký khoản vay độc lập <strong>5 tỷ USD</strong> (đáo hạn 2032) để mở rộng sang London, Tokyo và Đức năm 2027 mà không rút tiền mặt từ công ty mẹ.</li>
+        </ul>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 4 / Sự kiện Chiến lược Tháng 11/2026</div>
+              <h4 class="diagram-title">Kiến trúc Hệ sinh thái AI Alphabet: Chip TPU v8, TorchTPU, Gemini 4, Anthropic IPO &amp; Waymo</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','alphabet-ai-ecosystem-nov2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','alphabet-ai-ecosystem-nov2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Giao dịch Nội bộ (SEC Form 4), Phản ứng sau BCTC &amp; Khung Định giá 12 Tháng</h2>
+
+        <h3 id="sec-4-1">4.1. Động thái Giao dịch Nội bộ (Insider Trading - SEC Form 4)</h3>
+        <p>Dữ liệu SEC Form 4 cho thấy hoạt động bán ra của ban lãnh đạo và cổ đông sáng lập tập trung ở vùng đỉnh lịch sử <strong>$307 - $393</strong> trong giai đoạn tháng 3 - tháng 7/2026, và không ghi nhận làn sóng bán tháo lớn nào sau khi giá lùi về dưới vùng $285:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhân sự / Tổ chức</th>
+                <th>Vai trò</th>
+                <th>Ngày GD</th>
+                <th>Loại GD</th>
+                <th>Khối lượng</th>
+                <th>Giá Bán</th>
+                <th>Giá trị Ước tính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>MDC Trust I</strong></td><td>Affiliate</td><td>12/05/2026</td><td>Đăng ký bán</td><td>400.000 cp</td><td>$393,50</td><td>~$157,20M</td></tr>
+              <tr><td><strong>Lawrence Page Trust</strong></td><td>Đồng sáng lập / Affiliate</td><td>09/07/2026</td><td>Đăng ký bán</td><td>225.360 cp</td><td>$361,92</td><td>~$81,56M</td></tr>
+              <tr><td><strong>Sundar Pichai</strong></td><td>CEO</td><td>18/03/2026</td><td>Bán định kỳ</td><td>32.500 cp</td><td>$307,89</td><td>~$10,01M</td></tr>
+              <tr><td><strong>Kent Walker</strong></td><td>Chủ tịch Đối ngoại Toàn cầu</td><td>29/06/2026</td><td>Bán định kỳ</td><td>8.998 cp</td><td>$349,29</td><td>~$3,14M</td></tr>
+              <tr><td><strong>John L. Hennessy</strong></td><td>Chủ tịch HĐQT</td><td>15/05 - 15/06/2026</td><td>Bán định kỳ</td><td>1.050 cp/lần</td><td>$368,63 - $393,26</td><td>~$387K - $413K</td></tr>
+              <tr><td><strong>Frances Arnold</strong></td><td>Thành viên HĐQT</td><td>28/08 - 20/10/2026</td><td>Bán định kỳ</td><td>82 cp/lần</td><td>$284,00 - $340,45</td><td>~$23,3K - $28,3K</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 5 / Định giá Đa chiều &amp; Insider Trading</div>
+              <h4 class="diagram-title">Chu kỳ P/E (26,1x → 14,2x), EPS Trượt 12T ($19,15), Cổ phiếu Pha loãng &amp; SEC Form 4</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d5','alphabet-valuation-insider-nov2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d5','alphabet-valuation-insider-nov2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+
+        <h3 id="sec-4-2">4.2. Lịch sử Phản ứng Giá sau 4 Kỳ Báo cáo Tài chính Gần nhất</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Ngày Công bố</th>
+                <th>Kỳ BCTC</th>
+                <th>EPS Dự báo vs. Thực tế (Operating / GAAP)</th>
+                <th>Độ Bất ngờ</th>
+                <th>Phản ứng 1D</th>
+                <th>Sau 5 Phiên (5D)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="row-highlight"><td>28/10/2026</td><td>Q3 FY26</td><td>Est $3,04 → Act <strong>$2,67</strong> <em>(GAAP: $2,12 vs Est ~$3,02)</em></td><td class="text-neg">-12,2% (-29,8% GAAP)</td><td class="text-neg">-12,29% (-12,6% GOOGL)</td><td class="text-neg">-13,62%</td></tr>
+              <tr><td>22/07/2026</td><td>Q2 FY26</td><td>Est $2,91 → Act <strong>$2,85</strong> <em>(GAAP: $9,11 nhờ lãi giấy +$99B)</em></td><td class="text-neg">-2,1%</td><td class="text-neg">-6,89%</td><td class="text-neg">-1,80%</td></tr>
+              <tr><td>29/04/2026</td><td>Q1 FY26</td><td>Est $2,63 → Act <strong>$2,76</strong> <em>(GAAP: $5,11)</em></td><td class="text-pos">+5,0%</td><td class="text-pos">+9,97%</td><td class="text-pos">+13,77%</td></tr>
+              <tr><td>04/02/2026</td><td>Q4 FY25</td><td>Est $2,64 → Act <strong>$2,82</strong></td><td class="text-pos">+6,8%</td><td class="text-neg">-0,60%</td><td class="text-neg">-6,60%</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sec-4-3">4.3. Bức tranh Kỹ thuật &amp; Khung Kịch bản Định giá 12 Tháng (Cập nhật ngày 27/11/2026)</h3>
+        <ul>
+          <li><strong>Vị thế giá (27/11/2026):</strong> <strong>GOOG $272,44</strong> (52W: $268,20 - $404,44) | <strong>GOOGL $274,88</strong> (52W: $262,73 - $408,61); vốn hóa ~<strong>3,34 - 3,37 nghìn tỷ USD</strong>; cổ tức $0,22/quý (~0,31% - 0,32%).</li>
+          <li><strong>Định giá nén sâu:</strong> Trailing P/E <strong>14,2x - 14,5x</strong> (so với trung bình ~24x của nhóm công nghệ lớn); Forward P/E <strong>~17,5x - 18,3x</strong>.</li>
+          <li><strong>Trạng thái kỹ thuật:</strong> Chiết khấu ~32% - 33% từ đỉnh năm, giao dịch dưới MA20 (~$285 - $308), MA50 (~$320 - $327) và MA200 (~$338). Lực cầu bắt đáy xuất hiện quanh đáy 52 tuần <strong>$263 - $268</strong> khi <strong>RSI(14)</strong> lùi sâu vào vùng quá bán/tích lũy (~21 - 30).</li>
+        </ul>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản Định giá (12 Tháng)</th>
+                <th>Giá Mục tiêu (GOOG)</th>
+                <th>Tiềm năng từ ~$272,5</th>
+                <th>Điều kiện Kích hoạt &amp; Động lực Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Kịch bản Tích cực (Bull Case)</strong></td><td class="text-pos">$460,00</td><td class="text-pos">+68,8%</td><td>Google Cloud duy trì đà tăng cao (&gt;32%+ YoY), thương mại hóa mạnh TPU 8tx/8i Max &amp; Gemini 4, CapEx 2027 chuyển hóa thành FCF dương</td></tr>
+              <tr><td><strong>Kịch bản Cơ sở (Đồng thuận Phố Wall)</strong></td><td class="text-pos">$405,31</td><td class="text-pos">+48,7%</td><td>Đồng thuận Phố Wall (<em>Strong Buy</em>) khi Search giữ vững biên ~40% và Cloud Backlog $561B+ giải ngân đúng lộ trình</td></tr>
+              <tr><td><strong>Kịch bản Thận trọng (Phố Wall / UBS)</strong></td><td>$320,00 - $340,00</td><td>+17,4% đến +24,8%</td><td>UBS khởi tạo khuyến nghị <em>Neutral</em> $320 (17/11/2026) nếu hóa đơn CapEx 2027 vượt $300B kéo dài thời gian FCF âm và nén biên Cloud</td></tr>
+              <tr><td><strong>Vùng Hỗ trợ Kỹ thuật / Stress</strong></td><td>$263,00 - $290,00</td><td>Vùng tích lũy hiện tại</td><td>Đáy 52 tuần ($262,7 - $268,2) là chốt chặn cầu tổ chức; mốc $290,00 là kháng cự gần cần vượt để xác nhận tạo đáy trung hạn</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 6 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 6 / Cập nhật Thị trường 27/11/2026</div>
+              <h4 class="diagram-title">Vị thế Kỹ thuật GOOG ($272,44), Kịch bản Định giá 12 Tháng &amp; Phản ứng 4 Kỳ BCTC</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','alphabet-technical-scenarios-nov2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','alphabet-technical-scenarios-nov2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: KEY RISKS & OVERHANGS -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Rủi ro &amp; Các Vấn đề Tồn đọng Trọng yếu (Key Overhangs - Cập nhật Tháng 11/2026)</h2>
+        <p>
+          Dù kết quả vận hành Q3 FY26 và vị thế AI dài hạn của Alphabet rất tích cực, mức chiết khấu hơn 32% của cổ phiếu không phải là vô cớ. Nhà đầu tư cần cân nhắc <strong>6 vấn đề tồn đọng trọng yếu</strong> đang trực tiếp kìm hãm bội số định giá:
+        </p>
+        <ol>
+          <li>
+            <strong>Siêu chu kỳ CapEx AI, FCF âm kéo dài &amp; "Bức tường Khấu hao" (Depreciation Wall) năm 2027:</strong>
+            CapEx Q3 đạt <strong>51,36 tỷ USD</strong>, hướng dẫn cả năm 2026 ở mức <strong>195 - 205 tỷ USD</strong>, và ban lãnh đạo cảnh báo CapEx 2027 sẽ tiếp tục tăng <em>"đáng kể"</em> (rủi ro vượt <strong>250 - 300+ tỷ USD</strong> như kịch bản thận trọng $320 của UBS). FCF đã âm 2 quý liên tiếp (-5,9 tỷ USD Q2 và -9,07 tỷ USD Q3), buộc Alphabet ngừng hoàn toàn mua cổ phiếu quỹ (<strong>$0 buyback</strong> 2026 → cổ phiếu pha loãng tăng từ 12,23B lên 12,37B) và tăng nợ dài hạn gần 2,7 lần (46,55 tỷ → <strong>125,10 tỷ USD</strong>). Hàng trăm tỷ USD máy chủ và TPU (tồn kho TPU 13,31 tỷ USD) đưa vào vận hành sẽ tạo ra "bức tường khấu hao" 2027-2029, gây áp lực nén biên lợi nhuận nếu AI ROI không theo kịp tốc độ giải ngân.
+          </li>
+          <li>
+            <strong>Nút thắt Năng lượng Data Center &amp; Rủi ro Chuỗi cung ứng Silicon (Broadcom / MediaTek):</strong>
+            Động thái cắt giảm khoảng 1 triệu đơn vị (~20%) kế hoạch xuất xưởng năm 2027 đối với chip suy luận <strong>TPU 8i / 8i Max</strong> (Broadcom) để ưu tiên điện năng cho chip huấn luyện <strong>TPU 8t</strong> (MediaTek) cho thấy giới hạn thực tế về <strong>công suất lưới điện, làm mát và đấu nối Data Center</strong>. Nếu kéo dài sang 2027, tiến độ chuyển hóa Cloud Backlog (561 - 567,7 tỷ USD) thành doanh thu thực tế có thể bị chậm nhịp.
+          </li>
+          <li>
+            <strong>Áp lực Pháp lý Chống Độc quyền tại Mỹ (DOJ - 2 Mặt trận AdTech &amp; Search):</strong>
+            Ở vụ <strong>AdTech (E.D. Virginia)</strong>, dù Thẩm phán Leonie Brinkema (tháng 9/2026) bác bỏ yêu cầu chia tách cơ cấu (không buộc bán AdX/DFP), tòa án áp đặt các chế tài hành vi nghiêm ngặt (chống phân biệt đối xử đấu giá, bắt buộc tương thích với Prebid, minh bạch hóa hộp đen và chia sẻ dữ liệu), đe dọa mảng <strong>Google Network</strong> (+1,4% YoY). Ở vụ <strong>Search (D.D.C.)</strong>, tranh chấp bước vào giai đoạn <strong>kháng cáo và kháng cáo chéo</strong>; DOJ vẫn theo đuổi các biện pháp khắt khe hơn trong khi Google xin tạm hoãn chia sẻ dữ liệu tìm kiếm/syndication - giữ nguyên rủi ro lên các thỏa thuận mặc định (Apple) và chi phí TAC ($16,37B/quý).
+          </li>
+          <li>
+            <strong>Chế tài Đạo luật DMA tại Châu Âu (EU) &amp; Bài toán Kiếm tiền Kỷ nguyên AI Mode:</strong>
+            Ủy ban Châu Âu đã phạt Alphabet <strong>890 triệu EUR</strong> theo DMA (460 triệu EUR tự ưu tiên trên Search + 430 triệu EUR chống điều hướng trên Play Store) và buộc Android mở tương thích sâu hơn cho trợ lý AI đối thủ (đang kháng cáo lên Tòa án Chung EU). Song song, giao diện trả lời trực tiếp của <strong>AI Mode</strong> đang làm dịch chuyển bố cục quảng cáo biên cao truyền thống (biên Google Services sau phân bổ giảm từ 41% Q2 xuống 36% Q3).
+          </li>
+          <li>
+            <strong>Nhiễu Kế toán GAAP, Rủi ro Tập trung Danh mục Đầu tư &amp; "Hiệu ứng P/E Trượt Ảo":</strong>
+            Trong 265,1 tỷ USD tiền và chứng khoán khả mại, <strong>hơn 90 tỷ USD</strong> là cổ phiếu SpaceX chịu hạn chế chuyển nhượng ngắn hạn. Sau IPO Anthropic (13,7% ≈ $145-150B), tổng giá trị hai khoản đầu tư lớn nhất (SpaceX + Anthropic) đạt <strong>~235 - 240+ tỷ USD</strong>, khiến GAAP EPS biến động mạnh theo thị giá hàng quý (+$98,8B Q2 → -$8,7B Q3). Đáng chú ý, mức <strong>Trailing P/E 14,2x - 14,5x</strong> bị kéo thấp một phần bởi lãi giấy Q1-Q2 trong R12m EPS ($19,15); thước đo cốt lõi sát thực tế hơn là <strong>Forward Operating P/E (~17,5x - 18,3x)</strong>.
+          </li>
+          <li>
+            <strong>Lỗ Kéo dài tại Other Bets, Pha loãng Cổ phiếu &amp; Áp lực Kỹ thuật Ngắn hạn:</strong>
+            Other Bets lỗ <strong>-2,05 tỷ USD/quý</strong> (cộng -$7,66B R&amp;D AI tập đoàn); Waymo dù vay độc lập 5 tỷ USD vẫn đối mặt rào cản cấp phép khi mở rộng sang London, Tokyo và Đức năm 2027. Về kỹ thuật, cổ phiếu vẫn nằm dưới MA20/MA50/MA200 và dễ chịu rung lắc mạnh nếu hướng dẫn CapEx 2027 vượt kỳ vọng tại BCTC Q4/2026.
+          </li>
+        </ol>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Vấn đề Tồn đọng</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Chỉ báo Cảnh báo Cần Theo dõi (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>R1</strong></td><td>Siêu chu kỳ CapEx &amp; Bức tường Khấu hao 2027</td><td class="text-neg">Rất cao | Ngắn-Trung hạn</td><td>Hướng dẫn CapEx 2027 vượt <strong>$260B-$300B</strong>; FCF âm kéo dài sang 2027; biên EBIT giảm dưới 30%</td></tr>
+              <tr><td><strong>R2</strong></td><td>Nút thắt Điện Data Center &amp; Chuỗi TPU</td><td class="text-neg">Cao | Trung hạn</td><td>Tiếp tục cắt giảm xuất xưởng TPU hoặc tiến độ ghi nhận Cloud Backlog (&lt;55% trong 24T) chậm lại</td></tr>
+              <tr><td><strong>R3</strong></td><td>DOJ Chống Độc quyền (Search Appeal &amp; AdTech)</td><td>Cao | Trung-Dài hạn</td><td>Phúc thẩm buộc chia sẻ dữ liệu Search diện rộng hoặc Google Network (+1,4%) đảo chiều giảm âm</td></tr>
+              <tr><td><strong>R4</strong></td><td>EU DMA (890M EUR) &amp; Kiếm tiền AI Mode</td><td>Cao | Ngắn-Trung hạn</td><td>Biên Services sau phân bổ lùi dưới 35% hoặc EU áp thêm phạt tái phạm theo doanh thu toàn cầu</td></tr>
+              <tr><td><strong>R5</strong></td><td>Nhiễu GAAP (SpaceX/Anthropic) &amp; Bẫy P/E</td><td>Trung-Cao | Ngắn hạn</td><td>Cổ phiếu Anthropic/SpaceX đảo chiều kéo lỗ OI&amp;E; tiền mặt khả dụng (trừ lock-up) mỏng đi</td></tr>
+              <tr><td><strong>R6</strong></td><td>Lỗ Other Bets, Pha loãng &amp; Kháng cự $290</td><td>Trung bình | Ngắn-Trung hạn</td><td>Số lượng cổ phiếu pha loãng tăng nhanh khi $0 buyback; giá thủng đáy 52W ($262,7-$268,2)</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 7 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 7 / Rủi ro &amp; Các Vấn đề Tồn đọng 2026-2027</div>
+              <h4 class="diagram-title">Ma trận Rủi ro Trọng yếu &amp; Chỉ báo Cảnh báo (CapEx 2027, DOJ/EU DMA, Khấu hao &amp; Điện DC)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d7','alphabet-risk-matrix-2026-2027.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d7','alphabet-risk-matrix-2026-2027.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d7" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Đánh giá Tổng quan dành cho Nhà đầu tư</h2>
+        <div class="callout">
+          <strong>Cân bằng Cơ hội &amp; Rủi ro trước thềm BCTC Q4/2026:</strong> Alphabet ở vùng giá <strong>$272 - $275</strong> (Trailing P/E ~14,2x; Forward Operating P/E ~17,5x - 18,3x) đang thể hiện độ lệch pha đáng chú ý giữa sức mạnh vận hành thực tế (doanh thu quy năm 500 tỷ USD, lợi nhuận Cloud tăng 12,9 lần sau 12 quý đạt 11,12 tỷ USD/quý, cổ phần 13,7% Anthropic) và những vấn đề tồn đọng lớn về dòng tiền (FCF âm -9,07 tỷ USD, hướng dẫn CapEx 2027, áp lực khấu hao và kháng cáo DOJ/EU DMA).
+        </div>
+        <p>
+          Đối với chiến lược đầu tư trung - dài hạn và giải ngân từng phần (DCA), vùng giá quá bán quanh <strong>$268 - $280</strong> mang lại biên an toàn hấp dẫn nếu doanh nghiệp kiểm soát được lộ trình CapEx 2027 và duy trì biên Cloud trên 32%+. Hai sự kiện bản lề tại báo cáo Q4/2026 sẽ quyết định xu hướng tiếp theo là khoản lãi đánh giá lại từ IPO Anthropic và con số hướng dẫn CapEx 2027 chính thức. Các mốc kỹ thuật cần theo dõi chặt chẽ gồm vùng chốt chặn đáy 52 tuần (<strong>$263 - $268</strong>) ở chiều phòng thủ và ngưỡng kháng cự <strong>$290</strong> để xác nhận đảo chiều xu hướng trung hạn.
+        </p>
+      </section>
+
+      <!-- SECTION 7: 6-LEGEND VALUE INVESTING AUDIT -->
+      <section id="legend-audit" class="section-card">
+        <h2>7. Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Legend Equity Audit)</h2>
+        <p>
+          Đánh giá <code>GOOG / GOOGL</code> tại vùng giá <strong>$272,44 / $274,88</strong> (vốn hóa ~$3,34-$3,37 nghìn tỷ, Trailing P/E 14,2x-14,5x, Forward Operating P/E ~17,5x-18,3x) dưới lăng kính của <strong>Benjamin Graham, Philip Fisher, Warren Buffett, Charlie Munger, Irving Fisher và Peter Lynch</strong> - tách bạch rõ số liệu kiểm chứng Q3 FY26 khỏi giả định phóng đại và phản đề.
+        </p>
+
+        <h3>7.1. Tách bạch Kỷ luật: Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Exhibit 99.1 Q3/26 &amp; Filings)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Vận hành &amp; Nhiễu SpaceX Q3/26:</strong> DT $127,58B (+25% YoY), Core EBIT $40,58B (+30%, biên 31,8%), Cloud $30,71B (+103% YoY, EBIT $11,12B, biên 36,2%). Lỗ chứng khoán vốn chưa thực hiện -$8,7B (SpaceX) + -$5,6B thuế kéo GAAP EPS xuống $2,12 (vs. Operating EPS $2,67).</td>
+                <td>Cloud duy trì tăng trưởng &gt;32%+ YoY, giải ngân đúng Cloud Backlog $561B-$567,7B (&gt;55% trong 24 tháng), Search giữ biên ~40%, đưa giá hướng tới đồng thuận $405,31 (+48,7%).</td>
+                <td>Biên Google Services sau phân bổ giảm từ 41% (Q2) xuống 36% (Q3) dưới sức ép AI Mode; Other Bets lỗ -$2,05B/quý (-$7,66B R&amp;D AI tập đoàn); lãi/lỗ SpaceX &amp; Anthropic gây biến động GAAP cực lớn (+$98,8B Q2 -&gt; -$8,7B Q3).</td>
+              </tr>
+              <tr>
+                <td><strong>CapEx, FCF &amp; Bảng cân đối:</strong> OCF Q3 $42,29B nhưng CapEx <strong>$51,36B</strong> đẩy FCF về <strong>-$9,07B</strong> (quý âm thứ 2 sau Q2 -$5,9B). Tiền &amp; ĐT $265,1B (gồm &gt;$90B SpaceX hạn chế chuyển nhượng); Nợ dài hạn tăng 2,7x lên $125,10B; Tồn kho TPU $13,31B; $0 buyback (12,37B cp).</td>
+                <td>Siêu chu kỳ CapEx FY26 ($195B-$205B) và FY27 giúp mở rộng thị phần AI/Cloud, tạo ra làn sóng FCF dương trở lại giai đoạn 2028-2030 bù đắp chi phí khấu hao.</td>
+                <td>"Bức tường Khấu hao" 2027-2029 khi hàng trăm tỷ USD hạ tầng AI đi vào vận hành; nếu CapEx 2027 vượt $260B-$300B+, FCF âm kéo dài kìm giá về vùng UBS thận trọng ($320-$340).</td>
+              </tr>
+              <tr>
+                <td><strong>Pháp lý &amp; Hạ tầng:</strong> DOJ AdTech áp chế tài hành vi/Prebid; DOJ Search bước vào kháng cáo chéo (TAC $16,37B/quý); EU DMA phạt 890M EUR; cắt ~20% (~1M) TPU 8i Broadcom vì trần điện DC; Anthropic IPO (13,7% ~ $145-$150B).</td>
+                <td>Cổ phần Anthropic (~$145-$150B) vừa mang lại lãi sổ sách lớn Q4/26 vừa khóa doanh thu Cloud/TPU; Waymo vay độc lập $5B tự mở rộng quốc tế.</td>
+                <td>Giới hạn lưới điện DC làm chậm tiến độ ghi nhận Cloud Backlog; phúc thẩm DOJ buộc chia sẻ dữ liệu Search diện rộng hoặc Google Network (+1,4%) đảo chiều giảm âm.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Sống sót &amp; Kiểm toán Bảng cân đối (7,0/10)</h4>
+            <p><strong>Kiểm toán "Bộ xương" (Balance Sheet):</strong> Tổng tài sản vượt 1.003,3B USD với $265,1B tiền mặt &amp; chứng khoán khả mại là tấm đệm khổng lồ. Tuy nhiên, Graham buộc phải trừ thẳng tay <strong>hơn $90B cổ phiếu SpaceX chịu hạn chế chuyển nhượng ngắn hạn</strong> khi tính thanh khoản khả dụng thực tế cho CapEx, đồng thời lưu ý <strong>nợ dài hạn đã tăng 2,7x từ $46,55B lên $125,10B</strong> chỉ trong 9 tháng và tồn kho hệ thống TPU tăng lên $13,31B.</p>
+            <p><strong>Kiểm toán "Dòng máu" (Recurring vs. One-off):</strong> Chú ý bẫy quang học <strong>Trailing P/E 14,2x-14,5x</strong>! Con số R12m GAAP EPS $19,15 bị thổi phồng bởi khoản lãi giấy +$98,8B ở Q2/26 trước khi đảo chiều thành lỗ chưa thực hiện -$8,7B SpaceX ở Q3/26. Thước đo trung thực là Operating EPS ($2,67 Q3; Forward Operating P/E <strong>~17,5x-18,3x</strong>) và thực tế dòng tiền: CapEx $51,36B đã nuốt trọn $42,29B OCF, đẩy FCF thành <strong>-$9,07B</strong>.</p>
+            <p><strong>Phán quyết Graham:</strong> An toàn tài chính cốt lõi vẫn cao (Core EBIT $40,58B/quý), nhưng kỷ luật Graham bác bỏ việc coi $272 là "giá hời P/E 14x" mà phải định giá trên nền 17,5x-18,3x và sức chịu đựng nợ $125,1B.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>2. Philip Fisher - Sức mạnh 5-10 Năm, R&amp;D &amp; Scuttlebutt (9,0/10)</h4>
+            <p><strong>Hiệu suất R&amp;D &amp; Chuỗi Đổi mới:</strong> Đây là điểm sáng lớn nhất của Alphabet. Khoản chi R&amp;D $20,15B (15,8% DT) + -$7,66B R&amp;D AI tập đoàn đang kết tinh thành sản phẩm thương mại rõ rệt: Google Cloud tăng tốc từ +82% (Q2) lên <strong>+103% YoY ($30,71B)</strong> với biên EBIT tăng gấp 12,9 lần sau 12 quý lên <strong>36,2%</strong> ($11,12B), dẫn đầu nhờ TPU v8 (<em>TPU 8t, 8tx, 8i Max</em>), nền tảng mở <code>TorchTPU</code> đánh thẳng vào CUDA, Gemini 4 (1 tỷ MAU, 32 tỷ token/phút, ~90% Fortune 100) và Waymo (&gt;300M dặm, tự vay $5B mở rộng London/Tokyo/Đức).</p>
+            <p><strong>Sự chính trực Lãnh đạo:</strong> Ban điều hành giữ sự thẳng thắn hiếm thấy khi công khai cảnh báo CapEx 2027 sẽ tăng "đáng kể" trên nền $195B-$205B năm 2026 dù biết thị trường ngắn hạn sẽ phản ứng tiêu cực; nội bộ Form 4 chủ yếu bán định kỳ ở đỉnh $307-$393 và ngừng bán lớn dưới $285.</p>
+            <p><strong>5 Câu hỏi Scuttlebutt (Phi MNPI):</strong> (1) <em>Khách hàng Enterprise/Fortune 100:</em> Tỷ lệ chuyển đổi thực tế từ thử nghiệm Gemini Enterprise sang hợp đồng Cloud trả phí dài hạn (trong Backlog $561B+) có đi kèm biên lợi nhuận cao hay bị giảm giá? (2) <em>Nhà cung ứng ASIC (Broadcom/MediaTek):</em> Sau cắt giảm 20% TPU 8i (Broadcom) và tăng TPU 8t (MediaTek), giới hạn công suất điện DC tại Iowa/Ohio/Texas/Virginia có làm trễ lịch bàn giao rack TPU năm 2027? (3) <em>Đối thủ (AWS/Azure/NVIDIA):</em> Khả năng tương thích của <code>TorchTPU</code> với PyTorch/vLLM/SGLang đã đủ thuyết phục các AI lab chạy suy luận thực tế ngoài Anthropic chưa? (4) <em>Cựu nhân viên/Nhà quảng cáo Search:</em> Doanh thu trên mỗi truy vấn của AI Mode so với quảng cáo Search truyền thống đang chênh lệch bao nhiêu %? (5) <em>Chuyên gia Luật Chống độc quyền:</em> Chế tài hành vi/Prebid ở vụ AdTech có tác động thế nào tới doanh thu Google Network (+1,4% YoY) trong 4 quý tới?</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>3. Warren Buffett - Bộ lọc Kép, Hào Kinh tế &amp; Phân bổ Vốn (8,0/10)</h4>
+            <p><strong>Chất lượng Doanh nghiệp &amp; Độ bền Hào (Lọc 1):</strong> Alphabet sở hữu hệ sinh thái 3 hào lồng ghép hiếm có: Search ($63,35B, truy vấn tăng nhanh nhất 5 năm nhờ AI Mode), YouTube ($11,21B ads + &gt;150M thuê bao Music/Premium, hơn 1/3 quảng cáo đến từ TV phòng khách) và Google Cloud ($30,71B với chip TPU tự thiết kế). Tuy nhiên, hào Search đang bị bào mòn biên nhẹ (Services EBIT sau phân bổ từ 41% Q2 về 36% Q3) do chi phí điện toán AI và chế tài EU DMA.</p>
+            <p><strong>Phân bổ Vốn &amp; Buyback (Lọc 2):</strong> Một sự chuyển dịch chiến lược rất lớn theo thước đo Buffett: Alphabet từ cỗ máy mua lại cổ phiếu khổng lồ đã đưa <strong>buyback về $0 trong năm 2026</strong> (khiến số cổ phiếu pha loãng tăng nhẹ từ 12,23B lên 12,37B) để dồn toàn lực vào CapEx $195B-$205B và rót thêm $10B vào Anthropic Class N (hiện nắm 13,7% ~ $145B-$150B). Tỷ suất sinh lời của $200B+ CapEx/năm trong giai đoạn 2027-2029 sẽ quyết định Alphabet là "thắng lớn hạ tầng" hay "sa lầy thâm dụng vốn".</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>4. Charlie Munger - Đa ngành, Thiên kiến &amp; Đảo ngược (7,5/10)</h4>
+            <p><strong>Mô hình Đa ngành (Latticework):</strong> <em>Kế toán &amp; Tâm lý</em> (nhiễu Mark-to-Market của $235B-$240B+ cổ phần SpaceX + Anthropic làm biến dạng GAAP EPS); <em>Vật lý &amp; Năng lượng</em> (lưới điện DC giới hạn buộc Google cắt 20% chip suy luận TPU 8i); <em>Luật pháp &amp; Kinh tế</em> (DOJ Search/AdTech + EU DMA 890M EUR đánh vào mô hình TAC $16,37B/quý và mặc định Apple).</p>
+            <p><strong>Thiên kiến Cần Cảnh giác:</strong> (1) <em>Ảo giác P/E thấp:</em> Nhìn Trailing P/E 14,2x (chứa lãi giấy Q1-Q2) mà bỏ qua Forward Operating P/E thực là 17,5x-18,3x; (2) <em>Bằng chứng Xã hội về AI CapEx:</em> Tin rằng mọi đồng CapEx $200B-$300B đều tự động sinh lời như phần mềm; (3) <em>Hiệu ứng Khoản đầu tư Vốn:</em> Cổ phần Anthropic $145B-$150B có thể đảo chiều thị giá bất kỳ lúc nào như SpaceX (-$8,7B Q3).</p>
+            <p><strong>Đảo ngược ("Điều gì đảm bảo Thất bại?") - 4 Lý do KHÔNG NÊN MUA:</strong></p>
+            <ul>
+              <li><strong>Lý do 1 (Bức tường Khấu hao &amp; FCF âm kéo dài):</strong> Nếu CapEx 2027 vượt $260B-$300B+ (kịch bản UBS $320), FCF âm tiếp diễn sang 2027 và khấu hao máy chủ/TPU $13,31B kéo biên EBIT hợp nhất lùi dưới 30%.</li>
+              <li><strong>Lý do 2 (Suy giảm Kiếm tiền Search AI Mode):</strong> Nếu chi phí suy luận và chế tài EU DMA/DOJ khiến biên Google Services sau phân bổ tiếp tục rơi dưới 35% (từ 41% Q2 -&gt; 36% Q3).</li>
+              <li><strong>Lý do 3 (Chế tài Phúc thẩm DOJ Search &amp; AdTech):</strong> Tòa phúc thẩm buộc chia sẻ dữ liệu Search diện rộng cho đối thủ hoặc Google Network (+1,4%) đảo chiều tăng trưởng âm.</li>
+              <li><strong>Lý do 4 (Nút thắt Điện DC &amp; Biến động Danh mục $240B):</strong> Thiếu điện tiếp tục kìm hãm chuyển hóa Cloud Backlog (&lt;55% trong 24T), trong khi SpaceX/Anthropic đảo chiều kéo lỗ OI&amp;E và giá thủng đáy 52W ($262,7-$268,2).</li>
+            </ul>
+            <p><strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers):</strong> Hạ tỷ trọng nếu tại BCTC Q4/26: (a) Guidance CapEx 2027 vượt <strong>$260B-$300B</strong> mà không có lộ trình FCF dương trở lại; (b) biên Services sau phân bổ thủng <strong>35%</strong> hoặc biên Cloud rơi dưới <strong>32%</strong>; (c) tiến độ ghi nhận Cloud Backlog giảm dưới 55%/24T; hoặc (d) giá thủng dứt khoát vùng đáy 52W $262,7-$268,2.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>5. Irving Fisher - Toán học Hiện giá &amp; Khiêm tốn Dự báo (7,0/10):</strong> Khi dòng tiền tự do hiện tại chuyển sang âm (-$5,9B Q2 và -$9,07B Q3) do CapEx $51,36B/quý và dự kiến $195B-$205B cả năm 2026 (cộng thêm tăng "đáng kể" năm 2027), mô hình DCF cổ điển trở nên cực kỳ nhạy cảm với giả định năm 2028-2032. Để đạt mục tiêu Phố Wall $405,31 (+48,7% từ $272,44), nhà đầu tư đang đặt cược rằng "bức tường khấu hao" 2027-2029 sẽ được bù đắp hoàn toàn bởi tăng trưởng Cloud +32%+ và lợi nhuận hóa Gemini 4. Ở chiều ngược lại, mức 17,5x-18,3x Forward Operating P/E (chiết khấu sâu so với ~24x Big Tech) giúp vùng $268-$280 tránh được bẫy thanh khoản nhờ 2 chất xúc tác rõ nét tại BCTC Q4/2026: ghi nhận lãi đánh giá lại từ IPO Anthropic (~$145B-$150B giá trị nắm giữ) và con số hướng dẫn CapEx 2027 chính thức.
+        </div>
+
+        <div class="commentary-card" style="border-top-color: var(--c5); margin: 16px 0 20px;">
+          <h4>6. Peter Lynch - Phân loại 6 Nhóm, GARP/PEG &amp; 2-Minute Drill (8,0/10)</h4>
+          <p><strong>Phân loại Lynch: Stalwart + Asset Play (Lớn bền vững + Tài sản Ẩn khổng lồ):</strong> Chân <em>Stalwart</em> được neo bởi Search ($63,35B, +12% YoY), YouTube Ads ($11,21B, +9,2%) và Subscriptions ($14,29B, +11%) trên quy mô doanh thu ~$500B/năm (Core EBIT $40,58B, biên 31,8%), cộng thêm động cơ tăng tốc Google Cloud ($30,71B, +103% YoY, biên EBIT 36,2%). Chân <em>Asset Play</em> đến từ danh mục cổ phần công nghệ <strong>~$235B-$240B+</strong>: <strong>&gt;$90B cổ phiếu SpaceX</strong> (hạn chế chuyển nhượng ngắn hạn) và <strong>~13,7% cổ phần Anthropic (NASDAQ: ANT, ~$145B-$150B)</strong> cùng Waymo (&gt;300M dặm, tự vay $5B).</p>
+          <p><strong>Kiểm toán GARP &amp; PEG Ratio (Loại trừ Nhiễu Lãi giấy &amp; CapEx):</strong> Không dùng Trailing P/E 14,2x-14,5x để tính PEG vì R12m GAAP EPS ($19,15) bị bóp méo bởi lãi giấy Q1-Q2; trên nền <strong>Forward Operating P/E ~17,5x-18,3x</strong> (rẻ hơn ~24x của nhóm công nghệ lớn) và tăng trưởng lợi nhuận vận hành bền vững <strong>~15%-20%/năm</strong> (Search +12% kết hợp Cloud +103% với Backlog $561B+, khấu trừ áp lực khấu hao AI), hệ số <strong>Operating PEG đạt ~0,95x - 1,15x</strong> (một mức GARP hấp dẫn đối với Stalwart có cổ tức ~0,32% và khối Asset Play ~$19/cp).</p>
+          <p><strong>2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> "Tôi sở hữu cỗ máy tìm kiếm &amp; video quy mô 500 tỷ USD/năm (Search + YouTube), cộng thêm động cơ Google Cloud tăng trưởng +103% YoY (biên 36,2%) và khối cổ phần ~$235B-$240B+ tại SpaceX và Anthropic (13,7%). Điều phải đúng là hóa đơn CapEx $195B-$205B năm 2026 chuyển hóa thành doanh thu từ Backlog $561B+ giúp FCF dương trở lại; điều phá vỡ câu chuyện là CapEx 2027 vượt $260B-$300B+ tạo 'bức tường khấu hao' trong khi AI Mode và DOJ/EU DMA ép biên Services xuống dưới 35%."</p>
+          <p><strong>Kiểm tra Diworsification, Tồn kho TPU &amp; Đệm Tài sản/CP:</strong> Không có M&amp;A dàn trải ngoài lõi; toàn bộ CapEx ($51,36B Q3) và $10B rót vào Anthropic Class N phục vụ thẳng hệ sinh thái Gemini 4 (1B MAU) &amp; TPU v8 (cắt 20% TPU 8i Broadcom sang TPU 8t MediaTek để tối ưu điện năng). Tồn kho TPU $13,31B vẫn nhỏ so với $127,58B doanh thu quý. Trên 12,37B cổ phiếu pha loãng, tiền &amp; ĐT $265,1B trừ nợ dài hạn $125,10B còn <strong>~$140,0B tiền &amp; chứng khoán ròng (~$11,32/cp)</strong>; nếu tính khối cổ phần SpaceX + Anthropic ~$235B-$240B+, giá trị Asset Play tương đương <strong>~$19,00-$19,40/cp</strong> (dù cổ phiếu SpaceX đang lock-up ngắn hạn và Alphabet tạm ngừng buyback về $0 năm 2026).</p>
+          <p><strong>Nguyên tắc Chốt lời / Thoát vị thế (Stalwart + Asset Play):</strong> Với chân <em>Stalwart</em>: bán tỉa khi Forward Operating P/E định giá lại lên 24x-26x+ (PEG &gt;1,6x-1,8x) trong khi Cloud giảm tốc dưới +32% hoặc Services xuống dưới 35%, hay CapEx 2027 vượt $260B-$300B kéo dài FCF âm. Với chân <em>Asset Play</em>: chốt lời từng phần khi lãi sổ sách IPO Anthropic (~$145B-$150B) và mở khóa SpaceX được phản ánh vào vùng giá $320-$405, hoặc khi Waymo cần công ty mẹ bơm tiền mặt.</p>
+        </div>
+
+        <!-- DIAGRAM LEGEND: 6-LEGEND SCORECARD & MUNGER INVERSION -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 8 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (GOOG / GOOGL)</div>
+              <h4 class="diagram-title">Thẻ điểm 6 Huyền thoại (/10), Phân loại Peter Lynch, 4 Lý do Không Mua &amp; Ngưỡng Phủ quyết CapEx 2027</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','alphabet-6-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','alphabet-6-legends-audit.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-card", "#ffffff"),
+        bgPage: v("--bg-card", "#ffffff"),
+        bgSub: v("--bg-subtle", "#f8fafc"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#1d4ed8"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    const DATA_12Q = [
+      { q: "Q4'23", rev: 86.3, yoy: "+13%", cloudRev: 9.2, cloudEbit: 0.86, cloudM: 9.4, svcEbit: 26.7, svcM: "35%", coreEbit: 23.7, coreM: "27%", net: 20.7, eps: 1.64, capex: 11.0, fcf: 7.9, amEbit: 14.8, emEbit: 6.1, apEbit: 2.8 },
+      { q: "Q1'24", rev: 80.5, yoy: "+15%", cloudRev: 9.6, cloudEbit: 0.90, cloudM: 9.4, svcEbit: 27.9, svcM: "39%", coreEbit: 25.5, coreM: "32%", net: 23.7, eps: 1.89, capex: 12.0, fcf: 16.8, amEbit: 15.6, emEbit: 6.7, apEbit: 3.2 },
+      { q: "Q2'24", rev: 84.7, yoy: "+14%", cloudRev: 10.3, cloudEbit: 1.17, cloudM: 11.3, svcEbit: 29.7, svcM: "40%", coreEbit: 27.4, coreM: "32%", net: 23.6, eps: 1.89, capex: 13.2, fcf: 13.5, amEbit: 16.2, emEbit: 7.4, apEbit: 3.8 },
+      { q: "Q3'24", rev: 88.3, yoy: "+15%", cloudRev: 11.4, cloudEbit: 1.95, cloudM: 17.1, svcEbit: 30.9, svcM: "40%", coreEbit: 28.5, coreM: "32%", net: 26.3, eps: 2.12, capex: 13.1, fcf: 17.6, amEbit: 16.9, emEbit: 7.7, apEbit: 3.9 },
+      { q: "Q4'24", rev: 96.5, yoy: "+12%", cloudRev: 12.0, cloudEbit: 2.09, cloudM: 17.5, svcEbit: 32.8, svcM: "39%", coreEbit: 31.0, coreM: "32%", net: 26.5, eps: 2.15, capex: 14.3, fcf: 24.8, amEbit: 18.4, emEbit: 8.4, apEbit: 4.2 },
+      { q: "Q1'25", rev: 90.2, yoy: "+12%", cloudRev: 12.3, cloudEbit: 2.18, cloudM: 17.8, svcEbit: 32.7, svcM: "42%", coreEbit: 30.6, coreM: "34%", net: 34.5, eps: 2.81, capex: 17.2, fcf: 19.0, amEbit: 18.1, emEbit: 8.0, apEbit: 4.5 },
+      { q: "Q2'25", rev: 96.4, yoy: "+14%", cloudRev: 13.6, cloudEbit: 2.82, cloudM: 20.7, svcEbit: 33.9, svcM: "40%", coreEbit: 31.3, coreM: "32%", net: 28.2, eps: 2.31, capex: 22.4, fcf: 5.3, amEbit: 19.1, emEbit: 8.6, apEbit: 4.7 },
+      { q: "Q3'25", rev: 102.3, yoy: "+16%", cloudRev: 15.2, cloudEbit: 2.30, cloudM: 15.1, svcEbit: 33.5, svcM: "39%", coreEbit: 31.2, coreM: "31%", net: 35.0, eps: 2.87, capex: 24.0, fcf: 24.5, amEbit: 18.5, emEbit: 8.1, apEbit: 4.6 },
+      { q: "Q4'25", rev: 113.8, yoy: "+18%", cloudRev: 17.7, cloudEbit: 3.27, cloudM: 18.5, svcEbit: 37.3, svcM: "39%", coreEbit: 35.9, coreM: "32%", net: 34.5, eps: 2.82, capex: 27.9, fcf: 24.6, amEbit: 21.3, emEbit: 9.5, apEbit: 5.1 },
+      { q: "Q1'26", rev: 111.3, yoy: "+23%", cloudRev: 20.8, cloudEbit: 4.76, cloudM: 26.0, svcEbit: 35.4, svcM: "40%", coreEbit: 35.6, coreM: "32%", net: 62.6, eps: 5.11, capex: 33.0, fcf: 22.2, amEbit: 21.2, emEbit: 9.3, apEbit: 5.1 },
+      { q: "Q2'26", rev: 117.8, yoy: "+22%", cloudRev: 24.6, cloudEbit: 8.00, cloudM: 32.5, svcEbit: 37.8, svcM: "41%", coreEbit: 40.8, coreM: "35%", net: 112.2, eps: 9.11, capex: 44.9, fcf: -5.9, amEbit: 24.1, emEbit: 10.9, apEbit: 5.8 },
+      { q: "Q3'26", rev: 127.6, yoy: "+25%", cloudRev: 30.7, cloudEbit: 11.12, cloudM: 36.2, svcEbit: 34.3, svcM: "36%", coreEbit: 40.6, coreM: "32%", net: 26.3, eps: 2.12, capex: 51.4, fcf: -9.1, amEbit: 23.9, emEbit: 10.8, apEbit: 5.9 }
+    ];
+
+    function populate12QTable() {
+      const tbody = document.getElementById("table-12q-body");
+      if (!tbody) return;
+      tbody.innerHTML = DATA_12Q.map((d, idx) => {
+        const cls = idx === DATA_12Q.length - 1 ? "row-highlight" : "";
+        const fcfCls = d.fcf >= 0 ? "text-pos" : "text-neg";
+        return `<tr class="${cls}">
+          <td><strong>${d.q}</strong></td>
+          <td>$${d.rev.toFixed(1)}B (${d.yoy})</td>
+          <td>$${d.cloudRev.toFixed(1)}B</td>
+          <td class="text-pos">+$${d.cloudEbit.toFixed(2)}B (${d.cloudM.toFixed(1)}%)</td>
+          <td>+$${d.svcEbit.toFixed(1)}B (${d.svcM})</td>
+          <td>$${d.coreEbit.toFixed(1)}B (${d.coreM})</td>
+          <td>$${d.net.toFixed(1)}B ($${d.eps.toFixed(2)})</td>
+          <td>$${d.capex.toFixed(1)}B | <span class="${fcfCls}">${d.fcf >= 0 ? "+" : ""}$${d.fcf.toFixed(1)}B</span></td>
+        </tr>`;
+      }).join("");
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function renderD1(T) {
+      const W = 1080, H = 530, scale = 2.32, topY = 78;
+      const segs = [
+        { name: "Google Search & Khác", val: 63.35, pct: "49,7%", yoy: "+12,0% YoY", col: T.c1, sub: "Tăng trưởng truy vấn đỉnh 5 năm nhờ AI Mode" },
+        { name: "Google Cloud (AI / TPU / Wiz)", val: 30.71, pct: "24,1%", yoy: "+103% YoY", col: T.success, sub: "EBIT $11,12B (Biên 36,2%) | Backlog $561-567,7B" },
+        { name: "Thuê bao, Nền tảng & TB", val: 14.29, pct: "11,2%", yoy: "+11,0% YoY", col: T.c4, sub: ">150 triệu thuê bao YouTube Music & Premium" },
+        { name: "YouTube Advertising", val: 11.21, pct: "8,8%", yoy: "+9,2% YoY", col: T.c5, sub: "TV phòng khách đóng góp >1/3 doanh thu quảng cáo" },
+        { name: "Google Network", val: 7.46, pct: "5,8%", yoy: "+1,4% YoY", col: T.c6, sub: "Mạng lưới đối tác quảng cáo" },
+        { name: "Other Bets & Hedging", val: 0.56, pct: "0,4%", yoy: "+8,1% YoY", col: T.c3, sub: "Other Bets $0,372B + ~$0,19B lãi Hedging" }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">ALPHABET Q3 FY26 - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT (ĐƠN VỊ: TỶ USD)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Số liệu chính thức SEC 28/10/2026 · Tổng doanh thu $127,58B (Quy năm ~500 tỷ USD) · Core EBIT $40,58B (Biên 31,8%)</text>`;
+
+      const x1 = 230, wBar = 16, x2 = 420, x3 = 610, x4 = 800, x5 = 965;
+      let curY1 = topY, curY2 = topY + 25;
+      const revH = 127.58 * scale;
+
+      segs.forEach(s => {
+        const h = Math.max(s.val * scale, 5), gap = 8;
+        const y1a = curY1, y1b = curY1 + h, y2a = curY2, y2b = curY2 + (s.val * scale);
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${s.col}" fill-opacity="0.24" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(2) + 'B (' + s.pct + ' | ' + s.yoy + ') - ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${s.col}" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(2) + 'B (' + s.pct + ')')}"/>`;
+        const midY = (y1a + y1b) / 2;
+        if (s.val >= 7) {
+          out += `<text x="${x1 - 8}" y="${midY - 3}" text-anchor="end" fill="${T.fg}" font-size="11.5" font-weight="600">${esc(s.name)}</text>`;
+          out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10.5">$${s.val.toFixed(2)}B (${s.pct}) · ${s.yoy}</text>`;
+        } else {
+          out += `<text x="${x1 - 8}" y="${midY + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">${esc(s.name)}: $${s.val.toFixed(2)}B</text>`;
+        }
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 25;
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu Q3 FY26: $127,58B (+25% YoY)"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 22}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 8}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="700">$127,58B (+25% YoY)</text>`;
+
+      const gpH = 77.58 * scale, corH = 50.00 * scale, gpTop = topY + 10, corTop = gpTop + gpH + 34;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.success}" fill-opacity="0.26" class="interactive-node" data-tip="Lợi nhuận Gộp: $77,58B (Biên gộp 60,8% - 60,9%)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, corTop, corTop + corH)}" fill="${T.error}" fill-opacity="0.24" class="interactive-node" data-tip="Giá vốn hàng bán: ~$50,00B (39,2% DT; gồm $16,37B TAC &amp; khấu hao AI)"/>`;
+      out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">$77,58B (Biên 60,8%)</text>`;
+      out += `<rect x="${x3}" y="${corTop}" width="${wBar}" height="${corH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x3 + 8}" y="${corTop + corH + 16}" text-anchor="middle" fill="${T.error}" font-size="12" font-weight="700">Giá vốn Hàng bán (~$50,00B)</text>`;
+      out += `<text x="${x3 + 8}" y="${corTop + corH + 31}" text-anchor="middle" fill="${T.muted}" font-size="10.5">39,2% DT (TAC $16,37B + Khấu hao AI)</text>`;
+
+      const ebitH = 40.58 * scale, rdH = 20.15 * scale, sgaH = 16.83 * scale;
+      const ebitTop = topY, rdTop = ebitTop + ebitH + 38, sgaTop = rdTop + rdH + 20;
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + ebitH, x4, ebitTop, ebitTop + ebitH)}" fill="${T.success}" fill-opacity="0.30" class="interactive-node" data-tip="Core EBIT: $40,58B (+30% YoY, biên 31,8%)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH, gpTop + ebitH + rdH, x4, rdTop, rdTop + rdH)}" fill="${T.error}" fill-opacity="0.24" class="interactive-node" data-tip="Chi phí R&amp;D: $20,15B (15,8% doanh thu)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH + rdH, gpTop + gpH, x4, sgaTop, sgaTop + sgaH)}" fill="${T.c3}" fill-opacity="0.24" class="interactive-node" data-tip="Chi phí SG&amp;A: $16,83B (13,2% doanh thu)"/>`;
+      out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">Core EBIT</text>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">$40,58B (31,8% · +30% YoY)</text>`;
+      out += `<rect x="${x4}" y="${rdTop}" width="${wBar}" height="${rdH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x4 + wBar + 8}" y="${rdTop + rdH/2 - 2}" fill="${T.fg}" font-size="11.5" font-weight="600">R&amp;D (Nghiên cứu AI)</text>`;
+      out += `<text x="${x4 + wBar + 8}" y="${rdTop + rdH/2 + 12}" fill="${T.muted}" font-size="10.5">$20,15B (15,8% DT)</text>`;
+      out += `<rect x="${x4}" y="${sgaTop}" width="${wBar}" height="${sgaH}" rx="3" fill="${T.c3}"/>`;
+      out += `<text x="${x4 + wBar + 8}" y="${sgaTop + sgaH/2 - 2}" fill="${T.fg}" font-size="11.5" font-weight="600">SG&amp;A (Bán hàng &amp; QL)</text>`;
+      out += `<text x="${x4 + wBar + 8}" y="${sgaTop + sgaH/2 + 12}" fill="${T.muted}" font-size="10.5">$16,83B (13,2% DT)</text>`;
+
+      const netH = 26.28 * scale, oieH = 8.70 * scale, taxH = 5.60 * scale;
+      const netTop = topY - 4, oieTop = netTop + netH + 16, taxTop = oieTop + oieH + 14;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + netH, x5, netTop, netTop + netH)}" fill="${T.success}" fill-opacity="0.34" class="interactive-node" data-tip="Lợi nhuận ròng GAAP: ~$26,28B (GAAP EPS $2,12 | Non-GAAP EPS $2,67)"/>`;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop + netH, ebitTop + netH + oieH, x5, oieTop, oieTop + oieH)}" fill="${T.error}" fill-opacity="0.28" class="interactive-node" data-tip="Lỗ OI&amp;E chưa thực hiện: -$8,70B (SpaceX sau IPO)"/>`;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop + netH + oieH, ebitTop + ebitH, x5, taxTop, taxTop + taxH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Thuế thu nhập: -$5,60B (Tổng OI&amp;E + Thuế = -$14,30B)"/>`;
+      out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${netH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x5 - 8}" y="${netTop + netH/2 - 5}" text-anchor="end" fill="${T.success}" font-size="12" font-weight="700">LN Ròng GAAP ~$26,28B</text>`;
+      out += `<text x="${x5 - 8}" y="${netTop + netH/2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">GAAP EPS $2,12 | Non-GAAP $2,67</text>`;
+      out += `<rect x="${x5}" y="${oieTop}" width="${wBar}" height="${oieH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x5 - 8}" y="${oieTop + oieH/2 + 4}" text-anchor="end" fill="${T.error}" font-size="10.5" font-weight="600">OI&amp;E (SpaceX): -$8,70B</text>`;
+      out += `<rect x="${x5}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x5 - 8}" y="${taxTop + taxH/2 + 4}" text-anchor="end" fill="${T.warning}" font-size="10.5" font-weight="600">Thuế: -$5,60B</text>`;
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="6" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="700">Cấu trúc Core EBIT ($40,58B):</text>`;
+      out += `<text x="235" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="600">Google Services +$39,16B (40,7%*)</text>`;
+      out += `<text x="470" y="${sy + 24}" fill="${T.success}" font-size="11.5" font-weight="600">Google Cloud +$11,12B (36,2%)</text>`;
+      out += `<text x="700" y="${sy + 24}" fill="${T.error}" font-size="11.5" font-weight="600">Other Bets -$2,05B</text>`;
+      out += `<text x="850" y="${sy + 24}" fill="${T.muted}" font-size="11.5">R&amp;D AI tập đoàn -$7,66B</text>`;
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    function renderD2(T) {
+      const W = 1080, H = 415;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHU KỲ 12 QUÝ (Q4 FY23 → Q3 FY26): BÙNG NỔ GOOGLE CLOUD &amp; SIÊU CHU KỲ CAPEX AI</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Cloud EBIT tăng gấp 12,9 lần ($0,86B → $11,12B) | CapEx tăng 4,7 lần ($11,0B → $51,4B/quý) | Tổng tài sản vượt $1.003,3B</text>`;
+
+      const lx = 36, ly = 72, lw = 486, lh = 250;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 14}" y="${ly + 22}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Google Cloud: Doanh thu, EBIT ($B) &amp; Biên lợi nhuận (%)</text>`;
+      const stepL = (lw - 56) / 12, baseL = ly + lh - 32, maxRev = 34, barMaxH = 148;
+      let marginPts = [];
+      DATA_12Q.forEach((d, i) => {
+        const cx = lx + 34 + i * stepL;
+        const hRev = (d.cloudRev / maxRev) * barMaxH, hEbit = (d.cloudEbit / maxRev) * barMaxH;
+        out += `<rect x="${cx}" y="${baseL - hRev}" width="13" height="${hRev}" rx="2" fill="${T.c1}" fill-opacity="0.80" class="interactive-node" data-tip="${d.q} Cloud DT: $${d.cloudRev.toFixed(1)}B | EBIT: +$${d.cloudEbit.toFixed(2)}B (${d.cloudM.toFixed(1)}%)"/>`;
+        out += `<rect x="${cx + 14}" y="${baseL - hEbit}" width="11" height="${hEbit}" rx="2" fill="${T.success}" class="interactive-node" data-tip="${d.q} Cloud EBIT: +$${d.cloudEbit.toFixed(2)}B (Biên ${d.cloudM.toFixed(1)}%)"/>`;
+        out += `<text x="${cx + 12}" y="${baseL + 14}" text-anchor="middle" fill="${T.muted}" font-size="9">${d.q}</text>`;
+        marginPts.push(`${cx + 12},${(baseL - (d.cloudM / 42) * barMaxH).toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.c3}" stroke-width="2.2" points="${marginPts.join(" ")}"/>`;
+      marginPts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="3" fill="${T.c3}"/>`;
+        if (i === 0 || i === 11) out += `<text x="${px}" y="${Number(py) - 8}" text-anchor="middle" fill="${T.warning}" font-size="10" font-weight="700">${DATA_12Q[i].cloudM.toFixed(1)}%</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + 34}" width="218" height="22" rx="4" fill="${T.success}" fill-opacity="0.14"/>`;
+      out += `<text x="${lx + 24}" y="${ly + 49}" fill="${T.success}" font-size="10.5" font-weight="700">EBIT ×12,9 lần ($0,86B → $11,12B)</text>`;
+      out += `<rect x="${lx + 255}" y="${ly + 40}" width="10" height="10" rx="2" fill="${T.c1}"/><text x="${lx + 269}" y="${ly + 49}" fill="${T.muted}" font-size="10">DT Cloud</text>`;
+      out += `<rect x="${lx + 325}" y="${ly + 40}" width="10" height="10" rx="2" fill="${T.success}"/><text x="${lx + 339}" y="${ly + 49}" fill="${T.muted}" font-size="10">EBIT</text>`;
+      out += `<line x1="${lx + 375}" y1="${ly + 45}" x2="${lx + 392}" y2="${ly + 45}" stroke="${T.c3}" stroke-width="2.2"/><text x="${lx + 396}" y="${ly + 49}" fill="${T.muted}" font-size="10">Biên %</text>`;
+
+      const rx = 548, ry = 72, rw = 496, rh = 250;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 14}" y="${ry + 22}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Siêu chu kỳ CapEx AI vs Dòng tiền Tự do FCF ($B)</text>`;
+      const stepR = (rw - 56) / 12, zeroY = ry + 188, capScale = 122 / 56;
+      out += `<line x1="${rx + 28}" y1="${zeroY}" x2="${rx + rw - 16}" y2="${zeroY}" stroke="${T.border}" stroke-width="1"/>`;
+      DATA_12Q.forEach((d, i) => {
+        const cx = rx + 34 + i * stepR, hCap = d.capex * capScale;
+        out += `<rect x="${cx}" y="${zeroY - hCap}" width="13" height="${hCap}" rx="2" fill="${T.c3}" class="interactive-node" data-tip="${d.q} CapEx: $${d.capex.toFixed(1)}B | FCF: ${d.fcf >= 0 ? "+" : ""}$${d.fcf.toFixed(1)}B"/>`;
+        const hFcf = Math.abs(d.fcf) * capScale, fcfY = d.fcf >= 0 ? zeroY - hFcf : zeroY, fcfCol = d.fcf >= 0 ? T.c6 : T.error;
+        out += `<rect x="${cx + 14}" y="${fcfY}" width="11" height="${Math.max(hFcf, 2)}" rx="2" fill="${fcfCol}" class="interactive-node" data-tip="${d.q} FCF: ${d.fcf >= 0 ? "+" : ""}$${d.fcf.toFixed(1)}B"/>`;
+        out += `<text x="${cx + 12}" y="${ry + rh - 12}" text-anchor="middle" fill="${T.muted}" font-size="9">${d.q}</text>`;
+      });
+      out += `<text x="${rx + rw - 24}" y="${zeroY - 51.4 * capScale - 6}" text-anchor="end" fill="${T.warning}" font-size="10.5" font-weight="700">$51,4B</text>`;
+      out += `<text x="${rx + rw - 14}" y="${zeroY + 26}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">-$9,1B</text>`;
+      out += `<rect x="${rx + 16}" y="${ry + 38}" width="10" height="10" rx="2" fill="${T.c3}"/><text x="${rx + 30}" y="${ry + 47}" fill="${T.muted}" font-size="10">CapEx AI ($11B → $51,4B)</text>`;
+      out += `<rect x="${rx + 175}" y="${ry + 38}" width="10" height="10" rx="2" fill="${T.c6}"/><text x="${rx + 189}" y="${ry + 47}" fill="${T.muted}" font-size="10">FCF Dương</text>`;
+      out += `<rect x="${rx + 260}" y="${ry + 38}" width="10" height="10" rx="2" fill="${T.error}"/><text x="${rx + 274}" y="${ry + 47}" fill="${T.muted}" font-size="10">FCF Âm (Q2-Q3'26)</text>`;
+
+      const by = 338;
+      const cards = [
+        { k: "Tổng Tài sản", v: "$1.003,3B", s: "Lần đầu vượt mốc 1 nghìn tỷ USD", col: T.primary },
+        { k: "Tiền & CK Khả mại", v: "$265,1B", s: "Gồm >$90B cổ phiếu SpaceX hạn chế", col: T.success },
+        { k: "Nợ Dài hạn", v: "$125,1B", s: "Tăng từ $46,55B cuối 2025", col: T.warning },
+        { k: "Cloud Backlog & FY26 CapEx", v: "$561-567,7B", s: "CapEx 2026: $195-205B | $0 Buyback", col: T.c4 }
+      ];
+      cards.forEach((c, i) => {
+        const cx = 36 + i * 255;
+        out += `<rect x="${cx}" y="${by}" width="243" height="60" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 12}" y="${by + 19}" fill="${T.muted}" font-size="10.5">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 12}" y="${by + 37}" fill="${c.col}" font-size="15" font-weight="700">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 12}" y="${by + 51}" fill="${T.muted}" font-size="9.5">${esc(c.s)}</text>`;
+      });
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    function renderD3(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">BẢN ĐỒ ĐÓNG GÓP 3 KHU VỰC ĐỊA LÝ &amp; XU HƯỚNG EBIT 10 QUÝ (Q3 FY26)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Americas ($67,9B DT | +$23,9B EBIT | $34,5B CapEx) · EMEA ($36,6B | +$10,8B | $10,3B) · APAC ($23,1B | +$5,9B | $6,6B)</text>`;
+
+      const mx = 28, my = 68, mw = 520, mh = 250;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<path d="M 75 95 L 145 92 L 168 122 L 138 158 L 160 198 L 138 258 L 114 252 L 118 202 L 96 175 L 72 135 Z" fill="${T.c1}" fill-opacity="0.22" stroke="${T.c1}" stroke-width="1.5"/>`;
+      out += `<path d="M 248 94 L 328 90 L 346 130 L 325 162 L 336 218 L 292 238 L 266 196 L 246 154 Z" fill="${T.c4}" fill-opacity="0.20" stroke="${T.c4}" stroke-width="1.5"/>`;
+      out += `<path d="M 372 102 L 496 96 L 512 145 L 482 184 L 444 188 L 484 236 L 452 248 L 418 202 L 374 162 Z" fill="${T.success}" fill-opacity="0.20" stroke="${T.success}" stroke-width="1.5"/>`;
+
+      const hubs = [
+        { dx: 112, dy: 128, bx: 44, by: 268, w: 158, title: "AMERICAS (53,2% DT)", line1: "DT $67,9B (+22%) | EBIT $23,9B", line2: "CapEx $34,5B (67% | IA/OH/TX/VA)", col: T.c1 },
+        { dx: 288, dy: 122, bx: 210, by: 268, w: 158, title: "EMEA (28,7% DT)", line1: "DT $36,6B (+24%) | EBIT $10,8B", line2: "CapEx $10,3B (20% | EU Cloud)", col: T.c4 },
+        { dx: 444, dy: 155, bx: 376, by: 268, w: 158, title: "APAC (18,1% DT)", line1: "DT $23,1B (+34%) | EBIT $5,9B", line2: "CapEx $6,6B (13% | SG/JP/TW)", col: T.success }
+      ];
+      hubs.forEach(h => {
+        out += `<circle cx="${h.dx}" cy="${h.dy}" r="5" fill="${h.col}" stroke="${T.bgPage}" stroke-width="2"/>`;
+        out += `<line x1="${h.dx}" y1="${h.dy + 5}" x2="${h.bx + h.w/2}" y2="${h.by}" stroke="${h.col}" stroke-dasharray="3,3" stroke-width="1.2"/>`;
+        out += `<rect x="${h.bx}" y="${h.by}" width="${h.w}" height="44" rx="6" fill="${T.bgPage}" stroke="${h.col}" stroke-width="1.2"/>`;
+        out += `<text x="${h.bx + 8}" y="${h.by + 14}" fill="${h.col}" font-size="9.5" font-weight="700">${h.title}</text>`;
+        out += `<text x="${h.bx + 8}" y="${h.by + 27}" fill="${T.fg}" font-size="9">${h.line1}</text>`;
+        out += `<text x="${h.bx + 8}" y="${h.by + 39}" fill="${T.muted}" font-size="8.5">${h.line2}</text>`;
+      });
+
+      const sx = 566, sy = 68, sw = 486, sh = 250;
+      out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${sx + 16}" y="${sy + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Tỷ trọng Đóng góp theo Khu vực (Q3 FY26 = 100%)</text>`;
+      const tracks = [
+        { label: "1. Doanh thu hợp nhất ($127,58B | +25% YoY)", parts: [{ n: "Americas 53,2% ($67,9B)", p: 53.2, c: T.c1 }, { n: "EMEA 28,7% ($36,6B)", p: 28.7, c: T.c4 }, { n: "APAC 18,1% ($23,1B)", p: 18.1, c: T.success }] },
+        { label: "2. Chi phí hoạt động ($87,0B)", parts: [{ n: "Americas 50,6% ($44,0B)", p: 50.6, c: T.c1 }, { n: "EMEA 29,7% ($25,8B)", p: 29.7, c: T.c4 }, { n: "APAC 19,7% ($17,2B)", p: 19.7, c: T.success }] },
+        { label: "3. Core EBIT ($40,60B | Biên 31,8%)", parts: [{ n: "Americas 58,9% ($23,9B)", p: 58.9, c: T.c1 }, { n: "EMEA 26,6% ($10,8B)", p: 26.6, c: T.c4 }, { n: "APAC 14,5% ($5,9B)", p: 14.5, c: T.success }] },
+        { label: "4. Tập trung CapEx AI ($51,40B | +114% YoY)", parts: [{ n: "Mỹ/Americas 67% ($34,5B)", p: 67.1, c: T.c1 }, { n: "EMEA 20% ($10,3B)", p: 20.0, c: T.c4 }, { n: "APAC 13% ($6,6B)", p: 12.9, c: T.success }] }
+      ];
+      tracks.forEach((tr, idx) => {
+        const ty = sy + 42 + idx * 50;
+        out += `<text x="${sx + 16}" y="${ty + 10}" fill="${T.fg}" font-size="11" font-weight="600">${tr.label}</text>`;
+        let curX = sx + 16;
+        const barW = sw - 32;
+        tr.parts.forEach(pt => {
+          const w = (pt.p / 100) * barW;
+          out += `<rect x="${curX}" y="${ty + 16}" width="${w - 2}" height="22" rx="4" fill="${pt.c}" class="interactive-node" data-tip="${esc(tr.label + ' - ' + pt.n)}"/>`;
+          if (w > 95) out += `<text x="${curX + w/2}" y="${ty + 31}" text-anchor="middle" fill="#ffffff" font-size="9.5" font-weight="700">${pt.n}</text>`;
+          else out += `<text x="${curX + w/2}" y="${ty + 31}" text-anchor="middle" fill="#ffffff" font-size="9" font-weight="700">${pt.p.toFixed(0)}%</text>`;
+          curX += w;
+        });
+      });
+
+      const q10 = DATA_12Q.slice(2);
+      const regs = [
+        { title: "Americas EBIT ($B) - Biên 35,2%", badge: "+61% sau 12 quý", key: "amEbit", col: T.c1, max: 26 },
+        { title: "EMEA EBIT ($B) - Biên 29,5%", badge: "+77% sau 12 quý", key: "emEbit", col: T.c4, max: 12.5 },
+        { title: "APAC EBIT ($B) - Biên 25,5%", badge: "+111% sau 12 quý", key: "apEbit", col: T.success, max: 7 }
+      ];
+      regs.forEach((rg, rIdx) => {
+        const cx = 28 + rIdx * 348, cy = 336, cw = 330, ch = 204;
+        out += `<rect x="${cx}" y="${cy}" width="${cw}" height="${ch}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${cy + 22}" fill="${T.fg}" font-size="11.5" font-weight="700">${rg.title}</text>`;
+        out += `<rect x="${cx + 14}" y="${cy + 30}" width="115" height="18" rx="4" fill="${rg.col}" fill-opacity="0.14"/>`;
+        out += `<text x="${cx + 20}" y="${cy + 43}" fill="${rg.col}" font-size="9.5" font-weight="700">${rg.badge}</text>`;
+        const bBase = cy + ch - 28, bMaxH = 105, step = (cw - 32) / 10;
+        q10.forEach((d, i) => {
+          const val = d[rg.key], bh = (val / rg.max) * bMaxH, bx = cx + 18 + i * step;
+          out += `<rect x="${bx}" y="${bBase - bh}" width="20" height="${bh}" rx="3" fill="${rg.col}" fill-opacity="${i === 9 ? 1 : 0.72}" class="interactive-node" data-tip="${d.q} ${rg.title.split(' ')[0]} EBIT: +$${val.toFixed(1)}B"/>`;
+          if (i === 0 || i === 4 || i === 9) out += `<text x="${bx + 10}" y="${bBase - bh - 5}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="700">$${val.toFixed(1)}</text>`;
+          out += `<text x="${bx + 10}" y="${bBase + 13}" text-anchor="middle" fill="${T.muted}" font-size="8.5">${d.q}</text>`;
+        });
+      });
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    function renderD4(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIẾN TRÚC HỆ SINH THÁI AI ALPHABET - CẬP NHẬT CHIẾN LƯỢC THÁNG 11/2026</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Tích hợp dọc từ Silicon (TPU v8) → Phần mềm/Cloud (TorchTPU) → Mô hình (Gemini 4 &amp; Anthropic IPO) → Ứng dụng (Search, Pixel, Waymo)</text>`;
+
+      const layers = [
+        { y: 74, h: 92, label: "TẦNG 1\nSILICON &amp; ASIC", col: T.warning },
+        { y: 184, h: 86, label: "TẦNG 2\nPHẦN MỀM &amp; CLOUD", col: T.c1 },
+        { y: 288, h: 96, label: "TẦNG 3\nMÔ HÌNH &amp; CỔ PHẦN", col: T.c4 },
+        { y: 402, h: 80, label: "TẦNG 4\nỨNG DỤNG &amp; TỰ CHỦ", col: T.success }
+      ];
+      layers.forEach(l => {
+        out += `<rect x="28" y="${l.y}" width="136" height="${l.h}" rx="8" fill="${l.col}" fill-opacity="0.10" stroke="${l.col}" stroke-width="1.2"/>`;
+        const lines = l.label.split("\n");
+        out += `<text x="96" y="${l.y + l.h/2 - 5}" text-anchor="middle" fill="${l.col}" font-size="11" font-weight="700">${lines[0]}</text>`;
+        out += `<text x="96" y="${l.y + l.h/2 + 12}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="600">${lines[1]}</text>`;
+      });
+
+      function nodeBox(x, y, w, h, title, b1, b2, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${T.bgSub}" stroke="${col}" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="24" rx="8" fill="${col}" fill-opacity="0.14"/>`;
+        s += `<text x="${x + 12}" y="${y + 16}" fill="${col}" font-size="11.5" font-weight="700">${esc(title)}</text>`;
+        s += `<text x="${x + 12}" y="${y + 42}" fill="${T.fg}" font-size="10.5">${esc(b1)}</text>`;
+        if (b2) s += `<text x="${x + 12}" y="${y + 59}" fill="${T.muted}" font-size="10">${esc(b2)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += nodeBox(184, 74, 280, 92, "TPU 8t (Huấn luyện - MediaTek)", "Tăng đơn đặt hàng năm 2027 (20/11)", "Ưu tiên điện DC cho huấn luyện mô hình tiên phong", T.success, "Google tăng đơn TPU 8t hợp tác cùng MediaTek để đa dạng hóa ASIC");
+      out += nodeBox(480, 74, 290, 92, "TPU 8i & 8i Max 'Whalefish' (Broadcom)", "Ghép đôi 2 chip TPU 8i: gấp đôi SRAM & HBM", "Giảm ~1M chip (~20%) kế hoạch 2027 do trần điện", T.warning, "Broadcom TPU 8i/8i Max xử lý ngữ cảnh hàng triệu token, điều chỉnh giảm ~20% sản lượng 2027");
+      out += nodeBox(786, 74, 266, 92, "TPU 8tx (Confidential Computing)", "Ra mắt 09/11/2026 cho kỷ nguyên Agentic AI", "Bảo mật cấp phần cứng cho tài chính/doanh nghiệp", T.c3, "TPU 8tx chuyên dụng điện toán bảo mật cho suy luận dữ liệu nhạy cảm");
+      [324, 625, 919].forEach(ax => {
+        out += `<line x1="${ax}" y1="166" x2="${ax}" y2="184" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},179 ${ax+4},179 ${ax},185" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(184, 184, 420, 86, "TorchTPU (Mở khóa Phần mềm Mã nguồn mở)", "Chạy trực tiếp PyTorch, Hugging Face, vLLM, SGLang trên TPU", "Phá rào cản hệ sinh thái CUDA của NVIDIA", T.c1, "TorchTPU mở rộng khả năng chạy mô hình AI mã nguồn mở trực tiếp trên hạ tầng TPU");
+      out += nodeBox(620, 184, 432, 86, "Google Cloud ($30,71B Q3 | +103% YoY)", "EBIT lập đỉnh $11,12B (Biên 36,2%) | Tồn kho TPU $13,31B", "Backlog kỷ lục $561B - $567,7B (>55% ghi nhận trong 24T)", T.c1, "Google Cloud tăng trưởng 103% YoY, đóng góp 27,4% Core EBIT toàn tập đoàn");
+      [394, 836].forEach(ax => {
+        out += `<line x1="${ax}" y1="270" x2="${ax}" y2="288" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},283 ${ax+4},283 ${ax},289" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(184, 288, 420, 96, "Hệ sinh thái Gemini 4 (Argon & Carbon)", "Carbon dẫn đầu Artificial Analysis Index; Argon +35% code / -30% lỗi", "1 tỷ MAU · 32 tỷ token/phút (+45% QoQ) · ~90% Fortune 100", T.c4, "Gemini 4 đạt 1 tỷ MAU và 32 tỷ token/phút trên API");
+      out += nodeBox(620, 288, 432, 96, "Anthropic IPO (NASDAQ: ANT - 20/11/2026)", "Mua thêm $10B Class N → Nắm 13,7% (~$145-150B tại vốn hóa $1,09T)", "Tạo lãi sổ sách lớn Q4/26 & khóa chặt doanh thu Cloud/TPU", T.c5, "Anthropic đóng cửa $90,91 ngày 27/11/2026 (vốn hóa $1,09T); doanh thu Q3 Anthropic $17B (+47%)");
+      [315, 595, 900].forEach(ax => {
+        out += `<line x1="${ax}" y1="384" x2="${ax}" y2="402" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},397 ${ax+4},397 ${ax},403" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(184, 402, 276, 80, "Search AI Mode ($63,35B)", "Tăng trưởng truy vấn đỉnh 5 năm", "Cập nhật kiểm soát Search Central Live", T.success, "Google Search đạt $63,35B (+12% YoY) nhờ AI Mode");
+      out += nodeBox(476, 402, 282, 80, "Gemini Intelligence (Thiết bị)", "Pixel 10/11 & Galaxy S26/Z Fold8", "Tác nhân tự hành đa bước & Rambler", T.success, "November Pixel Drop 10-11/11/2026 kích hoạt tác nhân tự hành trên thiết bị");
+      out += nodeBox(774, 402, 278, 80, "Waymo Tự chủ Tài chính", ">300M dặm | >500K chuyến/tuần (15 TP)", "Vay độc lập $5B mở rộng London/Tokyo/Đức '27", T.c6, "Waymo không rút tiền mặt từ công ty mẹ, ký khoản vay độc lập $5B đáo hạn 2032");
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    function renderD5(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHỈ SỐ ĐA CHIỀU (9-15 QUÝ), CHU KỲ NÉN P/E &amp; GIAO DỊCH NỘI BỘ SEC FORM 4</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">EPS trượt 12T vọt lên $19,15 (+154% trong 2 năm) trong khi P/E nén về 14,2x · Bán nội bộ tập trung tại vùng đỉnh $307-$393</text>`;
+
+      const q9 = ["Q3'24", "Q4'24", "Q1'25", "Q2'25", "Q3'25", "Q4'25", "Q1'26", "Q2'26", "Q3'26"];
+      const eps9 = [2.12, 2.15, 2.81, 2.31, 2.87, 2.82, 5.11, 9.11, 2.12];
+      const rev9 = [88.3, 96.5, 90.2, 96.4, 102.3, 113.8, 111.3, 117.8, 127.6];
+      const sh9 = [12.42, 12.37, 12.32, 12.26, 12.28, 12.23, 12.24, 12.31, 12.37];
+
+      const minis = [
+        { title: "GAAP EPS 9 Quý ($/cp - Đột biến SpaceX Q1-Q2'26)", data: eps9, max: 10.5, col: T.c1, fmt: v => "$" + v.toFixed(2) },
+        { title: "Doanh thu Hợp nhất 9 Quý ($B - Đỉnh $127,6B)", data: rev9, max: 145, col: T.c4, fmt: v => "$" + v.toFixed(1) + "B" },
+        { title: "Cổ phiếu Pha loãng 9 Quý (Tỷ cp - $0 Buyback 2026)", data: sh9, min: 11.8, max: 12.6, col: T.c6, fmt: v => v.toFixed(2) + "B" }
+      ];
+      minis.forEach((m, idx) => {
+        const mx = 28 + idx * 348, my = 68, mw = 330, mh = 186;
+        out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+        out += `<text x="${mx + 12}" y="${my + 22}" fill="${T.fg}" font-size="11" font-weight="700">${m.title}</text>`;
+        const base = my + mh - 26, hMax = 112, step = (mw - 28) / 9, minV = m.min || 0;
+        m.data.forEach((v, i) => {
+          const bh = Math.max(((v - minV) / (m.max - minV)) * hMax, 6), bx = mx + 16 + i * step;
+          out += `<rect x="${bx}" y="${base - bh}" width="22" height="${bh}" rx="3" fill="${m.col}" fill-opacity="${i === 8 ? 1 : 0.78}" class="interactive-node" data-tip="${q9[i]}: ${m.fmt(v)}"/>`;
+          if (i === 0 || i === 7 || i === 8) out += `<text x="${bx + 11}" y="${base - bh - 5}" text-anchor="middle" fill="${T.fg}" font-size="8.5" font-weight="700">${m.fmt(v)}</text>`;
+          out += `<text x="${bx + 11}" y="${base + 13}" text-anchor="middle" fill="${T.muted}" font-size="8">${q9[i]}</text>`;
+        });
+      });
+
+      const bx = 28, by = 272, bw = 540, bh = 270;
+      out += `<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${bx + 14}" y="${by + 22}" fill="${T.fg}" font-size="12" font-weight="700">Chu kỳ Định giá P/E Trượt vs EPS R12m (15 Quý: Q1'23 → 27/11/26)</text>`;
+      const q15 = ["Q1'23","Q2'23","Q3'23","Q4'23","Q1'24","Q2'24","Q3'24","Q4'24","Q1'25","Q2'25","Q3'25","Q4'25","Q1'26","Q2'26","Q3'26"];
+      const pe15 = [22.4, 24.8, 25.1, 24.2, 23.8, 26.1, 22.0, 23.6, 21.8, 22.5, 24.0, 25.8, 21.4, 17.2, 14.2];
+      const r12m = [4.49, 4.82, 5.22, 5.80, 6.52, 6.97, 7.54, 8.04, 8.96, 9.38, 10.13, 10.80, 13.10, 19.90, 19.15];
+      const pBase = by + bh - 34, pTop = by + 56, pH = pBase - pTop, step15 = (bw - 56) / 15;
+      const avgY = pBase - ((24 - 10) / 20) * pH;
+      out += `<line x1="${bx + 24}" y1="${avgY}" x2="${bx + bw - 18}" y2="${avgY}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1"/>`;
+      out += `<text x="${bx + bw - 20}" y="${avgY - 5}" text-anchor="end" fill="${T.muted}" font-size="9">TB Big Tech (~24x)</text>`;
+
+      let pePts = [];
+      q15.forEach((q, i) => {
+        const cx = bx + 28 + i * step15, epsH = (r12m[i] / 22) * pH;
+        out += `<rect x="${cx}" y="${pBase - epsH}" width="18" height="${epsH}" rx="2" fill="${T.success}" fill-opacity="0.32" class="interactive-node" data-tip="${q}: R12m EPS $${r12m[i].toFixed(2)} | P/E ${pe15[i].toFixed(1)}x"/>`;
+        const py = pBase - ((pe15[i] - 10) / 20) * pH;
+        pePts.push(`${cx + 9},${py.toFixed(1)}`);
+        if (i % 2 === 0 || i === 14) out += `<text x="${cx + 9}" y="${pBase + 14}" text-anchor="middle" fill="${T.muted}" font-size="8.5">${q}</text>`;
+      });
+      out += `<polyline fill="none" stroke="${T.primary}" stroke-width="2.5" points="${pePts.join(" ")}"/>`;
+      pePts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="3.2" fill="${i === 14 ? T.error : T.primary}"/>`;
+        if (i === 5 || i === 11 || i === 14) out += `<text x="${px}" y="${Number(py) - 8}" text-anchor="middle" fill="${i === 14 ? T.error : T.primary}" font-size="10" font-weight="700">${pe15[i].toFixed(1)}x</text>`;
+      });
+      out += `<text x="${bx + 14}" y="${by + 40}" fill="${T.success}" font-size="10" font-weight="600">■ R12m EPS ($4,49 → $19,15)</text>`;
+      out += `<text x="${bx + 195}" y="${by + 40}" fill="${T.primary}" font-size="10" font-weight="600">● P/E Trượt (26,1x → 14,2x)</text>`;
+
+      const ix = 584, iy = 272, iw = 468, ih = 270;
+      out += `<rect x="${ix}" y="${iy}" width="${iw}" height="${ih}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${ix + 14}" y="${iy + 22}" fill="${T.fg}" font-size="12" font-weight="700">Giao dịch Nội bộ SEC Form 4 theo Vùng Giá (2026)</text>`;
+      out += `<text x="${ix + 14}" y="${iy + 38}" fill="${T.muted}" font-size="10">Không có bán tháo lớn dưới $285; tập trung chốt lời đỉnh $307-$393</text>`;
+      const insiders = [
+        { name: "MDC Trust I (12/05)", price: 393.50, val: "$157,20M (400K cp)", col: T.error },
+        { name: "John Hennessy (15/05)", price: 393.26, val: "$412,8K (1.050 cp)", col: T.warning },
+        { name: "Lawrence Page Trust (09/07)", price: 361.92, val: "$81,56M (225,4K cp)", col: T.error },
+        { name: "Kent Walker (29/06)", price: 349.29, val: "$3,14M (9,0K cp)", col: T.warning },
+        { name: "Sundar Pichai (18/03)", price: 307.89, val: "$10,01M (32,5K cp)", col: T.c3 },
+        { name: "Frances Arnold (20/10)", price: 284.00, val: "$23,3K (chỉ 82 cp)", col: T.muted }
+      ];
+      const axL = ix + 185, axR = ix + iw - 22;
+      const pxMap = p => axL + ((p - 250) / (410 - 250)) * (axR - axL);
+      const curPx = pxMap(272.44);
+      out += `<line x1="${curPx}" y1="${iy + 52}" x2="${curPx}" y2="${iy + ih - 24}" stroke="${T.success}" stroke-width="2" stroke-dasharray="4,3"/>`;
+      out += `<text x="${curPx}" y="${iy + ih - 10}" text-anchor="middle" fill="${T.success}" font-size="9.5" font-weight="700">Hiện tại $272,44</text>`;
+      insiders.forEach((ins, idx) => {
+        const ry = iy + 66 + idx * 30, px = pxMap(ins.price);
+        out += `<line x1="${axL}" y1="${ry}" x2="${axR}" y2="${ry}" stroke="${T.border}" stroke-width="1"/>`;
+        out += `<text x="${axL - 8}" y="${ry + 4}" text-anchor="end" fill="${T.fg}" font-size="10">${ins.name}</text>`;
+        out += `<circle cx="${px}" cy="${ry}" r="6" fill="${ins.col}" class="interactive-node" data-tip="${ins.name}: $${ins.price.toFixed(2)} - ${ins.val}"/>`;
+        out += `<text x="${px - 10}" y="${ry - 8}" text-anchor="middle" fill="${ins.col}" font-size="9.5" font-weight="700">$${ins.price.toFixed(0)}</text>`;
+      });
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    function renderD6(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KỸ THUẬT GOOG ($272,44), KỊCH BẢN ĐỊNH GIÁ 12 THÁNG &amp; PHẢN ỨNG 4 KỲ BCTC</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Cập nhật đóng cửa 27/11/2026 · Biên độ 52W: $268,20 - $404,44 · P/E trượt 14,2x-14,5x · RSI(14) quá bán ~21-30</text>`;
+
+      const tx = 28, ty = 66, tw = 1024, th = 282;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      const pMin = 240, pMax = 480;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 54);
+      const splitX = tx + 520;
+
+      [260, 290, 320, 340, 405.31, 460].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 44}" y1="${y}" x2="${tx + tw - 248}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      });
+
+      const y290 = py(290), y263 = py(263);
+      out += `<rect x="${tx + 44}" y="${y290}" width="${tw - 292}" height="${y263 - y290}" fill="${T.success}" fill-opacity="0.10"/>`;
+      out += `<text x="${tx + 54}" y="${y263 - 6}" fill="${T.success}" font-size="9.5" font-weight="600">Vùng tích lũy / Đáy 52W ($263 - $268,2) · Kháng cự gần $290</text>`;
+
+      const histPts = [
+        [tx + 55, py(362)], [tx + 96, py(348)], [tx + 142, py(404.44)],
+        [tx + 195, py(372)], [tx + 250, py(355)], [tx + 306, py(366)],
+        [tx + 360, py(344)], [tx + 408, py(332)], [tx + 448, py(278.04)],
+        [tx + 482, py(289)], [splitX, py(272.44)]
+      ];
+      out += `<path d="${"M " + histPts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.4"/>`;
+      out += `<line x1="${tx + 44}" y1="${py(338)}" x2="${splitX}" y2="${py(338)}" stroke="${T.c4}" stroke-width="1.5" stroke-dasharray="6,3"/>`;
+      out += `<text x="${tx + 54}" y="${py(338) - 5}" fill="${T.c4}" font-size="9.5" font-weight="600">MA200 ~$338</text>`;
+      out += `<line x1="${tx + 220}" y1="${py(334)}" x2="${splitX}" y2="${py(324)}" stroke="${T.c6}" stroke-width="1.5"/>`;
+      out += `<text x="${tx + 230}" y="${py(334) - 5}" fill="${T.c6}" font-size="9.5" font-weight="600">MA50 ~$324</text>`;
+      out += `<line x1="${tx + 360}" y1="${py(315)}" x2="${splitX}" y2="${py(296)}" stroke="${T.warning}" stroke-width="1.5"/>`;
+      out += `<text x="${tx + 366}" y="${py(315) - 5}" fill="${T.warning}" font-size="9.5" font-weight="600">MA20 ~$296</text>`;
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 14}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      out += `<text x="${splitX}" y="${ty + th - 6}" text-anchor="middle" fill="${T.muted}" font-size="9.5" font-weight="700">27/11/2026 ($272,44) → Phóng chiếu 12 tháng</text>`;
+      out += `<circle cx="${splitX}" cy="${py(272.44)}" r="5" fill="${T.error}" stroke="${T.bgPage}" stroke-width="2"/>`;
+
+      const endX = tx + tw - 252;
+      const targets = [
+        { p: 460.00, label: "BULL CASE: $460,00 (+68,8%)", col: T.success, pillY: py(460) - 11 },
+        { p: 405.31, label: "ĐỒNG THUẬN PHỐ WALL: $405,31 (+48,7%)", col: T.primary, pillY: py(405.31) - 11 },
+        { p: 330.00, label: "THẬN TRỌNG / UBS: $320-$340 (+17-25%)", col: T.warning, pillY: py(335) - 11 },
+        { p: 290.00, label: "KHÁNG CỰ GẦN: $290,00 (+6,4%)", col: T.c5, pillY: py(292) - 11 },
+        { p: 272.44, label: "GIÁ 27/11: $272,44 (GOOGL $274,88)", col: T.error, pillY: py(268) - 8 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(272.44)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="232" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.5" font-weight="700">${tg.label}</text>`;
+      });
+
+      const ey = 364, eh = 180;
+      out += `<rect x="${tx}" y="${ey}" width="${tw}" height="${eh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${tx + 16}" y="${ey + 22}" fill="${T.fg}" font-size="12.5" font-weight="700">Phản ứng Giá Cổ phiếu sau 4 Kỳ BCTC Gần nhất (Phiên 1D vs Sau 5 Phiên 5D)</text>`;
+      const reacts = [
+        { q: "Q3 FY26 (28/10/26)", eps: "Op $2,67 vs $3,04 (-12,2%) | GAAP $2,12 (-29,8%)", d1: -12.29, d5: -13.62 },
+        { q: "Q2 FY26 (22/07/26)", eps: "Op $2,85 vs $2,91 (-2,1%) | GAAP $9,11", d1: -6.89, d5: -1.80 },
+        { q: "Q1 FY26 (29/04/26)", eps: "Op $2,76 vs $2,63 (+5,0%) | GAAP $5,11", d1: 9.97, d5: 13.77 },
+        { q: "Q4 FY25 (04/02/26)", eps: "Op $2,82 vs $2,64 (+6,8%)", d1: -0.60, d5: -6.60 }
+      ];
+      const zeroX = tx + 680, scalePct = 13;
+      out += `<line x1="${zeroX}" y1="${ey + 36}" x2="${zeroX}" y2="${ey + eh - 14}" stroke="${T.border}" stroke-width="1.5"/>`;
+      reacts.forEach((r, i) => {
+        const ry = ey + 52 + i * 32;
+        out += `<text x="${tx + 16}" y="${ry + 4}" fill="${T.fg}" font-size="11" font-weight="700">${r.q}</text>`;
+        out += `<text x="${tx + 160}" y="${ry + 4}" fill="${T.muted}" font-size="10">${r.eps}</text>`;
+        const w1 = Math.abs(r.d1) * scalePct, x1 = r.d1 >= 0 ? zeroX : zeroX - w1, c1 = r.d1 >= 0 ? T.success : T.error;
+        out += `<rect x="${x1}" y="${ry - 10}" width="${Math.max(w1, 3)}" height="10" rx="2" fill="${c1}" class="interactive-node" data-tip="${r.q} 1D: ${r.d1 > 0 ? '+' : ''}${r.d1.toFixed(2)}%"/>`;
+        out += `<text x="${r.d1 >= 0 ? x1 + w1 + 5 : x1 - 5}" y="${ry - 2}" text-anchor="${r.d1 >= 0 ? 'start' : 'end'}" fill="${c1}" font-size="9.5" font-weight="700">1D: ${r.d1 > 0 ? '+' : ''}${r.d1.toFixed(2)}%</text>`;
+        const w5 = Math.abs(r.d5) * scalePct, x5 = r.d5 >= 0 ? zeroX : zeroX - w5, c5 = r.d5 >= 0 ? T.c6 : T.warning;
+        out += `<rect x="${x5}" y="${ry + 2}" width="${Math.max(w5, 3)}" height="10" rx="2" fill="${c5}" class="interactive-node" data-tip="${r.q} 5D: ${r.d5 > 0 ? '+' : ''}${r.d5.toFixed(2)}%"/>`;
+        out += `<text x="${r.d5 >= 0 ? x5 + w5 + 5 : x5 - 5}" y="${ry + 10}" text-anchor="${r.d5 >= 0 ? 'start' : 'end'}" fill="${c5}" font-size="9.5" font-weight="700">5D: ${r.d5 > 0 ? '+' : ''}${r.d5.toFixed(2)}%</text>`;
+      });
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    function renderD7(T) {
+      const W = 1080, H = 510;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MA TRẬN RỦI RO &amp; CÁC VẤN ĐỀ TỒN ĐỌNG TRỌNG YẾU (Q4/2026 → 2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Bóc tách 6 yếu tố kìm hãm bội số định giá &amp; dòng tiền tự do cùng ngưỡng cảnh báo cần theo dõi (Red-Flag Watchlist)</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 424;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Bản đồ Mức độ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 102;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Ngắn hạn (Q4/26 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Trung &amp; Dài hạn (2027 - 2028)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="600">Trung bình</text>`;
+      out += `<text x="${gx + gw - 8}" y="${gy + 16}" text-anchor="end" fill="${T.error}" font-size="9.5" font-weight="700">VÙNG ƯU TIÊN THEO DÕI SÁT</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.34, y: 0.14, r: 22, col: T.error, short: "CapEx '27 &amp; Khấu hao", desc: "CapEx 2027 vượt $260B-$300B, FCF âm kéo dài &amp; áp lực khấu hao biên EBIT" },
+        { id: "R2", x: 0.62, y: 0.30, r: 19, col: T.error, short: "Điện DC &amp; TPU 8i", desc: "Trần công suất điện DC, cắt 20% TPU 8i (Broadcom) làm chậm chuyển hóa Backlog" },
+        { id: "R3", x: 0.80, y: 0.24, r: 19, col: T.warning, short: "DOJ Search/AdTech", desc: "Kháng cáo Search (chia sẻ dữ liệu/TAC) &amp; chế tài hành vi AdTech" },
+        { id: "R4", x: 0.42, y: 0.37, r: 18, col: T.warning, short: "EU DMA &amp; AI Mode", desc: "Phạt 890M EUR DMA &amp; biên Services sau phân bổ giảm (41% → 36%)" },
+        { id: "R5", x: 0.22, y: 0.56, r: 17, col: T.c4, short: "Nhiễu GAAP &amp; P/E ảo", desc: ">$90B SpaceX lock-up + $145-150B Anthropic; Fwd P/E ~17,5-18,3x" },
+        { id: "R6", x: 0.30, y: 0.76, r: 16, col: T.c6, short: "Other Bets &amp; $290", desc: "Lỗ -$2,05B/quý, $0 buyback pha loãng &amp; kháng cự kỹ thuật $290" }
+      ];
+
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="700">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="600">${rk.short}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 424;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Siêu chu kỳ CapEx 2027 &amp; Bức tường Khấu hao", line: "Ngưỡng xấu: CapEx 2027 &gt;$260-300B, FCF âm tiếp diễn, nợ dài hạn ($125,1B) tăng tiếp" },
+        { id: "R2", col: T.error, title: "Nút thắt Lưới điện DC &amp; Chuỗi cung ứng Silicon", line: "Ngưỡng xấu: Tiếp tục cắt sản lượng TPU 8i/8t hoặc Cloud Backlog chậm ghi nhận (&lt;55%/24T)" },
+        { id: "R3", col: T.warning, title: "Chống Độc quyền DOJ (Search Appeal &amp; AdTech)", line: "Ngưỡng xấu: Phúc thẩm buộc chia sẻ dữ liệu Search diện rộng; Google Network (+1,4%) đảo âm" },
+        { id: "R4", col: T.warning, title: "EU DMA (890M EUR) &amp; Kiếm tiền AI Mode", line: "Ngưỡng xấu: Biên Services sau phân bổ lùi dưới 35% hoặc EU áp phạt tái phạm theo doanh thu" },
+        { id: "R5", col: T.c4, title: "Nhiễu GAAP SpaceX/Anthropic &amp; Bẫy Trailing P/E", line: "Ngưỡng xấu: Đảo chiều thị giá ~$235-240B cổ phần đầu tư; lưu ý Fwd P/E thực là 17,5-18,3x" },
+        { id: "R6", col: T.c6, title: "Other Bets (-$2,05B/quý), Pha loãng &amp; Kháng cự $290", line: "Ngưỡng xấu: $0 buyback làm pha loãng nhanh (&gt;12,37B cp) hoặc thủng đáy 52W ($262,7-$268,2)" }
+      ];
+
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="54" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 31}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="700">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 20}" fill="${T.fg}" font-size="11" font-weight="700">${c.title}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 39}" fill="${T.muted}" font-size="9.8">${c.line}</text>`;
+      });
+
+      document.getElementById("wrap-d7").innerHTML = svgWrap("svg-d7", W, H, out, T);
+    }
+
+    function renderLegend(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ (GOOG @ $272,44) - SCORECARD &amp; ĐẢO NGƯỢC MUNGER</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Điểm tổng hợp 6 Huyền thoại: 7,8/10 · Lynch: Stalwart + Asset Play ($235-240B SpaceX/ANT) · Fwd Op. P/E ~17,5-18,3x</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 466;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 6 Huyền thoại (/10)</text>`;
+      out += `<rect x="${lx + lw - 186}" y="${ly + 9}" width="172" height="20" rx="10" fill="${T.c5}" fill-opacity="0.16" stroke="${T.c5}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 100}" y="${ly + 23}" text-anchor="middle" fill="${T.c5}" font-size="9.5" font-weight="700">Lynch: Stalwart + Asset Play</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "$265B tiền/ĐT vs. >$90B SpaceX lock-up, nợ $125,1B & FCF -$9,07B", score: 7.0, col: T.c1, tip: "Graham (7,0/10): Tài sản >$1T & Core EBIT $40,58B rất vững, nhưng Trailing P/E 14,2x chứa lãi giấy Q1-Q2, nợ tăng 2,7x ($125,1B) & FCF âm -$9,07B." },
+        { name: "Philip Fisher", sub: "Cloud +103% (36,2% EBIT), TPU v8, TorchTPU, Gemini 4 (1B MAU) & Waymo", score: 9.0, col: T.c2, tip: "Fisher (9,0/10): $20,15B R&D/quý tạo đòn bẩy Cloud tăng 12,9x EBIT sau 12 quý, dẫn đầu AI & lãnh đạo thẳng thắn cảnh báo CapEx 2027." },
+        { name: "Warren Buffett", sub: "3 hào Search/YouTube/Cloud vs. $0 buyback & siêu chu kỳ CapEx $200B+", score: 8.0, col: T.c3, tip: "Buffett (8,0/10): Hệ sinh thái 3 hào cực rộng, nhưng ngừng buyback ($0 năm 2026) để dồn $195-205B CapEx khiến biên Services giảm 41%->36%." },
+        { name: "Charlie Munger", sub: "DOJ Search/AdTech, EU DMA 890M EUR, trần điện DC & $240B cổ phần AI", score: 7.5, col: T.c4, tip: "Munger (7,5/10): Năng lực kỹ thuật sâu nhưng đối diện đa áp lực pháp lý (DOJ/EU), giới hạn điện DC cắt 20% TPU 8i & nhiễu GAAP." },
+        { name: "Irving Fisher", sub: "Fwd Op. P/E 17,5-18,3x rẻ hơn Big Tech (~24x), nhưng PV nhạy CapEx '27", score: 7.0, col: T.c6, tip: "Irving Fisher (7,0/10): FCF âm 2 quý liên tiếp buộc định giá phụ thuộc vào ROIC giai đoạn 2028-2030 sau khi qua đỉnh bức tường khấu hao." },
+        { name: "Peter Lynch", sub: "Operating PEG ~1,0x · Asset Play ~$19/cp (SpaceX + 13,7% ANT) · TPU $13,3B", score: 8.0, col: T.c5, tip: "Lynch (8,0/10): Stalwart $500B + Cloud +103% ở Operating PEG ~0,95-1,15x, cộng ~$235-240B cổ phần SpaceX/Anthropic (~$19/cp) & Waymo $5B tự chủ." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 40 + idx * 69;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="60" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 19}" fill="${T.fg}" font-size="11.5" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 19}" text-anchor="end" fill="${lg.col}" font-size="12.5" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${barW}" height="7" rx="3.5" fill="${T.bgSub}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${fillW.toFixed(1)}" height="7" rx="3.5" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 50}" fill="${T.muted}" font-size="9.3">${esc(lg.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 466;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSub}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger: 4 Lý do KHÔNG MUA &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Siêu chu kỳ CapEx '27 & Bức tường Khấu hao", desc: "CapEx 2027 vượt $260-300B kéo FCF âm tiếp diễn và bào mòn biên EBIT dưới 30%." },
+        { code: "NB2", col: T.error, title: "AI Mode & EU DMA Bào mòn Biên Google Services", desc: "Biên Services sau phân bổ giảm 41%->36% cùng án phạt DMA 890M EUR và rủi ro TAC." },
+        { code: "NB3", col: T.warning, title: "Phúc thẩm DOJ Search & Chế tài AdTech", desc: "Nguy cơ buộc chia sẻ dữ liệu Search diện rộng hoặc Google Network (+1,4%) tăng trưởng âm." },
+        { code: "NB4", col: T.warning, title: "Nút thắt Điện DC & Nhiễu Danh mục $235-240B", desc: "Cắt 20% TPU 8i vì thiếu điện làm chậm Backlog $561B+; SpaceX/Anthropic gây sốc GAAP." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 40 + idx * 71;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="62" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="42" height="62" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 35}" y="${y + 35}" text-anchor="middle" fill="${nb.col}" font-size="11.5" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 23}" fill="${T.fg}" font-size="11" font-weight="700">${esc(nb.title)}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 44}" fill="${T.muted}" font-size="9.5">${esc(nb.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      const fy = ry + 332;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="120" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 22}" fill="${T.error}" font-size="11.2" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 43}" fill="${T.fg}" font-size="10">1. BCTC Q4/26: Guidance CapEx 2027 vượt $260B-$300B kéo dài FCF âm.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 62}" fill="${T.fg}" font-size="10">2. Biên lợi nhuận: Services sau phân bổ &lt;35%, Cloud &lt;32% hoặc EBIT hợp nhất &lt;30%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 81}" fill="${T.fg}" font-size="10">3. Backlog &amp; Kỹ thuật: Ghi nhận Backlog &lt;55%/24T hoặc thủng đáy 52W $262,7-$268,2.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 102}" fill="${T.muted}" font-size="9.6" font-weight="600">Chốt Lynch: DCA $268-$280; tỉa dần khi PEG &gt;1,6x hoặc phản ánh xong IPO ANT.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 295) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 90) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 540;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      populate12QTable();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderD7(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "alphabet-sankey-q3-fy26.png"],
+        ["svg-d2", "alphabet-12q-cloud-capex.png"],
+        ["svg-d3", "alphabet-regional-q3-fy26.png"],
+        ["svg-d4", "alphabet-ai-ecosystem-nov2026.png"],
+        ["svg-d5", "alphabet-valuation-insider-nov2026.png"],
+        ["svg-d6", "alphabet-technical-scenarios-nov2026.png"],
+        ["svg-d7", "alphabet-risk-matrix-2026-2027.png"],
+        ["svg-legend", "alphabet-6-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

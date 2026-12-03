@@ -1,0 +1,749 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Thư viện Phân tích Cổ phiếu - Mỹ (NASDAQ/NYSE) &amp; Thụy Điển (Stockholm)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --purple: #7c3aed;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 10px 25px rgba(15, 23, 42, 0.08);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --purple: #a78bfa;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+      --shadow-hover: 0 12px 28px rgba(0, 0, 0, 0.55);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.6;
+      font-size: 15px;
+    }
+    a { color: inherit; text-decoration: none; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--primary);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15.5px; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 7px 13px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-active {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #ffffff;
+    }
+    .btn-active:hover { background: var(--primary); opacity: 0.92; }
+
+    .container {
+      max-width: 1260px;
+      margin: 0 auto;
+      padding: 24px 20px 60px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .hero {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(22px, 2.6vw, 30px);
+      letter-spacing: -0.02em;
+      line-height: 1.25;
+    }
+    .hero-sub {
+      margin: 0 0 16px;
+      color: var(--muted);
+      font-size: 14.5px;
+    }
+    .hero-stats {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+    .chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 12.5px;
+      font-weight: 600;
+    }
+
+    .controls-bar {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .search-wrap {
+      flex: 1 1 280px;
+      max-width: 420px;
+    }
+    #hub-search {
+      width: 100%;
+      padding: 9px 14px;
+      border-radius: 9px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13.5px;
+      outline: none;
+    }
+    #hub-search:focus { border-color: var(--primary); }
+    .filter-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    #hub-count {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--muted);
+      white-space: nowrap;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+    @media (max-width: 860px) {
+      .grid { grid-template-columns: 1fr; }
+    }
+    .stock-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+    }
+    .stock-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-hover);
+      border-color: var(--primary);
+    }
+    .stock-card.hidden { display: none; }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .ticker-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .ticker {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.01em;
+    }
+    .mkt-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary);
+    }
+    .mkt-pill.se {
+      background: var(--warning-soft);
+      color: var(--warning);
+    }
+    .sector-pill {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--muted);
+      border: 1px solid var(--border);
+    }
+    .company-name {
+      margin: 4px 0 0;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    .price-box {
+      text-align: right;
+      flex-shrink: 0;
+    }
+    .price-val {
+      font-size: 17.5px;
+      font-weight: 800;
+    }
+    .price-sub {
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+
+    .card-summary {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--fg);
+    }
+    .card-metrics {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+    .metric-cell {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 8px 10px;
+    }
+    .metric-k { font-size: 10.5px; color: var(--muted); font-weight: 600; text-transform: uppercase; }
+    .metric-v { font-size: 13px; font-weight: 700; margin-top: 2px; }
+    .text-pos { color: var(--success); }
+
+    .card-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding-top: 10px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .open-btn {
+      display: inline-block;
+      padding: 7px 14px;
+      border-radius: 8px;
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12.5px;
+      font-weight: 700;
+    }
+    .open-btn:hover { opacity: 0.92; }
+
+    .empty-state {
+      display: none;
+      text-align: center;
+      padding: 36px 20px;
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: 14px;
+      color: var(--muted);
+    }
+
+    .guide-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px 24px;
+      box-shadow: var(--shadow);
+    }
+    .guide-card h2 {
+      margin: 0 0 10px;
+      font-size: 17px;
+      color: var(--primary);
+    }
+    .guide-steps {
+      margin: 0;
+      padding-left: 20px;
+      font-size: 13.5px;
+    }
+    .guide-steps li { margin-bottom: 6px; }
+    code {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 5px;
+      padding: 1px 6px;
+      font-size: 12.5px;
+    }
+
+    @media print {
+      .topbar, .controls-bar, .guide-card { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">THƯ VIỆN CỔ PHIẾU</span>
+        <span class="brand-title">Báo cáo Tài chính, Quản trị &amp; Kiểm toán 6 Huyền thoại (9 Mã)</span>
+      </div>
+      <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>THƯ VIỆN PHÂN TÍCH CỔ PHIẾU - MỸ (NASDAQ/NYSE) &amp; THỤY ĐIỂN (STOCKHOLM)</h1>
+      <p class="hero-sub">
+        Tập hợp 9 báo cáo chuyên sâu Q3/Q4 2026 hoàn toàn độc lập (100% HTML/SVG nội tuyến), tích hợp Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Benjamin Graham, Philip Fisher, Warren Buffett, Charlie Munger, Irving Fisher, Peter Lynch), tương thích trực tiếp GitHub Pages và đọc offline không cần mạng.
+      </p>
+      <div class="hero-stats">
+        <span class="chip">Tổng cộng: 9 Cổ phiếu</span>
+        <span class="chip">Sàn Mỹ (NASDAQ/NYSE): 5 mã</span>
+        <span class="chip">Sàn Thụy Điển (Stockholm): 4 mã</span>
+        <span class="chip">Cập nhật: 03/12/2026</span>
+        <span class="chip">Chuẩn 6 Huyền thoại (Lynch + 5)</span>
+      </div>
+    </section>
+
+    <section class="controls-bar">
+      <div class="search-wrap">
+        <input id="hub-search" type="search" placeholder="Tìm theo mã (NVDA, OSCR, LUMI...), tên công ty hoặc chủ đề (HBM4, Vicuña, Peter Lynch)..." />
+      </div>
+      <div class="filter-pills">
+        <button class="btn btn-active filter-btn" data-filter="all" type="button">Tất cả (9)</button>
+        <button class="btn filter-btn" data-filter="us" type="button">Mỹ - NASDAQ/NYSE (5)</button>
+        <button class="btn filter-btn" data-filter="se" type="button">Thụy Điển - Stockholm (4)</button>
+        <button class="btn filter-btn" data-filter="ai" type="button">AI, Bán dẫn &amp; Insurtech</button>
+        <button class="btn filter-btn" data-filter="ind" type="button">Công nghiệp &amp; Khoáng sản</button>
+      </div>
+      <span id="hub-count">Đang hiển thị 9 / 9 báo cáo</span>
+    </section>
+
+    <section id="hub-grid" class="grid">
+      <!-- 1. NVDA -->
+      <article class="stock-card" data-market="us" data-group="ai" data-keywords="nvda nvidia blackwell vera rubin cuda hbm4 10-q stress test jensen huang">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">NVDA</span>
+                <span class="mkt-pill">NASDAQ · Mỹ</span>
+                <span class="sector-pill">Bán dẫn AI</span>
+              </div>
+              <div class="company-name">NVIDIA Corporation - Q3 FY27 &amp; Bình luận Độc lập</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">$150,49</div>
+              <div class="price-sub">Vốn hóa ~$3,63T</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Doanh thu Q3 đạt $115,84B (+103% YoY), lợi nhuận 12T chuẩn hóa $203,4B. Phân tích chất lượng dòng tiền 9T (40% tự do sau hệ sinh thái), cam kết $518B, Stress Test 3 lớp ($13,04 EPS) &amp; bình luận độc lập trước hạn 10-Q 04/12.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">FY28E P/E</div><div class="metric-v">8,9x (11,5x Stress)</div></div>
+          <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">16,16x</div></div>
+          <div class="metric-cell"><div class="metric-k">Kỳ vọng 12T</div><div class="metric-v text-pos">~$215 (+43%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./nvda/</code> · Mô phỏng Stress Test FY28E</span>
+          <a class="open-btn" href="./nvda/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 2. AMZN -->
+      <article class="stock-card" data-market="us" data-group="ai" data-keywords="amzn amazon aws 10-q q3 fy26 fx eps ty gia anthropic ipo">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">AMZN</span>
+                <span class="mkt-pill">NASDAQ · Mỹ</span>
+                <span class="sector-pill">Cloud &amp; TMĐT</span>
+              </div>
+              <div class="company-name">Amazon.com, Inc. - Form 10-Q Q3 FY26</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">$254,12</div>
+              <div class="price-sub">Vốn hóa ~$2,64T</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Bóc tách Form 10-Q Q3 FY26: lợi nhuận vận hành $28,08 tỷ, cấu trúc nợ đa tiền tệ ($180,9 tỷ), thương vụ IPO Anthropic (19/11/2026) và Bộ Mô phỏng Độ nhạy Tỷ giá FX → Diluted EPS ($1,89).
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Fwd P/E cốt lõi</div><div class="metric-v">~23,6x</div></div>
+          <div class="metric-cell"><div class="metric-k">52W Range</div><div class="metric-v">$196 - $287,2</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">$326,34 (+28,4%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./amzn/</code> · Mô phỏng FX → EPS</span>
+          <a class="open-btn" href="./amzn/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 3. GOOG -->
+      <article class="stock-card" data-market="us" data-group="ai" data-keywords="goog googl alphabet google cloud capex ai q3 fy26">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">GOOG / GOOGL</span>
+                <span class="mkt-pill">NASDAQ · Mỹ</span>
+                <span class="sector-pill">Search &amp; Cloud AI</span>
+              </div>
+              <div class="company-name">Alphabet Inc. - Q3 FY26 &amp; Chu kỳ CapEx AI</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">$272,44</div>
+              <div class="price-sub">Vốn hóa ~$3,35T</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Cán mốc doanh thu quy năm $500 tỷ, lợi nhuận Google Cloud tăng gấp 12,9 lần sau 12 quý, bóc tách cấu trúc FCF và bài toán siêu chu kỳ đầu tư CapEx AI.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">14,2x - 14,5x</div></div>
+          <div class="metric-cell"><div class="metric-k">GOOGL</div><div class="metric-v">$274,88</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">$405,31 (+48,7%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./goog/</code> · 7 Sơ đồ Tài chính</span>
+          <a class="open-btn" href="./goog/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 4. MU -->
+      <article class="stock-card" data-market="us" data-group="ai" data-keywords="mu micron hbm4 dram ssd fx jpy twd sgd pillar two q4 fy26">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">MU</span>
+                <span class="mkt-pill">NASDAQ · Mỹ</span>
+                <span class="sector-pill">Bộ nhớ HBM4</span>
+              </div>
+              <div class="company-name">Micron Technology - Q4 &amp; Cả năm FY26</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~$645,00</div>
+              <div class="price-sub">-48,5% từ đỉnh $1.255</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Siêu lợi nhuận HBM4 &amp; Data Center SSD ($62,31B FCF cả năm, Net Cash +$68,3B), cơ chế bất đối xứng tỷ giá chi phí (JPY/TWD/SGD), thuế tối thiểu 15% Pillar Two &amp; tranh luận đỉnh chu kỳ.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Fwd P/E</div><div class="metric-v">~3,7x - 4,2x</div></div>
+          <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">~8,0x - 8,7x</div></div>
+          <div class="metric-cell"><div class="metric-k">Đồng thuận PW</div><div class="metric-v text-pos">$1.529,69</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./mu/</code> · Mô phỏng FX Chi phí -&gt; EPS</span>
+          <a class="open-btn" href="./mu/index.html">Mở báo cáo -&gt;</a>
+        </div>
+      </article>
+
+      <!-- 4b. OSCR -->
+      <article class="stock-card" data-market="us" data-group="ai" data-keywords="oscr oscar health nyse aca mlr oswell ichra dcf bertolini peter lynch turnaround">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">OSCR</span>
+                <span class="mkt-pill">NYSE - Mỹ</span>
+                <span class="sector-pill">Insurtech AI &amp; ACA</span>
+              </div>
+              <div class="company-name">Oscar Health, Inc. - Q3 2026, Quản trị &amp; DCF</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~$27,20</div>
+              <div class="price-sub">52W: $10,69 - $38,50</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Doanh thu Q3 +72% ($5,14B), nâng Guidance EBIT FY26 lên $850M-$950M, AI Oswell nén SG&amp;A xuống 14,0%. Phân tích CEO Mark Bertolini, Dual-Class 20:1, định giá 4 phương pháp (FCFE DCF $35,15) &amp; Kiểm toán 6 Huyền thoại.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Fwd P/E</div><div class="metric-v">~10,9x</div></div>
+          <div class="metric-cell"><div class="metric-k">DCF Hợp lý</div><div class="metric-v text-pos">$33,50 - $37,50</div></div>
+          <div class="metric-cell"><div class="metric-k">Đồng thuận PW</div><div class="metric-v text-pos">$36,21 - $37,00</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./oscr/</code> · Mô phỏng MLR + FCFE DCF</span>
+          <a class="open-btn" href="./oscr/index.html">Mở báo cáo -&gt;</a>
+        </div>
+      </article>
+
+      <!-- 5. SAAB B -->
+      <article class="stock-card" data-market="se" data-group="ind" data-keywords="saab b stockholm quoc phong backlog hedge accounting fx sek eps q3 2026">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">SAAB B</span>
+                <span class="mkt-pill se">Stockholm · Thụy Điển</span>
+                <span class="sector-pill">Quốc phòng</span>
+              </div>
+              <div class="company-name">Saab AB - Q3 &amp; 9 Tháng 2026</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~643,10 SEK</div>
+              <div class="price-sub">Vốn hóa ~330 tỷ SEK</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Tăng trưởng hữu cơ +30,6%, Backlog kỷ lục 364.223M SEK (3,92 năm doanh thu), Surveillance tăng +111% EBIT, bước ngoặt Hedge Accounting 2026 và mô phỏng độ nhạy tỷ giá SEK → Diluted EPS.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Backlog</div><div class="metric-v">364,2B SEK</div></div>
+          <div class="metric-cell"><div class="metric-k">Fwd P/E</div><div class="metric-v">~34,3x</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu</div><div class="metric-v">656 - 690 SEK</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./saab/</code> · Mô phỏng FX SEK → EPS</span>
+          <a class="open-btn" href="./saab/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 6. LUG -->
+      <article class="stock-card" data-market="se" data-group="ind" data-keywords="lug lundin gold vang co tuc ecuador fruta del norte usd sek">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">LUG</span>
+                <span class="mkt-pill se">Stockholm · Thụy Điển</span>
+                <span class="sector-pill">Khai thác Vàng</span>
+              </div>
+              <div class="company-name">Lundin Gold Inc. - Q3 &amp; 9M 2026</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~604 SEK</div>
+              <div class="price-sub">0 Nợ · $574M Tiền mặt</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Mỏ Fruta del Norte (Ecuador): doanh thu $633M (giá vàng $4.299/oz), FCF kỷ lục $331M, cổ tức Q3 11,67 SEK gộp (~7,7%/năm), thuế nguồn Canada lên Euroclear Sweden &amp; khoan 242,6 g/t Bonza Sur.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Lợi suất Cổ tức</div><div class="metric-v text-pos">~7,7%/năm</div></div>
+          <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">~15,8x</div></div>
+          <div class="metric-cell"><div class="metric-k">FCF Yield 12T</div><div class="metric-v">~7,3%</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./lug/</code> · Mô phỏng Vàng + USD/SEK</span>
+          <a class="open-btn" href="./lug/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 7. MTRS -->
+      <article class="stock-card" data-market="se" data-group="ind" data-keywords="mtrs munters data center dct chiller liquid cooling airtech foodtech cmd roce">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">MTRS</span>
+                <span class="mkt-pill se">Stockholm · Thụy Điển</span>
+                <span class="sector-pill">Làm mát AI &amp; HVAC</span>
+              </div>
+              <div class="company-name">Munters Group AB - Q3 2026 &amp; CMD 11/11/2026</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~133,60 SEK</div>
+              <div class="price-sub">Vốn hóa ~24,8 tỷ SEK</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Backlog kỷ lục 27.851 MSEK (+178% YoY) nhờ làm mát chất lỏng AI Data Center, nhưng trễ nhà máy Virginia nén biên DCT về 9,7% và đẩy đòn bẩy nợ lên 3,4x. Kèm mục tiêu ROCE &gt;15% CMD 11/11.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Backlog</div><div class="metric-v">27,85B SEK (+178%)</div></div>
+          <div class="metric-cell"><div class="metric-k">Đòn bẩy</div><div class="metric-v">3,4x (7,4B SEK)</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu PW</div><div class="metric-v text-pos">~199,13 SEK (+49%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./mtrs/</code> · Mô phỏng Biên DCT &amp; Nợ</span>
+          <a class="open-btn" href="./mtrs/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+
+      <!-- 8. LUMI -->
+      <article class="stock-card" data-market="se" data-group="ind" data-keywords="lumi lundin mining dong copper vicuna bhp filo del sol josemaria net cash q3 2026">
+        <div>
+          <div class="card-top">
+            <div>
+              <div class="ticker-row">
+                <span class="ticker">LUMI</span>
+                <span class="mkt-pill se">Stockholm · Thụy Điển</span>
+                <span class="sector-pill">Khai thác Đồng</span>
+              </div>
+              <div class="company-name">Lundin Mining Corp. - Q3 2026 &amp; Siêu mỏ Vicuña</div>
+            </div>
+            <div class="price-box">
+              <div class="price-val">~172,55 SEK</div>
+              <div class="price-sub">Vốn hóa ~144 tỷ SEK</div>
+            </div>
+          </div>
+          <p class="card-summary" style="margin-top:12px;">
+            Giá đồng thực hiện kỷ lục $6,85/lb đẩy 9T FCF lên $1,2 tỷ và vị thế Net Cash +$237M ($0 nợ dài hạn), trong khi siêu mỏ Vicuña (50/50 BHP, khung RIGI) định giá NPV8% giao ngay tới $28,8 tỷ.
+          </p>
+        </div>
+        <div class="card-metrics">
+          <div class="metric-cell"><div class="metric-k">Trailing P/E</div><div class="metric-v">~9,8x</div></div>
+          <div class="metric-cell"><div class="metric-k">Net Cash Q3</div><div class="metric-v text-pos">+$237M ($0 nợ dài)</div></div>
+          <div class="metric-cell"><div class="metric-k">Mục tiêu IB</div><div class="metric-v text-pos">~297 SEK (+72%)</div></div>
+        </div>
+        <div class="card-foot">
+          <span>Đường dẫn: <code>./lumi/</code> · Mô phỏng SOTP Đồng &amp; Vicuña</span>
+          <a class="open-btn" href="./lumi/index.html">Mở báo cáo →</a>
+        </div>
+      </article>
+    </section>
+
+    <div id="empty-state" class="empty-state">
+      Không tìm thấy mã cổ phiếu phù hợp với từ khóa hoặc bộ lọc hiện tại. Bấm <strong>Tất cả (9)</strong> hoặc xóa ô tìm kiếm để xem lại toàn bộ thư viện.
+    </div>
+
+    <section class="guide-card">
+      <h2>Cách đưa toàn bộ Thư viện này lên GitHub Pages (Miễn phí, 1 Link gốc duy nhất)</h2>
+      <ol class="guide-steps">
+        <li>Tạo một Repository mới ở chế độ <strong>Public</strong> tại <strong>github.com/new</strong> (ví dụ đặt tên <code>thu-vien-co-phieu</code>).</li>
+        <li>Trên giao diện web GitHub, chọn <strong>Add file -&gt; Upload files</strong>, sau đó kéo thả toàn bộ nội dung bên trong thư mục <code>thu-vien-co-phieu</code> (gồm <code>index.html</code>, <code>.nojekyll</code>, <code>README.md</code> và 9 thư mục con <code>nvda</code>, <code>amzn</code>, <code>goog</code>, <code>mu</code>, <code>oscr</code>, <code>saab</code>, <code>lug</code>, <code>mtrs</code>, <code>lumi</code>) rồi bấm <strong>Commit changes</strong>.</li>
+        <li>Vào <strong>Settings -&gt; Pages</strong> của kho -&gt; mục <strong>Branch</strong> chọn <code>main</code> và <code>/ (root)</code> -&gt; bấm <strong>Save</strong>.</li>
+        <li>Sau 1-2 phút, thư viện sẽ hoạt động vĩnh viễn tại địa chỉ <code>https://&lt;ten-github-cua-ban&gt;.github.io/thu-vien-co-phieu/</code> (và luôn có nút <strong>&lt;- Thư viện Cổ phiếu</strong> ở góc dưới bên trái trong mỗi bài để quay về trang chủ).</li>
+      </ol>
+    </section>
+  </main>
+
+  <script>
+    (function () {
+      const root = document.documentElement;
+      const savedTheme = localStorage.getItem("hub-theme");
+      if (savedTheme === "dark" || (!savedTheme && window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        root.classList.add("dark");
+      }
+
+      document.getElementById("theme-toggle").addEventListener("click", () => {
+        root.classList.toggle("dark");
+        localStorage.setItem("hub-theme", root.classList.contains("dark") ? "dark" : "light");
+      });
+
+      let activeFilter = "all";
+      const searchInput = document.getElementById("hub-search");
+      const cards = Array.from(document.querySelectorAll(".stock-card"));
+      const countEl = document.getElementById("hub-count");
+      const emptyEl = document.getElementById("empty-state");
+
+      function applyFilters() {
+        const q = (searchInput.value || "").trim().toLowerCase();
+        let shown = 0;
+        cards.forEach(card => {
+          const mkt = card.getAttribute("data-market");
+          const grp = card.getAttribute("data-group");
+          const text = (card.getAttribute("data-keywords") + " " + card.textContent).toLowerCase();
+          const matchFilter =
+            activeFilter === "all" ||
+            (activeFilter === "us" && mkt === "us") ||
+            (activeFilter === "se" && mkt === "se") ||
+            (activeFilter === "ai" && grp === "ai") ||
+            (activeFilter === "ind" && grp === "ind");
+          const matchQuery = !q || text.indexOf(q) !== -1;
+          const visible = matchFilter && matchQuery;
+          card.classList.toggle("hidden", !visible);
+          if (visible) shown += 1;
+        });
+        countEl.textContent = "Đang hiển thị " + shown + " / " + cards.length + " báo cáo";
+        emptyEl.style.display = shown === 0 ? "block" : "none";
+      }
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("btn-active"));
+          btn.classList.add("btn-active");
+          activeFilter = btn.getAttribute("data-filter") || "all";
+          applyFilters();
+        });
+      });
+
+      searchInput.addEventListener("input", applyFilters);
+      applyFilters();
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,1743 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NVIDIA (NVDA): Báo cáo Hợp nhất Q3 FY27, Độ bền Chu kỳ &amp; Bình luận Độc lập</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #1d4ed8;
+      --primary-soft: #eff6ff;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #3b82f6;
+      --primary-soft: rgba(59, 130, 246, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: var(--success);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+    .btn-active { background: var(--primary-soft); border-color: var(--primary); color: var(--primary); }
+
+    .layout {
+      max-width: 1320px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 248px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list .toc-sub { padding-left: 18px; font-size: 12px; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.6vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.5px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .callout-err { border-left-color: var(--error); background: var(--error-soft); }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+
+    .commentary-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin: 16px 0 20px;
+    }
+    @media (max-width: 820px) {
+      .commentary-grid { grid-template-columns: 1fr; }
+    }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    /* SIMULATOR */
+    .sim-box {
+      margin: 22px 0 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 14px;
+      padding: 20px;
+      background: var(--bg-subtle);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 16px;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+    @media (max-width: 760px) {
+      .sim-grid { grid-template-columns: 1fr; }
+    }
+    .sim-field {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .sim-field label {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--fg);
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num {
+      width: 92px;
+      padding: 5px 8px;
+      border: 1px solid var(--border-strong);
+      border-radius: 6px;
+      background: var(--bg-page);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      text-align: right;
+    }
+    .sim-num:disabled { opacity: 0.65; cursor: not-allowed; }
+    .sim-kpis {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    @media (max-width: 900px) {
+      .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 520px) {
+      .sim-kpis { grid-template-columns: 1fr; }
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      padding: 14px;
+    }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 22px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 300px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions { display: none !important; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">NVDA · NASDAQ</span>
+        <span class="brand-title">NVIDIA - Báo cáo Hợp nhất Q3 FY27, Độ bền Chu kỳ &amp; Bình luận Độc lập</span>
+      </div>
+      <div class="actions">
+        <button id="theme-toggle" class="btn" type="button">Giao diện: Sáng / Tối</button>
+        <button id="export-all-btn" class="btn btn-primary" type="button">Tải tất cả 7 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Báo cáo</h3>
+      <ul class="toc-list">
+        <li><a href="#exec-summary">Tóm tắt Điều hành</a></li>
+        <li><a href="#sec-1">1. Tài chính Q3 FY27 &amp; Vera Rubin</a></li>
+        <li><a href="#sec-1-1" class="toc-sub">1.1. Cơ cấu &amp; Sankey Q3 FY27</a></li>
+        <li><a href="#sec-1-2" class="toc-sub">1.2. Chuỗi 5 Quý &amp; Kinh tế học GW</a></li>
+        <li><a href="#sec-2">2. Dòng tiền 9T &amp; Bảng Cân đối</a></li>
+        <li><a href="#sec-3">3. Chiến lược, CEO &amp; Chuỗi Cung ứng</a></li>
+        <li><a href="#sec-3-1" class="toc-sub">3.1. Khủng hoảng CEO 11 Ngày</a></li>
+        <li><a href="#sec-3-2" class="toc-sub">3.2. Kiến trúc Rubin &amp; Xuất khẩu</a></li>
+        <li><a href="#sec-4">4. Định giá 2030 &amp; Stress Test</a></li>
+        <li><a href="#sim-stress" class="toc-sub">4.4. Bộ Mô phỏng Stress Test</a></li>
+        <li><a href="#sec-5">5. Rủi ro Sổ sách 10-Q &amp; Ma trận</a></li>
+        <li><a href="#sec-6">6. Bình luận Độc lập &amp; Hành động</a></li>
+        <li><a href="#legend-audit">7. Kiểm toán 6 Huyền thoại</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <!-- HERO -->
+      <section class="hero">
+        <h1>NVIDIA (NVDA): BÁO CÁO HỢP NHẤT Q3 FY27, CHẤT LƯỢNG VỐN 9T FY27 &amp; BÌNH LUẬN ĐỘC LẬP</h1>
+        <p class="hero-sub">Doanh thu Q3 đạt 115,84 tỷ USD (+103% YoY), lợi nhuận 12 tháng tăng gấp đôi lên 203,4 tỷ USD, nhưng thị trường chiết khấu P/E FY28E về 8,9x trước bài toán chuyển hóa tiền mặt 40%, cam kết ngoại bảng 518 tỷ USD, khủng hoảng CEO 11 ngày và hạn nộp 10-Q ngày 04/12</p>
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 29/11/2026</span>
+          <span class="chip">NVDA: $150,49 (52W: $124,50 - $243,37)</span>
+          <span class="chip">Vốn hóa: ~$3,63 nghìn tỷ</span>
+          <span class="chip">Trailing P/E: 16,16x</span>
+          <span class="chip">FY28E P/E: 8,9x (Stress: 11,5x)</span>
+          <span class="chip">Kỳ vọng xác suất: ~$215 (+43%)</span>
+        </div>
+      </section>
+
+      <!-- EXECUTIVE SUMMARY -->
+      <section id="exec-summary" class="section-card">
+        <h2>Tóm tắt Điều hành (Executive Summary)</h2>
+        <p>
+          Báo cáo tài chính <strong>Quý 3 Năm tài chính 2027 (Q3 FY27)</strong> (kết thúc ngày 25/10/2026, công bố 17/11/2026 dựa trên thông cáo kết quả và thuyết minh CFO do 10-Q chính thức chưa nộp tính đến 27/11) cho thấy hiệu suất vận hành đạt quy mô chưa từng có: tổng doanh thu chạm <strong>115,84 tỷ USD</strong> (+103% YoY, +20% QoQ), trong đó mảng <strong>Data Center</strong> đóng góp <strong>107,60 tỷ USD</strong> (<strong>92,9%</strong> doanh thu), được thúc đẩy bởi khối lượng <strong>Blackwell Ultra</strong>, doanh thu Networking vượt <strong>21 tỷ USD/quý</strong> và gần <strong>20 tỷ USD</strong> doanh thu khởi đầu từ thế hệ <strong>Vera Rubin</strong>. Lợi nhuận ròng 12 tháng chuẩn hóa (loại trừ lãi danh mục cổ phiếu đầu tư) đạt <strong>203,4 tỷ USD</strong>, tăng gấp đôi sau 4 quý từ mốc 99,2 tỷ USD, trong khi hướng dẫn FY2028 tăng trưởng khoảng <strong>75%</strong> với kỳ vọng EPS <strong>$16,86</strong> (~392 tỷ USD lợi nhuận ròng).
+        </p>
+        <p>
+          Tuy nhiên, từ đỉnh đóng cửa <strong>$239,24</strong> (06/10/2026; đỉnh trong phiên 52W <strong>$243,37</strong>), cổ phiếu đã chiết khấu sâu <strong>-38,2%</strong> về <strong>$150,49</strong>, đưa hệ số <strong>P/E trượt 12 tháng về 16,16x</strong> và <strong>P/E FY2028E xuống 8,9x</strong>. Trọng tâm định giá lúc này không nằm ở tốc độ tăng trưởng ngắn hạn mà xoay quanh <strong>4 nỗi lo về độ bền</strong>: (1) hình dạng chu kỳ tăng trưởng dồn vào 2 năm tới, (2) dòng tiền tự do thực sự sau đầu tư hệ sinh thái trong 9T FY27 chỉ còn 40% lợi nhuận chuẩn hóa kèm tổng cam kết ngoại bảng <strong>518 tỷ USD</strong> và quy mô tài trợ vòng tròn <strong>~280 tỷ USD</strong>, (3) quy định cấp phép xuất khẩu Đông Nam Á và điều tra Megaspeed tại Singapore, và (4) cú sốc quản trị 11 ngày vắng Jensen Huang cùng việc SEC và Tổng chưởng lý California rà soát nghiệp vụ kế toán trước hạn nộp <strong>10-Q ngày 04/12/2026</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Trọng tâm (Q3 FY27 &amp; Lũy kế 9T FY27)</th>
+                <th>Giá trị Thực tế / Dự phóng</th>
+                <th>Ghi chú &amp; Diễn biến</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Tổng doanh thu Q3 FY27</strong></td><td><strong>115,84 tỷ USD</strong></td><td class="text-pos">+103% YoY, +20% QoQ (đầu năm 01/2026 ở mức 68,1 tỷ USD)</td></tr>
+              <tr><td><strong>Data Center / Networking / Vera Rubin</strong></td><td><strong>107,60 tỷ / &gt;21 tỷ / ~20 tỷ USD</strong></td><td class="text-pos">Data Center chiếm 92,9% DT; Networking đạt ~20% mảng Data Center</td></tr>
+              <tr><td><strong>Biên lợi nhuận gộp (GAAP / Non-GAAP)</strong></td><td><strong>74,8% / 74,9%</strong></td><td>Hướng dẫn Q4 FY27E lùi về <strong>71,0% - 72,0%</strong> (-330 bps QoQ)</td></tr>
+              <tr><td><strong>GAAP EBIT / Lợi nhuận ròng Q3</strong></td><td><strong>77,50 tỷ / 65,30 tỷ USD</strong></td><td class="text-pos">Biên EBIT 66,9% | Biên ròng 56,4% | GAAP EPS $2,70 (NG $2,68)</td></tr>
+              <tr><td><strong>Lợi nhuận ròng 12 tháng chuẩn hóa</strong></td><td><strong>203,4 tỷ USD</strong></td><td class="text-pos">Tăng gấp đôi sau 4 quý từ 99,2 tỷ USD (bỏ lãi đầu tư cổ phần)</td></tr>
+              <tr><td><strong>9T FY27: FCF / Tiền tự do sau hệ sinh thái</strong></td><td><strong>113,7 tỷ USD (69%) / 65,1 tỷ USD (40%)</strong></td><td class="text-warn">CapEx 9T chỉ 9,0 tỷ USD (3% DT); đầu tư ròng hệ sinh thái 48,6 tỷ USD</td></tr>
+              <tr><td><strong>Tổng cam kết ngoại bảng / Tài trợ vòng tròn</strong></td><td><strong>518 tỷ USD / ~280 tỷ USD</strong></td><td class="text-neg">Cam kết cung ứng 390 tỷ USD; DSO tăng từ 45 lên 64 ngày sau 2 quý</td></tr>
+              <tr><td><strong>Hướng dẫn Q4 FY27E / FY2028E (Base)</strong></td><td><strong>130,0 tỷ USD (±3%) / EPS $16,86</strong></td><td>Doanh thu FY2028E hướng dẫn +75% (mô hình Base giả định thận trọng +71%)</td></tr>
+              <tr><td><strong>Giá 27/11 ($150,49) / Mục tiêu 12T Xác suất</strong></td><td><strong>P/E trượt 16,16x / ~$215 (+43%)</strong></td><td>P/E FY28E ở mức 8,9x; Stress Test 3 lớp về EPS $13,04 (P/E 11,5x)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- SECTION 1 -->
+      <section id="sec-1" class="section-card">
+        <h2>1. Bức tranh Tài chính Q3 FY27, Chuỗi 5 Quý &amp; Kinh tế học Vera Rubin</h2>
+
+        <h3 id="sec-1-1">1.1. Bóc tách Báo cáo Thu nhập &amp; Cơ cấu Khách hàng Q3 FY27</h3>
+        <p>NVIDIA vẫn giữ cấu trúc thiết kế chip và hệ thống phần mềm xoay quanh con chip mà không tự sở hữu nhà máy sản xuất: TSMC đảm nhận đúc chip, SK hynix, Samsung và Micron cung cấp bộ nhớ, còn các đối tác lắp ráp hoàn thiện tủ máy. Doanh thu được phân bổ theo 3 nhóm khách hàng báo cáo chính:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Phân khúc / Nhóm Khách hàng (Q3 FY27)</th>
+                <th>Doanh thu</th>
+                <th>Tăng trưởng (YoY)</th>
+                <th>Tỷ trọng DT</th>
+                <th>Điểm nhấn Vận hành Chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Data Center - Hyperscalers</strong></td><td><strong>60,10 tỷ USD</strong></td><td class="text-pos">+71,0%</td><td>51,9%</td><td>Nhóm khách hàng đám mây quy mô lớn mở rộng cụm Blackwell &amp; Vera Rubin</td></tr>
+              <tr><td><strong>Data Center - ACIE</strong> <em>(AI Clouds, Industrial &amp; Enterprise)</em></td><td><strong>47,50 tỷ USD</strong></td><td class="text-pos">+195,0%</td><td>41,0%</td><td>Tăng gần gấp 3 lần từ neoclouds, phòng thí nghiệm AI, chính phủ &amp; doanh nghiệp</td></tr>
+              <tr><td><strong>Tổng Data Center</strong></td><td><strong>107,60 tỷ USD</strong></td><td class="text-pos">+110,0%</td><td>92,9%</td><td>Networking &gt;21 tỷ USD (~20% DC); Vera Rubin đóng góp ~20 tỷ USD</td></tr>
+              <tr><td><strong>Edge Computing</strong> <em>(Gaming, ProViz, Auto/Edge)</em></td><td><strong>8,24 tỷ USD</strong></td><td>-</td><td>7,1%</td><td>Mảng Gaming, đồ họa chuyên nghiệp, ô tô và robot công nghiệp</td></tr>
+              <tr class="row-highlight"><td>Tổng Doanh thu Hợp nhất</td><td>115,84 tỷ USD</td><td class="text-pos">+103,0%</td><td>100,0%</td><td>+20% QoQ; quy mô quy năm ~463 tỷ USD</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Giá vốn &amp; Lợi nhuận gộp:</strong> Giá vốn hàng bán ~<strong>29,19 tỷ USD</strong> (25,2% doanh thu), tạo ra <strong>86,65 tỷ USD</strong> lợi nhuận gộp (cứ $100 bán ra giữ lại $74,80 biên gộp GAAP; Non-GAAP đạt 74,9%).</li>
+          <li><strong>Đòn bẩy chi phí hoạt động:</strong> Chi phí hoạt động GAAP đạt <strong>9,20 tỷ USD</strong> (chỉ <strong>7,9%</strong> doanh thu; Non-GAAP 8,80 tỷ USD), giúp <strong>GAAP EBIT đạt 77,50 tỷ USD</strong> (+115% YoY, biên hoạt động <strong>66,9%</strong>).</li>
+          <li><strong>Lợi nhuận ròng:</strong> Đạt <strong>65,30 tỷ USD</strong> GAAP (biên ròng 56,4%; GAAP EPS <strong>$2,70</strong>; Non-GAAP EPS <strong>$2,68</strong>).</li>
+        </ul>
+
+        <!-- DIAGRAM 1 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--success)">Sơ đồ 1 / Báo cáo Thu nhập Q3 FY27</div>
+              <h4 class="diagram-title">Dòng chảy Sankey: $115,84B Doanh thu → $86,65B Lãi gộp → $77,50B EBIT → $65,30B LN Ròng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d1','nvidia-sankey-q3-fy27.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d1','nvidia-sankey-q3-fy27.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+
+        <h3 id="sec-1-2">1.2. Chuỗi Tăng tốc 5 Quý &amp; Kinh tế học Năng lượng của Vera Rubin</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kỳ Báo cáo</th>
+                <th>Doanh thu (YoY / QoQ)</th>
+                <th>Biên Gộp (GAAP / Non-GAAP)</th>
+                <th>GAAP EPS</th>
+                <th>Non-GAAP EPS</th>
+                <th>Điểm nhấn Chuyển giao Kiến trúc</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Q4 FY26</strong> <em>(01/26)</em></td><td>$68,13B (+73% YoY)</td><td>75,0% / 75,2%</td><td>$1,76</td><td>$1,62</td><td>Đẩy mạnh sản lượng tủ rack Blackwell 72 GPU</td></tr>
+              <tr><td><strong>Q1 FY27</strong> <em>(04/26)</em></td><td>$81,62B (+85% YoY / +20% QoQ)</td><td>74,9% / 75,0%</td><td>$2,39</td><td>$1,87</td><td>Data Center $75,24B; tái cấu trúc báo cáo DC &amp; Edge</td></tr>
+              <tr><td><strong>Q2 FY27</strong> <em>(07/26)</em></td><td>$96,22B (+106% YoY / +18% QoQ)</td><td>75,0% / 75,0%</td><td>$2,46</td><td>$2,22</td><td>Mở rộng mạnh Blackwell Ultra tại Hyperscalers &amp; ACIE</td></tr>
+              <tr class="row-highlight"><td>Q3 FY27 <em>(10/26)</em></td><td>$115,84B (+103% YoY / +20% QoQ)</td><td>74,8% / 74,9%</td><td>$2,70</td><td>$2,68</td><td>Data Center $107,6B; Vera Rubin đóng góp ~$20B quý đầu</td></tr>
+              <tr><td><strong>Q4 FY27E</strong> <em>(Hướng dẫn)</em></td><td><strong>$130,00B (±3% | +12,2% QoQ)</strong></td><td class="text-neg"><strong>71,0% - 72,0%</strong> (TB 71,5%)</td><td>-</td><td>-</td><td>Biên gộp nén -330 bps QoQ do giá vốn bộ nhớ/lưu trữ Rubin</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Bước nhảy doanh thu trên mỗi gigawatt (GW) điện:</strong> Trong bối cảnh trung tâm dữ liệu bị giới hạn bởi nguồn điện, doanh thu NVIDIA tạo ra trên mỗi GW điện tăng liên tục qua 3 thế hệ: <strong>18 tỷ USD/GW</strong> (Hopper) → <strong>25 tỷ USD/GW</strong> (Blackwell) → <strong>40 tỷ USD/GW</strong> (Vera Rubin), với đơn giá mỗi tủ Rubin ước tính từ <strong>7,8-9,1 triệu USD</strong>.</li>
+          <li><strong>Cấu phần chi phí kéo biên gộp lùi 3 điểm:</strong> Theo ước tính thị trường (Bernstein), riêng chi phí bộ nhớ HBM4 và lưu trữ đã chiếm khoảng <strong>3,2 triệu USD</strong> trong một tủ Rubin giá 9,1 triệu USD. Đó là nguyên nhân trực tiếp khiến guidance biên gộp Q4 lùi từ 74,8% về 71-72% và buộc NVIDIA ký cam kết mua linh kiện dài hạn. Trong FY2028, <strong>mỗi 1 điểm phần trăm biến động biên gộp tương ứng $0,26 EPS</strong>.</li>
+          <li><strong>Nghịch lý Jevons và sức bền nhu cầu:</strong> Rubin tạo ra lượng token trên mỗi watt điện gấp 10 lần Blackwell. Dữ liệu năm 2026 cho thấy khi giá token giảm gần 60% từ tháng 5, lưu lượng token qua OpenRouter đã tăng gấp 35 lần, giá thuê chip Blackwell tăng trên 60% kể từ khi ra mắt, và các hợp đồng thuê Hopper cũ vẫn được gia hạn với mức giá tới gấp đôi ban đầu - xác nhận khách hàng đang mở rộng tổng công suất thay vì ngừng mua máy mới.</li>
+        </ul>
+
+        <!-- DIAGRAM 2 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 2 / Chuỗi Tăng tốc 5 Quý (Q4 FY26 → Q4 FY27E)</div>
+              <h4 class="diagram-title">Tăng tốc Doanh thu ($68,1B → $130,0B Est) &amp; Áp lực Nén Biên gộp Q4 (-330 bps)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d2','nvidia-5q-revenue-margin.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d2','nvidia-5q-revenue-margin.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2 -->
+      <section id="sec-2" class="section-card">
+        <h2>2. Chất lượng Dòng tiền 9T FY27, Bảng Cân đối &amp; "Nhẹ Tài sản Nhưng Không Còn Nhẹ Vốn"</h2>
+        <p>
+          Xét riêng Q3 FY27, NVIDIA vẫn tạo ra dòng tiền tự do kỷ lục <strong>43,80 tỷ USD</strong> (CapEx chỉ 4,40 tỷ USD = 3,8% doanh thu) và hoàn trả cổ đông <strong>28,10 tỷ USD</strong> (nâng hạn mức mua lại cổ phiếu còn lại lên <strong>227,3 tỷ USD</strong> sau khi cộng thêm 150 tỷ USD hồi tháng 9/2026). Tuy nhiên, khi bóc tách toàn bộ bức tranh lũy kế <strong>9 tháng đầu năm FY2027</strong> (dựa trên thông cáo và thuyết minh CFO do 10-Q chưa nộp), chất lượng chuyển hóa dòng tiền bộc lộ bước ngoặt lớn:
+        </p>
+
+        <h3>2.1. Thác chuyển hóa Lợi nhuận → Tiền mặt Thực sự Tự do (9 tháng FY2027)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Hạng mục Chuyển hóa (9 tháng FY2027)</th>
+                <th>Giá trị (Tỷ USD)</th>
+                <th>Tỷ trọng trên LN Chuẩn hóa</th>
+                <th>Ý nghĩa Tài chính</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Lợi nhuận ròng GAAP công bố</strong></td><td><strong>183,3</strong></td><td>-</td><td>Chứa 25,5 tỷ USD (trước thuế) lãi từ cổ phần đầu tư</td></tr>
+              <tr><td>Trừ: Lãi chứng khoán vốn sau thuế</td><td class="text-neg">-18,9</td><td>-</td><td>Loại bỏ khoản lãi định giá chưa thực hiện / đầu tư tài chính</td></tr>
+              <tr class="row-highlight"><td>Lợi nhuận ròng Chuẩn hóa (Adjusted)</td><td>164,4</td><td>100%</td><td>Nền lợi nhuận cốt lõi từ kinh doanh bán dẫn</td></tr>
+              <tr><td>Cộng: Khấu hao &amp; Chi phí cổ phiếu thưởng (SBC)</td><td class="text-pos">+9,4</td><td>+6%</td><td>Các khoản chi phí phi tiền mặt cộng lại</td></tr>
+              <tr><td>Trừ: Vốn lưu động &amp; khoản mục khác</td><td class="text-neg">-51,2</td><td>-31%</td><td>Tiền kẹt vào hàng đã giao chưa thu &amp; đặt cọc linh kiện</td></tr>
+              <tr><td>Trừ: Chi đầu tư tài sản cố định (CapEx)</td><td class="text-neg">-9,0</td><td>-5%</td><td>Chỉ bằng 3% doanh thu 9T - vẫn nhẹ tài sản cố định</td></tr>
+              <tr><td><strong>Dòng tiền Tự do (FCF 9T FY27)</strong></td><td><strong>113,7</strong></td><td><strong>69%</strong></td><td>Tỷ lệ OCF/LN giảm từ 88% (FY25) &amp; 86% (FY26) xuống 67%</td></tr>
+              <tr><td>Trừ: Đầu tư ròng vào cổ phần hệ sinh thái</td><td class="text-neg">-48,6</td><td>-30%</td><td>Mua cổ phần trực tiếp tại các khách hàng và đối tác AI</td></tr>
+              <tr class="row-highlight"><td>Tiền mặt Thực sự Tự do cho Cổ đông</td><td class="text-warn">65,1</td><td class="text-warn">40%</td><td>Cứ $100 lợi nhuận chuẩn hóa chỉ còn $40 tiền tự do thuần</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Trong 9 tháng, NVIDIA tạo ra <strong>122,7 tỷ USD</strong> dòng tiền hoạt động (OCF) nhưng đã chi <strong>73,5 tỷ USD</strong> mua lại cổ phiếu và cổ tức (~60%), <strong>48,6 tỷ USD</strong> đầu tư vào hệ sinh thái (~40%) và <strong>15 tỷ USD</strong> cho tài sản cố định cùng M&amp;A. Tổng tiền chi ra vượt quá dòng tiền tạo ra là nguyên nhân buộc công ty phải <strong>phát hành 25 tỷ USD trái phiếu</strong> vào tháng 6/2026 dù hoạt động kinh doanh tạo hơn 110 tỷ USD tiền mặt tự do.
+        </p>
+
+        <h3>2.2. Phình to Bảng Cân đối, Cam kết Ngoại bảng 518 Tỷ USD &amp; Tài trợ Vòng tròn</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Khoản mục Tài sản / Nghĩa vụ (Tỷ USD)</th>
+                <th>01/2026 (Cuối FY26)</th>
+                <th>10/2026 (Q3 FY27)</th>
+                <th>Tốc độ Mở rộng</th>
+                <th>Chi tiết Rủi ro Tập trung &amp; Thời hạn</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu một quý</strong></td><td>68,1</td><td>115,8</td><td>1,7x</td><td>Quy mô bán hàng tăng mạnh làm nền quy chiếu</td></tr>
+              <tr><td><strong>Phải thu khách hàng (AR)</strong></td><td>38,5</td><td>81,0</td><td class="text-warn"><strong>2,1x</strong></td><td><strong>DSO tăng từ 45 lên 64 ngày</strong> sau 2 quý; 2 KH chiếm 35% (18% &amp; 17%)</td></tr>
+              <tr><td><strong>Tồn kho (Inventory)</strong></td><td>21,4</td><td>39,7</td><td class="text-warn"><strong>1,9x</strong></td><td>Riêng nguyên liệu tăng 4,2 lần từ 3,8 tỷ lên <strong>15,8 tỷ USD</strong></td></tr>
+              <tr><td><strong>Cổ phần khách hàng &amp; đối tác</strong></td><td>35,1</td><td>109,7</td><td class="text-neg"><strong>3,1x</strong></td><td>Riêng OpenAI chiếm 30 tỷ USD; tổng ~110 tỷ USD cuối Q3</td></tr>
+              <tr><td><strong>Nợ vay tài chính</strong></td><td>8,5</td><td>32,4</td><td class="text-neg"><strong>3,8x</strong></td><td>Phát hành 25 tỷ USD trái phiếu tháng 6/2026; tiền mặt &amp; trái phiếu 53,5 tỷ USD</td></tr>
+              <tr><td><strong>Cam kết cung ứng (Ngoại bảng)</strong></td><td>95,2</td><td>390,0</td><td class="text-neg"><strong>4,1x</strong></td><td>Tăng 7,8 lần trong 1 năm; riêng <strong>203 tỷ USD</strong> đến hạn trong FY2028</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Tổng cam kết tương lai lên tới 518 tỷ USD:</strong> Gồm <strong>390 tỷ USD</strong> mua linh kiện và công suất đóng gói/HBM4, <strong>74 tỷ USD</strong> thuê trung tâm dữ liệu chưa bắt đầu (kỳ hạn tới 20 năm), <strong>28 tỷ USD</strong> dịch vụ đám mây, <strong>20 tỷ USD</strong> cam kết đầu tư cổ phần chưa giải ngân và <strong>6 tỷ USD</strong> chi đầu tư. Khi thiếu nguồn cung, đây là lợi thế khóa chặt vật tư; nhưng nếu nhu cầu đảo chiều, cam kết sẽ biến thành tồn kho (năm 2022 từng phải trích lập hơn 2 tỷ USD khi cam kết chỉ quanh 10 tỷ USD).</li>
+          <li><strong>Quy mô tài trợ vòng tròn (Circular Financing) ~280 tỷ USD:</strong> Tính đến 25/10/2026, NVIDIA đang đặt vào hệ sinh thái <strong>110 tỷ USD cổ phần</strong>, <strong>20 tỷ USD cam kết góp vốn</strong>, <strong>118 tỷ USD bảo lãnh tối đa</strong> và <strong>32 tỷ USD thỏa thuận bao tiêu công suất</strong> cho các neocloud - tổng quy mô gấp 1,5 lần doanh thu năm hóa của cả nhóm ACIE và gấp 5 lần lượng tiền mặt và trái phiếu công ty đang nắm giữ.</li>
+          <li><strong>Xu hướng suy giảm hiệu quả vốn biên (ROIC):</strong> Vốn sử dụng tăng 2,1 lần (từ 116 tỷ lên 246 tỷ USD). Dù ROIC chỉ tính vốn hoạt động vẫn đạt <strong>204%</strong> và ROIC tính cả vốn hệ sinh thái đạt <strong>119%</strong>, tỷ suất <strong>ROIC biên trên mỗi đô la vốn mới bỏ thêm đã giảm về 83%</strong>.</li>
+        </ul>
+
+        <!-- DIAGRAM 3 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 3 / Chất lượng Tiền mặt 9T FY27, Bảng Cân đối &amp; ROIC</div>
+              <h4 class="diagram-title">Thác Tiền mặt 9T FY27 ($183,3B → $65,1B Thực sự Tự do) · Cam kết $518B &amp; ROIC Biên 83%</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d3','nvidia-cashflow-balancesheet.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d3','nvidia-cashflow-balancesheet.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3 -->
+      <section id="sec-3" class="section-card">
+        <h2>3. Chiến lược Tháng 11/2026: Khủng hoảng CEO 11 Ngày, Kiến trúc Rubin &amp; Xuất khẩu</h2>
+
+        <h3 id="sec-3-1">3.1. Cú sốc Quản trị Lịch sử: 11 Ngày Vắng Jensen Huang (12/11 - 23/11/2026)</h3>
+        <ul>
+          <li><strong>Diễn biến thị trường cực đoan:</strong> Sau khi CEO <strong>Jensen Huang</strong> rời ghế vì vụ việc cá nhân (công bố 12/11, CFO <strong>Colette Kress</strong> tạm quyền) và Chủ tịch HĐQT phát biểu rằng ông sẽ không được mời quay lại, cổ phiếu mất 40% từ đỉnh dù 5 ngày sau (17/11) công ty công bố quý kinh doanh tốt nhất lịch sử ($115,84B), rơi chạm đáy <strong>$124,50</strong> (20/11). Chỉ 6 ngày sau, vào <strong>23/11/2026</strong>, HĐQT nhất trí mời ông trở lại sau các đảm bảo an ninh quốc gia từ chính phủ Mỹ, kích hoạt phiên tăng hơn 30% trước khi ổn định quanh $150,49 ngày 27/11.</li>
+          <li><strong>Nền tảng quan hệ cá nhân suốt 30 năm:</strong> Mạng lưới đối tác cung ứng tại Đài Loan và Hàn Quốc (TSMC, Quanta, Foxconn, SK hynix, Samsung...) vận hành mạnh mẽ dựa trên sự tin cậy trực tiếp với cá nhân Jensen Huang - từ lịch sử hợp tác năm 1998 với Morris Chang tại TSMC (nơi nhiều thỏa thuận nguồn cung không dựa vào hợp đồng cứng) đến việc thúc đẩy SK hynix rút ngắn 6 tháng tiến độ HBM năm 2024. Tín hiệu báo Đài Loan đưa tin đối tác đúc chip bắt đầu yêu cầu trả tiền trước ngay khi ông rời ghế cho thấy mức độ nhạy cảm tức thì của chuỗi cung ứng.</li>
+          <li><strong>Lỗ hổng cấu trúc cần cải tổ:</strong> Một tập đoàn quy mô nhiều nghìn tỷ đô la vẫn vận hành phẳng với <strong>60 trưởng bộ phận báo cáo trực tiếp cho CEO</strong>, thiếu kế hoạch kế nhiệm và thiếu hợp đồng ràng buộc pháp lý chuẩn hóa. Moody's đã hạ triển vọng tín nhiệm; cuộc điều tra độc lập của HĐQT vẫn tiếp diễn, kèm lịch <strong>điều trần Quốc hội Mỹ</strong> (01/12 Jensen điều trần kín, 02/12 luật sư trưởng Teter, 03/12 Jensen điều trần mở có truyền hình).</li>
+        </ul>
+
+        <h3 id="sec-3-2">3.2. Kiến trúc Hệ thống Vera Rubin, Chuỗi Cung ứng &amp; Kiểm soát Xuất khẩu</h3>
+        <ul>
+          <li><strong>Từ bán chip sang bán cả "nhà máy AI" giải bài toán KV cache:</strong> Vera Rubin giải quyết điểm nghẽn chuyển dịch từ tính toán sang bộ nhớ (pha decode kéo dài ngữ cảnh cho AI agent). Mỗi GPU mang <strong>288 GB HBM4</strong> (băng thông <strong>22 TB/s</strong>, gấp 2,8 lần Blackwell), kết nối nội tủ 72 GPU qua <strong>NVLink 6</strong>, liên tủ qua Ethernet <strong>Spectrum-X quang học</strong>, CPU <strong>Vera</strong> điều phối, tủ <strong>BlueField-4</strong> lưu trữ KV cache và tủ <strong>Groq LPX</strong> chuyên trị tác vụ phản hồi độ trễ thấp. Đồng thời <strong>NVLink Fusion</strong> mở cổng kết nối giúp thu tiền hạ tầng ngay cả khi khách hàng dùng bộ xử lý tự thiết kế cho tác vụ suy luận đại trà.</li>
+          <li><strong>Rủi ro vật lý tại TSMC CoWoS-L:</strong> Toàn bộ silicon cao cấp vẫn phụ thuộc khâu đóng gói <strong>CoWoS-L</strong> tại Đài Loan. Bản <strong>Rubin Ultra</strong> 4-die (mục tiêu cuối 2027) gặp lỗi cong vênh chất nền (substrate warpage) giữa năm 2026, buộc NVIDIA phải tái thiết kế thu gọn còn 1/2 diện tích để bảo toàn tỷ lệ đạt chuẩn (yield), đồng thời mở rộng chuỗi cung ứng HBM4 (SK hynix, Samsung, Micron) và chất nền/OSAT (Ibiden, Kinsus, SEMCO, Amkor, SPIL, KYEC).</li>
+          <li><strong>Bức tranh Trung Quốc &amp; Đông Nam Á:</strong> NVIDIA báo cáo doanh thu theo trụ sở khách hàng (khi chuyển từ nơi xuất hóa đơn sang trụ sở, tỷ trọng Singapore ~18% năm FY25 biến mất và Trung Quốc tăng từ 13% lên ~19%). Trong Q3 FY27, khách hàng trụ sở Trung Quốc đóng góp <strong>11,05 tỷ USD</strong> (<strong>9,5%</strong> doanh thu), gồm 2,4 tỷ USD chip Hopper có phép (nay đã ngừng) và 8,65 tỷ USD từ gaming, networking, ô tô cùng cụm máy đặt ngoài lãnh thổ. Tháng 11 ghi nhận chuỗi siết chặt thực tế: Bộ Tư pháp Mỹ điều tra khách hàng Megaspeed tại Singapore (chưa có cáo buộc sai phạm đối với NVIDIA hay ông Huang), Bộ Thương mại áp giấy phép chip AI vào Singapore, Malaysia, Indonesia, Thái Lan và Brazil từ <strong>19/11</strong>, buộc NVIDIA yêu cầu tạm dừng giao máy chủ sang 4 quốc gia Đông Nam Á.</li>
+        </ul>
+
+        <!-- DIAGRAM 4 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 4 / Kiến trúc Vera Rubin, Chuỗi Cung ứng &amp; Năng lượng</div>
+              <h4 class="diagram-title">4 Tầng Công nghệ: Vật liệu TSMC/HBM4 → Silicon Vera Rubin → Hệ sinh thái Mạng → Hiệu suất GW &amp; Jevons</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d4','nvidia-roadmap-supplychain.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d4','nvidia-roadmap-supplychain.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4 -->
+      <section id="sec-4" class="section-card">
+        <h2>4. Định giá 2027-2030, Stress Test 3 Lớp &amp; Bộ Mô Phỏng Tương Tác FY2028E</h2>
+
+        <h3>4.1. Dự phóng Kịch bản Cơ sở (Base Case - Hạ cánh có Kiểm soát)</h3>
+        <p>
+          Mô hình dựng doanh thu theo 3 nhóm khách hàng, giả định tăng trưởng FY2028 đạt <strong>71%</strong> (thận trọng dưới mức hướng dẫn 75%), tăng trưởng giảm dần từ FY2029 khi nhóm khách hàng đám mây hấp thụ công suất đã đầu tư, doanh thu từ Hyperscalers điều chỉnh -3% trong FY2030 do xu hướng tự tối ưu phần cứng nội bộ cho suy luận đại trà, biên gộp trượt dần về <strong>69,0%</strong> vào FY2031 và 85% dòng tiền còn lại dùng để mua lại cổ phiếu (giảm số cổ phiếu lưu hành từ 23,3 tỷ về 19,8 tỷ). Dòng tiền tự do còn lại sau đầu tư hệ sinh thái năm FY2028 đạt <strong>329 tỷ USD</strong> (<strong>$14,14/cp</strong>, tương đương lợi suất tiền mặt <strong>9,1%</strong> tại $150,49).
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Chỉ tiêu Dự phóng (Base Case)</th>
+                <th>FY2027E</th>
+                <th>FY2028E</th>
+                <th>FY2029E</th>
+                <th>FY2030E</th>
+                <th>FY2031E</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu Hợp nhất (Tỷ USD)</strong></td><td>424</td><td><strong>725</strong></td><td>832</td><td>849</td><td>904</td></tr>
+              <tr><td><strong>Tăng trưởng Doanh thu</strong></td><td class="text-pos">+96%</td><td class="text-pos">+71%</td><td>+15%</td><td>+2%</td><td>+6%</td></tr>
+              <tr><td><strong>Biên Lợi nhuận Gộp</strong></td><td>73,90%</td><td>72,50%</td><td>71,00%</td><td>69,50%</td><td>69,00%</td></tr>
+              <tr><td><strong>Lợi nhuận Ròng (Tỷ USD)</strong></td><td>233</td><td><strong>392</strong></td><td>442</td><td>437</td><td>461</td></tr>
+              <tr><td><strong>Số cổ phiếu pha loãng (Tỷ)</strong></td><td>-</td><td>23,3</td><td>22,0</td><td>20,8</td><td>19,8</td></tr>
+              <tr class="row-highlight"><td>EPS Dự phóng ($)</td><td>$9,62</td><td>$16,86</td><td>$20,08</td><td>$20,98</td><td>$23,34</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>4.2. Phân bổ 3 Kịch bản Xác suất &amp; Định giá Ngược đến Năm 2030</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản (Trọng số Xác suất)</th>
+                <th>EPS FY28E</th>
+                <th>P/E 12T</th>
+                <th>Mục tiêu 12 Tháng</th>
+                <th>LN Ròng 2030</th>
+                <th>Giá cuối 2030</th>
+                <th>Giá trị Hợp lý Hôm nay (Chiết khấu 10%/năm)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Bear (30%)</strong> - <em>Tắc vốn, dồn tồn kho</em></td><td>$15,22</td><td>9x</td><td class="text-neg">$136,98 (-9%)</td><td>$255 tỷ</td><td>$131</td><td class="text-neg">$88 (-42%)</td></tr>
+              <tr class="row-highlight"><td>Base (45%) - <em>Hạ cánh có kiểm soát</em></td><td>$16,86</td><td>13x</td><td class="text-pos">$219,18 (+46%)</td><td>$461 tỷ</td><td>$327</td><td class="text-pos">$220 (+46%)</td></tr>
+              <tr><td><strong>Bull (25%)</strong> - <em>Agent &amp; Rubin giữ nhịp</em></td><td>$18,87</td><td>16x</td><td class="text-pos">$301,92 (+101%)</td><td>$662 tỷ</td><td>$535</td><td class="text-pos">$360 (+139%)</td></tr>
+              <tr><td><strong>Kỳ vọng theo Xác suất (100%)</strong></td><td>-</td><td>-</td><td class="text-pos"><strong>~$215 (+43%)</strong></td><td><strong>$450 tỷ</strong></td><td>-</td><td class="text-pos"><strong>~$215 (+43%)</strong> <em>(~$5,2T vốn hóa)</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <ul>
+          <li><strong>Góc nhìn Định giá Ngược tại $150,49:</strong> Để đạt mức sinh lời 10%/năm tới cuối năm 2030 (giá cần đạt $224 tại P/E cuối kỳ 14x), mức giá hôm nay chỉ đòi hỏi EPS năm 2030 ở mức <strong>$15,99</strong> - tương đương <strong>316 tỷ USD lợi nhuận ròng</strong>, thấp hơn gần 20% mức dự kiến của ngay năm FY2028. Nói cách khác, thị trường hiện đang mặc định FY2028 là đỉnh chu kỳ rồi lao dốc sâu. (Tham khảo đồng thuận Phố Wall 12 tháng vẫn neo vùng $242,43 - $248,43).</li>
+          <li><strong>Kiểm tra Sức chịu đựng 3 lớp (Stress Test EPS FY2028E):</strong> Khởi đầu từ EPS Base <strong>$16,86</strong> (vốn đã đưa chip Data Center trực tiếp tại Trung Quốc về 0), khi lần lượt trừ <strong>-$0,83</strong> (mất thêm 50% doanh thu Trung Quốc &amp; Đông Nam Á, tức 4,4% tổng DT), trừ <strong>-$0,95</strong> (Hyperscale giảm thêm 5% doanh thu &amp; biên gộp giảm thêm 2 điểm %) và trừ <strong>-$2,04</strong> (cắt 25% nhu cầu nhóm ACIE sống nhờ vốn ngoài), EPS cốt lõi còn lại vẫn đạt <strong>$13,04</strong>. Tại giá $150,49, P/E trên nền đã trừ sạch rủi ro chu kỳ này chỉ là <strong>11,5x</strong> (tương đương $170 ở 13x và $117 ở 9x). Nếu xảy ra rủi ro đuôi <strong>điều chỉnh lại BCTC (Restatement)</strong>, ước tính sơ bộ EPS <strong>$11,00</strong> × P/E <strong>8x</strong> = <strong>$88 (-42%)</strong>.</li>
+        </ul>
+
+        <!-- DIAGRAM 5 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ 5 / Biến động Giá Tháng 11 &amp; Stress Test 3 Lớp EPS FY2028E</div>
+              <h4 class="diagram-title">Cú sốc CEO 11 Ngày ($243,37 → $124,50 → $150,49) &amp; Thác Stress Test ($16,86 → $13,04 | P/E 11,5x)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d5','nvidia-ceo-crisis-valuation.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d5','nvidia-ceo-crisis-valuation.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+
+        <!-- INTERACTIVE SIMULATOR -->
+        <div id="sim-stress" class="sim-box">
+          <div class="sim-header">
+            <div>
+              <div class="diagram-tag">4.4. Bộ Mô phỏng Tương tác Định giá &amp; Stress Test</div>
+              <h4 class="diagram-title">Điều chỉnh Tham số Rủi ro → EPS FY2028E, P/E Ẩn &amp; Giá Mục tiêu NVDA</h4>
+            </div>
+            <div class="actions">
+              <button id="btn-lock-sim" class="btn" type="button">Khóa thông số nền</button>
+              <button id="btn-reset-sim" class="btn btn-primary" type="button">Khôi phục mặc định</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <button class="btn sim-preset-btn" data-preset="base" type="button">Kịch bản Base ($16,86 | 13x)</button>
+            <button class="btn sim-preset-btn" data-preset="stress3" type="button">Stress 3 Lớp ($13,04 | 11,5x)</button>
+            <button class="btn sim-preset-btn" data-preset="stress-heavy" type="button">Stress Nặng ($13,04 | 9x)</button>
+            <button class="btn sim-preset-btn" data-preset="restatement" type="button">Kịch bản Restatement ($11,00 | 8x)</button>
+          </div>
+
+          <div class="sim-grid">
+            <div class="sim-field">
+              <label for="sim-base-eps">
+                <span>EPS nền FY2028E ($)</span>
+                <span id="lbl-base-eps">$16,86</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-base-eps" type="range" min="10.00" max="20.00" step="0.01" value="16.86" />
+                <input id="sim-base-eps" class="sim-num" type="number" min="5" max="30" step="0.01" value="16.86" />
+              </div>
+              <small>Mặc định $16,86 (Base) hoặc thử $11,00 (Restatement). Bị khóa khi bật "Khóa thông số nền".</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-price">
+                <span>Thị giá NVDA hiện tại ($)</span>
+                <span id="lbl-price">$150,49</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-price" type="range" min="80" max="250" step="0.01" value="150.49" />
+                <input id="sim-price" class="sim-num" type="number" min="20" max="500" step="0.01" value="150.49" />
+              </div>
+              <small>Thị giá tham chiếu để tính P/E ẩn và tiềm năng tăng/giảm (%). Bị khóa khi bật "Khóa thông số nền".</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-cn-pct">
+                <span>Cắt giảm DT Trung Quốc &amp; ĐNÁ còn lại (%)</span>
+                <span id="lbl-cn-eps" class="text-neg">-$0,83</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-cn-pct" type="range" min="0" max="100" step="5" value="50" />
+                <input id="sim-cn-pct" class="sim-num" type="number" min="0" max="100" step="1" value="50" />
+              </div>
+              <small>Mất 50% phần doanh thu còn lại tại TQ &amp; ĐNÁ tương ứng -$0,83 EPS (100% = -$1,66 EPS).</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-gm-bps">
+                <span>Nén Biên gộp thêm (bps)</span>
+                <span id="lbl-gm-eps" class="text-neg">-$0,52</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-gm-bps" type="range" min="0" max="400" step="25" value="200" />
+                <input id="sim-gm-bps" class="sim-num" type="number" min="0" max="600" step="10" value="200" />
+              </div>
+              <small>Độ nhạy $0,26 EPS cho mỗi 100 bps (1 điểm %) biên gộp dịch chuyển trong FY2028.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-hs-pct">
+                <span>Hụt nhu cầu Hyperscalers thêm (%)</span>
+                <span id="lbl-hs-eps" class="text-neg">-$0,43</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-hs-pct" type="range" min="0" max="15" step="1" value="5" />
+                <input id="sim-hs-pct" class="sim-num" type="number" min="0" max="30" step="0.5" value="5" />
+              </div>
+              <small>Kết hợp với 200 bps biên gộp: -5% Hyperscale (-$0,43) + -200 bps GM (-$0,52) = -$0,95 EPS.</small>
+            </div>
+
+            <div class="sim-field">
+              <label for="sim-acie-pct">
+                <span>Cắt giảm nhu cầu nhóm ACIE (%)</span>
+                <span id="lbl-acie-eps" class="text-neg">-$2,04</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-acie-pct" type="range" min="0" max="50" step="5" value="25" />
+                <input id="sim-acie-pct" class="sim-num" type="number" min="0" max="100" step="1" value="25" />
+              </div>
+              <small>Cắt 25% nhu cầu từ neoclouds &amp; phòng thí nghiệm AI dùng vốn ngoài tương ứng -$2,04 EPS.</small>
+            </div>
+
+            <div class="sim-field" style="grid-column: 1 / -1;">
+              <label for="sim-pe">
+                <span>Bội số P/E Mục tiêu 12 Tháng (lần)</span>
+                <span id="lbl-pe">13,0x</span>
+              </label>
+              <div class="sim-row">
+                <input id="rng-pe" type="range" min="7.0" max="18.0" step="0.5" value="13.0" />
+                <input id="sim-pe" class="sim-num" type="number" min="5" max="25" step="0.1" value="13.0" />
+              </div>
+              <small>Base: 13x | Trung bình Stress 3 lớp: 11,5x | Bear: 9x | Restatement: 8x | Bull: 16x.</small>
+            </div>
+          </div>
+
+          <div class="sim-kpis">
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">EPS FY28E Điều chỉnh</div>
+              <div id="kpi-eps" class="sim-kpi-val">$13,04</div>
+              <div id="kpi-eps-sub" class="sim-kpi-sub">Tổng mức trừ: -$3,82</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">P/E Ẩn tại Thị giá</div>
+              <div id="kpi-pe" class="sim-kpi-val">11,54x</div>
+              <div id="kpi-pe-sub" class="sim-kpi-sub">Tại giá $150,49</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Giá Mục tiêu 12T</div>
+              <div id="kpi-target" class="sim-kpi-val">$169,52</div>
+              <div id="kpi-target-sub" class="sim-kpi-sub">EPS × P/E mục tiêu 13,0x</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-label">Tiềm năng Tăng / Giảm</div>
+              <div id="kpi-upside" class="sim-kpi-val text-pos">+12,6%</div>
+              <div id="kpi-upside-sub" class="sim-kpi-sub">Chênh lệch với $150,49</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SECTION 5 -->
+      <section id="sec-5" class="section-card">
+        <h2>5. Rủi ro Sổ sách 10-Q, Pháp lý &amp; Ma trận 6 Rủi ro Tồn đọng</h2>
+        <p>Tổng hợp cho thấy 4 rủi ro cấu trúc dài hạn (xây thừa 2026-2027, giới hạn điện, áp lực lên biên gộp, địa chính trị Trung Quốc-Đông Nam Á) nay đi kèm 2 rủi ro nội tại mới về quản trị và sổ sách:</p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Rủi ro Tồn đọng Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Sự kiện &amp; Chỉ báo Cảnh báo Cần Theo dõi (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>R1</strong></td><td><strong>Sổ sách 10-Q (Hạn 04/12) &amp; Điều tra SEC / CA AG</strong></td><td class="text-neg"><strong>Cực cao | Ngay tức thì</strong></td><td>10-Q chưa nộp tới 27/11; SEC &amp; Tổng chưởng lý California rà soát kế toán; Mark Stevens bán 947 triệu USD ngoài kế hoạch tháng 9 (còn giữ &gt;26M cp).</td></tr>
+              <tr><td><strong>R2</strong></td><td><strong>Quản trị hậu Khủng hoảng 11 Ngày &amp; Điều trần 01-03/12</strong></td><td class="text-neg"><strong>Rất cao | Ngắn hạn</strong></td><td>Chưa có kế hoạch kế nhiệm cho cấu trúc 60 đầu mối báo cáo trực tiếp; Moody's hạ triển vọng tín nhiệm; điều tra độc lập HĐQT &amp; xử lý sự vụ cá nhân chưa đóng.</td></tr>
+              <tr><td><strong>R3</strong></td><td><strong>Tài trợ Vòng tròn 280 tỷ USD &amp; Vốn Khách hàng</strong></td><td class="text-neg"><strong>Cao | Trung hạn</strong></td><td>Hyperscalers chi CapEx Q3 đạt 237 tỷ USD (115% OCF tại 4 hãng lớn); OpenAI dự kiến đốt 278 tỷ USD tới 2030; DSO tăng lên 64 ngày (cảnh báo nếu &gt;70 ngày); cam kết cung ứng 390 tỷ USD.</td></tr>
+              <tr><td><strong>R4</strong></td><td><strong>Nén Biên gộp 71-72% &amp; Kỹ thuật Rubin Ultra</strong></td><td class="text-warn"><strong>Cao | Ngắn-Trung hạn</strong></td><td>Chi phí bộ nhớ/lưu trữ Rubin 3,2 triệu USD/tủ; lỗi cong vênh đế CoWoS-L khiến Rubin Ultra thu gọn 1/2 diện tích; cảnh báo nếu biên gộp thủng 70% hoặc giá GPU thứ cấp rơi &gt;20%.</td></tr>
+              <tr><td><strong>R5</strong></td><td><strong>Kiểm soát Xuất khẩu Trung Quốc &amp; Đông Nam Á</strong></td><td class="text-neg"><strong>Cao | Ngắn-Trung hạn</strong></td><td>Quy định giấy phép 19/11 cho 5 nước (Singapore, Malaysia, Indonesia, Thái Lan, Brazil); điều tra Megaspeed (DOJ); mất dấu chân kỹ sư phần mềm tại thị trường Trung Quốc.</td></tr>
+              <tr><td><strong>R6</strong></td><td><strong>Đơn chuỗi TSMC Đài Loan &amp; Giám sát Độc quyền DOJ</strong></td><td class="text-warn"><strong>Trung-Cao | Dài hạn</strong></td><td>Mọi chip AI phải qua đóng gói CoWoS-L tại Đài Loan; DOJ soi xét mức độ gắn kết phần cứng mạng, GPU và hệ sinh thái CUDA.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- DIAGRAM 6 -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--error)">Sơ đồ 6 / Ma trận Rủi ro Sổ sách, Quản trị &amp; Chu kỳ (Cập nhật 29/11/2026)</div>
+              <h4 class="diagram-title">Bản đồ 6 Rủi ro Tồn đọng Trọng yếu (R1-R6) &amp; Ngưỡng Cảnh báo Định lượng</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-d6','nvidia-risk-matrix-nov2026.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-d6','nvidia-risk-matrix-nov2026.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6 -->
+      <section id="sec-6" class="section-card">
+        <h2>6. Bình luận Độc lập, Phản biện Chuyên sâu &amp; Kỷ luật Hành động</h2>
+        <div class="callout callout-warn">
+          <strong>Nhận định Trung tâm tại $150,49:</strong> Ở mức <strong>11,5x EPS Stress Test ($13,04)</strong>, người mua đang được trả công rất xứng đáng cho rủi ro chu kỳ kinh doanh và biên lợi nhuận; nhưng thị trường chưa có công cụ định giá cho <strong>rủi ro sổ sách (10-Q trước 04/12)</strong> vì đây là biến cố nhị phân mang tính bất đối xứng cao. Một bản 10-Q sạch sẽ giải tỏa tâm lý mạnh hơn bất kỳ thông số hiệu năng phần cứng nào.
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--error);">
+            <h4>1. Cảnh giác "Rủi ro Cộng hưởng Phi tuyến" (Wrong-Way Risk)</h4>
+            <p>Phép kiểm tra sức chịu đựng 3 lớp (-$0,83, -$0,95, -$2,04) giả định các biến cố tác động độc lập lên báo cáo kết quả kinh doanh. Trên thực tế, bảng cân đối của NVIDIA đang mang đặc tính <strong>rủi ro thuận chiều</strong> rất rõ.</p>
+            <p>Nếu dòng vốn vào nhóm neoclouds và phòng thí nghiệm AI bị thắt lại khiến nhu cầu ACIE giảm 25%, cú đánh sẽ lan đồng thời sang bảng cân đối: khoản phải thu <strong>81 tỷ USD</strong> (DSO 64 ngày) đối mặt trích lập dự phòng, danh mục cổ phần <strong>109,7 tỷ USD</strong> suy giảm giá trị kéo tụt lợi nhuận GAAP, còn một phần trong <strong>150 tỷ USD</strong> bảo lãnh và bao tiêu có thể kích hoạt nghĩa vụ tiền mặt đúng lúc công ty bị khóa bởi <strong>203 tỷ USD</strong> hợp đồng mua linh kiện đến hạn trong FY2028.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--warning);">
+            <h4>2. Chất lượng thực sự của gói Buyback 227,3 tỷ USD</h4>
+            <p>Kịch bản Base kỳ vọng lượng cổ phiếu giảm đều từ 23,3 tỷ về 19,8 tỷ vào FY2031, đóng vai trò lực đẩy quan trọng giúp EPS tiếp tục tăng ngay cả khi tăng trưởng doanh thu chậm về 2-6%.</p>
+            <p>Tuy nhiên, dữ liệu 9T FY2027 chỉ ra rằng <strong>tiền thực sự tự do sau đầu tư hệ sinh thái chỉ còn 65,1 tỷ USD (40%)</strong>, không đủ bù đắp <strong>73,5 tỷ USD</strong> đã chi trả cho cổ đông, buộc công ty phát hành <strong>25 tỷ USD trái phiếu</strong> giữa lúc Moody's hạ triển vọng tín nhiệm. Nếu tỷ lệ chuyển hóa tiền mặt thuần không phục hồi lên trên 55-60%, dư địa thực thi gói buyback 227,3 tỷ USD mà không tăng đòn bẩy nợ sẽ bị thử thách.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--primary);">
+            <h4>3. Bản chất sự kiện nhị phân 10-Q (Hạn 04/12/2026)</h4>
+            <p>Khi cổ phiếu giao dịch dưới 9x lợi nhuận dự phóng FY2028, vận động ngắn hạn đang tách rời khỏi mô hình chiết khấu dòng tiền thông thường để chờ đợi một sự kiện pháp lý-kế toán cụ thể.</p>
+            <p>Điểm cốt lõi cần kiểm tra trong hồ sơ 10-Q trước hạn 04/12 không chỉ là có trễ hạn hay không, mà là <strong>thuyết minh chuẩn mực ghi nhận doanh thu</strong> đối với các khách hàng có nhận vốn góp hoặc bảo lãnh tài chính từ NVIDIA, cũng như cách kiểm toán viên phân loại rủi ro đối với <strong>118 tỷ USD bảo lãnh</strong> và <strong>32 tỷ USD bao tiêu</strong>. Bất kỳ lưu ý nhấn mạnh hay trì hoãn nào đều có thể đẩy định giá về kịch bản đuôi $88.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>4. Vết nứt quản trị kéo dài chiết khấu bội số P/E</h4>
+            <p>Sự trở lại của Jensen Huang giải tỏa ngay nguy cơ đứt gãy chuỗi cung ứng trong ngắn hạn, nhưng 11 ngày tháng 11 đã chấm dứt vĩnh viễn giả định về khả năng tự vận hành độc lập của bộ máy NVIDIA.</p>
+            <p>Chừng nào HĐQT chưa kiện toàn cấu trúc quản trị nhiều tầng (thay cho 60 báo cáo trực tiếp), chưa thiết lập lộ trình kế nhiệm công khai, chưa thể chế hóa các thỏa thuận cung ứng thành hợp đồng pháp lý chuẩn mực và chưa khép lại êm thấm cuộc điều tra nội bộ cùng vụ việc cá nhân, bội số P/E nhiều khả năng vẫn bị neo dưới mặt bằng 13-14x thay vì sớm quay lại vùng 25-40x.</p>
+          </div>
+        </div>
+
+        <h3>6.1. Lịch Theo dõi 4 Chất xúc tác &amp; Ngưỡng Định lượng Hành động</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mốc / Chỉ báo Theo dõi</th>
+                <th>Thời gian / Ngưỡng Đánh giá</th>
+                <th>Tín hiệu Tích cực (Mở khóa Giá trị)</th>
+                <th>Tín hiệu Tiêu cực (Kích hoạt Phòng thủ)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>1. Điều trần Quốc hội Mỹ</strong></td><td>01/12 (kín), 02/12 (luật sư), <strong>03/12 (mở)</strong></td><td>Cam kết kiểm soát chuỗi cung ứng rõ ràng, hạ nhiệt căng thẳng lưỡng đảng</td><td>Phát sinh áp lực trừng phạt mới hoặc kéo dài điều tra địa chính trị</td></tr>
+              <tr><td><strong>2. Nộp báo cáo 10-Q Q3 FY27</strong></td><td>Hạn chót <strong>04/12/2026</strong></td><td>Nộp đúng hạn, thuyết minh minh bạch các giao dịch hệ sinh thái, không restatement</td><td>Trễ hạn 04/12 hoặc điều chỉnh BCTC (nhắm về vùng rủi ro đuôi $88)</td></tr>
+              <tr><td><strong>3. Số ngày phải thu (DSO) &amp; Tiền tự do</strong></td><td>BCTC các quý kế tiếp</td><td>DSO hạ về dưới <strong>55 ngày</strong>; tiền tự do sau hệ sinh thái hồi lên <strong>&gt;50%</strong></td><td>DSO vượt <strong>70 ngày</strong> hoặc buộc tăng vay nợ để tài trợ buyback</td></tr>
+              <tr><td><strong>4. Giá GPU thứ cấp, Biên gộp &amp; Kênh TQ</strong></td><td>Q4 FY27 - Q1 FY28</td><td>Giá thứ cấp giữ ổn định; biên gộp Q1 <strong>≥72,5%</strong>; nối lại bán dòng chip cũ chính ngạch</td><td>Giá GPU thứ cấp rơi trên <strong>20%</strong> hoặc biên gộp thủng <strong>70%</strong></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout callout-ok">
+          <strong>Kỷ luật Giải ngân Thực chiến:</strong> Không giải ngân toàn bộ vị thế trước mốc <strong>04/12/2026</strong>. Việc chờ xác nhận từ phiên điều trần mở (03/12) và hồ sơ 10-Q sạch (04/12) mang lại tỷ lệ lợi ích trên rủi ro vượt trội: ngay cả khi cổ phiếu bật tăng 10-15% lên vùng $165-175 sau khi cởi trói nỗi lo sổ sách, mức P/E dự phóng ~10x FY28E vẫn giữ nguyên biên an toàn rộng hướng về vùng giá trị hợp lý $215-220; ngược lại, kỷ luật chờ đợi giúp tránh hoàn toàn rủi ro rơi bất đối xứng về vùng $88-117 nếu phát sinh trục trặc kế toán.
+        </div>
+      </section>
+
+      <!-- SECTION 7: 6-LEGEND VALUE INVESTING AUDIT -->
+      <section id="legend-audit" class="section-card">
+        <h2>7. Kiểm toán 6 Huyền thoại Đầu tư Giá trị (Legend Equity Audit)</h2>
+        <p>
+          Đánh giá <code>NVDA</code> tại <strong>$150,49</strong> (vốn hóa ~$3,63 nghìn tỷ, Trailing P/E 16,16x, FY28E P/E 8,9x) qua lăng kính độc lập của <strong>Benjamin Graham, Philip Fisher, Warren Buffett, Charlie Munger, Irving Fisher và Peter Lynch</strong> - tách bạch tuyệt đối số liệu thực chứng từ thông cáo kết quả Q3/thuyết minh CFO 9T FY27 (trước hạn nộp 10-Q 04/12/2026) khỏi giả định dự phóng và phản đề.
+        </p>
+
+        <h3>7.1. Tách bạch Kỷ luật: Sự thật (Filings) - Giả định (Assumptions) - Phản đề (Counter-thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Sự thật Đã Kiểm chứng (Earnings Release &amp; Thuyết minh 9T FY27)</th>
+                <th>Giả định Mô hình (Assumptions)</th>
+                <th>Phản đề &amp; Rủi ro Phủ quyết (Counter-thesis)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>KQKD &amp; Biên gộp:</strong> DT Q3 $115,84B (+103% YoY), DC $107,60B (Hyperscalers $60,1B +71%; ACIE $47,5B +195%; Vera Rubin ~$20B). Biên gộp Q3 74,8%, hướng dẫn Q4 lùi về <strong>71,0%-72,0%</strong> (-330 bps).</td>
+                <td>DT FY28E tăng +71% lên $725B (Base EPS $16,86), biên gộp giữ 72,5% FY28E trước khi hạ dần về 69,0% năm FY31E; buyback rút cổ phiếu từ 23,3B về 19,8B.</td>
+                <td>Nếu giá bộ nhớ HBM4 ($3,2M/tủ Rubin) và lỗi cong vênh CoWoS-L (Rubin Ultra thu gọn 1/2 diện tích) kéo biên gộp thủng 70%, mỗi 100 bps lấy đi $0,26 EPS FY28E.</td>
+              </tr>
+              <tr>
+                <td><strong>Bảng cân đối &amp; Tiền mặt 9T:</strong> OCF $122,7B, FCF $113,7B (69% LN chuẩn hóa $164,4B), nhưng trừ $48,6B đầu tư hệ sinh thái chỉ còn <strong>$65,1B (40%)</strong>; phát hành $25B trái phiếu (nợ lên $32,4B). AR $81,0B (DSO 45-&gt;64 ngày; 2 KH = 35%), Tồn kho NL tăng 4,2x lên <strong>$15,8B</strong>.</td>
+                <td>DSO hạ về dưới 55 ngày, chuyển hóa tiền mặt sau hệ sinh thái phục hồi lên &gt;50%, và gói buyback còn lại $227,3B được giải ngân từ FCF thực thay vì vay thêm nợ.</td>
+                <td>Hồ sơ 10-Q Q3 chưa nộp (hạn 04/12/26) giữa lúc SEC &amp; CA AG rà soát kế toán; tổng cam kết ngoại bảng <strong>$518B</strong> ($390B cung ứng) + tài trợ vòng tròn <strong>~$280B</strong> ($110B cổ phần, $118B bảo lãnh, $32B bao tiêu) tạo rủi ro cộng hưởng phi tuyến.</td>
+              </tr>
+              <tr>
+                <td><strong>Quản trị &amp; Địa chính trị:</strong> Khủng hoảng CEO 11 ngày (12/11-23/11), 60 báo cáo trực tiếp, không có kế hoạch kế nhiệm; Moody's hạ triển vọng tín nhiệm; điều trần Hạ viện 01-03/12; áp giấy phép 5 nước (19/11) &amp; điều tra Megaspeed.</td>
+                <td>Phiên điều trần mở 03/12 và 10-Q 04/12 khép lại êm thấm; P/E tái định giá lên 13x Base ($219,18) hoặc kỳ vọng xác suất ~$215 (+43%).</td>
+                <td>Trễ hạn 10-Q hoặc restatement đẩy EPS về $11,00 x 8x = <strong>$88 (-42%)</strong>; cắt 50% TQ/ĐNÁ, -5% Hyperscale, -2% GM, -25% ACIE kéo EPS về $13,04 (Stress Test).</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color: var(--c1);">
+            <h4>1. Benjamin Graham - Sống sót &amp; Kiểm toán Bảng cân đối (5,5/10)</h4>
+            <p><strong>Kiểm toán "Bộ xương" (Balance Sheet):</strong> Ở bề mặt, tiền mặt &amp; trái phiếu $53,5B ($97,7B nếu cộng $44,2B cổ phần khả mại) lớn hơn nợ vay $32,4B (tiền mặt ròng thuần ~$21,1B) và Trailing P/E 16,16x trông rất rẻ. Nhưng dưới kính hiển vi Graham, "bộ xương" đã biến đổi mạnh chỉ trong 9 tháng: Phải thu tăng 2,1x lên <strong>$81,0B</strong> (DSO vọt từ 45 lên 64 ngày; <strong>2 khách hàng chiếm 35%</strong>), Tồn kho nguyên vật liệu tăng <strong>4,2x lên $15,8B</strong> (tổng tồn kho $39,7B), nợ vay tăng 3,8x lên $32,4B sau đợt phát hành $25B trái phiếu, và ngoại bảng gánh <strong>$518B cam kết tương lai</strong> ($203B đến hạn ngay FY28).</p>
+            <p><strong>Kiểm toán "Dòng máu" (Earnings Quality):</strong> LN ròng GAAP 9T $183,3B chứa $25,5B lãi đầu tư cổ phần trước thuế ($18,9B sau thuế). Trong $164,4B LN chuẩn hóa, vốn lưu động ngốn -$51,2B và đầu tư cổ phần hệ sinh thái ngốn -$48,6B, khiến <strong>tiền mặt thực sự tự do chỉ còn $65,1B (40%)</strong>. Không đủ trả $73,5B buyback + cổ tức nên phải vay nợ đúng lúc Moody's hạ triển vọng tín nhiệm.</p>
+            <p><strong>Phán quyết Graham:</strong> Chưa thể gọi là "an toàn tuyệt đối" khi 10-Q chính thức chưa nộp trước hạn 04/12/2026 và SEC/Tổng chưởng lý California đang rà soát nghiệp vụ kế toán doanh thu hệ sinh thái. Kỷ luật Graham buộc phải chờ bản 10-Q sạch trước khi giải ngân lớn.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c2);">
+            <h4>2. Philip Fisher - Sức mạnh 5-10 Năm, R&amp;D &amp; Scuttlebutt (8,5/10)</h4>
+            <p><strong>Hiệu suất R&amp;D &amp; Đổi mới Kiến trúc:</strong> Chỉ với OpEx $9,20B (7,9% DT) và CapEx 3,8% DT trong Q3, NVIDIA duy trì chu kỳ 1 năm/kiến trúc vượt mọi đối thủ: doanh thu trên mỗi GW điện tăng từ $18B (Hopper) -&gt; $25B (Blackwell) -&gt; <strong>$40B/GW (Vera Rubin)</strong>; Rubin tạo lượng token/watt gấp 10x Blackwell, giải quyết bài toán KV cache qua 288GB HBM4 (22 TB/s), NVLink 6, Spectrum-X quang học, BlueField-4 và Groq LPX. <code>NVLink Fusion</code> cho phép thu tiền hạ tầng ngay cả khi Hyperscaler tự thiết kế chip suy luận.</p>
+            <p><strong>Lãnh đạo &amp; Độ sâu Tổ chức:</strong> Cú sốc 11 ngày tháng 11 phơi bày gót chân Achilles theo chuẩn Fisher: một tập đoàn $3,63T vẫn vận hành phẳng với <strong>60 trưởng bộ phận báo cáo trực tiếp cho Jensen Huang</strong>, không có kế hoạch kế nhiệm công khai và các thỏa thuận đúc chip lịch sử với Đài Loan thiếu ràng buộc cứng (đến mức đối tác đúc đòi trả tiền trước khi ông rời ghế). Việc HĐQT lập Ủy ban An ninh Quốc gia và cam kết điều trần Quốc hội 01-03/12 là bước sửa sai cần thiết.</p>
+            <p><strong>5 Câu hỏi Scuttlebutt (Phi MNPI):</strong> (1) <em>Khách hàng Hyperscalers/ACIE:</em> Chi phí điện và thời gian triển khai tủ rack lỏng NVL72 có khiến khách hàng kéo dài lịch nhận hàng sang FY28, và tỷ lệ dùng <code>TorchTPU</code>/TPU v8 hay Trainium cho suy luận đại trà tăng nhanh mức nào? (2) <em>Nhà cung ứng TSMC/HBM4:</em> Sau sự cố cong vênh đế CoWoS-L trên Rubin Ultra (phải thu gọn 1/2 diện tích), lộ trình khắc phục yield tại Đài Loan và đa dạng hóa SK hynix/Samsung/Micron có kịp Q4/FY28? (3) <em>Đối thủ (Broadcom/AMD):</em> Các đơn hàng Custom ASIC có đang thắng ở bài toán TCO suy luận dài hạn? (4) <em>Cựu nhân viên/Quản trị:</em> Sau khủng hoảng 11 ngày, cơ chế phân quyền dưới Jensen Huang có thực sự hình thành lớp lãnh đạo kế cận thay cho mô hình 60 báo cáo trực tiếp? (5) <em>Chuyên gia chuỗi cung ứng ĐNÁ:</em> Quy định giấy phép 19/11 tại 5 nước và điều tra Megaspeed ảnh hưởng thế nào tới giá thuê GPU thứ cấp (mục tiêu cảnh báo nếu rơi &gt;20%)?</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c3);">
+            <h4>3. Warren Buffett - Bộ lọc Kép, Hào Kinh tế &amp; Phân bổ Vốn (8,0/10)</h4>
+            <p><strong>Độ bền Hào Kinh tế (Lọc 1):</strong> Hào của NVIDIA không chỉ là con chip mà là <strong>ngăn xếp hệ thống 4 tầng</strong> (CUDA + NVLink 6 + Spectrum-X + chuỗi cung ứng TSMC/HBM4). Bằng chứng định lượng về sức mạnh định giá là nghịch lý Jevons 2026: dù giá token giảm 60%, lưu lượng qua OpenRouter tăng 35x, giá thuê Blackwell tăng &gt;60% và hợp đồng Hopper cũ vẫn gia hạn gấp đôi giá cũ - giúp ROIC vốn hoạt động đạt <strong>204%</strong> (và 119% nếu tính cả vốn hệ sinh thái).</p>
+            <p><strong>Kỷ luật Phân bổ Vốn (Lọc 2):</strong> Đây là điểm Buffett bắt đầu nhíu mày: mô hình từng "nhẹ tài sản, nhẹ vốn" nay đã chuyển sang <strong>"nhẹ tài sản nhưng nặng vốn"</strong> khi <strong>ROIC biên trên mỗi đô la vốn mới giảm về 83%</strong>. Việc rót $109,7B vào cổ phần khách hàng (như OpenAI $30B) + $150B bảo lãnh/bao tiêu tạo ra "tài trợ vòng tròn" ~$280B, đồng thời vay $25B trái phiếu để hỗ trợ trả $73,5B buyback/cổ tức (trong tổng hạn mức $227,3B còn lại) không tạo giá trị ròng nếu DSO tiếp tục phình lên 64 ngày.</p>
+          </div>
+
+          <div class="commentary-card" style="border-top-color: var(--c4);">
+            <h4>4. Charlie Munger - Đa ngành, Thiên kiến &amp; Đảo ngược (6,0/10)</h4>
+            <p><strong>Mô hình Đa ngành (Latticework):</strong> <em>Kinh tế học chu kỳ</em> (biên gộp lùi -330 bps xuống 71-72% khi chuyển sang Rubin); <em>Hệ thống &amp; Xác suất (Wrong-Way Risk)</em> (khi vốn vào neoclouds cạn, đồng loạt $81B AR, $109,7B cổ phần, $150B bảo lãnh/bao tiêu và $203B nghĩa vụ mua linh kiện FY28 cùng xấu đi một lúc); <em>Địa chính trị &amp; Tâm lý</em> (phụ thuộc 100% CoWoS-L Đài Loan và biến động xuất khẩu Mỹ-Trung-ĐNÁ).</p>
+            <p><strong>Thiên kiến Cần Cảnh giác:</strong> (1) <em>Thiên kiến Động cơ (Incentive-caused Bias):</em> Cấp vốn cho khách hàng mua chip giúp doanh thu tăng +103% YoY nhưng chuyển rủi ro sang bảng cân đối; (2) <em>Bằng chứng Xã hội &amp; Ngoại suy:</em> Mặc định tăng trưởng +103% kéo dài mãi mà bỏ qua việc Mark Stevens bán $947M ngoài kế hoạch tháng 9; (3) <em>Ảo giác P/E thấp:</em> Nhìn FY28E P/E 8,9x mà quên kiểm tra giả định biên gộp và DSO.</p>
+            <p><strong>Đảo ngược ("Điều gì đảm bảo Thất bại?") - 4 Lý do KHÔNG NÊN MUA:</strong></p>
+            <ul>
+              <li><strong>Lý do 1 (Sự kiện nhị phân 10-Q &amp; Điều tra SEC/CA AG):</strong> Trễ hạn nộp 10-Q sau 04/12/2026 hoặc phát sinh điều chỉnh BCTC (restatement) về ghi nhận doanh thu vòng tròn có thể kéo định giá về vùng đuôi <strong>$88 (-42%)</strong>.</li>
+              <li><strong>Lý do 2 (Sập bẫy Wrong-Way Risk $280B + $518B):</strong> Nếu nhóm ACIE ($47,5B Q3) hụt vốn ngoại, NVIDIA đồng thời kẹt $81B AR, suy giảm $109,7B cổ phần, kích hoạt $150B bảo lãnh/bao tiêu và gánh $203B hợp đồng cung ứng FY28.</li>
+              <li><strong>Lý do 3 (Vết nứt Quản trị &amp; Địa chính trị):</strong> Mô hình 60 đầu mối dưới một CEO từng khủng hoảng 11 ngày, điều trần Hạ viện 01-03/12 và lệnh siết xuất khẩu ĐNÁ 19/11 tạo mức chiết khấu P/E kéo dài.</li>
+              <li><strong>Lý do 4 (Nén Biên gộp &amp; Cạnh tranh ASIC/TorchTPU):</strong> Chi phí HBM4 $3,2M/tủ, lỗi CoWoS-L trên Rubin Ultra và xu hướng Hyperscalers (CapEx Q3 đạt 115% OCF) dịch chuyển sang chip tự thiết kế cho suy luận có thể kéo biên gộp thủng 70%.</li>
+            </ul>
+            <p><strong>Ngưỡng Phủ quyết Định lượng (Falsification Triggers):</strong> Cắt/đứng ngoài nếu: (a) trễ hạn 10-Q 04/12 hoặc có lưu ý kiểm toán; (b) DSO vượt <strong>70 ngày</strong> hoặc chuyển hóa tiền tự do giữ dưới 40%; (c) giá GPU thứ cấp giảm <strong>&gt;20%</strong> hoặc biên gộp thủng <strong>70%</strong>; (d) phát sinh chế tài mới sau điều trần 03/12. <strong>Chốt chặn:</strong> Không giải ngân hết trước 04/12/2026.</p>
+          </div>
+        </div>
+
+        <div class="callout callout-warn">
+          <strong>5. Irving Fisher - Toán học Hiện giá &amp; Khiêm tốn Dự báo (7,5/10):</strong> Theo định giá ngược tại $150,49, để đạt suất sinh lời 10%/năm tới cuối 2030 (giá $224 ở P/E 14x), thị trường chỉ yêu cầu EPS FY2030 đạt <strong>$15,99</strong> ($316B LN ròng) - thấp hơn ~20% so với Base EPS FY28E $16,86. Ngay cả trong Stress Test 3 lớp khắt khe (mất thêm 50% TQ/ĐNÁ, -5% Hyperscale, -200 bps GM, -25% ACIE), EPS FY28E vẫn còn <strong>$13,04</strong> (P/E ẩn 11,5x). Tuy nhiên, bài học Irving Fisher nhắc nhở rằng độ chính xác bảng tính đến năm 2030 ($450B LN ròng kỳ vọng xác suất) hoàn toàn vô nghĩa trước <strong>biến cố nhị phân kế toán 04/12/2026</strong> và độ nhạy $0,26 EPS cho mỗi 100 bps biên gộp. Chờ xác nhận 10-Q sạch ngày 04/12 biến rủi ro nhị phân thành biên an toàn thực chất hướng về $215-$220.
+        </div>
+
+        <div class="commentary-card" style="border-top-color: var(--c5); margin: 16px 0 20px;">
+          <h4>6. Peter Lynch - Phân loại 6 Nhóm, GARP/PEG &amp; 2-Minute Drill (8,0/10)</h4>
+          <p><strong>Phân loại Lynch: Fast Grower (mang Đuôi Chu kỳ Hạ tầng AI - Cyclical Tail):</strong> Doanh thu Q3 FY27 bùng nổ <strong>+103% YoY lên $115,84B</strong> (Data Center $107,60B +110% YoY; ACIE +195% YoY; lợi nhuận chuẩn hóa 12T tăng gấp đôi lên $203,4B), nhưng mang đặc tính chu kỳ CapEx phần cứng rõ nét (kịch bản Base dự phóng tăng trưởng giảm tốc từ +71% FY28E về +15% FY29E, +2% FY30E, cùng biên gộp Q4 lùi từ 74,8% xuống 71,0%-72,0%).</p>
+          <p><strong>Kiểm toán GARP &amp; PEG Ratio (Cảnh báo Bẫy Đỉnh Chu kỳ):</strong> Tại $150,49, Trailing P/E đạt <strong>16,16x</strong> và FY28E P/E chỉ <strong>8,9x</strong> (Stress Test EPS $13,04 là 11,5x). Nếu tính trên tăng trưởng EPS FY28E (+75%) hoặc CAGR EPS 4 năm FY27E-FY31E ($9,62 -&gt; $23,34, tức <strong>~24,8%/năm</strong>), <strong>PEG làm phẳng đạt ~0,36x - 0,65x</strong>. Tuy nhiên, Lynch cảnh báo kinh điển rằng <em>P/E và PEG thấp (8,9x) ở một cổ phiếu có đuôi Chu kỳ có thể là cái bẫy</em> nếu FY28E đánh dấu đỉnh CapEx của các Hyperscaler (hiện đã chi tới 115% OCF) và biên gộp trượt dưới 70% ($0,26 EPS mỗi 100 bps).</p>
+          <p><strong>2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> "Tôi sở hữu nhà cung cấp 'cuốc xẻng' AI thống trị toàn cầu (92,9% doanh thu Data Center, P/E FY28E 8,9x), đang chuyển từ bán chip sang bán cả nhà máy AI Vera Rubin ($40B/GW). Điều phải đúng là hồ sơ 10-Q nộp sạch hạn 04/12/2026 và tỷ lệ chuyển hóa tiền tự do thuần phục hồi từ 40% lên &gt;50%; điều phá vỡ luận điểm là vòng xoáy tài trợ vòng tròn ~$280B + cam kết ngoại bảng $518B đảo chiều nếu nhóm neocloud cạn vốn."</p>
+          <p><strong>Kiểm tra Diworsification, Tồn kho vs. Doanh thu &amp; Tiền mặt Ròng/CP:</strong> Điểm cảnh báo đỏ theo Lynch: dù tổng tồn kho tăng 1,9x ($21,4B -&gt; $39,7B) tương đương đà tăng doanh thu quý 1,7x, riêng <strong>tồn kho nguyên vật liệu đã tăng vọt 4,2x ($3,8B -&gt; $15,8B)</strong> và phải thu tăng 2,1x lên $81,0B (DSO 45 -&gt; 64 ngày). Ngoài ra, $48,6B chi cho cổ phần hệ sinh thái (tổng $109,7B) + $150B bảo lãnh/bao tiêu làm mờ ranh giới kinh doanh bán dẫn lõi. Tiền mặt &amp; trái phiếu ($53,5B) trừ nợ ($32,4B) chỉ còn <strong>~$21,1B tiền ròng thuần (~$0,87/cp)</strong> - rất mỏng so với giá $150,49 nhưng được hậu thuẫn bởi dư địa buyback $227,3B.</p>
+          <p><strong>Nguyên tắc Chốt lời / Thoát vị thế (Fast Grower + Cyclical Tail):</strong> Giảm tỷ trọng hoặc thoát nếu (1) tồn kho &amp; DSO (&gt;70 ngày) tiếp tục vượt tốc độ doanh thu trong khi giá thuê GPU thứ cấp rơi &gt;20%; (2) biên gộp thủng 70% do HBM4/CoWoS-L hoặc ASIC/TorchTPU; (3) 10-Q phát sinh restatement; hoặc (4) P/E mở rộng lại lên 25x-30x đúng lúc tăng trưởng FY29E hạ về một chữ số.</p>
+        </div>
+
+        <!-- DIAGRAM LEGEND: 6-LEGEND SCORECARD & MUNGER INVERSION -->
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag" style="color:var(--c4)">Sơ đồ 7 / Kiểm toán 6 Huyền thoại Đầu tư Giá trị (NVDA)</div>
+              <h4 class="diagram-title">Thẻ điểm 6 Huyền thoại (/10), Phân loại Peter Lynch, 4 Lý do Không Mua &amp; Ngưỡng Phủ quyết 10-Q</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','nvidia-6-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','nvidia-6-legends-audit.png')" type="button">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-subtle", "#f8fafc"),
+        bgPage: v("--bg-card", "#ffffff"),
+        border: v("--border-strong", "#cbd5e1"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        primary: v("--primary", "#1d4ed8"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bgPage}" stroke="${T.border}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function renderD1(T) {
+      const W = 1080, H = 530, scale = 2.60, topY = 82;
+      const segs = [
+        { name: "Data Center: Hyperscalers", val: 60.10, pct: "51,9%", yoy: "+71% YoY", col: T.c1, sub: "Khách hàng đám mây quy mô lớn mở rộng Blackwell Ultra & Vera Rubin" },
+        { name: "Data Center: ACIE", val: 47.50, pct: "41,0%", yoy: "+195% YoY", col: T.success, sub: "AI Clouds, Neoclouds, Chính phủ & Doanh nghiệp" },
+        { name: "Edge Computing (Gaming/Auto)", val: 8.24, pct: "7,1%", yoy: "Gaming, ProViz & Robot", col: T.c4, sub: "Bao gồm Gaming, ProViz, Ô tô & Robot" }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">NVIDIA Q3 FY27 - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT (ĐƠN VỊ: TỶ USD)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Công bố 17/11/2026 · Doanh thu $115,84B (+103% YoY) · Data Center $107,6B (92,9%) · Networking &gt;$21B · GAAP Biên ròng 56,4%</text>`;
+
+      const x1 = 235, wBar = 16, x2 = 425, x3 = 615, x4 = 805, x5 = 970;
+      const revH = 115.84 * scale;
+      let curY1 = topY + 12, curY2 = topY + 24;
+
+      segs.forEach(s => {
+        const h = s.val * scale, gap = 12;
+        const y1a = curY1, y1b = curY1 + h, y2a = curY2, y2b = curY2 + h;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${s.col}" fill-opacity="0.26" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(2) + 'B (' + s.pct + ' | ' + s.yoy + ') - ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${s.col}" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(2) + 'B')}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 3}" text-anchor="end" fill="${T.fg}" font-size="11.5" font-weight="600">${esc(s.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10.5">$${s.val.toFixed(2)}B (${s.pct}) · ${esc(s.yoy)}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 24;
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu Q3 FY27: $115,84B (+103% YoY, +20% QoQ)"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 22}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 8}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">$115,84B (+103% YoY)</text>`;
+
+      const gpH = 86.65 * scale, corH = 29.19 * scale, gpTop = topY + 6, corTop = gpTop + gpH + 34;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.success}" fill-opacity="0.28" class="interactive-node" data-tip="Lợi nhuận Gộp GAAP: ~$86,65B (Biên gộp 74,8% | Non-GAAP 74,9%)"/>`;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, corTop, corTop + corH)}" fill="${T.error}" fill-opacity="0.26" class="interactive-node" data-tip="Giá vốn hàng bán: ~$29,19B (25,2% doanh thu)"/>`;
+      out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+      out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">~$86,65B (Biên 74,8%)</text>`;
+      out += `<rect x="${x3}" y="${corTop}" width="${wBar}" height="${corH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x3 + 8}" y="${corTop + corH + 16}" text-anchor="middle" fill="${T.error}" font-size="11.5" font-weight="700">Giá vốn (~$29,19B · 25,2%)</text>`;
+
+      const ebitH = 77.50 * scale, opexH = 9.20 * scale, ebitTop = topY, opexTop = ebitTop + ebitH + 34;
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + ebitH, x4, ebitTop, ebitTop + ebitH)}" fill="${T.success}" fill-opacity="0.32" class="interactive-node" data-tip="GAAP Operating Income: $77,50B (+115% YoY, biên hoạt động 66,9%)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH, gpTop + gpH, x4, opexTop, opexTop + opexH)}" fill="${T.warning}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Hoạt động (GAAP OpEx): $9,20B (chỉ 7,9% DT | Non-GAAP $8,8B)"/>`;
+      out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="700">GAAP EBIT</text>`;
+      out += `<text x="${x4 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">$77,50B (66,9% · +115% YoY)</text>`;
+      out += `<rect x="${x4}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x4 + wBar + 8}" y="${opexTop + opexH/2 + 4}" fill="${T.warning}" font-size="11" font-weight="700">OpEx: $9,20B (7,9% DT)</text>`;
+
+      const netH = 65.30 * scale, taxH = 12.20 * scale, netTop = topY - 4, taxTop = netTop + netH + 20;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + netH, x5, netTop, netTop + netH)}" fill="${T.success}" fill-opacity="0.38" class="interactive-node" data-tip="Lợi nhuận ròng GAAP: $65,30B (Biên ròng 56,4% | GAAP EPS $2,70 | Non-GAAP $2,68)"/>`;
+      out += `<path d="${ribbonPath(x4 + wBar, ebitTop + netH, ebitTop + ebitH, x5, taxTop, taxTop + taxH)}" fill="${T.error}" fill-opacity="0.28" class="interactive-node" data-tip="Thuế &amp; Thu nhập/Chi phí khác: ~-$12,20B"/>`;
+      out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${netH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x5 - 8}" y="${netTop + netH/2 - 6}" text-anchor="end" fill="${T.success}" font-size="12.5" font-weight="700">LN Ròng GAAP $65,30B</text>`;
+      out += `<text x="${x5 - 8}" y="${netTop + netH/2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">Biên 56,4% · EPS $2,70 (NG $2,68)</text>`;
+      out += `<rect x="${x5}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x5 - 8}" y="${taxTop + taxH/2 + 4}" text-anchor="end" fill="${T.error}" font-size="10.5" font-weight="600">Thuế &amp; OI&amp;E: ~-$12,20B</text>`;
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="6" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="700">Điểm nhấn Q3 FY27:</text>`;
+      out += `<text x="190" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="600">Data Center $107,6B (92,9% DT)</text>`;
+      out += `<text x="415" y="${sy + 24}" fill="${T.success}" font-size="11.5" font-weight="600">Vera Rubin ~$20B | Networking &gt;$21B</text>`;
+      out += `<text x="690" y="${sy + 24}" fill="${T.c4}" font-size="11.5" font-weight="600">Lợi nhuận 12T chuẩn hóa $203,4B</text>`;
+      out += `<text x="920" y="${sy + 24}" fill="${T.muted}" font-size="11.5">Q3 FCF $43,8B</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    function renderD2(T) {
+      const W = 1080, H = 430;
+      const qs = [
+        { q: "Q4'26", rev: 68.13, yoy: "+73%", gm: 75.0, eps: 1.76 },
+        { q: "Q1'27", rev: 81.62, yoy: "+85%", gm: 74.9, eps: 2.39 },
+        { q: "Q2'27", rev: 96.22, yoy: "+106%", gm: 75.0, eps: 2.46 },
+        { q: "Q3'27", rev: 115.84, yoy: "+103%", gm: 74.8, eps: 2.70 },
+        { q: "Q4'27E", rev: 130.00, yoy: "+91%*", gm: 71.5, eps: null }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">CHUỖI TĂNG TỐC 5 QUÝ (Q4 FY26 → Q4 FY27E) &amp; ÁP LỰC BIÊN GỘP VERA RUBIN</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Doanh thu tăng từ $68,13B lên hướng dẫn $130,0B (+12,2% QoQ) · Biên gộp lùi -330 bps xuống 71,0-72,0% (độ nhạy $0,26 EPS / 1% GM FY28)</text>`;
+
+      const lx = 28, ly = 72, lw = 500, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Doanh thu Hợp nhất theo Quý ($B) &amp; Hướng dẫn Q4E</text>`;
+
+      const baseL = ly + lh - 42, hMax = 215, stepL = (lw - 70) / 5;
+      qs.forEach((d, i) => {
+        const bx = lx + 44 + i * stepL, bh = (d.rev / 145) * hMax, isEst = i === 4, col = isEst ? T.c6 : T.c1;
+        out += `<rect x="${bx}" y="${baseL - bh}" width="54" height="${bh}" rx="4" fill="${col}" fill-opacity="${isEst ? 0.72 : 0.92}" ${isEst ? `stroke="${T.c6}" stroke-dasharray="4,3" stroke-width="1.5"` : ""} class="interactive-node" data-tip="${d.q} Doanh thu: $${d.rev.toFixed(2)}B (${d.yoy})"/>`;
+        out += `<text x="${bx + 27}" y="${baseL - bh - 18}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="700">$${d.rev.toFixed(1)}B</text>`;
+        out += `<text x="${bx + 27}" y="${baseL - bh - 5}" text-anchor="middle" fill="${T.success}" font-size="9.5" font-weight="600">${d.yoy}</text>`;
+        out += `<text x="${bx + 27}" y="${baseL + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="600">${d.q}</text>`;
+      });
+      out += `<text x="${lx + 16}" y="${ly + lh - 10}" fill="${T.muted}" font-size="9.5">*Q4'27E dựa trên trung vị hướng dẫn công ty $130,0B (±3%) công bố ngày 17/11/2026</text>`;
+
+      const rx = 548, ry = 72, rw = 504, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Biên Lợi nhuận Gộp GAAP (%) &amp; GAAP EPS ($/cp)</text>`;
+
+      const baseR = ry + rh - 42, stepR = (rw - 70) / 5;
+      qs.forEach((d, i) => {
+        const cx = rx + 44 + i * stepR;
+        if (d.eps !== null) {
+          const eh = (d.eps / 3.2) * 140;
+          out += `<rect x="${cx + 12}" y="${baseR - eh}" width="32" height="${eh}" rx="3" fill="${T.success}" fill-opacity="0.30" class="interactive-node" data-tip="${d.q} GAAP EPS: $${d.eps.toFixed(2)} | Biên gộp: ${d.gm.toFixed(1)}%"/>`;
+          out += `<text x="${cx + 28}" y="${baseR - eh - 6}" text-anchor="middle" fill="${T.success}" font-size="10" font-weight="700">$${d.eps.toFixed(2)}</text>`;
+        } else {
+          out += `<rect x="${cx + 8}" y="${ry + 115}" width="44" height="173" rx="4" fill="${T.error}" fill-opacity="0.10"/>`;
+        }
+        out += `<text x="${cx + 28}" y="${baseR + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="600">${d.q}</text>`;
+      });
+
+      const gmY = g => ry + 62 + ((76.5 - g) / (76.5 - 69.5)) * 110;
+      let pts = [];
+      qs.forEach((d, i) => { pts.push(`${rx + 44 + i * stepR + 28},${gmY(d.gm).toFixed(1)}`); });
+      out += `<polyline fill="none" stroke="${T.warning}" stroke-width="2.6" points="${pts.join(" ")}"/>`;
+      pts.forEach((pt, i) => {
+        const [px, py] = pt.split(","), isDrop = i === 4;
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${isDrop ? T.error : T.warning}" stroke="${T.bgPage}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) + (isDrop ? 16 : -9)}" text-anchor="middle" fill="${isDrop ? T.error : T.warning}" font-size="10.5" font-weight="700">${isDrop ? "71-72%" : qs[i].gm.toFixed(1) + "%"}</text>`;
+      });
+
+      out += `<rect x="${rx + 272}" y="${ry + 44}" width="216" height="24" rx="5" fill="${T.error}" fill-opacity="0.14"/>`;
+      out += `<text x="${rx + 380}" y="${ry + 60}" text-anchor="middle" fill="${T.error}" font-size="10" font-weight="700">-330 bps QoQ (Bộ nhớ $3,2M/tủ Rubin)</text>`;
+      out += `<text x="${rx + 16}" y="${ry + 46}" fill="${T.warning}" font-size="10" font-weight="600">● Biên Gộp GAAP (%)</text>`;
+      out += `<text x="${rx + 138}" y="${ry + 46}" fill="${T.success}" font-size="10" font-weight="600">■ GAAP EPS (R12m = $9,31)</text>`;
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    function renderD3(T) {
+      const W = 1080, H = 470;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">9 THÁNG FY2027: TỪ $100 LỢI NHUẬN ĐẾN $40 TIỀN THẬT SỰ TỰ DO &amp; MỞ RỘNG BẢNG CÂN ĐỐI</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Dòng tiền hoạt động/Lợi nhuận giảm từ 88% (FY25) xuống 67% (9T FY27) · Tổng cam kết tương lai $518B · ROIC biên giảm về 83%</text>`;
+
+      // Left panel: 9M FY27 Waterfall
+      const lx = 28, ly = 70, lw = 510, lh = 376;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">1. Thác Chuyển hóa Tiền mặt 9T FY2027 ($ Tỷ)</text>`;
+
+      const base = ly + lh - 48, scale = 1.25;
+      const wf = [
+        { label: "LN GAAP", val: 183.3, y0: 0, y1: 183.3, col: T.muted, txt: "$183,3B" },
+        { label: "Lãi CK vốn", val: -18.9, y0: 164.4, y1: 183.3, col: T.error, txt: "-$18,9B" },
+        { label: "LN Chuẩn hóa", val: 164.4, y0: 0, y1: 164.4, col: T.c1, txt: "$164,4B" },
+        { label: "KH & SBC", val: 9.4, y0: 164.4, y1: 173.8, col: T.c6, txt: "+$9,4B" },
+        { label: "VLĐ & Khác", val: -51.2, y0: 122.6, y1: 173.8, col: T.error, txt: "-$51,2B" },
+        { label: "CapEx (3%)", val: -9.0, y0: 113.7, y1: 122.7, col: T.warning, txt: "-$9,0B" },
+        { label: "FCF (69%)", val: 113.7, y0: 0, y1: 113.7, col: T.c4, txt: "$113,7B" },
+        { label: "Hệ sinh thái", val: -48.6, y0: 65.1, y1: 113.7, col: T.error, txt: "-$48,6B" },
+        { label: "Còn lại (40%)", val: 65.1, y0: 0, y1: 65.1, col: T.success, txt: "$65,1B" }
+      ];
+      wf.forEach((b, i) => {
+        const bx = lx + 18 + i * 53, top = base - b.y1 * scale, h = Math.max((b.y1 - b.y0) * scale, 10);
+        out += `<rect x="${bx}" y="${top}" width="40" height="${h}" rx="3" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bx + 20}" y="${top - 6}" text-anchor="middle" fill="${b.col}" font-size="9.3" font-weight="700">${b.txt}</text>`;
+        out += `<text x="${bx + 20}" y="${base + 14}" text-anchor="middle" fill="${T.fg}" font-size="8.3" font-weight="600">${esc(b.label)}</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + 324}" width="${lw - 32}" height="38" rx="6" fill="${T.warning}" fill-opacity="0.12" stroke="${T.warning}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + 26}" y="${ly + 340}" fill="${T.warning}" font-size="10" font-weight="700">Chi trả cổ đông ($73,5B) + Hệ sinh thái ($48,6B) + CapEx/M&amp;A ($15B) &gt; OCF ($122,7B)</text>`;
+      out += `<text x="${lx + 26}" y="${ly + 355}" fill="${T.fg}" font-size="9.5">→ Tháng 6/2026 NVIDIA phát hành $25B trái phiếu dù kinh doanh tạo ra hơn $110B tiền mặt</text>`;
+
+      // Right panel: Balance sheet expansion + ROIC
+      const rx = 556, ry = 70, rw = 496, rh = 376;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">2. Mở rộng Bảng Cân đối (01/2026 → 10/2026) &amp; Sức ép ROIC</text>`;
+
+      const bars = [
+        { label: "Cam kết cung ứng ngoại bảng ($95,2B → $390B)", val: 390, max: 420, col: T.error, txt: "$390,0B (4,1x | $203B FY28)" },
+        { label: "Tài trợ vòng tròn tổng hợp (Cổ phần/Bảo lãnh/Bao tiêu)", val: 280, max: 420, col: T.warning, txt: "$280,0B (1,5x DT ACIE)" },
+        { label: "Cổ phần trong khách hàng & đối tác ($35,1B → $109,7B)", val: 109.7, max: 420, col: T.c4, txt: "$109,7B (3,1x | OpenAI $30B)" },
+        { label: "Phải thu khách hàng ($38,5B → $81,0B | DSO 45→64 ngày)", val: 81.0, max: 420, col: T.c1, txt: "$81,0B (2,1x | 2 KH = 35%)" },
+        { label: "Tồn kho ($21,4B → $39,7B | NVL $3,8B → $15,8B)", val: 39.7, max: 420, col: T.c6, txt: "$39,7B (1,9x | NVL 4,2x)" },
+        { label: "Nợ vay tài chính ($8,5B → $32,4B)", val: 32.4, max: 420, col: T.muted, txt: "$32,4B (3,8x)" }
+      ];
+      bars.forEach((b, i) => {
+        const by = ry + 40 + i * 44, bw = Math.max((b.val / b.max) * (rw - 36), 14);
+        out += `<text x="${rx + 18}" y="${by + 11}" fill="${T.fg}" font-size="9.8" font-weight="600">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${by + 15}" width="${rw - 36}" height="18" rx="4" fill="${T.border}" fill-opacity="0.35"/>`;
+        out += `<rect x="${rx + 18}" y="${by + 15}" width="${bw}" height="18" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bw > 170 ? rx + 25 : rx + 24 + bw}" y="${by + 28}" fill="${bw > 170 ? '#ffffff' : b.col}" font-size="9.5" font-weight="700">${esc(b.txt)}</text>`;
+      });
+
+      out += `<rect x="${rx + 18}" y="${ry + 308}" width="${rw - 36}" height="54" rx="6" fill="${T.primarySoft}" stroke="${T.primary}" stroke-width="0.9"/>`;
+      out += `<text x="${rx + 30}" y="${ry + 327}" fill="${T.primary}" font-size="10.5" font-weight="700">HIỆU QUẢ VỐN (Vốn sử dụng $116B → $246B | Hệ sinh thái $35B → $114B):</text>`;
+      out += `<text x="${rx + 30}" y="${ry + 347}" fill="${T.fg}" font-size="10.5" font-weight="700">ROIC hoạt động: 204%  ·  ROIC gồm hệ sinh thái: 119%  ·  ROIC biên vốn mới: 83%</text>`;
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    function renderD4(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIẾN TRÚC VERA RUBIN, CHUỖI CUNG ỨNG TSMC/HBM4 &amp; KINH TẾ HỌC GIGAWATT</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Dịch chuyển từ bán chip sang bán trọn gói nhà máy AI giải bài toán KV cache · Doanh thu/GW tăng từ $18B lên $40B</text>`;
+
+      const layers = [
+        { y: 74, h: 90, label: "TẦNG 1\nVẬT LIỆU &amp; ĐÓNG GÓI", col: T.warning },
+        { y: 182, h: 96, label: "TẦNG 2\nKIẾN TRÚC SILICON", col: T.c1 },
+        { y: 296, h: 86, label: "TẦNG 3\nHẠ TẦNG MẠNG &amp; MỞ", col: T.c4 },
+        { y: 400, h: 82, label: "TẦNG 4\nCẦU &amp; NĂNG LƯỢNG", col: T.success }
+      ];
+      layers.forEach(l => {
+        out += `<rect x="28" y="${l.y}" width="144" height="${l.h}" rx="8" fill="${l.col}" fill-opacity="0.12" stroke="${l.col}" stroke-width="1.2"/>`;
+        const lines = l.label.split("\n");
+        out += `<text x="100" y="${l.y + l.h/2 - 5}" text-anchor="middle" fill="${l.col}" font-size="11" font-weight="700">${lines[0]}</text>`;
+        out += `<text x="100" y="${l.y + l.h/2 + 12}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="600">${lines[1]}</text>`;
+      });
+
+      function nodeBox(x, y, w, h, title, b1, b2, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${T.bg}" stroke="${col}" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="24" rx="8" fill="${col}" fill-opacity="0.16"/>`;
+        s += `<text x="${x + 12}" y="${y + 16}" fill="${col}" font-size="11.5" font-weight="700">${esc(title)}</text>`;
+        s += `<text x="${x + 12}" y="${y + 42}" fill="${T.fg}" font-size="10.2">${esc(b1)}</text>`;
+        if (b2) s += `<text x="${x + 12}" y="${y + 59}" fill="${T.muted}" font-size="9.8">${esc(b2)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += nodeBox(190, 74, 286, 90, "TSMC N3P & CoWoS-L (Đài Loan)", "Điểm nghẽn đóng gói tiên tiến toàn cầu", "Dựa trên mạng lưới tin cậy 30 năm của CEO", T.error, "Mọi chip AI lớn vẫn phải qua khâu CoWoS-L tại Đài Loan");
+      out += nodeBox(492, 74, 278, 90, "Bộ nhớ HBM4 (288GB | 22 TB/s)", "Đa nguồn: SK hynix, Samsung, Micron", "Chiếm ~$3,2M trong tủ Rubin $9,1M (kéo GM lùi 3 điểm)", T.warning, "Tốc độ truyền 22 TB/s gấp 2,8 lần Blackwell");
+      out += nodeBox(786, 74, 266, 90, "Chất nền, OSAT & Cam kết $390B", "Ibiden, Kinsus, SEMCO · Amkor, SPIL, KYEC", "Khóa nguồn cung vật tư với $203B đến hạn FY28", T.c3, "Cam kết cung ứng tăng 7,8 lần trong 1 năm lên $390B");
+      [333, 631, 919].forEach(ax => {
+        out += `<line x1="${ax}" y1="164" x2="${ax}" y2="182" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},177 ${ax+4},177 ${ax},183" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(190, 182, 276, 96, "Blackwell Ultra (2025-2026)", "Tủ rack 72 GPU, 8 stack HBM3E (288GB)", "Bảo vệ biên gộp ~74,8% trong Q3 FY27", T.c1, "Giá thuê Blackwell đã tăng hơn 60% từ khi ra mắt");
+      out += nodeBox(482, 182, 290, 96, "Vera Rubin (7 Chip, 5 Tủ Rack)", "CPU Vera + BlueField-4 KV cache + Groq LPX decode", "Đạt ~$20B ngay Q3; doanh thu $40B/GW & 10x token/W", T.success, "Tối ưu chi phí mỗi token ở cả pha prefill và decode");
+      out += nodeBox(788, 182, 264, 96, "Rubin Ultra (Mục tiêu cuối 2027)", "Gặp lỗi cong vênh đế CoWoS-L giữa năm 2026", "Tái thiết kế thu gọn 1/2 diện tích để ổn định yield", T.error, "Giới hạn vật lý đóng gói buộc điều chỉnh kích thước die");
+      [328, 627, 920].forEach(ax => {
+        out += `<line x1="${ax}" y1="278" x2="${ax}" y2="296" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},291 ${ax+4},291 ${ax},297" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(190, 296, 862, 86, "Hào Hệ sinh thái: CUDA (~20 năm) + NVLink 6 (Scale-up 72 GPU) + Spectrum-X Quang học (Scale-out) + NVLink Fusion", "Networking vượt $21B/quý (~20% doanh thu Data Center); PyTorch ngày càng trừu tượng hóa phần cứng trong tác vụ suy luận đại trà", "NVLink Fusion cho phép kết nối bộ xử lý tự thiết kế vào tủ máy NVIDIA, giữ nguồn thu hạ tầng ngay cả khi khách hàng tự tối ưu chip", T.c4, "Chuyển từ bán chip sang bán kiến trúc hạ tầng khép kín lẫn mở kết nối");
+      [340, 620, 910].forEach(ax => {
+        out += `<line x1="${ax}" y1="382" x2="${ax}" y2="400" stroke="${T.muted}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax-4},395 ${ax+4},395 ${ax},401" fill="${T.muted}"/>`;
+      });
+
+      out += nodeBox(190, 400, 276, 82, "Hyperscalers ($60,1B | 51,9%)", "CapEx Q3 $237B = 115% OCF tại 4 hãng lớn", "Mỗi $1 CapEx chi ra mang về ~$0,25 cho NVIDIA", T.c1, "Dự kiến CapEx 2027 tăng thêm 28% lên $935B");
+      out += nodeBox(482, 400, 276, 82, "ACIE ($47,5B | +195% YoY)", "Neoclouds, Frontier AI & Doanh nghiệp", "Tồn đọng hợp đồng cloud $2,5 nghìn tỷ nhưng cần vốn ngoài", T.success, "Nhóm tăng trưởng nhanh nhất nhưng phụ thuộc tài trợ");
+      out += nodeBox(774, 400, 278, 82, "Kinh tế học Điện & Jevons 2026", "Hopper $18B → Blackwell $25B → Rubin $40B/GW", "Giá token -60% → Lưu lượng x35 | Hopper gia hạn x2 giá", T.warning, "Nhu cầu phải tăng >10x để bù hiệu suất 10x mỗi watt");
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    function renderD5(T) {
+      const W = 1080, H = 540;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">DIỄN BIẾN KHỦNG HOẢNG 11 NGÀY, ĐỊNH GIÁ 2030 &amp; STRESS TEST 3 LỚP EPS FY2028E</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Giá $150,49 (-38,2% từ đỉnh $243,37) · P/E FY28E = 8,9x · Sau 3 lớp stress test ($13,04) P/E vẫn chỉ 11,5x</text>`;
+
+      // Left panel: Price timeline + scenarios
+      const tx = 28, ty = 68, tw = 560, th = 316;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${tx + 14}" y="${ty + 22}" fill="${T.fg}" font-size="12" font-weight="700">1. Cú sốc CEO 11 Ngày &amp; Dải Định giá 12 Tháng</text>`;
+
+      const pMin = 80, pMax = 320;
+      const py = p => ty + 34 + ((pMax - p) / (pMax - pMin)) * (th - 68);
+      const splitX = tx + 336;
+
+      [88, 124.5, 150.49, 215, 243.37, 301.92].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 18}" y1="${y}" x2="${tx + tw - 140}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      });
+
+      const pts = [
+        [tx + 34, py(243.37), "Đỉnh $243", T.muted],
+        [tx + 100, py(184), "12/11 Từ chức", T.error],
+        [tx + 168, py(158), "17/11 BCTC", T.c1],
+        [tx + 226, py(124.50), "20/11 $124,5", T.error],
+        [tx + 280, py(169), "23/11 Trở lại", T.success],
+        [splitX, py(150.49), "27/11 $150,5", T.primary]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.4"/>`;
+      pts.forEach((p, i) => {
+        out += `<circle cx="${p[0]}" cy="${p[1]}" r="4.2" fill="${p[3]}" stroke="${T.bgPage}" stroke-width="1.4" class="interactive-node" data-tip="${esc(p[2])}"/>`;
+        const dy = (i === 3 || i === 5) ? 14 : -9;
+        out += `<text x="${p[0]}" y="${p[1] + dy}" text-anchor="middle" fill="${p[3]}" font-size="8.8" font-weight="700">${esc(p[2])}</text>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 30}" x2="${splitX}" y2="${ty + th - 14}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      const endX = tx + tw - 156;
+      const targets = [
+        { p: 301.92, label: "Bull 12T: $302 (+101%)", col: T.success, pillY: py(302) - 10 },
+        { p: 219.18, label: "Base / Xác suất: $215-$220", col: T.primary, pillY: py(219) - 10 },
+        { p: 170, label: "Stress 13x: $170 (+13%)", col: T.c6, pillY: py(172) - 10 },
+        { p: 136.98, label: "Bear 12T: $137 (-9%)", col: T.warning, pillY: py(135) - 10 },
+        { p: 88, label: "Restatement 8x: $88 (-42%)", col: T.error, pillY: py(88) - 10 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(150.49)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="1.8" stroke-dasharray="5,3"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="3.5" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 6}" y="${tg.pillY}" width="140" height="20" rx="4" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 12}" y="${tg.pillY + 13.5}" fill="#ffffff" font-size="8.6" font-weight="700">${tg.label}</text>`;
+      });
+
+      // Right panel: 3-Layer EPS Stress Test Waterfall
+      const sx = 606, sy = 68, sw = 446, sh = 316;
+      out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${sx + 16}" y="${sy + 22}" fill="${T.fg}" font-size="12" font-weight="700">2. Thác Kiểm tra Sức chịu đựng 3 Lớp (EPS FY2028E)</text>`;
+
+      const baseS = sy + sh - 46, scS = 11.4;
+      const steps = [
+        { label: "Base FY28", val: "$16,86", y0: 0, y1: 16.86, col: T.c1, sub: "P/E 8,9x" },
+        { label: "A. TQ & ĐNÁ", val: "-$0,83", y0: 16.03, y1: 16.86, col: T.error, sub: "Mất 50% còn lại" },
+        { label: "B. HS & GM", val: "-$0,95", y0: 15.08, y1: 16.03, col: T.warning, sub: "-5% DT / -2% GM" },
+        { label: "C. ACIE -25%", val: "-$2,04", y0: 13.04, y1: 15.08, col: T.error, sub: "Cắt vốn ngoài" },
+        { label: "EPS Sạch", val: "$13,04", y0: 0, y1: 13.04, col: T.success, sub: "P/E 11,5x" }
+      ];
+      steps.forEach((st, i) => {
+        const bx = sx + 26 + i * 82, top = baseS - st.y1 * scS, h = Math.max((st.y1 - st.y0) * scS, 9);
+        out += `<rect x="${bx}" y="${top}" width="54" height="${h}" rx="4" fill="${st.col}" class="interactive-node" data-tip="${esc(st.label + ': ' + st.val + ' (' + st.sub + ')')}"/>`;
+        out += `<text x="${bx + 27}" y="${top - 6}" text-anchor="middle" fill="${st.col}" font-size="10.5" font-weight="700">${st.val}</text>`;
+        out += `<text x="${bx + 27}" y="${baseS + 14}" text-anchor="middle" fill="${T.fg}" font-size="9" font-weight="600">${esc(st.label)}</text>`;
+        out += `<text x="${bx + 27}" y="${baseS + 26}" text-anchor="middle" fill="${T.muted}" font-size="8">${esc(st.sub)}</text>`;
+      });
+
+      const by = 400;
+      const kpis = [
+        { k: "Kỳ vọng Xác suất (30/45/25)", v: "~$215 (+43%)", s: "LN 2030 xác suất $450B | Vốn hóa $5,2T", col: T.primary },
+        { k: "P/E ẩn sau Stress Test 3 lớp", v: "11,5x", s: "EPS $13,04 | Ở 13x = $170 | Ở 9x = $117", col: T.success },
+        { k: "Định giá Ngược tại $150,49", v: "EPS 2030 $15,99", s: "Ngầm định LN 2030 $316B (-20% từ FY28)", col: T.warning },
+        { k: "Rủi ro Đuôi (Restatement)", v: "$88 (-42%)", s: "EPS $11,00 × P/E 8x nếu sửa BCTC", col: T.error }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="122" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 28}" fill="${T.muted}" font-size="10.8" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 68}" fill="${c.col}" font-size="21" font-weight="700">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 100}" fill="${T.muted}" font-size="9.8">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    function renderD6(T) {
+      const W = 1080, H = 510;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">MA TRẬN RỦI RO SỔ SÁCH, QUẢN TRỊ &amp; CHU KỲ (CẬP NHẬT 29/11/2026)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">4 rủi ro dài hạn giữ nguyên (1 đã thành sự kiện ĐNÁ) + 2 rủi ro mới bên trong: Quản trị không kế nhiệm &amp; Sổ sách 10-Q/SEC</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 424;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Bản đồ Mức độ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 102;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Ngắn hạn (01/12 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="600">Trung &amp; Dài hạn (2027 - 2030)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="700">Cực cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="600">Trung-Cao</text>`;
+      out += `<text x="${gx + gw - 8}" y="${gy + 16}" text-anchor="end" fill="${T.error}" font-size="9.5" font-weight="700">VÙNG SỰ KIỆN NHỊ PHÂN</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.16, y: 0.16, r: 23, col: T.error, short: "10-Q 04/12 & SEC", desc: "Hạn nộp 10-Q 04/12, SEC & CA AG soi kế toán, Mark Stevens bán $947M" },
+        { id: "R2", x: 0.34, y: 0.24, r: 21, col: T.error, short: "Quản trị & 03/12", desc: "Thiếu kế nhiệm (60 báo cáo trực tiếp), Moody's hạ triển vọng, điều trần 01-03/12" },
+        { id: "R3", x: 0.66, y: 0.22, r: 22, col: T.warning, short: "Tài trợ $280B/DSO", desc: "DSO 64 ngày, cam kết $390B, Hyperscaler CapEx 115% OCF & OpenAI đốt $278B" },
+        { id: "R4", x: 0.45, y: 0.42, r: 18, col: T.warning, short: "Biên gộp & Yield", desc: "Biên gộp 71-72% do HBM4 $3,2M/tủ & lỗi cong vênh đế CoWoS-L Rubin Ultra" },
+        { id: "R5", x: 0.28, y: 0.54, r: 19, col: T.c4, short: "TQ & ĐNÁ 19/11", desc: "Áp giấy phép xuất khẩu 5 nước từ 19/11, điều tra Megaspeed tại Singapore" },
+        { id: "R6", x: 0.78, y: 0.64, r: 17, col: T.c6, short: "TSMC ĐL & DOJ", desc: "Đơn chuỗi CoWoS-L Đài Loan & giám sát chống độc quyền DOJ (CUDA)" }
+      ];
+
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="700">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="600">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 424;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Sổ sách 10-Q (Hạn 04/12), SEC & CA AG", line: "Ngưỡng xấu: Trễ hạn 04/12 hoặc phải điều chỉnh BCTC (Restatement → $88)" },
+        { id: "R2", col: T.error, title: "Quản trị Thiếu Kế nhiệm & Điều trần Quốc hội 01-03/12", line: "Ngưỡng xấu: Điều trần căng thẳng kéo dài hoặc xử lý sự vụ nội bộ kém kín đáo" },
+        { id: "R3", col: T.warning, title: "Tài trợ Vòng tròn $280B, Cam kết $390B & Vốn Khách hàng", line: "Ngưỡng xấu: DSO vượt 70 ngày, khách hàng đám mây cắt CapEx hoặc hụt gọi vốn" },
+        { id: "R4", col: T.warning, title: "Nén Biên gộp 71-72%, Giá GPU & Yield Rubin Ultra", line: "Ngưỡng xấu: Giá GPU thứ cấp rơi >20% hoặc biên gộp thủng mốc 70% sang FY28" },
+        { id: "R5", col: T.c4, title: "Kiểm soát Xuất khẩu TQ & ĐNÁ (Hiệu lực 19/11)", line: "Ngưỡng xấu: Mở rộng điều tra Megaspeed hoặc Trung Quốc không mua chip cũ hợp lệ" },
+        { id: "R6", col: T.c6, title: "Điểm nghẽn CoWoS-L Đài Loan & Giám sát DOJ", line: "Ngưỡng xấu: Gián đoạn đóng gói Đài Loan hoặc DOJ yêu cầu tách gói CUDA/mạng" }
+      ];
+
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="54" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 31}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="700">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 20}" fill="${T.fg}" font-size="11" font-weight="700">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 39}" fill="${T.muted}" font-size="9.8">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    function renderLegend(T) {
+      const W = 1080, H = 560;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ (NVDA @ $150,49) - SCORECARD &amp; ĐẢO NGƯỢC MUNGER</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Điểm tổng hợp 6 Huyền thoại: 7,3/10 · Lynch: Fast Grower (Đuôi Chu kỳ) · Chốt chặn: Điều trần 03/12 &amp; Nộp 10-Q sạch 04/12</text>`;
+
+      const lx = 28, ly = 72, lw = 496, lh = 466;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="700">Thẻ điểm 6 Huyền thoại (/10)</text>`;
+      out += `<rect x="${lx + lw - 210}" y="${ly + 9}" width="196" height="20" rx="10" fill="${T.c5}" fill-opacity="0.16" stroke="${T.c5}" stroke-width="0.8"/>`;
+      out += `<text x="${lx + lw - 112}" y="${ly + 23}" text-anchor="middle" fill="${T.c5}" font-size="9.2" font-weight="700">Lynch: Fast Grower + Cyclical Tail</text>`;
+
+      const legends = [
+        { name: "Benjamin Graham", sub: "16,16x P/E & $21B cash ròng, nhưng 40% FCF thuần, $518B ngoại bảng & chờ 10-Q", score: 5.5, col: T.error, tip: "Graham (5,5/10): DSO 45->64 ngày (2 KH=35%), tồn kho NL tăng 4,2x ($15,8B), tiền tự do sau hệ sinh thái chỉ 40% ($65,1B) & chờ 10-Q 04/12." },
+        { name: "Philip Fisher", sub: "$40B/GW Vera Rubin, 10x token/W, NVLink Fusion vs. 60 đầu mối trực tiếp", score: 8.5, col: T.c2, tip: "Fisher (8,5/10): Đổi mới silicon + hệ thống vượt trội, OpEx chỉ 7,9% DT; trừ điểm vì 60 đầu mối báo cáo trực tiếp & thiếu kế nhiệm." },
+        { name: "Warren Buffett", sub: "CUDA/NVLink 204% ROIC vận hành vs. ROIC biên 83% & vay $25B tài trợ buyback", score: 8.0, col: T.c1, tip: "Buffett (8,0/10): Hào 4 tầng + sức mạnh định giá Jevons cực mạnh, nhưng mô hình chuyển sang nặng vốn ($109,7B cổ phần KH, ROIC biên 83%)." },
+        { name: "Charlie Munger", sub: "Wrong-way risk $280B vòng tròn, khủng hoảng 11 ngày & siết ĐNÁ 19/11", score: 6.0, col: T.c3, tip: "Munger (6,0/10): Rủi ro tương quan thuận chiều giữa $81B AR, $110B cổ phần, $150B bảo lãnh/bao tiêu & $203B cam kết FY28." },
+        { name: "Irving Fisher", sub: "Định giá ngược đòi $15,99 EPS FY30 (<Base $16,86), nhưng nhị phân 10-Q -> $88", score: 7.5, col: T.c6, tip: "Irving Fisher (7,5/10): Stress EPS $13,04 (11,5x) tạo biên an toàn lớn nếu 10-Q sạch, nhưng rủi ro đuôi restatement đòi hỏi khiêm tốn." },
+        { name: "Peter Lynch", sub: "GARP PEG ~0,4-0,6x (P/E FY28E 8,9x), nhưng tồn kho NL tăng 4,2x & bẫy đỉnh chu kỳ", score: 8.0, col: T.c5, tip: "Lynch (8,0/10): Tăng trưởng +103% YoY và PEG làm phẳng 0,4-0,6x rất rẻ, nhưng phải canh tồn kho NL $15,8B (+4,2x) & rủi ro đỉnh CapEx." }
+      ];
+
+      legends.forEach((lg, idx) => {
+        const y = ly + 40 + idx * 69;
+        const barW = lw - 52;
+        const fillW = (lg.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(lg.tip)}">`;
+        out += `<rect x="${lx + 14}" y="${y}" width="${lw - 28}" height="60" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 19}" fill="${T.fg}" font-size="11.5" font-weight="700">${esc(lg.name)}</text>`;
+        out += `<text x="${lx + lw - 26}" y="${y + 19}" text-anchor="end" fill="${lg.col}" font-size="12.5" font-weight="800">${lg.score.toFixed(1).replace('.', ',')} / 10</text>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${barW}" height="7" rx="3.5" fill="${T.bg}" stroke="${T.border}" stroke-width="0.5"/>`;
+        out += `<rect x="${lx + 26}" y="${y + 27}" width="${fillW.toFixed(1)}" height="7" rx="3.5" fill="${lg.col}"/>`;
+        out += `<text x="${lx + 26}" y="${y + 50}" fill="${T.muted}" font-size="9.3">${esc(lg.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 542, ry = 72, rw = 510, rh = 466;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bg}" stroke="${T.border}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.error}" font-size="12.5" font-weight="700">Đảo ngược Munger: 4 Lý do KHÔNG MUA &amp; Ngưỡng Phủ quyết</text>`;
+
+      const noBuys = [
+        { code: "NB1", col: T.error, title: "Biến cố Nhị phân 10-Q (04/12) & Rà soát SEC / CA AG", desc: "Trễ hạn 10-Q hoặc restatement ghi nhận doanh thu hệ sinh thái có thể kéo về $88 (-42%)." },
+        { code: "NB2", col: T.error, title: "Wrong-Way Risk: $280B Vòng tròn & $518B Ngoại bảng", desc: "ACIE hụt vốn làm đồng loạt $81B AR, $110B cổ phần, $150B bảo lãnh & $203B FY28 xấu đi." },
+        { code: "NB3", col: T.warning, title: "Vết nứt Quản trị 60 Đầu mối & Điều trần 01-03/12", desc: "Khủng hoảng 11 ngày chưa có kế nhiệm, Moody's hạ triển vọng & siết ĐNÁ 19/11." },
+        { code: "NB4", col: T.warning, title: "Nén Biên gộp 71-72%, CoWoS-L & Tự chủ Custom ASIC", desc: "HBM4 $3,2M/tủ, lỗi Rubin Ultra & Hyperscaler CapEx 115% OCF chuyển sang ASIC/TorchTPU." }
+      ];
+
+      noBuys.forEach((nb, idx) => {
+        const y = ry + 40 + idx * 71;
+        out += `<g class="interactive-node" data-tip="${esc(nb.code + ' - ' + nb.title + ': ' + nb.desc)}">`;
+        out += `<rect x="${rx + 14}" y="${y}" width="${rw - 28}" height="62" rx="6" fill="${T.bgPage}" stroke="${T.border}"/>`;
+        out += `<rect x="${rx + 14}" y="${y}" width="42" height="62" rx="6" fill="${nb.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 35}" y="${y + 35}" text-anchor="middle" fill="${nb.col}" font-size="11.5" font-weight="800">${nb.code}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 23}" fill="${T.fg}" font-size="11" font-weight="700">${esc(nb.title)}</text>`;
+        out += `<text x="${rx + 66}" y="${y + 44}" fill="${T.muted}" font-size="9.5">${esc(nb.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      const fy = ry + 332;
+      out += `<rect x="${rx + 14}" y="${fy}" width="${rw - 28}" height="120" rx="6" fill="${T.error}" fill-opacity="0.08" stroke="${T.error}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 26}" y="${fy + 22}" fill="${T.error}" font-size="11.2" font-weight="800">RED-LINE FALSIFICATION TRIGGERS (NGƯỠNG PHỦ QUYẾT LUẬN ĐIỂM)</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 43}" fill="${T.fg}" font-size="10">1. Hồ sơ 10-Q Q3 FY27: Trễ hạn sau 04/12/2026 hoặc có điều chỉnh BCTC (Restatement).</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 62}" fill="${T.fg}" font-size="10">2. Vốn lưu động &amp; Tiền mặt: DSO vượt 70 ngày hoặc tiền tự do thuần dưới 40%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 81}" fill="${T.fg}" font-size="10">3. Chu kỳ &amp; Biên: Giá GPU thứ cấp rơi &gt;20% hoặc biên gộp thủng ngưỡng 70%.</text>`;
+      out += `<text x="${rx + 26}" y="${fy + 102}" fill="${T.muted}" font-size="9.6" font-weight="600">Chốt Lynch &amp; Munger: Không mua đủ trước 04/12; cảnh giác tồn kho NL +4,2x.</text>`;
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 315) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 90) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 540;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* INTERACTIVE SIMULATOR LOGIC */
+    const simState = { locked: false };
+    const simInputs = [
+      ["rng-base-eps", "sim-base-eps"],
+      ["rng-price", "sim-price"],
+      ["rng-cn-pct", "sim-cn-pct"],
+      ["rng-gm-bps", "sim-gm-bps"],
+      ["rng-hs-pct", "sim-hs-pct"],
+      ["rng-acie-pct", "sim-acie-pct"],
+      ["rng-pe", "sim-pe"]
+    ];
+
+    function fmtNum(v, dec) {
+      return Number(v).toFixed(dec).replace(".", ",");
+    }
+
+    function updateSimulator() {
+      const baseEps = parseFloat(document.getElementById("sim-base-eps").value) || 0;
+      const price = Math.max(0.01, parseFloat(document.getElementById("sim-price").value) || 150.49);
+      const cnPct = parseFloat(document.getElementById("sim-cn-pct").value) || 0;
+      const gmBps = parseFloat(document.getElementById("sim-gm-bps").value) || 0;
+      const hsPct = parseFloat(document.getElementById("sim-hs-pct").value) || 0;
+      const aciePct = parseFloat(document.getElementById("sim-acie-pct").value) || 0;
+      const peTarget = parseFloat(document.getElementById("sim-pe").value) || 13;
+
+      const dCn = 1.66 * (cnPct / 100);
+      const dGm = 0.26 * (gmBps / 100);
+      const dHs = 0.086 * hsPct;
+      const dAcie = 8.16 * (aciePct / 100);
+      const totalDrag = dCn + dGm + dHs + dAcie;
+      const adjEps = Math.max(0.10, baseEps - totalDrag);
+      const impliedPe = price / adjEps;
+      const targetPrice = adjEps * peTarget;
+      const upside = ((targetPrice - price) / price) * 100;
+
+      document.getElementById("lbl-base-eps").textContent = "$" + fmtNum(baseEps, 2);
+      document.getElementById("lbl-price").textContent = "$" + fmtNum(price, 2);
+      document.getElementById("lbl-cn-eps").textContent = "-$" + fmtNum(dCn, 2);
+      document.getElementById("lbl-gm-eps").textContent = "-$" + fmtNum(dGm, 2);
+      document.getElementById("lbl-hs-eps").textContent = "-$" + fmtNum(dHs, 2);
+      document.getElementById("lbl-acie-eps").textContent = "-$" + fmtNum(dAcie, 2);
+      document.getElementById("lbl-pe").textContent = fmtNum(peTarget, 1) + "x";
+
+      document.getElementById("kpi-eps").textContent = "$" + fmtNum(adjEps, 2);
+      document.getElementById("kpi-eps-sub").textContent = "Tổng mức trừ: -$" + fmtNum(totalDrag, 2);
+      document.getElementById("kpi-pe").textContent = fmtNum(impliedPe, 2) + "x";
+      document.getElementById("kpi-pe-sub").textContent = "Tại thị giá $" + fmtNum(price, 2);
+      document.getElementById("kpi-target").textContent = "$" + fmtNum(targetPrice, 2);
+      document.getElementById("kpi-target-sub").textContent = "EPS × P/E mục tiêu " + fmtNum(peTarget, 1) + "x";
+
+      const upEl = document.getElementById("kpi-upside");
+      upEl.textContent = (upside >= 0 ? "+" : "") + fmtNum(upside, 1) + "%";
+      upEl.className = "sim-kpi-val " + (upside >= 0 ? "text-pos" : "text-neg");
+      document.getElementById("kpi-upside-sub").textContent = "Chênh lệch trên thị giá $" + fmtNum(price, 2);
+    }
+
+    simInputs.forEach(([rngId, numId]) => {
+      const rng = document.getElementById(rngId);
+      const num = document.getElementById(numId);
+      rng.addEventListener("input", () => { num.value = rng.value; updateSimulator(); });
+      num.addEventListener("input", () => { rng.value = num.value; updateSimulator(); });
+    });
+
+    function setSimValues(vals) {
+      Object.entries(vals).forEach(([k, v]) => {
+        const num = document.getElementById("sim-" + k);
+        const rng = document.getElementById("rng-" + k);
+        if (num && rng) { num.value = v; rng.value = v; }
+      });
+      updateSimulator();
+    }
+
+    document.querySelectorAll(".sim-preset-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const p = btn.getAttribute("data-preset");
+        if (p === "base") {
+          setSimValues({ "base-eps": 16.86, "cn-pct": 0, "gm-bps": 0, "hs-pct": 0, "acie-pct": 0, "pe": 13.0 });
+        } else if (p === "stress3") {
+          setSimValues({ "base-eps": 16.86, "cn-pct": 50, "gm-bps": 200, "hs-pct": 5, "acie-pct": 25, "pe": 11.5 });
+        } else if (p === "stress-heavy") {
+          setSimValues({ "base-eps": 16.86, "cn-pct": 50, "gm-bps": 200, "hs-pct": 5, "acie-pct": 25, "pe": 9.0 });
+        } else if (p === "restatement") {
+          setSimValues({ "base-eps": 11.00, "cn-pct": 0, "gm-bps": 0, "hs-pct": 0, "acie-pct": 0, "pe": 8.0 });
+        }
+      });
+    });
+
+    document.getElementById("btn-lock-sim").addEventListener("click", () => {
+      simState.locked = !simState.locked;
+      ["rng-base-eps", "sim-base-eps", "rng-price", "sim-price"].forEach(id => {
+        document.getElementById(id).disabled = simState.locked;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = simState.locked ? "Đã khóa thông số nền" : "Khóa thông số nền";
+      b.classList.toggle("btn-active", simState.locked);
+    });
+
+    document.getElementById("btn-reset-sim").addEventListener("click", () => {
+      simState.locked = false;
+      ["rng-base-eps", "sim-base-eps", "rng-price", "sim-price"].forEach(id => {
+        document.getElementById(id).disabled = false;
+      });
+      const b = document.getElementById("btn-lock-sim");
+      b.textContent = "Khóa thông số nền";
+      b.classList.remove("btn-active");
+      setSimValues({ "base-eps": 16.86, "price": 150.49, "cn-pct": 50, "gm-bps": 200, "hs-pct": 5, "acie-pct": 25, "pe": 13.0 });
+    });
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("theme-toggle").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      requestAnimationFrame(renderAll);
+    });
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "nvidia-sankey-q3-fy27.png"],
+        ["svg-d2", "nvidia-5q-revenue-margin.png"],
+        ["svg-d3", "nvidia-cashflow-9m-balancesheet.png"],
+        ["svg-d4", "nvidia-rubin-supplychain.png"],
+        ["svg-d5", "nvidia-ceo-crisis-stresstest.png"],
+        ["svg-d6", "nvidia-risk-matrix-nov2026.png"],
+        ["svg-legend", "nvidia-6-legends-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => exportPNG(id, fn), idx * 250));
+    });
+
+    if (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches) {
+      document.documentElement.classList.add("dark");
+    }
+    renderAll();
+    updateSimulator();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

@@ -1,0 +1,2692 @@
+﻿<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon (AMZN): Báo Cáo Phân Tích Toàn Diện Q3 FY26, Tác Động Tỷ Giá (FX → EPS) &amp; Cập Nhật Tháng 11/2026</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --soft: #64748b;
+      --primary: #ea580c;
+      --primary-soft: #fff7ed;
+      --primary-ink: #9a3412;
+      --success: #059669;
+      --success-soft: #ecfdf5;
+      --warning: #b45309;
+      --warning-soft: #fffbeb;
+      --error: #dc2626;
+      --error-soft: #fef2f2;
+      --c1: #2563eb;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0891b2;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #cbd5e1;
+      --soft: #94a3b8;
+      --primary: #fb923c;
+      --primary-soft: rgba(251, 146, 60, 0.14);
+      --primary-ink: #fdba74;
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.14);
+      --c1: #3b82f6;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #8b5cf6;
+      --c5: #ec4899;
+      --c6: #06b6d4;
+      --shadow: 0 4px 20px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--c1); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Topbar */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: color-mix(in srgb, var(--bg-card) 92%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 11px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 11px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 800;
+      background: linear-gradient(135deg, #f97316, #ea580c);
+      color: #ffffff;
+      letter-spacing: 0.03em;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .brand-sub { font-size: 12px; color: var(--soft); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); border-color: var(--primary); color: var(--primary); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); color: #ffffff; }
+    .btn-sm { padding: 5px 10px; font-size: 12px; border-radius: 7px; }
+
+    /* Layout */
+    .layout {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 264px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+    }
+    @media (max-width: 1024px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { position: static !important; }
+    }
+
+    /* Sidebar TOC */
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--soft);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 3px; }
+    .toc-list a {
+      display: block;
+      padding: 6px 9px;
+      border-radius: 7px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+      transition: background 0.14s, color 0.14s;
+    }
+    .toc-list a:hover, .toc-list a.active {
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .toc-list .toc-sub { padding-left: 20px; font-size: 12px; }
+    .toc-meta {
+      margin-top: 14px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--soft);
+      line-height: 1.55;
+    }
+
+    /* Main Content Cards */
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 26px 28px;
+      box-shadow: var(--shadow);
+      scroll-margin-top: 80px;
+    }
+    .hero { position: relative; overflow: hidden; }
+    .hero::before {
+      content: "";
+      position: absolute;
+      inset: 0 0 auto 0;
+      height: 4px;
+      background: linear-gradient(90deg, #f97316, #2563eb, #059669);
+    }
+    .hero-kicker {
+      display: inline-block;
+      font-size: 11.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--primary-ink);
+      background: var(--primary-soft);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.24; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15.5px; font-style: italic; color: var(--muted); }
+    .meta-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .chip {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 4px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--fg);
+    }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 11px;
+      margin: 16px 0 18px;
+    }
+    .kpi-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 12px 14px;
+    }
+    .kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--soft); }
+    .kpi-val { font-size: 20px; font-weight: 800; margin: 3px 0 2px; letter-spacing: -0.02em; }
+    .kpi-sub { font-size: 12px; color: var(--muted); }
+
+    .pos { color: var(--success); font-weight: 700; }
+    .neg { color: var(--error); font-weight: 700; }
+    .warn { color: var(--warning); font-weight: 700; }
+    .info-c { color: var(--c1); font-weight: 700; }
+
+    /* Headings & Prose */
+    .section-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 10px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 11px;
+      margin-bottom: 16px;
+    }
+    .section-card h2 { margin: 0; font-size: 20px; letter-spacing: -0.015em; }
+    .section-tag {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--soft);
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 3px 10px;
+    }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; color: var(--muted); }
+    .section-card ul { margin: 0 0 14px; padding-left: 20px; color: var(--muted); }
+    .section-card li { margin-bottom: 7px; }
+    .section-card strong { color: var(--fg); }
+    code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 0.9em;
+      background: var(--bg-subtle);
+      padding: 1px 5px;
+      border-radius: 5px;
+      border: 1px solid var(--border);
+    }
+
+    /* Callouts */
+    .callout {
+      border-left: 4px solid var(--primary);
+      background: var(--bg-subtle);
+      border-radius: 0 10px 10px 0;
+      padding: 13px 16px;
+      margin: 16px 0;
+      font-size: 14.3px;
+      color: var(--muted);
+    }
+    .callout.info { border-left-color: var(--c1); }
+    .callout.good { border-left-color: var(--success); }
+    .callout.danger { border-left-color: var(--error); }
+    .callout.warn-b { border-left-color: var(--warning); }
+
+    /* Tables */
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 13.5px;
+      min-width: 620px;
+    }
+    th, td {
+      padding: 9px 12px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--bg-subtle);
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--soft);
+    }
+    tr:last-child td { border-bottom: none; }
+    tr.highlight-row td {
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+    tr.sub-row td:first-child { padding-left: 26px; color: var(--muted); }
+    td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+
+    /* Two-column grids */
+    .two-col {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 14px;
+      margin: 14px 0;
+    }
+    .channel-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 14px 16px;
+    }
+    .channel-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+    .channel-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--primary-soft);
+      color: var(--primary-ink);
+    }
+    .channel-card h4 { margin: 0 0 6px; font-size: 14.5px; color: var(--fg); }
+    .channel-card p { margin: 0; font-size: 13.3px; }
+
+    /* FX Simulator */
+    .sim-box {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 18px 20px;
+      margin: 18px 0;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+    .sim-box.is-locked {
+      border-color: var(--success);
+      box-shadow: 0 0 0 2px color-mix(in srgb, var(--success) 20%, transparent);
+    }
+    .sim-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+    .sim-title-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .sim-title { font-size: 15.5px; font-weight: 800; color: var(--fg); }
+    .lock-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--warning-soft);
+      color: var(--warning);
+      border: 1px solid color-mix(in srgb, var(--warning) 35%, transparent);
+    }
+    .sim-box.is-locked .lock-pill {
+      background: var(--success-soft);
+      color: var(--success);
+      border-color: color-mix(in srgb, var(--success) 35%, transparent);
+    }
+    .sim-toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .sim-presets {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+    .sim-presets-lbl {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--soft);
+      margin-right: 4px;
+    }
+    .base-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+      gap: 10px;
+      margin-bottom: 14px;
+      padding: 12px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+    .base-field label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--soft);
+      margin-bottom: 4px;
+      text-transform: uppercase;
+      letter-spacing: 0.02em;
+    }
+    .base-field input, .num-inline {
+      width: 100%;
+      padding: 6px 9px;
+      border-radius: 7px;
+      border: 1px solid var(--border-strong);
+      background: var(--bg-subtle);
+      color: var(--fg);
+      font-size: 13px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      outline: none;
+    }
+    .base-field input:focus, .num-inline:focus {
+      border-color: var(--primary);
+      background: var(--bg-card);
+    }
+    .num-inline {
+      width: 86px;
+      padding: 3px 7px;
+      font-size: 12.5px;
+      text-align: right;
+    }
+    .sim-box.is-locked input:disabled,
+    .sim-box.is-locked .sim-presets button:disabled {
+      opacity: 0.72;
+      cursor: not-allowed;
+    }
+    .sim-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 14px;
+      margin-bottom: 12px;
+    }
+    .slider-group {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 14px;
+    }
+    .slider-label {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12.5px;
+      font-weight: 700;
+      margin-bottom: 7px;
+      color: var(--fg);
+    }
+    input[type="range"] {
+      width: 100%;
+      accent-color: var(--primary);
+      cursor: pointer;
+    }
+    .slider-hint { font-size: 11.5px; color: var(--soft); margin-top: 4px; }
+    .sim-formula {
+      font-size: 12px;
+      color: var(--muted);
+      background: var(--bg-card);
+      border: 1px dashed var(--border-strong);
+      border-radius: 8px;
+      padding: 8px 12px;
+      margin-bottom: 14px;
+    }
+    .sim-results {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(165px, 1fr));
+      gap: 10px;
+    }
+    .sim-kpi {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 11px 13px;
+    }
+    .sim-kpi-k { font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--soft); }
+    .sim-kpi-v { font-size: 18.5px; font-weight: 800; margin: 3px 0 1px; font-variant-numeric: tabular-nums; }
+    .sim-kpi-s { font-size: 11.5px; color: var(--muted); }
+    .pinned-wrap {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--border-strong);
+      display: none;
+    }
+    .pinned-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      color: var(--fg);
+    }
+    .pinned-wrap table {
+      min-width: 560px;
+      font-size: 12.5px;
+      background: var(--bg-card);
+    }
+
+    /* Diagram Cards */
+    .diagram-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 13px;
+      padding: 16px;
+      margin: 20px 0 4px;
+    }
+    .diagram-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+    .diagram-kicker {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+    }
+    .diagram-title { font-size: 15.5px; font-weight: 800; color: var(--fg); margin: 2px 0; }
+    .diagram-sub { font-size: 12.2px; color: var(--muted); }
+    .diagram-actions { display: flex; gap: 7px; flex-wrap: wrap; }
+    .svg-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      overflow-x: auto;
+      padding: 6px;
+    }
+    .svg-container svg {
+      width: 100%;
+      min-width: 760px;
+      height: auto;
+      display: block;
+      border-radius: 6px;
+    }
+    .interactive-node { cursor: pointer; transition: opacity 0.14s ease; }
+    .interactive-node:hover { opacity: 0.84; }
+
+    /* Tooltip */
+    #tooltip {
+      position: fixed;
+      z-index: 9999;
+      pointer-events: none;
+      display: none;
+      max-width: 310px;
+      padding: 9px 12px;
+      border-radius: 9px;
+      border: 1px solid #334155;
+      background: #0f172a;
+      color: #f8fafc;
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.4);
+      font-size: 12px;
+      line-height: 1.48;
+    }
+
+    footer {
+      max-width: 1360px;
+      margin: 0 auto;
+      padding: 0 20px 36px;
+      font-size: 12.5px;
+      color: var(--soft);
+      text-align: center;
+    }
+
+    @media print {
+      .topbar, .sidebar, .diagram-actions, .sim-presets { display: none !important; }
+      .layout { grid-template-columns: 1fr; padding: 0; }
+      .section-card, .hero { box-shadow: none; break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">AMZN · NASDAQ</span>
+        <div>
+          <div class="brand-title">AMAZON.COM, INC. - Báo Cáo Phân Tích Tài Chính Toàn Diện Q3 FY26 &amp; Tác Động FX → EPS</div>
+          <div class="brand-sub">Dữ liệu SEC Form 10-Q (kết thúc 30/09/2026) &amp; Cập nhật Thị trường 27-28/11/2026 · 8 Sơ đồ Vector Tương tác</div>
+        </div>
+      </div>
+      <div class="actions">
+        <button class="btn" id="theme-toggle" type="button">🌙 Giao diện Tối</button>
+        <button class="btn btn-primary" id="export-all-btn" type="button">⬇ Tải tất cả 8 Sơ đồ (PNG HD)</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Nghiên cứu</h3>
+      <ul class="toc-list">
+        <li><a href="#exec">Tóm tắt Điều hành &amp; KPI</a></li>
+        <li><a href="#sec-1">1. BCTC Q3 FY26 Đầy đủ (10-Q)</a></li>
+        <li><a href="#sec-1-prod" class="toc-sub">1.1 Doanh thu theo Sản phẩm</a></li>
+        <li><a href="#sec-1-seg" class="toc-sub">1.2 Ba Phân khúc &amp; Sankey</a></li>
+        <li><a href="#sec-2">2. Phân tích FX → EPS Chuyên sâu</a></li>
+        <li><a href="#sec-2-sim" class="toc-sub">2.1 Bộ Mô phỏng FX → EPS Live</a></li>
+        <li><a href="#sec-3">3. Chuỗi 5 Quý &amp; Guidance Q4</a></li>
+        <li><a href="#sec-4">4. Siêu CapEx $220B &amp; Nợ $173,1B</a></li>
+        <li><a href="#sec-5">5. Anthropic, Trainium3 &amp; Leo</a></li>
+        <li><a href="#sec-6">6. Định giá &amp; Kịch bản 12 Tháng</a></li>
+        <li><a href="#sec-7">7. 6 Rủi ro (R1-R6) &amp; So sánh Big Tech</a></li>
+        <li><a href="#legend-audit">8. Kiểm toán 6 Huyền thoại (Legend Audit)</a></li>
+      </ul>
+      <div class="toc-meta">
+        <strong>Đóng cửa 27/11/2026:</strong> $254,12 (+3,96%)<br />
+        <strong>Vốn hóa / 52W:</strong> ~$2,64T | $196-$287,20<br />
+        <strong>Cổ phiếu pha loãng Q3:</strong> 10.929 triệu cp<br />
+        <strong>Thuế suất hiệu dụng Q3:</strong> 23,0%<br />
+        <strong>Đồng thuận 12T:</strong> $326,34 (Strong Buy)
+      </div>
+    </aside>
+
+    <main class="article">
+      <!-- HERO & EXEC SUMMARY -->
+      <section class="hero" id="exec">
+        <div class="hero-kicker">Báo Cáo Phân Tích Tổ Chức · Cập Nhật 28/11/2026</div>
+        <h1>Amazon (AMZN): Biên EBIT Lập Đỉnh 13,9%, Giải Mã 4 Kênh Tác Động Tỷ Giá (FX → EPS) &amp; Canh Bạc CapEx $220 Tỷ</h1>
+        <p class="hero-sub">
+          Phân tích chuyên sâu báo cáo Form 10-Q Q3 FY26 (kết thúc 30/09/2026): tách bạch lợi nhuận vận hành kỷ lục ($28,08 tỷ), cấu trúc chi phí chi tiết, cơ chế truyền dẫn ngoại tệ vào bảng cân đối nợ đa tiền tệ ($180,9 tỷ mệnh giá) và EPS pha loãng ($1,89), cùng thương vụ IPO lịch sử của Anthropic (19/11/2026).
+        </p>
+
+        <div class="meta-chips">
+          <span class="chip">Giá 27/11/2026: $254,12 (+3,96%)</span>
+          <span class="chip">Vốn hóa: ~$2,64 nghìn tỷ USD</span>
+          <span class="chip">Biên độ 52W: $196,00 - $287,20 (-11,5% từ đỉnh)</span>
+          <span class="chip">Fwd P/E cốt lõi: ~23,6x</span>
+          <span class="chip">Mục tiêu Phố Wall: $326,34 (+28,4%)</span>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card">
+            <div class="kpi-label">Doanh thu Thuần Q3 (10-Q)</div>
+            <div class="kpi-value">$201,94B</div>
+            <div class="kpi-sub"><span class="pos">+12% YoY</span> (+13% ex-FX | FX -$0,9B)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">AWS Cloud Q3 FY26</div>
+            <div class="kpi-value">$46,00B</div>
+            <div class="kpi-sub"><span class="pos">+39,3% YoY</span> | EBIT $17,77B (38,7%)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Core EBIT Hợp Nhất</div>
+            <div class="kpi-value">$28,08B</div>
+            <div class="kpi-sub"><span class="pos">+61,2% YoY</span> | Biên kỷ lục 13,9%</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">LN Ròng / Diluted EPS</div>
+            <div class="kpi-value">$20,69B</div>
+            <div class="kpi-sub">EPS <strong>$1,89</strong> trên 10.929M cp</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Chi phí Lãi vay &amp; OI&amp;E Q3</div>
+            <div class="kpi-value neg">-$1,21B</div>
+            <div class="kpi-sub">Lãi vay $1,69B (<span class="neg">+214% YoY</span>) | OI&amp;E -$703M</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">TTM FCF &amp; CapEx 2026E</div>
+            <div class="kpi-value neg">-$42,40B</div>
+            <div class="kpi-sub">Q3 CapEx $75,9B | FY26E <span class="warn">~$220B</span></div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Nợ Dài Hạn (Sổ sách / Mệnh giá)</div>
+            <div class="kpi-value warn">$173,1B</div>
+            <div class="kpi-sub">Mệnh giá $180,9B (gồm EUR/GBP/CHF/CAD)</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-label">Anthropic IPO (14,6% ANT)</div>
+            <div class="kpi-value pos">~$160B</div>
+            <div class="kpi-sub">IPO $83/cp · Vốn gốc $13-18B</div>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <strong>Điểm cốt lõi cần nắm nhanh:</strong> Trong Q3 FY26, hiệu ứng chuyển đổi tỷ giá làm giảm <strong>$0,9 tỷ doanh thu</strong> (-100 bps toàn cầu, -300 bps tại mảng Quốc tế), nhưng nhờ cơ chế tự phòng vệ chi phí nội địa, tác động lên EBIT chỉ ở mức khiêm tốn (~$33M-$180M hay $0,002-$0,013/cp). Ngược lại, rủi ro <strong>FX tác động vào EPS</strong> giai đoạn 2026-2027 đang dịch chuyển mạnh xuống dưới dòng hoạt động - thông qua <strong>khối nợ đa tiền tệ (EUR, GBP, CHF, CAD) trong tổng dư nợ mệnh giá $180,9 tỷ</strong> tái định giá vào mục <strong>OI&amp;E</strong> (nơi mỗi $142M chênh lệch tỷ giá trước thuế làm dịch chuyển ±$0,01 EPS).
+        </div>
+      </section>
+
+      <!-- SECTION 1: FULL 10-Q P&L -->
+      <section class="section-card" id="sec-1">
+        <div class="section-header">
+          <h2>1. Bức Tranh Tài Chính Đầy Đủ Q3 FY26 Theo SEC Form 10-Q (Kết thúc 30/09/2026)</h2>
+          <span class="section-tag">Đơn vị chuẩn: Triệu USD ($M) &amp; Tỷ USD ($B)</span>
+        </div>
+
+        <p>
+          Thay vì chỉ dừng ở các con số làm tròn, bóc tách trực tiếp từ Báo cáo Kết quả Kinh doanh Hợp nhất (Consolidated Statements of Operations) trong hồ sơ <strong>Form 10-Q Q3 FY26</strong> cho thấy rõ cấu trúc chi phí đã giúp biên lợi nhuận hoạt động của Amazon bứt phá lên đỉnh lịch sử <strong>13,9%</strong>, đồng thời lý giải chính xác từng khoản mục từ EBIT xuống Lợi nhuận ròng và EPS pha loãng.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Khoản mục Báo cáo Kết quả Kinh doanh (Form 10-Q)</th>
+                <th class="num">Q3 FY26 ($M)</th>
+                <th class="num">% Doanh thu</th>
+                <th class="num">So sánh Q3 FY25 / Ghi chú Phân tích</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td>Tổng Doanh thu thuần (Total Net Sales)</td>
+                <td class="num">$201.944</td>
+                <td class="num">100,0%</td>
+                <td class="num">+12,1% YoY vs $180.2B (+13% ex-FX; FX -$0,9B; Prime Day -400 bps)</td>
+              </tr>
+              <tr>
+                <td>Giá vốn hàng bán (Cost of sales)</td>
+                <td class="num">-$94.573</td>
+                <td class="num">46,8%</td>
+                <td class="num">Biên lợi nhuận gộp ngụ ý đạt <strong>$107.371M (53,2%)</strong></td>
+              </tr>
+              <tr>
+                <td>Chi phí Hoàn thiện đơn hàng &amp; Kho vận (Fulfillment)</td>
+                <td class="num">-$29.997</td>
+                <td class="num">14,9%</td>
+                <td class="num">Hưởng lợi trực tiếp từ tối ưu mạng lưới phân vùng &amp; robot</td>
+              </tr>
+              <tr>
+                <td>Công nghệ &amp; Hạ tầng (Technology and infrastructure)</td>
+                <td class="num">-$34.814</td>
+                <td class="num">17,2%</td>
+                <td class="num">Gồm khấu hao máy chủ Data Center AWS, GPU &amp; R&amp;D AI</td>
+              </tr>
+              <tr>
+                <td>Bán hàng &amp; Tiếp thị (Sales and marketing)</td>
+                <td class="num">-$11.649</td>
+                <td class="num">5,8%</td>
+                <td class="num">Kiểm soát tốt dù Prime Day dịch lịch sang Q2</td>
+              </tr>
+              <tr>
+                <td>Quản lý doanh nghiệp (G&amp;A) &amp; Chi phí HĐ khác</td>
+                <td class="num">-$2.835</td>
+                <td class="num">1,4%</td>
+                <td class="num">Tổng Chi phí Vận hành: <strong>-$173.868M (86,1% DT)</strong></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Lợi nhuận Hoạt động (Operating Income / Core EBIT)</td>
+                <td class="num pos">$28.076</td>
+                <td class="num pos">13,9%</td>
+                <td class="num pos">+61,2% YoY vs $17.422M Q3/25 (Đỉnh lịch sử tập đoàn)</td>
+              </tr>
+              <tr>
+                <td>Thu nhập lãi tiền gửi (Interest income)</td>
+                <td class="num pos">+$1.187</td>
+                <td class="num">0,6%</td>
+                <td class="num">Tăng so với +$1.100M Q3/25 nhờ đệm tiền mặt $114,2B</td>
+              </tr>
+              <tr>
+                <td>Chi phí lãi vay (Interest expense)</td>
+                <td class="num neg">-$1.691</td>
+                <td class="num">-0,8%</td>
+                <td class="num neg">Tăng <strong>+214% YoY</strong> (vs -$538M Q3/25) do phát hành nợ AI</td>
+              </tr>
+              <tr>
+                <td>Thu nhập / (Chi phí) khác ròng (Other income/expense, net)</td>
+                <td class="num neg">-$703</td>
+                <td class="num">-0,3%</td>
+                <td class="num">So với +$10.186M Q3/25 (có +$9,5B lãi Anthropic); 9M/26: +$68.359M</td>
+              </tr>
+              <tr>
+                <td>Lợi nhuận Trước Thuế (Income Before Income Taxes)</td>
+                <td class="num">$26.869</td>
+                <td class="num">13,3%</td>
+                <td class="num">Tổng mục ngoài hoạt động ròng = -$1.207M</td>
+              </tr>
+              <tr>
+                <td>Thuế Thu nhập Doanh nghiệp (Provision for income taxes)</td>
+                <td class="num">-$6.180</td>
+                <td class="num">-3,1%</td>
+                <td class="num">So với -$6.910M Q3/25 · <strong>Thuế suất hiệu dụng (ETR): 23,0%</strong></td>
+              </tr>
+              <tr class="highlight-row">
+                <td>Lợi nhuận Ròng GAAP (Net Income)</td>
+                <td class="num pos">$20.689</td>
+                <td class="num">10,2%</td>
+                <td class="num">So với $21.2B Q3/25 (bị áp lực nền so sánh Anthropic +$9,5B)</td>
+              </tr>
+              <tr>
+                <td>Số lượng Cổ phiếu Pha loãng Bình quân / Diluted EPS</td>
+                <td class="num">10.929M cp</td>
+                <td class="num"> - </td>
+                <td class="num"><strong>Diluted EPS: $1,89</strong> (so với $1,95 Q3/25)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sec-1-prod">1.1. Bóc tách 7 Nhóm Sản phẩm &amp; Dịch vụ (Net Sales by Group - Q3 FY26)</h3>
+        <p>
+          Sự phân hóa giữa nhóm bán lẻ vật lý và nhóm dịch vụ biên lợi nhuận cao thể hiện rõ qua 7 cấu phần doanh thu chính:
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Nhóm Sản phẩm / Dịch vụ</th>
+                <th class="num">Doanh thu Q3 FY26</th>
+                <th class="num">Tăng trưởng YoY</th>
+                <th class="num">Tỷ trọng</th>
+                <th>Động lực &amp; Bối cảnh Quý 3</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Online stores</strong> (Bán lẻ trực tuyến tự doanh 1P)</td>
+                <td class="num">$68,50 tỷ</td>
+                <td class="num">+2,0%</td>
+                <td class="num">33,9%</td>
+                <td>Chịu tác động lớn nhất từ việc dời Prime Day vào Q2/26</td>
+              </tr>
+              <tr>
+                <td><strong>Third-party seller services</strong> (Dịch vụ người bán 3P)</td>
+                <td class="num">$46,50 tỷ</td>
+                <td class="num pos">+9,0%</td>
+                <td class="num">23,0%</td>
+                <td>Phí hoa hồng, FBA và dịch vụ logistics cho đối tác</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>AWS</strong> (Điện toán đám mây &amp; Hạ tầng AI)</td>
+                <td class="num">$46,00 tỷ</td>
+                <td class="num pos">+39,3%</td>
+                <td class="num">22,8%</td>
+                <td>Nhanh nhất ~5 năm; quy mô quy năm $184B; EBIT $17,77B</td>
+              </tr>
+              <tr>
+                <td><strong>Advertising services</strong> (Quảng cáo số)</td>
+                <td class="num">$19,64 tỷ</td>
+                <td class="num pos">+11,0%</td>
+                <td class="num">9,7%</td>
+                <td>Hướng dẫn Q4 tăng tốc trở lại mức <em>high-teens</em> (17-19%)</td>
+              </tr>
+              <tr>
+                <td><strong>Subscription services</strong> (Prime, Video, Music, Audible)</td>
+                <td class="num">$14,00 tỷ</td>
+                <td class="num pos">+11,0%</td>
+                <td class="num">6,9%</td>
+                <td>Dòng tiền định kỳ biên gộp cao, giữ chân hệ sinh thái</td>
+              </tr>
+              <tr>
+                <td><strong>Physical stores</strong> (Whole Foods, Amazon Fresh)</td>
+                <td class="num">$5,71 tỷ</td>
+                <td class="num">+2,4%</td>
+                <td class="num">2,8%</td>
+                <td>Tăng từ mức $5,58 tỷ của Q3/25</td>
+              </tr>
+              <tr>
+                <td><strong>Other</strong> (Thẻ đồng thương hiệu, nội dung khác)</td>
+                <td class="num">$1,65 tỷ</td>
+                <td class="num pos">+16,3%</td>
+                <td class="num">0,8%</td>
+                <td>Tăng từ mức $1,42 tỷ của Q3/25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="sec-1-seg">1.2. Hiệu suất 3 Phân khúc Hoạt động &amp; Sơ đồ Sankey P&amp;L Toàn phần</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Phân khúc Báo cáo</th>
+                <th class="num">Doanh thu Q3</th>
+                <th class="num">Tăng trưởng (ex-FX)</th>
+                <th class="num">EBIT Q3'26 ($M)</th>
+                <th class="num">EBIT Q3'25 ($M)</th>
+                <th class="num">Biên EBIT Q3'26</th>
+                <th class="num">Tỷ trọng EBIT</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>North America</strong></td>
+                <td class="num">$112,9B</td>
+                <td class="num">+6,0%</td>
+                <td class="num pos">$8.723</td>
+                <td class="num">$4.789</td>
+                <td class="num">7,7%</td>
+                <td class="num">31,1%</td>
+              </tr>
+              <tr>
+                <td><strong>International</strong></td>
+                <td class="num">$43,1B</td>
+                <td class="num">+5,0% (<span class="info-c">+8% ex-FX</span>)</td>
+                <td class="num pos">$1.580</td>
+                <td class="num">$1.199</td>
+                <td class="num">3,7%</td>
+                <td class="num">5,6%</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>AWS</strong></td>
+                <td class="num">$46,0B</td>
+                <td class="num pos">+39,3%</td>
+                <td class="num pos">$17.773</td>
+                <td class="num">$11.434</td>
+                <td class="num pos">38,7%</td>
+                <td class="num pos">63,3%</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Tổng Hợp nhất</strong></td>
+                <td class="num">$201,94B</td>
+                <td class="num">+12,1% (+13% ex-FX)</td>
+                <td class="num pos">$28.076</td>
+                <td class="num">$17.422</td>
+                <td class="num pos">13,9%</td>
+                <td class="num">100,0%</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 1 / Form 10-Q Consolidated Income Statement Sankey</div>
+              <div class="diagram-title">Dòng chảy P&amp;L Q3 FY26: $201,94B Doanh thu → Chi phí Chi tiết → $28,08B EBIT → $20,69B LN Ròng (EPS $1,89)</div>
+              <div class="diagram-sub">Bóc tách đủ 4 tầng: 3 phân khúc doanh thu → Tổng DT → Giá vốn ($94,57B), Công nghệ ($34,81B), Kho vận ($30,00B), S&amp;M/G&amp;A ($14,48B) &amp; Core EBIT → Lãi vay/OI&amp;E/Thuế → EPS $1,89</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d1','amazon-sankey-10q-q3-fy26.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d1','amazon-sankey-10q-q3-fy26.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d1" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 2: DEEP FX TO EPS -->
+      <section class="section-card" id="sec-2">
+        <div class="section-header">
+          <h2>2. Phân Tích Chuyên Sâu: Tác Động Tỷ Giá (FX) Lên Doanh Thu, Nợ Đa Tiền Tệ &amp; Diluted EPS</h2>
+          <span class="section-tag">Mô hình 4 Kênh Truyền dẫn FX → EPS</span>
+        </div>
+
+        <p>
+          Nhiều nhà đầu tư chỉ nhìn vào dòng <em>"-0,9 tỷ USD tác động tỷ giá bất lợi lên doanh thu"</em> trong thông cáo báo chí và cho rằng FX tác động tuyến tính lên EPS. Trên thực tế, cơ chế truyền dẫn tỷ giá (Foreign Exchange) vào <strong>Diluted EPS ($1,89 trên 10.929 triệu cổ phiếu, thuế suất hiệu dụng 23,0%)</strong> của Amazon trong năm 2026 vận hành qua <strong>4 tầng khác nhau</strong> - đặc biệt nhạy cảm ở tầng thứ 3 khi tổng dư nợ mệnh giá của tập đoàn vừa phình to lên <strong>$180,9 tỷ</strong> với nhiều đợt phát hành bằng <strong>EUR, GBP, CHF và CAD</strong>.
+        </p>
+
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 1 · DOANH THU (TOP-LINE TRANSLATION)</span>
+              <span class="neg">Q3: -$0,9B | Q4E: -60 bps</span>
+            </div>
+            <h4>Khấu trừ trực tiếp doanh thu Quốc tế khi quy đổi về USD</h4>
+            <p>
+              Khi đồng USD tăng giá so với EUR, GBP, JPY hay CAD, doanh thu tại nước ngoài quy đổi sang USD bị thu hẹp. Trong Q3 FY26, FX làm giảm <strong>$0,9 tỷ ($900M)</strong> doanh thu hợp nhất (kéo tăng trưởng báo cáo xuống <strong>+12% YoY</strong> so với <strong>+13% ex-FX</strong>). Tác động tập trung gần như toàn bộ ở phân khúc <strong>International</strong> ($43,1B: chỉ tăng <strong>+5% báo cáo</strong> so với <strong>+8% ex-FX</strong>, tức mất ~<strong>300 bps</strong> tăng trưởng). Sang Q4 FY26, ban lãnh đạo tiếp tục đưa vào dự báo mức cản trở FX khoảng <strong>-60 bps</strong> (tương đương <strong>-$1,3B đến -$1,4B</strong> trên nền doanh thu Q4 ~$243,5B).
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 2 · ĐỆM CHI PHÍ TỰ NHIÊN (OPERATING HEDGE)</span>
+              <span class="pos">Giảm sốc 86%-96% lên EBIT</span>
+            </div>
+            <h4>Chi phí kho vận và giá vốn nội địa hấp thụ phần lớn cú sốc doanh thu</h4>
+            <p>
+              Amazon vận hành kho hàng, nhân công giao nhận, máy chủ vùng và mua hàng hóa tại châu Âu/Nhật Bản bằng chính đồng nội tệ đó. Do vậy, khi doanh thu quy đổi giảm -$900M, phần lớn chi phí hoạt động tại phân khúc Quốc tế cũng giảm tương ứng theo tỷ giá. Trên nền biên EBIT thực tế của mảng Quốc tế là <strong>3,7%</strong>, khoản hụt doanh thu -$900M chỉ làm giảm EBIT Quốc tế khoảng <strong>~$33 triệu (~-$0,002/cổ phiếu sau thuế)</strong>. Ngay cả khi tính phần doanh thu chênh lệch tiền tệ ở AWS và thương mại xuyên biên giới (biên hỗn hợp 13,9%-20%), tác động thuần từ chuyển đổi hoạt động lên EBIT chỉ quanh <strong>-$125M đến -$180M (-$0,009 đến -$0,013/cp)</strong>.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 3 · TÁI ĐỊNH GIÁ NỢ &amp; OI&amp;E (LÕI KHUẾCH ĐẠI 2026)</span>
+              <span class="warn">±$142M trước thuế = ±$0,01 EPS</span>
+            </div>
+            <h4>Nợ đa tiền tệ $180,9B đẩy rủi ro tỷ giá chảy thẳng vào OI&amp;E</h4>
+            <p>
+              Khác với doanh thu có chi phí tự phòng vệ, các khoản <strong>đánh giá lại tỷ giá (FX Remeasurement)</strong> đối với số dư vay nợ ngoại tệ chưa phòng ngừa rủi ro và công nợ nội bộ xuyên biên giới đi <strong>thẳng 100% xuống dòng Other Income (Expense), Net (OI&amp;E)</strong> (đạt <strong>-$703M</strong> trong Q3 FY26) và EBT. Do tổng mệnh giá nợ dài hạn của Amazon đã vọt từ $68,8B (cuối 2025) lên <strong>$180,9B</strong> (giá trị sổ sách $173,1B) kèm nhiều lô trái phiếu <strong>EUR, GBP, CHF, CAD</strong>, biến động tỷ giá USD hiện tác động trực tiếp vào bảng cân đối. Với thuế suất <strong>23,0%</strong> và <strong>10.929M</strong> cổ phiếu pha loãng, <strong>cứ mỗi $142M lỗ/lãi đánh giá lại FX trước thuế làm dịch chuyển $0,01 Diluted EPS</strong> (±$1,0B biến động = ±$0,07 EPS).
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">KÊNH 4 · LÃI VAY, THUẾ &amp; AOCI (TÁCH BẠCH EPS vs VỐN CSH)</span>
+              <span class="info-c">Lãi vay Q3: -$0,08/cp YoY</span>
+            </div>
+            <h4>Chi phí lãi vay đa tiền tệ &amp; phần chênh lệch tỷ giá nằm ngoài P&amp;L</h4>
+            <p>
+              Việc huy động nợ đa tiền tệ để tài trợ CapEx ~$220B đã đẩy <strong>chi phí lãi vay Q3 lên $1.691M (+214% YoY</strong> so với $538M Q3/25) - tạo ra lực cản khoảng <strong>-$0,08/cp sau thuế</strong> so với cùng kỳ. Đồng thời, cần phân biệt: chênh lệch quy đổi tài sản thuần tại các công ty con nước ngoài được ghi nhận vào <strong>Thu nhập Toàn diện Khác lũy kế (AOCI)</strong> trên Bảng cân đối chứ không đi qua EPS; còn tác động FX lên tiền mặt (Cash) 9 tháng đầu năm 2026 chỉ đạt <strong>+$18M</strong> (giảm mạnh so với +$1.027M cùng kỳ 2025).
+            </p>
+          </div>
+        </div>
+
+        <h3>Bảng Độ Nhạy Định Lượng: Biến Động Tỷ Giá USD → Tác Động Lên Doanh Thu, EBIT &amp; Diluted EPS (Nền Q3 FY26)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản Biến động Tỷ giá (USD vs. Rổ tiền tệ EUR/GBP/JPY/CAD)</th>
+                <th class="num">Doanh thu ($B)</th>
+                <th class="num">EBIT Vận hành ($M)*</th>
+                <th class="num">OI&amp;E Tái định giá ($M)**</th>
+                <th class="num">LN Ròng Sau thuế 23% ($M)</th>
+                <th class="num">Tác động Diluted EPS</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>USD Suy yếu mạnh (-4%)</strong> *(Trợ lực xuất khẩu/quốc tế)*</td>
+                <td class="num pos">+$1,72B</td>
+                <td class="num pos">+$138M → +$241M</td>
+                <td class="num neg">-$400M (nếu nợ ngoại tệ tăng giá)</td>
+                <td class="num">-$122M → -$202M</td>
+                <td class="num">-$0,011 → -$0,018 (hoặc +$0,017 nếu hedge nợ)</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Thực tế Q3 FY26 (USD mạnh vừa ~-2% YoY trên Int'l)</strong></td>
+                <td class="num neg">-$0,90B</td>
+                <td class="num neg">-$33M → -$125M</td>
+                <td class="num">Một phần trong -$703M OI&amp;E</td>
+                <td class="num">-$25M → -$150M</td>
+                <td class="num"><strong>-$0,002 → -$0,014/cp</strong> (Vận hành)</td>
+              </tr>
+              <tr>
+                <td><strong>USD Tăng sốc (+5% vs. rổ ngoại tệ)</strong></td>
+                <td class="num neg">-$2,15B</td>
+                <td class="num neg">-$172M → -$301M</td>
+                <td class="num pos">+$500M (nếu nợ ngoại tệ giảm quy đổi)</td>
+                <td class="num pos">+$153M → +$252M</td>
+                <td class="num"><strong>+$0,014 → +$0,023/cp</strong> (hoặc -$0,021 nếu không có nợ FX)</td>
+              </tr>
+              <tr>
+                <td><strong>Cú sốc Đánh giá lại Bảng Cân đối ±$1,0B trong OI&amp;E</strong></td>
+                <td class="num"> - </td>
+                <td class="num"> - </td>
+                <td class="num">±$1.000M</td>
+                <td class="num">±$770M</td>
+                <td class="num"><strong>±$0,070/cp</strong> (~3,7% EPS Q3 $1,89)</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="font-size:12.5px; color:var(--soft); margin-top:-10px;">
+          *Ghi chú mô hình: EBIT vận hành lấy dải từ biên thuần Quốc tế (3,7%) đến biên hỗn hợp chưa phòng hộ ~14% (tức phòng vệ tự nhiên 86%-96%). **Khoản tái định giá nợ ngoại tệ trong OI&amp;E phụ thuộc tỷ trọng nợ EUR/GBP/CHF/CAD không phòng vệ bằng hợp đồng kỳ hạn (cross-currency swaps): khi USD mạnh lên, nghĩa vụ nợ bằng EUR/GBP quy sang USD giảm giúp ghi nhận lãi sổ sách OI&amp;E (hoặc ngược lại nếu nắm giữ tài sản tiền tệ ngoại tệ ròng).
+        </p>
+
+        <!-- INTERACTIVE FX TO EPS SIMULATOR -->
+        <div class="sim-box" id="sec-2-sim">
+          <div class="sim-header">
+            <div>
+              <div class="sim-title-row">
+                <div class="sim-title">⚡ Bộ Mô Phỏng Tương Tác: Độ Nhạy Tỷ Giá (FX) → Diluted EPS Amazon (<span id="sim-base-summary">Nền Q3 FY26: $1,89 / 10.929M cp / Thuế 23,0%</span>)</div>
+                <span id="sim-lock-badge" class="lock-pill">🔓 Đang mở chỉnh sửa</span>
+              </div>
+              <div style="font-size:12px; color:var(--muted);">Chỉnh trực tiếp giả định nền (EPS, Cổ phiếu, Thuế, Doanh thu) và các tham số FX; bấm <strong>Khóa cố định</strong> để lưu vĩnh viễn trên trình duyệt hoặc <strong>Copy link cố định</strong> để chia sẻ kịch bản.</div>
+            </div>
+            <div class="sim-toolbar">
+              <button class="btn btn-sm btn-primary" id="btn-lock-sim" type="button">🔒 Khóa cố định</button>
+              <button class="btn btn-sm" id="btn-pin-sim" type="button">📌 Ghim kịch bản</button>
+              <button class="btn btn-sm" id="btn-share-sim" type="button">🔗 Copy link cố định</button>
+              <button class="btn btn-sm" id="btn-reset-sim" type="button">↺ Mặc định Q3 FY26</button>
+            </div>
+          </div>
+
+          <div class="sim-presets">
+            <span class="sim-presets-lbl">Kịch bản nhanh FX:</span>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(-2.1, 90, -100)">Thực tế Q3'26</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(-5.0, 86, -450)">USD tăng sốc +5%</button>
+            <button class="btn btn-sm" type="button" onclick="setFxPreset(4.0, 90, 300)">USD suy yếu -4%</button>
+          </div>
+
+          <!-- EDITABLE BASE ASSUMPTIONS -->
+          <div class="base-grid">
+            <div class="base-field">
+              <label for="base-eps">EPS Pha loãng Nền ($)</label>
+              <input id="base-eps" type="number" step="0.01" min="0.01" value="1.89" />
+            </div>
+            <div class="base-field">
+              <label for="base-shares">CP Pha loãng (Triệu cp)</label>
+              <input id="base-shares" type="number" step="1" min="100" value="10929" />
+            </div>
+            <div class="base-field">
+              <label for="base-tax">Thuế suất Hiệu dụng (%)</label>
+              <input id="base-tax" type="number" step="0.1" min="0" max="60" value="23.0" />
+            </div>
+            <div class="base-field">
+              <label for="base-intl">Doanh thu Quốc tế ($B)</label>
+              <input id="base-intl" type="number" step="0.1" min="1" value="43.1" />
+            </div>
+            <div class="base-field">
+              <label for="base-total">Tổng Doanh thu ($B)</label>
+              <input id="base-total" type="number" step="0.1" min="1" value="201.944" />
+            </div>
+          </div>
+
+          <div class="sim-grid">
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>1. Biến động Chuyển đổi DT Quốc tế (%)</span>
+                <input class="num-inline" id="fx-usd-num" type="number" min="-15" max="15" step="0.1" value="-2.1" />
+              </div>
+              <input id="fx-usd-slider" type="range" min="-15" max="15" step="0.1" value="-2.1" />
+              <div class="slider-hint">Âm = USD mạnh lên (cản trở doanh thu); Q3 thực tế ~ -$0,9B (-2,1% trên $43,1B Int'l).</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>2. Tỷ lệ Phòng vệ Chi phí Nội địa (%)</span>
+                <input class="num-inline" id="fx-hedge-num" type="number" min="50" max="99" step="0.5" value="90" />
+              </div>
+              <input id="fx-hedge-slider" type="range" min="50" max="99" step="0.5" value="90" />
+              <div class="slider-hint">96,3% ứng với biên 3,7% thuần Quốc tế; 86% ứng với biên hỗn hợp 14% có AWS xuyên biên giới.</div>
+            </div>
+
+            <div class="slider-group">
+              <div class="slider-label">
+                <span>3. Lãi / (Lỗ) FX Remeasurement OI&amp;E ($M)</span>
+                <input class="num-inline" id="fx-oie-num" type="number" min="-3000" max="3000" step="25" value="-100" />
+              </div>
+              <input id="fx-oie-slider" type="range" min="-3000" max="3000" step="25" value="-100" />
+              <div class="slider-hint">Chênh lệch đánh giá lại nợ đa tiền tệ (EUR/GBP/CHF/CAD) &amp; công nợ nội bộ trước thuế.</div>
+            </div>
+          </div>
+
+          <div class="sim-formula" id="sim-formula-bar">
+            <strong>Quy đổi theo giả định hiện tại:</strong> Mỗi <strong>$142M</strong> chênh lệch FX trước thuế = <strong>±$0,010 Diluted EPS</strong> (tương ứng ±$1.000M = ±$0,070/cp).
+          </div>
+
+          <div class="sim-results">
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Tác động Doanh Thu</div>
+              <div class="sim-kpi-v" id="out-rev">-$0,91B</div>
+              <div class="sim-kpi-s" id="out-rev-pct">-45 bps DT hợp nhất</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Tác động Core EBIT</div>
+              <div class="sim-kpi-v" id="out-ebit">-$91M</div>
+              <div class="sim-kpi-s" id="out-ebit-sub">Biên chưa phòng vệ 10%</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k">Tác động OI&amp;E (Bảng cân đối)</div>
+              <div class="sim-kpi-v" id="out-oie">-$100M</div>
+              <div class="sim-kpi-s">Chảy 100% xuống EBT</div>
+            </div>
+            <div class="sim-kpi">
+              <div class="sim-kpi-k" id="out-ni-k">LN Ròng Sau Thuế (23%)</div>
+              <div class="sim-kpi-v" id="out-ni">-$147M</div>
+              <div class="sim-kpi-s" id="out-ni-sub">Sau thuế suất hiệu dụng 23,0%</div>
+            </div>
+            <div class="sim-kpi" style="border-color: var(--primary);">
+              <div class="sim-kpi-k">Tác Động Ròng Lên EPS</div>
+              <div class="sim-kpi-v" id="out-eps">-$0,013</div>
+              <div class="sim-kpi-s" id="out-eps-new">EPS ngụ ý: $1,88 vs $1,89</div>
+            </div>
+          </div>
+
+          <div class="pinned-wrap" id="pinned-scenarios-wrap">
+            <div class="pinned-head">
+              <span>📌 Các Kịch Bản Đã Ghim Cố Định Để Đối Chiếu</span>
+              <button class="btn btn-sm" id="btn-clear-pins" type="button">Xóa tất cả ghim</button>
+            </div>
+            <div class="table-wrap" style="margin:0;">
+              <table id="pinned-scenarios-table">
+                <thead>
+                  <tr>
+                    <th>Kịch bản</th>
+                    <th class="num">Nền (EPS / CP / Thuế)</th>
+                    <th class="num">FX DT / Hedge / OI&amp;E</th>
+                    <th class="num">Tác động DT &amp; EBIT</th>
+                    <th class="num">Tác động EPS</th>
+                    <th class="num">EPS Ngụ ý</th>
+                    <th class="num">Xóa</th>
+                  </tr>
+                </thead>
+                <tbody id="pinned-scenarios-body"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 2 / Cơ chế Truyền dẫn FX → EPS &amp; So sánh Độ nhạy</div>
+              <div class="diagram-title">Tại Sao -$0,9B Doanh Thu FX Chỉ Làm Hụt ~$0,01 EPS, Nhưng Nợ Đa Tiền Tệ $180,9B Có Thể Dịch Chuyển ±$0,07/cp?</div>
+              <div class="diagram-sub">Đối chiếu cơ chế "tấm đệm chi phí nội địa" ở tầng EBIT với mức truyền dẫn 100% xuống EBT/EPS tại mục OI&amp;E (mỗi $142M trước thuế = ±$0,01 EPS)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d2','amazon-fx-to-eps-impact.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d2','amazon-fx-to-eps-impact.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d2" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 3: 5-QUARTER TRAJECTORY -->
+      <section class="section-card" id="sec-3">
+        <div class="section-header">
+          <h2>3. Chuỗi Tiến Triển 5 Quý (Q4 FY25 → Q4 FY26E) &amp; Triển Vọng Quý Cuối Năm</h2>
+          <span class="section-tag">Tăng tốc AWS +39,3% &amp; Biên EBIT 13,9%</span>
+        </div>
+        <p>
+          Chuỗi số liệu 5 quý liên tiếp chứng minh đà phục hồi và mở rộng biên lợi nhuận mang tính cấu trúc của Amazon: tăng trưởng <strong>AWS</strong> bứt tốc qua 4 quý liên tiếp (<code>+24% → +28% → +37% → +39,3% YoY</code>), trong khi biên EBIT hợp nhất tăng từ <strong>11,7%</strong> lên đỉnh lịch sử <strong>13,9%</strong> bất chấp chi phí bán hàng và công nghệ tăng theo quy mô AI.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kỳ Báo cáo</th>
+                <th class="num">Tổng Doanh thu (YoY)</th>
+                <th class="num">AWS Doanh thu (YoY)</th>
+                <th class="num">AWS EBIT (Biên %)</th>
+                <th class="num">Tổng Core EBIT (Biên %)</th>
+                <th class="num">Diluted EPS &amp; Ghi chú Nhiễu Anthropic</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Q4 FY25</strong></td>
+                <td class="num">$213,4B (+14%)</td>
+                <td class="num">$35,6B (+24%)</td>
+                <td class="num">~$12,5B (35,1%)</td>
+                <td class="num">$25,0B (11,7%)</td>
+                <td class="num">$1,95</td>
+              </tr>
+              <tr>
+                <td><strong>Q1 FY26</strong></td>
+                <td class="num">$181,5B (+17%)</td>
+                <td class="num">$37,6B (+28%)</td>
+                <td class="num">$14,2B (37,8%)</td>
+                <td class="num">$23,9B (13,2%)</td>
+                <td class="num">$2,78 <em>(gồm +$16,8B lãi giấy Anthropic)</em></td>
+              </tr>
+              <tr>
+                <td><strong>Q2 FY26</strong></td>
+                <td class="num">$200,6B (+20%)</td>
+                <td class="num">$42,2B (+37%)</td>
+                <td class="num">$16,6B (39,3%)</td>
+                <td class="num">$27,5B (13,7%)</td>
+                <td class="num">$5,75 <em>(gồm +$53,4B lãi giấy Anthropic)</em></td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Q3 FY26 (Thực tế)</strong></td>
+                <td class="num">$201,94B (+12%)</td>
+                <td class="num pos">$46,0B (+39,3%)</td>
+                <td class="num pos">$17,77B (38,7%)</td>
+                <td class="num pos">$28,08B (13,9%)</td>
+                <td class="num"><strong>$1,89</strong> <em>(so với nền Q3/25 có +$9,5B Anthropic)</em></td>
+              </tr>
+              <tr>
+                <td><strong>Q4 FY26E (Guidance)</strong></td>
+                <td class="num">$240B - $247B (+7%-10%)</td>
+                <td class="num"> - </td>
+                <td class="num"> - </td>
+                <td class="num">$28,5B - $33,5B (~12,7% mid)</td>
+                <td class="num">Gồm <strong>-60 bps FX</strong>; EBIT trung vị $31,0B</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          <strong>Giải mã Hướng dẫn Q4 FY26:</strong> Khoảng dự báo doanh thu <strong>$240B - $247B</strong> (trung vị <strong>$243,5B</strong>) hàm ý mức tăng trưởng danh nghĩa +7% đến +10% YoY (gồm lực cản tỷ giá <strong>-60 bps</strong>). Trung vị lợi nhuận hoạt động đạt <strong>$31,0B</strong> (biên ~12,7%, thấp hơn đỉnh 13,9% của Q3 chủ yếu do tính mùa vụ chi phí khuyến mãi cuối năm và khấu hao từ siêu chu kỳ CapEx $220B).
+        </p>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 3 / Chuỗi Tăng tốc 5 Quý (Q4 FY25 → Q4 FY26E)</div>
+              <div class="diagram-title">AWS Tăng Tốc (+24% → +39,3% YoY) &amp; Đỉnh Biên Lợi Nhuận Hợp Nhất 13,9%</div>
+              <div class="diagram-sub">AWS chạm quy mô quy năm $184B · Hướng dẫn Q4 doanh thu $240B-$247B và Core EBIT $28,5B-$33,5B</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d3','amazon-5q-aws-ebit.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d3','amazon-5q-aws-ebit.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d3" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 4: CASH FLOW & DEBT -->
+      <section class="section-card" id="sec-4">
+        <div class="section-header">
+          <h2>4. Nghịch Lý Dòng Tiền: Siêu CapEx ~$220B, TTM FCF -$42,4B &amp; Đòn Bẩy Nợ $173,1B</h2>
+          <span class="section-tag">Lưu chuyển Tiền tệ &amp; Bảng Cân đối</span>
+        </div>
+        <p>
+          Nếu báo cáo P&amp;L phản ánh sức mạnh sinh lời vận hành đỉnh cao, thì Bảng cân đối kế toán và Báo cáo lưu chuyển tiền tệ lại giải thích nguyên nhân khiến cổ phiếu AMZN chưa bứt phá khỏi vùng $254:
+        </p>
+        <ul>
+          <li><strong>Dòng tiền hoạt động (TTM OCF) tăng vọt +29% lên $168,3 tỷ:</strong> Năng lực tạo tiền từ kinh doanh cốt lõi cực khỏe.</li>
+          <li><strong>Nhưng CapEx tăng theo cấp số nhân:</strong> Riêng Q3 FY26 đã giải ngân <strong>$75,9 tỷ Cash CapEx</strong> (TTM CapEx đạt $210,7 tỷ) cho trung tâm dữ liệu AI, chip Trainium và vệ tinh Leo; kế hoạch cả năm <strong>FY26E Cash CapEx được nâng từ ~$200 tỷ lên ~$220 tỷ</strong> và cảnh báo tiếp tục neo cao sang năm 2027. Hệ quả là <strong>TTM Free Cash Flow chuyển sang âm -$42,4 tỷ</strong> - mức thâm hụt lớn nhất trong nhóm Big Tech.</li>
+          <li><strong>Nợ dài hạn tăng gấp 2,64 lần lên $173,1 tỷ ($180,9 tỷ mệnh giá):</strong> So với $65,6 tỷ giá trị sổ sách ($68,8 tỷ mệnh giá) hồi cuối năm 2025, Amazon đã huy động nợ đa tiền tệ (USD, EUR, GBP, CHF, CAD) trên quy mô lớn để vừa tài trợ CapEx vừa duy trì đệm tiền mặt &amp; chứng khoán khả mại <strong>$114,2 tỷ</strong>. Áp lực lãi vay hàng quý vì thế tăng +214% YoY lên <strong>$1.691M</strong>.</li>
+        </ul>
+
+        <div class="callout danger">
+          <strong>Bức tường Khấu hao 2027-2029:</strong> Với tốc độ đổ vốn $220 tỷ/năm vào máy chủ AI và thiết bị điện toán có vòng đời khấu hao 4-6 năm, chi phí khấu hao đổ vào mục <em>Technology &amp; Infrastructure</em> ($34,81B riêng Q3) sẽ tiếp tục tăng mạnh trong 2027-2028, buộc AWS Backlog ($578 tỷ) phải chuyển hóa thành doanh thu thực tế đúng tiến độ.
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 4 / Nghịch lý Dòng tiền &amp; Bảng Cân đối Q3 FY26</div>
+              <div class="diagram-title">Siêu CapEx ~$220B Đẩy TTM FCF xuống -$42,4B &amp; Nợ Dài Hạn Tăng 2,64× lên $173,1B</div>
+              <div class="diagram-sub">Đối chiếu OCF $168,3B với TTM CapEx -$210,7B, cùng lá chắn AWS Backlog ~$578B &amp; cổ phần Anthropic ~$159-161B</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d4','amazon-cashflow-debt.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d4','amazon-cashflow-debt.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d4" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 5: NOV 2026 STRATEGIC UPDATES -->
+      <section class="section-card" id="sec-5">
+        <div class="section-header">
+          <h2>5. Cập Nhật Chiến Lược Tháng 11/2026: Anthropic IPO ($159-161B), Trainium3 &amp; Amazon Leo</h2>
+          <span class="section-tag">Tài sản Chiến lược &amp; Lợi thế Cạnh tranh</span>
+        </div>
+        <ul>
+          <li><strong>Cú hích tỷ đô từ Anthropic IPO (19/11/2026 - NASDAQ: ANT):</strong> Chào sàn tại giá <strong>$83/cổ phiếu</strong>, huy động kỷ lục <strong>$81,3 tỷ</strong> với định giá pha loãng hoàn toàn tiệm cận <strong>~$1,5 nghìn tỷ USD</strong>. Amazon nắm <strong>~14,6%</strong> cổ phần (dạng Class N không có quyền biểu quyết) trên tổng vốn gốc lịch sử chỉ <strong>$13B-$18B</strong> - tương đương giá trị thị trường <strong>~$159B-$161B</strong> (~6% toàn bộ vốn hóa AMZN). Dù tồn tại quan hệ <em>"bạn-thù"</em> (Bedrock vs. Claude trực tiếp), bản cáo bạch xác nhận AWS vẫn là hạ tầng cloud và chip Trainium cốt lõi với cam kết tiêu thụ compute dài hạn.</li>
+          <li><strong>AWS Backlog ~$578 tỷ &amp; Tự chủ Silicon (Graviton + Trainium &gt;$25B/năm):</strong> Lượng đơn hàng tồn đọng bảo chứng tăng trưởng nhiều năm cho AWS. Thế hệ <strong>Trainium3</strong> đạt bước nhảy <strong>+40% hiệu năng trên giá thành</strong> so với Trainium2; đặc biệt, CEO Andy Jassy đã xác nhận kế hoạch <strong>bán trọn bộ rack Trainium ra bên ngoài AWS vào cuối năm 2027</strong>, mở mặt trận đối đầu trực tiếp với NVIDIA và Google TPU.</li>
+          <li><strong>Amazon Leo (tiền thân Project Kuiper) vượt mốc &gt;400 vệ tinh LEO:</strong> Sau các đợt phóng 36 vệ tinh qua tên lửa Ariane 6 cùng ULA và Blue Origin, Amazon Leo đã trở thành <strong>chòm sao vệ tinh quỹ đạo thấp lớn thứ 3 toàn cầu</strong>. Ủy ban FCC đồng thời chấp thuận miễn trừ hạn chót khắt khe giữa năm 2026 cho mốc triển khai một nửa chùm vệ tinh, giúp Amazon có dư địa kỹ thuật thoải mái hơn.</li>
+        </ul>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 5 / Kiến trúc Hệ sinh thái Chiến lược Tháng 11/2026</div>
+              <div class="diagram-title">Hệ Sinh Thái 4 Tầng: Trainium3 (&gt;$25B) &amp; Leo (&gt;400 Vệ tinh) → AWS ($578B Backlog) → Anthropic IPO (14,6%) → Bán lẻ &amp; Ads</div>
+              <div class="diagram-sub">Từ phần cứng tự chủ và vệ tinh LEO nâng đỡ biên AWS, khóa chặt khách hàng AI tỷ đô và tài trợ ngược cho mảng tiêu dùng</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d5','amazon-ecosystem-nov2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d5','amazon-ecosystem-nov2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d5" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 6: VALUATION -->
+      <section class="section-card" id="sec-6">
+        <div class="section-header">
+          <h2>6. Định Giá Phố Wall, Bẫy "Trailing P/E" &amp; Khung Kịch Bản 12 Tháng</h2>
+          <span class="section-tag">Cập nhật Thị trường 27/11/2026</span>
+        </div>
+        <p>
+          Tại giá đóng cửa <strong>$254,12</strong> (+3,96%, vốn hóa ~$2,64 nghìn tỷ USD, biên độ 52 tuần <strong>$196,00 - $287,20</strong>), AMZN chỉ cách đỉnh năm <strong>-11,5%</strong> - giữ giá tốt nhất trong nhóm Mega-Cap AI (so với GOOG -32% và NVDA -38%). Tuy nhiên, nhà đầu tư tuyệt đối không nên mua dựa trên <strong>Trailing P/E ~19,6x - 20,5x</strong> (tính trên R12M EPS ~$12,37 = <code>$1,95 + $2,78 + $5,75 + $1,89</code>) vì con số này bị khuếch đại bởi <strong>$70,2 tỷ lãi giấy trước thuế của Anthropic</strong> trong Q1-Q2/2026. Thước đo chuẩn xác cho năng lực kiếm tiền lõi là <strong>Forward P/E ~23,6x</strong> - vẫn chiết khấu so với lịch sử nhiều năm của chính Amazon. Đồng thuận Phố Wall giữ xếp hạng <strong>Strong Buy</strong> với giá mục tiêu 12 tháng trung bình <strong>$326,34 (+28,4%)</strong>.
+        </p>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Kịch bản Định giá (12 Tháng)</th>
+                <th class="num">Mục tiêu (USD)</th>
+                <th class="num">Biên độ từ $254,12</th>
+                <th>Điều kiện Kích hoạt &amp; Động lực Trọng tâm</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Bull Case (Tích cực)</strong></td>
+                <td class="num pos">$405,00</td>
+                <td class="num pos">+59,4%</td>
+                <td>AWS giữ đà ~40%, thương mại hóa rack Trainium3 thuận lợi, Ads tăng high-teens, lộ trình thu hẹp thâm hụt FCF rõ nét trong 2027</td>
+              </tr>
+              <tr class="highlight-row">
+                <td><strong>Base Case (Đồng thuận Phố Wall)</strong></td>
+                <td class="num info-c">$326,34</td>
+                <td class="num pos">+28,4%</td>
+                <td>AWS tăng ổn định vùng 25%-35%+, doanh thu Q4 đạt $240B-$247B, biên EBIT hợp nhất duy trì vùng 12,5%-14%</td>
+              </tr>
+              <tr>
+                <td><strong>Bear Case (Thận trọng Phố Wall)</strong></td>
+                <td class="num warn">$230,00</td>
+                <td class="num neg">-9,5%</td>
+                <td>CapEx 2027 leo vượt $240B-$260B khiến FCF âm sâu kéo dài; thuế quan toàn cầu hoặc sức cầu tiêu dùng làm biên Bắc Mỹ suy giảm</td>
+              </tr>
+              <tr>
+                <td><strong>Stress / Hỗ trợ Kỹ thuật 52W</strong></td>
+                <td class="num neg">$196,00</td>
+                <td class="num neg">-22,9%</td>
+                <td>Đáy 52 tuần - vùng kiểm định tâm lý nếu thị trường đồng loạt chiết khấu lại toàn nhóm cổ phiếu CapEx AI lớn</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 6 / Định giá &amp; Kịch bản 12 Tháng (27/11/2026)</div>
+              <div class="diagram-title">AMZN ($254,12 | -11,5% từ Đỉnh 52W) - Mục tiêu Phố Wall $326,34 (+28,4%) &amp; Bull Case $405,00 (+59,4%)</div>
+              <div class="diagram-sub">Phân biệt rõ Trailing P/E bị nhiễu bởi $70,2B lãi Anthropic Q1-Q2 (~19,6x-20,5x) với Forward P/E cốt lõi (~23,6x)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d6','amazon-valuation-scenarios.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d6','amazon-valuation-scenarios.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d6" class="svg-container"></div>
+        </div>
+      </section>
+
+      <!-- SECTION 7: RISKS & BIG TECH COMPARISON -->
+      <section class="section-card" id="sec-7">
+        <div class="section-header">
+          <h2>7. Sáu Rủi Ro Tồn Đọng Trọng Yếu (R1-R6) &amp; So Sánh Big Tech AI Q3/2026</h2>
+          <span class="section-tag">Quản trị Rủi ro &amp; Vị thế Ngành</span>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Mã</th>
+                <th>Vấn đề Tồn đọng Trọng yếu</th>
+                <th>Mức độ / Tầm nhìn</th>
+                <th>Ngưỡng Cảnh báo Sớm (Red-Flag Triggers)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="highlight-row">
+                <td><strong>R1</strong></td>
+                <td>Thâm hụt TTM FCF (-$42,4B), CapEx ~$220B &amp; Nợ $173,1B ($180,9B mệnh giá)</td>
+                <td><span class="neg">Rất cao</span> · Ngắn-Trung hạn</td>
+                <td>CapEx 2027 hướng dẫn vượt $240B-$260B, hoặc biên EBIT lùi dưới 12%, hoặc biến động nợ FX làm OI&amp;E âm nặng</td>
+              </tr>
+              <tr>
+                <td><strong>R2</strong></td>
+                <td>Nhiễu kế toán GAAP từ Anthropic (~$159-161B) &amp; Bẫy Trailing P/E</td>
+                <td><span class="warn">Cao</span> · Ngắn hạn</td>
+                <td>Cổ phiếu ANT biến động mạnh làm sai lệch EPS Q4/26; thị trường nhầm lẫn lãi giấy với dòng tiền mặt</td>
+              </tr>
+              <tr>
+                <td><strong>R3</strong></td>
+                <td>Thuế quan toàn cầu, cản trở FX (-60 bps Q4) &amp; Bán lẻ tăng chậm (NA +6%, Int'l +5%)</td>
+                <td><span class="warn">Cao</span> · Ngắn-Trung hạn</td>
+                <td>Doanh thu Q4 dưới ngưỡng hướng dẫn $240B hoặc biên EBIT Bắc Mỹ rơi trở lại dưới 6%</td>
+              </tr>
+              <tr>
+                <td><strong>R4</strong></td>
+                <td>Áp lực Pháp lý Chống độc quyền (FTC &amp; Quốc tế)</td>
+                <td><span class="warn">Trung-Cao</span> · Trung-Dài hạn</td>
+                <td>Phán quyết bất lợi buộc điều chỉnh cấu trúc phí người bán 3P hoặc mô hình gói dịch vụ Prime</td>
+              </tr>
+              <tr>
+                <td><strong>R5</strong></td>
+                <td>Lạm phát hạ tầng điện/DC &amp; Cạnh tranh AWS / Trainium3 (Google Cloud +103%, CUDA)</td>
+                <td><span class="neg">Cao</span> · Trung hạn</td>
+                <td>Tăng trưởng AWS hụt hơi khỏi vùng 35%+ hoặc kế hoạch bán rack Trainium3 cuối 2027 bị trễ tiến độ</td>
+              </tr>
+              <tr>
+                <td><strong>R6</strong></td>
+                <td>Chi phí đốt vốn dài hạn cho Chòm sao vệ tinh Amazon Leo (&gt;400 vệ tinh)</td>
+                <td><span class="info-c">Trung bình</span> · Trung-Dài hạn</td>
+                <td>Chậm tiến độ thương mại hóa thuê bao hoặc đội chi phí phóng tên lửa ngoài dự kiến</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 7 / Ma trận 6 Rủi ro Tồn đọng (2026-2027)</div>
+              <div class="diagram-title">Bản Đồ Rủi Ro Trọng Yếu (R1-R6) &amp; Chỉ Báo Cảnh Báo Sớm</div>
+              <div class="diagram-sub">Trọng tâm rủi ro ngắn hạn nằm ở R1 (FCF âm &amp; nợ đa tiền tệ $180,9B) và R2 (Nhiễu EPS Anthropic), trung hạn ở R5 (Cạnh tranh Cloud/Silicon)</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-d7','amazon-risk-matrix-nov2026.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-d7','amazon-risk-matrix-nov2026.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-d7" class="svg-container"></div>
+        </div>
+
+        <h3>Đối chiếu Vị thế Mega-Cap AI Q3/2026: Amazon vs. Alphabet vs. NVIDIA</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Tiêu chí So sánh (Kỳ Q3/2026 &amp; Cuối tháng 11/2026)</th>
+                <th>Amazon (AMZN)</th>
+                <th>Alphabet (GOOG)</th>
+                <th>NVIDIA (NVDA)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Chiết khấu từ Đỉnh 52 Tuần</strong></td>
+                <td class="pos">-11,5% ($254,12 vs $287,20)</td>
+                <td>-32%</td>
+                <td>-38%</td>
+              </tr>
+              <tr>
+                <td><strong>Biên EBIT Lõi &amp; Tăng trưởng Cloud</strong></td>
+                <td><strong>13,9%</strong> (Kỷ lục) · AWS <strong>+39,3%</strong></td>
+                <td>31,8% · Google Cloud <strong>+103%</strong></td>
+                <td>Thống trị phần cứng GPU/AI</td>
+              </tr>
+              <tr>
+                <td><strong>Trạng thái Dòng tiền Tự do (FCF)</strong></td>
+                <td class="neg">TTM FCF -$42,4B (CapEx ~$220B)</td>
+                <td class="neg">Q3 FCF -$9,07B</td>
+                <td class="pos">Q3 FCF +$43,8B</td>
+              </tr>
+              <tr>
+                <td><strong>Bội số P/E (Lưu ý nhiễu GAAP)</strong></td>
+                <td>Trailing ~19,6-20,5x | <strong>Fwd ~23,6x</strong></td>
+                <td>Trailing ~14,2x</td>
+                <td>Trailing ~16,16x</td>
+              </tr>
+              <tr>
+                <td><strong>Điểm nhấn / Rủi ro đặc thù</strong></td>
+                <td>Cổ phần Anthropic ~$160B &amp; Nợ đa tiền tệ $180,9B</td>
+                <td>Lỗ OI&amp;E -$8,7B &amp; Pháp lý DOJ</td>
+                <td>Phí rủi ro địa chính trị &amp; tập trung khách hàng</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="callout good">
+          <strong>Kết luận Dành cho Nhà Đầu Tư:</strong> Amazon là cổ phiếu có đà cải thiện hiệu suất vận hành ấn tượng nhất trong bộ ba Big Tech (biên EBIT lập đỉnh <strong>13,9%</strong>, AWS tăng tốc <strong>+39,3%</strong> với Backlog <strong>~$578 tỷ</strong> và lớp đệm tài sản Anthropic <strong>~$159-161 tỷ</strong>). Tuy nhiên, để duy trì mức định giá mục tiêu <strong>$326,34 (+28,4%)</strong>, BCTC Q4 FY26 cần chứng minh được 3 điều kiện: (1) doanh số đạt vùng $240B-$247B dù chịu -60 bps FX, (2) mảng Quảng cáo tăng tốc trở lại <em>high-teens</em>, và (3) ban lãnh đạo đưa ra lộ trình kiềm chế CapEx 2027 cùng quản trị tốt rủi ro tái định giá nợ đa tiền tệ trong mục OI&amp;E.
+        </div>
+      </section>
+
+      <!-- SECTION 8: 6-LEGEND VALUE INVESTING AUDIT -->
+      <section class="section-card" id="legend-audit">
+        <div class="section-header">
+          <h2>8. Kiểm Toán 6 Huyền Thoại Đầu Tư Giá Trị (Legend Equity Audit)</h2>
+          <span class="section-tag">Graham · P. Fisher · Buffett · Munger · I. Fisher · Peter Lynch</span>
+        </div>
+
+        <p>
+          Áp dụng bộ lọc tổ chức kết hợp 6 trường phái đầu tư giá trị kinh điển lên cổ phiếu <strong>Amazon.com, Inc. (AMZN - $254,12)</strong> nhằm tách bạch giữa năng lực tạo lợi nhuận vận hành kỷ lục, định giá GARP và rủi ro đốt tiền mặt từ siêu chu kỳ đầu tư AI ~$220 tỷ USD.
+        </p>
+
+        <h3>A. Tách Bạch Tuyệt Đối: Sự Thật (Filings) - Giả Định (Assumptions) - Phản Đề (Counter-Thesis)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:34%;">Sự thật (Filings - SEC 10-Q &amp; Công bố 11/2026)</th>
+                <th style="width:33%;">Giả định (Assumptions trong Luận điểm Tăng giá)</th>
+                <th style="width:33%;">Phản đề (Counter-Thesis / Điểm Phản biện)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Doanh thu Q3 FY26 đạt <strong>$201,94B</strong> (+12,1% YoY); Core EBIT đạt kỷ lục <strong>$28,08B (13,9%)</strong>; AWS tăng <strong>+39,3% YoY</strong> lên $46,0B (EBIT $17,77B, biên 38,7%) với Backlog <strong>~$578B</strong>.</td>
+                <td>AWS duy trì tăng trưởng vùng 30%-40% sang 2027-2028 nhờ chuyển hóa Backlog $578B; biên bán lẻ Bắc Mỹ (7,7%) tiếp tục mở rộng nhờ Ads ($19,64B) và tối ưu kho vận.</td>
+                <td>Doanh thu Bắc Mỹ (+6%) và Quốc tế (+5%) đã chậm lại; Google Cloud (+103% YoY) đang tăng tốc nhanh hơn AWS và rủi ro thuế quan có thể ép biên bán lẻ lùi dưới 6%.</td>
+              </tr>
+              <tr>
+                <td>TTM OCF đạt <strong>$168,3B</strong> (+29%), nhưng Cash CapEx Q3 vọt lên <strong>$75,9B</strong> (FY26E <strong>~$220B</strong>), đẩy <strong>TTM FCF âm -$42,4B</strong>. Nợ dài hạn tăng 2,64x lên <strong>$173,1B</strong> ($180,9B mệnh giá) so với tiền mặt <strong>$114,2B</strong>.</td>
+                <td>Đầu tư $220B/năm vào Data Center, Trainium3 (+40% hiệu năng/giá) và vệ tinh Leo sẽ tạo ROIC vượt trội và FCF tạo đáy rồi phục hồi mạnh từ cuối 2027.</td>
+                <td>Vòng đời GPU/AI rút ngắn (4-6 năm) tạo "bức tường khấu hao" khổng lồ giai đoạn 2027-2029; lãi vay Q3 đã tăng +214% YoY lên $1.691M và nợ ngoại tệ gây nhiễu OI&amp;E.</td>
+              </tr>
+              <tr>
+                <td>GAAP EPS Q1 ($2,78) &amp; Q2 ($5,75) chứa <strong>+$70,2B lãi giấy Anthropic</strong>; sau IPO 19/11/2026 (NASDAQ: ANT giá $83), 14,6% cổ phần Class N trị giá <strong>~$159-161B</strong> trên giá vốn $13-18B.</td>
+                <td>Cổ phần Anthropic là lớp đệm tài sản thực trị giá ~6% vốn hóa AMZN, đồng thời khóa chặt Anthropic làm khách hàng dài hạn cho hạ tầng AWS &amp; Trainium.</td>
+                <td>Cổ phiếu Class N không có quyền biểu quyết và biến động thị giá ANT sẽ làm méo mó GAAP EPS Q4/26; quan hệ "bạn-thù" (Bedrock vs. Claude) có thể bào mòn biên lớp ứng dụng.</td>
+              </tr>
+              <tr>
+                <td>AMZN đóng cửa ở <strong>$254,12</strong> (-11,5% từ đỉnh 52W $287,20), Trailing P/E <strong>~19,6x-20,5x</strong> (bị nhiễu), <strong>Forward P/E ~23,6x</strong>, đồng thuận Phố Wall mục tiêu <strong>$326,34</strong>.</td>
+                <td>Thị trường tái định giá AMZN lên $326-$405 khi thấy bằng chứng kiểm soát CapEx 2027 và thương mại hóa rack Trainium3 ngoài AWS vào cuối 2027.</td>
+                <td>Rủi ro bán rack Trainium3 thất bại trước hào kinh tế CUDA của NVIDIA, án kiện chống độc quyền FTC đánh vào phí 3P/Prime, và đồng thuận Fwd P/E không còn rẻ nếu FCF tiếp tục âm sâu.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>B. Phân Tích Chuyên Sâu Theo 6 Huyền Thoại</h3>
+        <div class="two-col">
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">1. BENJAMIN GRAHAM · SINH TỒN &amp; BẢNG CÂN ĐỐI</span>
+              <span class="warn">5,5 / 10 (Thận trọng)</span>
+            </div>
+            <h4>Lọc Lãi Giấy Anthropic &amp; Kiểm Định Sức Chịu Đựng Nợ $173,1B</h4>
+            <p>
+              <strong>Mạch máu (Thu nhập định kỳ vs. một lần):</strong> Graham loại bỏ thẳng tay <strong>+$70,2 tỷ USD</strong> lãi đánh giá lại Anthropic trong Q1-Q2/2026 và khoản cổ phần <strong>~$159-161 tỷ USD</strong> (chưa hiện thực hóa tiền mặt, cổ phiếu Class N không quyền biểu quyết) khỏi năng lực sinh lời cốt lõi. Tương tự, <strong>Trailing P/E ~19,6x-20,5x</strong> là ảo ảnh kế toán; nhà đầu tư phải neo vào Core EBIT ($28,08B, biên 13,9%) và <strong>Forward P/E ~23,6x</strong>.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Bộ khung (Bảng cân đối &amp; Khấu hao):</strong> Với <strong>TTM FCF -$42,4 tỷ USD</strong> và hướng dẫn Cash CapEx <strong>~$220 tỷ USD</strong> (Q3 chi $75,9B), nợ dài hạn tăng 2,64x từ $65,6B lên <strong>$173,1 tỷ USD</strong> ($180,9B mệnh giá đa tiền tệ EUR/GBP/CHF/CAD), đẩy chi phí lãi vay Q3 tăng +214% lên $1.691M. Điểm cộng sinh tồn theo Graham là đệm tiền mặt <strong>$114,2 tỷ USD</strong> và <strong>TTM OCF $168,3 tỷ USD</strong> giúp Amazon giữ toàn quyền chờ đợi mà không có rủi ro bị ép bán tài sản (forced selling), dù chi phí khấu hao Technology &amp; Infrastructure ($34,81B/quý) sẽ đè nặng lên biên lợi nhuận 2027-2029.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">2. PHILIP FISHER · TĂNG TRƯỞNG 5-10 NĂM &amp; SCUTTLEBUTT</span>
+              <span class="pos">8,5 / 10 (Xuất sắc)</span>
+            </div>
+            <h4>Hiệu Suất R&amp;D Silicon Tự Chủ &amp; 5 Câu Hỏi Scuttlebutt Phi-MNPI</h4>
+            <p>
+              <strong>Sức mạnh lợi nhuận 5-10 năm &amp; R&amp;D ROI:</strong> Fisher đánh giá rất cao bộ phận chip tự thiết kế (Graviton + Trainium) đã vượt quy mô <strong>&gt;$25 tỷ USD/năm</strong>, với <strong>Trainium3</strong> tăng +40% hiệu năng/giá thành và kế hoạch bán trọn bộ rack ra ngoài AWS vào cuối 2027. Kết hợp với <strong>AWS Backlog ~$578 tỷ USD</strong> và hơn 400 vệ tinh <strong>Amazon Leo</strong>, ban lãnh đạo (Andy Jassy) cho thấy sự thẳng thắn khi công khai cảnh báo CapEx tiếp tục neo cao sang 2027 thay vì tô hồng dòng tiền ngắn hạn.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>5 Câu hỏi Scuttlebutt chuẩn mực (Không MNPI):</strong> (1) <em>Khách hàng doanh nghiệp AWS:</em> Tỷ lệ dịch chuyển workload suy luận AI sang Trainium3 vs. GPU NVIDIA thực tế tiết kiệm được bao nhiêu TCO sau khi tính công sức chuyển đổi phần mềm? (2) <em>Nhà cung cấp hạ tầng điện/DC:</em> Tiến độ kết nối lưới điện và nút thắt biến áp tại Bắc Mỹ có đang làm trễ lịch đưa công suất AWS mới vào vận hành không? (3) <em>Đối thủ cạnh tranh (GCP/Azure/NVIDIA):</em> Mức độ sẵn sàng của đội ngũ kỹ sư doanh nghiệp khi dùng ngăn xếp phần mềm Trainium so với hệ sinh thái CUDA và Google TorchTPU? (4) <em>Cựu nhân viên kho vận &amp; quảng cáo:</em> Tối ưu vùng kho vận (regionalization) còn dư địa giảm chi phí trên mỗi đơn hàng bao nhiêu phần trăm trước khi bão hòa? (5) <em>Chuyên gia vệ tinh &amp; bán lẻ 3P:</em> Phí dịch vụ 3P ($46,5B/quý) và mức độ hài lòng của nhà bán hàng trước áp lực cạnh tranh và giám sát FTC đang thay đổi ra sao?
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">3. WARREN BUFFETT · BỘ LỌC KÉP &amp; PHÂN BỔ VỐN</span>
+              <span class="info-c">7,5 / 10 (Tốt - Cần Kỷ Luật Giá)</span>
+            </div>
+            <h4>Hào Kinh Tế Kép (AWS + Prime) Đối Đầu Bài Toán ROIC $220 Tỷ</h4>
+            <p>
+              <strong>Bộ lọc 1 (Chất lượng Hào kinh tế):</strong> Amazon sở hữu hai hào kinh tế cực rộng: (a) <strong>Chi phí chuyển đổi</strong> trên AWS (quy mô quy năm $184B, biên EBIT 38,7%, Backlog $578B) nơi dữ liệu doanh nghiệp khó tách rời; và (b) <strong>Lợi thế quy mô &amp; mạng lưới logistics</strong> của Prime ($14B/quý) kết hợp Quảng cáo ($19,64B/quý) giúp đẩy biên EBIT Bắc Mỹ từ $4,79B lên $8,72B (+82% YoY).
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Bộ lọc 2 (Phân bổ Vốn &amp; Định giá):</strong> Ở khía cạnh Buffett, việc không mua cổ phiếu quỹ mà dồn toàn bộ $168,3B OCF cộng thêm nợ ròng để chi <strong>~$220B CapEx</strong> chỉ được biện minh nếu ROIC tăng thêm trên lớp hạ tầng AI mới vượt xa chi phí vốn nợ vay. Mức cổ phần Anthropic từ $13-18B thành $159-161B là thương vụ phân bổ vốn xuất sắc, nhưng tại giá $254,12 (Forward P/E ~23,6x trên dòng tiền tự do âm -$42,4B), biên an toàn chưa đủ rộng để giải ngân mạnh tay nếu không có lộ trình thu hẹp thâm hụt FCF.
+            </p>
+          </div>
+
+          <div class="channel-card">
+            <div class="channel-head">
+              <span class="channel-badge">4. CHARLIE MUNGER · LATTICEWORK &amp; ĐẢO NGƯỢC</span>
+              <span class="warn">6,5 / 10 (Cảnh giác Lollapalooza)</span>
+            </div>
+            <h4>4 Lý Do KHÔNG Mua &amp; Ngưỡng Phủ Định Định Lượng</h4>
+            <p>
+              <strong>Mô hình đa ngành &amp; Thiên kiến cần tránh:</strong> Cảnh giác hiệu ứng <em>Social Proof</em> ("mọi Big Tech đều phải chi $200B+ cho AI"), <em>Recency Bias</em> (nhìn đà tăng +39,3% của AWS mà bỏ qua tốc độ +103% của Google Cloud), và <em>Anchoring</em> vào Trailing P/E 19,6x chứa lãi giấy Anthropic.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Đảo ngược ("Điều gì đảm bảo mất vốn?"): 4 Lý do KHÔNG mua AMZN ở $254,12:</strong> (1) TTM FCF âm nặng <strong>-$42,4B</strong> và CapEx ~$220B chưa thấy đỉnh trong khi nợ dài hạn vọt lên $173,1B; (2) Bức tường khấu hao 2027-2029 có thể bóp nghẹt biên EBIT nếu nhu cầu AI chậm lại; (3) Rủi ro pháp lý FTC đánh vào phí 3P và gộp dịch vụ Prime tại mảng Bắc Mỹ; (4) Tỷ trọng tăng trưởng bán lẻ cốt lõi đã chậm về +5% đến +6% YoY, làm mất điểm tựa tăng trưởng thứ hai nếu AWS hụt hơi.
+            </p>
+            <p style="margin-top:8px;">
+              <strong>Ngưỡng Phủ Định &amp; Bảo Vệ Cấu Trúc:</strong> Cắt giảm/đóng luận điểm nếu: (a) Hướng dẫn CapEx 2027 vượt <strong>$240B-$260B</strong> mà tăng trưởng AWS tụt dưới <strong>30%</strong>; (b) Biên EBIT hợp nhất quay đầu giảm dưới <strong>12,0%</strong>; (c) Thị trường đẩy Forward P/E lên trên 28x khi FCF vẫn âm. Bảo vệ bằng tỷ trọng vừa phải, giữ dự phòng tiền mặt và tuyệt đối không dùng margin.
+            </p>
+          </div>
+        </div>
+
+        <div class="callout info">
+          <strong>5. IRVING FISHER · TOÁN HỌC DÒNG TIỀN CHIẾT KHẤU &amp; SỰ KHIÊM NHƯỜNG DỰ BÁO (6,5 / 10):</strong> Giá trị nội tại của AMZN theo Irving Fisher là hiện giá (PV) của dòng tiền phân phối ròng trong tương lai, chứ không phải lãi sổ sách Anthropic. Khi TTM FCF đang ở mức <strong>-$42,4B</strong>, 100% giá trị vốn hóa <strong>~$2,64 nghìn tỷ USD</strong> phụ thuộc vào dòng tiền kỳ vọng giai đoạn 2028-2035 (Terminal Value). Chỉ cần thay đổi WACC thêm +100 bps (do lãi suất nợ dài hạn $180,9B neo cao) hoặc kéo dài thời gian FCF âm thêm 2 năm, hiện giá DCF của AMZN có thể biến động ±25%-30%. Do đó, chất xúc tác bắt buộc để giải ngân tăng tỷ trọng là bằng chứng thu hẹp thâm hụt FCF trong báo cáo Q4 FY26 và hướng dẫn CapEx 2027.
+        </div>
+
+        <div class="channel-card" style="margin-top:14px;">
+          <div class="channel-head">
+            <span class="channel-badge">6. PETER LYNCH · PHÂN LOẠI 6 NHÓM, GARP/PEG &amp; 2-MINUTE DRILL</span>
+            <span class="info-c">7,0 / 10 (Stalwart / Fast Grower + Asset Play)</span>
+          </div>
+          <h4>Hiểu Rõ Những Gì Bạn Sở Hữu, PEG Lõi &amp; Kiểm Tra Diworsification $220B CapEx</h4>
+          <p>
+            <strong>(a) Phân loại 6 nhóm Lynch:</strong> Amazon là mô hình lai giữa <strong>Stalwart / Fast Grower + Asset Play</strong>. Mảng bán lẻ Stores tăng trưởng chậm hơn (+6% Bắc Mỹ, +5% Quốc tế) vận hành như một <em>Stalwart</em>, nhưng động cơ <em>Fast Grower</em> là <strong>AWS (+39,3% YoY, quy mô quy năm $184B, 63,3% EBIT)</strong> cùng <strong>Quảng cáo ($19,64B/quý, Q4 hướng dẫn high-teens)</strong>, cộng lớp <strong>Asset Play</strong> từ 14,6% cổ phần Anthropic trị giá <strong>~$159-161B (~6% vốn hóa)</strong>.
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(b) Thẩm định GARP &amp; PEG Ratio:</strong> Bỏ qua Trailing P/E 19,6x-20,5x bị nhiễu bởi +$70,2B lãi giấy Anthropic, <strong>Forward P/E cốt lõi đạt ~23,6x</strong>. Với Core EBIT Q3 tăng +61,2% YoY (AWS +39,3%, Bắc Mỹ EBIT +82%) và kỳ vọng tăng trưởng EPS lõi bền vững <strong>~18%-25%/năm</strong>, <strong>PEG ngụ ý ~0,95x-1,30x</strong> - đạt ngưỡng GARP hợp lý (&lt;1,5x), nhưng chưa tạo biên an toàn rẻ sâu vì dòng tiền tự do đang âm.
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(c) 2-Minute Drill ("Biết rõ những gì bạn sở hữu"):</strong> "Amazon là cỗ máy lợi nhuận kép nơi AWS (biên EBIT 38,7%, Backlog $578B) và Quảng cáo tài trợ cho mạng lưới thương mại điện tử lớn nhất phương Tây (biên Bắc Mỹ đạt 7,7%). Cổ phiếu tăng giá nếu AWS duy trì đà ~30%-40% với chip Trainium3 (+40% hiệu năng/giá) và bức tường CapEx ~$220B hạ nhiệt để FCF thoát đáy âm -$42,4B. Câu chuyện gãy nếu CapEx 2027 vượt $240B-$260B trong khi tăng trưởng AWS tụt xuống dưới 30%."
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(d) Kiểm tra Diworsification, Nhân bản &amp; Tiền mặt ròng/cp:</strong> Gói CapEx ~$220B (Data Center, Trainium3, &gt;400 vệ tinh Amazon Leo) là đầu tư mở rộng quanh hạ tầng lõi chứ không phải M&amp;A lạc hướng, nhưng quy mô quá lớn đã đảo chiều bảng cân đối sang trạng thái <strong>Nợ ròng -$58,9B</strong> ($114,2B tiền mặt trừ $173,1B nợ dài hạn, tương đương <strong>-$5,39 nợ ròng/cp</strong> trên 10.929M cp), mất lớp đệm tiền mặt ròng/cp (dù có cổ phần Anthropic ~$14,6/cp trước thuế).
+          </p>
+          <p style="margin-top:8px;">
+            <strong>(e) Nguyên tắc Chốt lời / Thoát vị thế (Sell Discipline):</strong> Bán hoặc hạ tỷ trọng khi: (1) AWS bão hòa tốc độ tăng trưởng xuống dưới 20%-25% trong khi khấu hao vẫn leo thang; (2) CapEx 2027 tiếp tục phình &gt;$250B với ROIC tăng thêm sụt giảm (<em>diworsification</em> hạ tầng); hoặc (3) Fwd P/E bị thổi lên &gt;35x-40x (PEG &gt;2,0x) trong cơn hưng phấn AI.
+          </p>
+        </div>
+
+        <div class="diagram-card">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-kicker">Sơ đồ 8 / Legend Value Investing Audit Scorecard &amp; Munger Inversion</div>
+              <div class="diagram-title">Kiểm Toán 6 Huyền Thoại Cho AMZN ($254,12) - Điểm Số (6,9/10) &amp; Ngưỡng Phủ Định Đỏ</div>
+              <div class="diagram-sub">Tổng hợp điểm số từ 6 lăng kính (gồm Peter Lynch GARP/Category) kết hợp 4 lý do đảo ngược không mua và chỉ báo cắt lỗ định lượng</div>
+            </div>
+            <div class="diagram-actions">
+              <button class="btn btn-sm" onclick="exportSVG('svg-legend','amazon-legend-audit.svg')">Tải SVG</button>
+              <button class="btn btn-sm btn-primary" onclick="exportPNG('svg-legend','amazon-legend-audit.png')">Tải PNG (2× HD)</button>
+            </div>
+          </div>
+          <div id="wrap-legend" class="svg-container"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <footer>
+    Báo cáo Phân tích Tài chính &amp; Chiến lược Amazon.com, Inc. (NASDAQ: AMZN) - Dữ liệu Q3 FY26 (SEC Form 10-Q) &amp; Cập nhật Thị trường 28/11/2026. Tài liệu phục vụ mục đích nghiên cứu thông tin, không phải khuyến nghị đầu tư cá nhân.
+  </footer>
+
+  <script>
+    const FONT = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif";
+
+    function getTheme() {
+      const s = getComputedStyle(document.documentElement);
+      const v = (name, fb) => (s.getPropertyValue(name) || "").trim() || fb;
+      return {
+        bg: v("--bg-card", "#ffffff"),
+        bgPage: v("--bg-page", "#f8fafc"),
+        bgSubtle: v("--bg-subtle", "#f1f5f9"),
+        border: v("--border-strong", "#cbd5e1"),
+        grid: v("--border", "#e2e8f0"),
+        fg: v("--fg", "#0f172a"),
+        muted: v("--muted", "#475569"),
+        soft: v("--soft", "#64748b"),
+        primary: v("--primary", "#ea580c"),
+        success: v("--success", "#059669"),
+        warning: v("--warning", "#b45309"),
+        error: v("--error", "#dc2626"),
+        c1: v("--c1", "#2563eb"),
+        c2: v("--c2", "#059669"),
+        c3: v("--c3", "#d97706"),
+        c4: v("--c4", "#7c3aed"),
+        c5: v("--c5", "#db2777"),
+        c6: v("--c6", "#0891b2")
+      };
+    }
+
+    function esc(str) {
+      return String(str).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, body, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="font-family:${FONT};">` +
+        `<rect x="0" y="0" width="${w}" height="${h}" rx="10" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>` +
+        body + `</svg>`;
+    }
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    // ---------- D1: FULL 10-Q P&L SANKEY ----------
+    function renderD1(T) {
+      const W = 1080, H = 545, scale = 1.44, topY = 82;
+      const segs = [
+        { name: "North America (Bắc Mỹ)", val: 112.9, pct: "55,9%", yoy: "+6,0% YoY", col: T.c1, sub: "EBIT $8.723M (Biên 7,7% vs $4.789M Q3/25)" },
+        { name: "AWS (Đám mây & AI)", val: 46.0, pct: "22,8%", yoy: "+39,3% YoY", col: T.success, sub: "EBIT $17.773M (Biên 38,7% - 63,3% EBIT tập đoàn)" },
+        { name: "International (Quốc tế)", val: 43.1, pct: "21,3%", yoy: "+5% (+8% ex-FX)", col: T.c4, sub: "EBIT $1.580M (Biên 3,7% vs $1.199M Q3/25)" }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">AMAZON Q3 FY26 (SEC 10-Q) - DÒNG CHẢY P&amp;L HỢP NHẤT ($201,94B → $28,08B EBIT → $20,69B LN RÒNG)</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Kết thúc 30/09/2026 · Doanh thu $201.944M (-$0,9B FX) · Chi phí HĐ $173.868M (86,1%) · Core EBIT $28.076M (13,9%) · EPS $1,89</text>`;
+
+      const x1 = 235, wBar = 16, x2 = 430, x3 = 670, x4 = 945;
+      const revH = 201.944 * scale;
+      let curY1 = topY + 10, curY2 = topY + 22;
+
+      segs.forEach(s => {
+        const h = s.val * scale, gap = 12;
+        const y1a = curY1, y1b = curY1 + h, y2a = curY2, y2b = curY2 + h;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${s.col}" fill-opacity="0.26" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(1) + 'B (' + s.pct + ' | ' + s.yoy + ') - ' + s.sub)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${s.col}" class="interactive-node" data-tip="${esc(s.name + ': $' + s.val.toFixed(1) + 'B')}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 3}" text-anchor="end" fill="${T.fg}" font-size="11.5" font-weight="700">${esc(s.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10.2">$${s.val.toFixed(1)}B (${s.pct}) · ${s.yoy}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 22;
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu thuần Q3 FY26: $201.944M (+12,1% YoY, +13% ex-FX; FX -$0,9B)"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.primary}" font-size="12" font-weight="800">$201,94B (+12% YoY)</text>`;
+
+      // Col 3: Operating Income ($28.08B) + 4 Cost Buckets ($94.57B, $34.81B, $30.00B, $14.48B)
+      const ebitH = Math.max(28.076 * scale, 52);
+      const ebitTop = topY + 2;
+      out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + 28.076 * scale, x3, ebitTop, ebitTop + ebitH)}" fill="${T.success}" fill-opacity="0.34" class="interactive-node" data-tip="Core EBIT: $28.076M (+61,2% YoY, biên kỷ lục 13,9%)"/>`;
+      out += `<rect x="${x3}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x3 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.success}" font-size="12" font-weight="800">Core EBIT (Kỷ lục)</text>`;
+      out += `<text x="${x3 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">$28,08B (Biên 13,9% · +61%)</text>`;
+
+      const costItems = [
+        { name: "Giá vốn (Cost of Sales)", val: 94.573, pct: "46,8%", col: T.error },
+        { name: "Công nghệ & Hạ tầng", val: 34.814, pct: "17,2%", col: T.c3 },
+        { name: "Kho vận (Fulfillment)", val: 29.997, pct: "14,9%", col: T.c5 },
+        { name: "S&M ($11,65B) + G&A ($2,84B)", val: 14.484, pct: "7,2%", col: T.soft }
+      ];
+      let srcY = revTop + 28.076 * scale;
+      let dstY = ebitTop + ebitH + 26;
+      costItems.forEach(c => {
+        const ch = c.val * scale;
+        out += `<path d="${ribbonPath(x2 + wBar, srcY, srcY + ch, x3, dstY, dstY + ch)}" fill="${c.col}" fill-opacity="0.22" class="interactive-node" data-tip="${esc(c.name + ': $' + c.val.toFixed(2) + 'B (' + c.pct + ' doanh thu)')}"/>`;
+        out += `<rect x="${x3}" y="${dstY}" width="${wBar}" height="${ch}" rx="3" fill="${c.col}"/>`;
+        out += `<text x="${x3 + 24}" y="${dstY + ch / 2 + 4}" fill="${T.fg}" font-size="10.8" font-weight="600">${esc(c.name)}: <tspan fill="${c.col}" font-weight="800">$${c.val.toFixed(2)}B</tspan> (${c.pct})</text>`;
+        srcY += ch;
+        dstY += ch + 11;
+      });
+
+      // Col 4: Net Income ($20.69B), Tax (-$6.18B), Interest/OI&E (-$1.21B)
+      const netH = 38, taxH = 22, nonOpH = 16;
+      const netTop = topY - 4;
+      const taxTop = netTop + netH + 14;
+      const nonOpTop = taxTop + taxH + 14;
+
+      const e1 = ebitTop + ebitH * (20.689 / 28.076);
+      const e2 = e1 + ebitH * (6.180 / 28.076);
+      out += `<path d="${ribbonPath(x3 + wBar, ebitTop, e1, x4, netTop, netTop + netH)}" fill="${T.success}" fill-opacity="0.38" class="interactive-node" data-tip="Lợi nhuận ròng GAAP: $20.689M | Diluted EPS: $1,89 trên 10.929M cp"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, e1, e2, x4, taxTop, taxTop + taxH)}" fill="${T.warning}" fill-opacity="0.30" class="interactive-node" data-tip="Thuế TNDN: -$6.180M (Thuế suất hiệu dụng 23,0%)"/>`;
+      out += `<path d="${ribbonPath(x3 + wBar, e2, ebitTop + ebitH, x4, nonOpTop, nonOpTop + nonOpH)}" fill="${T.error}" fill-opacity="0.30" class="interactive-node" data-tip="Ngoài hoạt động ròng -$1.207M: Lãi tiền gửi +$1.187M | Lãi vay -$1.691M (+214% YoY) | OI&amp;E -$703M"/>`;
+
+      out += `<rect x="${x4}" y="${netTop}" width="${wBar}" height="${netH}" rx="3" fill="${T.success}"/>`;
+      out += `<text x="${x4 - 8}" y="${netTop + 16}" text-anchor="end" fill="${T.success}" font-size="12.5" font-weight="800">LN Ròng $20,69B</text>`;
+      out += `<text x="${x4 - 8}" y="${netTop + 31}" text-anchor="end" fill="${T.fg}" font-size="10.5">EPS $1,89 (10.929M cp)</text>`;
+
+      out += `<rect x="${x4}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.warning}"/>`;
+      out += `<text x="${x4 - 8}" y="${taxTop + 15}" text-anchor="end" fill="${T.warning}" font-size="10.5" font-weight="700">Thuế TNDN: -$6,18B (ETR 23,0%)</text>`;
+
+      out += `<rect x="${x4}" y="${nonOpTop}" width="${wBar}" height="${nonOpH}" rx="3" fill="${T.error}"/>`;
+      out += `<text x="${x4 - 8}" y="${nonOpTop + 12}" text-anchor="end" fill="${T.error}" font-size="10.2" font-weight="700">Lãi vay &amp; OI&amp;E ròng: -$1,21B (Lãi vay -$1,69B | OI&amp;E -$703M)</text>`;
+
+      const sy = 486;
+      out += `<rect x="28" y="${sy}" width="1024" height="42" rx="7" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="44" y="${sy + 25}" fill="${T.fg}" font-size="11.5" font-weight="800">Cơ cấu Core EBIT ($28,08B):</text>`;
+      out += `<text x="215" y="${sy + 25}" fill="${T.success}" font-size="11.5" font-weight="700">AWS +$17,77B (38,7% | 63,3% EBIT)</text>`;
+      out += `<text x="458" y="${sy + 25}" fill="${T.c1}" font-size="11.5" font-weight="700">Bắc Mỹ +$8,72B (7,7%)</text>`;
+      out += `<text x="628" y="${sy + 25}" fill="${T.c4}" font-size="11.5" font-weight="700">Quốc tế +$1,58B (3,7%)</text>`;
+      out += `<text x="798" y="${sy + 25}" fill="${T.c3}" font-size="11.5" font-weight="700">Ads $19,64B | Prime $14,0B</text>`;
+
+      document.getElementById("wrap-d1").innerHTML = svgWrap("svg-d1", W, H, out, T);
+    }
+
+    // ---------- D2: FX -> EPS 4-CHANNEL TRANSMISSION & SENSITIVITY ----------
+    function renderD2(T) {
+      const W = 1080, H = 450;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CƠ CHẾ TRUYỀN DẪN TỶ GIÁ (FX) → DOANH THU, NỢ ĐA TIỀN TỆ &amp; DILUTED EPS (Q3-Q4 FY26)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Thuế suất hiệu dụng 23,0% · Cổ phiếu pha loãng 10.929M → Mỗi $142M biến động trước thuế = ±$0,01 EPS (±$1,0B = ±$0,07 EPS)</text>`;
+
+      // Left Panel: Flow through P&L
+      const lx = 28, ly = 72, lw = 580, lh = 354;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Đường đi của Cú sốc Tỷ giá qua 4 Tầng Báo cáo Tài chính</text>`;
+
+      const steps = [
+        { y: ly + 42, col: T.error, title: "Tầng 1 - Doanh thu Quốc tế (Translation)", val: "Q3: -$0,90B (-300 bps Int'l) | Q4E: -60 bps", sub: "USD mạnh kéo tăng trưởng Int'l từ +8% ex-FX xuống +5% báo cáo" },
+        { y: ly + 114, col: T.success, title: "Tầng 2 - Tấm đệm Chi phí Nội địa (Natural Hedge)", val: "Hấp thụ ~86%-96% → EBIT chỉ hụt ~$33M-$180M", sub: "Kho vận, nhân công, giá vốn tại EU/UK/JP bằng nội tệ triệt tiêu phần lớn sốc" },
+        { y: ly + 186, col: T.warning, title: "Tầng 3 - Nợ Đa Tiền Tệ ($180,9B) &amp; OI&amp;E (-$703M)", val: "Truyền dẫn 100% xuống EBT (±$142M = ±$0,01 EPS)", sub: "Các lô nợ EUR, GBP, CHF, CAD tái định giá thẳng vào Thu nhập/Chi phí khác" },
+        { y: ly + 258, col: T.c1, title: "Tầng 4 - Thuế 23% &amp; Tách bạch AOCI (Ngoài EPS)", val: "Tác động Q3 lên EPS: -$0,002 đến -$0,013 (Vận hành)", sub: "FX trên tài sản thuần công ty con nằm ở AOCI (Vốn CSH), không qua EPS" }
+      ];
+      steps.forEach((st, idx) => {
+        out += `<g class="interactive-node" data-tip="${esc(st.title + ': ' + st.val + ' - ' + st.sub)}">`;
+        out += `<rect x="${lx + 16}" y="${st.y}" width="${lw - 32}" height="58" rx="7" fill="${T.bg}" stroke="${st.col}" stroke-width="1.4"/>`;
+        out += `<rect x="${lx + 16}" y="${st.y}" width="6" height="58" rx="3" fill="${st.col}"/>`;
+        out += `<text x="${lx + 30}" y="${st.y + 18}" fill="${T.fg}" font-size="11.2" font-weight="800">${st.title}</text>`;
+        out += `<text x="${lx + lw - 24}" y="${st.y + 18}" text-anchor="end" fill="${st.col}" font-size="10.8" font-weight="800">${esc(st.val)}</text>`;
+        out += `<text x="${lx + 30}" y="${st.y + 39}" fill="${T.muted}" font-size="10">${esc(st.sub)}</text>`;
+        out += `</g>`;
+        if (idx < steps.length - 1) {
+          const ay = st.y + 58;
+          out += `<line x1="${lx + lw / 2}" y1="${ay}" x2="${lx + lw / 2}" y2="${ay + 14}" stroke="${T.soft}" stroke-width="1.5"/>`;
+          out += `<polygon points="${lx + lw / 2 - 4},${ay + 9} ${lx + lw / 2 + 4},${ay + 9} ${lx + lw / 2},${ay + 15}" fill="${T.soft}"/>`;
+        }
+      });
+
+      // Right Panel: EPS Impact Comparison (cents per share)
+      const rx = 626, ry = 72, rw = 426, rh = 354;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. So Sánh Mức Tác Động Lên Diluted EPS ($/cp)</text>`;
+      out += `<text x="${rx + 16}" y="${ry + 41}" fill="${T.muted}" font-size="10.2">Quy đổi về tác động sau thuế (23%) trên nền EPS Q3 là $1,89</text>`;
+
+      const bars = [
+        { label: "Q3 FX Thuần Mảng Quốc tế (-$0,9B DT @ 3,7% biên)", val: 0.002, txt: "-$0,002/cp (-0,1%)", col: T.success },
+        { label: "Q3 FX Biên Hỗn hợp ~14% (-$125M EBIT)", val: 0.009, txt: "-$0,009/cp (-0,5%)", col: T.c1 },
+        { label: "USD Mạnh Sốc +5% (Chỉ tác động Vận hành)", val: 0.021, txt: "-$0,021/cp (-1,1%)", col: T.c3 },
+        { label: "Sốc OI&E Tái định giá Nợ/Tài sản FX ±$1,0B", val: 0.070, txt: "±$0,070/cp (±3,7%)", col: T.c4 },
+        { label: "Gánh nặng Tăng Chi phí Lãi vay Q3 (+214% YoY)", val: 0.081, txt: "-$0,081/cp (-4,3%)", col: T.error }
+      ];
+      bars.forEach((b, i) => {
+        const by = ry + 62 + i * 54;
+        const bw = Math.max((b.val / 0.09) * (rw - 135), 10);
+        out += `<g class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}">`;
+        out += `<text x="${rx + 16}" y="${by + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 16}" y="${by + 19}" width="${rw - 32}" height="20" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 16}" y="${by + 19}" width="${bw}" height="20" rx="4" fill="${b.col}"/>`;
+        out += `<text x="${bw > 170 ? rx + 24 : rx + 24 + bw}" y="${by + 33}" fill="${bw > 170 ? '#ffffff' : b.col}" font-size="10.2" font-weight="800">${esc(b.txt)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-d2").innerHTML = svgWrap("svg-d2", W, H, out, T);
+    }
+
+    // ---------- D3: 5-QUARTER AWS ACCELERATION & EBIT MARGIN ----------
+    function renderD3(T) {
+      const W = 1080, H = 430;
+      const qs = [
+        { q: "Q4'25", aws: 35.6, awsYoy: 24, ebit: 25.0, margin: 11.7 },
+        { q: "Q1'26", aws: 37.6, awsYoy: 28, ebit: 23.9, margin: 13.2 },
+        { q: "Q2'26", aws: 42.2, awsYoy: 37, ebit: 27.5, margin: 13.7 },
+        { q: "Q3'26", aws: 46.0, awsYoy: 39.3, ebit: 28.08, margin: 13.9 },
+        { q: "Q4'26E", aws: null, awsYoy: null, ebit: 31.0, margin: 12.7 }
+      ];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">CHUỖI TĂNG TỐC 5 QUÝ (Q4 FY25 → Q4 FY26E): AWS &amp; ĐỈNH BIÊN LỢI NHUẬN 13,9%</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">AWS tăng tốc từ +24% lên +39,3% YoY (quy năm $184B) · Hướng dẫn Q4'26: Doanh thu $240B-$247B (-60 bps FX) | EBIT $28,5B-$33,5B</text>`;
+
+      const lx = 28, ly = 72, lw = 500, lh = 336;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Doanh thu AWS ($B) &amp; Tốc độ Tăng trưởng YoY (%)</text>`;
+
+      const baseL = ly + lh - 42, stepL = (lw - 70) / 4;
+      let yoyPts = [];
+      qs.slice(0, 4).forEach((d, i) => {
+        const bx = lx + 56 + i * stepL, bh = (d.aws / 52) * 180;
+        out += `<rect x="${bx}" y="${baseL - bh}" width="58" height="${bh}" rx="4" fill="${T.success}" fill-opacity="${i === 3 ? 1 : 0.78}" class="interactive-node" data-tip="${d.q} AWS: $${d.aws.toFixed(1)}B (+${d.awsYoy}% YoY)"/>`;
+        out += `<text x="${bx + 29}" y="${baseL - bh - 6}" text-anchor="middle" fill="${T.fg}" font-size="11" font-weight="800">$${d.aws.toFixed(1)}B</text>`;
+        out += `<text x="${bx + 29}" y="${baseL + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+        const yy = ly + 56 + ((44 - d.awsYoy) / (44 - 20)) * 90;
+        yoyPts.push(`${bx + 29},${yy.toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.c3}" stroke-width="2.6" points="${yoyPts.join(" ")}"/>`;
+      yoyPts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${T.c3}" stroke="${T.bg}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) - 9}" text-anchor="middle" fill="${T.warning}" font-size="10.5" font-weight="800">+${qs[i].awsYoy}%</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + 38}" width="224" height="22" rx="4" fill="${T.success}" fill-opacity="0.15"/>`;
+      out += `<text x="${lx + 24}" y="${ly + 53}" fill="${T.success}" font-size="10.2" font-weight="800">Nhanh nhất gần 5 năm (+39,3% YoY)</text>`;
+
+      const rx = 548, ry = 72, rw = 504, rh = 336;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Core EBIT Hợp nhất ($B) &amp; Biên EBIT (%)</text>`;
+
+      const baseR = ry + rh - 42, stepR = (rw - 70) / 5;
+      let mPts = [];
+      qs.forEach((d, i) => {
+        const bx = rx + 44 + i * stepR, bh = (d.ebit / 36) * 185, isEst = i === 4;
+        out += `<rect x="${bx}" y="${baseR - bh}" width="52" height="${bh}" rx="4" fill="${isEst ? T.c6 : T.c1}" fill-opacity="${isEst ? 0.72 : 0.9}" ${isEst ? `stroke="${T.c6}" stroke-dasharray="4,3" stroke-width="1.5"` : ""} class="interactive-node" data-tip="${d.q} Core EBIT: $${d.ebit.toFixed(2)}B (Biên ${d.margin.toFixed(1)}%)"/>`;
+        out += `<text x="${bx + 26}" y="${baseR - bh - 6}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="800">$${d.ebit.toFixed(1)}B</text>`;
+        out += `<text x="${bx + 26}" y="${baseR + 16}" text-anchor="middle" fill="${T.fg}" font-size="10.5" font-weight="700">${d.q}</text>`;
+        const my = ry + 54 + ((14.6 - d.margin) / (14.6 - 11.0)) * 88;
+        mPts.push(`${bx + 26},${my.toFixed(1)}`);
+      });
+      out += `<polyline fill="none" stroke="${T.c5}" stroke-width="2.5" points="${mPts.join(" ")}"/>`;
+      mPts.forEach((pt, i) => {
+        const [px, py] = pt.split(",");
+        out += `<circle cx="${px}" cy="${py}" r="4.5" fill="${i === 3 ? T.success : T.c5}" stroke="${T.bg}" stroke-width="1.5"/>`;
+        out += `<text x="${px}" y="${Number(py) - 8}" text-anchor="middle" fill="${i === 3 ? T.success : T.c5}" font-size="10.2" font-weight="800">${qs[i].margin.toFixed(1)}%</text>`;
+      });
+      out += `<text x="${rx + 16}" y="${ry + lh - 10}" fill="${T.muted}" font-size="9.5">*Q4'26E lấy trung vị hướng dẫn EBIT $31,0B ($28,5-$33,5B) trên trung vị DT $243,5B</text>`;
+
+      document.getElementById("wrap-d3").innerHTML = svgWrap("svg-d3", W, H, out, T);
+    }
+
+    // ---------- D4: CASH FLOW PARADOX & DEBT ----------
+    function renderD4(T) {
+      const W = 1080, H = 440;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">NGHỊCH LÝ DÒNG TIỀN (-$42,4B TTM FCF), SIÊU CAPEX ($220B) &amp; NỢ DÀI HẠN ($173,1B)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">OCF trượt 12T +29% ($168,3B) nhưng Cash CapEx $75,9B riêng Q3 (2026E ~$220B) đẩy TTM FCF âm -$42,4B &amp; nợ tăng 2,64×</text>`;
+
+      const lx = 28, ly = 72, lw = 480, lh = 344;
+      out += `<rect x="${lx}" y="${ly}" width="${lw}" height="${lh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${lx + 16}" y="${ly + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">1. Thác Dòng tiền Trượt 12 Tháng (TTM Q3 FY26, $B)</text>`;
+
+      const zeroY = ly + 242, scale = 0.88;
+      out += `<line x1="${lx + 24}" y1="${zeroY}" x2="${lx + lw - 24}" y2="${zeroY}" stroke="${T.border}" stroke-width="1.4"/>`;
+      const wf = [
+        { label: "TTM OCF (+29%)", top: zeroY - 168.3 * scale, h: 168.3 * scale, col: T.success, txt: "+$168,3B" },
+        { label: "TTM CapEx (P&E)", top: zeroY - 168.3 * scale, h: 210.7 * scale, col: T.error, txt: "-$210,7B" },
+        { label: "TTM FCF (Thâm hụt)", top: zeroY, h: 42.4 * scale, col: T.error, txt: "-$42,4B" }
+      ];
+      wf.forEach((b, i) => {
+        const bx = lx + 56 + i * 138;
+        out += `<rect x="${bx}" y="${b.top}" width="84" height="${b.h}" rx="5" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        const ty = i === 2 ? b.top + b.h + 16 : b.top - 8;
+        out += `<text x="${bx + 42}" y="${ty}" text-anchor="middle" fill="${b.col}" font-size="12" font-weight="800">${b.txt}</text>`;
+        out += `<text x="${bx + 42}" y="${ly + lh - 16}" text-anchor="middle" fill="${T.fg}" font-size="10.2" font-weight="700">${esc(b.label)}</text>`;
+      });
+      out += `<rect x="${lx + 16}" y="${ly + 40}" width="244" height="22" rx="4" fill="${T.warning}" fill-opacity="0.16"/>`;
+      out += `<text x="${lx + 24}" y="${ly + 55}" fill="${T.warning}" font-size="10.2" font-weight="800">Q3 CapEx: $75,9B | Cả năm 2026E: ~$220B</text>`;
+
+      const rx = 528, ry = 72, rw = 524, rh = 344;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">2. Tài sản Chiến lược vs. Nợ Đa tiền tệ ($180,9B Mệnh giá)</text>`;
+
+      const bars = [
+        { label: "AWS Backlog (Đơn hàng đám mây tồn đọng)", val: 578, max: 600, col: T.success, txt: "~$578B" },
+        { label: "Nợ Dài hạn Mệnh giá (Sổ sách $173,1B | gồm EUR/GBP/CHF/CAD)", val: 180.9, max: 600, col: T.error, txt: "$180,9B (Sổ sách $173,1B)" },
+        { label: "Cổ phần Anthropic (14,6% tại IPO $83 - 19/11)", val: 160, max: 600, col: T.c4, txt: "~$159-161B (Vốn $13-18B)" },
+        { label: "Tiền mặt & Chứng khoán Khả mại", val: 114.2, max: 600, col: T.c1, txt: "$114,2B" }
+      ];
+      bars.forEach((b, i) => {
+        const by = ry + 48 + i * 56, bw = Math.max((b.val / b.max) * (rw - 40), 18);
+        out += `<text x="${rx + 18}" y="${by + 12}" fill="${T.fg}" font-size="10.5" font-weight="700">${esc(b.label)}</text>`;
+        out += `<rect x="${rx + 18}" y="${by + 18}" width="${rw - 36}" height="20" rx="4" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 18}" y="${by + 18}" width="${bw}" height="20" rx="4" fill="${b.col}" class="interactive-node" data-tip="${esc(b.label + ': ' + b.txt)}"/>`;
+        out += `<text x="${bw > 195 ? rx + 26 : rx + 24 + bw}" y="${by + 32}" fill="${bw > 195 ? '#ffffff' : b.col}" font-size="10" font-weight="800">${esc(b.txt)}</text>`;
+      });
+
+      out += `<rect x="${rx + 18}" y="${ry + 276}" width="${rw - 36}" height="52" rx="6" fill="${T.bg}" stroke="${T.primary}" stroke-width="1.2"/>`;
+      out += `<text x="${rx + 30}" y="${ry + 297}" fill="${T.primary}" font-size="11" font-weight="800">ĐỐI CHIẾU BIG TECH Q3/2026:</text>`;
+      out += `<text x="${rx + 30}" y="${ry + 315}" fill="${T.fg}" font-size="10.2">NVDA FCF Q3: +$43,8B · Alphabet FCF Q3: -$9,07B · Amazon TTM FCF: -$42,4B (Lãi vay +214% YoY)</text>`;
+
+      document.getElementById("wrap-d4").innerHTML = svgWrap("svg-d4", W, H, out, T);
+    }
+
+    // ---------- D5: STRATEGIC ECOSYSTEM NOV 2026 ----------
+    function renderD5(T) {
+      const W = 1080, H = 500;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">HỆ SINH THÁI CHIẾN LƯỢC AMAZON - CẬP NHẬT THÁNG 11/2026</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Trainium3 &amp; Amazon Leo (&gt;400 vệ tinh) → AWS ($46B | $578B Backlog) → IPO Anthropic (14,6%) → Bán lẻ &amp; Quảng cáo ($19,64B)</text>`;
+
+      const layers = [
+        { y: 74, h: 92, label: "TẦNG 1\nSILICON & VỆ TINH", col: T.c3 },
+        { y: 184, h: 86, label: "TẦNG 2\nHẠ TẦNG ĐÁM MÂY", col: T.success },
+        { y: 288, h: 96, label: "TẦNG 3\nAI & CỔ PHẦN ANT", col: T.c4 },
+        { y: 402, h: 80, label: "TẦNG 4\nTHƯƠNG MẠI & ADS", col: T.c1 }
+      ];
+      layers.forEach(l => {
+        out += `<rect x="28" y="${l.y}" width="144" height="${l.h}" rx="8" fill="${l.col}" fill-opacity="0.12" stroke="${l.col}" stroke-width="1.3"/>`;
+        const lines = l.label.split("\n");
+        out += `<text x="100" y="${l.y + l.h / 2 - 5}" text-anchor="middle" fill="${l.col}" font-size="11" font-weight="800">${esc(lines[0])}</text>`;
+        out += `<text x="100" y="${l.y + l.h / 2 + 12}" text-anchor="middle" fill="${T.fg}" font-size="10" font-weight="700">${esc(lines[1])}</text>`;
+      });
+
+      function nodeBox(x, y, w, h, title, b1, b2, col, tip) {
+        let s = `<g class="interactive-node" data-tip="${esc(tip)}">`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="8" fill="${T.bg}" stroke="${col}" stroke-width="1.5"/>`;
+        s += `<rect x="${x}" y="${y}" width="${w}" height="24" rx="8" fill="${col}" fill-opacity="0.14"/>`;
+        s += `<text x="${x + 12}" y="${y + 16}" fill="${col}" font-size="11.5" font-weight="800">${esc(title)}</text>`;
+        s += `<text x="${x + 12}" y="${y + 42}" fill="${T.fg}" font-size="10.2" font-weight="600">${esc(b1)}</text>`;
+        if (b2) s += `<text x="${x + 12}" y="${y + 59}" fill="${T.muted}" font-size="9.8">${esc(b2)}</text>`;
+        s += `</g>`;
+        return s;
+      }
+
+      out += nodeBox(190, 74, 422, 92, "Silicon Tự thiết kế: Trainium3 & Graviton (>$25B/năm)", "Trainium3 tăng tới 40% hiệu năng/giá so với Trainium2", "Kế hoạch bán rack Trainium trực tiếp ra ngoài AWS cuối 2027", T.warning, "Bộ phận silicon tự thiết kế vượt $25B/năm, đối đầu trực tiếp NVIDIA");
+      out += nodeBox(628, 74, 424, 92, "Amazon Leo (Project Kuiper - >400 Vệ tinh LEO)", "Chòm sao vệ tinh lớn thứ 3 đang hoạt động trên quỹ đạo", "Phóng qua ULA, Ariane 6 (36), Blue Origin; FCC miễn hạn giữa 2026", T.c6, "Amazon Leo đã phóng vượt 400 vệ tinh quỹ đạo thấp đến cuối tháng 11/2026");
+      [401, 840].forEach(ax => {
+        out += `<line x1="${ax}" y1="166" x2="${ax}" y2="184" stroke="${T.soft}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax - 4},179 ${ax + 4},179 ${ax},185" fill="${T.soft}"/>`;
+      });
+
+      out += nodeBox(190, 184, 862, 86, "AWS - Động cơ Lợi nhuận Trung tâm ($46,0B/quý | +39,3% YoY | Biên EBIT 38,7%)", "Quy mô quy năm $184B · Backlog kỷ lục ~$578B · Đóng góp 63,3% tổng EBIT tập đoàn ($17,77B / $28,08B)", "Cung cấp hạ tầng tính toán và Trainium cho các phòng lab AI tiên phong và khối doanh nghiệp toàn cầu", T.success, "AWS đạt tốc độ tăng trưởng nhanh nhất gần 5 năm");
+      [400, 840].forEach(ax => {
+        out += `<line x1="${ax}" y1="270" x2="${ax}" y2="288" stroke="${T.soft}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax - 4},283 ${ax + 4},283 ${ax},289" fill="${T.soft}"/>`;
+      });
+
+      out += nodeBox(190, 288, 430, 96, "Anthropic IPO (NASDAQ: ANT - 19/11/2026 @ $83)", "Nắm ~14,6% cổ phần Class N → Giá trị ~$159-161B (vốn gốc $13-18B)", "Tạo lãi sổ sách lớn Q4/26 & khóa chặt cam kết compute trên AWS", T.c4, "IPO lớn nhất lịch sử ($81,3B huy động); Amazon sở hữu 14,6% cổ phần");
+      out += nodeBox(636, 288, 416, 96, "Quan hệ 'Bạn-Thù' (Bedrock vs. Claude) & Đối tác AI", "Vừa cạnh tranh trên lớp ứng dụng AI vừa thu tiền hạ tầng AWS", "Hợp tác mở rộng cụm tính toán nhiều gigawatt cho Frontier AI", T.c5, "Mô hình trung lập đám mây giúp AWS hưởng lợi bất kể lab nào thắng");
+      [330, 620, 910].forEach(ax => {
+        out += `<line x1="${ax}" y1="384" x2="${ax}" y2="402" stroke="${T.soft}" stroke-width="1.6"/>`;
+        out += `<polygon points="${ax - 4},397 ${ax + 4},397 ${ax},403" fill="${T.soft}"/>`;
+      });
+
+      out += nodeBox(190, 402, 280, 80, "Bắc Mỹ & Quốc tế ($156,0B)", "NA $112,9B (EBIT $8,72B | 7,7%)", "Int'l $43,1B (EBIT $1,58B | 3,7%)", T.c1, "Kho vận vùng tiếp tục nâng biên lợi nhuận bán lẻ Bắc Mỹ");
+      out += nodeBox(486, 402, 276, 80, "Quảng cáo Số ($19,64B | +11%)", "Chịu tác động lịch Prime Day Q2", "Q4 hướng dẫn tăng lại high-teens", T.c3, "Quảng cáo là mảng tăng biên gộp nhanh cho khối Stores");
+      out += nodeBox(778, 402, 274, 80, "Thuê bao Prime ($14,0B | +11%)", "Prime Video, Music, Audible", "Dòng tiền lặp lại ổn định cao", T.success, "Gắn kết hệ sinh thái khách hàng bán lẻ và nội dung số");
+
+      document.getElementById("wrap-d5").innerHTML = svgWrap("svg-d5", W, H, out, T);
+    }
+
+    // ---------- D6: VALUATION & 12M SCENARIOS ----------
+    function renderD6(T) {
+      const W = 1080, H = 520;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">ĐỊNH GIÁ AMZN ($254,12) &amp; KHUNG KỊCH BẢN 12 THÁNG (CẬP NHẬT 27/11/2026)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Đóng cửa 27/11: $254,12 (+3,96%) · Biên độ 52W: $196,00 - $287,20 · Vốn hóa ~$2,64T · Chỉ cách đỉnh năm -11,5%</text>`;
+
+      const tx = 28, ty = 68, tw = 1024, th = 296;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+
+      const pMin = 180, pMax = 425;
+      const py = p => ty + 24 + ((pMax - p) / (pMax - pMin)) * (th - 56);
+      const splitX = tx + 520;
+
+      [196, 230, 254.12, 287.2, 326.34, 405].forEach(lv => {
+        const y = py(lv);
+        out += `<line x1="${tx + 44}" y1="${y}" x2="${tx + tw - 256}" y2="${y}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      });
+
+      const pts = [
+        [tx + 60, py(212)], [tx + 135, py(228)], [tx + 210, py(196)],
+        [tx + 285, py(246)], [tx + 365, py(287.2)], [tx + 445, py(244.4)],
+        [splitX, py(254.12)]
+      ];
+      out += `<path d="${"M " + pts.map(p => p[0] + " " + p[1].toFixed(1)).join(" L ")}" fill="none" stroke="${T.fg}" stroke-width="2.6"/>`;
+      out += `<circle cx="${pts[2][0]}" cy="${pts[2][1]}" r="4.5" fill="${T.error}"/><text x="${pts[2][0]}" y="${pts[2][1] + 16}" text-anchor="middle" fill="${T.error}" font-size="9.8" font-weight="800">Đáy 52W $196</text>`;
+      out += `<circle cx="${pts[4][0]}" cy="${pts[4][1]}" r="4.5" fill="${T.c1}"/><text x="${pts[4][0]}" y="${pts[4][1] - 9}" text-anchor="middle" fill="${T.c1}" font-size="9.8" font-weight="800">Đỉnh 52W $287,20</text>`;
+      out += `<circle cx="${splitX}" cy="${py(254.12)}" r="5.5" fill="${T.primary}" stroke="${T.bg}" stroke-width="2"/>`;
+
+      out += `<line x1="${splitX}" y1="${ty + 14}" x2="${splitX}" y2="${ty + th - 16}" stroke="${T.soft}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      out += `<text x="${splitX}" y="${ty + th - 6}" text-anchor="middle" fill="${T.muted}" font-size="9.8" font-weight="700">27/11/2026 ($254,12) → Phóng chiếu 12 tháng</text>`;
+
+      const endX = tx + tw - 258;
+      const targets = [
+        { p: 405.00, label: "BULL CASE: $405,00 (+59,4%)", col: T.success, pillY: py(405) - 11 },
+        { p: 326.34, label: "ĐỒNG THUẬN PHỐ WALL: $326,34 (+28,4%)", col: T.c1, pillY: py(326.34) - 11 },
+        { p: 287.20, label: "ĐỈNH 52 TUẦN: $287,20 (+13,0%)", col: T.c4, pillY: py(289) - 11 },
+        { p: 254.12, label: "GIÁ 27/11: $254,12 (Fwd P/E 23,6x)", col: T.warning, pillY: py(254) - 11 },
+        { p: 230.00, label: "BEAR CASE: $230,00 (-9,5%)", col: T.error, pillY: py(222) - 10 }
+      ];
+      targets.forEach(tg => {
+        const yEnd = py(tg.p);
+        out += `<line x1="${splitX}" y1="${py(254.12)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="4" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 10}" y="${tg.pillY}" width="238" height="22" rx="5" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 18}" y="${tg.pillY + 14.5}" fill="#ffffff" font-size="9.4" font-weight="800">${esc(tg.label)}</text>`;
+      });
+
+      const by = 382;
+      const kpis = [
+        { k: "Trailing P/E (R12m EPS $12,37)", v: "~19,6x - 20,5x", s: "Bị kéo thấp bởi $70,2B lãi Anthropic Q1-Q2", col: T.c4 },
+        { k: "Forward P/E Cốt lõi", v: "~23,6x", s: "Thấp hơn mức trung bình lịch sử nhiều năm", col: T.c1 },
+        { k: "Mục tiêu Phố Wall (Strong Buy)", v: "$326,34", s: "Dải dự báo: $230,00 - $405,00", col: T.success },
+        { k: "Sức bền Giá vs. Big Tech", v: "-11,5% từ Đỉnh", s: "Kháng chịu tốt hơn GOOG (-32%) & NVDA (-38%)", col: T.warning }
+      ];
+      kpis.forEach((c, i) => {
+        const cx = 28 + i * 260;
+        out += `<rect x="${cx}" y="${by}" width="244" height="120" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 28}" fill="${T.muted}" font-size="11" font-weight="600">${esc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 68}" fill="${c.col}" font-size="21" font-weight="800">${esc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 98}" fill="${T.muted}" font-size="10">${esc(c.s)}</text>`;
+      });
+
+      document.getElementById("wrap-d6").innerHTML = svgWrap("svg-d6", W, H, out, T);
+    }
+
+    // ---------- D7: RISK MATRIX & 6 OVERHANGS ----------
+    function renderD7(T) {
+      const W = 1080, H = 510;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="15.5" font-weight="800">MA TRẬN RỦI RO &amp; 6 VẤN ĐỀ TỒN ĐỌNG TRỌNG YẾU (Q4/2026 → 2027)</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Thâm hụt FCF -$42,4B, nợ đa tiền tệ $180,9B (FX → OI&amp;E), nhiễu Anthropic, thuế quan &amp; áp lực pháp lý FTC</text>`;
+
+      const mx = 28, my = 68, mw = 510, mh = 424;
+      out += `<rect x="${mx}" y="${my}" width="${mw}" height="${mh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${mx + 16}" y="${my + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">Bản đồ Mức độ Tác động vs. Tầm nhìn Rủi ro</text>`;
+
+      const gx = mx + 62, gy = my + 48, gw = mw - 86, gh = mh - 102;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.error}" fill-opacity="0.06"/>`;
+      out += `<rect x="${gx}" y="${gy + gh * 0.5}" width="${gw}" height="${gh * 0.5}" rx="4" fill="${T.warning}" fill-opacity="0.04"/>`;
+      out += `<line x1="${gx}" y1="${gy + gh * 0.5}" x2="${gx + gw}" y2="${gy + gh * 0.5}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<line x1="${gx + gw * 0.5}" y1="${gy}" x2="${gx + gw * 0.5}" y2="${gy + gh}" stroke="${T.border}" stroke-dasharray="4,4"/>`;
+      out += `<rect x="${gx}" y="${gy}" width="${gw}" height="${gh}" fill="none" stroke="${T.border}" stroke-width="1.2"/>`;
+
+      out += `<text x="${gx + gw * 0.25}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Ngắn hạn (Q4/26 - H1/27)</text>`;
+      out += `<text x="${gx + gw * 0.75}" y="${gy + gh + 18}" text-anchor="middle" fill="${T.muted}" font-size="10" font-weight="700">Trung &amp; Dài hạn (2027 - 2028)</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.25}" text-anchor="end" fill="${T.error}" font-size="10" font-weight="800">Rất cao</text>`;
+      out += `<text x="${gx - 10}" y="${gy + gh * 0.75}" text-anchor="end" fill="${T.warning}" font-size="10" font-weight="700">Trung bình</text>`;
+      out += `<text x="${gx + gw - 8}" y="${gy + 16}" text-anchor="end" fill="${T.error}" font-size="9.5" font-weight="800">VÙNG ƯU TIÊN THEO DÕI SÁT</text>`;
+
+      const risks = [
+        { id: "R1", x: 0.30, y: 0.14, r: 22, col: T.error, short: "FCF -$42,4B & Nợ FX $180,9B", desc: "CapEx 2026 ~$220B, TTM FCF -$42,4B & nợ đa tiền tệ tăng 2,64× (FX → OI&E)" },
+        { id: "R2", x: 0.22, y: 0.34, r: 18, col: T.c4, short: "Nhiễu GAAP Anthropic", desc: "Lãi giấy $70,2B Q1-Q2 & cổ phần ~$160B tạo bẫy Trailing P/E" },
+        { id: "R3", x: 0.44, y: 0.32, r: 19, col: T.warning, short: "Thuế quan, FX & Bán lẻ", desc: "Bán lẻ chậm (NA +6%, Int'l +5%); cản trở FX Q4 -60 bps & thuế nhập khẩu" },
+        { id: "R4", x: 0.74, y: 0.34, r: 18, col: T.warning, short: "Pháp lý FTC Antitrust", desc: "Áp lực điều chỉnh phí bên thứ 3 & chính sách gộp Prime" },
+        { id: "R5", x: 0.66, y: 0.20, r: 19, col: T.error, short: "Lạm phát DC & Cloud", desc: "Chi phí điện/GPU tăng & cạnh tranh Google Cloud (+103%) / NVIDIA" },
+        { id: "R6", x: 0.78, y: 0.68, r: 16, col: T.c6, short: "Đốt vốn Amazon Leo", desc: "Chi phí phóng >400 vệ tinh LEO trước điểm hòa vốn" }
+      ];
+
+      risks.forEach(rk => {
+        const cx = gx + rk.x * gw, cy = gy + rk.y * gh;
+        out += `<g class="interactive-node" data-tip="${esc(rk.id + ' - ' + rk.short + ': ' + rk.desc)}">`;
+        out += `<circle cx="${cx}" cy="${cy}" r="${rk.r}" fill="${rk.col}" fill-opacity="0.22" stroke="${rk.col}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="${rk.col}" font-size="11.5" font-weight="800">${rk.id}</text>`;
+        out += `<text x="${cx}" y="${cy + rk.r + 13}" text-anchor="middle" fill="${T.fg}" font-size="9.5" font-weight="700">${esc(rk.short)}</text>`;
+        out += `</g>`;
+      });
+
+      const rx = 554, ry = 68, rw = 498, rh = 424;
+      out += `<rect x="${rx}" y="${ry}" width="${rw}" height="${rh}" rx="8" fill="${T.bgSubtle}" stroke="${T.grid}"/>`;
+      out += `<text x="${rx + 16}" y="${ry + 24}" fill="${T.fg}" font-size="12.5" font-weight="800">6 Điểm Kích hoạt Cảnh báo (Red-Flag Watchlist)</text>`;
+
+      const cards = [
+        { id: "R1", col: T.error, title: "Thâm hụt TTM FCF (-$42,4B) & Nợ Đa tiền tệ ($180,9B)", line: "Ngưỡng xấu: CapEx 2027 >$240-$260B hoặc tái định giá FX làm OI&E âm mạnh" },
+        { id: "R2", col: T.c4, title: "Nhiễu GAAP Anthropic (~$160B) & Bẫy P/E Trượt", line: "Ngưỡng xấu: Cổ phiếu ANT biến động mạnh làm sai lệch EPS Q4; bám Fwd P/E 23,6x" },
+        { id: "R3", col: T.warning, title: "Thuế quan, FX (-60 bps Q4) & Bán lẻ (NA +6% | Int'l +5%)", line: "Ngưỡng xấu: Doanh thu Q4 dưới hướng dẫn $240B hoặc biên Bắc Mỹ lùi dưới 6%" },
+        { id: "R4", col: T.warning, title: "Áp lực Chống Độc quyền FTC & Quốc tế", line: "Ngưỡng xấu: Phán quyết buộc thay đổi cấu trúc phí người bán thứ 3 hoặc Prime" },
+        { id: "R5", col: T.error, title: "Lạm phát Data Center & Cạnh tranh AWS / Trainium3", line: "Ngưỡng xấu: AWS hụt hơi khỏi vùng 35%+ hoặc trễ lịch bán rack Trainium3 cuối 2027" },
+        { id: "R6", col: T.c6, title: "Chi phí Đốt vốn Chòm sao Amazon Leo (>400 Vệ tinh)", line: "Ngưỡng xấu: Chậm tiến độ thương mại hóa hoặc đội chi phí phóng ngoài dự kiến" }
+      ];
+
+      cards.forEach((c, idx) => {
+        const cy = ry + 38 + idx * 62;
+        out += `<rect x="${rx + 14}" y="${cy}" width="${rw - 28}" height="54" rx="6" fill="${T.bg}" stroke="${T.grid}"/>`;
+        out += `<rect x="${rx + 14}" y="${cy}" width="36" height="54" rx="6" fill="${c.col}" fill-opacity="0.16"/>`;
+        out += `<text x="${rx + 32}" y="${cy + 31}" text-anchor="middle" fill="${c.col}" font-size="12" font-weight="800">${c.id}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 20}" fill="${T.fg}" font-size="10.8" font-weight="800">${esc(c.title)}</text>`;
+        out += `<text x="${rx + 60}" y="${cy + 39}" fill="${T.muted}" font-size="9.6">${esc(c.line)}</text>`;
+      });
+
+      document.getElementById("wrap-d7").innerHTML = svgWrap("svg-d7", W, H, out, T);
+    }
+
+    // ---------- INTERACTIVE FX -> EPS SIMULATOR (EDITABLE BASE + LOCK + PIN + SHARE) ----------
+    const SIM_STATE_KEY = "amzn_fx_sim_state_v2";
+    const SIM_PINS_KEY = "amzn_fx_sim_pins_v1";
+    const DEFAULT_SIM = {
+      eps: 1.89, shares: 10929, tax: 23.0, intl: 43.1, total: 201.944,
+      usd: -2.1, hedge: 90, oie: -100, locked: false
+    };
+
+    const simBox = document.getElementById("sec-2-sim");
+    const baseEpsIn = document.getElementById("base-eps");
+    const baseSharesIn = document.getElementById("base-shares");
+    const baseTaxIn = document.getElementById("base-tax");
+    const baseIntlIn = document.getElementById("base-intl");
+    const baseTotalIn = document.getElementById("base-total");
+    const usdSlider = document.getElementById("fx-usd-slider");
+    const usdNum = document.getElementById("fx-usd-num");
+    const hedgeSlider = document.getElementById("fx-hedge-slider");
+    const hedgeNum = document.getElementById("fx-hedge-num");
+    const oieSlider = document.getElementById("fx-oie-slider");
+    const oieNum = document.getElementById("fx-oie-num");
+    const lockBtn = document.getElementById("btn-lock-sim");
+    const lockBadge = document.getElementById("sim-lock-badge");
+    const shareBtn = document.getElementById("btn-share-sim");
+    const pinBtn = document.getElementById("btn-pin-sim");
+    const resetBtn = document.getElementById("btn-reset-sim");
+    const clearPinsBtn = document.getElementById("btn-clear-pins");
+
+    let simLocked = false;
+    let pinnedScenarios = [];
+    let lastCalc = null;
+
+    function numVal(el, fb, minV, maxV) {
+      let v = parseFloat(el.value);
+      if (!Number.isFinite(v)) return fb;
+      if (minV !== undefined) v = Math.max(minV, v);
+      if (maxV !== undefined) v = Math.min(maxV, v);
+      return v;
+    }
+
+    function readSimState() {
+      return {
+        eps: numVal(baseEpsIn, DEFAULT_SIM.eps, 0.01, 500),
+        shares: numVal(baseSharesIn, DEFAULT_SIM.shares, 100, 100000),
+        tax: numVal(baseTaxIn, DEFAULT_SIM.tax, 0, 60),
+        intl: numVal(baseIntlIn, DEFAULT_SIM.intl, 1, 2000),
+        total: numVal(baseTotalIn, DEFAULT_SIM.total, 1, 5000),
+        usd: numVal(usdNum, DEFAULT_SIM.usd, -15, 15),
+        hedge: numVal(hedgeNum, DEFAULT_SIM.hedge, 50, 99),
+        oie: numVal(oieNum, DEFAULT_SIM.oie, -3000, 3000),
+        locked: simLocked
+      };
+    }
+
+    function writeInputs(st) {
+      baseEpsIn.value = st.eps;
+      baseSharesIn.value = st.shares;
+      baseTaxIn.value = st.tax;
+      baseIntlIn.value = st.intl;
+      baseTotalIn.value = st.total;
+      usdSlider.value = st.usd;
+      usdNum.value = st.usd;
+      hedgeSlider.value = st.hedge;
+      hedgeNum.value = st.hedge;
+      oieSlider.value = st.oie;
+      oieNum.value = st.oie;
+    }
+
+    function saveSimState(st) {
+      try { localStorage.setItem(SIM_STATE_KEY, JSON.stringify(st)); } catch (_) {}
+    }
+
+    function applyLockState(locked) {
+      simLocked = Boolean(locked);
+      simBox.classList.toggle("is-locked", simLocked);
+      const controls = [baseEpsIn, baseSharesIn, baseTaxIn, baseIntlIn, baseTotalIn, usdSlider, usdNum, hedgeSlider, hedgeNum, oieSlider, oieNum];
+      controls.forEach(c => { c.disabled = simLocked; });
+      document.querySelectorAll(".sim-presets button").forEach(b => { b.disabled = simLocked; });
+      lockBadge.textContent = simLocked ? "🔒 Đã khóa cố định (Chỉ xem)" : "🔓 Đang mở chỉnh sửa";
+      lockBtn.textContent = simLocked ? "🔓 Mở khóa chỉnh sửa" : "🔒 Khóa cố định";
+      lockBtn.className = simLocked ? "btn btn-sm" : "btn btn-sm btn-primary";
+      saveSimState(readSimState());
+    }
+
+    function updateFxSim() {
+      const st = readSimState();
+      const revImpactB = st.intl * (st.usd / 100);
+      const revImpactM = revImpactB * 1000;
+      const revBps = (revImpactB / st.total) * 10000;
+      const ebitImpactM = revImpactM * (1 - st.hedge / 100);
+      const preTaxM = ebitImpactM + st.oie;
+      const taxFactor = Math.max(0.01, 1 - st.tax / 100);
+      const netIncomeImpactM = preTaxM * taxFactor;
+      const epsImpact = netIncomeImpactM / st.shares;
+      const adjEps = st.eps + epsImpact;
+      const preTaxPerCent = (0.01 * st.shares) / taxFactor;
+
+      lastCalc = { ...st, revImpactB, revBps, ebitImpactM, netIncomeImpactM, epsImpact, adjEps };
+
+      document.getElementById("sim-base-summary").textContent =
+        `Nền: $${st.eps.toFixed(2).replace(".", ",")} / ${Math.round(st.shares).toLocaleString("vi-VN")}M cp / Thuế ${st.tax.toFixed(1).replace(".", ",")}%`;
+      document.getElementById("sim-formula-bar").innerHTML =
+        `<strong>Quy đổi theo giả định hiện tại:</strong> Mỗi <strong>$${Math.round(preTaxPerCent)}M</strong> chênh lệch FX trước thuế = <strong>±$0,010 Diluted EPS</strong> (tương ứng ±$1.000M = ±$${(1000 * taxFactor / st.shares).toFixed(3).replace(".", ",")}/cp).`;
+
+      const fmtB = (v) => (v >= 0 ? "+$" : "-$") + Math.abs(v).toFixed(2).replace(".", ",") + "B";
+      const fmtM = (v) => (v >= 0 ? "+$" : "-$") + Math.round(Math.abs(v)) + "M";
+      const fmtEps = (v) => (v >= 0 ? "+$" : "-$") + Math.abs(v).toFixed(3).replace(".", ",");
+
+      const setEl = (id, text, cls) => {
+        const el = document.getElementById(id);
+        el.textContent = text;
+        el.className = "sim-kpi-v " + (cls || "");
+      };
+
+      setEl("out-rev", fmtB(revImpactB), revImpactB >= 0 ? "pos" : "neg");
+      document.getElementById("out-rev-pct").textContent = (revBps >= 0 ? "+" : "") + Math.round(revBps) + " bps DT hợp nhất";
+      setEl("out-ebit", fmtM(ebitImpactM), ebitImpactM >= 0 ? "pos" : "neg");
+      document.getElementById("out-ebit-sub").textContent = `Biên chưa phòng vệ ${(100 - st.hedge).toFixed(1)}%`;
+      setEl("out-oie", fmtM(st.oie), st.oie >= 0 ? "pos" : "neg");
+      document.getElementById("out-ni-k").textContent = `LN Ròng Sau Thuế (${st.tax.toFixed(1).replace(".", ",")}%)`;
+      document.getElementById("out-ni-sub").textContent = `Sau thuế suất hiệu dụng ${st.tax.toFixed(1).replace(".", ",")}%`;
+      setEl("out-ni", fmtM(netIncomeImpactM), netIncomeImpactM >= 0 ? "pos" : "neg");
+      setEl("out-eps", fmtEps(epsImpact), epsImpact >= 0 ? "pos" : "neg");
+      document.getElementById("out-eps-new").textContent = `EPS ngụ ý: $${adjEps.toFixed(2).replace(".", ",")} vs $${st.eps.toFixed(2).replace(".", ",")} (${((epsImpact / st.eps) * 100).toFixed(1)}%)`;
+
+      saveSimState(st);
+    }
+
+    function renderPins() {
+      const wrap = document.getElementById("pinned-scenarios-wrap");
+      const tbody = document.getElementById("pinned-scenarios-body");
+      if (!pinnedScenarios.length) {
+        wrap.style.display = "none";
+        tbody.innerHTML = "";
+        return;
+      }
+      wrap.style.display = "block";
+      tbody.innerHTML = pinnedScenarios.map((p, idx) => {
+        const epsCls = p.epsImpact >= 0 ? "pos" : "neg";
+        const fmtM = (v) => (v >= 0 ? "+$" : "-$") + Math.round(Math.abs(v)) + "M";
+        const fmtB = (v) => (v >= 0 ? "+$" : "-$") + Math.abs(v).toFixed(2).replace(".", ",") + "B";
+        const fmtE = (v) => (v >= 0 ? "+$" : "-$") + Math.abs(v).toFixed(3).replace(".", ",");
+        return `<tr>
+          <td><strong>#${idx + 1}</strong> · ${esc(p.time)}</td>
+          <td class="num">$${p.eps.toFixed(2)} / ${Math.round(p.shares)}M / ${p.tax.toFixed(1)}%</td>
+          <td class="num">${p.usd.toFixed(1)}% / ${p.hedge}% / ${fmtM(p.oie)}</td>
+          <td class="num">${fmtB(p.revImpactB)} · ${fmtM(p.ebitImpactM)}</td>
+          <td class="num ${epsCls}">${fmtE(p.epsImpact)}</td>
+          <td class="num"><strong>$${p.adjEps.toFixed(2)}</strong></td>
+          <td class="num"><button class="btn btn-sm" type="button" onclick="removePinnedScenario(${idx})">✕</button></td>
+        </tr>`;
+      }).join("");
+    }
+
+    window.removePinnedScenario = function (idx) {
+      pinnedScenarios.splice(idx, 1);
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    };
+
+    window.setFxPreset = function (u, h, o) {
+      if (simLocked) return;
+      usdSlider.value = u; usdNum.value = u;
+      hedgeSlider.value = h; hedgeNum.value = h;
+      oieSlider.value = o; oieNum.value = o;
+      updateFxSim();
+    };
+
+    function bindSyncPair(slider, numInput) {
+      slider.addEventListener("input", () => { numInput.value = slider.value; updateFxSim(); });
+      numInput.addEventListener("input", () => {
+        const v = parseFloat(numInput.value);
+        if (Number.isFinite(v)) slider.value = v;
+        updateFxSim();
+      });
+    }
+    bindSyncPair(usdSlider, usdNum);
+    bindSyncPair(hedgeSlider, hedgeNum);
+    bindSyncPair(oieSlider, oieNum);
+    [baseEpsIn, baseSharesIn, baseTaxIn, baseIntlIn, baseTotalIn].forEach(el => {
+      el.addEventListener("input", updateFxSim);
+    });
+
+    lockBtn.addEventListener("click", () => applyLockState(!simLocked));
+
+    pinBtn.addEventListener("click", () => {
+      updateFxSim();
+      if (!lastCalc) return;
+      const now = new Date();
+      const time = now.toLocaleTimeString("vi-VN", { hour: "2-digit", minute: "2-digit" });
+      pinnedScenarios.push({ ...lastCalc, time });
+      try { localStorage.setItem(SIM_PINS_KEY, JSON.stringify(pinnedScenarios)); } catch (_) {}
+      renderPins();
+    });
+
+    clearPinsBtn.addEventListener("click", () => {
+      pinnedScenarios = [];
+      try { localStorage.removeItem(SIM_PINS_KEY); } catch (_) {}
+      renderPins();
+    });
+
+    shareBtn.addEventListener("click", () => {
+      const st = readSimState();
+      const params = new URLSearchParams({
+        eps: st.eps, shares: st.shares, tax: st.tax, intl: st.intl, total: st.total,
+        usd: st.usd, hedge: st.hedge, oie: st.oie, locked: "1"
+      });
+      const shareUrl = `${location.origin}${location.pathname}?${params.toString()}#sec-2-sim`;
+      try { history.replaceState(null, "", shareUrl); } catch (_) {}
+      applyLockState(true);
+      const doneText = "✓ Đã khóa & copy link!";
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(shareUrl).catch(() => {});
+      }
+      shareBtn.textContent = doneText;
+      setTimeout(() => { shareBtn.textContent = "🔗 Copy link cố định"; }, 2200);
+    });
+
+    resetBtn.addEventListener("click", () => {
+      simLocked = false;
+      writeInputs(DEFAULT_SIM);
+      applyLockState(false);
+      try {
+        localStorage.removeItem(SIM_STATE_KEY);
+        history.replaceState(null, "", `${location.pathname}#sec-2-sim`);
+      } catch (_) {}
+      updateFxSim();
+    });
+
+    // Hydrate from URL params -> localStorage -> DEFAULT_SIM
+    (function initSimState() {
+      let st = { ...DEFAULT_SIM };
+      try {
+        const saved = localStorage.getItem(SIM_STATE_KEY);
+        if (saved) st = { ...st, ...JSON.parse(saved) };
+        const savedPins = localStorage.getItem(SIM_PINS_KEY);
+        if (savedPins) pinnedScenarios = JSON.parse(savedPins) || [];
+      } catch (_) {}
+      const q = new URLSearchParams(location.search);
+      if (q.has("eps") || q.has("usd") || q.has("locked")) {
+        const pick = (k, fb) => (q.has(k) && Number.isFinite(parseFloat(q.get(k)))) ? parseFloat(q.get(k)) : fb;
+        st = {
+          eps: pick("eps", st.eps),
+          shares: pick("shares", st.shares),
+          tax: pick("tax", st.tax),
+          intl: pick("intl", st.intl),
+          total: pick("total", st.total),
+          usd: pick("usd", st.usd),
+          hedge: pick("hedge", st.hedge),
+          oie: pick("oie", st.oie),
+          locked: q.get("locked") === "1"
+        };
+      }
+      writeInputs(st);
+      applyLockState(st.locked);
+      renderPins();
+    })();
+
+    // ---------- TOOLTIPS & EXPORTS ----------
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          let x = e.clientX + 14;
+          let y = e.clientY + 14;
+          if (x + 310 > window.innerWidth) x = e.clientX - 315;
+          if (y + 90 > window.innerHeight) y = e.clientY - 95;
+          tip.style.left = x + "px";
+          tip.style.top = y + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    window.exportSVG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1200);
+    };
+
+    window.exportPNG = function (svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 1080;
+      const h = Number(svg.getAttribute("height")) || 500;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale;
+        canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl;
+          a.download = filename;
+          document.body.appendChild(a);
+          a.click();
+          a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1200);
+        }, "image/png");
+      };
+      img.src = url;
+    };
+
+    // ---------- D8: 6-LEGEND VALUE INVESTING SCORECARD & INVERSION ----------
+    function renderLegend(T) {
+      const W = 1080, H = 620;
+      const scores = [
+        { name: "1. Benjamin Graham", lens: "Sinh tồn & Bảng cân đối", score: 5.5, col: T.warning, note: "TTM FCF -$42,4B, nợ $173,1B, loại lãi giấy Anthropic $70,2B; đệm tiền $114,2B.", tip: "Graham (5,5/10): Loại trừ hoàn toàn $70,2B lãi giấy Anthropic Q1-Q2 và cổ phần $159-161B khỏi EPS cốt lõi. Nợ tăng 2,64x lên $173,1B tạo gánh nặng lãi vay (+214%), nhưng tiền mặt $114,2B và OCF $168,3B giúp không bị ép bán." },
+        { name: "2. Philip Fisher", lens: "5-10Y & Scuttlebutt R&D", score: 8.5, col: T.success, note: "AWS Backlog $578B, silicon >$25B/năm, Trainium3 +40%, Leo >400 vệ tinh.", tip: "P. Fisher (8,5/10): Năng lực tái đầu tư 5-10 năm rất mạnh qua Trainium3 (+40% hiệu năng/giá, bán rack ngoài AWS cuối 2027) và AWS tăng tốc +39,3%. Ban lãnh đạo thẳng thắn cảnh báo CapEx 2027 cao." },
+        { name: "3. Warren Buffett", lens: "Hào Kinh tế & Phân bổ Vốn", score: 7.5, col: T.c1, note: "Hào AWS (38,7% EBIT) + Prime rất sâu; chờ kiểm chứng ROIC gói CapEx $220B.", tip: "Buffett (7,5/10): Hào chi phí chuyển đổi AWS và quy mô logistics Bắc Mỹ (EBIT +82% YoY) đạt chuẩn chất lượng cao. Tuy nhiên phân bổ vốn dồn toàn lực vào $220B CapEx + vay nợ ở Fwd P/E 23,6x đòi hỏi biên an toàn thêm." },
+        { name: "4. Charlie Munger", lens: "Latticework & Đảo ngược", score: 6.5, col: T.c4, note: "Tránh bẫy P/E 19,6x ảo & Lollapalooza AI CapEx; đối đầu Google Cloud +103%.", tip: "Munger (6,5/10): Cảnh giác thiên kiến Social Proof (chạy đua CapEx AI), Recency Bias và Anchoring vào Trailing P/E bị nhiễu bởi Anthropic. Áp dụng nguyên tắc đảo ngược để đặt ngưỡng cắt luận điểm rõ ràng." },
+        { name: "5. Irving Fisher", lens: "PV Dòng tiền & Khiêm nhường", score: 6.5, col: T.c6, note: "100% giá trị nằm ở Terminal 2028+; cực nhạy WACC & thời điểm FCF tạo đáy.", tip: "I. Fisher (6,5/10): Khi TTM FCF âm -$42,4B, định giá ~$2,64T phụ thuộc vào hiện giá dòng tiền xa 2028-2035. Tăng +100 bps WACC hoặc chậm tạo đáy FCF 2 năm sẽ làm đổi mạnh giá trị hợp lý." },
+        { name: "6. Peter Lynch", lens: "Stalwart/Fast + Asset Play", score: 7.0, col: T.primary, note: "Fwd P/E 23,6x -> PEG ~0,95x-1,3x; Anthropic ~$14,6/cp; nợ ròng -$5,39/cp.", tip: "P. Lynch (7,0/10): Động cơ Fast Grower (AWS +39,3%, Ads) + Asset Play (Anthropic $159-161B). PEG lõi hợp lý (<1,5x), nhưng mất đệm tiền mặt ròng/cp (-$5,39/cp) vì CapEx $220B." }
+      ];
+      const noBuy = [
+        { k: "NB1", title: "Đốt FCF kỷ lục -$42,4B & CapEx $220B", desc: "Nợ dài hạn tăng 2,64x ($173,1B) tạo rủi ro bức tường khấu hao 2027-2029.", tip: "Lý do 1 không mua: Thâm hụt FCF lớn nhất nhóm Big Tech, lãi vay Q3 tăng +214% YoY lên $1.691M." },
+        { k: "NB2", title: "Nhiễu GAAP Anthropic ($70,2B / $159-161B)", desc: "Trailing P/E 19,6x tạo cảm giác rẻ giả tạo; ANT Class N không quyền biểu quyết.", tip: "Lý do 2 không mua: Biến động thị giá ANT sẽ bóp méo EPS Q4/26 dù không tạo ra một USD dòng tiền mặt nào." },
+        { k: "NB3", title: "Bán lẻ lõi chậm lại (+5% đến +6% YoY)", desc: "Thuế quan & vụ kiện FTC nhắm vào phí 3P ($46,5B) và Prime đe dọa biên bán lẻ.", tip: "Lý do 3 không mua: Nếu AWS giảm tốc, mảng Stores tăng +2% đến +6% không đủ nâng đỡ kỳ vọng tăng trưởng." },
+        { k: "NB4", title: "Cạnh tranh Cloud & Rào cản CUDA", desc: "Google Cloud tăng +103% YoY; bán rack Trainium3 ngoài AWS rất khó vượt hào CUDA.", tip: "Lý do 4 không mua: Rủi ro dư thừa công suất nếu các hyperscaler đồng loạt tự chủ chip hoặc AI chậm thương mại hóa." }
+      ];
+      const triggers = [
+        { code: "T1", sev: "CRITICAL", text: "CapEx 2027 hướng dẫn >$240B-$260B nhưng tăng trưởng AWS tụt <30% YoY.", tip: "Kích hoạt T1: Chi tiêu vốn mất kiểm soát trong khi động cơ lợi nhuận chính (63,3% EBIT) hụt hơi." },
+        { code: "T2", sev: "CRITICAL", text: "Biên EBIT hợp nhất giảm từ 13,9% xuống dưới 12,0% (hoặc Bắc Mỹ <6,0%).", tip: "Kích hoạt T2: Dấu hiệu bức tường khấu hao GPU/Data Center hoặc thuế quan đang ăn mòn hiệu suất lõi." },
+        { code: "T3", sev: "HIGH", text: "Lỗ đánh giá lại nợ đa tiền tệ ($180,9B) trong OI&E vượt -$1,5B/quý kéo dài.", tip: "Kích hoạt T3: Mỗi $142M lỗ FX trước thuế làm mất $0,01 EPS; cấu trúc nợ ngoại tệ mất cân đối." },
+        { code: "T4", sev: "HIGH", text: "Phán quyết FTC buộc tách gói Prime hoặc hạ trần phí người bán 3P.", tip: "Kích hoạt T4: Đánh trực diện vào hai nguồn doanh thu biên cao ($14,0B Prime & $46,5B 3P)." }
+      ];
+
+      let out = `<text x="28" y="32" fill="${T.fg}" font-size="15.5" font-weight="800">KIỂM TOÁN 6 HUYỀN THOẠI ĐẦU TƯ GIÁ TRỊ - AMAZON (AMZN: $254,12 | FWD P/E ~23,6x)</text>`;
+      out += `<text x="28" y="51" fill="${T.muted}" font-size="11.5">Điểm tổng hợp: 6,9 / 10 · Nhóm Lynch: Stalwart/Fast Grower + Asset Play · Giữ kỷ luật vị thế, 0% margin &amp; soi CapEx 2027</text>`;
+
+      // Left Panel: 6-Legend Scorecard
+      out += `<rect x="28" y="68" width="496" height="524" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="46" y="90" fill="${T.fg}" font-size="12.5" font-weight="800">BẢNG ĐIỂM 6 LĂNG KÍNH ĐẦU TƯ (/10)</text>`;
+      scores.forEach((s, i) => {
+        const y = 104 + i * 71;
+        const barW = 300;
+        const fillW = (s.score / 10) * barW;
+        out += `<g class="interactive-node" data-tip="${esc(s.tip)}">`;
+        out += `<rect x="42" y="${y}" width="468" height="63" rx="8" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<text x="54" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="800">${esc(s.name)}</text>`;
+        out += `<text x="210" y="${y + 18}" fill="${T.soft}" font-size="10.2">${esc(s.lens)}</text>`;
+        out += `<rect x="444" y="${y + 5}" width="54" height="20" rx="5" fill="${s.col}" fill-opacity="0.16"/>`;
+        out += `<text x="471" y="${y + 19}" text-anchor="middle" fill="${s.col}" font-size="11.2" font-weight="800">${s.score.toFixed(1)}/10</text>`;
+        out += `<rect x="54" y="${y + 27}" width="${barW}" height="8" rx="4" fill="${T.grid}"/>`;
+        out += `<rect x="54" y="${y + 27}" width="${fillW}" height="8" rx="4" fill="${s.col}"/>`;
+        out += `<text x="54" y="${y + 51}" fill="${T.muted}" font-size="10.1">${esc(s.note)}</text>`;
+        out += `</g>`;
+      });
+      out += `<rect x="42" y="536" width="468" height="42" rx="8" fill="${T.primary}" fill-opacity="0.12" stroke="${T.primary}" stroke-width="1"/>`;
+      out += `<text x="54" y="555" fill="${T.fg}" font-size="11.5" font-weight="800">ĐIỂM TỔNG HỢP 6 HUYỀN THOẠI: 6,9 / 10</text>`;
+      out += `<text x="54" y="570" fill="${T.muted}" font-size="10.2">Lynch Category: Stalwart / Fast Grower + Asset Play · Biên An toàn FCF Mỏng</text>`;
+
+      // Right Panel Top: Munger Inversion
+      out += `<rect x="542" y="68" width="510" height="254" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="560" y="90" fill="${T.error}" font-size="12.5" font-weight="800">ĐẢO NGƯỢC MUNGER: 4 LÝ DO KHÔNG MUA Ở $254,12</text>`;
+      noBuy.forEach((n, i) => {
+        const y = 104 + i * 52;
+        out += `<g class="interactive-node" data-tip="${esc(n.tip)}">`;
+        out += `<rect x="556" y="${y}" width="482" height="44" rx="7" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<rect x="564" y="${y + 10}" width="32" height="22" rx="5" fill="${T.error}" fill-opacity="0.14"/>`;
+        out += `<text x="580" y="${y + 25}" text-anchor="middle" fill="${T.error}" font-size="10.5" font-weight="800">${esc(n.k)}</text>`;
+        out += `<text x="606" y="${y + 18}" fill="${T.fg}" font-size="11.2" font-weight="700">${esc(n.title)}</text>`;
+        out += `<text x="606" y="${y + 34}" fill="${T.muted}" font-size="10">${esc(n.desc)}</text>`;
+        out += `</g>`;
+      });
+
+      // Right Panel Bottom: Red-Line Falsification Triggers
+      out += `<rect x="542" y="336" width="510" height="256" rx="10" fill="${T.bgSubtle}" stroke="${T.border}" stroke-width="1"/>`;
+      out += `<text x="560" y="358" fill="${T.warning}" font-size="12.5" font-weight="800">NGƯỠNG PHỦ ĐỊNH ĐỊNH LƯỢNG (FALSIFICATION TRIGGERS)</text>`;
+      triggers.forEach((tr, i) => {
+        const y = 372 + i * 52;
+        const sevCol = tr.sev === "CRITICAL" ? T.error : T.warning;
+        out += `<g class="interactive-node" data-tip="${esc(tr.tip)}">`;
+        out += `<rect x="556" y="${y}" width="482" height="44" rx="7" fill="${T.bg}" stroke="${T.grid}" stroke-width="1"/>`;
+        out += `<rect x="564" y="${y + 10}" width="64" height="22" rx="5" fill="${sevCol}" fill-opacity="0.16"/>`;
+        out += `<text x="596" y="${y + 25}" text-anchor="middle" fill="${sevCol}" font-size="9.5" font-weight="800">${esc(tr.code + " · " + tr.sev)}</text>`;
+        out += `<text x="638" y="${y + 26}" fill="${T.fg}" font-size="10.7" font-weight="600">${esc(tr.text)}</text>`;
+        out += `</g>`;
+      });
+
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function renderAll() {
+      const T = getTheme();
+      renderD1(T);
+      renderD2(T);
+      renderD3(T);
+      renderD4(T);
+      renderD5(T);
+      renderD6(T);
+      renderD7(T);
+      renderLegend(T);
+      bindTooltips();
+    }
+
+    document.getElementById("export-all-btn").addEventListener("click", () => {
+      const list = [
+        ["svg-d1", "amazon-sankey-10q-q3-fy26.png"],
+        ["svg-d2", "amazon-fx-to-eps-impact.png"],
+        ["svg-d3", "amazon-5q-aws-ebit.png"],
+        ["svg-d4", "amazon-cashflow-debt.png"],
+        ["svg-d5", "amazon-ecosystem-nov2026.png"],
+        ["svg-d6", "amazon-valuation-scenarios.png"],
+        ["svg-d7", "amazon-risk-matrix-nov2026.png"],
+        ["svg-legend", "amazon-legend-audit.png"]
+      ];
+      list.forEach(([id, fn], idx) => setTimeout(() => window.exportPNG(id, fn), idx * 250));
+    });
+
+    const themeBtn = document.getElementById("theme-toggle");
+    themeBtn.addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      themeBtn.textContent = isDark ? "☀ Giao diện Sáng" : "🌙 Giao diện Tối";
+      renderAll();
+    });
+
+    // Scroll-spy TOC highlight
+    const tocLinks = document.querySelectorAll(".toc-list a");
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          tocLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + entry.target.id));
+        }
+      });
+    }, { rootMargin: "-20% 0px -70% 0px" });
+    document.querySelectorAll("section[id], h3[id], div[id='sec-2-sim']").forEach(el => observer.observe(el));
+
+    updateFxSim();
+    renderAll();
+  </script>
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
