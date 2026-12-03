@@ -342,7 +342,7 @@ def main():
       padding:8px 12px; border-radius:9px; border:1px solid var(--border);
       background:var(--bg-card); color:var(--fg); font-size:13px; font-weight:600; cursor:pointer;
     }
-    .wl-section { margin-top:34px; }
+    .wl-section { margin:22px 0 26px; }
     .wl-section h2 { font-size:20px; margin:0 0 8px; }
     .wl-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; margin-top:14px; }
     .wl-sec-card { background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
@@ -400,6 +400,16 @@ def main():
       </div>
     </section>
 
+    <section class="wl-section" id="watchlist-tracker">
+      <h2>Tiến độ Danh mục Theo dõi Watchlist ({done_cnt} / {total_cnt} Doanh nghiệp Niêm yết)</h2>
+      <p style="color:var(--muted);font-size:14px;margin:4px 0 12px;">
+        Bao phủ 11 nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp{unlisted_note}).
+      </p>
+      <div class="wl-grid">
+        {''.join(wl_cards)}
+      </div>
+    </section>
+
     <section class="controls-bar" style="margin:18px 0;">
       <div class="controls-row">
         <input id="search-input" class="search-input" type="search" placeholder="Tìm mã cổ phiếu, tên doanh nghiệp, sub-sector, từ khóa (VD: NVDA, AAPL, BANK, AI, MINING)..." style="flex:1;min-width:240px;" />
@@ -423,16 +433,6 @@ def main():
 
     <section class="cards-grid" id="cards-grid">
 {chr(10).join(cards_html)}
-    </section>
-
-    <section class="wl-section" id="watchlist-tracker">
-      <h2>Tiến độ Danh mục Theo dõi Watchlist ({done_cnt} / {total_cnt} Doanh nghiệp Niêm yết)</h2>
-      <p style="color:var(--muted);font-size:14px;margin:4px 0 12px;">
-        Bao phủ 11 nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp{unlisted_note}).
-      </p>
-      <div class="wl-grid">
-        {''.join(wl_cards)}
-      </div>
     </section>
   </main>
 
