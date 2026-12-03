@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Citigroup Inc. (C): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Citigroup Inc. (C) · Tài chính &amp; Ngân hàng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>CITIGROUP INC. (NYQ: C): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Câu chuyện tái cấu trúc quy mô lớn nhất Phố Wall giao dịch tại 1,02x P/B và 8,97x Forward P/E: viên ngọc Services/TTS toàn cầu giúp doanh thu TTM tăng +8,0% lên $83,30 tỷ và lợi nhuận bứt phá +53,4%, nhưng ROE mới đạt 9,35% và vẫn chịu áp lực từ lệnh giám sát pháp lý cùng rủi ro thẻ tín dụng tiêu dùng Mỹ.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="c">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: C)</div>
+      <div class="mpb-v"><span id="mpb-price">$118,03</span><span id="mpb-chg" class="mpb-pill neg">-$1,14 / -0,95%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $119,17</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:48 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:48 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$102,01 - $147,96</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:48 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$117,94 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">C: $117,94 · Vốn hóa $195,22B</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank - Services/TTS, Markets, Banking &amp; US Personal Banking)</span> <span class="chip">8 Huyền thoại: 6,9/10</span> <span class="chip">EV Trọng số: $131,75 (+11,7%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $117,94 / $195,22 tỷ</span> <span class="chip">P/E Trailing / Forward: 11,50x / 8,97x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $83,30 tỷ / +8,0% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 9,35% / 0,71%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Citigroup vận hành mô hình ngân hàng tiền tệ toàn cầu khác biệt hẳn với Wells Fargo hay Bank of America nhờ mạng lưới thanh toán xuyên biên giới tại hơn 90 quốc gia thông qua 5 mảng tinh gọn gồm Services (Treasury &amp; Trade Solutions và Securities Services), Markets, Banking, U.S. Personal Banking (USPB) và Wealth. Dưới sự dẫn dắt của CEO Jane Fraser cùng việc bổ nhiệm Viswas Raghavan (từ JPMorgan) phụ trách mảng Banking, tập đoàn đã thoái vốn hàng loạt mảng bán lẻ quốc tế kém hiệu quả và thu gọn bộ máy nhân sự về 217.000 người. Kết quả ghi nhận bước chuyển biến rõ nét trong dữ liệu tài chính: doanh thu năm FY2025 đạt $85,21 tỷ (lợi nhuận ròng $14,31 tỷ, tăng mạnh từ $9,23 tỷ năm FY2023), đưa doanh thu TTM lên $83,30 tỷ (+8,0% YoY) và lợi nhuận Q3/2026 đạt $5,25 tỷ (+39,8% YoY so với $3,75 tỷ của Q3/2025) trên doanh thu quý $23,84 tỷ (+7,9% YoY).</p>
+<p>Định giá, hiệu quả vốn và tỷ lệ Lợi nhuận/Rủi ro: Dù thị giá $117,94 đang nằm thấp hơn cả mức mục tiêu thận trọng nhất của 23 chuyên gia Phố Wall ($127,00; trung vị $150,00) với Forward P/E chỉ 8,97x, Citigroup vẫn giao dịch sát mệnh giá sổ sách (P/B 1,02x) vì tỷ suất sinh lời ROE mới đạt 9,35% và ROA 0,71%, thấp hơn ngưỡng chi phí vốn (~10%) cũng như thua kém WFC (ROE 12,91%) và BAC (ROE 10,73%). Để thoát khỏi cái bẫy định giá 1,0x P/B, Citi phải giải phóng vốn từ tiến trình tách rời Banamex, hoàn tất khắc phục các lệnh đồng thuận (Consent Orders) của Fed/OCC và đưa ROE vượt ngưỡng 11%. Weighted EV đạt $131,75 (+11,7%), phản ánh hồ sơ tái cấu trúc có biên an toàn khá tốt nhưng nhạy cảm cao với chu kỳ tín dụng thẻ tại Mỹ.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Tài chính &amp; Ngân hàng</strong> · Sub-sector: <strong>Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank - Services/TTS, Markets, Banking &amp; US Personal Banking)</strong> · Phân loại Peter Lynch: <strong>Turnaround</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $149,89, High: $170,00, Low: $127,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên lãi ròng (NIM) &amp; Cơ cấu Thu nhập Phi lãi (Fee vs NII)</strong></td><td>DT TTM $83,30 tỷ (+8,0% YoY) | Biên hoạt động 31,99% | Phí Services &amp; Markets đóng góp trụ cột</td><td>NIM hợp nhất ổn định nhờ thanh khoản ngắn hạn và thu nhập phí từ TTS/IB chiếm &gt;= 45% tổng thu nhập</td><td class="text-pos">Lợi thế lớn nhất của Citi là tỷ trọng doanh thu từ Services (quản trị dòng tiền đa quốc gia) và Markets giúp giảm sự phụ thuộc thuần túy vào NIM nội địa Mỹ như WFC, tạo đà tăng trưởng doanh thu +8,0% YoY vượt trội hai đối thủ cùng sóng.</td></tr><tr><td><strong>Cơ cấu Tiền gửi Không kỳ hạn (CASA) &amp; Deposit Beta</strong></td><td>Tập trung tiền gửi doanh nghiệp toàn cầu (TTS) + tiền gửi bán lẻ Mỹ hạn chế chi nhánh</td><td>Tỷ lệ tiền gửi vận hành doanh nghiệp (operational deposits) giữ Deposit Beta thấp hơn tiền gửi kỳ hạn bán lẻ</td><td class="text-warn">Không giống BAC hay JPM sở hữu hàng nghìn chi nhánh thu hút CASA bán lẻ siêu rẻ, tiền gửi của Citi mang tính chất tiền gửi định chế/doanh nghiệp đa tiền tệ (gắn với hệ sinh thái thanh toán TTS), độ gắn bó cao nhưng chi phí lãi bám sát lãi suất điều hành hơn (deposit beta cao hơn bán lẻ thuần).</td></tr><tr><td><strong>An toàn vốn CET1, ROTCE / ROE so với P/B</strong></td><td>P/B 1,02x | ROE 9,35% | ROA 0,71% | Vốn CSH Q3/26 $209,41 tỷ</td><td>CET1 &gt;= 12,5% - 13,0% (đệm G-SIB cao); ROTCE mục tiêu &gt;= 11% - 12% để xứng đáng P/B &gt; 1,2x</td><td class="text-warn">ROE 9,35% và ROA 0,71% vẫn là điểm yếu cốt lõi khiến thị trường chỉ trả 1,02x P/B (vốn chủ sở hữu $209,41 tỷ bao gồm cả cổ phiếu ưu đãi, hàm ý BVPS phổ thông quanh ~$115-$116). Cần theo dõi sát lộ trình CET1 và tốc độ mua lại cổ phiếu quỹ trong báo cáo 10-Q/Pillar 3.</td></tr><tr><td><strong>Chất lượng Tài sản: NPL, Xóa nợ Thẻ tín dụng (NCOs) &amp; Bao phủ Dự phòng</strong></td><td>Mảng USPB chịu nhạy cảm cao với thẻ tín dụng thương hiệu riêng &amp; đồng thương hiệu (co-branded cards)</td><td>NCO thẻ tín dụng kiểm soát dưới 4,0% - 4,5%; tỷ lệ bao phủ dự phòng (ACL/Loans) đủ chống đỡ thất nghiệp tăng</td><td class="text-neg">Trong bộ ba ngân hàng tiền tệ, Citi có tỷ trọng danh mục thẻ tín dụng tiêu dùng (kể cả phân khúc cận chuẩn/bán lẻ hợp tác) lớn hơn tương đối so với WFC. Nếu kinh tế Mỹ suy yếu, chi phí trích lập dự phòng tại USPB sẽ trực tiếp bào mòn đà hồi phục lợi nhuận.</td></tr><tr><td><strong>Tỷ lệ Chi phí/Thu nhập (Efficiency Ratio) &amp; Kỷ luật Vận hành</strong></td><td>Biên EBIT TTM 31,99% | Biên LN ròng 23,21% | 217.000 nhân sự</td><td>Efficiency Ratio &lt; 60% (tương ứng biên hoạt động sau dự phòng cải thiện lên &gt; 34%)</td><td class="text-pos">Biên lợi nhuận ròng nhảy từ ~11,8% (FY2023) và ~15,7% (FY2024) lên 23,21% TTM nhờ cắt giảm tầng quản lý trung gian và thu gọn thị trường bán lẻ quốc tế. Tuy nhiên, chi phí công nghệ/tuân thủ pháp lý liên quan đến Consent Orders vẫn neo cao.</td></tr><tr><td><strong>Rủi ro Bất động sản Thương mại (CRE) &amp; Lỗ chưa thực hiện Trái phiếu HTM/AFS</strong></td><td>Danh mục đầu tư trái phiếu thanh khoản lớn ($354,84 tỷ tiền &amp; tương đương trên BCTC Q3/26); tỷ trọng CRE văn phòng thấp hơn ngân hàng vùng</td><td>Lỗ chưa thực hiện HTM/AOCI trên vốn CET1 ở mức thấp và dư nợ CRE văn phòng &lt; 5% tổng dư nợ</td><td class="text-pos">Citi có rủi ro lỗ chưa thực hiện trên danh mục HTM nhẹ hơn đáng kể so với Bank of America nhờ kỳ hạn danh mục đầu tư ngắn hơn để phục vụ thanh khoản thanh toán toàn cầu, đồng thời phơi nhiễm CRE văn phòng Mỹ cũng khiêm tốn hơn Wells Fargo.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Ngân hàng Tiền tệ Toàn cầu (Global Money Center Banks), Citigroup là trường hợp tái cấu trúc đặc thù nhất: tập đoàn không cạnh tranh bằng mật độ chi nhánh bán lẻ nội địa Mỹ (vốn là địa hạt thống trị của JPM, BAC và WFC), mà sở hữu &#x27;đường ống tài chính toàn cầu&#x27; (Treasury and Trade Solutions - TTS) phục vụ hầu hết các tập đoàn Fortune 500 quản lý thanh khoản đa tiền tệ và chuỗi cung ứng xuyên biên giới. Chính sự tách biệt giữa mảng Services siêu chất lượng (ROE cao, doanh thu phí và tiền gửi vận hành ổn định) với các mảng từng đốt vốn (bán lẻ quốc tế phân mảnh, chi phí tuân thủ dữ liệu và kiểm soát rủi ro theo Consent Orders của Fed/OCC) đã kéo P/B của Citi về vùng chiết khấu sâu suốt nhiều năm. Khi đánh giá ngân hàng theo chuẩn Section 9, dòng tiền OCF/FCF trong bảng kế toán GAAP của ngân hàng biến động rất mạnh theo hoạt động giao dịch chứng khoán/repo ($23,78 tỷ Q3/2026 sau -$24,08 tỷ Q2/2026 và -$67,63 tỷ cả năm FY2025), vì vậy nhà đầu tư không bao giờ dùng FCF doanh nghiệp phi tài chính mà phải neo định giá vào ROTCE/ROE, chất lượng vốn CET1, tỷ lệ xóa nợ thẻ tín dụng USPB và khả năng hoàn trả vốn thặng dư qua buyback dưới giá trị sổ sách.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>11,5x / 9,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>N/A</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,02x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>9,4%</strong><span>ROA: 0,7%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$1,17T</strong><span>Nợ: $888,90B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>N/A</strong><span>Current Ratio: N/Ax</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, bảng cân đối kế toán của Citigroup ghi nhận vốn chủ sở hữu hợp nhất đạt $209,41 tỷ (giảm nhẹ từ $212,29 tỷ cuối FY2025 do phân phối vốn cổ đông qua cổ tức và mua cổ phiếu quỹ), tương ứng P/B chỉ 1,02x trên vốn hóa $195,22 tỷ. Tiền mặt và các khoản tương đương đạt $354,84 tỷ so với tổng nợ vay dài hạn/ngắn hạn $407,30 tỷ (dữ liệu tổng hợp TTM ghi nhận các khoản thanh khoản liên ngân hàng rộng hơn ở mức $1.172,85 tỷ tiền mặt vs $888,90 tỷ nợ), cùng khoản phải thu nghiệp vụ $102,77 tỷ (tăng từ $75,99 tỷ cùng kỳ năm trước theo quy mô giao dịch Markets). Theo chuẩn Graham, mua cổ phiếu ngân hàng G-SIB ngay sát 1,0x P/B mang lại lớp đệm tài sản hữu hình tốt, miễn là không xảy ra sốc xóa nợ tín dụng hay phạt pháp lý làm xói mòn vốn CET1.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng &#x27;dòng máu&#x27; lợi nhuận của Citi đang hồi phục thực chất về mặt kế toán thu nhập: lợi nhuận ròng FY2025 đạt $14,31 tỷ (tăng +55% so với đáy $9,23 tỷ của FY2023), tiếp nối với 3 quý đầu năm 2026 rất tích cực (Q1 đạt $5,79 tỷ, Q2 đạt $5,83 tỷ và Q3 đạt $5,25 tỷ, tăng +39,8% YoY). Biên lợi nhuận hoạt động đạt 31,99% và biên ròng đạt 23,21%. Nhà đầu tư cần lưu ý đặc thù ngân hàng: OCF theo GAAP ($4,38 tỷ TTM; -$67,63 tỷ FY2025) bị chi phối bởi biến động tài sản kinh doanh (trading assets/liabilities) và dòng tiền cho vay, hoàn toàn không phản ánh dòng tiền tự do phân phối cho cổ đông. Nguồn phân phối thực sự đến từ lợi nhuận sau thuế ($14,31 tỷ/năm) trừ phần giữ lại tăng trưởng RWA và tuân thủ yêu cầu CET1.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Với các ngân hàng, mô hình DCF truyền thống được quy đổi tương đương sang mô hình chiết khấu thặng dư vốn (Excess Return / Residual Income Model) hoặc P/E - P/B gắn với ROE bền vững. Khi giá ở $117,94 (Forward P/E 8,97x, P/B 1,02x), yếu tố nhạy cảm nhất là khoảng cách giữa ROE thực tế (hiện 9,35%) và Chi phí vốn chủ sở hữu (~10,0%). Nếu Citi nâng được ROE/ROTCE lên 11,0% - 11,5% nhờ tăng trưởng mảng Services &amp; Banking, giá trị hợp lý sẽ tiến về 1,25x - 1,35x P/B ($145 - $160). Ngược lại, nếu suy thoái tiêu dùng đẩy dự phòng thẻ tín dụng USPB tăng vọt kéo ROE tụt xuống 7,5%, bội số P/B có thể nén về 0,80x - 0,85x (~$95).
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$22,09B</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">$3,75B</td><td>$1,10B</td><td>-$517,0M</td></tr><tr><td><strong>12/2025</strong></td><td>$19,67B</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">$2,47B</td><td>$26,55B</td><td>$24,92B</td></tr><tr><td><strong>03/2026</strong></td><td>$24,66B</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">$5,79B</td><td>-$21,87B</td><td>-$23,29B</td></tr><tr><td><strong>06/2026</strong></td><td>$24,77B</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">$5,83B</td><td>-$24,08B</td><td>-$25,63B</td></tr><tr><td><strong>09/2026</strong></td><td>$23,84B</td><td>N/A</td><td>N/A (N/A)</td><td class="text-pos">$5,25B</td><td>$23,78B</td><td>$22,27B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','c-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','c-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$74,48B</td><td>N/A</td><td>$14,85B</td><td>$19,44B</td><td>$342,02B / $318,70B</td><td>$201,19B</td></tr><tr><td><strong>FY 2023</strong></td><td>$78,09B</td><td>N/A</td><td>$9,23B</td><td>-$80,00B</td><td>$260,93B / $324,08B</td><td>$205,45B</td></tr><tr><td><strong>FY 2024</strong></td><td>$80,67B</td><td>N/A</td><td>$12,68B</td><td>-$26,17B</td><td>$276,53B / $335,81B</td><td>$208,60B</td></tr><tr><td><strong>FY 2025</strong></td><td>$85,21B</td><td>N/A</td><td>$14,31B</td><td>-$74,15B</td><td>$349,58B / $367,70B</td><td>$212,29B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','c-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','c-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế thực sự của Citigroup nằm cô đặc ở phân khúc Services (TTS và Securities Services): mạng lưới thanh toán, bù trừ ngoại hối và quản trị ngân quỹ toàn cầu tại hơn 90 thị trường tạo ra chi phí chuyển đổi cực lớn cho các tập đoàn đa quốc gia. Tuy nhiên, khi cộng gộp với mảng Markets biến động theo chu kỳ và mảng thẻ tín dụng USPB có tính cạnh tranh khốc liệt, lợi thế tổng thể bị pha loãng khiến ROE hợp nhất chỉ đạt 9,35% (thấp hơn mức 12,91% của WFC). Kỷ luật phân bổ vốn đã cải thiện rõ khi ban lãnh đạo tích cực mua lại cổ phiếu quanh vùng 0,7x - 1,0x P/B và duy trì tỷ lệ chi trả cổ tức thận trọng 24,07% (lợi suất 2,25%).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Citigroup là cổ phiếu &#x27;Turnaround&#x27; kinh điển bước vào giai đoạn thu hái quả ngọt ban đầu: lợi nhuận TTM tăng +53,4% YoY, doanh thu tăng +8,0% YoY, trong khi Forward P/E chỉ ở mức 8,97x. Tuy vậy, cần cảnh giác với bản chất chu kỳ của mảng Markets (giao dịch cổ phiếu/trái phiếu/ngoại hối) và Investment Banking: một phần đà tăng vọt lợi nhuận năm 2026 đến từ môi trường biến động thị trường tài chính thuận lợi và so sánh trên nền thấp FY2023-2024.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>CEO Jane Fraser Ph.D. (57 tuổi) đã thể hiện bản lĩnh tái cấu trúc quyết liệt khi cắt bỏ hàng chục thị trường bán lẻ quốc tế và tuyển dụng nhân sự cấp cao bên ngoài để lấp lỗ hổng năng lực, nổi bật nhất là Viswas Raghavan (Executive Vice Chairman &amp; Head of Banking, 59 tuổi, tổng thù lao $23,47 triệu) từ JPMorgan và bổ nhiệm CFO mới Gonzalo Luchetti (51 tuổi). Điểm trừ cần giám sát theo tinh thần Fisher là quá trình hiện đại hóa hạ tầng dữ liệu và khắc phục triệt để các lệnh giám sát của cơ quan quản lý Mỹ vẫn kéo dài nhiều năm, ngốn hàng tỷ USD chi phí công nghệ và vận hành.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta 1,154 và mạng lưới hoạt động trải rộng từ Bắc Mỹ, châu Âu, Anh đến châu Á và Mỹ Latinh, Citi nhạy cảm cao với cả chu kỳ lãi suất toàn cầu, biến động tỷ giá USD, chính sách thuế quan thương mại và sức khỏe người tiêu dùng Mỹ. Nếu lạm phát dai dẳng buộc Fed giữ lãi suất cao hoặc tái tăng lãi suất trong năm 2027 (như một số dự báo gần đây trên thị trường), thu nhập lãi từ hoạt động tiền tệ vẫn được hỗ trợ nhưng rủi ro vỡ nợ thẻ tín dụng USPB và biến động tín dụng tại các thị trường mới nổi sẽ gia tăng.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Khả năng trụ vững của một ngân hàng G-SIB như Citi được bảo vệ bởi thanh khoản dự trữ khổng lồ ($354,84 tỷ tiền mặt Q3/2026) và tỷ lệ chi trả cổ tức chỉ 24,07%. Dù vậy, lịch sử nhiều lần lỡ hẹn mục tiêu ROE trong thập kỷ qua khiến tâm lý thị trường rất dễ dao động mạnh (biên độ 52 tuần $102,01 - $147,96). Nhà đầu tư cần giữ tỷ trọng hợp lý để chịu đựng các nhịp điều chỉnh 15% - 25% mỗi khi xuất hiện tin xấu về thẻ tín dụng hoặc án phạt quy định.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Đội ngũ điều hành cốt lõi gồm CEO &amp; Chair Jane Nind Fraser Ph.D. (57 tuổi, $7,59 triệu), Executive Vice Chairman Mark A.L. Mason (55 tuổi, $9,42 triệu), Executive Vice Chairman &amp; Head of Banking Viswas Raghavan (59 tuổi, $23,47 triệu), Head of Markets Andrew J. Morton (63 tuổi, $12,41 triệu), Head of International Ernesto Torres Cantu (61 tuổi, $8,56 triệu), COO Anand Selvakesari (57 tuổi, $8,18 triệu) và tân CFO Gonzalo Luchetti (51 tuổi). Tỷ lệ sở hữu nội bộ thấp ở mức 0,30% (đặc thù định chế ngân hàng vốn hóa gần $200 tỷ). Gói thù lao cao cho Viswas Raghavan phản ánh quyết tâm mua nhân tài để giành lại thị phần Ngân hàng Đầu tư từ JPM và GS, đòi hỏi kết quả tăng trưởng doanh thu phí IB bền vững để chứng minh hiệu quả.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Ms. Jane Nind Fraser Ph.D.</strong></td><td>CEO &amp; Chair of the Board</td><td>57</td><td>$7,6M</td></tr><tr><td><strong>Mr. Mark A.L. Mason</strong></td><td>Executive Vice Chairman and Senior Executive Advisor to Chair &amp; CEO</td><td>55</td><td>$9,4M</td></tr><tr><td><strong>Engineer Ernesto Torres Cantu</strong></td><td>Head of International</td><td>61</td><td>$8,6M</td></tr><tr><td><strong>Mr. Andrew J. Morton</strong></td><td>Head of Markets</td><td>63</td><td>$12,4M</td></tr><tr><td><strong>Mr. Viswas  Raghavan</strong></td><td>Executive Vice Chairman &amp; Head of Banking</td><td>59</td><td>$23,5M</td></tr><tr><td><strong>Mr. Gonzalo  Luchetti</strong></td><td>Chief Financial Officer</td><td>51</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T16:04:12</strong> (GuruFocus.com): Citi Sees S&amp;P 500 Climbing 10% to 8,300 in 2027</li><li><strong>2026-12-03T14:50:46</strong> (Investing.com): Citi’s Top Brazil Software Stocks for 2027</li><li><strong>2026-12-03T14:37:05</strong> (The Fly): Micron upgraded, Instacart downgraded: Wall Street&#x27;s top analyst calls</li><li><strong>2026-12-03T13:14:02</strong> (Investing.com): Rheinmetall bull-bear valuation split: Is it now time to buy this stock?</li><li><strong>2026-12-03T11:46:18</strong> (Reuters): Factbox-Wall St brokerages expect Fed to raise rates in 2027 as inflation persists</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Định chế nắm giữ 81,25% cổ phần; JPMorgan và Vanguard gia tăng vị thế rõ nét trong Q3/2026</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">81,25%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,30%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock Inc. (8,54%, 145,74 triệu CP, -2,52%) và Vanguard Capital Management LLC (6,33%, 107,90 triệu CP, +0,62%) dẫn đầu trong 3.437 tổ chức.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>8,54%</strong></td><td>145,74M cp</td><td>$17,19B</td><td class="text-neg">-2,52% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,33%</strong></td><td>107,90M cp</td><td>$12,73B</td><td class="text-pos">+0,62% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,53%</strong></td><td>77,30M cp</td><td>$9,12B</td><td class="text-neg">-0,77% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,42%</strong></td><td>41,31M cp</td><td>$4,87B</td><td class="text-pos">+0,61% (2026-09-30)</td></tr><tr><td><strong>Fisher Asset Management, LLC</strong></td><td><strong>2,18%</strong></td><td>37,17M cp</td><td>$4,38B</td><td class="text-pos">+1,97% (2026-09-30)</td></tr><tr><td><strong>Franklin Templeton, Inc.</strong></td><td><strong>2,08%</strong></td><td>35,47M cp</td><td>$4,18B</td><td class="text-neg">-1,52% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>2,01%</strong></td><td>34,22M cp</td><td>$4,04B</td><td class="text-pos">+5,70% (2026-09-30)</td></tr><tr><td><strong>JPMORGAN CHASE &amp; CO</strong></td><td><strong>1,88%</strong></td><td>31,99M cp</td><td>$3,77B</td><td class="text-pos">+22,46% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','c-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','c-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,07% (52,32M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,53% (43,22M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,31% (22,39M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 1,28% (21,80M cp)</li><li><strong>SPDR S&amp;P 500 ETF TRUST-State Street SPDR S&amp;P 500 ETF Trust:</strong> 1,21% (20,57M cp)</li><li>Tại kỳ báo cáo 30/09/2026, dòng tiền định chế có sự tích lũy đáng chú ý từ JPMorgan Chase &amp; Co (+22,46% lên 31,99 triệu CP), Vanguard Portfolio Management (+5,70%), Morgan Stanley (+2,29%) và Fisher Asset Management (+1,97% lên 37,17 triệu CP).</li><li>Ở nhóm quỹ tương hỗ, Vanguard 500 Index Fund tăng +6,30%, Vanguard Total Stock Market tăng +4,97% và Vanguard Value Index Fund tăng +3,16%.</li><li>Ở chiều cơ cấu giảm tỷ trọng, Capital World Investors giảm -5,35%, BlackRock giảm nhẹ -2,52%, Franklin Templeton giảm -1,52% và Putnam Large Cap Value Fund hạ -15,65% (tại 31/07/2026).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Tỷ lệ nắm giữ định chế 81,25% cùng xu hướng mua thêm của các quỹ giá trị và định chế tài chính lớn giúp tạo vùng hỗ trợ quanh mốc 1,0x P/B, tuy nhiên việc tái định giá lên 1,2x - 1,3x P/B đòi hỏi thêm bằng chứng mở rộng ROE bền vững qua các quý tới.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá P/B mục tiêu gắn với ROE/ROTCE chuẩn hóa (1,15x P/B cho kịch bản cơ sở với ROE ~10,5%) và bội số 10,0x Forward P/E trên nền doanh thu $83,30 tỷ; đặt valuation_model.net_cash_b = 0,0 do đặc thù bảng cân đối ngân hàng.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="249.9" step="0.1" value="83.3" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="83.3" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="32.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="32.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="23.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="23.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="10.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="10.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="5.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="5.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.0" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="827.6" max="2482.8" step="1" value="1655.2" /><input type="number" class="sim-num" id="num-sh" step="1" value="1655.2" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$95,00</span><span class="scen-delta">-19,5% vs. $117,94</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Kinh tế Mỹ hạ nhiệt khiến tỷ lệ xóa nợ ròng thẻ tín dụng (USPB NCOs) tăng vọt, doanh thu Markets sụt giảm sau chu kỳ biến động cao và chi phí khắc phục Consent Orders kéo dài; ROE tụt về ~7,5% và P/B bị chiết khấu trở lại mức ~0,82x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Tỷ lệ thất nghiệp Mỹ tăng kéo dự phòng rủi ro tín dụng tiêu dùng vọt lên hoặc xuất hiện án phạt bổ sung từ cơ quan quản lý liên bang.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE TTM giảm xuống dưới 8,0% hoặc tăng trưởng doanh thu quý đảo chiều âm &gt; -5% YoY.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$135,00</span><span class="scen-delta">+14,5% vs. $117,94</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Mảng Services tiếp tục tăng trưởng ổn định, mảng Banking gia tăng thị phần dưới thời Viswas Raghavan và kỷ luật cắt giảm chi phí giúp ROE hợp nhất nhích lên ~10,5%; cổ phiếu tái định giá lên ~10,0x Forward EPS (tương đương ~1,16x P/B).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Duy trì tăng trưởng doanh thu +4% - +6%/năm, tiếp tục mua lại cổ phiếu quỹ mạnh mẽ và thu hẹp dần khoảng cách hiệu suất với BAC.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE duy trì &gt;= 10,0% và biên lợi nhuận hoạt động giữ vững trên 31%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$162,00</span><span class="scen-delta">+37,4% vs. $117,94</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Hoàn tất tách/IPO Banamex giải phóng vốn thặng dư CET1 cho buyback tăng tốc, cơ quan quản lý dỡ bỏ các lệnh giám sát trọng yếu giúp giảm mạnh chi phí tuân thủ, đưa ROE lên 11,5% - 12,0% và mở khóa bội số ~1,38x P/B (~11,5x EPS), tiệm cận vùng mục tiêu cao của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Chính thức dỡ bỏ Consent Orders của Fed/OCC hoặc hoàn tất thương vụ thoái vốn Banamex với định giá tích cực.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>ROE vượt 11,5% và giá cổ phiếu bứt phá vùng kháng cự đỉnh 52 tuần $147,96.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$131,75</strong>
+              <span>25% × $95,00 + 50% × $135,00 + 25% × $162,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $117,94</small>
+              <strong class="text-pos">+11,7%</strong>
+              <span>Base Upside: +14,5% | Bear Downside: -19,5%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,74x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$102 - $118 (tích lũy quanh vùng 0,90x - 1,02x P/B và dưới 9,0x Forward P/E, thấp hơn mức mục tiêu thấp nhất $127 của Phố Wall).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$120 - $145 (theo dõi tốc độ mở rộng ROE lên &gt;10,5%, tiến độ khắc phục Consent Orders và diễn biến nợ xấu thẻ tín dụng USPB).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $155 (tiệm cận vùng mục tiêu trung vị $150 - $170 của giới phân tích, tương ứng &gt;1,3x P/B).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','c-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','c-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Citigroup tại $117,94 (P/B 1,02x, Forward P/E 8,97x) đạt Weighted EV $131,75 (+11,7%) và điểm trung bình 6,94/10. Đây là lựa chọn tái cấu trúc (Turnaround) giá trị hấp dẫn cho nhà đầu tư kỳ vọng ROE tiếp tục tiến vượt ngưỡng 10,5% nhờ viên ngọc Services/TTS và tái thiết mảng Banking, nhưng đòi hỏi kỷ luật quản trị rủi ro trước biến động tín dụng thẻ Mỹ và tiến trình tuân thủ quy định.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,9/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','c-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','c-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Giao dịch ngay sát giá trị sổ sách (P/B 1,02x, Forward P/E 8,97x) mang lại biên an toàn tài sản tương đối tốt, nhưng cấu trúc bảng cân đối toàn cầu phức tạp đòi hỏi thận trọng.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Đà hồi phục lợi nhuận (+53,4% YoY) rất ấn tượng, song giá trị nội tại phụ thuộc trực tiếp vào việc liệu ROE có vượt qua được chi phí vốn (~10%) một cách bền vững hay không.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Bước chuyển đổi tinh gọn 5 mảng của Jane Fraser và thương vụ chiêu mộ Viswas Raghavan đang phát huy tác dụng, dù gánh nặng chi phí khắc phục lệnh giám sát pháp lý vẫn còn.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Mảng Services/TTS sở hữu con hào thanh toán toàn cầu rất rộng, nhưng bị pha loãng bởi mảng Markets biến động và thẻ tín dụng cạnh tranh cao khiến ROE tổng thể mới đạt 9,35%.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Mua cổ phiếu quỹ quanh vùng 1,0x P/B là phép tính tạo giá trị thông minh, nhưng tư duy đảo ngược buộc phải cảnh giác với rủi ro chu kỳ tín dụng thẻ USPB và biến cố pháp lý.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Một câu chuyện Turnaround đúng nghĩa tại mức 8,97x Forward P/E với tăng trưởng doanh thu +8,0% YoY, hấp dẫn nếu đà cải thiện lợi nhuận duy trì qua chu kỳ 2027.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Beta 1,15 và sự hiện diện tại hơn 90 thị trường khiến Citi nhạy cảm đồng thời với chu kỳ tín dụng Mỹ, lãi suất toàn cầu và biến động địa chính trị/tỷ giá.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Tỷ lệ chi trả cổ tức an toàn 24,07% và vùng định giá gần 1,0x P/B tạo dư địa sai số ổn, song cổ đông cần kiên nhẫn trước biến động giá rộng của cổ phiếu tái cấu trúc.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, Citigroup giao dịch tại $117,94 (vùng 52 tuần $102,01 - $147,96), tương ứng P/B 1,02x, Trailing P/E 11,50x, Forward P/E 8,97x và cổ tức 2,25%.</li>
+<li>Doanh thu TTM đạt $83,30 tỷ (+8,0% YoY), biên hoạt động 31,99%, biên lợi nhuận ròng 23,21% với lợi nhuận tăng trưởng +53,4% YoY; riêng Q3/2026 đạt doanh thu $23,84 tỷ và lợi nhuận ròng $5,25 tỷ.</li>
+<li>ROE đạt 9,35% và ROA đạt 0,71% trên nền vốn chủ sở hữu hợp nhất Q3/2026 là $209,41 tỷ.</li>
+<li>Các định chế nắm giữ 81,25% cổ phần (3.437 tổ chức), trong đó JPMorgan tăng +22,46% và Vanguard Portfolio Management tăng +5,70% trong Q3/2026; mục tiêu trung bình của 23 chuyên gia Phố Wall là $149,89.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định doanh thu hợp nhất duy trì mức tăng ~5% - 6%/năm trong năm 2027 nhờ tăng trưởng ổn định của mảng Services/TTS và đóng góp phí tư vấn từ đội ngũ Banking mới.</li>
+<li>Giả định tỷ lệ xóa nợ ròng thẻ tín dụng tại mảng USPB tăng có kiểm soát, không xảy ra kịch bản suy thoái lao động diện rộng làm đảo ngược lợi nhuận.</li>
+<li>Giả định Citigroup tiếp tục giải phóng vốn từ tiến trình tách rời Banamex và giữ được tiến độ khắc phục Consent Orders để duy trì mua lại cổ phiếu quỹ quanh vùng 1,0x P/B.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Hiệu suất sinh lời còn yếu so với đối thủ: ROE 9,35% và ROA 0,71% vẫn thấp hơn WFC (ROE 12,91%) và BAC (ROE 10,73%), giải thích vì sao thị trường chưa sẵn sàng trả bội số P/B cao.</li>
+<li>Phơi nhiễm lớn với chu kỳ thẻ tín dụng tiêu dùng Mỹ (USPB): Nếu tỷ lệ thất nghiệp Mỹ tăng hoặc lạm phát bào mòn sức chi tiêu hộ gia đình, chi phí dự phòng NCO thẻ tín dụng sẽ tăng rất nhanh.</li>
+<li>Gánh nặng chi phí tuân thủ và lệnh giám sát (Consent Orders): Lịch sử vi phạm kiểm soát nội bộ kéo dài khiến chi phí công nghệ và vận hành neo cao, có thể làm chậm kế hoạch phân phối vốn cổ đông.</li>
+<li>Biến động cao từ mảng Markets và rủi ro toàn cầu: Beta 1,15 cùng mạng lưới tại nhiều thị trường mới nổi khiến kết quả quý dễ biến động theo thanh khoản thị trường vốn và tỷ giá USD.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>ROE TTM rơi xuống dưới 8,0% trong hai quý liên tiếp do dự phòng thẻ tín dụng tăng đột biến hoặc doanh thu Markets suy giảm mạnh.</li>
+<li>Cơ quan quản lý (Fed/OCC) áp đặt thêm hạn chế tăng trưởng hoặc án phạt tài chính lớn làm gián đoạn chương trình mua lại cổ phiếu quỹ.</li>
+<li>Tăng trưởng doanh thu hợp nhất chuyển sang âm (&gt; -5% YoY) cho thấy động lực từ Services và Banking không đủ bù đắp thu hẹp quy mô.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với giám đốc ngân quỹ (Corporate Treasurers) tại các tập đoàn đa quốc gia: Nền tảng Citi TTS có đang giữ vững thị phần thanh toán xuyên biên giới trước sự cạnh tranh quyết liệt của JPMorgan Payments và các fintech B2B không?</li>
+<li>Khảo sát nhân sự ngân hàng đầu tư tại Phố Wall: Việc Viswas Raghavan chuyển từ JPMorgan sang dẫn dắt Banking có đang giúp Citi thắng thêm các vai trò tư vấn M&amp;A và bảo lãnh phát hành chính (lead bookrunner) không?</li>
+<li>Kiểm tra dữ liệu chất lượng tín dụng hàng tháng (master trust filings) của danh mục thẻ tín dụng USPB: Tỷ lệ trễ hạn 30+ ngày và xóa nợ ròng (NCO) theo nhóm điểm tín dụng FICO đang ổn định hay tiếp tục đi lên?</li>
+<li>Tham vấn chuyên gia pháp lý ngân hàng Mỹ: Tiến độ đáp ứng các mốc dữ liệu và quản trị rủi ro trong Consent Orders của Citi đang tiến gần điểm gỡ bỏ hay vẫn còn nút thắt kỹ thuật?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "c", "symbol": "C", "currency": "USD", "finCurrency": "USD", "price": 117.9409, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 22095000000.0, "oi": null, "ni": 3752000000.0, "ocf": 1100000000.0, "fcf": -517000000.0}, {"label": "12/2025", "rev": 19670000000.0, "oi": null, "ni": 2471000000.0, "ocf": 26555000000.0, "fcf": 24924000000.0}, {"label": "03/2026", "rev": 24663000000.0, "oi": null, "ni": 5785000000.0, "ocf": -21873000000.0, "fcf": -23288000000.0}, {"label": "06/2026", "rev": 24765000000.0, "oi": null, "ni": 5831000000.0, "ocf": -24079000000.0, "fcf": -25630000000.0}, {"label": "09/2026", "rev": 23839000000.0, "oi": null, "ni": 5245000000.0, "ocf": 23777000000.0, "fcf": 22270000000.0}], "annuals": [{"label": "FY22", "rev": 74480000000.0, "fcf": 19437000000.0, "cash": 342025000000.0, "debt": 318702000000.0}, {"label": "FY23", "rev": 78090000000.0, "fcf": -79999000000.0, "cash": 260932000000.0, "debt": 324076000000.0}, {"label": "FY24", "rev": 80672000000.0, "fcf": -26169000000.0, "cash": 276532000000.0, "debt": 335805000000.0}, {"label": "FY25", "rev": 85213000000.0, "fcf": -74152000000.0, "cash": 349579000000.0, "debt": 367705000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 8.54, "chg": -2.52}, {"name": "Vanguard Capital Managem", "pct": 6.33, "chg": 0.62}, {"name": "State Street Corporation", "pct": 4.53, "chg": -0.77}, {"name": "Geode Capital Management", "pct": 2.42, "chg": 0.61}, {"name": "Fisher Asset Management,", "pct": 2.18, "chg": 1.97}, {"name": "Franklin Templeton, Inc.", "pct": 2.08, "chg": -1.52}], "instPctStr": "81,25%", "insiderPctStr": "0,30%", "scenarios": {"price": 117.9409, "bear": {"price": 95.0, "prob": 25}, "base": {"price": 135.0, "prob": 50}, "bull": {"price": 162.0, "prob": 25}, "ev": 131.75, "upside": 11.7}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 7.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.9, "simDefaults": {"price": 117.94, "shares": 1655.2, "rev": 83.3, "growth": 5.5, "ebit": 32.0, "tax": 23.0, "pe": 10.0, "wacc": 10.0, "termG": 2.5, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 95.0, "basePrice": 135.0, "bullPrice": 162.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "c", "fetchedAtCET": "03/12/2026 19:48 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "c", "ticker": "C", "symbol": "C", "exchange": "NYSE", "currency": "USD", "price": 118.035, "prevClose": 119.17, "changeAbs": -1.135, "changePct": -0.95, "quoteEpoch": 1796323707, "quoteTimeCET": "03/12/2026 19:48 CET", "quoteTimeLocal": "03/12/2026 13:48 EST", "quoteHourLocal": "13:48 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 102.01, "week52High": 147.96, "basePrice": 117.9409, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.08}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
