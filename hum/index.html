@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Humana Inc. (HUM): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Humana Inc. (HUM) · Y tế &amp; Dược phẩm</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>HUMANA INC. (NYQ: HUM): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Cú hồi phục ngoạn mục từ đáy $163 lên $434 nhờ tái định giá gói Medicare Advantage và mở rộng CenterWell, nhưng biên EBIT TTM mới đạt 1,82% và Forward P/E 23,3x đòi hỏi thực thi hoàn hảo trước chu kỳ chi phí y tế và chính sách CMS.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="hum">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: HUM)</div>
+      <div class="mpb-v"><span id="mpb-price">$434,29</span><span id="mpb-chg" class="mpb-pill pos">+$2,08 / +0,48%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $432,21</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:43 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:43 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$163,11 - $462,87</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:43 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$434,41 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">HUM: $434,41 · Vốn hóa $52,17B</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Bảo hiểm Y tế Chuyên biệt Medicare Advantage &amp; Chăm sóc Sức khỏe Tích hợp (CenterWell)</span> <span class="chip">8 Huyền thoại: 6,4/10</span> <span class="chip">EV Trọng số: $460,00 (+5,9%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $434,41 / $52,17 tỷ</span> <span class="chip">P/E Trailing / Forward: 42,38x / 23,34x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $154,19 tỷ / +26,1% YoY</span> <span class="chip">Dòng tiền tự do (FCF TTM): $3,29 tỷ (OCF $3,73 tỷ)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Humana Inc. (HUM) là doanh nghiệp bảo hiểm y tế tập trung sâu nhất vào phân khúc Medicare Advantage (MA) tại Mỹ, vận hành hai mảng cốt lõi là Insurance (gói MA cá nhân và nhóm, thuốc kê đơn PDP, bảo hiểm quân đội TRICARE, nha khoa/thị lực) và CenterWell (chuỗi phòng khám chăm sóc ban đầu cho người cao tuổi Conviva/CenterWell, chăm sóc tại nhà Home Health, OneHome và nhà thuốc chuyên khoa). Sau giai đoạn khủng hoảng biên lợi nhuận năm 2024 - 2025 do chi phí khám chữa bệnh hậu đại dịch tăng vọt và cú sụt hạng chất lượng CMS Star Ratings, doanh thu TTM của Humana đã vươn lên 154,19 tỷ USD (+26,1% YoY), trong khi dòng tiền hoạt động 9 tháng đầu năm 2026 phục hồi mạnh mẽ lên 5,38 tỷ USD (so với cả năm 2025 chỉ 0,92 tỷ USD).</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Ở thị giá $434,41, cổ phiếu đã tăng hơn 166% từ đáy 52 tuần ($163,11) và đang giao dịch ở mức P/E trượt 42,38x nhưng Forward P/E đạt 23,34x khi thị trường chiết khấu lộ trình phục hồi biên lợi nhuận hướng tới năm 2028. Tỷ lệ Lợi nhuận/Rủi ro ở vùng giá hiện tại chuyển từ &#x27;rẻ sâu bất thường&#x27; sang &#x27;cân bằng có chọn lọc&#x27;: nếu Humana khôi phục được biên EBIT từ 1,82% lên 3,0% - 3,8% nhờ tái cấu trúc quyền lợi gói MA và hồi phục Star Ratings, giá trị cổ phiếu vẫn còn dư địa lên vùng $485 - $580; ngược lại, chỉ cần xu hướng chi phí y tế (medical cost trend) bùng phát hoặc chính sách thanh toán CMS thắt chặt hơn dự kiến, mức định giá 23,3x Forward P/E rất dễ chịu áp lực điều chỉnh về vùng $290.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Y tế &amp; Dược phẩm</strong> · Sub-sector: <strong>Bảo hiểm Y tế Chuyên biệt Medicare Advantage &amp; Chăm sóc Sức khỏe Tích hợp (CenterWell)</strong> · Phân loại Peter Lynch: <strong>Turnaround</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $511,40, High: $602,00, Low: $280,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên gộp &amp; Áp lực Medical Loss Ratio (MLR)</strong></td><td>Biên gộp TTM 13,01% (hàm ý tỷ lệ chi bồi thường &amp; giá vốn dịch vụ ~87%)</td><td>MLR mục tiêu ngành MA: 83% - 86% (Sàn luật định tối thiểu 85%)</td><td class="text-warn">Biên gộp 13,01% cho thấy dư địa sau chi phí y tế vẫn mỏng so với giai đoạn đỉnh 2022 - 2023 (khi biên EBIT đạt 3,6% - 4,3%). Cần theo dõi chặt tỷ lệ MLR riêng mảng Insurance để tách biệt với doanh thu dịch vụ CenterWell.</td></tr><tr><td><strong>Biên EBIT / Tỷ lệ kết hợp (Combined Ratio)</strong></td><td>Biên EBIT TTM 1,82% (hàm ý Combined Ratio ~98,2%)</td><td>Combined Ratio lành mạnh: 95,5% - 97,0% (Biên EBIT 3,0% - 4,5%)</td><td class="text-warn">Đang cải thiện từ đáy FY25 (biên EBIT 1,69%) nhờ kỷ luật cắt giảm gói quyền lợi kém hiệu quả và kiểm soát SG&amp;A, nhưng vẫn thấp hơn đáng kể mức chuẩn 3,64% năm 2023.</td></tr><tr><td><strong>Tính mùa vụ lợi nhuận theo quý (Deductible &amp; Q4 AEP)</strong></td><td>EBIT 2026: Q1 $1,79B (4,51%) -&gt; Q2 $1,15B (2,81%) -&gt; Q3 $0,43B (1,05%); Q4&#x27;25 -$0,87B</td><td>Biên lợi nhuận cao nhất Q1 và giảm dần về Q3 - Q4</td><td class="text-warn">Thể hiện đúng quy luật đặc thù bảo hiểm y tế: người tham gia ít vượt mức miễn thường (deductible) trong Q1 giúp biên cao, trước khi tần suất khám chữa bệnh dồn vào Q3 - Q4 và chi phí tiếp thị mùa đăng ký mở (AEP) kéo Q4 âm nặng.</td></tr><tr><td><strong>Rủi ro vách đá CMS Star Ratings &amp; Tái định giá gói MA</strong></td><td>Đang trong lộ trình khắc phục chất lượng Star Ratings &amp; kỳ vọng nâng triển vọng 2028</td><td>&gt;= 80% - 85% hội viên thuộc hợp đồng 4,0+ Sao (hưởng thưởng chất lượng 5%)</td><td class="text-neg">Chỉ một biến động nhỏ ở ngưỡng cắt 4,0 Sao của CMS sẽ làm mất hàng tỷ USD tiền thưởng chất lượng (Quality Bonus Payment) và tiền hoàn lại (rebate) sau độ trễ 15 tháng.</td></tr><tr><td><strong>Tăng trưởng quy mô &amp; Dòng tiền hoạt động (OCF)</strong></td><td>OCF 9T 2026 đạt $5,38 tỷ | Doanh thu TTM $154,19 tỷ (+26,1% YoY)</td><td>OCF &gt; Net Income (Tạo dòng tiền thực vượt lợi nhuận kế toán)</td><td class="text-pos">Chuyển đổi dòng tiền phục hồi mạnh mẽ trong năm 2026 (OCF TTM $3,73 tỷ so với lợi nhuận ròng ~$1,25 tỷ), hỗ trợ khả năng tái đầu tư CenterWell và duy trì thanh khoản.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Bảo hiểm Y tế chuyên biệt Medicare Advantage (MA), kinh tế học của Humana bị chi phối bởi bộ khung quy định liên bang nghiêm ngặt hơn bất kỳ ngành thương mại tự do nào. Thứ nhất, quy định sàn Medical Loss Ratio (MLR) tối thiểu 85% của Đạo luật ACA/CMS giới hạn trần lợi nhuận tự nhiên: doanh nghiệp bảo hiểm chỉ có khoảng 15% doanh thu phí bảo hiểm để trang trải toàn bộ chi phí quản lý bán hàng (SG&amp;A), hoa hồng môi giới, đầu tư công nghệ và lợi nhuận trước thuế, khiến Combined Ratio mục tiêu thường nằm sát ngưỡng 95,5% - 97,0%. Chỉ cần chi phí khám chữa bệnh thực tế (medical cost trend) vượt dự báo đấu thầu (bid) thêm 100 - 150 điểm cơ bản, biên EBIT lập tức co hẹp một nửa. Thứ hai là &#x27;vách đá CMS Star Ratings&#x27; (Star Ratings cliff): các hợp đồng đạt từ 4,0 Sao trở lên được nhận khoản thưởng chất lượng 5% vào chuẩn thanh toán và tỷ lệ chia sẻ rebate cao hơn để tài trợ quyền lợi bổ sung (nha khoa, thị lực, thẻ mua thực phẩm) thu hút người cao tuổi. Khi rớt dưới ngưỡng 4,0 Sao, doanh nghiệp mất lợi thế cạnh tranh giá trị gói, buộc phải cắt giảm quyền lợi hoặc chịu lỗ biên ở kỳ hợp đồng tiếp theo (có độ trễ 15 tháng từ lúc công bố điểm tháng 10 đến năm tài chính áp dụng). Thứ ba là tính mùa vụ khốc liệt thể hiện rõ trên báo cáo của Humana: Q1/2026 đạt EBIT 1,79 tỷ USD (biên 4,51%), giảm xuống 1,15 tỷ USD ở Q2 (2,81%), còn 433 triệu USD ở Q3 (1,05%) và từng lỗ -865 triệu USD ở Q4/2025 do chi phí y tế dồn cuối năm khi hội viên vượt ngưỡng deductible cộng hưởng chi phí tiếp thị mùa đăng ký AEP. Thứ tư, CenterWell là vũ khí chiến lược dài hạn giúp giữ phần biên bị giới hạn ở mảng bảo hiểm thông qua mô hình chăm sóc dựa trên giá trị (value-based care) và giảm tỷ lệ nhập viện của bệnh nhân cao tuổi mãn tính.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>42,4x / 23,3x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>13,3x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>2,77x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>6,7%</strong><span>ROA: 3,3%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$25,11B</strong><span>Nợ: $13,37B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>70,8%</strong><span>Current Ratio: 1,65x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Nhìn bề nổi trên dữ liệu tổng hợp TTM của yfinance, Humana có tổng tiền mặt và đầu tư ngắn hạn 25,11 tỷ USD so với tổng nợ vay 13,37 tỷ USD (tiền ròng dương 11,73 tỷ USD, khiến Enterprise Value 40,24 tỷ USD thấp hơn vốn hóa 52,17 tỷ USD). Tuy nhiên, kiểm toán theo chuẩn bảo hiểm của Benjamin Graham đòi hỏi bóc tách &#x27;tiền của cổ đông&#x27; khỏi &#x27;tiền nổi dự phòng bồi thường&#x27; (float và dự phòng IBNR - Incurred But Not Reported). Tại bảng cân đối cuối Q3/2026 (30/09/2026), tiền mặt và tương đương tiền ngắn hạn ghi nhận 6,94 tỷ USD đối trọng với tổng nợ vay 12,50 tỷ USD và vốn chủ sở hữu 18,83 tỷ USD (hệ số thanh toán hiện hành TTM 1,65x, nợ/vốn chủ sở hữu 70,8%). Phần lớn danh mục tiền và trái phiếu đầu tư dài hạn nằm tại các công ty con bảo hiểm để đáp ứng tỷ lệ vốn rủi ro pháp định (RBC) của bang và chi trả bồi thường y tế. Ở mức P/B 2,77x và P/E trượt 42,38x, cổ phiếu không còn biên an toàn tài sản thanh lý của Graham; nhà đầu tư đang đặt cược vào năng lực sinh lời phục hồi chứ không phải tài sản ròng.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng dòng tiền năm 2026 cải thiện rõ rệt so với giai đoạn suy kiệt năm 2025. Cả năm FY2025, dù ghi nhận doanh thu 129,66 tỷ USD và lợi nhuận ròng 1,19 tỷ USD, OCF của Humana tụt xuống chỉ còn 0,92 tỷ USD và FCF vỏn vẹn 0,38 tỷ USD do biến động vốn lưu động bồi thường và áp lực chi phí cuối năm (riêng Q4/2025 OCF âm -1,65 tỷ USD). Sang 9 tháng đầu năm 2026, dòng máu vận hành hồi phục mạnh: Q1 tạo OCF 1,25 tỷ USD, Q2 đạt 1,97 tỷ USD và Q3 đạt 2,16 tỷ USD (tổng FCF 9 tháng đạt 4,99 tỷ USD; FCF TTM đạt 3,29 tỷ USD). Khoản phải thu tại 30/09/2026 giảm mạnh từ 5,70 tỷ USD (Q2/2026) xuống 2,87 tỷ USD (Q3/2026, tăng 6,7% YoY so với 2,68 tỷ USD cùng kỳ 2025 - lành mạnh hơn nhiều so với mức tăng doanh thu +26,1% YoY). Cần lưu ý đặc thù bảo hiểm là dòng tiền OCF chịu ảnh hưởng lớn bởi thời điểm thanh toán tạm ứng phí từ CMS (có thể đảo chiều mạnh vào Q4 khi nhận thanh toán hoặc chi trả đối soát Risk Adjustment).</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Giá trị nội tại của Humana cực kỳ nhạy cảm với đòn bẩy hoạt động trên nền doanh thu khổng lồ 154,19 tỷ USD. Với 120,10 triệu cổ phiếu lưu hành, chỉ cần biên EBIT thay đổi 50 điểm cơ bản (0,50%), lợi nhuận hoạt động thay đổi ngay lập tức 771 triệu USD (~$4,88/cổ phiếu sau thuế). Trong mô hình chiết khấu dòng tiền (WACC 8,8%), nếu Humana thực sự khôi phục biên EBIT ổn định lên mức 3,5% - 4,0% vào năm 2028 và tăng trưởng doanh thu 7,5%/năm, giá trị hợp lý hoàn toàn vượt mốc $500. Ngược lại, nếu lạm phát chi phí y tế hoặc thay đổi mô hình định chuẩn rủi ro CMS (V28) kìm hãm biên EBIT ở mức 2,0% - 2,2% và WACC tăng lên 9,8%, giá trị nội tại DCF tụt nhanh xuống dưới $310, cho thấy rủi ro định giá rất nhạy với sai số giả định biên lợi nhuận.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>09/2025</strong></td><td>$32,65B</td><td>N/A</td><td>$302,0M (0,9%)</td><td class="text-pos">$195,0M</td><td>$971,0M</td><td>$836,0M</td></tr><tr><td><strong>12/2025</strong></td><td>$32,52B</td><td>N/A</td><td>-$865,0M (-2,7%)</td><td class="text-neg">-$796,0M</td><td>-$1,65B</td><td>-$1,85B</td></tr><tr><td><strong>03/2026</strong></td><td>$39,65B</td><td>N/A</td><td>$1,79B (4,5%)</td><td class="text-pos">$1,19B</td><td>$1,25B</td><td>$1,13B</td></tr><tr><td><strong>06/2026</strong></td><td>$40,87B</td><td>N/A</td><td>$1,15B (2,8%)</td><td class="text-pos">$694,0M</td><td>$1,97B</td><td>$1,83B</td></tr><tr><td><strong>09/2026</strong></td><td>$41,16B</td><td>N/A</td><td>$433,0M (1,1%)</td><td class="text-pos">$162,0M</td><td>$2,16B</td><td>$2,03B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','hum-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','hum-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$92,87B</td><td>$3,97B</td><td>$2,81B</td><td>$3,45B</td><td>$5,06B / $11,13B</td><td>$15,31B</td></tr><tr><td><strong>FY 2023</strong></td><td>$106,37B</td><td>$3,88B</td><td>$2,49B</td><td>$2,98B</td><td>$4,69B / $11,66B</td><td>$16,26B</td></tr><tr><td><strong>FY 2024</strong></td><td>$117,76B</td><td>$2,38B</td><td>$1,21B</td><td>$2,39B</td><td>$2,22B / $11,72B</td><td>$16,38B</td></tr><tr><td><strong>FY 2025</strong></td><td>$129,66B</td><td>$2,19B</td><td>$1,19B</td><td>$375,0M</td><td>$4,20B / $12,37B</td><td>$17,66B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','hum-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','hum-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của Humana đến từ quy mô dẫn đầu thị phần Medicare Advantage cá nhân, mật độ mạng lưới bác sĩ - bệnh viện tại các bang trọng điểm và hệ sinh thái chăm sóc tích hợp CenterWell (phòng khám lão khoa, chăm sóc tại nhà Home Health, dược phẩm). Khi mật độ hội viên MA đủ lớn tại một quận/hạt, Humana có sức mạnh đàm phán giá dịch vụ tốt hơn với hệ thống bệnh viện địa phương và điều hướng bệnh nhân mãn tính vào phòng khám CenterWell để kiểm soát chi phí. Tuy nhiên, bộ lọc kép của Buffett chỉ ra hai giới hạn cấu trúc: (1) Quyền định giá không nằm hoàn toàn trong tay Humana mà bị khóa bởi ngân sách CMS và trần sàn MLR 85%, và (2) Phân bổ vốn lịch sử chịu thử thách khi ROE TTM rơi xuống 6,74% (so với &gt;18% trước đây), buộc ban lãnh đạo phải hy sinh tăng trưởng hội viên ngắn hạn để ưu tiên khôi phục ROIC.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Humana là điển hình của một doanh nghiệp &#x27;Turnaround&#x27; (Tái cấu trúc phục hồi) mang tính chu kỳ chính sách, chuyển từ tăng trưởng nhanh giai đoạn bùng nổ dân số cao tuổi sang giai đoạn sửa chữa biên lợi nhuận. Ở vùng giá $434,41, cổ phiếu đã đi qua nhịp hồi phục đầu tiên mạnh nhất từ đáy $163,11. Mức Forward P/E 23,34x trông có vẻ cao hơn mức 13x - 16x lịch sử của nhóm bảo hiểm y tế, nhưng phản ánh mẫu số EPS dự phóng vẫn đang bị nén trong giai đoạn chuyển tiếp trước điểm rơi mục tiêu năm 2028. Lynch cảnh báo nhà đầu tư không nên mua đuổi một cổ phiếu Turnaround khi thị giá đã tăng hơn 160% chỉ dựa trên kỳ vọng nâng dự báo 2028 mà chưa kiểm chứng thực tế mùa báo cáo Q4 và thông báo lãi suất CMS kế tiếp.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Năng lực tái đầu tư dài hạn của Humana tập trung vào hai trụ cột: (1) Mở rộng và nâng cao hiệu suất lâm sàng của CenterWell Senior Primary Care &amp; Home Health (dưới sự dẫn dắt của Tiến sĩ Y khoa Sanjay K. Shetty), nơi biên lợi nhuận không bị ràng buộc trực tiếp bởi quy định MLR 85% như mảng bảo hiểm, và (2) Nền tảng công nghệ dữ liệu y tế nhằm mã hóa chính xác hồ sơ bệnh lý và phát hiện can thiệp sớm. Bộ máy lãnh đạo mới gồm CEO James A. Rechtin (54 tuổi, xuất thân từ vận hành chăm sóc sức khỏe tuyến đầu) và CFO Celeste Marie Mellet (48 tuổi) đã thể hiện sự thẳng thắn khi chấp nhận rút khỏi các thị trường/gói quyền lợi thua lỗ để bảo vệ biên lợi nhuận, ưu tiên sửa chữa Star Ratings và củng cố niềm tin với Phố Wall trước kỳ cập nhật chiến lược dài hạn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Đặt trong khung chu kỳ vĩ mô của Ray Dalio, Humana có độ nhạy thấp với suy thoái kinh tế thông thường (Beta 0,64) vì nhu cầu chăm sóc y tế của người cao tuổi mang tính thiết yếu và được chính phủ liên bang tài trợ. Tuy nhiên, rủi ro lớn nhất lại đến từ chu kỳ chính sách tài khóa và thâm hụt ngân sách Mỹ: khi chi phí chương trình Medicare phình to, chính quyền và CMS chịu áp lực siết chặt thanh toán cho các công ty bảo hiểm tư nhân (thông qua điều chỉnh mã hóa bệnh lý V28, kiểm toán RADV và siết chấm điểm Star Ratings). Ngoài ra, lạm phát tiền lương nhân sự y tế và giá thuốc chuyên khoa mới (như GLP-1 hay thuốc sinh học) tiếp tục tạo áp lực chi phí đầu vào dài hạn, trong khi danh mục trái phiếu dự phòng chịu ảnh hưởng gián tiếp từ biến động lợi suất trái phiếu kho bạc.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Về khả năng trụ vững vận hành, Humana có nền tảng thanh khoản ổn định, dòng tiền hoạt động dương 3,73 tỷ USD TTM và đòn bẩy nợ ròng được kiểm soát tốt, nên xác suất rủi ro thanh khoản là rất thấp. Nhưng xét về &#x27;khoảng trống cho sai số&#x27; (margin for error) cho danh mục cá nhân, lịch sử sụt giảm từ đỉnh cũ xuống $163 rồi bật lại $434 nhắc nhở rằng cổ phiếu bảo hiểm y tế tập trung đơn ngành (pure-play MA) có biên độ rung lắc sự kiện cực lớn. Một thông báo sơ bộ kém tích cực từ CMS vào đầu năm hoặc dữ liệu bồi thường Q4 xấu hơn kỳ vọng hoàn toàn có thể kích hoạt nhịp giảm 20% - 30% trong vài phiên, đòi hỏi tỷ trọng vị thế vừa phải và tâm lý vững vàng.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cơ cấu điều hành được tái thiết theo hướng cân bằng giữa quản trị y tế và kỷ luật tài chính: CEO James A. Rechtin (54 tuổi, tổng thù lao 4,89 triệu USD) trực tiếp cầm lái chiến lược hợp nhất Insurance - CenterWell, phối hợp cùng CFO Celeste Marie Mellet (48 tuổi, tổng thù lao 8,27 triệu USD), CIO Japan A. Mehta (44 tuổi, 5,66 triệu USD) và Chủ tịch CenterWell Dr. Sanjay K. Shetty (51 tuổi, 2,09 triệu USD). Tỷ lệ sở hữu nội bộ chỉ đạt 0,22% - đặc trưng phổ biến ở các tập đoàn vốn hóa lớn ngành bảo hiểm Mỹ, đòi hỏi cổ đông giám sát chặt chỉ số KPI gắn với thưởng cổ phiếu của lãnh đạo (như biên EBIT phục hồi, tỷ lệ hợp đồng 4+ Sao và ROIC của CenterWell). Chính sách cổ tức duy trì thận trọng (tỷ suất 0,82%, payout 34,54%) nhằm ưu tiên nguồn vốn tái cấu trúc và giữ đệm vốn RBC.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. James A. Rechtin M.B.A.</strong></td><td>President, CEO &amp; Director</td><td>54</td><td>$4,9M</td></tr><tr><td><strong>Ms. Celeste Marie Mellet</strong></td><td>Chief Financial Officer</td><td>48</td><td>$8,3M</td></tr><tr><td><strong>Mr. Japan A. Mehta</strong></td><td>Chief Information Officer</td><td>44</td><td>$5,7M</td></tr><tr><td><strong>Ms. Michelle A. O&#x27;Hara</strong></td><td>Chief Human Resources Officer</td><td>49</td><td>$4,1M</td></tr><tr><td><strong>Dr. Sanjay K. Shetty M.B.A., M.D.</strong></td><td>President of CenterWell</td><td>51</td><td>$2,1M</td></tr><tr><td><strong>Mr. John-Paul William Felter</strong></td><td>Senior VP, Chief Accounting Officer &amp; Controller</td><td>42</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T14:51:29</strong> (Investing.com): Raymond James bullish on UnitedHealth, Humana after pullback</li><li><strong>2026-12-03T14:37:05</strong> (The Fly): Micron upgraded, Instacart downgraded: Wall Street&#x27;s top analyst calls</li><li><strong>2026-12-03T10:30:00</strong> (The Wall Street Journal): Medicare for All Is a Ways Off. Health Insurers Have a More Immediate Problem.</li><li><strong>2026-12-03T02:12:35</strong> (TIKR): Humana Soars 5% as BofA Says 2028 Outlook Could Rise Ahead of Investor Update</li><li><strong>2026-12-02T18:14:00</strong> (Proactive): Humana could raise 2028 outlook as earnings track ahead of targets, says BofA</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu tổ chức đạt 99,6% với sự hiện diện của quỹ giá trị sâu và quỹ sự kiện, dòng tiền đang tái cơ cấu sau nhịp tăng mạnh</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">99,63%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,22%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock Inc. (8,98%, 10,78 triệu CP, tăng +3,50% QoQ) và Dodge &amp; Cox Inc. (8,52%, 10,23 triệu CP, giảm -6,46% QoQ).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>8,98%</strong></td><td>10,78M cp</td><td>$4,68B</td><td class="text-pos">+3,50% (2026-09-30)</td></tr><tr><td><strong>Dodge &amp; Cox Inc.</strong></td><td><strong>8,52%</strong></td><td>10,23M cp</td><td>$4,44B</td><td class="text-neg">-6,46% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,55%</strong></td><td>7,86M cp</td><td>$3,41B</td><td class="text-pos">+0,22% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>4,83%</strong></td><td>5,80M cp</td><td>$2,52B</td><td class="text-neg">-0,26% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,62%</strong></td><td>5,54M cp</td><td>$2,41B</td><td class="text-pos">+1,59% (2026-09-30)</td></tr><tr><td><strong>JPMORGAN CHASE &amp; CO</strong></td><td><strong>3,31%</strong></td><td>3,98M cp</td><td>$1,73B</td><td class="text-pos">+23,08% (2026-09-30)</td></tr><tr><td><strong>Sessa Capital IM, L.P.</strong></td><td><strong>3,10%</strong></td><td>3,73M cp</td><td>$1,62B</td><td class="">0,00% (2026-09-30)</td></tr><tr><td><strong>Eagle Capital Management LLC</strong></td><td><strong>3,06%</strong></td><td>3,67M cp</td><td>$1,59B</td><td class="text-neg">-4,61% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','hum-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','hum-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>Dodge &amp; Cox Funds-Dodge &amp; Cox Stock Fund:</strong> 5,69% (6,83M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,17% (3,81M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,62% (3,15M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Mid-Cap Index Fund:</strong> 2,14% (2,57M cp)</li><li><strong>AMERICAN FUNDS FUNDAMENTAL INVESTORS:</strong> 1,41% (1,69M cp)</li><li>Tính đến 30/09/2026, 1.396 tổ chức nắm giữ 99,63% cổ phần (99,85% lượng float). JPMorgan Chase tăng mạnh tỷ trọng +23,08% lên 3,98 triệu CP (3,31%), trong khi BlackRock (+3,50%) và State Street (+1,59%) tiếp tục mua ròng.</li><li>Nhóm quỹ đầu tư giá trị truyền thống có động thái chốt lời một phần sau nhịp hồi phục giá mạnh: Pzena Investment Management giảm -17,12%, Dodge &amp; Cox giảm -6,46% (riêng Dodge &amp; Cox Stock Fund giảm -7,16%) và Eagle Capital giảm -4,61%; American Funds Fundamental Investors giảm -26,45%.</li><li>Quỹ đầu tư sự kiện Sessa Capital IM, L.P. giữ nguyên toàn bộ vị thế lớn 3,73 triệu CP (3,10%, trị giá ~1,62 tỷ USD), phản ánh niềm tin vào luận điểm tái định giá dài hạn.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Tỷ lệ nắm giữ tổ chức gần 100% tạo thanh khoản và sự kỷ luật quản trị cao, nhưng việc các quỹ giá trị lớn như Dodge &amp; Cox và Pzena bắt đầu tỉa bớt vị thế khi giá tiến lên vùng $430+ là tín hiệu nhắc nhở rằng biên an toàn giá rẻ ban đầu đã thu hẹp.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Định giá kết hợp DCF trên doanh thu chuẩn hóa $154,19 tỷ với biên EBIT phục hồi dài hạn 3,0% (WACC 8,8%) và P/E mục tiêu trên EPS phục hồi giai đoạn 2027 - 2028, đối chiếu đồng thuận 25 nhà phân tích ($511,40 TB / $516,00 TV).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="462.6" step="0.1" value="154.19" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="154.19" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="3.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="24.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="24.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="18.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="18.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="7.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="7.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.8" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="60.0" max="180.1" step="1" value="120.1" /><input type="number" class="sim-num" id="num-sh" step="1" value="120.1" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 11,73B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$290,00</span><span class="scen-delta">-33,2% vs. $434,41</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chi phí sử dụng dịch vụ y tế (medical cost trend) tăng trở lại &gt;8%, thông báo tỷ lệ thanh toán CMS MA thấp hơn lạm phát y tế thực tế hoặc tiến trình khôi phục Star Ratings chững lại; biên EBIT kẹt quanh 1,5% - 1,8% và Forward P/E nén về 16x - 17x (tiệm cận đáy mục tiêu Phố Wall $280).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo Q4/2026 ghi nhận lỗ hoạt động sâu hơn dự kiến hoặc thông báo CMS Rate Notice đầu năm gây thất vọng cho toàn ngành.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT cả năm 2026 rơi dưới 1,5% hoặc ban lãnh đạo hạ hướng dẫn lợi nhuận mục tiêu 2027 - 2028.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$485,00</span><span class="scen-delta">+11,6% vs. $434,41</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Humana kiểm soát thành công MLR qua các đợt tái định giá hợp đồng, khôi phục dần tỷ lệ hội viên 4+ Sao và mở rộng lợi nhuận CenterWell; biên EBIT phục hồi từng bước lên vùng 2,8% - 3,2% vào giai đoạn 2027 - 2028, định giá ở mức ~19x - 21x EPS chuẩn hóa (thận trọng hơn trung bình Phố Wall $511,40).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cập nhật triển vọng 2028 tích cực tại Investor Day và kết quả kinh doanh đầu năm 2027 xác nhận kỷ luật biên lợi nhuận.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT TTM vượt mốc 2,5% và OCF duy trì trên 3,5 tỷ USD/năm.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$580,00</span><span class="scen-delta">+33,5% vs. $434,41</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Phục hồi chữ V thực chất khi phần lớn hợp đồng quay lại ngưỡng thưởng 4,0+ Sao, chi phí y tế hạ nhiệt và CenterWell tăng trưởng lợi nhuận mạnh giúp biên EBIT trở lại mốc 3,8% - 4,2%; thị trường nâng bội số lên 21x - 22x EPS bình thường hóa (gần đỉnh kỳ vọng Phố Wall $602).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Ban lãnh đạo nâng mạnh mục tiêu EPS 2028 vượt đồng thuận như kỳ vọng từ BofA và thông báo CMS MA thuận lợi.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Tỷ lệ hội viên 4+ Sao tăng mạnh trở lại &gt;80% kèm biên EBIT quý đầu năm vượt 5,0%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">$460,00</strong>
+              <span>25% × $290,00 + 50% × $485,00 + 25% × $580,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $434,41</small>
+              <strong class="text-warn">+5,9%</strong>
+              <span>Base Upside: +11,6% | Bear Downside: -33,2%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,35x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$330 - $380 (vùng tích lũy có biên an toàn khi xảy ra nhịp điều chỉnh theo tin tức CMS hoặc mùa vụ Q4).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$410 - $490 (vùng nắm giữ theo dõi lộ trình khôi phục biên EBIT lên 3,0% và tiến độ mục tiêu 2028).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $530 (khi giá phản ánh gần hết kịch bản phục hồi hoàn hảo 2028 và tỷ lệ Lợi nhuận/Rủi ro thu hẹp).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','hum-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','hum-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Humana là câu chuyện tái cấu trúc phục hồi (Turnaround) đáng tin cậy trong phân khúc Medicare Advantage nhờ nền tảng doanh thu $154,19 tỷ, dòng tiền 2026 hồi phục mạnh và hệ sinh thái CenterWell. Tuy nhiên, sau nhịp tăng hơn 166% từ đáy $163,11 lên $434,41, lợi suất kỳ vọng gia quyền ($460,00) chỉ còn tương ứng mức tăng +5,89% với nhiều kỳ vọng năm 2028 đã được phản ánh vào giá. Phù hợp nắm giữ nếu có giá vốn tốt hoặc chờ giải ngân khi cổ phiếu chiết khấu về vùng $330 - $380; không nên mua đuổi tỷ trọng lớn trước thềm mùa báo cáo Q4 và thông báo chính sách CMS.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,4/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','hum-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','hum-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>P/E trượt 42,4x và P/B 2,77x không còn rẻ theo chuẩn Graham; lượng tiền mặt hợp nhất $25,11 tỷ phần lớn bị khóa trong dự phòng bồi thường pháp định thay vì tiền tự do.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>OCF 9T 2026 hồi phục ấn tượng lên $5,38 tỷ, nhưng mô hình định giá cực kỳ nhạy với sai số 50 - 100 điểm cơ bản ở giả định biên EBIT trên nền doanh thu $154 tỷ.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Chiến lược tích hợp CenterWell (chăm sóc ban đầu và tại nhà) có tầm nhìn 5 - 10 năm hợp lý, ban lãnh đạo mới của CEO James Rechtin thẳng thắn ưu tiên biên lợi nhuận.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Quy mô Medicare Advantage và mật độ CenterWell tạo lợi thế chi phí địa phương, song trần quy định MLR 85% và sự phụ thuộc vào ngân sách CMS giới hạn quyền định giá thuần túy.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Tư duy đảo ngược chỉ ra rủi ro cấu trúc của mô hình phụ thuộc một khách hàng lớn là chính phủ Mỹ (CMS); nhịp tăng +166% từ đáy đòi hỏi cảnh giác với sự hưng phấn.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Turnaround chất lượng đang đi đúng hướng, nhưng ở Forward P/E 23,3x tại vùng $434, phần lợi nhuận dễ nhất của cú hồi phục đã đi qua.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Kháng suy thoái kinh tế tốt (Beta 0,64) nhưng đối mặt chu kỳ siết ngân sách y tế công của Washington và lạm phát chi phí dịch vụ bệnh viện/thuốc mới.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Khả năng sinh tồn doanh nghiệp cao, nhưng biến động giá dữ dội theo từng kỳ công bố CMS Stars/Rate đòi hỏi kỷ luật tỷ trọng để không bị rũ bỏ.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá đóng cửa ngày 03/12/2026 đạt $434,41 (vùng 52 tuần $163,11 - $462,87), vốn hóa $52,17 tỷ, P/E trượt 42,38x và P/E dự phóng 23,34x.</li>
+<li>Doanh thu TTM đạt $154,19 tỷ (+26,1% YoY), biên gộp 13,01%, biên EBIT 1,82% và FCF TTM đạt $3,29 tỷ (OCF $3,73 tỷ).</li>
+<li>Tính mùa vụ bảo hiểm y tế thể hiện rõ qua EBIT năm 2026: Q1 đạt $1,79 tỷ (4,51%), Q2 đạt $1,15 tỷ (2,81%), Q3 còn $0,43 tỷ (1,05%) sau khi từng lỗ -$0,87 tỷ vào Q4/2025.</li>
+<li>Tổ chức nắm giữ 99,63% cổ phần (BlackRock 8,98%, Dodge &amp; Cox 8,52%, JPMorgan tăng +23,08% lên 3,31%, Sessa Capital giữ 3,10%).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định Humana duy trì tăng trưởng doanh thu trung bình 7,5%/năm nhờ nhân khẩu học cao tuổi Mỹ và sự mở rộng của CenterWell sau khi loại bỏ các hợp đồng MA biên âm.</li>
+<li>Giả định biên EBIT hợp nhất phục hồi dần từ mức 1,82% TTM lên mức bình thường hóa 3,0% nhờ cải thiện CMS Star Ratings và kiểm soát MLR.</li>
+<li>Giả định CMS không ban hành đợt cắt giảm tỷ lệ thanh toán (Rate Notice) bất lợi cực đoan hoặc thay đổi cơ chế hoàn tiền chất lượng vượt ngoài dự toán ngành.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Biên an toàn giá đã thu hẹp mạnh: Giá cổ phiếu tăng hơn 166% từ đáy $163,11 lên $434,41, đưa Forward P/E lên 23,34x trong khi lợi nhuận thực tế mới bắt đầu giai đoạn phục hồi.</li>
+<li>Rủi ro đơn ngành phụ thuộc chính sách (Single-payer policy risk): Hơn phần lớn lợi nhuận gắn chặt với cơ chế Medicare Advantage của chính phủ Mỹ; một thay đổi về Star Ratings, kiểm toán RADV hoặc tỷ lệ thanh toán CMS có thể xóa sạch thành quả tái cấu trúc.</li>
+<li>Tính mùa vụ Q4 và biến động chi phí y tế (MLR): Quý 4/2025 từng ghi nhận lỗ hoạt động -$865 triệu và FCF -$1,85 tỷ; rủi ro chi phí y tế cuối năm cao hơn dự báo vẫn hiện hữu.</li>
+<li>Các quỹ giá trị lớn đang chốt lời một phần: Trong quý kết thúc 30/09/2026, Dodge &amp; Cox (-6,46%), Pzena (-17,12%) và American Funds Fundamental Investors (-26,45%) đều giảm tỷ trọng.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Biên lợi nhuận hoạt động cả năm không cải thiện vượt 2,0% hoặc Q4 tiếp tục xuất hiện lỗ bồi thường IBNR bất thường do chi phí y tế bùng phát.</li>
+<li>Điểm chất lượng CMS Star Ratings kỳ công bố tiếp theo không phục hồi lên nhóm 4,0+ Sao, khiến doanh nghiệp mất lợi thế cạnh tranh quyền lợi năm hợp đồng kế tiếp.</li>
+<li>Chính phủ Mỹ thông qua quy định siết chặt thanh toán mã hóa rủi ro (Risk Adjustment) hoặc cắt giảm mạnh mức chuẩn thanh toán Medicare Advantage.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các đại lý môi giới bảo hiểm Medicare độc lập (brokers): Độ hấp dẫn quyền lợi phụ (nha khoa, thị lực, OTC) của gói Humana năm mới so với UnitedHealthcare và Aetna đang tăng hay bị cắt giảm mạnh?</li>
+<li>Phỏng vấn quản lý phòng khám và bác sĩ tại chuỗi CenterWell/Conviva: Tỷ lệ tiếp nhận bệnh nhân MA của Humana có đang giúp giảm số lượt cấp cứu/nhập viện thực tế như mô hình kỳ vọng hay đang quá tải nhân sự?</li>
+<li>Khảo sát các hệ thống bệnh viện khu vực Đông Nam và Trung Tây Mỹ: Cường độ đàm phán lại hợp đồng mạng lưới (in-network) với Humana có xuất hiện tình trạng bệnh viện rút khỏi mạng lưới vì đơn giá thanh toán bị siết không?</li>
+<li>Theo dõi chuyên gia chính sách y tế Washington: Mức độ nghiêm khắc trong các đợt kiểm toán RADV (thu hồi thanh toán vượt mức) của CMS đối với các hãng bảo hiểm MA lớn đang tiến triển đến giai đoạn nào?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "hum", "symbol": "HUM", "currency": "USD", "finCurrency": "USD", "price": 434.41, "quarters": [{"label": "09/2025", "rev": 32649000000.0, "oi": 302000000.0, "ni": 195000000.0, "ocf": 971000000.0, "fcf": 836000000.0}, {"label": "12/2025", "rev": 32515000000.0, "oi": -865000000.0, "ni": -796000000.0, "ocf": -1652000000.0, "fcf": -1854000000.0}, {"label": "03/2026", "rev": 39648000000.0, "oi": 1788000000.0, "ni": 1186000000.0, "ocf": 1254000000.0, "fcf": 1133000000.0}, {"label": "06/2026", "rev": 40867000000.0, "oi": 1149000000.0, "ni": 694000000.0, "ocf": 1966000000.0, "fcf": 1834000000.0}, {"label": "09/2026", "rev": 41155000000.0, "oi": 433000000.0, "ni": 162000000.0, "ocf": 2163000000.0, "fcf": 2026000000.0}], "annuals": [{"label": "FY22", "rev": 92870000000.0, "fcf": 3450000000.0, "cash": 5061000000.0, "debt": 11126000000.0}, {"label": "FY23", "rev": 106374000000.0, "fcf": 2977000000.0, "cash": 4694000000.0, "debt": 11656000000.0}, {"label": "FY24", "rev": 117761000000.0, "fcf": 2391000000.0, "cash": 2221000000.0, "debt": 11721000000.0}, {"label": "FY25", "rev": 129664000000.0, "fcf": 375000000.0, "cash": 4200000000.0, "debt": 12369000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 8.98, "chg": 3.5}, {"name": "Dodge & Cox Inc.", "pct": 8.52, "chg": -6.46}, {"name": "Vanguard Capital Managem", "pct": 6.55, "chg": 0.22}, {"name": "Vanguard Portfolio Manag", "pct": 4.83, "chg": -0.26}, {"name": "State Street Corporation", "pct": 4.62, "chg": 1.59}, {"name": "JPMORGAN CHASE & CO", "pct": 3.31, "chg": 23.08}], "instPctStr": "99,63%", "insiderPctStr": "0,22%", "scenarios": {"price": 434.41, "bear": {"price": 290.0, "prob": 25}, "base": {"price": 485.0, "prob": 50}, "bull": {"price": 580.0, "prob": 25}, "ev": 460.0, "upside": 5.9}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.5}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.4, "simDefaults": {"price": 434.41, "shares": 120.1, "rev": 154.19, "growth": 7.5, "ebit": 3.0, "tax": 24.0, "pe": 18.5, "wacc": 8.8, "termG": 2.5, "netCash": 11.73, "fxToTrade": 1.0, "bearPrice": 290.0, "basePrice": 485.0, "bullPrice": 580.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "hum", "fetchedAtCET": "03/12/2026 19:43 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "hum", "ticker": "HUM", "symbol": "HUM", "exchange": "NYSE", "currency": "USD", "price": 434.29, "prevClose": 432.21, "changeAbs": 2.08, "changePct": 0.48, "quoteEpoch": 1796323401, "quoteTimeCET": "03/12/2026 19:43 CET", "quoteTimeLocal": "03/12/2026 13:43 EST", "quoteHourLocal": "13:43 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 163.11, "week52High": 462.87, "basePrice": 434.41, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.03}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

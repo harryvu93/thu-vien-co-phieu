@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elevance Health (ELV): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Elevance Health (ELV) · Y tế &amp; Dược phẩm</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>ELEVANCE HEALTH (NYQ: ELV): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nhà vận hành Blue Cross Blue Shield lớn nhất nước Mỹ với doanh thu TTM $201,83 tỷ và dòng tiền tự do $7,99 tỷ đang giao dịch tại 12,72x Forward P/E, chiết khấu trước độ trễ điều chỉnh phí Medicaid trong khi động cơ phí dịch vụ Carelon từng bước phục hồi biên lợi nhuận.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="elv">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: ELV)</div>
+      <div class="mpb-v"><span id="mpb-price">$384,68</span><span id="mpb-chg" class="mpb-pill pos">+$0,56 / +0,15%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $384,12</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:43 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:43 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$274,84 - $450,69</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:43 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$385,39 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,2% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">ELV: $385,39 · Vốn hóa $83,27B</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Bảo hiểm Y tế Quản lý (Managed Care / Blue Cross Blue Shield) &amp; Dịch vụ Dược phẩm/Y tế Tích hợp (Carelon)</span> <span class="chip">8 Huyền thoại: 7,4/10</span> <span class="chip">EV Trọng số: $428,75 (+11,3%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $385,39 / $83,27 tỷ</span> <span class="chip">P/E Trailing / Forward: 16,36x / 12,72x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $201,83 tỷ / +1,4% YoY</span> <span class="chip">Dòng tiền tự do (FCF): $7,99 tỷ (TTM yf) / $6,51 tỷ (4Q OCF-CapEx)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Elevance Health (trước đây là Anthem, Inc.) vận hành mạng lưới bảo hiểm y tế theo giấy phép độc quyền Blue Cross and Blue Shield (BCBS) tại 14 bang cùng thương hiệu Wellpoint và nền tảng dịch vụ y tế/dược phẩm Carelon (CarelonRx và Carelon Services). Trên nền doanh thu FY2025 đạt $199,13 tỷ, doanh thu TTM đạt $201,83 tỷ với Q3/2026 ghi nhận $51,43 tỷ (+1,4% YoY). Điểm sáng vận hành là sự phục hồi từ đáy chu kỳ chi phí y tế: EBIT Q3/2026 đạt $2,15 tỷ (+22,5% YoY so với $1,76 tỷ cùng kỳ Q3/2025), giúp biên EBIT quý phục hồi từ 3,46% lên 4,19% và lợi nhuận ròng Q3 đạt $1,37 tỷ (+14,8% YoY).</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Ở mức giá $385,39 (Forward P/E 12,72x, EV/EBITDA 8,72x), thị trường vẫn định giá thận trọng sau cú nén biên EBIT từ 5,14% (FY2024) xuống 4,07% (FY2025) do làn sóng tái thẩm định hồ sơ Medicaid (Medicaid redetermination) để lại nhóm bệnh nhân có rủi ro bệnh lý nặng hơn (acuity shift) trong khi các bang cập nhật biểu phí chậm hơn thực tế. Với dòng tiền tự do TTM $7,99 tỷ (FCF Yield ~9,6% trên vốn hóa, dù một phần dòng tiền và thanh khoản nằm trong quỹ dự phòng pháp định tại các công ty bảo hiểm con), Weighted EV đạt $428,75 (+11,3%), tương xứng một cổ phiếu phòng thủ chất lượng cao cần kiên nhẫn theo dõi nhịp tái định giá biểu phí Medicaid 2027.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Y tế &amp; Dược phẩm</strong> · Sub-sector: <strong>Bảo hiểm Y tế Quản lý (Managed Care / Blue Cross Blue Shield) &amp; Dịch vụ Dược phẩm/Y tế Tích hợp (Carelon)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $482,38, High: $523,00, Low: $406,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Cấu trúc MLR / Chi phí Y tế &amp; Biên gộp Hợp nhất</strong></td><td>Biên gộp TTM 26,43% | Biên EBIT TTM 3,98% (hồi từ 3,46% Q3/25 lên 4,19% Q3/26)</td><td>MLR luật định ACA &gt;= 80%-85%, Medicare Advantage &gt;= 85%; Combined Ratio mục tiêu &lt;= 95,0%-96,0%</td><td class="text-pos">Cấu trúc kết hợp giữa bảo hiểm (Health Benefits) và Carelon giúp biên gộp hợp nhất đạt 26,43%, cao hơn nhiều so với đối thủ thuần Medicaid/ACA (CNC 11,34%). Biên EBIT đang hồi phục rõ nét từ đáy Q4/2025 (1,17%).</td></tr><tr><td><strong>Tính mùa vụ theo quý (Deductible Reset Q1 -&gt; Đỉnh sử dụng Q4)</strong></td><td>Biên EBIT: Q4/25 (1,17%) -&gt; Q1/26 (5,30%) -&gt; Q2/26 (4,56%) -&gt; Q3/26 (4,19%)</td><td>Q1 biên cao nhất do người bệnh chưa vượt ngưỡng tự chi trả (deductible); Q4 thấp nhất do dồn khám chữa bệnh &amp; chi phí tuyển sinh</td><td class="text-warn">Diễn biến lợi nhuận 4 quý gần nhất tuân thủ chặt chẽ quy luật mùa vụ bảo hiểm y tế Mỹ: Q1/2026 tạo ra $2,66 tỷ EBIT và $4,33 tỷ OCF, trong khi Q4/2025 chỉ đạt $581 triệu EBIT và $84 triệu OCF.</td></tr><tr><td><strong>Độ trễ Định giá Medicaid (Redetermination &amp; Acuity Lag)</strong></td><td>Doanh thu TTM chỉ tăng +1,4% YoY | Biên EBIT FY25 giảm còn 4,07% từ 5,14% FY24</td><td>Tỷ lệ cập nhật phí bình quân đầu người của bang phải theo kịp xu hướng chi phí y tế (acuity trend)</td><td class="text-warn">Việc loại bỏ nhóm thành viên khỏe mạnh khỏi danh sách Medicaid khiến tỷ trọng bệnh nhân nặng tăng lên (acuity shift). Dù Q3/2026 EBIT tăng +22,5% YoY cho thấy các đợt điều chỉnh phí bắt đầu phát huy tác dụng, rủi ro hụt nhịp ở một số bang vẫn hiện hữu.</td></tr><tr><td><strong>ACA Risk Adjustment, Dự phòng IBNR &amp; Phải thu</strong></td><td>Phải thu Q3/26 ở mức $10,69 tỷ (giảm nhẹ từ $11,53 tỷ Q1/26, +12,1% YoY)</td><td>Phải thu biến động sát với doanh thu và chu kỳ thanh toán Risk Adjustment / hoàn thuế dược phẩm</td><td class="text-warn">Khoản phải thu tăng +12,1% YoY nhanh hơn tăng trưởng doanh thu (+1,4% YoY) đòi hỏi giám sát chặt các khoản phải thu từ chính quyền bang và quyết toán ACA Risk Adjustment nhằm đảm bảo dự phòng bồi thường phát sinh chưa báo cáo (IBNR) không bị hụt.</td></tr><tr><td><strong>Vốn pháp định (Statutory RBC) vs Dòng tiền HoldCo</strong></td><td>Tiền &amp; ĐT ngắn hạn $37,85 tỷ (Tiền mặt thuần Q3 $10,35 tỷ) | FCF TTM $7,99 tỷ | Payout 29,17%</td><td>Duy trì RBC &gt;= 250%-300% tại công ty con và dòng cổ tức thượng nguồn ổn định về HoldCo</td><td class="text-pos">Tổng tiền mặt và đầu tư ngắn hạn $37,85 tỷ chủ yếu là tài sản bảo chứng dự phòng bồi thường tại các pháp nhân bảo hiểm chịu giám sát của bang, không thể rút hết về công ty mẹ. Tuy nhiên, dòng tiền từ Carelon và thặng dư vốn pháp định vẫn đủ trang trải cổ tức 1,79% và mua lại cổ phiếu kỷ luật.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Ngành Bảo hiểm Y tế Quản lý (Managed Care) tại Mỹ vận hành theo logic hoàn toàn khác với công nghiệp hay phần mềm: doanh thu thu trước dưới dạng phí bảo hiểm hàng tháng, tạo ra nguồn tiền nổi (float) khổng lồ, nhưng biên lợi nhuận hoạt động hợp nhất rất mỏng (thường 3,5% - 5,5%) khiến bất kỳ sai lệch 100 điểm cơ bản nào trong Medical Loss Ratio (MLR) đều có thể làm bay hơi 20% - 25% lợi nhuận ròng. Theo luật định, các gói bảo hiểm cá nhân (ACA) và nhóm nhỏ phải giữ MLR tối thiểu 80%, còn nhóm doanh nghiệp lớn và Medicare Advantage là 85%, phần còn lại cho SG&amp;A và lợi nhuận tạo ra Combined Ratio quanh 94% - 96%. Đặc thù bắt buộc phải kiểm tra là tính mùa vụ tăng dần chi phí y tế trong năm: Q1 luôn ghi nhận MLR thấp nhất (biên EBIT cao nhất) vì người bệnh mới bắt đầu năm khấu trừ (deductible reset), sau đó chi phí khám chữa bệnh tăng dần về Q3 và đạt đỉnh ở Q4 khi người bệnh đã vượt mức tự chi trả tối đa (out-of-pocket max) kèm chi phí tiếp thị/vận hành mùa ghi danh mở (Annual Enrollment Period). Đối với Elevance Health, lợi thế cấu trúc đến từ hai lớp: (1) quyền sử dụng thương hiệu Blue Cross Blue Shield tại 14 bang giúp kiểm soát mật độ mạng lưới bệnh viện và quyền mặc cả giá dịch vụ tốt nhất thị trường, và (2) chiến lược tách dịch vụ cận lâm sàng/dược phẩm vào Carelon (không chịu trần MLR của gói bảo hiểm truyền thống) để nâng tỷ lệ chuyển đổi dòng tiền phân phối được về công ty mẹ (HoldCo). Ngược lại, rủi ro đặc trưng của phân khúc Medicaid và ACA nằm ở độ trễ định phí (rate-setting lag) của chính quyền bang sau quá trình thanh lọc hồ sơ Medicaid, cũng như rủi ro tính toán sai khoản bù trừ rủi ro ACA Risk Adjustment hoặc thiếu hụt dự phòng bồi thường IBNR.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>16,4x / 12,7x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>8,7x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,86x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>11,5%</strong><span>ROA: 4,0%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$37,85B</strong><span>Nợ: $30,76B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>68,7%</strong><span>Current Ratio: 1,47x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, tổng tiền mặt và các khoản tương đương tiền trên bảng cân đối kế toán hợp nhất đạt $10,35 tỷ, còn tổng tiền mặt cộng đầu tư ngắn hạn (theo số liệu tổng hợp `profitability_and_balance`) đạt $37,85 tỷ so với tổng nợ vay $30,76 tỷ (tỷ lệ Nợ/Vốn chủ sở hữu 68,66%, Vốn chủ sở hữu $44,68 tỷ). Current Ratio đạt 1,47x và Quick Ratio đạt 1,34x là khá an toàn trong ngành bảo hiểm. Tuy nhiên, theo nguyên tắc Graham và đặc thù ngành bảo hiểm, phần lớn trong $37,85 tỷ tiền và đầu tư ngắn hạn là tài sản bảo chứng nghĩa vụ bồi thường và vốn pháp định tối thiểu (Risk-Based Capital - RBC) tại các công ty con bảo hiểm ở từng bang; công ty mẹ (HoldCo) không có quyền tự do rút toàn bộ số tiền này để trả nợ hay mua cổ phiếu quỹ mà phải thông qua cổ tức được cơ quan quản lý bang phê duyệt hoặc từ nguồn phí dịch vụ không bị điều tiết của Carelon. P/B ở mức 1,86x là hợp lý với ROE 11,48%.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Kiểm toán dòng lợi nhuận cho thấy chất lượng phục hồi thực chất nhưng có sự phân kỳ giữa lợi nhuận và dòng tiền trong chu kỳ vốn lưu động: 4 quý gần nhất (Q4/25 - Q3/26) mang về $7,70 tỷ EBIT và $5,14 tỷ lợi nhuận ròng, với OCF TTM đạt $7,60 tỷ (tỷ lệ OCF/NI đạt ~1,48x) và CapEx chỉ khoảng ~$1,08 tỷ/năm (0,5% doanh thu). Tuy nhiên, cần lưu ý bức tranh cả năm FY2025 trước đó từng ghi nhận OCF sụt từ $8,06 tỷ (FY23) và $5,81 tỷ (FY24) xuống còn $4,29 tỷ (FY25) khi khoản phải thu phình to từ $8,01 tỷ lên $10,07 tỷ và tiếp tục đứng ở mức $10,69 tỷ vào cuối Q3/2026. Nhà đầu tư phải theo dõi sát xem khoản phải thu tăng +12,1% YoY có liên quan đến việc bang chậm thanh toán tiền Medicaid/Risk Adjustment hay không, đồng thời kiểm tra việc trích lập dự phòng IBNR sau giai đoạn chi phí y tế ngoại trú tăng cao.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Tại mức giá $385,39 (Forward P/E 12,72x), mô hình DCF (WACC 8,5%, tăng trưởng vĩnh viễn 2,5%, doanh thu nền $201,83 tỷ) cực kỳ nhạy cảm với biên EBIT chuẩn hóa do quy mô doanh thu lên tới hơn $200 tỷ. Mỗi 50 điểm cơ bản (0,5%) thay đổi trong biên EBIT tương đương khoảng $1,01 tỷ lợi nhuận hoạt động trước thuế, hay ~$3,60/cổ phiếu EPS. Nếu biên EBIT không thể hồi về mức 4,5% mà mắc kẹt ở 3,6% - 3,8% do lạm phát y tế kéo dài, giá trị hợp lý có thể trượt về vùng $305 - $320; ngược lại nếu Carelon đẩy biên hợp nhất lên 5,0%, giá trị nội tại vượt $500.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$50,71B</td><td>N/A</td><td>$1,76B (3,5%)</td><td class="text-pos">$1,19B</td><td>$1,14B</td><td>$775,0M</td></tr><tr><td><strong>12/2025</strong></td><td>$49,75B</td><td>N/A</td><td>$581,0M (1,2%)</td><td class="text-pos">$547,0M</td><td>$84,0M</td><td>-$209,0M</td></tr><tr><td><strong>03/2026</strong></td><td>$50,18B</td><td>N/A</td><td>$2,66B (5,3%)</td><td class="text-pos">$1,76B</td><td>$4,33B</td><td>$4,10B</td></tr><tr><td><strong>06/2026</strong></td><td>$50,47B</td><td>N/A</td><td>$2,30B (4,6%)</td><td class="text-pos">$1,46B</td><td>$1,91B</td><td>$1,63B</td></tr><tr><td><strong>09/2026</strong></td><td>$51,43B</td><td>N/A</td><td>$2,15B (4,2%)</td><td class="text-pos">$1,36B</td><td>$1,27B</td><td>$1,00B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','elv-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','elv-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$156,59B</td><td>$8,45B</td><td>$5,89B</td><td>$7,25B</td><td>$7,39B / $24,11B</td><td>$36,24B</td></tr><tr><td><strong>FY 2023</strong></td><td>$171,34B</td><td>$8,74B</td><td>$5,99B</td><td>$6,76B</td><td>$6,53B / $25,12B</td><td>$39,31B</td></tr><tr><td><strong>FY 2024</strong></td><td>$176,81B</td><td>$9,09B</td><td>$5,98B</td><td>$4,55B</td><td>$8,29B / $31,23B</td><td>$41,31B</td></tr><tr><td><strong>FY 2025</strong></td><td>$199,12B</td><td>$8,11B</td><td>$5,66B</td><td>$3,17B</td><td>$9,49B / $32,05B</td><td>$43,88B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','elv-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','elv-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của Elevance Health bắt nguồn từ lợi thế quy mô địa phương và tài sản vô hình độc đáo: giấy phép sử dụng thương hiệu Blue Cross and Blue Shield tại 14 bang (bao gồm các thị trường lớn như California, New York, Georgia, Indiana, Virginia). Độ phủ thành viên dày đặc tại các bang cốt lõi tạo cho ELV quyền thương lượng giá dịch vụ y tế vượt trội với các hệ thống bệnh viện địa phương mà các đối thủ nhỏ khó sao chép. Bên cạnh đó, hệ sinh thái tích hợp dọc Carelon (quản lý dược phẩm chuyên khoa CarelonRx, dịch vụ hậu cấp cứu, sức khỏe hành vi và dữ liệu lâm sàng HealthOS) giúp giữ lại giá trị trong chuỗi cung ứng và đa dạng hóa nguồn tiền không bị giới hạn bởi trần MLR bảo hiểm.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Elevance Health là một &#x27;Stalwart&#x27; điển hình trong nhóm phòng thủ y tế: doanh thu đã chạm ngưỡng $201,8 tỷ khiến tốc độ tăng trưởng doanh thu thuần chậm lại (+1,4% YoY do ảnh hưởng thanh lọc Medicaid), nhưng lợi nhuận EPS có thể tăng trưởng 10% - 14%/năm nhờ tái định phí bảo hiểm, mở rộng dịch vụ Carelon biên cao và mua lại cổ phiếu đều đặn. Tại 12,72x Forward P/E, cổ phiếu đang ở vùng định giá chiết khấu so với lịch sử của một Blue Chip bảo hiểm, miễn là giai đoạn đáy biên lợi nhuận 2025 - đầu 2026 không kéo dài thành suy giảm cấu trúc.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>CEO Gail Boudreaux (64 tuổi, tổng thù lao $4,94 triệu) cùng CFO trẻ tuổi Mark Bradley Kaye (45 tuổi, $2,01 triệu) và đội ngũ điều hành mảng thương mại/chính phủ (Kendrick, Norwood) đã kiên định tái định vị công ty từ Anthem thành Elevance Health từ 2022 để nhấn mạnh vai trò nền tảng sức khỏe toàn diện qua Carelon. Khả năng tái đầu tư thông qua thâu tóm chiến lược các nhà thuốc chuyên khoa, dịch vụ chăm sóc tại nhà và hạ tầng dữ liệu HealthOS đang tạo đòn bẩy lợi nhuận tốt hơn mảng bảo hiểm thuần túy. Sự thẳng thắn của ban lãnh đạo trong việc cảnh báo sớm tác động acuity Medicaid trong giai đoạn 2024 - 2025 cho thấy kỷ luật quản trị rủi ro đáng tin cậy.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta chỉ 0,63, Elevance Health ít nhạy cảm với chu kỳ tiêu dùng ngắn hạn, nhưng lại chịu tác động trực tiếp từ chu kỳ chính trị và chính sách tài khóa y tế Mỹ. Môi trường lãi suất duy trì ở mức cao thực chất có mặt tích cực đối với doanh nghiệp nắm danh mục đầu tư thu nhập cố định từ tiền nổi bảo hiểm (float) lên tới hàng chục tỷ USD, giúp thu nhập đầu tư tài chính (net investment income) bù đắp một phần áp lực chi phí y tế. Ngược lại, rủi ro thắt chặt ngân sách liên bang đối với Medicaid/ACA hoặc siết tỷ lệ định giá Medicare Advantage của CMS là biến số vĩ mô trọng yếu nhất cần phòng vệ.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Với bảng cân đối quy mô vốn chủ sở hữu $44,68 tỷ, tỷ lệ chi trả cổ tức thận trọng chỉ 29,17% và tính thiết yếu của dịch vụ bảo hiểm y tế, rủi ro phá sản hay mất khả năng thanh toán gần như bằng không. Khoảng trống cho sai số của cổ đông nằm ở việc mua tại vùng định giá 12,7x Forward P/E thay vì đuổi giá lúc hưng phấn, nhưng nhà đầu tư cần chuẩn bị tâm lý cho các nhịp điều chỉnh mạnh 15% - 25% mỗi khi một đối thủ lớn (như UnitedHealth hoặc Humana) phát cảnh báo về chi phí y tế tăng đột biến (utilization spike).
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Đội ngũ lãnh đạo giàu kinh nghiệm dẫn dắt bởi Chủ tịch kiêm CEO Gail Koziara Boudreaux (64 tuổi, tổng thù lao $4,94 triệu), EVP &amp; CFO Mark Bradley Kaye (45 tuổi, $2,01 triệu), Cố vấn đặc biệt Peter David Haytaian (55 tuổi, $2,06 triệu), EVP phụ trách Khối Thương mại &amp; Đặc biệt Charles Morgan Kendrick Jr. (59 tuổi, $1,91 triệu) và EVP phụ trách Phúc lợi Y tế Felicia Farr Norwood (65 tuổi, $2,03 triệu). Mức thù lao điều hành hợp lý so với quy mô doanh thu $202 tỷ. Dù sở hữu nội bộ thấp (0,22%), ban lãnh đạo duy trì kỷ luật phân bổ vốn cân bằng giữa M&amp;A mở rộng Carelon, trả cổ tức ổn định (lợi suất 1,79%, payout 29,17%) và mua lại cổ phiếu quỹ bằng dòng tiền tự do HoldCo.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Ms. Gail Koziara Boudreaux</strong></td><td>President, CEO &amp; Director</td><td>64</td><td>$4,9M</td></tr><tr><td><strong>Mr. Mark Bradley Kaye</strong></td><td>Executive VP &amp; CFO</td><td>45</td><td>$2,0M</td></tr><tr><td><strong>Mr. Peter David Haytaian Esq.</strong></td><td>Special Advisor</td><td>55</td><td>$2,1M</td></tr><tr><td><strong>Mr. Charles Morgan Kendrick Jr.</strong></td><td>EVP and President of Commercial &amp; Specialty Health Benefits</td><td>59</td><td>$1,9M</td></tr><tr><td><strong>Ms. Felicia Farr Norwood</strong></td><td>Executive VP &amp; Chief Health Benefits Officer</td><td>65</td><td>$2,0M</td></tr><tr><td><strong>Mr. Scott Wayne Anglin</strong></td><td>SVP, Treasurer &amp; Chief Investment Officer</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T02:12:35</strong> (TIKR): Humana Soars 5% as BofA Says 2028 Outlook Could Rise Ahead of Investor Update</li><li><strong>2026-12-02T21:15:10</strong> (Simply Wall St.): 3 Large Cap Value Stocks That Look Better As Rates Stay Higher</li><li><strong>2026-12-02T14:53:41</strong> (TIKR): 6 Big Funds Bought Elevance Health Last Quarter, While 15 Sold. Who’s Right?</li><li><strong>2026-12-02T07:01:28</strong> (Barchart): Do Wall Street Analysts Like Elevance Health Stock?</li><li><strong>2026-12-01T13:35:57</strong> (Barchart): Is Elevance Health Stock Outperforming the S&amp;P 500?</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Khối tổ chức nắm giữ tới 94,0% cổ phần, có sự phân hóa nhẹ giữa nhóm chỉ số/giá trị mua thêm và một số quỹ chủ động hạ tỷ trọng</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">94,00%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,22%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock Inc. (9,04%, 19,52 triệu CP, +2,81%) và Vanguard Capital Management (6,40%, 13,82 triệu CP, -1,67%) dẫn đầu trong 2.209 định chế.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>9,04%</strong></td><td>19,52M cp</td><td>$7,52B</td><td class="text-pos">+2,81% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,40%</strong></td><td>13,82M cp</td><td>$5,33B</td><td class="text-neg">-1,67% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,86%</strong></td><td>10,49M cp</td><td>$4,04B</td><td class="text-pos">+0,64% (2026-09-30)</td></tr><tr><td><strong>Wellington Management Group, LLP</strong></td><td><strong>3,94%</strong></td><td>8,52M cp</td><td>$3,28B</td><td class="text-neg">-7,57% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>2,87%</strong></td><td>6,20M cp</td><td>$2,39B</td><td class="text-neg">-0,16% (2026-09-30)</td></tr><tr><td><strong>Sanders Capital, LLC</strong></td><td><strong>2,70%</strong></td><td>5,83M cp</td><td>$2,25B</td><td class="text-pos">+0,10% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,41%</strong></td><td>5,22M cp</td><td>$2,01B</td><td class="text-pos">+0,98% (2026-09-30)</td></tr><tr><td><strong>Invesco Ltd.</strong></td><td><strong>2,35%</strong></td><td>5,07M cp</td><td>$1,95B</td><td class="text-pos">+19,70% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','elv-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','elv-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,10% (6,70M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,56% (5,54M cp)</li><li><strong>VANGUARD WINDSOR FUNDS-Vanguard Windsor II Fund:</strong> 1,41% (3,04M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,34% (2,89M cp)</li><li><strong>First Eagle Funds-First Eagle Global Fund:</strong> 1,32% (2,84M cp)</li><li>Tại kỳ báo cáo 30/09/2026, dòng tiền tổ chức lớn có sự luân chuyển rõ rệt: BlackRock tăng thêm +2,81% (+534 nghìn CP), Invesco Ltd. mua mạnh +19,70% lên 5,07 triệu CP, Geode tăng +0,98% và State Street tăng +0,64%.</li><li>Ở chiều ngược lại, các quỹ chủ động có động thái chốt lời hoặc giảm rủi ro ngành y tế: Wellington Management giảm -7,57% (-698 nghìn CP), Harris Associates giảm -2,96% và Vanguard Windsor II Fund giảm -7,56% (tại 31/07/2026).</li><li>Các quỹ giá trị dài hạn như First Eagle Investment Management (1,94%, +0,25%) và Sanders Capital (2,70%, +0,10%) tiếp tục giữ vững vị thế cốt lõi.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Tỷ lệ sở hữu định chế 94,0% tạo thanh khoản sâu và tính ổn định cao, nhưng sự giằng co giữa bên mua giá trị (Invesco, BlackRock) và bên hạ tỷ trọng (Wellington, Harris) phản ánh tâm lý chờ đợi xác nhận rõ ràng hơn về chu kỳ lợi nhuận Medicaid 2027.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp mô hình DCF (WACC 8,5%, tăng trưởng vĩnh viễn 2,5%, biên EBIT chuẩn hóa 4,5% trên doanh thu nền $201,83 tỷ) với định giá mục tiêu 14,5x P/E chuẩn hóa (chiết khấu nhẹ so với trung bình đồng thuận $482,38 do bất định chính sách Medicaid/CMS).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="605.5" step="0.1" value="201.83" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="201.83" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="4.5" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="4.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="22.5" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="22.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="14.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="14.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="5.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="5.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="108.0" max="324.1" step="1" value="216.1" /><input type="number" class="sim-num" id="num-sh" step="1" value="216.1" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 7,09B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$310,00</span><span class="scen-delta">-19,6% vs. $385,39</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Tình trạng lạm phát chi phí khám chữa bệnh ngoại trú/nội trú kéo dài và chính quyền các bang tiếp tục chậm cập nhật biểu phí Medicaid tương xứng với mức độ nặng của bệnh nhân; biên EBIT bị ghìm quanh 3,4% - 3,5% và thị trường nén định giá về ~11x EPS suy giảm (~$28).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo Q4/2026 hoặc Q1/2027 công bố MLR vượt dự báo và hạ triển vọng EPS năm 2027.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất trượt xuống dưới 3,5% hoặc khoản phải thu tiếp tục tăng nhanh gấp 3 lần tốc độ tăng doanh thu.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$445,00</span><span class="scen-delta">+15,5% vs. $385,39</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Các đợt tái đàm phán biểu phí Medicaid từng bước bù đắp chi phí thực tế trong năm 2027, mảng Thương mại giữ vững kỷ luật giá và Carelon đóng góp tích cực giúp biên EBIT phục hồi về mức 4,5%; cổ phiếu được định giá lại về ~14,5x Forward EPS (~$30,7).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Kết quả Q4/2026 cho thấy kiểm soát tốt mùa vụ cao điểm cuối năm kèm hướng dẫn tăng trưởng EPS 2027 đạt 10% - 12%.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT TTM mở rộng lên trên 4,3% và OCF quay lại quỹ đạo &gt;= $8 tỷ/năm.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$515,00</span><span class="scen-delta">+33,6% vs. $385,39</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chu kỳ phí Medicaid đảo chiều thuận lợi sớm hơn dự kiến kết hợp với bùng nổ hợp đồng bên thứ ba của CarelonRx/Carelon Services, đưa biên EBIT quay lại vùng 5,0%+ và EPS vượt $34; bội số phục hồi lên ~15x P/E tiệm cận vùng mục tiêu cao của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố hợp đồng khách hàng lớn cho nền tảng Carelon và nâng dự báo biên lợi nhuận phân khúc Health Benefits.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Tăng trưởng doanh thu quay lại mức &gt;= 6% YoY kèm biên EBIT duy trì &gt;= 4,8%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$428,75</strong>
+              <span>25% × $310,00 + 50% × $445,00 + 25% × $515,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $385,39</small>
+              <strong class="text-pos">+11,3%</strong>
+              <span>Base Upside: +15,5% | Bear Downside: -19,6%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,79x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$340 - $385 (vùng tích lũy hợp lý quanh 11x - 13x Forward P/E khi thị trường phản ánh bi quan độ trễ Medicaid).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$390 - $460 (nắm giữ theo dõi tiến độ phục hồi biên EBIT và dữ liệu MLR hàng quý).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $495 (vượt giá mục tiêu trung vị $492 của 21 chuyên gia Phố Wall).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','elv-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','elv-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Elevance Health tại $385,39 (Forward P/E 12,72x) đạt Weighted EV $428,75 (+11,3%) và điểm trung bình 7,44/10. Đây là điểm mua tích lũy hợp lý cho chiến lược phòng thủ chất lượng cao dựa trên nhượng quyền BCBS tại 14 bang và sự phục hồi dần của biên lợi nhuận từ đáy chu kỳ Medicaid.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,4/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','elv-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','elv-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Thanh khoản tốt (Current Ratio 1,47x), nợ vay $30,76 tỷ được cân đối bởi $37,85 tỷ tiền &amp; đầu tư ngắn hạn, nhưng cần lưu ý phần lớn tiền mặt là vốn bảo chứng pháp định RBC tại các bang.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Dòng tiền tự do TTM $7,99 tỷ trên vốn hóa $83,27 tỷ cho FCF Yield gần 9,6%, song định giá cực nhạy cảm với mỗi 0,5% biến động của biên EBIT trên nền doanh thu $202 tỷ.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Chiến lược phát triển Carelon (CarelonRx, Carelon Services, HealthOS) mở ra động lực tăng trưởng không chịu trần MLR và giảm phụ thuộc vào bảo hiểm thuần túy.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Độc quyền giấy phép Blue Cross Blue Shield tại 14 bang tạo ra mật độ mạng lưới bệnh viện và nguồn tiền nổi (float) khó bị xói mòn.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Mô hình tích hợp bảo hiểm + PBM + dịch vụ lâm sàng có tính cộng hưởng tốt, nhưng cần tránh chủ quan trước rủi ro quy định trần phí và giám sát PBM của chính phủ.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Stalwart phòng thủ ở mức 12,72x Forward P/E với EPS Q3 đang hồi phục +17,9% YoY sau giai đoạn đáy chu kỳ Medicaid.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Beta thấp (0,63) và thu nhập từ danh mục trái phiếu hưởng lợi khi lãi suất cao, nhưng rủi ro ngân sách Medicaid và quy định CMS luôn là ẩn số chính trị.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Vốn chủ sở hữu $44,68 tỷ và tỷ lệ chi trả cổ tức chỉ 29% tạo biên an toàn sinh tồn vững chắc, phù hợp cho nhà đầu tư chịu được nhịp biến động ngắn hạn theo tin ngành y tế.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, ELV giao dịch tại $385,39 (vốn hóa $83,27 tỷ), Forward P/E 12,72x, EV/EBITDA 8,72x và cổ tức 1,79%, thấp hơn giá mục tiêu thấp nhất ($406,00) trong số 21 chuyên gia Phố Wall.</li>
+<li>Doanh thu TTM đạt $201,83 tỷ (+1,4% YoY); Q3/2026 ghi nhận EBIT $2,15 tỷ (+22,5% YoY so với Q3/2025) và lợi nhuận ròng $1,37 tỷ (+14,8% YoY), đưa biên EBIT hồi phục từ 3,46% lên 4,19%.</li>
+<li>Số liệu 4 quý gần nhất thể hiện rõ tính mùa vụ ngành bảo hiểm y tế: biên EBIT giảm sâu xuống 1,17% ở Q4/2025 (đỉnh sử dụng dịch vụ), bật lên 5,30% ở Q1/2026 (đầu năm đặt lại deductible) và hạ dần về 4,56% ở Q2 và 4,19% ở Q3.</li>
+<li>Khoản phải thu cuối Q3/2026 ở mức $10,69 tỷ (+12,1% YoY), trong khi OCF cả năm FY2025 từng giảm xuống $4,29 tỷ trước khi hồi lên $7,60 tỷ TTM.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định chính quyền các bang hoàn tất phần lớn việc điều chỉnh biểu phí Medicaid để phản ánh đúng mức độ bệnh lý cao hơn của tệp thành viên còn lại trong năm 2027.</li>
+<li>Giả định tỷ lệ sử dụng dịch vụ y tế (medical utilization) tại mảng Thương mại và Medicare Advantage không xuất hiện cú sốc tăng vọt ngoài dự toán định phí.</li>
+<li>Giả định Carelon tiếp tục giữ tăng trưởng doanh thu/lợi nhuận ổn định và không bị ảnh hưởng nặng nề bởi các dự luật cải cách PBM.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Độ trễ điều chỉnh phí Medicaid kéo dài: Nếu các bang gặp thâm hụt ngân sách và trì hoãn nâng mức chi trả bình quân đầu người, biên lợi nhuận mảng chính phủ của ELV có thể tiếp tục chịu áp lực suốt năm 2027.</li>
+<li>Rủi ro thâm hụt hoặc biến động IBNR/Risk Adjustment: Khoản phải thu $10,69 tỷ tăng nhanh hơn tốc độ doanh thu (+12,1% vs +1,4% YoY) là tín hiệu cần cảnh giác về chất lượng dòng tiền thu hồi.</li>
+<li>Sức ép chính sách liên bang lên CarelonRx và Medicare Advantage: Các quy định mới của CMS về tỷ lệ thanh toán/xếp hạng sao Medicare Advantage hoặc siết minh bạch chiết khấu PBM có thể làm giảm biên lợi nhuận phân khúc Carelon.</li>
+<li>Tiền mặt trên bảng cân đối không hoàn toàn tự do: Phần lớn trong $37,85 tỷ tiền và đầu tư ngắn hạn là dự phòng pháp định bị khóa tại các công ty bảo hiểm bang, hạn chế tốc độ đòn bẩy mua lại cổ phiếu nếu lợi nhuận hoạt động sụt giảm.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Biên EBIT hợp nhất giảm trở lại dưới 3,5% trong hai quý liên tiếp ngoài yếu tố mùa vụ Q4 hoặc công ty phải trích lập bổ sung dự phòng bồi thường IBNR bất thường.</li>
+<li>Dòng tiền hoạt động (OCF) TTM rơi xuống dưới $5,0 tỷ do khoản phải thu từ bang và ACA Risk Adjustment tiếp tục phình to.</li>
+<li>Tăng trưởng lợi nhuận mảng CarelonRx/Carelon Services đảo chiều âm do mất hợp đồng lớn hoặc bị quy định mới của Quốc hội Mỹ xóa bỏ mô hình thu phí PBM.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với giám đốc tài chính bệnh viện tại các bang lõi của BCBS (California, Georgia, Indiana): Xu hướng sử dụng dịch vụ ngoại trú, phẫu thuật tự chọn và chi phí thuốc chuyên khoa trong nửa cuối năm 2026 đang tăng tốc hay đã ổn định?</li>
+<li>Phỏng vấn chuyên gia định phí bảo hiểm (health actuary) về tiến độ đàm phán biểu phí Medicaid năm tài chính 2027 tại các bang lớn: Tỷ lệ tăng phí đã bù đắp đủ khoảng trống rủi ro hậu redetermination chưa?</li>
+<li>Khảo sát các nhà quản lý nhân sự doanh nghiệp (HR benefits buyers) sử dụng gói Anthem/CarelonRx: Mức độ hài lòng với nền tảng HealthOS và lý do giữ hợp đồng hay cân nhắc chuyển sang đối thủ (UnitedHealth, Cigna)?</li>
+<li>Hỏi chuyên gia pháp lý bảo hiểm bang về biên độ vốn pháp định RBC hiện tại của các công ty con Elevance: Khả năng chia cổ tức từ công ty bảo hiểm lên HoldCo trong năm 2027 có bị thắt chặt không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "elv", "symbol": "ELV", "currency": "USD", "finCurrency": "USD", "price": 385.3874, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 50711000000.0, "oi": 1757000000.0, "ni": 1189000000.0, "ocf": 1135000000.0, "fcf": 775000000.0}, {"label": "12/2025", "rev": 49747000000.0, "oi": 581000000.0, "ni": 547000000.0, "ocf": 84000000.0, "fcf": -209000000.0}, {"label": "03/2026", "rev": 50181000000.0, "oi": 2661000000.0, "ni": 1764000000.0, "ocf": 4332000000.0, "fcf": 4097000000.0}, {"label": "06/2026", "rev": 50474000000.0, "oi": 2301000000.0, "ni": 1463000000.0, "ocf": 1913000000.0, "fcf": 1626000000.0}, {"label": "09/2026", "rev": 51429000000.0, "oi": 2152000000.0, "ni": 1365000000.0, "ocf": 1267000000.0, "fcf": 1000000000.0}], "annuals": [{"label": "FY22", "rev": 156595000000.0, "fcf": 7247000000.0, "cash": 7387000000.0, "debt": 24114000000.0}, {"label": "FY23", "rev": 171340000000.0, "fcf": 6765000000.0, "cash": 6526000000.0, "debt": 25120000000.0}, {"label": "FY24", "rev": 176810000000.0, "fcf": 4552000000.0, "cash": 8288000000.0, "debt": 31232000000.0}, {"label": "FY25", "rev": 199125000000.0, "fcf": 3174000000.0, "cash": 9491000000.0, "debt": 32046000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 9.04, "chg": 2.81}, {"name": "Vanguard Capital Managem", "pct": 6.4, "chg": -1.67}, {"name": "State Street Corporation", "pct": 4.86, "chg": 0.64}, {"name": "Wellington Management Gr", "pct": 3.94, "chg": -7.57}, {"name": "Vanguard Portfolio Manag", "pct": 2.87, "chg": -0.16}, {"name": "Sanders Capital, LLC", "pct": 2.7, "chg": 0.1}], "instPctStr": "94,00%", "insiderPctStr": "0,22%", "scenarios": {"price": 385.3874, "bear": {"price": 310.0, "prob": 25}, "base": {"price": 445.0, "prob": 50}, "bull": {"price": 515.0, "prob": 25}, "ev": 428.75, "upside": 11.3}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 7.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 8.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 7.5}], "avgScore": 7.4, "simDefaults": {"price": 385.39, "shares": 216.06, "rev": 201.83, "growth": 5.0, "ebit": 4.5, "tax": 22.5, "pe": 14.5, "wacc": 8.5, "termG": 2.5, "netCash": 7.09, "fxToTrade": 1.0, "bearPrice": 310.0, "basePrice": 445.0, "bullPrice": 515.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "elv", "fetchedAtCET": "03/12/2026 19:43 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "elv", "ticker": "ELV", "symbol": "ELV", "exchange": "NYSE", "currency": "USD", "price": 384.68, "prevClose": 384.12, "changeAbs": 0.56, "changePct": 0.15, "quoteEpoch": 1796323406, "quoteTimeCET": "03/12/2026 19:43 CET", "quoteTimeLocal": "03/12/2026 13:43 EST", "quoteHourLocal": "13:43 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 274.84, "week52High": 450.69, "basePrice": 385.3874, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.18}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

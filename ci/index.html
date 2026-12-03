@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Cigna Group (CI): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">The Cigna Group (CI) · Y tế &amp; Dược phẩm</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>THE CIGNA GROUP (NYQ: CI): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Cỗ máy tạo $8,19 tỷ dòng tiền tự do (FCF Yield 11,6%) trên nền doanh thu $286,32 tỷ đang giao dịch sát đáy 52 tuần tại 8,03x Forward P/E, khi Phố Wall chiết khấu sâu rủi ro siết minh bạch chiết khấu PBM đối với Evernorth và áp lực bồi thường stop-loss Q3.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="ci">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: CI)</div>
+      <div class="mpb-v"><span id="mpb-price">$267,71</span><span id="mpb-chg" class="mpb-pill neg">-$0,32 / -0,12%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $268,03</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:43 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:43 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$257,85 - $318,05</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:43 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$267,37 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">CI: $267,37 · Vốn hóa $70,45B</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Quản lý Phúc lợi Dược phẩm (Evernorth PBM / Specialty Pharmacy) &amp; Bảo hiểm Y tế Thương mại/Stop-Loss</span> <span class="chip">8 Huyền thoại: 7,0/10</span> <span class="chip">EV Trọng số: $306,25 (+14,5%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $267,37 / $70,45 tỷ</span> <span class="chip">P/E Trailing / Forward: 11,79x / 8,03x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $286,32 tỷ / +5,6% YoY</span> <span class="chip">Dòng tiền tự do (FCF): $8,19 tỷ (TTM yf) / $8,27 tỷ (4Q OCF-CapEx)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: The Cigna Group vận hành hai trụ cột bổ trợ nhau là Evernorth Health Services (quản lý phúc lợi dược phẩm PBM Express Scripts, nhà thuốc chuyên khoa Accredo và giao thuốc tận nhà) và Cigna Healthcare (bảo hiểm y tế doanh nghiệp chủ yếu theo mô hình ASO thu phí quản trị, bảo hiểm stop-loss và y tế quốc tế, sau khi công ty thu hẹp/thoái mảng Medicare Advantage để tránh biến động chính phủ). Nhờ các hợp đồng PBM quy mô lớn (bao gồm hợp đồng Centene), doanh thu nhảy vọt từ $194,10 tỷ (FY2023) lên $273,85 tỷ (FY2025) và $286,32 tỷ TTM (+5,6% YoY trong Q3/2026). Tuy nhiên, trong Q3/2026, EBIT giảm -10,1% YoY về $2,11 tỷ (biên 2,87%) và lợi nhuận ròng giảm -22,8% YoY về $1,44 tỷ do áp lực chi phí y tế mảng stop-loss/thương mại và chi phí chuyển đổi danh mục PBM.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Với dòng tiền tự do TTM đạt $8,19 tỷ (tỷ suất FCF Yield lên tới 11,6% trên vốn hóa $70,45 tỷ) và ROE đạt 15,65%, cổ phiếu đang giao dịch sát đáy 52 tuần ($267,37 vs $257,85) ở mức chỉ 8,03x Forward P/E, thấp hơn đáng kể so với giá mục tiêu thấp nhất của 25 chuyên gia Phố Wall ($304,00). Lý do chiết khấu sâu nằm ở rủi ro chính trị đối với Evernorth PBM (dự luật minh bạch giá thuốc, cấm giữ chiết khấu rebate và chênh lệch spread pricing của Quốc hội Mỹ và FTC) cộng thêm đòn bẩy nợ ròng $23,85 tỷ. Weighted EV đạt $306,25 (+14,5%), phản ánh cơ hội giá trị có kỷ luật nếu ban lãnh đạo chuyển hóa thành công mô hình PBM sang thu phí minh bạch.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Y tế &amp; Dược phẩm</strong> · Sub-sector: <strong>Quản lý Phúc lợi Dược phẩm (Evernorth PBM / Specialty Pharmacy) &amp; Bảo hiểm Y tế Thương mại/Stop-Loss</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $344,40, High: $400,00, Low: $304,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Rủi ro Pháp lý &amp; Minh bạch Chiết khấu Evernorth PBM</strong></td><td>DT TTM $286,32 tỷ (+5,6% YoY) | Biên gộp hợp nhất 9,09% | Hàng tồn kho dược phẩm $5,56 tỷ</td><td>Tỷ trọng lợi nhuận từ phí dịch vụ cố định &amp; thuốc chuyên khoa (Accredo/Biosimilars) vs spread pricing</td><td class="text-neg">Evernorth đóng góp quy mô doanh thu khổng lồ với biên gộp ~8,6% - 9,1%, nhưng lại là tâm điểm điều tra của FTC và dự luật cải cách PBM tại Quốc hội Mỹ nhằm ép minh bạch 100% rebate và xóa bỏ spread pricing.</td></tr><tr><td><strong>MLR Thương mại, Stop-Loss &amp; Mùa vụ Quý</strong></td><td>Biên EBIT quý: Q4/25 (2,78%) -&gt; Q1/26 (3,16%) -&gt; Q2/26 (3,37%) -&gt; Q3/26 (2,87%)</td><td>MLR mảng thương mại/stop-loss ổn định quanh ~81% - 83%; Combined Ratio &lt;= 95%</td><td class="text-warn">Do đa số khách hàng doanh nghiệp lớn dùng gói tự bảo hiểm (ASO) nên Cigna ít chịu rủi ro Medicaid/ACA như CNC, nhưng các hợp đồng stop-loss (bảo hiểm vượt ngưỡng) vẫn chịu áp lực khi chi phí điều trị ung thư/thuốc GLP-1 tăng mạnh trong Q3/2026.</td></tr><tr><td><strong>Cơ cấu SG&amp;A / Đòn bẩy Vận hành &amp; Tác động Lợi nhuận Ròng</strong></td><td>Biên EBIT TTM 3,79% | Q3/26 EBIT -10,1% YoY | LN ròng -22,8% YoY</td><td>Tối ưu SG&amp;A dưới 6% doanh thu tổng nhờ quy mô xử lý đơn thuốc PBM</td><td class="text-warn">Biên lợi nhuận hoạt động Q3/2026 giảm từ 3,37% xuống 2,87% cho thấy chi phí đầu tư công nghệ, vận hành chuỗi cung ứng chuyên khoa và áp lực bồi thường y tế tạm thời lấn át hiệu ứng quy mô doanh thu.</td></tr><tr><td><strong>Dòng tiền Tự do HoldCo vs Vốn Pháp định &amp; Tồn kho Dược phẩm</strong></td><td>OCF TTM $9,43 tỷ | FCF TTM $8,19 tỷ (11,6% Yield) | Phải thu $31,49 tỷ</td><td>Tỷ lệ chuyển đổi FCF/NI &gt;= 100% và không bị khóa quá nhiều ở vốn pháp định bảo hiểm</td><td class="text-pos">Lợi thế cấu trúc lớn nhất của Cigna so với ELV hay CNC là phần lớn dòng tiền đến từ Evernorth PBM và phí ASO không bị khóa trong quỹ dự phòng RBC bảo hiểm bang, giúp công ty thoải mái chia cổ tức 2,31% và mua lại cổ phiếu mạnh tay.</td></tr><tr><td><strong>Thanh khoản Ngắn hạn &amp; Đòn bẩy Nợ (Current Ratio &lt; 1,0x)</strong></td><td>Nợ ròng $23,85 tỷ | Current Ratio 0,84x | Quick Ratio 0,69x | Debt/Equity 71,23%</td><td>Current Ratio &gt;= 1,0x; Nợ ròng/EBITDA &lt;= 2,0x (hiện tại ~1,87x)</td><td class="text-warn">Current Ratio dưới 1,0x là điểm trừ kỹ thuật theo chuẩn Graham do nghĩa vụ hoàn trả chiết khấu (rebate payables) và công nợ nhà thuốc ngắn hạn lớn, đòi hỏi kỷ luật tái cấp vốn nợ $31,14 tỷ chặt chẽ.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Khác với các hãng bảo hiểm thuần Medicaid/ACA (như Centene) hay bảo hiểm y tế truyền thống (như Elevance), The Cigna Group đại diện cho mô hình &#x27;PBM-First Managed Care&#x27;: phần lớn doanh thu $286 tỷ đến từ Evernorth Health Services (Express Scripts, nhà thuốc chuyên khoa Accredo và GPO đàm phán giá thuốc Ascent), trong khi mảng bảo hiểm Cigna Healthcare chủ yếu phục vụ khối doanh nghiệp lớn (Employer/ASO) kết hợp bảo hiểm vượt ngưỡng (stop-loss) và rút khỏi phần lớn rủi ro Medicare Advantage. Ưu điểm tài chính vượt trội của cấu trúc này là vốn pháp định bị khóa (statutory RBC) thấp hơn nhiều so với đối thủ, cho phép tỷ lệ chuyển đổi dòng tiền tự do HoldCo đạt $8,19 tỷ/năm (FCF Yield 11,6%). Tuy nhiên, gót chân Achilles của toàn phân ngành PBM hiện nay là áp lực chính trị lưỡng đảng tại Mỹ: mô hình tạo lợi nhuận từ giữ lại một phần chiết khấu của hãng dược (rebate retention), chênh lệch giá thanh toán giữa nhà bảo hiểm và hiệu thuốc bán lẻ (spread pricing), cũng như vai trò độc quyền thuốc chuyên khoa của Accredo đang đối mặt với các dự luật buộc minh bạch 100% (pass-through rebates) và tách rời PBM khỏi chuỗi nhà thuốc. Đồng thời, tính mùa vụ của Cigna có nét riêng: Q4 thường ghi nhận dòng tiền OCF đột biến (như Q4/2025 đạt $6,15 tỷ) do chu kỳ thanh toán chiết khấu dược phẩm cuối năm, trong khi mảng bảo hiểm stop-loss chịu áp lực bồi thường dồn về nửa cuối năm khi các doanh nghiệp vượt ngưỡng chi phí tự giữ (attachment point).</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>11,8x / 8,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>7,5x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,63x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>15,6%</strong><span>ROA: 4,3%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$7,30B</strong><span>Nợ: $31,14B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>71,2%</strong><span>Current Ratio: 0,84x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại ngày 30/09/2026, bảng cân đối kế toán của Cigna cho thấy cấu trúc vốn khá căng về thanh khoản ngắn hạn so với các đối thủ cùng ngành: tiền mặt đạt $6,19 tỷ ($7,30 tỷ theo dữ liệu tổng hợp TTM), trong khi tổng nợ vay lên tới $31,14 tỷ (nợ ròng $23,85 tỷ, Debt/Equity 71,23% trên vốn chủ sở hữu $43,38 tỷ). Hệ số thanh toán hiện hành Current Ratio chỉ đạt 0,84x và Quick Ratio là 0,69x, một phần do đặc thù kế toán PBM ghi nhận khoản phải thu ($31,49 tỷ) và hàng tồn kho thuốc chuyên khoa ($5,56 tỷ) đối ứng với khoản phải trả nhà thuốc và rebate cho khách hàng rất lớn. Với Nợ ròng/EBITDA ở mức ~1,87x, Cigna vẫn kiểm soát được nghĩa vụ nợ nhờ dòng tiền ổn định, nhưng đây không phải bảng cân đối &#x27;pháo đài tiền mặt&#x27; theo tiêu chuẩn Graham.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu tạo tiền của Cigna có chất lượng rất ấn tượng tính trên chu kỳ cả năm nhưng biến động mạnh giữa các quý do chu kỳ thanh toán PBM: OCF TTM đạt $9,43 tỷ với CapEx chỉ ~$1,16 tỷ (0,4% doanh thu), mang về FCF $8,19 tỷ - $8,27 tỷ (vượt xa lợi nhuận ròng TTM ~$5,99 tỷ). Đáng chú ý, trong Q2/2026 OCF âm -$421 triệu trước khi bật lại +$2,57 tỷ ở Q3/2026 và từng vọt lên +$6,15 tỷ ở Q4/2025 nhờ chu kỳ thu/chi chiết khấu thuốc. Điểm cần soi kỹ là đà giảm lợi nhuận cốt lõi trong Q3/2026: dù doanh thu tăng +5,6% YoY lên $73,40 tỷ, EBIT giảm -10,1% YoY còn $2,11 tỷ (biên 2,87%) và lợi nhuận ròng giảm -22,8% YoY còn $1,44 tỷ, cho thấy áp lực bồi thường stop-loss và đầu tư giữ khách hàng PBM đang bào mòn biên lợi nhuận.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Tại mức giá $267,37 (Forward P/E 8,03x), thị trường đang chiết khấu như thể lợi nhuận của Cigna sẽ suy giảm vĩnh viễn. Trong mô hình DCF (WACC 9,0%, tăng trưởng vĩnh viễn 2,2%, doanh thu nền $286,32 tỷ), biến số nhạy cảm nhất là biên EBIT hợp nhất và tốc độ xói mòn biên lợi nhuận PBM do luật mới. Nếu biên EBIT duy trì được quanh 3,7% - 3,8% (chuyển sang thu phí minh bạch), giá trị hợp lý đạt trên $320 ngay cả khi tăng trưởng chậm lại; ngược lại, nếu luật PBM liên bang cắt bỏ hoàn toàn nguồn thu từ rebate/spread khiến biên EBIT rơi về 2,7% - 2,9%, cổ phiếu có thể kẹt ở vùng $215 - $230.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$69,52B</td><td>8,8%</td><td>$2,35B (3,4%)</td><td class="text-pos">$1,87B</td><td>$3,42B</td><td>$3,14B</td></tr><tr><td><strong>12/2025</strong></td><td>$72,13B</td><td>8,4%</td><td>$2,01B (2,8%)</td><td class="text-pos">$1,23B</td><td>$6,15B</td><td>$5,83B</td></tr><tr><td><strong>03/2026</strong></td><td>$68,29B</td><td>9,2%</td><td>$2,16B (3,2%)</td><td class="text-pos">$1,65B</td><td>$1,13B</td><td>$864,0M</td></tr><tr><td><strong>06/2026</strong></td><td>$71,40B</td><td>8,8%</td><td>$2,40B (3,4%)</td><td class="text-pos">$1,66B</td><td>-$421,0M</td><td>-$718,0M</td></tr><tr><td><strong>09/2026</strong></td><td>$73,40B</td><td>8,6%</td><td>$2,11B (2,9%)</td><td class="text-pos">$1,44B</td><td>$2,57B</td><td>$2,29B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','ci-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','ci-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$179,36B</td><td>$7,29B</td><td>$6,70B</td><td>$7,36B</td><td>$5,92B / $31,09B</td><td>$44,67B</td></tr><tr><td><strong>FY 2023</strong></td><td>$194,10B</td><td>$7,37B</td><td>$5,16B</td><td>$10,24B</td><td>$7,82B / $30,93B</td><td>$46,22B</td></tr><tr><td><strong>FY 2024</strong></td><td>$246,15B</td><td>$8,44B</td><td>$3,43B</td><td>$8,96B</td><td>$7,55B / $31,97B</td><td>$41,03B</td></tr><tr><td><strong>FY 2025</strong></td><td>$273,85B</td><td>$8,15B</td><td>$5,96B</td><td>$8,39B</td><td>$7,68B / $31,46B</td><td>$41,71B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','ci-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','ci-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Lợi thế cạnh tranh của Cigna nằm ở quy mô xử lý đơn thuốc hàng đầu nước Mỹ qua Express Scripts, năng lực phân phối thuốc sinh học phức tạp/chi phí cao qua Accredo (mảng có rào cản lâm sàng và hậu cần lạnh rất cao) và mối quan hệ sâu với khối doanh nghiệp lớn tự bảo hiểm (ASO). Điều này giúp ROE đạt 15,65%, cao nhất trong ba doanh nghiệp cùng sóng (ELV 11,48%, CNC 6,74%). Tuy nhiên, tính bền vững của con hào PBM đang bị thử thách trực diện bởi cơ quan chống độc quyền FTC và Quốc hội Mỹ, vì phần lợi nhuận đến từ cơ chế giá mờ và chiết khấu hãng dược không còn được bảo vệ về mặt chính trị.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Cigna là một &#x27;Stalwart&#x27; dòng tiền khổng lồ đang bị thị trường định giá như doanh nghiệp gặp khủng hoảng cấu trúc ở mức 8,03x Forward P/E và FCF Yield 11,6%. Việc công ty chủ động rời bỏ cuộc chiến biên lợi nhuận thấp ở Medicare Advantage giúp hồ sơ rủi ro gọn nhẹ hơn so với đối thủ. Tuy nhiên, do quy mô doanh thu đã lên tới $286 tỷ, động lực tăng trưởng EPS chủ yếu đến từ mở rộng mảng thuốc chuyên khoa Accredo/biosimilars và dùng $8 tỷ FCF mua lại cổ phiếu ở vùng giá rẻ (giảm số lượng cổ phiếu lưu hành mạnh mỗi năm).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Cigna vừa trải qua bước chuyển giao lãnh đạo có trật tự: kiến trúc sư trưởng David Cordani (60 tuổi, tổng thù lao $5,44 triệu) chuyển sang Chủ tịch Điều hành, trao ghế Chủ tịch kiêm CEO cho Brian Case Evanko (48 tuổi, CFA, $3,28 triệu, từng phụ trách Cigna Healthcare và CFO) cùng CFO Ann M. Dennison (54 tuổi, $1,88 triệu). Ban lãnh đạo thể hiện tư duy phân bổ vốn thực dụng khi tránh thương vụ M&amp;A rủi ro cao, bán mảng Medicare Advantage trước khi khủng hoảng chi phí y tế bùng phát và chủ động ra mắt các gói PBM minh bạch chi phí để đón đầu chính sách. Điểm cần kiểm chứng là khả năng bảo vệ biên lợi nhuận khi chuyển đổi mô hình.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta siêu thấp chỉ 0,25, cổ phiếu Cigna ít tương quan với chu kỳ kinh tế vĩ mô nói chung, nhưng cực kỳ nhạy cảm với chu kỳ chính trị và quy định chăm sóc sức khỏe tại Washington. Lạm phát giá thuốc mới (đặc biệt là nhóm GLP-1 giảm cân/tiểu đường và liệu pháp gen/ung thư đắt đỏ) vừa tạo doanh thu lớn cho Evernorth vừa làm căng thẳng ngân sách y tế của các tập đoàn khách hàng, thúc đẩy họ tìm đến các mô hình PBM cắt bỏ trung gian (như Cost Plus Drugs) hoặc gây sức ép giảm phí quản trị.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Dòng tiền tự do $8,19 tỷ/năm và tỷ lệ chi trả cổ tức chỉ 27,29% (lợi suất 2,31%) giúp Cigna có khả năng tự tài trợ trả nợ và mua cổ phiếu quỹ cực mạnh ngay cả khi tăng trưởng chậm lại. Tuy vậy, Current Ratio dưới 1,0x (0,84x) và nợ ròng $23,85 tỷ khiến công ty không có vùng đệm bảng cân đối dư dả nếu xảy ra cú sốc vốn lưu động. Về tâm lý, nhà đầu tư cầm CI phải chịu được áp lực tin tức tiêu cực liên tục từ các phiên điều trần Quốc hội Mỹ và kiện tụng FTC nhắm vào ngành PBM.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cấu trúc quản trị chuyển giao thế hệ vững chắc với Chủ tịch Điều hành David Michael Cordani (60 tuổi, $5,44 triệu), Chủ tịch kiêm CEO Brian Case Evanko C.F.A. (48 tuổi, $3,28 triệu, đã thực hiện quyền chọn $1,02 triệu), EVP &amp; CFO Ann M. Dennison (54 tuổi, $1,88 triệu), EVP Nicole Susan Jones J.D. (54 tuổi, $2,03 triệu) và Cố vấn đặc biệt F. Everett Neville (60 tuổi, $1,84 triệu). Tỷ lệ sở hữu nội bộ đạt 1,52%, cao hơn đáng kể so với mặt bằng chung các tập đoàn bảo hiểm Mỹ (ELV 0,22%, CNC 0,35%). Kỷ luật phân bổ vốn rất cao: duy trì cổ tức 2,31% với payout 27,29% và ưu tiên mua lại cổ phiếu quỹ từ dòng tiền HoldCo dồi dào.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. David Michael Cordani</strong></td><td>Executive Chairman of the Board</td><td>60</td><td>$5,4M</td></tr><tr><td><strong>Mr. Brian Case Evanko C.F.A.</strong></td><td>President, CEO &amp; Director</td><td>48</td><td>$3,3M</td></tr><tr><td><strong>Ms. Ann M. Dennison</strong></td><td>Executive VP &amp; CFO</td><td>54</td><td>$1,9M</td></tr><tr><td><strong>Ms. Nicole Susan Jones J.D.</strong></td><td>Executive Vice President, Chief Administrative Officer &amp; Chief Human Resources Officer</td><td>54</td><td>$2,0M</td></tr><tr><td><strong>Mr. F. Everett Neville</strong></td><td>Executive VP &amp; Special Advisor to the CEO</td><td>60</td><td>$1,8M</td></tr><tr><td><strong>Ms. Jamie  Kates</strong></td><td>Senior VP &amp; Tax and Global Chief Accounting Officer</td><td>45</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T13:23:13</strong> (24/7 Wall St.): Want Reliable Healthcare Dividend Income? These 4 Stocks Include 3 That Stumbled and 1 Bouncing Back</li><li><strong>2026-12-02T08:42:42</strong> (Barchart): Is Cigna Stock Underperforming the S&amp;P 500?</li><li><strong>2026-12-01T12:50:00</strong> (Zacks): CVS Expects Weak Health Services Earnings in 2027: Can Growth Return?</li><li><strong>2026-11-30T12:22:00</strong> (Zacks): Cigna Stock Trades at a Discount: Should Investors Hold or Buy?</li><li><strong>2026-11-27T16:07:26</strong> (24/7 Wall St.): Down 15% in November, Is It Time to Buy the UnitedHealth Stock Dip?</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Định chế nắm giữ 92,1% cổ phần với sự trụ cột của các quỹ giá trị lớn như Dodge &amp; Cox và Sanders Capital</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">92,09%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">1,52%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock Inc. (9,15%, 24,11 triệu CP, +2,88%) và Vanguard Capital Management (6,56%, 17,29 triệu CP, +0,08%) dẫn đầu trong 2.214 tổ chức.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>9,15%</strong></td><td>24,11M cp</td><td>$6,45B</td><td class="text-pos">+2,88% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,56%</strong></td><td>17,29M cp</td><td>$4,62B</td><td class="text-pos">+0,08% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,92%</strong></td><td>12,96M cp</td><td>$3,46B</td><td class="text-pos">+2,19% (2026-09-30)</td></tr><tr><td><strong>Dodge &amp; Cox Inc.</strong></td><td><strong>4,65%</strong></td><td>12,26M cp</td><td>$3,28B</td><td class="text-pos">+0,67% (2026-09-30)</td></tr><tr><td><strong>Sanders Capital, LLC</strong></td><td><strong>3,83%</strong></td><td>10,10M cp</td><td>$2,70B</td><td class="text-neg">-0,46% (2026-09-30)</td></tr><tr><td><strong>Massachusetts Financial Services Co.</strong></td><td><strong>3,70%</strong></td><td>9,74M cp</td><td>$2,60B</td><td class="text-neg">-6,74% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,59%</strong></td><td>6,82M cp</td><td>$1,82B</td><td class="text-pos">+8,76% (2026-09-30)</td></tr><tr><td><strong>FMR, LLC</strong></td><td><strong>2,59%</strong></td><td>6,81M cp</td><td>$1,82B</td><td class="text-neg">-15,03% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','ci-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','ci-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,18% (8,39M cp)</li><li><strong>Dodge &amp; Cox Funds-Dodge &amp; Cox Stock Fund:</strong> 3,09% (8,13M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,63% (6,93M cp)</li><li><strong>MFS SERIES TRUST I-MFS Value Fund:</strong> 1,59% (4,20M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,34% (3,53M cp)</li><li>Tại kỳ báo cáo 30/09/2026, các quỹ định chế giá trị và thụ động tiếp tục gia tăng vị thế ở vùng giá thấp: BlackRock tăng +2,88%, State Street tăng +2,19%, Geode Capital tăng +8,76% và quỹ giá trị lâu năm Dodge &amp; Cox tăng nhẹ +0,67% (nắm 4,65%).</li><li>Trong nhóm quỹ tương hỗ, Vanguard Windsor II Fund mua tăng mạnh +48,09% lên 2,87 triệu CP (tại 31/07/2026) và Dodge &amp; Cox Stock Fund tăng +1,80% (nắm 3,09%).</li><li>Ở chiều bán, áp lực chốt lời/cơ cấu danh mục tập trung tại FMR LLC (-15,03%), MFS (-6,74%, riêng MFS Value Fund giảm -18,71%) và JPMorgan (-2,75%).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Sự hiện diện bền bỉ của các quỹ đầu tư giá trị sâu (Dodge &amp; Cox, Sanders Capital, Vanguard Windsor II) quanh vùng giá sát đáy 52 tuần tạo bệ đỡ định giá tại 8x Forward P/E, đối trọng với lực bán ngắn hạn từ các quỹ lo ngại rủi ro chính sách PBM.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp mô hình DCF (WACC 9,0%, tăng trưởng vĩnh viễn 2,2%, biên EBIT 3,8%) với bội số mục tiêu thận trọng 9,5x P/E chuẩn hóa (chiết khấu mạnh so với bội số ngành y tế để phản ánh phần bù rủi ro chính trị đối với PBM và nợ ròng $23,85 tỷ).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="859.0" step="0.1" value="286.32" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="286.32" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="3.8" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="3.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="21.5" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="21.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="9.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="9.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="4.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="4.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.0" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.2" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="131.8" max="395.2" step="1" value="263.5" /><input type="number" class="sim-num" id="num-sh" step="1" value="263.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -23,85B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$225,00</span><span class="scen-delta">-15,8% vs. $267,37</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Quốc hội Mỹ thông qua đạo luật cải cách PBM hà khắc buộc xóa bỏ đồng thời spread pricing, phí quản lý dựa trên % giá niêm yết thuốc (list price) và giữ chiết khấu, trong khi bồi thường stop-loss tiếp tục leo thang; biên EBIT trượt về ~2,9% và cổ phiếu bị kẹt ở ~7,5x EPS (~$30).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Thông qua dự luật cải cách PBM liên bang với điều khoản cắt sâu lợi nhuận GPO/Ascent hoặc FTC mở rộng kiện tụng chống độc quyền.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT TTM giảm xuống dưới 3,0% hoặc mất hợp đồng PBM lớn tương đương &gt; 5% doanh thu.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$315,00</span><span class="scen-delta">+17,8% vs. $267,37</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cải cách PBM dừng ở mức yêu cầu minh bạch hóa báo cáo cho doanh nghiệp (pass-through model) mà Evernorth đã chuẩn bị sẵn; mảng thuốc chuyên khoa Accredo và biosimilars bù đắp biên lợi nhuận, mảng Cigna Healthcare tái định giá stop-loss ổn định; FCF ~$8B+/năm giúp mua lại 7%-9% cổ phiếu và định giá hồi nhẹ về ~9,5x EPS (~$33,2).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Chứng minh biên lợi nhuận Evernorth ổn định trong năm 2027 và tăng trưởng EPS trên cổ phiếu nhờ mua lại cổ phiếu quỹ mạnh mẽ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT duy trì &gt;= 3,5%, FCF &gt;= $7,5 tỷ/năm và không có sụt giảm biên lợi nhuận đột ngột tại Evernorth.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$370,00</span><span class="scen-delta">+38,4% vs. $267,37</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Áp lực lập pháp lên PBM hạ nhiệt hoặc chuyển đổi sang mô hình thu phí cố định mang lại biên lợi nhuận bền vững hơn dự kiến; làn sóng biosimilars (Humira, Stelara) bùng nổ qua Accredo thúc đẩy EBIT tăng trưởng 2 chữ số và bội số tái định giá lên ~11x EPS (~$33,6+), khớp vùng mục tiêu Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố triển vọng 2027 vượt đồng thuận và thắng thêm hợp đồng quản lý dược phẩm quy mô lớn.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>EBIT quý tăng trưởng trở lại &gt;= 10% YoY và Current Ratio cải thiện lên trên 1,0x.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$306,25</strong>
+              <span>25% × $225,00 + 50% × $315,00 + 25% × $370,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $267,37</small>
+              <strong class="text-pos">+14,5%</strong>
+              <span>Base Upside: +17,8% | Bear Downside: -15,8%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>1,12x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$240 - $270 (vùng tích lũy giá trị sâu quanh đáy 52 tuần tại 7,5x - 8,2x Forward P/E và FCF Yield &gt; 11%).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$275 - $330 (theo dõi tiến trình lập pháp PBM tại Washington và biên bồi thường mảng stop-loss).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $345 (tiệm cận vùng giá mục tiêu trung vị $346,00 của 25 chuyên gia Phố Wall).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','ci-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','ci-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>The Cigna Group tại $267,37 (Forward P/E 8,03x, FCF Yield 11,6%) đạt Weighted EV $306,25 (+14,5%) và điểm trung bình 7,00/10. Đây là cổ phiếu giá trị sâu hấp dẫn nhờ dòng tiền HoldCo tự do ít bị ràng buộc bởi vốn pháp định bảo hiểm và vị thế thuốc chuyên khoa Accredo, với điều kiện nhà đầu tư chấp nhận rủi ro lập pháp PBM và theo dõi sát nợ ròng $23,85 tỷ.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,0/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','ci-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','ci-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Định giá rất rẻ (Forward P/E 8,03x, P/B 1,63x), nhưng Current Ratio chỉ 0,84x và nợ ròng $23,85 tỷ khiến bảng cân đối thiếu khoảng trống an toàn cổ điển.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Dòng tiền tự do $8,19 tỷ tạo tỷ suất FCF Yield 11,6% hiếm thấy ở vốn hóa lớn, nhưng giá trị tận cùng phụ thuộc lớn vào độ bền biên lợi nhuận của Evernorth sau cải cách PBM.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Quyết định thoái mảng Medicare Advantage và tập trung vào dược phẩm chuyên khoa Accredo cùng biosimilars rất đúng hướng, dù lợi nhuận Q3/2026 đang chững lại.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>ROE 15,65% và dòng tiền HoldCo không bị khóa bởi vốn pháp định bảo hiểm là ưu điểm lớn, song con hào của mô hình PBM đang bị cơ quan quản lý soi chiếu gay gắt.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Mua cổ phiếu quỹ mạnh ở 8x P/E là động cơ tạo giá trị tốt, nhưng phải tư duy đảo ngược về nguy cơ mô hình giữ chiết khấu PBM bị luật pháp tước bỏ.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Stalwart dòng tiền mạnh đang giao dịch ngay đáy 52 tuần với mức P/E 8x; chỉ cần tăng trưởng EPS ổn định từ buyback đã đủ tạo lợi suất kép hấp dẫn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Beta 0,25 miễn nhiễm khá tốt với suy thoái kinh tế, nhưng rủi ro quy định lập pháp lưỡng đảng tại Mỹ đối với giá thuốc là rủi ro cấu trúc không thể đa dạng hóa.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>FCF $8,19 tỷ và cổ tức thận trọng 27% lợi nhuận bảo đảm khả năng chống chịu, đòi hỏi cổ đông bình tĩnh trước các tiêu đề chính trị nhắm vào PBM.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, CI giao dịch tại $267,37 gần đáy 52 tuần ($257,85 - $318,05), tương ứng Forward P/E 8,03x, EV/EBITDA 7,47x và cổ tức 2,31%.</li>
+<li>Doanh thu TTM đạt $286,32 tỷ (+5,6% YoY trong Q3/2026) và FCF TTM đạt $8,19 tỷ (FCF Yield 11,6% trên vốn hóa $70,45 tỷ) với ROE 15,65%.</li>
+<li>Lợi nhuận Q3/2026 chịu áp lực giảm: EBIT đạt $2,11 tỷ (-10,1% YoY, biên 2,87%) và lợi nhuận ròng đạt $1,44 tỷ (-22,8% YoY).</li>
+<li>Nợ vay ở mức $31,14 tỷ so với tiền mặt $7,30 tỷ (nợ ròng $23,85 tỷ, Debt/Equity 71,23%) và Current Ratio ở mức thấp 0,84x.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định các dự luật cải cách PBM của Quốc hội Mỹ tập trung vào minh bạch báo cáo và không xóa bỏ hoàn toàn khả năng tạo biên lợi nhuận của Evernorth và Accredo.</li>
+<li>Giả định Cigna Healthcare tái định giá thành công các hợp đồng bảo hiểm stop-loss và thương mại trong chu kỳ gia hạn 2027 để chặn đà giảm biên EBIT.</li>
+<li>Giả định ban lãnh đạo tiếp tục phân bổ phần lớn trong $8 tỷ FCF hàng năm để mua lại cổ phiếu ở vùng 8x - 10x P/E và giảm dần gánh nặng nợ vay.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Rủi ro pháp lý trực diện nhắm vào Evernorth PBM: FTC và lưỡng đảng Quốc hội Mỹ đang thúc đẩy các quy định hạn chế spread pricing, rebate retention và tách rời chuỗi PBM/nhà thuốc, đe dọa trực tiếp động cơ lợi nhuận lớn nhất của Cigna.</li>
+<li>Đà giảm lợi nhuận ngắn hạn và áp lực bồi thường stop-loss: EBIT Q3/2026 giảm -10,1% YoY và lợi nhuận ròng TTM giảm -21,6% YoY cho thấy áp lực chi phí điều trị chuyên khoa (GLP-1, ung thư) vẫn đang ăn mòn biên lợi nhuận.</li>
+<li>Thanh khoản ngắn hạn chặt và nợ ròng lớn: Current Ratio chỉ đạt 0,84x, Quick Ratio 0,69x cùng $23,85 tỷ nợ ròng khiến biên an toàn bảng cân đối yếu hơn ELV.</li>
+<li>Biên gộp rất mỏng (9,09%) trên nền doanh thu $286 tỷ: Mô hình trung gian phân phối và quản lý đơn thuốc nhạy cảm cao với việc mất các hợp đồng quy mô lớn hoặc thay đổi điều khoản hoàn trả từ hãng dược.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Quốc hội Mỹ ban hành luật cấm hoàn toàn cấu trúc GPO/rebate của PBM khiến hướng dẫn EBIT mảng Evernorth giảm trên 15%.</li>
+<li>Dòng tiền tự do (FCF) TTM tụt xuống dưới $6,0 tỷ hoặc công ty phải dừng chương trình mua lại cổ phiếu để xử lý thanh khoản nợ ngắn hạn.</li>
+<li>Biên EBIT hợp nhất tiếp tục rơi xuống dưới 2,7% trong hai quý liên tiếp do bồi thường y tế stop-loss vượt kiểm soát.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các giám đốc nhân sự (CHRO/Benefits Directors) của các tập đoàn Fortune 500: Doanh nghiệp có đang chuyển dịch hợp đồng Evernorth từ mô hình chiết khấu truyền thống sang mô hình phí cố định minh bạch (pass-through) hay chọn các đối thủ PBM độc lập mới?</li>
+<li>Phỏng vấn dược sĩ trưởng và chuyên gia phân phối thuốc sinh học tương tự (biosimilars): Tỷ lệ chuyển đổi sang sản phẩm sinh học tương tự (như Humira/Stelara biosimilars) qua Accredo đang mang lại biên lợi nhuận gộp cao hơn hay thấp hơn thuốc gốc?</li>
+<li>Hỏi chuyên gia môi giới bảo hiểm doanh nghiệp (commercial benefits brokers): Mức tăng phí tái tục gói bảo hiểm stop-loss của Cigna Healthcare cho năm 2027 có đủ bù đắp lạm phát các ca bệnh chi phí triệu USD không?</li>
+<li>Tham vấn chuyên gia chính sách y tế tại Washington D.C.: Khả năng thông qua điều khoản cấm delinking (tách sở hữu nhà thuốc chuyên khoa khỏi PBM) trong kỳ họp Quốc hội tới là bao nhiêu %?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "ci", "symbol": "CI", "currency": "USD", "finCurrency": "USD", "price": 267.37, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 69515000000.0, "oi": 2345000000.0, "ni": 1868000000.0, "ocf": 3418000000.0, "fcf": 3140000000.0}, {"label": "12/2025", "rev": 72133000000.0, "oi": 2006000000.0, "ni": 1234000000.0, "ocf": 6149000000.0, "fcf": 5827000000.0}, {"label": "03/2026", "rev": 68292000000.0, "oi": 2156000000.0, "ni": 1654000000.0, "ocf": 1131000000.0, "fcf": 864000000.0}, {"label": "06/2026", "rev": 71396000000.0, "oi": 2404000000.0, "ni": 1660000000.0, "ocf": -421000000.0, "fcf": -718000000.0}, {"label": "09/2026", "rev": 73396000000.0, "oi": 2109000000.0, "ni": 1442000000.0, "ocf": 2571000000.0, "fcf": 2293000000.0}], "annuals": [{"label": "FY22", "rev": 179363000000.0, "fcf": 7361000000.0, "cash": 5924000000.0, "debt": 31093000000.0}, {"label": "FY23", "rev": 194099000000.0, "fcf": 10240000000.0, "cash": 7822000000.0, "debt": 30930000000.0}, {"label": "FY24", "rev": 246148000000.0, "fcf": 8957000000.0, "cash": 7550000000.0, "debt": 31972000000.0}, {"label": "FY25", "rev": 273854000000.0, "fcf": 8389000000.0, "cash": 7676000000.0, "debt": 31463000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 9.15, "chg": 2.88}, {"name": "Vanguard Capital Managem", "pct": 6.56, "chg": 0.08}, {"name": "State Street Corporation", "pct": 4.92, "chg": 2.19}, {"name": "Dodge & Cox Inc.", "pct": 4.65, "chg": 0.67}, {"name": "Sanders Capital, LLC", "pct": 3.83, "chg": -0.46}, {"name": "Massachusetts Financial ", "pct": 3.7, "chg": -6.74}], "instPctStr": "92,09%", "insiderPctStr": "1,52%", "scenarios": {"price": 267.37, "bear": {"price": 225.0, "prob": 25}, "base": {"price": 315.0, "prob": 50}, "bull": {"price": 370.0, "prob": 25}, "ev": 306.25, "upside": 14.5}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 7.0, "simDefaults": {"price": 267.37, "shares": 263.5, "rev": 286.32, "growth": 4.5, "ebit": 3.8, "tax": 21.5, "pe": 9.5, "wacc": 9.0, "termG": 2.2, "netCash": -23.85, "fxToTrade": 1.0, "bearPrice": 225.0, "basePrice": 315.0, "bullPrice": 370.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "ci", "fetchedAtCET": "03/12/2026 19:43 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "ci", "ticker": "CI", "symbol": "CI", "exchange": "NYSE", "currency": "USD", "price": 267.715, "prevClose": 268.03, "changeAbs": -0.315, "changePct": -0.12, "quoteEpoch": 1796323397, "quoteTimeCET": "03/12/2026 19:43 CET", "quoteTimeLocal": "03/12/2026 13:43 EST", "quoteHourLocal": "13:43 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 257.85, "week52High": 318.05, "basePrice": 267.37, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.13}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
