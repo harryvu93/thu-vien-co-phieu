@@ -1,0 +1,340 @@
+#tvcp-chat-root {
+  position: fixed;
+  right: 18px;
+  bottom: 18px;
+  z-index: 1000;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--fg, #f8fafc);
+}
+
+#tvcp-chat-fab {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 16px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong, #334155);
+  background: linear-gradient(135deg, #0284c7, #059669);
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 24px rgba(2, 132, 199, 0.35);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+#tvcp-chat-fab:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 28px rgba(2, 132, 199, 0.48);
+}
+
+#tvcp-chat-panel {
+  display: none;
+  flex-direction: column;
+  width: 470px;
+  max-width: calc(100vw - 24px);
+  height: 640px;
+  max-height: calc(100vh - 90px);
+  margin-bottom: 10px;
+  background: var(--bg-card, #0f172a);
+  color: var(--fg, #f8fafc);
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 16px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.55);
+  overflow: hidden;
+}
+
+#tvcp-chat-panel.open {
+  display: flex;
+}
+
+#tvcp-chat-panel.wide {
+  width: 760px;
+}
+
+.tvcp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 11px 14px;
+  background: var(--bg-subtle, #1e293b);
+  border-bottom: 1px solid var(--border-strong, #334155);
+}
+
+.tvcp-head-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+
+.tvcp-title {
+  font-size: 13.5px;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.tvcp-mode-pill {
+  font-size: 10.5px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: var(--success-soft, rgba(16, 185, 129, 0.16));
+  color: var(--success, #10b981);
+  border: 1px solid rgba(16, 185, 129, 0.35);
+  white-space: nowrap;
+}
+
+.tvcp-mode-pill.ai {
+  background: var(--primary-soft, rgba(56, 189, 248, 0.16));
+  color: var(--primary, #38bdf8);
+  border-color: rgba(56, 189, 248, 0.4);
+}
+
+.tvcp-head-btns {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-shrink: 0;
+}
+
+.tvcp-icon-btn {
+  border: 1px solid var(--border-strong, #334155);
+  background: var(--bg-card, #0f172a);
+  color: var(--fg, #f8fafc);
+  border-radius: 7px;
+  padding: 4px 8px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tvcp-icon-btn:hover {
+  background: var(--bg-subtle, #1e293b);
+}
+
+.tvcp-settings {
+  display: none;
+  flex-direction: column;
+  gap: 8px;
+  padding: 10px 14px;
+  background: var(--bg-page, #020617);
+  border-bottom: 1px solid var(--border-strong, #334155);
+  font-size: 12px;
+}
+
+.tvcp-settings.open {
+  display: flex;
+}
+
+.tvcp-set-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.tvcp-input,
+.tvcp-select {
+  background: var(--bg-card, #0f172a);
+  color: var(--fg, #f8fafc);
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 8px;
+  padding: 6px 9px;
+  font-size: 12px;
+}
+
+.tvcp-input {
+  flex: 1;
+  min-width: 150px;
+}
+
+.tvcp-chips {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  overflow-x: auto;
+  border-bottom: 1px solid var(--border, #1e293b);
+  background: var(--bg-card, #0f172a);
+  flex-shrink: 0;
+}
+
+.tvcp-chip {
+  white-space: nowrap;
+  border: 1px solid var(--border-strong, #334155);
+  background: var(--bg-subtle, #1e293b);
+  color: var(--fg, #f8fafc);
+  border-radius: 999px;
+  padding: 4px 10px;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.tvcp-chip:hover {
+  border-color: var(--primary, #38bdf8);
+  color: var(--primary, #38bdf8);
+}
+
+.tvcp-msgs {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: var(--bg-page, #020617);
+}
+
+.tvcp-msg {
+  max-width: 94%;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  line-height: 1.55;
+  word-wrap: break-word;
+}
+
+.tvcp-msg.user {
+  align-self: flex-end;
+  background: var(--primary, #38bdf8);
+  color: #020617;
+  font-weight: 600;
+  border-bottom-right-radius: 4px;
+}
+
+.tvcp-msg.bot {
+  align-self: flex-start;
+  background: var(--bg-card, #0f172a);
+  border: 1px solid var(--border-strong, #334155);
+  border-bottom-left-radius: 4px;
+}
+
+.tvcp-msg.bot h4 {
+  margin: 4px 0 6px;
+  font-size: 13.5px;
+  color: var(--primary, #38bdf8);
+}
+
+.tvcp-msg.bot p {
+  margin: 0 0 6px;
+}
+
+.tvcp-msg.bot p:last-child {
+  margin-bottom: 0;
+}
+
+.tvcp-msg.bot ul {
+  margin: 4px 0 6px;
+  padding-left: 18px;
+}
+
+.tvcp-msg.bot li {
+  margin-bottom: 3px;
+}
+
+.tvcp-msg.bot code {
+  background: var(--bg-subtle, #1e293b);
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.tvcp-tbl-wrap {
+  overflow-x: auto;
+  margin: 6px 0;
+  border: 1px solid var(--border-strong, #334155);
+  border-radius: 8px;
+}
+
+.tvcp-msg.bot table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11.5px;
+}
+
+.tvcp-msg.bot th,
+.tvcp-msg.bot td {
+  padding: 5px 7px;
+  border-bottom: 1px solid var(--border, #1e293b);
+  text-align: left;
+}
+
+.tvcp-msg.bot th {
+  background: var(--bg-subtle, #1e293b);
+  font-weight: 700;
+}
+
+.tvcp-msg.bot a {
+  color: var(--primary, #38bdf8);
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.tvcp-msg-actions {
+  margin-top: 6px;
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tvcp-foot {
+  padding: 10px 12px;
+  background: var(--bg-subtle, #1e293b);
+  border-top: 1px solid var(--border-strong, #334155);
+  display: flex;
+  gap: 8px;
+  align-items: flex-end;
+}
+
+#tvcp-chat-input {
+  flex: 1;
+  resize: none;
+  min-height: 38px;
+  max-height: 96px;
+  padding: 8px 10px;
+  border-radius: 9px;
+  border: 1px solid var(--border-strong, #334155);
+  background: var(--bg-card, #0f172a);
+  color: var(--fg, #f8fafc);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+}
+
+#tvcp-chat-send {
+  padding: 9px 14px;
+  border-radius: 9px;
+  border: none;
+  background: var(--primary, #38bdf8);
+  color: #020617;
+  font-size: 12.5px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+#tvcp-chat-send:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  #tvcp-chat-root {
+    right: 10px;
+    bottom: 10px;
+  }
+  #tvcp-chat-panel,
+  #tvcp-chat-panel.wide {
+    width: calc(100vw - 20px);
+    height: 76vh;
+  }
+}
+
+@media print {
+  #tvcp-chat-root {
+    display: none !important;
+  }
+}

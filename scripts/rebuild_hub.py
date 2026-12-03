@@ -571,6 +571,10 @@ def main():
       }}
     }})();
   </script>
+<!-- CHATBOT_WIDGET_START -->
+<link rel="stylesheet" href="./assets/chatbot.css?v=1" />
+<script src="./assets/chatbot.js?v=1" data-root="." data-slug="" defer></script>
+<!-- CHATBOT_WIDGET_END -->
 </body>
 </html>"""
 

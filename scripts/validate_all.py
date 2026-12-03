@@ -78,7 +78,7 @@ def check_html(slug, path, errors):
         req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-scenarios"', 'svg-13f', 'svg-legend']
     else:
         req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-13f"', 'id="sec-scenarios"', 'id="sec-legend-audit"']
-    for marker in req_markers:
+    for marker in req_markers + ["CHATBOT_WIDGET_START"]:
         if marker not in txt:
             errors.append(f"SECTION_ERR({slug}): missing {marker}")
     if slug == "nvda" and "google doc" in txt.lower():
@@ -98,7 +98,7 @@ def main():
         check_dashes(p.relative_to(ROOT), p.read_text(encoding="utf-8"), errors)
         check_research_json(p, errors)
 
-    for jf in [PROGRESS_PATH, PRICES_PATH]:
+    for jf in [PROGRESS_PATH, PRICES_PATH, ROOT / "data" / "chat_index.json", ROOT / "assets" / "chatbot.css", ROOT / "assets" / "chatbot.js"]:
         if jf.exists():
             check_dashes(jf.relative_to(ROOT), jf.read_text(encoding="utf-8"), errors)
 
@@ -107,6 +107,8 @@ def main():
     if hub_path.exists():
         hub_txt = hub_path.read_text(encoding="utf-8")
         check_dashes("index.html", hub_txt, errors)
+        if "CHATBOT_WIDGET_START" not in hub_txt:
+            errors.append("HUB_CHATBOT_ERR: missing CHATBOT_WIDGET_START")
         for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
             if bad in hub_txt.lower():
                 errors.append(f"HUB_CDN_ERR: found {bad}")
