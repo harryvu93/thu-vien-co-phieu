@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taiwan Semiconductor ADR (TSM): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Taiwan Semiconductor ADR (TSM) · Bán dẫn &amp; Phần cứng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>TAIWAN SEMICONDUCTOR ADR (NYQ: TSM): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Trạm thu phí độc quyền của kỷ nguyên AI và smartphone với biên gộp 65,8%, tăng trưởng lợi nhuận +68,7% và tiền ròng 2,95 nghìn tỷ TWD; cú điều chỉnh về $375,15 (16,0x Fwd P/E) mở ra biên an toàn hiếm có bất chấp chiết khấu địa chính trị.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="tsm">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: TSM)</div>
+      <div class="mpb-v"><span id="mpb-price">$375,66</span><span id="mpb-chg" class="mpb-pill pos">+$5,05 / +1,36%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $370,61</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:31 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:31 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$275,08 - $487,47</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:31 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$375,15 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">TSM: $375,15 · Vốn hóa $1,95T</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Đúc bán dẫn tiên tiến &amp; Đóng gói CoWoS (Pure-Play Foundry)</span> <span class="chip">8 Huyền thoại: 8,0/10</span> <span class="chip">EV Trọng số: $458,75 (+22,3%)</span> <span class="chip">Thị giá ADR &amp; Vốn hóa: $375,15 | $1,95T USD</span> <span class="chip">Doanh thu TTM &amp; Tăng trưởng: 4,94T TWD (+50,9% YoY)</span> <span class="chip">Biên lợi nhuận (TTM): Gộp 65,8% | EBIT 58,0%</span> <span class="chip">Định giá P/E (nhất quán tiền tệ): 24,3x TTM | 16,0x Fwd</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Taiwan Semiconductor Manufacturing Company (TSMC) là mắt xích không thể thay thế của nền kinh tế bán dẫn toàn cầu, nắm giữ vị thế gần như độc tôn trong đúc chip nút tiên tiến (N5, N3 và lộ trình N2/A16) cùng công nghệ đóng gói 2.5D/3D CoWoS cho toàn bộ hệ sinh thái AI từ Nvidia, AMD, Broadcom đến Apple và các chip ASIC của hyperscaler. Kết quả kinh doanh TTM đến Q3/2026 chứng minh sức mạnh độc quyền vượt trội: doanh thu đạt 4.944,8 tỷ TWD (+50,9% YoY), biên lợi nhuận gộp vọt lên 65,85%, biên EBIT đạt 57,96% và biên lợi nhuận ròng đạt 51,12% - mức sinh lời hiếm thấy ở một doanh nghiệp sản xuất công nghiệp nặng. Riêng Q3/2026 ghi nhận 1.494,2 tỷ TWD doanh thu và 763,1 tỷ TWD lợi nhuận ròng (+68,7% YoY).</p>
+<p>Sau nhịp điều chỉnh 23,0% từ đỉnh 52 tuần ($487,47) xuống $375,15/ADR (vốn hóa $1,95 nghìn tỷ USD), TSMC đang giao dịch ở P/E trượt 24,3x và P/E dự phóng chỉ 16,0x - thấp hơn cả mức mục tiêu thấp nhất của 20 chuyên gia phố Wall ($440) và chiết khấu tới 36% so với mục tiêu trung bình ($590,09). Ngay cả khi đã chi hàng nghìn tỷ TWD mở rộng nhà máy tại Đài Loan, Arizona (Mỹ), Kumamoto (Nhật) và Đức, dòng tiền tự do TTM vẫn đạt 1.042,6 tỷ TWD cùng lượng tiền ròng khổng lồ 2.947,2 tỷ TWD. Chiết khấu định giá hiện tại phản ánh nỗi lo địa chính trị eo biển Đài Loan và thuế quan Mỹ, tạo cơ hội tích lũy cho nhà đầu tư chấp nhận định cỡ tỷ trọng phù hợp với rủi ro đuôi.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Bán dẫn &amp; Phần cứng</strong> · Sub-sector: <strong>Đúc bán dẫn tiên tiến &amp; Đóng gói CoWoS (Pure-Play Foundry)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>STRONG_BUY</strong> (Target Mean: $590,09, High: $1.000,00, Low: $440,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên lợi nhuận gộp &amp; EBIT (Q3/2026)</strong></td><td>Gộp 66,4% | EBIT 58,7%</td><td>Foundry dẫn đầu &gt;53% gộp / &gt;42% EBIT</td><td class="text-pos">Vượt xa mục tiêu dài hạn 53%+ nhờ quyền định giá wafer N3 và công suất CoWoS lấp đầy</td></tr><tr><td><strong>Tỷ suất sinh lời ROE &amp; ROA</strong></td><td>ROE 41,9% | ROA 20,6%</td><td>Foundry chất lượng cao ROE &gt;20%</td><td class="text-pos">Hiệu suất sử dụng vốn gấp đôi chuẩn mực ngành dù gánh chi phí xây fab nước ngoài</td></tr><tr><td><strong>Cường độ CapEx / OCF (TTM)</strong></td><td>~66,7% (OCF 3,13T -&gt; FCF 1,04T TWD)</td><td>Giai đoạn mở rộng fab 50% - 70%</td><td class="text-pos">Tự tài trợ hoàn toàn siêu chu kỳ N2/CoWoS/Arizona mà vẫn dư hơn 1.000 tỷ TWD FCF</td></tr><tr><td><strong>Vòng quay Hàng tồn kho Q3/2026</strong></td><td>427,8B TWD (+48,2% YoY)</td><td>Tăng tương đương hoặc chậm hơn doanh thu</td><td class="text-pos">Khớp chặt với mức tăng +50,9% YoY của doanh thu, phản ánh chuẩn bị wafer N3/N2 lành mạnh</td></tr><tr><td><strong>Định giá Forward P/E vs Tăng trưởng</strong></td><td>16,0x Fwd P/E | +68,7% EPS YoY</td><td>Stalwart công nghệ 22x - 28x</td><td class="text-pos">Chiết khấu sâu so với chất lượng độc quyền do phần bù rủi ro địa chính trị Đài Loan</td></tr><tr><td><strong>Rủi ro Chi phí Fab nước ngoài &amp; Địa chính trị</strong></td><td>Mở rộng Mỹ, Nhật, Đức (2026-2028)</td><td>Pha loãng biên gộp dự kiến -2% đến -3%</td><td class="text-warn">Rủi ro địa chính trị eo biển Đài Loan và thuế quan Mỹ là yếu tố kìm hãm bội số chính</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Đúc bán dẫn thuần túy (Pure-Play Foundry) là ngành công nghiệp có rào cản gia nhập cao nhất thế giới hiện đại: một fab nút tiên tiến N3/N2 tiêu tốn $20 - $30 tỷ USD, đòi hỏi hàng nghìn bí quyết quy trình (process recipe) tích lũy qua hàng thập kỷ và sự phối hợp tuyệt đối với chuỗi cung ứng quang khắc EUV (ASML). Điều làm nên sự vĩ đại của mô hình Pure-Play là TSMC không bao giờ cạnh tranh thiết kế chip với khách hàng (khác với Intel Foundry hay Samsung System LSI), tạo ra sự tin cậy tuyệt đối giúp quy tụ 100% lưu lượng đơn hàng tiên tiến nhất về Hsinchu và Tainan. Hiện nay, nút thắt cổ chai quyết định sản lượng AI toàn cầu không chỉ nằm ở wafer N3/N2 mà ở công nghệ đóng gói tiên tiến CoWoS (Chip-on-Wafer-on-Substrate) kết nối GPU với HBM. Khi đối thủ trực tiếp gặp khó khăn về năng suất (yield) và quản trị khách hàng, TSMC nắm giữ quyền lực định giá thực sự trên cả hai khâu: chế tạo wafer (front-end) và đóng gói tích hợp (back-end).</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>24,3x / 16,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>3,5x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>72,06x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>41,9%</strong><span>ROA: 20,6%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>4,02T TWD</strong><span>Nợ: 1,07T TWD</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>15,2%</strong><span>Current Ratio: 2,58x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>TSMC sở hữu một trong những bảng cân đối vững chãi nhất châu Á. Tại thời điểm TTM gần nhất, tiền mặt và đầu tư tài chính đạt 4.017,0 tỷ TWD so với tổng nợ vay 1.069,7 tỷ TWD, tương ứng +2.947,2 tỷ TWD tiền ròng (tỷ lệ nợ/vốn chủ 15,19%, hệ số thanh toán hiện hành 2,58x). Vốn chủ sở hữu cuối Q3/2026 đạt 6.997,9 tỷ TWD. Một lưu ý kiểm toán quan trọng khi đọc dữ liệu tự động trên Yahoo Finance: các chỉ số P/B (72,1x), P/S (0,39x) và EV/EBITDA (3,47x) bị nhiễu nặng do hệ thống chia vốn hóa tính bằng USD ($1.945,7B) cho giá trị sổ sách và doanh thu tính bằng TWD mà không quy đổi tỷ giá (~32,47 TWD/USD). Sau khi quy đổi nhất quán về cùng đồng tiền, P/B thực chất là ~9,0x và P/S là ~12,8x, còn P/E trượt 24,3x và P/E dự phóng 16,0x là chính xác hoàn toàn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng dòng tiền của TSMC đạt chuẩn vàng: OCF TTM đạt 3.127,6 tỷ TWD trên nền lợi nhuận ròng ~2.528 tỷ TWD (tỷ lệ chuyển đổi tiền mặt &gt;123%), nhờ dòng khấu hao thiết bị fab lớn bổ sung trực tiếp vào dòng tiền hoạt động. Doanh thu và lợi nhuận hoạt động tăng đều đặn 5 quý liên tiếp (OI Q3/2025: 500,7B -&gt; Q4: 564,9B -&gt; Q1/2026: 658,9B -&gt; Q2: 766,6B -&gt; Q3: 876,4B TWD). Hàng tồn kho Q3/2026 ở mức 427,8 tỷ TWD (+48,2% YoY, rất khớp với doanh thu +50,9%). Điểm cần ghi chú kiểm toán là mục khoản phải thu Q3/2026 trong bảng thô Yahoo Finance ghi nhận bất thường chỉ 8,22 tỷ TWD (so với 435,76 tỷ TWD Q2/2026) - dấu hiệu lỗi bóc tách/phân loại lại tài sản ngắn hạn trong dữ liệu nguồn, cần đối chiếu trực tiếp với báo cáo IFRS gốc của TSMC trước khi kết luận thay đổi kỳ thu tiền.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Dù chi tiêu CapEx Q3/2026 đạt 448,5 tỷ TWD (Q2 đạt 508,4 tỷ TWD), TSMC vẫn tạo ra 1.042,6 tỷ TWD FCF trong 12 tháng qua. Trên mô hình định giá chiết khấu 5 năm, giá trị hợp lý của TSMC nhạy cảm nhất với ba biến số: (1) Tỷ lệ chiết khấu WACC phản ánh phần bù rủi ro địa chính trị (chỉ cần nâng WACC từ 9,5% lên 11,5%, giá trị hợp lý DCF giảm khoảng 22-25%); (2) Biên EBIT bền vững sau khi các fab chi phí cao tại Arizona và châu Âu đi vào khấu hao hàng loạt (mỗi 3% suy giảm biên EBIT làm giảm ~6% giá trị nội tại); và (3) Tốc độ tăng trưởng doanh thu 5 năm từ chu kỳ N2/CoWoS.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (TWD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>989,92B TWD</td><td>59,5%</td><td>500,69B TWD (50,6%)</td><td class="text-pos">452,30B TWD</td><td>426,83B TWD</td><td>138,39B TWD</td></tr><tr><td><strong>12/2025</strong></td><td>1,05T TWD</td><td>62,3%</td><td>564,88B TWD (54,0%)</td><td class="text-pos">485,47B TWD</td><td>725,51B TWD</td><td>364,04B TWD</td></tr><tr><td><strong>03/2026</strong></td><td>1,13T TWD</td><td>66,2%</td><td>658,95B TWD (58,1%)</td><td class="text-pos">572,48B TWD</td><td>698,98B TWD</td><td>347,27B TWD</td></tr><tr><td><strong>06/2026</strong></td><td>1,27T TWD</td><td>67,7%</td><td>766,57B TWD (60,3%)</td><td class="text-pos">706,56B TWD</td><td>783,36B TWD</td><td>274,97B TWD</td></tr><tr><td><strong>09/2026</strong></td><td>1,49T TWD</td><td>66,4%</td><td>876,43B TWD (58,7%)</td><td class="text-pos">763,06B TWD</td><td>919,78B TWD</td><td>471,30B TWD</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (TWD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','tsm-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','tsm-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (TWD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>2,26T TWD</td><td>1,12T TWD</td><td>992,92B TWD</td><td>520,97B TWD</td><td>1,34T TWD / 888,17B TWD</td><td>2,90T TWD</td></tr><tr><td><strong>FY 2023</strong></td><td>2,16T TWD</td><td>921,43B TWD</td><td>851,74B TWD</td><td>286,57B TWD</td><td>1,47T TWD / 956,26B TWD</td><td>3,43T TWD</td></tr><tr><td><strong>FY 2024</strong></td><td>2,89T TWD</td><td>1,32T TWD</td><td>1,16T TWD</td><td>861,20B TWD</td><td>2,13T TWD / 1,05T TWD</td><td>4,24T TWD</td></tr><tr><td><strong>FY 2025</strong></td><td>3,81T TWD</td><td>1,94T TWD</td><td>1,70T TWD</td><td>992,38B TWD</td><td>2,77T TWD / 1,06T TWD</td><td>5,36T TWD</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','tsm-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','tsm-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>TSMC sở hữu bộ ba con hào kinh tế hiếm có: (1) Vị thế gần như độc quyền công nghệ đúc nút tiên tiến nhất (N3, chuẩn bị N2/A16) và CoWoS; (2) Hiệu ứng học tập và quy mô (scale &amp; yield learning curve) mà không đối thủ nào bắt kịp trong ngắn hạn; (3) Quyền định giá thực chất được chứng minh qua việc nâng biên gộp từ 54,4% (năm 2023) lên 65,85% (TTM) và ROE 41,9% bất chấp chi phí điện năng và vật tư tăng. Ngay cả Warren Buffett từng bày tỏ sự ngưỡng mộ tuyệt đối đối với chất lượng kinh doanh của TSMC, và lý do duy nhất khiến ông thoái vốn trước đây nằm ở rủi ro địa chính trị bên ngoài bảng cân đối kế toán.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Ở vốn hóa $1,95 nghìn tỷ USD, TSMC là một &#x27;Stalwart&#x27; (Trụ cột khổng lồ) nhưng đang vận hành với tốc độ của một Fast Grower (+50,9% doanh thu, +68,7% lợi nhuận). Giao dịch ở mức P/E dự phóng 16,0x và P/E trượt 24,3x, tỷ lệ PEG thực tế đang thấp hơn 1,0x - một sự phi lý hiếm hoi đối với một doanh nghiệp giữ &#x27;hạ tầng lõi&#x27; của cả ngành AI toàn cầu. Rủi ro trọng lực quy mô không nằm ở cầu mà ở giới hạn cung vật lý (đất, điện, nước tại Đài Loan và nhân lực kỹ thuật tại Mỹ).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Dưới sự lãnh đạo của Chủ tịch kiêm CEO C. C. Wei và hai đồng Giám đốc vận hành Y. P. Chyn, Y. J. Mii cùng CTO Min Cao, TSMC duy trì văn hóa kỹ trị kỷ luật thép và kế hoạch kế nhiệm mượt mà sau thời Morris Chang và Mark Liu. Mọi đồng R&amp;D chi cho Gate-All-Around (N2) và nguồn điện mặt sau (Backside Power Delivery A16) đều chuyển hóa trực tiếp thành hợp đồng đặt cọc công suất từ Apple, Nvidia, AMD trước khi dây chuyền vận hành thương mại.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Rủi ro vĩ mô lớn nhất và gần như duy nhất có thể làm gãy luận điểm đầu tư là rủi ro địa chính trị tại eo biển Đài Loan cùng chính sách thuế quan/kiểm soát xuất khẩu của Mỹ (Mỹ yêu cầu sản xuất chip tiên tiến nội địa và hạn chế đúc chip AI cho khách hàng Trung Quốc). Ngoài ra, vì đồng tiền hạch toán là TWD nhưng giá bán wafer tính bằng USD và chi phí nội địa bằng TWD, biến động tỷ giá USD/TWD cũng tác động trực tiếp đến biên gộp quy đổi hàng quý.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> TSMC đã xây dựng sức chống chịu tài chính tối đa: gần 3 nghìn tỷ TWD tiền mặt ròng, thanh khoản dồi dào và mạng lưới fab mở rộng sang Mỹ, Nhật, Đức nhằm giảm dần sự tập trung địa lý. Tuy nhiên, đối với danh mục cá nhân, rủi ro đuôi địa chính trị tại Đài Loan là loại rủi ro không thể phân tích bằng mô hình xác suất thông thường; cách phòng thủ duy nhất đúng tinh thần Morgan Housel là giới hạn tỷ trọng vị thế hợp lý để danh mục vẫn trụ vững nếu xảy ra cú sốc địa chính trị.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Quản trị doanh nghiệp chuẩn mực quốc tế với đội ngũ lãnh đạo kỹ thuật đi lên từ nội bộ: Chủ tịch kiêm CEO C. C. Wei (thù lao 63,45 triệu TWD) và CFO Jen-Chau Huang (9,19 triệu TWD). Tỷ lệ sở hữu cổ phiếu trực tiếp của nội bộ thấp (0,02% trên sổ ADR) nhưng cấu trúc cổ đông có sự tham gia ổn định của Quỹ Phát triển Quốc gia Đài Loan và các định chế hưu trí toàn cầu. TSMC duy trì kỷ luật phân bổ vốn cân bằng mẫu mực: tự tài trợ hơn 1.000 tỷ TWD CapEx/năm từ OCF mà vẫn chi trả cổ tức tiền mặt đều đặn tăng trưởng (tỷ suất cổ tức 1,02%, payout ratio 24,5%).</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Dr. C. C.  Wei Ph.D.</strong></td><td>Chairman &amp; CEO</td><td>N/A</td><td>63,5M TWD</td></tr><tr><td><strong>Mr. Jen-Chau  Huang</strong></td><td>Senior VP, CFO &amp; Spokesperson</td><td>N/A</td><td>9,2M TWD</td></tr><tr><td><strong>Mr. Y. P.  Chyn</strong></td><td>Executive VP &amp; Co-COO</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Dr. Y. J.  Mii</strong></td><td>Executive VP &amp; Co-COO</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Dr. Min  Cao</strong></td><td>VP of Research, Development, Pathfinding &amp; Corporate Research and CTO</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Dr. Horng-Dar  Lin</strong></td><td>Vice President of Corporate Information Technology &amp; Chief Information Officer</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T16:05:59</strong> (24/7 Wall St.): AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing</li><li><strong>2026-12-03T15:15:20</strong> (Stocktwits): UBS Sees Full US-China Tech Decoupling As Unlikely Amid Nvidia AI Chip Scrutiny, Favors Select Tech Leaders</li><li><strong>2026-12-03T14:05:00</strong> (Zacks): Buy 5 Big Data Behemoths to Strengthen Your Portfolio in December</li><li><strong>2026-12-03T12:15:45</strong> (24/7 Wall St.): Taiwan Semiconductor Just Dropped 24% to $371-Why I Can’t Stop Buying Before Wall Street Wakes Up</li><li><strong>2026-12-03T11:41:00</strong> (Trefis): Taiwan Matches China As US Supplier. Is Nvidia Exposed?</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Khối ngoại 13F trên sàn Mỹ (ADR) nắm 15,42% (4.763 định chế) với Fidelity và Bank of America tăng gom trong nhịp điều chỉnh giá.</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">15,4% (ADR 13F)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,02%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">FMR, LLC / Fidelity (1,26% tổng vốn ADR, +10,91%) và Capital World Investors (0,65%, -1,68%)</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>FMR, LLC</strong></td><td><strong>1,26%</strong></td><td>65,37M cp</td><td>$24,52B</td><td class="text-pos">+10,91% (2026-09-30)</td></tr><tr><td><strong>Capital World Investors</strong></td><td><strong>0,65%</strong></td><td>33,80M cp</td><td>$12,68B</td><td class="text-neg">-1,68% (2026-09-30)</td></tr><tr><td><strong>Sanders Capital, LLC</strong></td><td><strong>0,47%</strong></td><td>24,46M cp</td><td>$9,17B</td><td class="text-neg">-6,47% (2026-09-30)</td></tr><tr><td><strong>Blackrock Inc.</strong></td><td><strong>0,38%</strong></td><td>19,52M cp</td><td>$7,32B</td><td class="text-neg">-2,93% (2026-09-30)</td></tr><tr><td><strong>Fisher Asset Management, LLC</strong></td><td><strong>0,37%</strong></td><td>18,93M cp</td><td>$7,10B</td><td class="text-pos">+0,35% (2026-09-30)</td></tr><tr><td><strong>JPMORGAN CHASE &amp; CO</strong></td><td><strong>0,34%</strong></td><td>17,73M cp</td><td>$6,65B</td><td class="text-neg">-25,60% (2026-09-30)</td></tr><tr><td><strong>Van Eck Associates Corporation</strong></td><td><strong>0,33%</strong></td><td>17,21M cp</td><td>$6,46B</td><td class="text-pos">+0,02% (2026-09-30)</td></tr><tr><td><strong>Bank of America Corporation</strong></td><td><strong>0,32%</strong></td><td>16,74M cp</td><td>$6,28B</td><td class="text-pos">+9,51% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','tsm-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','tsm-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>AMERICAN BALANCED FUND:</strong> 0,34% (17,64M cp)</li><li><strong>VanEck ETF Trust-VanEck Semiconductor ETF:</strong> 0,29% (15,17M cp)</li><li><strong>Fidelity Contrafund:</strong> 0,19% (9,91M cp)</li><li><strong>AMERICAN FUNDS FUNDAMENTAL INVESTORS:</strong> 0,11% (5,75M cp)</li><li><strong>AMERICAN MUTUAL FUND:</strong> 0,10% (5,07M cp)</li><li>Lưu ý cấu trúc: phần lớn cổ phần TSMC giao dịch dưới dạng cổ phiếu phổ thông tại Đài Loan (2330.TW), nên số liệu 13F tại Mỹ (15,42%) chỉ phản ánh phần nắm giữ qua chứng chỉ lưu ký ADR (1 ADR = 5 cổ phiếu phổ thông).</li><li>Trong Q3/2026, FMR, LLC (Fidelity) tăng sở hữu ADR +10,91% lên 65,37 triệu ADR ($24,52 tỷ), Bank of America tăng +9,51%, T. Rowe Price tăng +9,27% và Fidelity Contrafund tăng +5,38%.</li><li>Ở chiều ngược lại, JPMorgan Chase giảm -25,60% và Sanders Capital giảm -6,47%, phản ánh động thái quản trị rủi ro địa chính trị và chốt lời sau đợt tăng đầu năm 2026.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Sự phân hóa giữa nhóm quỹ tăng trưởng dài hạn mua gom khi giá giảm (Fidelity, T. Rowe Price) và một số ngân hàng đầu tư hạ tỷ trọng (JPMorgan) tạo ra mặt bằng giá $375 rất hấp dẫn về mặt cơ bản, với ngưỡng hỗ trợ từ lực cầu tổ chức dài hạn khi Forward P/E lùi về 16x.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Mô hình DCF 5 năm trên nền doanh thu TTM 4.944,8B TWD quy đổi tỷ giá 0,0308 USD/TWD về 5.186,47M ADR, kết hợp P/E chuẩn hóa 24x trên lợi nhuận vận hành.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ TWD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="14834.5" step="0.1" value="4944.82" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="4944.82" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="56.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="56.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="15.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="15.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="24.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="24.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="21.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="21.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.2" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="2593.2" max="7779.7" step="1" value="5186.5" /><input type="number" class="sim-num" id="num-sh" step="1" value="5186.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ TWD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 2.947,23B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$295,00</span><span class="scen-delta">-21,4% vs. $375,15</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Căng thẳng eo biển Đài Loan hoặc áp lực thuế quan bán dẫn Mỹ khiến phần bù rủi ro tăng vọt (WACC &gt;12%), đồng thời chi phí khấu hao các fab Mỹ/Nhật/Đức và AI CapEx hạ nhiệt kéo biên gộp từ 66% về 55%, nén P/E về 13-14x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Căng thẳng địa chính trị leo thang hoặc áp thuế nhập khẩu chip sản xuất ngoài nước Mỹ gây sốc định giá.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên lợi nhuận gộp rơi dưới 55% hoặc hệ số sử dụng công suất N3/N2 giảm xuống dưới 80%.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$475,00</span><span class="scen-delta">+26,6% vs. $375,15</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Công suất N3, lộ trình thương mại hóa N2 và CoWoS duy trì lấp đầy &gt;95%; biên EBIT giữ vững ~55-57% nhờ quyền định giá wafer bù đắp phần pha loãng từ fab nước ngoài, đưa cổ phiếu trở lại vùng ~20x EPS 2027-2028.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo các quý tới xác nhận lộ trình N2 đạt yield cao đúng tiến độ và không bị áp thuế nặng lên wafer sản xuất tại Đài Loan.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu tiếp tục tăng &gt;20%/năm và biên gộp duy trì ổn định trên 60%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$590,00</span><span class="scen-delta">+57,3% vs. $375,15</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Nhu cầu AI silicon (GPU + hyperscaler ASICs) kéo dài tình trạng khan hiếm công suất CoWoS và N2/A16 đến hết năm 2028; chiết khấu địa chính trị thu hẹp giúp TSMC tiệm cận mục tiêu trung bình của phố Wall ($590).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Mở rộng biên gộp vượt 66-68% và nâng mức dự báo tăng trưởng doanh thu dài hạn.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá ADR vượt đỉnh cũ $487,5 khi dòng tiền tổ chức định giá lại TSM ngang nhóm độc quyền phần mềm/bán dẫn Mỹ (24-25x Fwd P/E).</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$458,75</strong>
+              <span>25% × $295,00 + 50% × $475,00 + 25% × $590,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $375,15</small>
+              <strong class="text-pos">+22,3%</strong>
+              <span>Base Upside: +26,6% | Bear Downside: -21,4%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>1,25x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$330 - $385 (vùng tích lũy giá trị hấp dẫn ở mức 14x - 16,5x P/E dự phóng cho trạm thu phí độc quyền toàn ngành bán dẫn)</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$385 - $490 (nắm giữ dài hạn hưởng lãi kép từ N2 và CoWoS)</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $550 (cân nhắc hạ tỷ trọng nếu cổ phiếu vượt vùng mục tiêu để kiểm soát rủi ro địa chính trị tập trung)</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','tsm-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','tsm-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>TSMC là doanh nghiệp sở hữu con hào kinh tế sâu sắc nhất trong toàn bộ chuỗi giá trị bán dẫn toàn cầu, vừa làm &#x27;trạm thu phí&#x27; cho cả phe GPU (Nvidia/AMD) lẫn phe ASIC tự thiết kế. Ở thị giá $375,15 (giảm 23% từ đỉnh, Forward P/E 16,0x), EV trọng số đạt $458,75 (+22,3% upside) với điểm số 8 huyền thoại dẫn đầu nhóm 8,0/10. Đây là cơ hội tích lũy chất lượng cao hiếm có, miễn là nhà đầu tư quản trị kỷ luật tỷ trọng danh mục để dự phòng cho rủi ro địa chính trị eo biển Đài Loan.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 8,0/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','tsm-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','tsm-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Pháo đài 2,95 nghìn tỷ TWD tiền ròng, thanh toán hiện hành 2,58x và P/E dự phóng 16,0x sau cú giảm 23% tạo biên an toàn tốt, chỉ trừ đi bởi cường độ CapEx nặng.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>OCF chuyển hóa &gt;123% lợi nhuận ròng, tạo ra hơn 1 nghìn tỷ TWD FCF ngay trong chu kỳ đầu tư kỷ lục; độ nhạy định giá tập trung ở WACC địa chính trị.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">9,2/10</span></h4><p>Chuẩn mực vàng toàn cầu về thực thi R&amp;D bán dẫn (N5 -&gt; N3 -&gt; N2 -&gt; A16) và bộ máy lãnh đạo kỹ trị kế thừa mượt mà.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">9,0/10</span></h4><p>Độc quyền thực sự trong đúc chip tiên tiến và CoWoS với quyền định giá wafer giúp biên gộp đạt 65,8% và ROE 41,9%.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Trạm thu phí tối thượng của ngành AI: bất kể Nvidia, AMD hay ASIC của Google thắng cuộc, tất cả đều phải trả tiền đúc wafer cho TSMC.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Stalwart tăng trưởng +50,9% doanh thu và +68,7% lợi nhuận mà chỉ giao dịch ở Forward P/E 16,0x (PEG &lt; 1,0x) là sự kết hợp hiếm gặp.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Điểm yếu cấu trúc lớn nhất là rủi ro địa chính trị eo biển Đài Loan, chính sách thuế quan Mỹ và chuỗi cung ứng tập trung tại Hsinchu/Tainan.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Khả năng sinh tồn tài chính tuyệt đối nhờ tiền ròng gần 3 nghìn tỷ TWD và mở rộng fab sang Mỹ/Nhật/Đức, nhưng cần giới hạn tỷ trọng vì rủi ro đuôi địa chính trị.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Thị giá ADR ngày 03/12/2026 là $375,15 (-23,0% từ đỉnh 52 tuần $487,47), vốn hóa $1,95 nghìn tỷ USD (5.186,47M ADR tương đương).</li>
+<li>Doanh thu TTM đạt 4.944,8 tỷ TWD (+50,9% YoY), biên gộp 65,85%, biên EBIT 57,96%, biên ròng 51,12% và ROE 41,86%.</li>
+<li>Dòng tiền hoạt động TTM đạt 3.127,6 tỷ TWD; sau khi trừ siêu CapEx vẫn giữ lại 1.042,6 tỷ TWD dòng tiền tự do.</li>
+<li>Bảng cân đối nắm giữ 4.017,0 tỷ TWD tiền mặt so với 1.069,7 tỷ TWD nợ vay (+2.947,2 tỷ TWD tiền ròng).</li>
+<li>P/E trượt 24,3x và P/E dự phóng 16,0x; mục tiêu đồng thuận của 20 chuyên gia là $590,09 (thấp nhất $440).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Nút công nghệ N2 và năng lực đóng gói CoWoS giữ tỷ lệ lấp đầy cao (&gt;90%) trong giai đoạn 2027-2030.</li>
+<li>Quyền định giá wafer N3/N2 và tối ưu hiệu suất giúp biên EBIT duy trì vùng 55-57%, bù đắp phần pha loãng chi phí từ các fab tại Mỹ, Nhật, Đức.</li>
+<li>Không xảy ra xung đột quân sự trực tiếp tại eo biển Đài Loan hoặc lệnh trừng phạt thuế quan phá vỡ biên lợi nhuận xuất khẩu.</li>
+<li>Tỷ giá quy đổi ổn định quanh vùng 0,0308 USD/TWD (~32,47 TWD/USD).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Rủi ro địa chính trị eo biển Đài Loan là rủi ro hệ thống không thể phòng ngừa hoàn toàn dù công ty đang xây thêm fab ở nước ngoài.</li>
+<li>Chi phí vận hành và khấu hao cao tại Arizona, Nhật Bản và Đức có thể kéo biên gộp giảm 200-300 điểm cơ bản trong giai đoạn 2027-2028.</li>
+<li>Rủi ro tập trung chuỗi cung ứng đầu vào (phụ thuộc 100% máy EUV ASML) và nhu cầu CapEx khổng lồ (~1.300 - 1.700 tỷ TWD/năm) đòi hỏi tăng trưởng cầu AI không được đứt gãy.</li>
+<li>Áp lực thuế quan và yêu cầu nội địa hóa sản xuất chip tại Mỹ có thể buộc TSMC phải chia sẻ gánh nặng chi phí.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Biên lợi nhuận gộp hợp nhất tụt xuống dưới 53% (ngưỡng sàn cam kết dài hạn của ban lãnh đạo) do chi phí fab nước ngoài hoặc mất quyền định giá.</li>
+<li>Apple, Nvidia hoặc khách hàng lớn chuyển đơn hàng nút tiên tiến 2nm/1,4nm sang Intel Foundry hoặc Samsung Foundry với tỷ trọng đáng kể.</li>
+<li>Hoa Kỳ áp đặt mức thuế nhập khẩu trừng phạt lên bán dẫn sản xuất tại Đài Loan mà TSMC không thể chuyển chi phí sang khách hàng.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Mức chênh lệch chi phí sản xuất thực tế trên mỗi wafer (cost per wafer) tại Fab 21 Arizona so với các fab tương đương ở Đài Loan sau khi đi vào sản xuất hàng loạt là bao nhiêu?</li>
+<li>Tỷ lệ khách hàng chấp nhận mức tăng giá wafer N3/N2 và dịch vụ đóng gói CoWoS trong đàm phán hợp đồng năm 2027 mà không cắt giảm sản lượng là bao nhiêu?</li>
+<li>Tốc độ đạt chuẩn yield của quy trình N2 (Gate-All-Around) so với cùng giai đoạn ra mắt của N3 có đang thuận lợi hơn để tránh pha loãng biên gộp năm đầu hay không?</li>
+<li>Các nhà cung cấp hóa chất, vật liệu bán dẫn và đối tác OSAT xung quanh TSMC đánh giá mức độ cam kết công suất CoWoS năm 2027-2028 có dấu hiệu đặt trùng đơn hàng (double-booking) hay không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "tsm", "symbol": "TSM", "currency": "USD", "finCurrency": "TWD", "price": 375.15, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 989918318000.0, "oi": 500685080000.0, "ni": 452301407000.0, "ocf": 426829081000.0, "fcf": 138385742000.0}, {"label": "12/2025", "rev": 1046090449000.0, "oi": 564880854000.0, "ni": 485465363000.0, "ocf": 725508762000.0, "fcf": 364041064000.0}, {"label": "03/2026", "rev": 1134103440000.0, "oi": 658948859000.0, "ni": 572479752000.0, "ocf": 698976265000.0, "fcf": 347270237000.0}, {"label": "06/2026", "rev": 1270380250000.0, "oi": 766568191000.0, "ni": 706561938000.0, "ocf": 783364977000.0, "fcf": 274969894000.0}, {"label": "09/2026", "rev": 1494243284000.0, "oi": 876431811000.0, "ni": 763064422000.0, "ocf": 919775483000.0, "fcf": 471303088000.0}], "annuals": [{"label": "FY22", "rev": 2263891300000.0, "fcf": 520972800000.0, "cash": 1342814100000.0, "debt": 888174400000.0}, {"label": "FY23", "rev": 2161735800000.0, "fcf": 286568900000.0, "cash": 1465427800000.0, "debt": 956257900000.0}, {"label": "FY24", "rev": 2894307700000.0, "fcf": 861195500000.0, "cash": 2127627000000.0, "debt": 1047042100000.0}, {"label": "FY25", "rev": 3809054300000.0, "fcf": 992378400000.0, "cash": 2767856400000.0, "debt": 1064582700000.0}], "holders": [{"name": "FMR, LLC", "pct": 1.26, "chg": 10.91}, {"name": "Capital World Investors", "pct": 0.65, "chg": -1.68}, {"name": "Sanders Capital, LLC", "pct": 0.47, "chg": -6.47}, {"name": "Blackrock Inc.", "pct": 0.38, "chg": -2.93}, {"name": "Fisher Asset Management,", "pct": 0.37, "chg": 0.35}, {"name": "JPMORGAN CHASE & CO", "pct": 0.34, "chg": -25.6}], "instPctStr": "15,4% (ADR 13F)", "insiderPctStr": "0,02%", "scenarios": {"price": 375.15, "bear": {"price": 295.0, "prob": 25}, "base": {"price": 475.0, "prob": 50}, "bull": {"price": 590.0, "prob": 25}, "ev": 458.75, "upside": 22.3}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 7.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 8.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 9.2}, {"name": "Buffett", "full": "Warren Buffett", "score": 9.0}, {"name": "Munger", "full": "Charlie Munger", "score": 8.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 8.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.0}, {"name": "Housel", "full": "Morgan Housel", "score": 7.5}], "avgScore": 8.0, "simDefaults": {"price": 375.15, "shares": 5186.47, "rev": 4944.82, "growth": 21.0, "ebit": 56.0, "tax": 15.0, "pe": 24.0, "wacc": 9.5, "termG": 3.2, "netCash": 2947.23, "fxToTrade": 0.0308, "bearPrice": 295.0, "basePrice": 475.0, "bullPrice": 590.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "tsm", "fetchedAtCET": "03/12/2026 19:31 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "tsm", "ticker": "TSM", "symbol": "TSM", "exchange": "NYSE", "currency": "USD", "price": 375.66, "prevClose": 370.61, "changeAbs": 5.05, "changePct": 1.36, "quoteEpoch": 1796322709, "quoteTimeCET": "03/12/2026 19:31 CET", "quoteTimeLocal": "03/12/2026 13:31 EST", "quoteHourLocal": "13:31 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 275.08, "week52High": 487.47, "basePrice": 375.15, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.14}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

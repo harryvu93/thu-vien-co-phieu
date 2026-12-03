@@ -1,0 +1,1188 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Intel Corporation (INTC): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Intel Corporation (INTC) · Bán dẫn &amp; Phần cứng</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>INTEL CORPORATION (NMS: INTC): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Canh bạc tái cấu trúc IDM và Intel Foundry dưới thời CEO Lip-Bu Tan: doanh thu quý phục hồi +20,9% YoY, nhưng FCF chỉ đạt $0,81B (yield 0,24%) và định giá 35x Forward P/E đang đặt cược rất đắt vào thực thi.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="intc">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NASDAQ: INTC)</div>
+      <div class="mpb-v"><span id="mpb-price">$62,33</span><span id="mpb-chg" class="mpb-pill pos">+$1,83 / +3,02%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $60,50</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:31 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:31 EST · Trong phiên NASDAQ</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$34,95 - $142,35</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:31 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$62,61 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,5% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">INTC: $62,61 · Vốn hóa $332,77B</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: IDM Bán dẫn (CPU Client/Server x86) &amp; Tái cấu trúc Gia công Đúc Chip (Foundry Turnaround)</span> <span class="chip">8 Huyền thoại: 4,9/10</span> <span class="chip">EV Trọng số: $63,60 (+1,6%)</span> <span class="chip">Giá cổ phiếu: $62,61</span> <span class="chip">Vốn hóa / EV: $332,8B / $334,3B</span> <span class="chip">Doanh thu TTM: $59,89B</span> <span class="chip">Biên gộp / Biên EBIT: 40,2% / 10,3%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Intel Corporation (INTC) đang trải qua cuộc tái cấu trúc công nghiệp tốn kém bậc nhất lịch sử ngành bán dẫn, kết hợp giữa mảng thiết kế-sản xuất chip x86 truyền thống (CCG cho máy tính cá nhân và DCAI cho trung tâm dữ liệu/AI) với tham vọng xây dựng Intel Foundry thành nhà gia công wafer độc lập tại Mỹ và châu Âu. Dưới sự điều hành của CEO Lip-Bu Tan (66 tuổi) cùng Giám đốc Intel Foundry Nagasubramaniyan Chandrasekaran, kết quả kinh doanh cốt lõi đã có dấu hiệu tạo đáy trong năm 2026: doanh thu TTM đạt 59,89 tỷ USD (riêng Q3/2026 đạt 16,51 tỷ USD, tăng +20,9% YoY), biên lợi nhuận gộp hồi phục về 40,15% (so với 34,77% năm FY25 và 32,66% năm FY24) và lợi nhuận hoạt động Q3/2026 đạt 2,58 tỷ USD (biên EBIT 15,6%). Tuy nhiên, bức tranh toàn diện vẫn rất chông gai khi TTM ghi nhận biên lợi nhuận ròng -20,09% (ROE -9,62%) do các khoản lỗ khổng lồ trong Q1 và Q2/2026 (tổng lỗ ròng hai quý đạt -14,76 tỷ USD vì tái cấu trúc và ghi giảm giá trị tài sản).</p>
+<p>Vấn đề cốt lõi đối với nhà đầu tư giá trị là dòng tiền và định giá: sau 4 năm liên tiếp đốt tổng cộng 44,29 tỷ USD dòng tiền tự do (FY22: -9,41B; FY23: -14,28B; FY24: -15,66B; FY25: -4,95B) vì chi phí đầu tư xây dựng nhà máy (CapEx), FCF TTM của Intel mới chỉ chạm ngưỡng dương mỏng manh 806,5 triệu USD (tương đương FCF Yield 0,24% trên vốn hóa 332,77 tỷ USD). Dù tổng tiền mặt và đầu tư ngắn hạn đã được củng cố lên 54,00 tỷ USD để đối ứng 50,13 tỷ USD tổng nợ vay (bên cạnh vốn giải ngân từ Đạo luật CHIPS và các đối tác chiến lược như Nvidia, SoftBank), việc cổ phiếu giao dịch ở mức 35,01x Forward P/E, 5,56x P/S và không còn cổ tức đồng nghĩa thị trường đã định giá trước phần lớn thành công của kịch bản hồi sinh Foundry, để lại biên an toàn rất hẹp nếu tiến độ yield hay đơn hàng khách hàng ngoài trục trặc.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Bán dẫn &amp; Phần cứng</strong> · Sub-sector: <strong>IDM Bán dẫn (CPU Client/Server x86) &amp; Tái cấu trúc Gia công Đúc Chip (Foundry Turnaround)</strong> · Phân loại Peter Lynch: <strong>Turnaround</strong> · Đánh giá đồng thuận Phố Wall: <strong>HOLD</strong> (Target Mean: $89,21, High: $160,00, Low: $60,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên lợi nhuận gộp (Gross Margin)</strong></td><td>40,15% (Q3/26: 42,97%)</td><td>&gt; 50,0% (IDM / Fabless khỏe)</td><td class="text-warn">Đang cải thiện từ đáy 32,7% (FY24) nhưng vẫn thấp xa mức lịch sử và bị kéo lùi bởi khấu hao nhà máy Foundry.</td></tr><tr><td><strong>Cường độ CapEx / Doanh thu</strong></td><td>~22,9% (TTM ~$13,7B)</td><td>&lt; 15% (IDM ổn định)</td><td class="text-neg">Đã hạ nhiệt so với đỉnh $24B-$25,8B/năm giai đoạn 2022-2024 nhưng vẫn hút cạn gần hết dòng tiền OCF $17,47B.</td></tr><tr><td><strong>Dòng tiền tự do (FCF) &amp; Yield</strong></td><td>$0,81B (Yield 0,24%)</td><td>FCF Yield &gt; 3,0%</td><td class="text-neg">Hồi phục từ chuỗi âm -$44,3B trong 4 năm, song mức FCF thực tạo ra cho cổ đông gần như bằng 0 so với vốn hóa $332,8B.</td></tr><tr><td><strong>Biên lợi nhuận ròng TTM (Net Margin)</strong></td><td>-20,09% (ROE -9,62%)</td><td>&gt; 15,0%</td><td class="text-neg">Các khoản chi phí tái cấu trúc và xóa sổ tài sản khổng lồ (-$11,03B tại Q2/26) bào mòn nghiêm trọng vốn tự có tạo ra.</td></tr><tr><td><strong>Tăng trưởng doanh thu quý YoY</strong></td><td>+20,9% (Q3/26: $16,51B)</td><td>&gt; +10% (Hồi phục chu kỳ)</td><td class="text-pos">Tín hiệu tích cực cho thấy nhu cầu CPU client/server ổn định trở lại dưới sự dẫn dắt của ban lãnh đạo mới.</td></tr><tr><td><strong>Thanh khoản ngắn hạn (Current Ratio)</strong></td><td>2,21x (Tiền &amp; ĐTNH $54,0B)</td><td>&gt; 1,50x</td><td class="text-pos">Bộ đệm thanh khoản được bơm mạnh thông qua huy động vốn và đối tác, giúp giảm nguy cơ vỡ nợ ngắn hạn.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Bán dẫn IDM kết hợp Đúc chip (Foundry), kinh tế học vận hành bị chi phối tàn khốc bởi định luật chi phí cố định và đường cong hiệu suất sản xuất (wafer yield). Khác với các hãng fabless như Nvidia hay Qualcomm chỉ thiết kế và giữ tài sản nhẹ, một IDM tự sở hữu nhà máy phải bỏ ra 15-25 tỷ USD CapEx mỗi năm cho thiết bị EUV và phòng sạch trước khi thu được đồng doanh thu gia công nào. Nếu công suất nhà máy chạy dưới ngưỡng tối ưu hoặc tỷ lệ chip đạt chuẩn (yield) trên tiến trình tiên tiến chậm hơn TSMC dù chỉ vài quý, chi phí khấu hao khổng lồ lập tức bẻ gãy biên lợi nhuận gộp và biến dòng tiền tự do thành số âm. Ngoài ra, để thuyết phục các khách hàng fabless bên ngoài đặt cược chuỗi cung ứng vào Intel Foundry, Intel phải giải quyết hai rào cản lịch sử: tính trung lập cạnh tranh (do Intel vừa bán CPU cạnh tranh vừa xin đúc chip cho đối thủ) và hệ sinh thái bộ công cụ thiết kế PDK vốn TSMC đã chuẩn hóa hàng thập kỷ.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>N/A / 35,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>17,5x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>2,89x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>-9,6%</strong><span>ROA: 1,8%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$54,00B</strong><span>Nợ: $50,13B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>38,1%</strong><span>Current Ratio: 2,21x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Kiểm tra bảng cân đối kế toán của Intel đòi hỏi bóc tách kỹ giữa số liệu tổng hợp và tiền mặt thuần hoạt động. Trên bảng tóm tắt tài chính, Intel có 54,00 tỷ USD tổng tiền mặt và đầu tư ngắn hạn so với 50,13 tỷ USD tổng nợ vay (tiền mặt ròng danh nghĩa +3,87 tỷ USD, Nợ/VCSH 38,1%, hệ số thanh toán hiện hành 2,21x). Tuy nhiên, trên bảng cân đối quý kết thúc 30/09/2026, khoản mục tiền và tương đương tiền thuần là 21,85 tỷ USD so với nợ vay 50,13 tỷ USD (tức nợ ròng -28,29 tỷ USD nếu không tính các khoản đầu tư/vốn bị giới hạn), và vốn chủ sở hữu nhảy vọt từ 87,54 tỷ USD (Q2/2026) lên 114,91 tỷ USD (Q3/2026) nhờ các thương vụ huy động vốn/đối tác chiến lược. Cổ phiếu giao dịch ở mức 2,89x P/B trên một tập hợp tài sản máy móc fab có rủi ro lỗi thời công nghệ cao, nên không thể coi là tài sản giá rẻ kiểu Graham.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Chất lượng lợi nhuận của Intel có sự chênh lệch lớn giữa lợi nhuận hoạt động cốt lõi và lợi nhuận ròng GAAP. Trong 3 quý đầu năm 2026, lợi nhuận hoạt động (EBIT) cải thiện liên tục từ 934 triệu USD (Q1) lên 1,97 tỷ USD (Q2) và 2,58 tỷ USD (Q3), nhưng lợi nhuận ròng lại lỗ -3,73 tỷ USD ở Q1 và -11,03 tỷ USD ở Q2 trước khi dương 3,32 tỷ USD ở Q3. Điều này cho thấy các đợt cắt giảm nhân sự, ghi giảm giá trị thiết bị và tái cấu trúc Foundry vẫn đang gây chảy máu kế toán nặng nề. Hàng tồn kho đứng ở mức rất cao 13,07 tỷ USD (tăng từ 11,49 tỷ USD cuối Q3/2025), phản ánh chu kỳ tích trữ wafer và sản phẩm dở dang dài của mô hình IDM. Trong khi OCF TTM đạt 17,47 tỷ USD nhờ cộng lại khấu hao lớn (EBITDA TTM 19,14 tỷ USD), CapEx 4 quý gần nhất khoảng 13,70 tỷ USD khiến FCF thực tế còn lại chỉ 0,81 tỷ USD.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Định giá INTC theo dòng tiền chiết khấu là một bài toán cực kỳ nhạy cảm với sai số giả định vì mẫu số FCF hiện tại quá nhỏ so với vốn hóa 332,8 tỷ USD. Mô hình chỉ có thể bảo vệ mức giá $62-$65 nếu Intel đồng thời nâng biên EBIT dài hạn lên trên 14-16%, giữ tốc độ tăng trưởng doanh thu 6%/năm và cắt giảm cường độ CapEx ròng (sau trợ cấp CHIPS Act và đồng đầu tư SCIP) xuống dưới 15% doanh thu. Chỉ cần biên EBIT kẹt lại ở vùng 9-10% hoặc CapEx quay lại mức 18-20 tỷ USD/năm để đuổi kịp tiến trình thế hệ mới, FCF dài hạn sẽ bị bào mòn về sát 0 và giá trị hợp lý theo DCF dễ dàng sụt giảm 35-45%.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$13,65B</td><td>38,2%</td><td>$858,0M (6,3%)</td><td class="text-pos">$4,06B</td><td>$2,55B</td><td>$121,0M</td></tr><tr><td><strong>12/2025</strong></td><td>$13,67B</td><td>36,1%</td><td>$550,0M (4,0%)</td><td class="text-neg">-$591,0M</td><td>$4,29B</td><td>$800,0M</td></tr><tr><td><strong>03/2026</strong></td><td>$13,58B</td><td>39,4%</td><td>$934,0M (6,9%)</td><td class="text-neg">-$3,73B</td><td>$1,10B</td><td>-$2,54B</td></tr><tr><td><strong>06/2026</strong></td><td>$16,13B</td><td>40,4%</td><td>$1,97B (12,2%)</td><td class="text-neg">-$11,03B</td><td>$7,01B</td><td>$4,45B</td></tr><tr><td><strong>09/2026</strong></td><td>$16,51B</td><td>43,0%</td><td>$2,58B (15,6%)</td><td class="text-pos">$3,32B</td><td>$5,08B</td><td>$1,06B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','intc-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','intc-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$63,05B</td><td>$2,34B</td><td>$8,01B</td><td>-$9,41B</td><td>$11,14B / $42,01B</td><td>$101,42B</td></tr><tr><td><strong>FY 2023</strong></td><td>$54,23B</td><td>$31,0M</td><td>$1,69B</td><td>-$14,28B</td><td>$7,08B / $49,27B</td><td>$105,59B</td></tr><tr><td><strong>FY 2024</strong></td><td>$53,10B</td><td>-$4,71B</td><td>-$18,76B</td><td>-$15,66B</td><td>$8,25B / $50,01B</td><td>$99,27B</td></tr><tr><td><strong>FY 2025</strong></td><td>$52,85B</td><td>-$23,0M</td><td>-$267,0M</td><td>-$4,95B</td><td>$14,27B / $46,59B</td><td>$114,28B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','intc-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','intc-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Dưới bộ lọc kép của Warren Buffett, con hào kinh tế từng bất khả xâm phạm của Intel đã suy yếu nghiêm trọng trong thập kỷ qua. Dù kiến trúc x86 vẫn giữ thị phần lớn tại máy tính cá nhân và máy chủ doanh nghiệp, Intel đã đánh mất vị thế độc tôn công nghệ sản xuất vào tay TSMC và mất thị phần máy chủ cao cấp vào tay AMD (EPYC) cùng làn sóng GPU/ARM tại trung tâm dữ liệu. Lợi thế quy mô nhà máy đã đảo ngược thành gánh nặng định phí khi tỷ lệ sinh lời trên vốn ROE ở mức âm -9,62% và ROA chỉ 1,78%. Mảng Intel Foundry hoàn toàn chưa chứng minh được con hào lợi thế chi phí hay chi phí chuyển đổi trước TSMC; việc phân bổ vốn lịch sử kém hiệu quả (đốt $44,3B FCF trong 4 năm, cắt bỏ cổ tức và phải bán/pha loãng cổ phần) khiến Intel chưa đạt tiêu chuẩn doanh nghiệp compounding chất lượng cao.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Intel là một ca Turnaround (tái cấu trúc) điển hình và có quy mô vốn hóa khổng lồ. Doanh thu hồi phục +20,9% YoY trong Q3/2026 lên 16,51 tỷ USD cùng sự xuất hiện của CEO mới Lip-Bu Tan đã khơi dậy kỳ vọng xoay trục. Tuy nhiên, nghịch lý định giá nằm ở chỗ thị trường đang trả 35,01x Forward P/E và 5,56x doanh thu cho một doanh nghiệp đang tái cấu trúc và còn âm lợi nhuận ròng TTM. Ở mức vốn hóa 332,77 tỷ USD, nhà đầu tư không hề mua được vé phục hồi giá rẻ mà đang phải trả giá như một cổ phiếu tăng trưởng nhanh trong khi rủi ro thực thi Foundry vẫn hiện hữu.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Việc bổ nhiệm Lip-Bu Tan (cựu CEO Cadence Design Systems, người có uy tín sâu rộng trong cộng đồng thiết kế chip và EDA) là bước đi nhân sự đúng đắn nhất của Intel nhằm khôi phục niềm tin với khách hàng fabless bên ngoài và siết chặt kỷ luật chi phí. Song hành cùng CFO David Zinsner và lãnh đạo Foundry Naga Chandrasekaran, bộ máy mới đã thu gọn nhân sự (còn ~81.100 nhân viên), cắt giảm các dự án dàn trải và đạt hợp tác với Infosys, Altera. Dù vậy, khoảng cách công nghệ tích tụ qua nhiều năm không thể xóa bỏ trong 1-2 năm; điều tra thực địa cần tập trung vào chất lượng thiết kế chip AI/server thế hệ mới và tỷ lệ khách hàng lớn ký cam kết sản lượng thực tế tại các fab của Intel.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Intel nằm ngay tâm điểm của các lực đẩy vĩ mô và địa chính trị lớn nhất thập kỷ. Một mặt, chính sách công nghiệp Mỹ thông qua Đạo luật CHIPS và nhu cầu tự chủ chuỗi cung ứng bán dẫn phương Tây đóng vai trò là phao cứu sinh tài chính và bệ đỡ chiến lược cho các nhà máy tại Mỹ của Intel. Mặt khác, chi tiêu vốn cho AI của các hyperscaler đang dồn mạnh sang GPU/ASIC của Nvidia và Broadcom hơn là CPU x86 truyền thống, tạo áp lực phân bổ ngân sách IT. Với hệ số Beta lên tới 2,426 và bảng cân đối có 50,13 tỷ USD nợ, Intel cực kỳ nhạy cảm nếu lãi suất dài hạn tăng trở lại, tín dụng doanh nghiệp thắt chặt hoặc giải ngân trợ cấp chính phủ bị chậm trễ/điều chỉnh điều kiện.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Việc huy động được bộ đệm 54 tỷ USD tiền mặt và đầu tư ngắn hạn đã giúp Intel thoát khỏi nguy cơ thanh khoản cấp bách và mua thêm thời gian để Lip-Bu Tan tái cấu trúc. Tuy nhiên, lịch sử 52 tuần với biên độ từ $142,35 rơi xuống $34,95 rồi hồi lên $62,61 chứng minh sức chịu đựng tâm lý cực đại mà cổ phiếu này đòi hỏi. Với những nhà đầu tư không thể chấp nhận các cú sụt giảm 30-50% khi tin tức về yield hoặc tiến độ fab bị trì hoãn, hoặc không chịu được việc không có dòng tiền cổ tức trong nhiều năm chờ đợi, Intel là vị thế có mức độ thử thách tâm lý rất cao và chỉ nên chiếm tỷ trọng nhỏ nếu tham gia.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Sự thay đổi ở thượng tầng với CEO Lip-Bu Tan (66 tuổi, tổng thu nhập 3,83 triệu USD), EVP/CFO David A. Zinsner (56 tuổi, 4,22 triệu USD) và EVP/GM Intel Foundry Naga Chandrasekaran (50 tuổi, 3,47 triệu USD) đánh dấu sự chuyển dịch từ văn hóa quan liêu nội bộ sang kỷ luật tài chính và tư duy phục vụ khách hàng fabless. Điểm đáng chú ý là tỷ lệ sở hữu nhóm nội bộ/chiến lược lên tới 12,91% (cao hơn hẳn các tập đoàn Mỹ thông thường), gắn liền với các thỏa thuận đầu tư chiến lược và chính phủ, đồng thời cổ tức đã bị cắt về 0% để giữ lại từng USD tiền mặt cho tái đầu tư. Nhà đầu tư vẫn cần cảnh giác với rủi ro pha loãng cổ phiếu (số lượng cổ phiếu lưu hành đã lên tới 5,315 tỷ cổ phiếu) khi tập đoàn huy động vốn cho tham vọng fab.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Lip-Bu  Tan</strong></td><td>CEO &amp; Director</td><td>66</td><td>$3,8M</td></tr><tr><td><strong>Mr. David A. Zinsner</strong></td><td>Executive VP, CFO and Principal Financial &amp; Accounting Officer</td><td>56</td><td>$4,2M</td></tr><tr><td><strong>Mr. Nagasubramaniyan  Chandrasekaran</strong></td><td>Executive VP, Chief Technology and Operations Officer &amp; GM of Intel Foundry</td><td>50</td><td>$3,5M</td></tr><tr><td><strong>Mr. Pushkar  Ranade Ph.D.</strong></td><td>CTO &amp; Chief of Staff to the CEO</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Cynthia A. Stoddard</strong></td><td>Senior VP &amp; Chief Information Officer</td><td>68</td><td>N/A</td></tr><tr><td><strong>Mr. John William Pitzer</strong></td><td>Corporate Vice President of Corporate Planning &amp; Investor Relations</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T13:00:03</strong> (Yahoo Finance): Nvidia stock trims losses as Jensen Huang appears before Congress, rest of chip sector rallies</li><li><strong>2026-12-03T16:05:59</strong> (24/7 Wall St.): AMD Rises 6%, Intel Advances 4% as Chip Traders Pick Winners; NVIDIA Dips as Jensen Huang Faces Senate Hearing</li><li><strong>2026-12-03T15:36:11</strong> (Trefis): Own Intel? Its Shortage Isn&#x27;t Reaching The Cash Yet</li><li><strong>2026-12-03T15:30:20</strong> (Associated Press): BC-Most Active Stocks</li><li><strong>2026-12-03T14:53:00</strong> (Zacks): Can AMAT&#x27;s EPIC Center Collaborations Strengthen Its Technology Edge?</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Định chế nắm giữ 69,08% với sự hiện diện của cổ đông chiến lược Nvidia và SoftBank nhưng có sự phân hóa</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">69,1%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">12,91%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Blackrock Inc. (8,66%, 460,49 triệu cp, +7,98% QoQ) và Vanguard Capital Management LLC (5,82%, 309,29 triệu cp, +8,44% QoQ).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Phân hóa</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>8,66%</strong></td><td>460,49M cp</td><td>$28,83B</td><td class="text-pos">+7,98% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>5,82%</strong></td><td>309,29M cp</td><td>$19,37B</td><td class="text-pos">+8,44% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,20%</strong></td><td>223,33M cp</td><td>$13,98B</td><td class="text-pos">+2,99% (2026-09-30)</td></tr><tr><td><strong>Invesco Ltd.</strong></td><td><strong>3,20%</strong></td><td>169,82M cp</td><td>$10,63B</td><td class="text-pos">+7,55% (2026-09-30)</td></tr><tr><td><strong>Nvidia Corp</strong></td><td><strong>3,03%</strong></td><td>161,08M cp</td><td>$10,09B</td><td class="text-neg">-25,00% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,24%</strong></td><td>119,07M cp</td><td>$7,46B</td><td class="text-pos">+7,91% (2026-09-30)</td></tr><tr><td><strong>Capital Research Global Investors</strong></td><td><strong>1,99%</strong></td><td>105,89M cp</td><td>$6,63B</td><td class="text-pos">+43,58% (2026-09-30)</td></tr><tr><td><strong>FMR, LLC</strong></td><td><strong>1,90%</strong></td><td>101,07M cp</td><td>$6,33B</td><td class="text-pos">+7,03% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','intc-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','intc-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 2,68% (142,57M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,45% (130,33M cp)</li><li><strong>Invesco QQQ Trust, Series 1:</strong> 2,06% (109,75M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,25% (66,32M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 1,21% (64,58M cp)</li><li>Trong quý kết thúc 30/09/2026, Capital Research Global Investors tăng mạnh +43,58% (lên 1,99%) và Vanguard Growth Index Fund tăng +120,69%, bên cạnh các quỹ chỉ số lớn tăng tỷ trọng 3-8%.</li><li>Đáng chú ý nhất là Nvidia Corp nắm giữ 3,03% (161,08 triệu cp, trị giá ~10,09 tỷ USD) nhưng đã bán giảm -25,0% vị thế trong kỳ 30/09/2026, trong khi Growth Fund of America giảm -11,37%.</li><li>Softbank Group Corporation giữ nguyên vị thế chiến lược 1,64% (86,96 triệu cp, trị giá ~5,44 tỷ USD), khẳng định vai trò đồng hành vốn trong giai đoạn tái cấu trúc.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Cơ cấu cổ đông của Intel mang màu sắc đặc biệt với 12,91% thuộc nhóm nội bộ/khối chiến lược và 69,08% (79,32% lượng trôi nổi) nằm ở 4.538 tổ chức. Sự tham gia của SoftBank và Capital Research giúp ổn định tâm lý dài hạn, nhưng động thái cắt giảm 25% cổ phần của Nvidia là lời nhắc nhở thận trọng về tốc độ hoàn thiện công nghệ đúc chip của Intel Foundry.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Sử dụng DCF 2 giai đoạn thận trọng (WACC 10,5% phản ánh Beta 2,43 và rủi ro thực thi IDM, tăng trưởng dài hạn 2,5%, tiền mặt ròng danh nghĩa $3,87B) kết hợp P/E mục tiêu 22,0x trên kịch bản EBIT hồi phục 14%. Giá trị kỳ vọng có trọng số đạt $63,60 (+1,6% so với $62,61), phản ánh biên an toàn mỏng ở mức giá hiện tại.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="179.7" step="0.1" value="59.89" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="59.89" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="14.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="14.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="15.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="15.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="22.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="22.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="6.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="6.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="2657.5" max="7972.5" step="1" value="5315.0" /><input type="number" class="sim-num" id="num-sh" step="1" value="5315.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 3,87B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 35%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$40,00</span><span class="scen-delta">-36,1% vs. $62,61</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Khách hàng fabless lớn trì hoãn đặt đơn hàng khối lượng lớn tại Intel Foundry; biên gộp kẹt dưới 40% do chi phí khấu hao tăng và cạnh tranh từ AMD/ARM ở DCAI; CapEx tái mở rộng khiến FCF quay lại mức âm sâu.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo chậm tiến độ nút công nghệ mới hoặc thêm một đợt ghi giảm giá trị tài sản nhà máy tỷ USD.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá cổ phiếu bị chiết khấu về vùng 1,8x-2,0x P/B (~$35-$42), gần đáy 52 tuần ($34,95).</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 45%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$68,00</span><span class="scen-delta">+8,6% vs. $62,61</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Lip-Bu Tan giữ ổn định thị phần x86 và kiểm soát opex; doanh thu tăng trưởng bình quân ~6%/năm, biên EBIT bình thường hóa đạt ~14% và dòng tiền tự do cải thiện dần nhờ đồng tài trợ CHIPS Act và kiểm soát CapEx.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Biên gộp tiến vững lên vùng 43-45% và mảng Foundry thu hẹp lỗ hoạt động đúng lộ trình.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Cổ phiếu dao động tích lũy quanh vùng hợp lý $65-$72 khi nhà đầu tư chờ FCF Yield thực chất vượt 2-3%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 20%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$95,00</span><span class="scen-delta">+51,7% vs. $62,61</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Intel Foundry giành được nhiều hợp đồng đúc wafer quy mô lớn từ các hyperscaler/hãng thiết kế AI Mỹ, kết hợp sự bứt phá doanh thu CPU/AI server giúp biên gộp vượt 48-50% và FCF vượt 10 tỷ USD/năm.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố các thỏa thuận khách hàng tier-1 mang lại doanh thu backlog hàng chục tỷ USD cho Foundry với yield thương mại cao.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Thị trường định giá lại tiệm cận mức đồng thuận cao của Phố Wall ($85-$95+).</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">$63,60</strong>
+              <span>35% × $40,00 + 45% × $68,00 + 20% × $95,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $62,61</small>
+              <strong class="text-warn">+1,6%</strong>
+              <span>Base Upside: +8,6% | Bear Downside: -36,1%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,24x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$42 - $50 USD (chỉ giải ngân nếu thị trường chiết khấu sâu rủi ro Foundry, đưa P/B về quanh 2,0x với biên an toàn rõ ràng)</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$55 - $70 USD (vùng định giá cân bằng rủi ro; theo dõi sát biên gộp quý &gt;43%, hàng tồn kho và FCF dương bền vững)</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>$80 - $95+ USD (vùng kỳ vọng cao của Phố Wall; hạ tỷ trọng nếu giá chạy trước tốc độ tạo FCF thực)</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','intc-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','intc-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Intel đang cho thấy những tín hiệu hồi phục doanh thu ban đầu dưới bàn tay tái cấu trúc của CEO Lip-Bu Tan, nhưng bức tranh tài chính cốt lõi vẫn mang rủi ro rất cao: FCF TTM chỉ đạt 0,81 tỷ USD (FCF Yield 0,24%) sau chuỗi đốt 44,3 tỷ USD trong 4 năm, lợi nhuận ròng TTM còn âm 20,1% và cổ phiếu đã giao dịch ở mức 35x Forward P/E ($332,8 tỷ vốn hóa). Với giá trị kỳ vọng có trọng số $63,60 (+1,6% so với $62,61), INTC không đạt chuẩn đầu tư giá trị phòng thủ của Graham hay Buffett ở vùng giá hiện tại và chỉ phù hợp theo dõi chờ chiết khấu sâu hơn hoặc chờ bằng chứng xác nhận đơn hàng Foundry sinh lời thực tế.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 4,9/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','intc-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','intc-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">4,5/10</span></h4><p>Lỗ ròng TTM -20,1%, đốt $44,3B FCF trong 4 năm, FCF Yield hiện chỉ 0,24% và nợ vay $50,1B khiến định giá 35x Forward P/E thiếu hẳn biên an toàn Graham.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">4,5/10</span></h4><p>Dòng tiền tự do quá mong manh trước biến số CapEx và biên gộp; sai lệch nhỏ trong công suất Foundry sẽ xóa sạch giá trị chiết khấu.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>CEO Lip-Bu Tan mang lại kỷ luật kỹ thuật và định hướng đúng, nhưng hàng nhiều năm tụt hậu R&amp;D tiến trình vẫn đòi hỏi thời gian dài để chứng minh.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge neg" style="float:right;">4,5/10</span></h4><p>Con hào IDM xói mòn, ROE âm -9,62%, mô hình ngốn vốn nặng nề liên tục và phải pha loãng cổ phần, đi ngược tiêu chuẩn cỗ máy sinh lời cao ít tốn vốn.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Cảnh giác bẫy chi phí chìm ở đại dự án fab và hiệu ứng phụ thuộc trợ cấp chính phủ che mờ hiệu quả kinh tế thực chất của từng đơn vị wafer.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Đúng mẫu hình Turnaround với doanh thu Q3 tăng 20,9%, nhưng vốn hóa $332,8B và Forward P/E 35x đã phản ánh kỳ vọng phục hồi quá sớm.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Chịu độ nhạy cực cao với Beta 2,43, chu kỳ chi tiêu IT, chính sách tài khóa CHIPS Act và cạnh tranh địa chính trị Mỹ - Trung.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Khoản tiền mặt và đầu tư $54B giúp doanh nghiệp sống sót, song biên độ sụt giảm -56% từ đỉnh 52 tuần và không cổ tức đòi hỏi sức chịu đựng tâm lý rất lớn.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Doanh thu Q3/2026 đạt 16,51 tỷ USD (+20,9% YoY), đưa doanh thu TTM lên 59,89 tỷ USD; biên gộp TTM hồi phục về 40,15% nhưng biên ròng vẫn âm -20,09% (ROE -9,62%) do lỗ lớn ở Q1-Q2/2026.</li>
+<li>Intel ghi nhận FCF âm 4 năm liên tiếp FY22-FY25 (-9,41B; -14,28B; -15,66B; -4,95B USD) trước khi FCF TTM chạm mức dương mỏng 0,81 tỷ USD (OCF 17,47 tỷ USD).</li>
+<li>Tổng tiền mặt và đầu tư ngắn hạn đạt 54,00 tỷ USD so với tổng nợ 50,13 tỷ USD (trong đó tiền mặt thuần ngày 30/09/2026 là 21,85 tỷ USD); cổ tức duy trì ở mức 0%.</li>
+<li>Số lượng cổ phiếu lưu hành đạt 5,315 tỷ cổ phiếu; nhóm nội bộ/chiến lược nắm 12,91% và định chế nắm 69,08%.</li>
+<li>Nvidia nắm giữ 3,03% (161,08 triệu cp) nhưng giảm 25% tỷ trọng trong kỳ 30/09/2026, trong khi SoftBank giữ nguyên 1,64% và Capital Research tăng 43,58%.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Quá trình giải ngân trợ cấp Đạo luật CHIPS và các cấu trúc đồng đầu tư tiếp tục bù đắp một phần gánh nặng CapEx fab tại Mỹ và châu Âu.</li>
+<li>Mảng CCG và DCAI giữ được nền ổn định để tạo dòng tiền hoạt động nuôi quá trình cải thiện yield của Intel Foundry.</li>
+<li>Biên lợi nhuận hoạt động hợp nhất hồi phục dần từ mức 10,3% TTM lên vùng 14% trong kịch bản cơ sở mà không phát sinh thêm các đợt ghi giảm tài sản tỷ USD mới.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>FCF Yield chỉ đạt 0,24% ($0,81B trên vốn hóa $332,8B) sau 4 năm đốt $44,3B tiền mặt; cổ đông hiện tại gần như không nhận được dòng tiền tự do hay cổ tức.</li>
+<li>Định giá 35,01x Forward P/E và 5,56x P/S quá đắt đối với một doanh nghiệp đang tái cấu trúc có ROE -9,62% và biên ròng âm -20,09%.</li>
+<li>Rủi ro thực thi Intel Foundry rất cao: khó giành khách hàng lớn từ TSMC trong khi xung đột lợi ích IDM và chi phí khấu hao tiếp tục đè nặng biên gộp.</li>
+<li>Lịch sử pha loãng cổ phiếu mạnh (5,315 tỷ cổ phiếu) cùng động thái giảm 25% tỷ trọng của cổ đông chiến lược Nvidia trong Q3/2026.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Dòng tiền tự do quay trở lại âm sâu hơn -3 tỷ USD/năm do CapEx tăng vọt hoặc doanh thu CCG/DCAI suy giảm trở lại.</li>
+<li>Các khách hàng neo (anchor customers) của Intel Foundry hủy hoặc trì hoãn kế hoạch sản xuất hàng loạt trên tiến trình chủ lực.</li>
+<li>Biên lợi nhuận gộp hợp nhất rơi xuống dưới 36% trong 2 quý liên tiếp hoặc tập đoàn buộc phải phát hành thêm cổ phần/nợ lãi suất cao để bù đắp thanh khoản.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Tỷ lệ sản phẩm đạt chuẩn (yield) và chi phí trên mỗi wafer của tiến trình tiên tiến nhất tại Intel Foundry hiện chênh lệch bao nhiêu phần trăm so với nút N2/N3 của TSMC?</li>
+<li>Vì sao Nvidia quyết định bán giảm 25% cổ phần tại Intel trong quý kết thúc 30/09/2026, và tiến độ thử nghiệm đúc/đóng gói chip của các khách hàng bên ngoài đang vướng ở khâu PDK hay công suất?</li>
+<li>Mức tăng doanh thu +20,9% YoY trong Q3/2026 đến từ nhu cầu thực của doanh nghiệp nâng cấp PC/server hay một phần do khách hàng mua tích trữ trước rủi ro thuế quan/thiếu hụt linh kiện?</li>
+<li>Ban lãnh đạo có kế hoạch tách độc lập pháp lý và tài chính hoàn toàn cho Intel Foundry nhằm giải tỏa lo ngại xung đột lợi ích với các đối thủ thiết kế chip hay không?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "intc", "symbol": "INTC", "currency": "USD", "finCurrency": "USD", "price": 62.61, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 13653000000.0, "oi": 858000000.0, "ni": 4063000000.0, "ocf": 2546000000.0, "fcf": 121000000.0}, {"label": "12/2025", "rev": 13674000000.0, "oi": 550000000.0, "ni": -591000000.0, "ocf": 4288000000.0, "fcf": 800000000.0}, {"label": "03/2026", "rev": 13577000000.0, "oi": 934000000.0, "ni": -3728000000.0, "ocf": 1096000000.0, "fcf": -2540000000.0}, {"label": "06/2026", "rev": 16128000000.0, "oi": 1966000000.0, "ni": -11033000000.0, "ocf": 7006000000.0, "fcf": 4450000000.0}, {"label": "09/2026", "rev": 16513000000.0, "oi": 2576000000.0, "ni": 3320000000.0, "ocf": 5082000000.0, "fcf": 1058000000.0}], "annuals": [{"label": "FY22", "rev": 63054000000.0, "fcf": -9411000000.0, "cash": 11144000000.0, "debt": 42007000000.0}, {"label": "FY23", "rev": 54228000000.0, "fcf": -14279000000.0, "cash": 7079000000.0, "debt": 49266000000.0}, {"label": "FY24", "rev": 53101000000.0, "fcf": -15656000000.0, "cash": 8249000000.0, "debt": 50011000000.0}, {"label": "FY25", "rev": 52853000000.0, "fcf": -4949000000.0, "cash": 14265000000.0, "debt": 46585000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 8.66, "chg": 7.98}, {"name": "Vanguard Capital Managem", "pct": 5.82, "chg": 8.44}, {"name": "State Street Corporation", "pct": 4.2, "chg": 2.99}, {"name": "Invesco Ltd.", "pct": 3.2, "chg": 7.55}, {"name": "Nvidia Corp", "pct": 3.03, "chg": -25.0}, {"name": "Geode Capital Management", "pct": 2.24, "chg": 7.91}], "instPctStr": "69,1%", "insiderPctStr": "12,91%", "scenarios": {"price": 62.61, "bear": {"price": 40.0, "prob": 35}, "base": {"price": 68.0, "prob": 45}, "bull": {"price": 95.0, "prob": 20}, "ev": 63.6, "upside": 1.6}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 4.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 4.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 5.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 4.5}, {"name": "Munger", "full": "Charlie Munger", "score": 5.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 5.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 5.0}], "avgScore": 4.9, "simDefaults": {"price": 62.61, "shares": 5315.0, "rev": 59.89, "growth": 6.0, "ebit": 14.0, "tax": 15.0, "pe": 22.0, "wacc": 10.5, "termG": 2.5, "netCash": 3.87, "fxToTrade": 1.0, "bearPrice": 40.0, "basePrice": 68.0, "bullPrice": 95.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "intc", "fetchedAtCET": "03/12/2026 19:31 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "intc", "ticker": "INTC", "symbol": "INTC", "exchange": "NASDAQ", "currency": "USD", "price": 62.33, "prevClose": 60.5, "changeAbs": 1.83, "changePct": 3.02, "quoteEpoch": 1796322711, "quoteTimeCET": "03/12/2026 19:31 CET", "quoteTimeLocal": "03/12/2026 13:31 EST", "quoteHourLocal": "13:31 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 34.95, "week52High": 142.35, "basePrice": 62.61, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.45}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

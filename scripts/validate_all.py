@@ -1,0 +1,137 @@
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+RES_DIR = ROOT / "data" / "research"
+REPORTS_DIR = ROOT / "reports"
+PROGRESS_PATH = ROOT / "data" / "watchlist_progress.json"
+PRICES_PATH = ROOT / "data" / "prices.json"
+
+REQUIRED_LEGENDS = [
+    "graham", "irving_fisher", "philip_fisher", "buffett",
+    "munger", "lynch", "dalio", "housel",
+]
+PROTECTED_SLUGS = [
+    "oscr", "nvda", "goog", "amzn", "mu", "saab", "lug",
+    "mtrs", "lumi", "unh", "jpm", "sand", "abb",
+]
+
+
+def check_dashes(path, text, errors):
+    if "\u2014" in text or "\u2013" in text:
+        errors.append(f"DASH_ERR: {path} contains em/en-dash")
+
+
+def check_md_dollars(path, text, errors):
+    # Remove inline code spans `...` and fenced ```...``` blocks first
+    stripped = re.sub(r"```.*?```", "", text, flags=re.DOTALL)
+    stripped = re.sub(r"`[^`]*`", "", stripped)
+    # Count unescaped literal $
+    unescaped = re.findall(r"(?<!\\)\$", stripped)
+    if unescaped:
+        errors.append(f"MD_DOLLAR_ERR: {path} has {len(unescaped)} unescaped '$'")
+
+
+def check_research_json(path, errors):
+    try:
+        d = json.loads(path.read_text(encoding="utf-8"))
+    except Exception as e:
+        errors.append(f"JSON_PARSE_ERR: {path}: {e}")
+        return
+    slug = path.stem
+    for req in [
+        "symbol", "name", "category", "sub_sector", "lynch_type", "hero_sub",
+        "executive_summary", "subsector_kpis", "subsector_analysis",
+        "accounting_audit", "moat_and_macro", "governance_note",
+        "institutional_13f", "scenarios", "legends", "verdict_summary",
+        "reasons_not_to_buy", "falsification_triggers", "scuttlebutt_questions",
+    ]:
+        if not d.get(req):
+            errors.append(f"SCHEMA_MISSING({slug}): {req}")
+    sc = d.get("scenarios", {})
+    b, ba, bu = sc.get("bear", {}), sc.get("base", {}), sc.get("bull", {})
+    prob_sum = (b.get("prob") or 0) + (ba.get("prob") or 0) + (bu.get("prob") or 0)
+    if prob_sum != 100:
+        errors.append(f"SCEN_PROB_ERR({slug}): sum={prob_sum}")
+    if b.get("price", 0) > ba.get("price", 0) or ba.get("price", 0) > bu.get("price", 0):
+        errors.append(f"SCEN_ORDER_ERR({slug}): {b.get('price')} / {ba.get('price')} / {bu.get('price')}")
+    lg = d.get("legends", {})
+    for k in REQUIRED_LEGENDS:
+        if k not in lg or lg[k].get("score") is None or not lg[k].get("verdict"):
+            errors.append(f"LEGEND_ERR({slug}): missing {k}")
+    if len(d.get("reasons_not_to_buy") or []) < 3:
+        errors.append(f"MUNGER_ERR({slug}): <3 reasons_not_to_buy")
+    if len(d.get("falsification_triggers") or []) < 3:
+        errors.append(f"FALSIFY_ERR({slug}): <3 triggers")
+
+
+def check_html(slug, path, errors):
+    txt = path.read_text(encoding="utf-8")
+    check_dashes(path.relative_to(ROOT), txt, errors)
+    for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com", "tailwindcss.com"]:
+        if bad in txt.lower():
+            errors.append(f"CDN_ERR({slug}): found {bad}")
+    if slug in PROTECTED_SLUGS:
+        req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-scenarios"', 'svg-13f', 'svg-legend']
+    else:
+        req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-13f"', 'id="sec-scenarios"', 'id="sec-legend-audit"']
+    for marker in req_markers:
+        if marker not in txt:
+            errors.append(f"SECTION_ERR({slug}): missing {marker}")
+    if slug == "nvda" and "google doc" in txt.lower():
+        errors.append("NVDA_GDOC_ERR: found 'Google Doc' in nvda/index.html")
+    # Check static <svg> XML validity
+    for idx, svg_s in enumerate(re.findall(r"<svg\b[^>]*>.*?</svg>", txt, flags=re.DOTALL)):
+        try:
+            ET.fromstring(svg_s)
+        except Exception as e:
+            errors.append(f"SVG_XML_ERR({slug}#{idx}): {e}")
+
+
+def main():
+    errors = []
+    # Check JSON data files
+    for p in sorted(RES_DIR.glob("*.json")):
+        check_dashes(p.relative_to(ROOT), p.read_text(encoding="utf-8"), errors)
+        check_research_json(p, errors)
+
+    for jf in [PROGRESS_PATH, PRICES_PATH]:
+        if jf.exists():
+            check_dashes(jf.relative_to(ROOT), jf.read_text(encoding="utf-8"), errors)
+
+    # Check Hub HTML
+    hub_path = ROOT / "index.html"
+    if hub_path.exists():
+        hub_txt = hub_path.read_text(encoding="utf-8")
+        check_dashes("index.html", hub_txt, errors)
+        for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
+            if bad in hub_txt.lower():
+                errors.append(f"HUB_CDN_ERR: found {bad}")
+
+    # Check all completed pages (13 originals + research slugs)
+    slugs = sorted(set(PROTECTED_SLUGS) | {p.stem for p in RES_DIR.glob("*.json") if (ROOT / p.stem / "index.html").exists()})
+    for slug in slugs:
+        p = ROOT / slug / "index.html"
+        if not p.exists():
+            errors.append(f"MISSING_HTML: {slug}/index.html")
+        else:
+            check_html(slug, p, errors)
+
+    # Check Markdown reports
+    for md in sorted(REPORTS_DIR.glob("*.md")):
+        mtxt = md.read_text(encoding="utf-8")
+        check_dashes(md.relative_to(ROOT), mtxt, errors)
+        check_md_dollars(md.relative_to(ROOT), mtxt, errors)
+
+    print(f"VALIDATE_SUMMARY checked_pages={len(slugs)} research_jsons={len(list(RES_DIR.glob('*.json')))} errors={len(errors)}")
+    for e in errors[:30]:
+        print(" -", e)
+    if errors:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
