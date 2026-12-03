@@ -1,4 +1,4 @@
-﻿<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
   <meta charset="UTF-8" />
@@ -583,7 +583,87 @@
       .layout { grid-template-columns: 1fr; padding: 0; }
       .section-card, .hero { box-shadow: none; break-inside: avoid; }
     }
-  </style>
+  
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar {
+      margin: 14px 0 12px;
+      padding: 12px 14px;
+      background: var(--bg-subtle);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+    .mpb-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+    @media (max-width: 900px) {
+      .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .mpb-grid { grid-template-columns: 1fr; }
+    }
+    .mpb-cell {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 10px 12px;
+    }
+    .mpb-k {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.03em;
+      color: var(--muted);
+    }
+    .mpb-v {
+      font-size: 16.5px;
+      font-weight: 800;
+      color: var(--fg);
+      margin: 4px 0 2px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-sub {
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.45;
+    }
+    .mpb-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+    }
+    .mpb-pill.pos {
+      background: var(--success-soft, rgba(5, 150, 105, 0.12));
+      color: var(--success, #059669);
+    }
+    .mpb-pill.neg {
+      background: var(--error-soft, rgba(220, 38, 38, 0.12));
+      color: var(--error, #dc2626);
+    }
+    .mpb-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 999px;
+      background: var(--muted);
+      flex-shrink: 0;
+    }
+    .mpb-dot.live {
+      background: var(--success, #10b981);
+      box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18));
+    }
+<!-- MARKET_PRICE_CSS_END -->
+</style>
 </head>
 <body>
   <div id="tooltip"></div>
@@ -638,7 +718,33 @@
           Phân tích toàn diện báo cáo tài chính Quý 3 &amp; 9 tháng 2026 (công bố ngày 23/10/2026): tăng trưởng hữu cơ đạt +30,6%, Surveillance bứt phá +111% EBIT, bước ngoặt Hedge Accounting 2026 cho danh mục đấu thầu (đưa biến động vào OCI thay vì Financial Net) cùng bộ mô phỏng độ nhạy tỷ giá SEK → Diluted EPS.
         </p>
 
-        <div class="meta-chips">
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="saab">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: SAAB B)</div>
+      <div class="mpb-v"><span id="mpb-price">679,40 SEK</span><span id="mpb-chg" class="mpb-pill pos">+16,70 SEK / +2,52%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 662,70 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 14:07 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">469,85 SEK - 748,80 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 14:07 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">643,10 SEK (28/11/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +5,6% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+<div class="meta-chips">
           <span class="chip">Giá 11/2026: ~643,10 SEK (-14,1% từ đỉnh 52W)</span>
           <span class="chip">Vốn hóa: ~327-336 tỷ SEK (~$32-33B)</span>
           <span class="chip">Backlog: 364.223M SEK (3,92 năm doanh thu)</span>
@@ -2503,6 +2609,77 @@
     updateFxSim();
     renderAll();
   </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key":"saab","fetchedAtCET":"03/12/2026 14:07 CET","source":"Yahoo Finance (v8/finance/chart)","quote":{"key":"saab","ticker":"SAAB B","symbol":"SAAB-B.ST","exchange":"Nasdaq Stockholm","currency":"SEK","price":679.4,"prevClose":662.7,"changeAbs":16.7,"changePct":2.52,"quoteEpoch":1796303250,"quoteTimeCET":"03/12/2026 14:07 CET","quoteTimeLocal":"03/12/2026 14:07 CET","quoteHourLocal":"14:07 CET","sessionCode":"REGULAR","sessionStatus":"Trong phiên","week52Low":469.85,"week52High":748.8,"basePrice":643.1,"baseDate":"28/11/2026","baseLabel":"28/11","vsBasePct":5.64},"googl":null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), 2);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source, googlQ) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) {
+      var prevStr = fmtMoney(q.prevClose, q.currency, false);
+      if (q.key === 'goog' && googlQ) {
+        elPrev.textContent = 'GOOGL: ' + fmtMoney(googlQ.price, googlQ.currency, false) + ' (' + fmtPct(googlQ.changePct, 2) + ') · Trước: ' + prevStr;
+      } else {
+        elPrev.textContent = 'Đóng cửa phiên trước: ' + prevStr;
+      }
+    }
+    if (elDot) {
+      elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    }
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) {
+      elSess.textContent = q.exchange === 'Nasdaq Stockholm' ? (q.sessionStatus + ' ' + q.exchange) : (q.quoteHourLocal + ' · ' + q.sessionStatus + ' ' + q.exchange);
+    }
+    if (el52w) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source, fallback.googl);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source, data.quotes.googl || null);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
 
 <style>@media print{#hub-back-link{display:none!important;}}</style>
 <a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
