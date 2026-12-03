@@ -337,14 +337,16 @@ def main():
 
     extra_css = """
     html.dark { color-scheme: dark; }
+    .container, .topbar-inner { max-width:1340px; }
+    .hero { padding:18px 22px; }
     .controls-row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; width:100%; }
     .hub-select {
       padding:8px 12px; border-radius:9px; border:1px solid var(--border);
       background:var(--bg-card); color:var(--fg); font-size:13px; font-weight:600; cursor:pointer;
     }
-    .wl-section { margin:22px 0 26px; }
+    .wl-section { margin:0; }
     .wl-section h2 { font-size:20px; margin:0 0 8px; }
-    .wl-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(320px,1fr)); gap:14px; margin-top:14px; }
+    .wl-grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:12px; margin-top:10px; }
     .wl-sec-card { background:var(--bg-card); border:1px solid var(--border); border-radius:12px; padding:14px 16px; }
     .wl-sec-head { display:flex; justify-content:space-between; font-size:13.5px; margin-bottom:8px; gap:8px; }
     .wl-bar { height:7px; border-radius:999px; background:var(--bg-subtle, #e2e8f0); overflow:hidden; margin-bottom:10px; }
@@ -369,6 +371,7 @@ def main():
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
   <title>Thư viện Phân tích Cổ phiếu Chuyên sâu (8 Huyền thoại · Form 13F · Bear/Base/Bull EV)</title>
   <style>{base_cache['css']}
   {extra_css}
@@ -388,7 +391,7 @@ def main():
     </div>
   </header>
 
-  <main class="wrap">
+  <main class="container">
     <section class="hero">
       <h1>Thư viện Báo cáo Phân tích Doanh nghiệp &amp; Định giá Chuyên sâu</h1>
       <p>
@@ -410,7 +413,7 @@ def main():
       </div>
     </section>
 
-    <section class="controls-bar" style="margin:18px 0;">
+    <section class="controls-bar" style="margin:0;">
       <div class="controls-row">
         <input id="search-input" class="search-input" type="search" placeholder="Tìm mã cổ phiếu, tên doanh nghiệp, sub-sector, từ khóa (VD: NVDA, AAPL, BANK, AI, MINING)..." style="flex:1;min-width:240px;" />
         <select id="sector-filter" class="hub-select">{''.join(sec_options)}</select>
