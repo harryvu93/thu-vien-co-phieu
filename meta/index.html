@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Meta Platforms Inc. (META): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Meta Platforms Inc. (META) · Công nghệ &amp; AI</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>META PLATFORMS INC. (NMS: META): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Cỗ máy quảng cáo AI bùng nổ doanh thu +26,1% YoY ở Forward P/E 17,76x, nhưng biên EBIT Q3/2026 lao dốc về 20,1%, FCF âm -$1,16 tỷ và nợ vay nhảy vọt lên $114,8 tỷ vì canh bạc hạ tầng AI và thiết bị mới.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="meta">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NASDAQ: META)</div>
+      <div class="mpb-v"><span id="mpb-price">$628,86</span><span id="mpb-chg" class="mpb-pill neg">-$17,44 / -2,70%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $646,30</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:35 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">13:35 EST · Trong phiên NASDAQ</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$520,26 - $779,82</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:35 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$631,59 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,4% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">META: $631,59 · Vốn hóa $1,61T</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Nền tảng Mạng xã hội, Quảng cáo Số AI &amp; Thiết bị Thực tế ảo / Đeo AI</span> <span class="chip">8 Huyền thoại: 6,8/10</span> <span class="chip">EV Trọng số: $710,00 (+12,4%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $631,59 / $1.614B</span> <span class="chip">P/E Trailing / Forward: 21,12x / 17,76x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $241,61 tỷ / +26,1% YoY</span> <span class="chip">Dòng tiền tự do (FCF): $28,65 tỷ (Cash FCF TTM) / -$1,16 tỷ (Q3 2026)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Meta Platforms vận hành hai mảng kinh doanh đối lập gồm Family of Apps (Facebook, Instagram, Messenger, WhatsApp, Threads và trợ lý Meta AI) và Reality Labs (kính thực tế ảo Meta Quest, kính AI Ray-Ban Meta, Oakley Meta và các thiết bị đeo/Muse AI mới). Doanh thu TTM đạt 241,61 tỷ USD (tăng từ 200,97 tỷ USD năm FY2025) với biên lợi nhuận gộp ấn tượng 81,03%. Riêng quý Q3 2026 (kết thúc 30/09/2026), doanh thu tăng tốc +26,1% YoY lên 64,60 tỷ USD nhờ hệ thống gợi ý nội dung và đấu giá quảng cáo tích hợp AI. Tuy nhiên, chi phí vận hành, R&amp;D và khấu hao tăng phi mã khiến lợi nhuận hoạt động Q3 2026 sụt -36,8% YoY xuống chỉ còn 12,99 tỷ USD (biên EBIT lao dốc từ 40,1% cùng kỳ xuống 20,1%), trong khi tăng trưởng lợi nhuận ròng +264,8% YoY trên bề mặt chỉ là hiệu ứng nền thấp do quý Q3 2025 từng chịu khoản chi phí bất thường lớn kéo lãi ròng xuống 2,71 tỷ USD.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Cổ phiếu giao dịch ở $631,59 (thấp hơn cả mức mục tiêu thấp nhất $685 của 58 chuyên gia Phố Wall, Forward P/E 17,76x) vì thị trường lo ngại kỷ luật vốn quay lưng. Cash CapEx TTM vọt lên 104,44 tỷ USD (riêng Q3 2026 đốt 33,94 tỷ USD, bằng 52,5% doanh thu quý), đẩy FCF tiền mặt quý Q3 2026 xuống mức âm -1,16 tỷ USD và buộc tổng nợ vay tăng hơn gấp đôi trong hai năm lên 114,84 tỷ USD (chuyển từ vị thế tiền ròng sang nợ ròng 32,39 tỷ USD, chưa kể bảo lãnh vay chip 4,3 tỷ USD cho CoreWeave). Tỷ lệ Lợi nhuận/Rủi ro hấp dẫn nếu ban lãnh đạo chứng minh được AI CapEx đang trực tiếp mở rộng giá quảng cáo và sớm đặt trần chi tiêu, nhưng tiềm ẩn bẫy định giá nếu cơn khát vốn kéo dài.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Công nghệ &amp; AI</strong> · Sub-sector: <strong>Nền tảng Mạng xã hội, Quảng cáo Số AI &amp; Thiết bị Thực tế ảo / Đeo AI</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>STRONG_BUY</strong> (Target Mean: $844,26, High: $1.050,00, Low: $685,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Đà tăng trưởng doanh thu Family of Apps (Ad Pricing x Impressions)</strong></td><td>+26,1% YoY (Q3 2026: $64,60 tỷ)</td><td>&gt;= +12,0% YoY (Quảng cáo số quy mô lớn)</td><td class="text-pos">Thuật toán AI xếp hạng Reels/Feed và tự động hóa chiến dịch tiếp tục mở rộng cả lượt hiển thị lẫn hiệu quả chuyển đổi, giúp Meta vượt trội phần lớn thị trường quảng cáo số.</td></tr><tr><td><strong>Biên lợi nhuận hoạt động (EBIT Margin) &amp; Đòn bẩy OpEx</strong></td><td>20,1% (Q3 2026) vs 40,1% (Q3 2025)</td><td>&gt;= 35,0% (Mức cân bằng FoA bù Reality Labs)</td><td class="text-neg">Tín hiệu cảnh báo đỏ: biên EBIT giảm một nửa trong vòng một năm (40,6% Q1 -&gt; 30,9% Q2 -&gt; 20,1% Q3 2026) do chi phí nhân sự AI, lỗ Reality Labs/phần cứng mới và khấu hao tăng vọt.</td></tr><tr><td><strong>Cường độ CapEx AI &amp; FCF sau SBC/CapEx</strong></td><td>CapEx Q3 $33,94 tỷ (52,5% DT) | FCF Q3 -$1,16 tỷ</td><td>CapEx &lt;= 30% Doanh thu &amp; FCF Dương bền vững</td><td class="text-neg">Cash FCF TTM rơi từ 54,07 tỷ USD (FY24) xuống 28,65 tỷ USD (TTM) và chuyển âm ở Q3 2026 (yfinance FCF còn 16,85 tỷ USD), không còn đủ tự tài trợ cho mua lại cổ phiếu quỹ bằng tiền mặt nội sinh.</td></tr><tr><td><strong>Tốc độ tích tụ Nợ vay &amp; Nghĩa vụ ngoại bảng</strong></td><td>Tổng nợ $114,84 tỷ (tăng từ $49,06 tỷ cuối 2024)</td><td>Vị thế Tiền ròng (Net Cash) cho Big Tech</td><td class="text-neg">Nợ ròng đã lên tới 32,39 tỷ USD kèm theo cấu trúc bảo lãnh khoản vay chip 4,3 tỷ USD cho CoreWeave, làm tăng độ nhạy với chi phí lãi vay và đánh mất lớp đệm tiền mặt truyền thống.</td></tr><tr><td><strong>Biên lợi nhuận gộp &amp; Tốc độ thu hồi phải thu</strong></td><td>Biên gộp 79,3% (Q3) / 81,0% (TTM) | Phải thu +31,3% YoY</td><td>Biên gộp &gt;= 78%</td><td class="text-warn">Biên gộp lõi vẫn siêu cao, dù giảm nhẹ từ 82,0% xuống 79,3% khi khấu hao hạ tầng trung tâm dữ liệu bắt đầu chảy vào giá vốn và mảng phần cứng tăng tỷ trọng.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Nền tảng Mạng xã hội &amp; Quảng cáo số tích hợp AI, đặc thù sống còn là sự tách bạch giữa cỗ máy in tiền Family of Apps (FoA) và các khoản đặt cược dài hạn vào phần cứng/hạ tầng (Reality Labs, kính AI, Muse AI và cụm siêu máy tính). Hiệu quả đầu tư AI tại Meta không đo bằng doanh thu bán API đám mây như Microsoft, mà đo trực tiếp qua hai biến số: (1) Tốc độ tăng giá quảng cáo trung bình (Ad Pricing) nhờ khả năng nhắm mục tiêu và tạo nội dung tự động (Advantage+), và (2) Thời gian tương tác (Impressions) trên Reels, Threads, WhatsApp Business. Rủi ro đặc thù của sub-sector này là tình trạng &#x27;đốt FCF tự nguyện&#x27;: khi biên gộp đạt 81%, ban lãnh đạo có xu hướng dồn toàn bộ OCF (133,1 tỷ USD) cộng thêm nợ vay (114,8 tỷ USD) vào CapEx GPU (104,4 tỷ USD TTM) và Reality Labs. Do đó, nhà đầu tư bắt buộc phải soi kỹ FCF ròng sau CapEx và SBC, độ trễ khấu hao khi D&amp;A quý tăng lên ~8,14 tỷ USD, cũng như rủi ro pháp lý từ Đạo luật Dịch vụ Số (DSA) tại Châu Âu đối với quảng cáo lừa đảo và dữ liệu cá nhân.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>21,1x / 17,8x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>14,5x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>5,93x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>32,3%</strong><span>ROA: 14,6%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$82,45B</strong><span>Nợ: $114,84B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>42,2%</strong><span>Current Ratio: 1,90x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Cấu trúc bảng cân đối kế toán của Meta đã thay đổi nhanh chóng trong hai năm qua. Tại 30/09/2026, báo cáo quý ghi nhận tiền mặt 11,22 tỷ USD (tổng tiền và đầu tư ngắn hạn theo yfinance đạt 82,45 tỷ USD) đối đầu với tổng nợ lên tới 114,84 tỷ USD (tăng 134% so với mức 49,06 tỷ USD cuối năm 2024 và 83,90 tỷ USD cuối năm 2025). Meta chính thức mang nợ ròng 32,39 tỷ USD (Nợ/Vốn chủ 42,2%, Current Ratio 1,90x). Chưa dừng lại ở đó, thỏa thuận Meta bảo lãnh khoản vay chip 4,3 tỷ USD cho CoreWeave cho thấy doanh nghiệp đang dùng thêm các cam kết ngoại bảng để đẩy tốc độ mở rộng GPU. Ở P/B 5,93x, không có biên an toàn tài sản ròng thanh lý.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Kiểm toán dòng máu lợi nhuận phát hiện sự cảnh báo kép mà con số &#x27;+264,8% tăng trưởng lợi nhuận&#x27; trên bảng điện dễ che lấp: lợi nhuận ròng Q3 2026 đạt 9,86 tỷ USD tăng vọt so với Q3 2025 (2,71 tỷ USD) chỉ vì quý Q3 2025 bị vướng khoản chi phí thuế/pháp lý một lần khổng lồ, còn xét trên hoạt động cốt lõi thì lợi nhuận hoạt động (EBIT) Q3 2026 đã sụt mạnh -36,8% YoY từ 20,54 tỷ USD xuống 12,99 tỷ USD (biên EBIT rơi từ 40,1% xuống 20,1%). Khoản phải thu cuối Q3 2026 đạt 22,72 tỷ USD (+31,3% YoY, nhỉnh hơn tốc độ doanh thu +26,1%). Trong khi OCF TTM vẫn đạt 133,09 tỷ USD, dòng tiền tự do Cash FCF TTM bị bóp nghẹt về 28,65 tỷ USD và chuyển âm -1,16 tỷ USD trong Q3 2026 do Cash CapEx chạm 33,94 tỷ USD.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Định giá của Meta hiện phụ thuộc cực lớn vào giả định năm 2027 - 2028 liệu biên EBIT có hồi phục từ đáy 20,1% trở lại vùng 32% - 35% hay tiếp tục bị kìm kẹp bởi khấu hao và lỗ Reality Labs/Muse AI. Nếu biên EBIT duy trì dưới 25% và CapEx giữ trên 120 tỷ USD/năm, FCF thực tế có thể dưới 25 tỷ USD/năm, kéo giá trị nội tại DCF (với WACC 9,8%) tụt về vùng $460 - $500, tức thấp hơn 20%+ so với thị giá hiện tại. Ngược lại, chỉ cần Meta hạ nhẹ nhịp tăng CapEx và khôi phục biên EBIT về 33%, giá trị DCF lập tức mở khóa vùng &gt;$750.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$51,24B</td><td>82,0%</td><td>$20,54B (40,1%)</td><td class="text-pos">$2,71B</td><td>$30,00B</td><td>$11,17B</td></tr><tr><td><strong>12/2025</strong></td><td>$59,89B</td><td>81,8%</td><td>$24,75B (41,3%)</td><td class="text-pos">$22,77B</td><td>$36,21B</td><td>$14,83B</td></tr><tr><td><strong>03/2026</strong></td><td>$56,31B</td><td>81,9%</td><td>$22,87B (40,6%)</td><td class="text-pos">$26,77B</td><td>$32,23B</td><td>$13,23B</td></tr><tr><td><strong>06/2026</strong></td><td>$60,80B</td><td>81,4%</td><td>$18,77B (30,9%)</td><td class="text-pos">$15,85B</td><td>$31,86B</td><td>$1,75B</td></tr><tr><td><strong>09/2026</strong></td><td>$64,60B</td><td>79,3%</td><td>$12,99B (20,1%)</td><td class="text-pos">$9,86B</td><td>$32,78B</td><td>-$1,16B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','meta-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','meta-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$116,61B</td><td>$28,94B</td><td>$23,20B</td><td>$19,29B</td><td>$14,68B / $26,59B</td><td>$125,71B</td></tr><tr><td><strong>FY 2023</strong></td><td>$134,90B</td><td>$46,75B</td><td>$39,10B</td><td>$44,07B</td><td>$41,86B / $37,23B</td><td>$153,17B</td></tr><tr><td><strong>FY 2024</strong></td><td>$164,50B</td><td>$69,38B</td><td>$62,36B</td><td>$54,07B</td><td>$43,89B / $49,06B</td><td>$182,64B</td></tr><tr><td><strong>FY 2025</strong></td><td>$200,97B</td><td>$83,28B</td><td>$60,46B</td><td>$46,11B</td><td>$35,87B / $83,90B</td><td>$217,24B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','meta-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','meta-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Family of Apps sở hữu hiệu ứng mạng lưới đa chiều gần như bất khả chiến bại với hàng tỷ người dùng hoạt động mỗi ngày trên Facebook, Instagram, WhatsApp và Threads, tạo ra dữ liệu hành vi độc quyền và biên lợi nhuận gộp 81,0%. ROE đạt 32,3% khẳng định năng lực kiếm tiền siêu hạng của mảng quảng cáo cốt lõi. Tuy nhiên, bộ lọc phân bổ vốn của Buffett chấm điểm trừ rõ rệt khi ban điều hành liên tục rót hàng chục tỷ USD vào Reality Labs, phát triển thiết bị mới cạnh tranh trực tiếp hệ sinh thái smartphone (Muse AI) và đẩy nợ vay lên 114,8 tỷ USD mà chưa chứng minh được ROIC tương xứng ngoài mảng quảng cáo.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Meta đang ở trạng thái hiếm có: doanh thu TTM 241,6 tỷ USD nhưng vẫn tăng trưởng +26,1% YoY như một Fast Grower, trong khi cổ phiếu chỉ được định giá như một công ty chu kỳ chậm ở mức Forward P/E 17,76x. Theo Lynch, đây có thể là cơ hội &#x27;tăng trưởng giá rẻ&#x27; rất hấp dẫn nếu cú sụt biên EBIT Q3 2026 chỉ là giai đoạn đầu tư trước tạm thời. Rủi ro lớn nhất là chu kỳ quảng cáo số vốn có tính chu kỳ kinh tế cao, có thể đồng pha suy giảm đúng lúc khấu hao CapEx AI đạt đỉnh.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Tài năng kỹ thuật và R&amp;D AI của Meta (với đội ngũ do CTO Andrew Bosworth và CPO Christopher Cox dẫn dắt) đã trực tiếp chuyển hóa thành doanh thu quảng cáo tăng tốc +26,1% và thành công bước đầu của dòng kính AI Ray-Ban Meta. Tuy nhiên, bài học năm 2022 về sự thiếu kiềm chế chi tiêu của CEO Mark Zuckerberg đang lặp lại ở quy mô lớn gấp bội. Nhà đầu tư theo trường phái Fisher cần kiểm chứng sự thẳng thắn của CFO Susan Li và COO Javier Olivan về ngưỡng hoàn vốn tối thiểu của chuỗi dự án hạ tầng AI và thiết bị đeo.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Meta chịu tác động mạnh từ ba lực đẩy vĩ mô: (1) Chu kỳ chi tiêu của doanh nghiệp vừa và nhỏ (SME) - nhóm khách hàng quảng cáo chủ lực cực kỳ nhạy cảm với lãi suất tín dụng và sức mua tiêu dùng, (2) Áp lực pháp lý và thuế phạt tại Liên minh Châu Âu (EU) nhắm vào quảng cáo lừa đảo (scam ads) và mô hình thu thập dữ liệu, và (3) Biến động chi phí năng lượng/carbon khi lượng điện tiêu thụ cho trung tâm dữ liệu AI khiến Meta phải xem xét lại mục tiêu phát thải ròng 2030.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Dù OCF 133,1 tỷ USD đảm bảo Meta không bao giờ gặp rủi ro thanh khoản mất kiểm soát trong ngắn hạn, tốc độ vay nợ lên 114,8 tỷ USD và FCF quý chuyển âm làm mỏng đi lớp đệm sai số truyền thống. Quan trọng hơn cả là sức chịu đựng tâm lý: cổ phiếu Meta nổi tiếng với những nhịp sụt giảm 30% - 60% mỗi khi thị trường mất kiên nhẫn với các đợt chi tiêu không giới hạn của nhà sáng lập, trước khi bứt phá mạnh mẽ khi kỷ luật vốn quay trở lại.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Meta vận hành theo mô hình kiểm soát tuyệt đối của nhà sáng lập: Mark Elliot Zuckerberg (41 tuổi, Chủ tịch &amp; CEO, tổng thù lao 25,13 triệu USD) nắm quyền biểu quyết chi phối thông qua cổ phiếu hạng B siêu biểu quyết, dù tỷ lệ sở hữu trực tiếp trên cổ phần phổ thông theo yfinance chỉ ghi nhận 0,17%. Đội ngũ vận hành dày dạn gồm Chủ tịch &amp; Phó Chủ tịch Dina Powell McCormick (51 tuổi), CFO Susan Li (39 tuổi, 3,35 triệu USD), COO Javier Olivan (48 tuổi, 6,14 triệu USD), CTO Andrew Bosworth (43 tuổi, 3,57 triệu USD) và CPO Christopher Cox (42 tuổi, 3,31 triệu USD). Cấu trúc này giúp Meta ra quyết định táo bạo, xoay trục nhanh sang AI, nhưng triệt tiêu hoàn toàn cơ chế đối trọng của cổ đông thiểu số khi nhà sáng lập quyết định đẩy CapEx vượt 100 tỷ USD/năm và chia cổ tức khiêm tốn (tỷ suất 0,32%, payout 7,16%).</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Mark Elliot Zuckerberg</strong></td><td>Founder, Chairman &amp; CEO</td><td>41</td><td>$25,1M</td></tr><tr><td><strong>Ms. Dina  Powell McCormick</strong></td><td>President &amp; Vice Chairman</td><td>51</td><td>$51,2K</td></tr><tr><td><strong>Ms. Susan J. S. Li</strong></td><td>Chief Financial Officer</td><td>39</td><td>$3,4M</td></tr><tr><td><strong>Mr. Javier  Olivan</strong></td><td>Chief Operating Officer</td><td>48</td><td>$6,1M</td></tr><tr><td><strong>Mr. Andrew  Bosworth</strong></td><td>Chief Technology Officer</td><td>43</td><td>$3,6M</td></tr><tr><td><strong>Mr. Christopher K. Cox</strong></td><td>Chief Product Officer</td><td>42</td><td>$3,3M</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T18:05:11</strong> (TIKR): CoreWeave Soars 7% as $4.3 Billion Meta-Backed Chip Loan Draws Over $8 Billion in Orders</li><li><strong>2026-12-03T17:48:54</strong> (Insider Monkey): Strong Ad Revenue Acceleration Reaffirms AI Monetization Strategy for Meta Platforms (META)</li><li><strong>2026-12-03T17:46:00</strong> (ESG Dive): Meta rethinks 2030 net-zero goal as data center carbon footprint climbs</li><li><strong>2026-12-03T17:07:00</strong> (Barrons.com): Why Oil Stocks Will Be the Anti-Tech Trade in 2027</li><li><strong>2026-12-03T16:54:53</strong> (MT Newswires): Top Midday Stories: Major Tech Firms Back US Push for Post-Quantum Cybersecurity; Meta Faces EU Scrutiny Over Failure to Address Scam Ads</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Tổ chức nắm giữ 78,74% cổ phần với lực gom ròng từ Capital Research, JPMorgan và FMR bất chấp áp lực CapEx</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">78,74%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,17%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock (7,84%, 173,63 triệu CP trị giá 109,67 tỷ USD) và Vanguard Capital Management (6,52%, 144,35 triệu CP trị giá 91,17 tỷ USD); 6.822 tổ chức nắm 78,87% lượng cổ phiếu trôi nổi.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>7,84%</strong></td><td>173,63M cp</td><td>$109,67B</td><td class="text-pos">+0,14% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,52%</strong></td><td>144,35M cp</td><td>$91,17B</td><td class="text-pos">+0,63% (2026-09-30)</td></tr><tr><td><strong>FMR, LLC</strong></td><td><strong>4,58%</strong></td><td>101,42M cp</td><td>$64,06B</td><td class="text-pos">+5,76% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,21%</strong></td><td>93,16M cp</td><td>$58,85B</td><td class="text-pos">+1,23% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,44%</strong></td><td>53,94M cp</td><td>$34,07B</td><td class="text-neg">-1,83% (2026-09-30)</td></tr><tr><td><strong>JPMORGAN CHASE &amp; CO</strong></td><td><strong>2,24%</strong></td><td>49,61M cp</td><td>$31,33B</td><td class="text-pos">+7,97% (2026-09-30)</td></tr><tr><td><strong>Capital Research Global Investors</strong></td><td><strong>1,94%</strong></td><td>43,01M cp</td><td>$27,17B</td><td class="text-pos">+8,55% (2026-09-30)</td></tr><tr><td><strong>Morgan Stanley</strong></td><td><strong>1,77%</strong></td><td>39,18M cp</td><td>$24,75B</td><td class="text-neg">-0,64% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','meta-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','meta-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,16% (69,98M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,61% (57,84M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,33% (29,43M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 1,29% (28,66M cp)</li><li><strong>SPDR S&amp;P 500 ETF TRUST-State Street SPDR S&amp;P 500 ETF Trust:</strong> 1,22% (27,06M cp)</li><li>Tại kỳ báo cáo 30/09/2026, các quỹ đầu tư chủ động lớn tận dụng nhịp chiết khấu để tăng tỷ trọng: Capital Research Global Investors mua ròng +8,55% (43,01 triệu CP), JPMorgan Chase tăng +7,97% (49,61 triệu CP) và FMR LLC (Fidelity) tăng +5,76% (101,42 triệu CP).</li><li>Khối quỹ chỉ số cốt lõi duy trì lực đỡ: Vanguard 500 Index Fund tăng +1,63%, State Street tăng +1,23%, Vanguard Capital tăng +0,63% và Growth Fund of America tăng +0,49%.</li><li>Áp lực bán ròng nhẹ chỉ xuất hiện ở Invesco QQQ Trust (-2,50%), Geode Capital (-1,83%) và Morgan Stanley (-0,64%).</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Dòng tiền dài hạn hàng đầu như Capital Research và Fidelity đang đặt cược rằng chu kỳ quảng cáo AI +26% sẽ thắng thế về dài hạn so với cú sốc biên lợi nhuận ngắn hạn, tạo sàn đỡ quanh vùng Forward P/E 17x - 18x.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp mô hình DCF với WACC 9,8% (cao hơn MSFT do biến động chu kỳ quảng cáo, nợ tăng và rủi ro quản trị cổ phiếu hai hạng) và bội số P/E mục tiêu 20,5x trên EPS bình thường hóa biên EBIT 32%, chiết khấu thận trọng so với giá mục tiêu $844,26 của 58 chuyên gia Phố Wall.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="724.8" step="0.1" value="241.61" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="241.61" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="32.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="32.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="16.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="16.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="20.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="20.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="15.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="15.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.8" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="1107.2" max="3321.7" step="1" value="2214.5" /><input type="number" class="sim-num" id="num-sh" step="1" value="2214.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -32,39B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$490,00</span><span class="scen-delta">-22,4% vs. $631,59</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chi phí hạ tầng AI, lỗ Reality Labs/thiết bị mới và án phạt từ EU kéo dài khiến biên EBIT bị kìm hãm quanh 22% - 24% trong suốt năm 2027; CapEx vượt 130 tỷ USD làm FCF quanh mức 0 và nợ ròng tiếp tục phình to; P/E nén về 15x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Hướng dẫn chi tiêu vốn và OpEx năm 2027 vượt xa dự báo đồng thuận trong khi tăng trưởng quảng cáo hạ nhiệt xuống dưới 15% YoY.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT tiếp tục duy trì dưới 22% trong 2 quý liên tiếp hoặc FCF cả năm rơi xuống mức âm.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$735,00</span><span class="scen-delta">+16,4% vs. $631,59</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Doanh thu tăng trưởng 15,5%/năm nhờ hiệu quả quảng cáo AI (Ad Pricing &amp; Reels/WhatsApp monetization); ban lãnh đạo kiểm soát lại tốc độ tăng OpEx và CapEx giúp biên EBIT phục hồi từ đáy Q3 lên vùng 32% và FCF quay lại &gt;40 tỷ USD; thị trường tái định giá lên 20x - 21x Forward P/E.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo quý tới cho thấy dấu hiệu chạm đỉnh của cường độ CapEx hoặc công bố &#x27;Year of Efficiency&#x27; phiên bản 2 kiểm soát chi phí vận hành.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT phục hồi vượt mốc 28% và FCF hàng quý quay trở lại vùng dương &gt;8 tỷ USD.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$880,00</span><span class="scen-delta">+39,3% vs. $631,59</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Động cơ quảng cáo AI giữ mức tăng trưởng doanh thu &gt;20%/năm, WhatsApp Business &amp; kính AI Ray-Ban Meta tạo nguồn thu bổ sung rõ nét trong khi CapEx hạ nhiệt về &lt;30% doanh thu; biên EBIT hồi phục về 36% và bội số P/E mở rộng lên 24x (tiệm cận trung vị $850 của Phố Wall).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Hướng dẫn tài chính xác nhận CapEx đạt đỉnh sớm hơn dự kiến kèm đột phá thương mại hóa Meta AI/WhatsApp.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu duy trì tăng trưởng &gt;22% YoY đồng thời biên EBIT vượt trở lại ngưỡng 34%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$710,00</strong>
+              <span>25% × $490,00 + 50% × $735,00 + 25% × $880,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $631,59</small>
+              <strong class="text-pos">+12,4%</strong>
+              <span>Base Upside: +16,4% | Bear Downside: -22,4%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,73x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$530 - $600 (vùng 15x - 17x Forward P/E, chỉ giải ngân khi có tín hiệu kiểm soát biên EBIT hoặc kỷ luật CapEx).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$620 - $760 (vùng giá trị cân bằng phản ánh sự giằng co giữa quảng cáo AI xuất sắc và rủi ro đốt tiền CapEx/RL).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $850 (khi cổ phiếu chạm kỳ vọng đồng thuận Phố Wall mà FCF chưa phục hồi tương xứng).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','meta-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','meta-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Meta mang đến sự tương phản gay gắt giữa cỗ máy quảng cáo AI tăng trưởng +26,1% YoY ở định giá rẻ (Forward P/E 17,76x) với cú trượt biên EBIT Q3 2026 về 20,1%, FCF âm -$1,16 tỷ và nợ vay tăng vọt lên 114,84 tỷ USD. Giá trị kỳ vọng gia quyền đạt $710,00 (+12,41% so với thị giá $631,59), phù hợp cho chiến lược tích lũy thận trọng theo từng nấc khi xuất hiện tín hiệu kỷ luật lại OpEx và CapEx thay vì giải ngân tất tay giữa giai đoạn chi tiêu đỉnh điểm.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,8/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','meta-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','meta-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Nợ vay tăng hơn gấp đôi lên 114,8 tỷ USD (nợ ròng 32,4 tỷ USD), FCF quý Q3 chuyển âm và biên EBIT bị cắt đôi khiến bảng cân đối không còn lớp đệm tài chính bất khả xâm phạm.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>OCF 133,1 tỷ USD rất ấn tượng nhưng FCF thực nhận biến động cực mạnh theo ý chí đầu tư CapEx của ban điều hành, gây sai số lớn cho mọi mô hình DCF.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Năng lực R&amp;D thuật toán quảng cáo AI và kính thông minh Ray-Ban Meta xuất sắc, nhưng bị trừ điểm do kỷ luật chi tiêu vào Reality Labs/thiết bị mới thiếu minh bạch về ROI.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Mạng lưới hơn 3 tỷ người dùng và biên gộp 81% tạo nên cỗ máy kiếm tiền hiếm có (ROE 32,3%), song thói quen phân bổ vốn mạo hiểm quy mô trăm tỷ USD thách thức tiêu chuẩn kỷ luật vốn.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Tâm lý học hành vi trên Instagram/Facebook quá mạnh mẽ, nhưng cấu trúc cổ phiếu hai hạng triệt tiêu tiếng nói phản biện và mời gọi rủi ro đầu tư quá đà.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Forward P/E 17,8x cho mức tăng trưởng doanh thu +26,1% là món hời theo tiêu chuẩn PEG nếu Meta chỉ cần ngừng đốt thêm biên EBIT.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Doanh thu quảng cáo nhạy cảm với chu kỳ tín dụng SME và sức ép pháp lý EU, trong khi đòn bẩy nợ 114,8 tỷ USD làm tăng rủi ro chi phí lãi vay.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Động cơ tạo tiền lõi giúp doanh nghiệp sống sót qua mọi sai lầm phần cứng, nhưng cổ đông cần chuẩn bị tâm lý cho các nhịp rung lắc 30%+ theo chu kỳ CapEx.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, META đóng cửa ở $631,59 (vốn hóa 1.614,5 tỷ USD), thấp hơn giá mục tiêu thấp nhất ($685) và trung bình ($844,26) của 58 chuyên gia Phố Wall.</li>
+<li>Doanh thu TTM đạt 241,61 tỷ USD (+26,1% YoY trong Q3 2026 lên 64,60 tỷ USD), biên gộp 81,03%; nhưng biên EBIT Q3 2026 giảm mạnh xuống 20,1% (12,99 tỷ USD vs 20,54 tỷ USD cùng kỳ năm trước).</li>
+<li>Dòng tiền hoạt động TTM đạt 133,09 tỷ USD nhưng Cash CapEx TTM lên tới 104,44 tỷ USD (Q3 2026 là 33,94 tỷ USD), kéo Cash FCF TTM về 28,65 tỷ USD và FCF Q3 2026 xuống âm -1,16 tỷ USD.</li>
+<li>Tổng nợ vay tăng lên 114,84 tỷ USD so với 82,45 tỷ USD tiền mặt và đầu tư ngắn hạn (nợ ròng 32,39 tỷ USD); tổ chức lớn như Capital Research (+8,55%), JPMorgan (+7,97%) và FMR (+5,76%) mua ròng trong Q3 2026.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định tăng trưởng doanh thu trung bình 15,5%/năm trong giai đoạn dự phóng khi hiệu quả định giá quảng cáo AI bù đắp quy mô nền lớn.</li>
+<li>Giả định biên EBIT bình thường hóa phục hồi từ đáy Q3 (20,1%) lên mức 32,0% trong mô hình định giá nhờ tăng trưởng doanh thu vượt tốc độ tăng OpEx.</li>
+<li>Giả định Meta không gặp án phạt cấu trúc làm đứt gãy mô hình quảng cáo cá nhân hóa tại Châu Âu hoặc Mỹ.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Biên lợi nhuận lao dốc và FCF âm: Biên EBIT Q3 2026 tụt từ 40,1% xuống 20,1% cùng FCF Q3 âm -1,16 tỷ USD khi Cash CapEx ngốn tới 52,5% doanh thu quý.</li>
+<li>Đòn bẩy nợ tăng nhanh và nghĩa vụ ngoại bảng: Tổng nợ đã tăng gấp 2,3 lần từ cuối 2024 lên 114,84 tỷ USD, cộng thêm các khoản bảo lãnh vay chip như thương vụ 4,3 tỷ USD với CoreWeave.</li>
+<li>Rủi ro phân bổ vốn không kiểm soát: Quyền biểu quyết tuyệt đối của Mark Zuckerberg cho phép theo đuổi vô thời hạn các canh bạc đắt đỏ như Reality Labs và thiết bị smartphone/Muse AI mới mà cổ đông không thể phủ quyết.</li>
+<li>Áp lực pháp lý EU và rủi ro chu kỳ quảng cáo: Sự giám sát của EU về quảng cáo lừa đảo (scam ads) kết hợp tính chu kỳ của ngân sách quảng cáo SME có thể giáng đòn kép nếu kinh tế suy yếu.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Biên lợi nhuận hoạt động duy trì dưới 22% và FCF tiền mặt hàng quý tiếp tục âm trong 2 quý liên tiếp (Q4 2026 và Q1 2027).</li>
+<li>Kế hoạch CapEx năm 2027 tiếp tục leo thang vượt 130 tỷ USD mà tăng trưởng doanh thu Family of Apps chậm lại dưới 14% YoY.</li>
+<li>Cơ quan quản lý EU hoặc Mỹ ban hành án phạt hoặc lệnh cấm mô hình nhắm mục tiêu quảng cáo hiện hành khiến doanh thu khu vực giảm sút.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Phỏng vấn các đại lý quảng cáo hiệu suất (Performance Marketing Agencies): Tỷ suất lợi nhuận trên chi tiêu quảng cáo (ROAS) của các công cụ AI Advantage+ gần đây có tiếp tục tăng tương xứng với mức tăng giá đấu giá quảng cáo (CPM) của Meta không?</li>
+<li>Khảo sát các nhà bán lẻ thiết bị đeo và chuyên gia chuỗi cung ứng kính mắt: Tốc độ bán ra thực tế (sell-through) và tỷ lệ trả hàng của dòng Ray-Ban Meta / kính hiển thị mới so với kế hoạch sản xuất đang ở mức nào?</li>
+<li>Trao đổi với các doanh nghiệp tại thị trường mới nổi (Brazil, Ấn Độ, Đông Nam Á): Mức độ sẵn sàng trả phí cho tin nhắn tự động và trợ lý bán hàng AI trên WhatsApp Business có đủ lớn để trở thành động cơ doanh thu nghìn tỷ mới?</li>
+<li>Tham vấn chuyên gia pháp lý công nghệ tại Brussels: Mức độ nghiêm trọng của cuộc điều tra từ EU về kiểm duyệt quảng cáo lừa đảo (scam ads) có khả năng dẫn đến phạt phần trăm doanh thu toàn cầu hay buộc thay đổi quy trình duyệt quảng cáo tự động?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "meta", "symbol": "META", "currency": "USD", "finCurrency": "USD", "price": 631.59, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 51242000000.0, "oi": 20535000000.0, "ni": 2709000000.0, "ocf": 29999000000.0, "fcf": 11170000000.0}, {"label": "12/2025", "rev": 59893000000.0, "oi": 24745000000.0, "ni": 22768000000.0, "ocf": 36214000000.0, "fcf": 14831000000.0}, {"label": "03/2026", "rev": 56311000000.0, "oi": 22872000000.0, "ni": 26773000000.0, "ocf": 32226000000.0, "fcf": 13229000000.0}, {"label": "06/2026", "rev": 60801000000.0, "oi": 18775000000.0, "ni": 15848000000.0, "ocf": 31862000000.0, "fcf": 1746000000.0}, {"label": "09/2026", "rev": 64601000000.0, "oi": 12988000000.0, "ni": 9860000000.0, "ocf": 32785000000.0, "fcf": -1157000000.0}], "annuals": [{"label": "FY22", "rev": 116609000000.0, "fcf": 19289000000.0, "cash": 14681000000.0, "debt": 26591000000.0}, {"label": "FY23", "rev": 134902000000.0, "fcf": 44068000000.0, "cash": 41862000000.0, "debt": 37234000000.0}, {"label": "FY24", "rev": 164501000000.0, "fcf": 54072000000.0, "cash": 43889000000.0, "debt": 49060000000.0}, {"label": "FY25", "rev": 200966000000.0, "fcf": 46109000000.0, "cash": 35873000000.0, "debt": 83897000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 7.84, "chg": 0.14}, {"name": "Vanguard Capital Managem", "pct": 6.52, "chg": 0.63}, {"name": "FMR, LLC", "pct": 4.58, "chg": 5.76}, {"name": "State Street Corporation", "pct": 4.21, "chg": 1.23}, {"name": "Geode Capital Management", "pct": 2.44, "chg": -1.83}, {"name": "JPMORGAN CHASE & CO", "pct": 2.24, "chg": 7.97}], "instPctStr": "78,74%", "insiderPctStr": "0,17%", "scenarios": {"price": 631.59, "bear": {"price": 490.0, "prob": 25}, "base": {"price": 735.0, "prob": 50}, "bull": {"price": 880.0, "prob": 25}, "ev": 710.0, "upside": 12.4}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.8, "simDefaults": {"price": 631.59, "shares": 2214.47, "rev": 241.61, "growth": 15.5, "ebit": 32.0, "tax": 16.0, "pe": 20.5, "wacc": 9.8, "termG": 3.0, "netCash": -32.39, "fxToTrade": 1.0, "bearPrice": 490.0, "basePrice": 735.0, "bullPrice": 880.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "meta", "fetchedAtCET": "03/12/2026 19:35 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "meta", "ticker": "META", "symbol": "META", "exchange": "NASDAQ", "currency": "USD", "price": 628.86, "prevClose": 646.3, "changeAbs": -17.44, "changePct": -2.7, "quoteEpoch": 1796322942, "quoteTimeCET": "03/12/2026 19:35 CET", "quoteTimeLocal": "03/12/2026 13:35 EST", "quoteHourLocal": "13:35 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 520.26, "week52High": 779.82, "basePrice": 631.59, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.43}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
