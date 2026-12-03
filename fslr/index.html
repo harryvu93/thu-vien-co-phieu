@@ -1,0 +1,1189 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>First Solar Inc. (FSLR): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">First Solar Inc. (FSLR) · Công nghiệp &amp; Ô tô</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>FIRST SOLAR INC. (NMS: FSLR): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nhà sản xuất pin mặt trời màng mỏng CadTel hàng đầu nước Mỹ đã lao dốc -52,4% từ đỉnh xuống 152,93 USD (Forward P/E 6,61x, EV/EBITDA 6,05x, tiền mặt ròng 1,30 tỷ USD) do nỗi lo sửa đổi ưu đãi thuế IRA 45X tại Washington, doanh thu Q3/26 giảm -22,8% YoY và dòng tiền hoạt động 9 tháng đầu năm 2026 chuyển âm -402,7 triệu USD.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="fslr">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NASDAQ: FSLR)</div>
+      <div class="mpb-v"><span id="mpb-price">$152,88</span><span id="mpb-chg" class="mpb-pill pos">+$1,06 / +0,70%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $151,82</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:04 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:04 EST · Trong phiên NASDAQ</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$136,71 - $320,95</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:05 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$152,93 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">FSLR: $152,93 · Vốn hóa $16,44B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Sản xuất Tấm pin Năng lượng Mặt trời Màng mỏng CadTel (Thin-Film Utility Solar Manufacturing)</span> <span class="chip">8 Huyền thoại: 6,5/10</span> <span class="chip">EV Trọng số: $177,50 (+16,1%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 152,93 USD / 16,44 tỷ USD</span> <span class="chip">P/E Trailing / Forward: 8,84x / 6,61x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 5,01 tỷ USD (-22,8% YoY Q3)</span> <span class="chip">Dòng tiền OCF / FCF TTM: 839,2 triệu USD / 687,8 triệu USD</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Thành lập năm 1999 tại Phoenix, Arizona, First Solar (FSLR) là nhà sản xuất tấm pin quang điện quy mô công nghiệp (utility-scale) lớn nhất tại Mỹ và là doanh nghiệp hàng đầu thế giới sử dụng công nghệ màng mỏng Cadmium Telluride (CadTel) thay vì công nghệ silicon tinh thể truyền thống do Trung Quốc thống trị. Nhờ chuỗi cung ứng tách biệt hoàn toàn khỏi polysilicon Trung Quốc và các nhà máy đặt tại Mỹ, Ấn Độ và Đông Nam Á, First Solar thường ký kết các hợp đồng cung cấp dài hạn nhiều GW (contracted backlog) với các nhà phát triển dự án điện mặt trời và công ty điện lực. Trong năm tài khóa FY2025, công ty đạt doanh thu 5,22 tỷ USD và lợi nhuận ròng 1,53 tỷ USD. Tuy nhiên, bước sang năm 2026, hoạt động kinh doanh đối mặt với sự chững lại rõ rệt: doanh thu Q3/2026 chỉ đạt 1,23 tỷ USD (-22,8% YoY so với mức 1,59 tỷ USD của Q3/2025), kéo doanh thu TTM về 5,01 tỷ USD và khiến giá cổ phiếu mất hơn nửa giá trị từ đỉnh 52 tuần (320,95 USD xuống 152,93 USD).</p>
+<p>Định giá, dòng tiền và tỷ lệ Lợi nhuận/Rủi ro: Nhìn bề ngoài, FSLR là món hời thống kê hiếm có trên sàn Nasdaq với Trailing P/E 8,84x, Forward P/E 6,61x, EV/EBITDA 6,05x, P/B 1,51x và biên lợi nhuận hoạt động lên tới 37,69% (riêng Q3/2026 đạt 44,37%). Thế nhưng thị trường không hề vô lý khi chiết khấu cổ phiếu mạnh như vậy: một phần rất lớn trong biên lợi nhuận gộp 49,25% hiện tại đến từ khoản tín dụng thuế sản xuất nội địa Mỹ (IRA Section 45X) hạch toán giảm trừ trực tiếp vào giá vốn hàng bán. Các cuộc tranh luận chính sách năng lượng tại Washington cuối năm 2026 (rủi ro thu hẹp, rút ngắn thời hạn hoặc sửa đổi điều kiện 45X và các quy định thương mại mới) đe dọa trực tiếp tới nền lợi nhuận siêu ngạch này, trong khi dòng tiền hoạt động OCF trong cả 3 quý đầu năm 2026 đều âm (tổng 9M/26 âm -402,7 triệu USD) do tồn kho tăng vọt lên 1,49 tỷ USD và phải thu tăng lên 1,59 tỷ USD. Với 1,30 tỷ USD tiền mặt ròng, Current Ratio 2,57x và chương trình mua lại cổ phiếu tăng tốc 150 triệu USD vừa công bố ngày 01/12/2026, Weighted EV đạt 177,50 USD (+16,1%) cho thấy cơ hội giá trị hấp dẫn nhưng đi kèm rủi ro chính sách nhị phân (binary policy risk) rất cao.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Công nghiệp &amp; Ô tô</strong> · Sub-sector: <strong>Sản xuất Tấm pin Năng lượng Mặt trời Màng mỏng CadTel (Thin-Film Utility Solar Manufacturing)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $250,67, High: $328,00, Low: $169,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Mức độ Phụ thuộc Tín dụng Thuế Sản xuất IRA 45X (Subsidy-Adjusted Margin)</strong></td><td>Biên gộp TTM 49,25% (Q3/26: 57,93%) | Biên EBIT TTM 37,69% (Q3/26: 44,37%)</td><td>Biên gộp sản xuất tấm pin mặt trời thuần túy không có trợ cấp Mỹ thường chỉ đạt 18% - 25% trong chu kỳ cân bằng</td><td class="text-neg">Hiệu ứng Section 45X giúp biên lợi nhuận gộp và EBIT của First Solar tăng gấp đôi so với nền FY22 (khi công ty chỉ đạt biên gộp 2,67% và lỗ hoạt động). Nếu 45X bị rút ngắn hoặc cắt giảm tại Quốc hội Mỹ, EPS có thể sụt giảm 40% - 55%.</td></tr><tr><td><strong>Tăng trưởng Doanh thu &amp; Độ Bền Backlog Hợp đồng Dài hạn</strong></td><td>Doanh thu Q3/26 đạt 1,23 tỷ USD (-22,8% YoY so với 1,59 tỷ USD Q3/25) | TTM 5,01 tỷ USD</td><td>Công suất giao hàng phải tăng ổn định hàng năm khi các dây chuyền mới tại Mỹ và Ấn Độ đi vào hoạt động</td><td class="text-warn">Sự sụt giảm -22,8% YoY trong Q3/26 và doanh thu 9M/26 chỉ đạt 3,33 tỷ USD phản ánh sự trì hoãn tiếp nhận hàng từ các nhà phát triển dự án do tắc nghẽn đấu nối lưới điện và biến động quy tắc thương mại.</td></tr><tr><td><strong>Chất lượng Dòng tiền &amp; Chu kỳ Vốn lưu động (OCF vs Net Income)</strong></td><td>OCF 9M/2026 âm -402,7 triệu USD (trong khi Lợi nhuận ròng 9M/26 đạt +1,34 tỷ USD) | Tiền mặt giảm từ 2,80 tỷ xuống 1,58 tỷ USD</td><td>OCF cần chuyển dương ổn định và tồn kho không được phình to quá tốc độ tiêu thụ thực tế</td><td class="text-neg">Tồn kho tăng +38,4% từ 1,07 tỷ USD (cuối 2025) lên 1,49 tỷ USD (Q3/26) và phải thu lên 1,59 tỷ USD đang giam dòng tiền mặt, buộc nhà đầu tư phải theo dõi sát khả năng thu hồi tiền mặt và chuyển nhượng tín dụng thuế trong Q4/26.</td></tr><tr><td><strong>Lợi thế Công nghệ Màng mỏng CadTel &amp; Rào cản Thuế quan Mỹ</strong></td><td>100% tách biệt chuỗi polysilicon Trung Quốc; hàng rào thuế AD/CVD bảo vệ giá bán tại Mỹ</td><td>Chi phí sản xuất trên mỗi watt (cost/watt) và hiệu suất chuyển đổi phải tiếp tục thu hẹp khoảng cách với công nghệ silicon TOPCon</td><td class="text-pos">Công nghệ CadTel độc quyền giúp FSLR miễn nhiễm với rủi ro Đạo luật UFLPA và thuế chống bán phá giá áp lên đối thủ Trung Quốc/Đông Nam Á, nhưng các nhà máy ngoài nước Mỹ (Ấn Độ, Đông Nam Á) vẫn nhạy cảm với quy định thương mại mới của Mỹ.</td></tr><tr><td><strong>Đệm Thanh khoản &amp; Cấu trúc Vốn An toàn (Balance Sheet Cushion)</strong></td><td>Tiền mặt 1,62 tỷ USD | Nợ vay 325 triệu USD | Net Cash +1,30 tỷ USD | Current Ratio 2,57x</td><td>Doanh nghiệp sản xuất thâm dụng vốn có rủi ro chu kỳ nên duy trì D/E dưới 20% và Current Ratio trên 1,5x</td><td class="text-pos">Tỷ lệ D/E chỉ 2,99% và Current Ratio 2,57x mang lại sức chịu đựng tuyệt vời trước các đợt thắt chặt tín dụng hay suy thoái ngành năng lượng mặt trời (trái ngược hoàn toàn với Canadian Solar vừa báo lỗ sâu hơn dự báo).</td></tr><tr><td><strong>Định giá Chiết khấu Sâu &amp; Kỷ luật Mua lại Cổ phiếu (Capital Allocation)</strong></td><td>Forward P/E 6,61x | EV/EBITDA 6,05x | P/B 1,51x | Vừa công bố mua lại 150 triệu USD cổ phiếu</td><td>Mua lại cổ phiếu quỹ khi P/B gần 1,5x và tiền mặt ròng dồi dào giúp gia tăng giá trị trên mỗi cổ phần (accretive buyback)</td><td class="text-pos">Thị giá giảm -52,4% xuống dưới cả mục tiêu thấp nhất của Phố Wall (169 USD) cho thấy tâm lý bi quan cực độ; động thái chi 150 triệu USD mua lại cổ phiếu phát đi tín hiệu ban lãnh đạo tin vào giá trị nội tại.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Ngành Sản xuất Tấm pin Năng lượng Mặt trời (Solar PV Manufacturing) là một trong những phân ngành khắc nghiệt nhất thế giới do tính chất hàng hóa hóa (commoditization), dư thừa công suất kéo dài tại Trung Quốc và phụ thuộc nặng nề vào chính sách trợ cấp năng lượng của từng quốc gia. First Solar tách mình khỏi phần còn lại nhờ công nghệ bán dẫn màng mỏng Cadmium Telluride (CadTel) độc quyền: quy trình sản xuất tích hợp dọc từ kính đến tấm pin hoàn thiện chỉ mất vài giờ thay vì chuỗi đa tầng polysilicon - thỏi - tấm wafer - tế bào quang điện phức tạp. Điều này giúp First Solar sở hữu con hào pháp lý tự nhiên trước các hàng rào thuế chống bán phá giá (AD/CVD) và luật kiểm soát lao động cưỡng bức (UFLPA) của Mỹ nhắm vào chuỗi cung ứng Trung Quốc. Tuy nhiên, theo kỷ luật phân tích Section 9, rủi ro sống còn của FSLR hiện nay không nằm ở kỹ thuật mà ở chính sách tài khóa Washington: khoản tín dụng thuế Section 45X theo Đạo luật IRA (~17 cent/watt cho mô-đun tích hợp sản xuất tại Mỹ) là động lực trực tiếp đẩy biên lợi nhuận hoạt động từ mức âm ở FY22 lên 37,69% TTM. Ngoài ra, chu kỳ dòng tiền của FSLR mang tính mùa vụ dồn về cuối năm (Q4/25 thu về 1,24 tỷ USD OCF từ thanh toán hợp đồng và bán tín dụng thuế, trong khi 3 quý đầu 2026 liên tục âm), khiến nhà đầu tư cần phân biệt rõ giữa biến động vốn lưu động theo quý với sự suy giảm cấu trúc nhu cầu.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>8,8x / 6,6x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>6,1x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,51x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>18,7%</strong><span>ROA: 8,6%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$1,62B</strong><span>Nợ: $325,0M</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>3,0%</strong><span>Current Ratio: 2,57x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Theo tiêu chuẩn kiểm toán tài sản của Benjamin Graham, First Solar sở hữu một trong những bảng cân đối kế toán sạch nhất trong ngành năng lượng tái tạo. Tại thời điểm TTM / Q3/2026 (30/09/2026), công ty giữ 1,62 tỷ USD tiền mặt (1,58 tỷ USD trên BCTC Q3/26) so với tổng nợ vay chỉ 325 triệu USD, tương ứng vị thế tiền mặt ròng +1,30 tỷ USD và đòn bẩy D/E cực thấp 2,99%. Khả năng thanh toán ngắn hạn rất dồi dào với Current Ratio đạt 2,571x và Quick Ratio đạt 1,756x, hoàn toàn không có áp lực tái tài trợ nợ. Vốn chủ sở hữu đạt 10,88 tỷ USD (tăng đều từ 5,84 tỷ USD năm FY22 lên 9,54 tỷ USD cuối FY25 và 10,88 tỷ USD ở Q3/26). Ở mức vốn hóa 16,44 tỷ USD, hệ số P/B chỉ còn 1,51x và giá trị doanh nghiệp EV/EBITDA đạt 6,05x, tạo ra lớp đệm tài sản hữu hình dày dặn hiếm có trên thị trường chứng khoán Mỹ hiện nay.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu lợi nhuận kế toán của First Solar phản ánh hai bức tranh tương phản giữa lãi trên sổ sách và dòng tiền thực thu trong năm 2026. Về kết quả kinh doanh, biên lợi nhuận gộp tăng từ 2,67% (FY22) lên 39,19% (FY23), 44,17% (FY24), 40,62% (FY25) và 49,25% TTM (riêng Q3/26 đạt 57,93%), đưa lợi nhuận hoạt động TTM lên ~1,89 tỷ USD. Tuy nhiên, phần lớn sự nhảy vọt này gắn liền với cơ chế hạch toán tín dụng thuế IRA 45X làm giảm giá vốn, chứ không hoàn toàn từ sức mạnh định giá thị trường tự do. Đáng cảnh giác hơn là chất lượng chuyển đổi dòng tiền năm 2026: trong 9 tháng đầu năm 2026, dù báo lãi ròng tổng cộng 1,34 tỷ USD, dòng tiền hoạt động OCF lại âm liên tục 3 quý (-214,9 triệu USD Q1, -144,9 triệu USD Q2 và -42,9 triệu USD Q3; tổng 9M/26 là -402,7 triệu USD). Nguyên nhân trực tiếp là khoản phải thu tăng lên 1,59 tỷ USD (+23% so với cuối FY25) và hàng tồn kho phình to lên 1,49 tỷ USD (+38,4% so với cuối FY25) trong khi doanh thu Q3 giảm -22,8% YoY. Nếu tồn kho và phải thu không giải phóng được trong Q4/26, rủi ro chiết khấu đơn hàng hoặc chậm thu tiền sẽ gây áp lực lên dòng tiền tự do.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình định giá của First Solar nhạy cảm tuyệt đối với một biến số duy nhất: biên lợi nhuận EBIT sau khi điều chỉnh rủi ro chính sách IRA 45X. Nếu giữ nguyên nền biên EBIT 37,7% hiện tại, cổ phiếu trị giá hơn 260 - 300 USD/CP. Nhưng theo kỷ luật thận trọng của Irving Fisher, nhà đầu tư không thể chiết khấu vĩnh viễn một khoản trợ cấp có thời hạn hoặc có nguy cơ bị Quốc hội Mỹ điều chỉnh. Khi chuẩn hóa biên EBIT trung bình dài hạn về mức 24,0% (phản ánh kịch bản giao thoa giữa giai đoạn còn 45X và giai đoạn hạ cánh về biên thương mại thuần), doanh thu nền 5,01 tỷ USD tăng trưởng 6,0%/năm, thuế suất 18,0%, chi phí vốn WACC cao hơn ở mức 10,5% (bù đắp rủi ro chính sách và Beta 1,709) và P/E mục tiêu 11,0x, giá trị hợp lý rơi vào khoảng 175 - 185 USD/CP. Nếu kịch bản xấu xảy ra (thu hồi hoặc cắt giảm mạnh 45X sớm khiến biên EBIT lùi về 14% - 16%), giá trị nội tại sẽ giảm về vùng 105 - 115 USD/CP.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$1,59B</td><td>38,3%</td><td>$466,1M (29,2%)</td><td class="text-pos">$455,9M</td><td>$1,27B</td><td>$1,07B</td></tr><tr><td><strong>12/2025</strong></td><td>$1,68B</td><td>39,5%</td><td>$547,9M (32,6%)</td><td class="text-pos">$520,9M</td><td>$1,24B</td><td>$1,07B</td></tr><tr><td><strong>03/2026</strong></td><td>$1,04B</td><td>46,6%</td><td>$345,3M (33,1%)</td><td class="text-pos">$346,6M</td><td>-$214,9M</td><td>-$333,4M</td></tr><tr><td><strong>06/2026</strong></td><td>$1,06B</td><td>57,3%</td><td>$450,4M (42,6%)</td><td class="text-pos">$422,6M</td><td>-$144,9M</td><td>-$306,2M</td></tr><tr><td><strong>09/2026</strong></td><td>$1,23B</td><td>57,9%</td><td>$546,1M (44,4%)</td><td class="text-pos">$571,1M</td><td>-$42,9M</td><td>-$197,8M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','fslr-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','fslr-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$2,62B</td><td>-$280,7M</td><td>-$44,2M</td><td>-$30,2M</td><td>$1,48B / $234,1M</td><td>$5,84B</td></tr><tr><td><strong>FY 2023</strong></td><td>$3,32B</td><td>$886,0M</td><td>$830,8M</td><td>-$784,5M</td><td>$1,95B / $624,4M</td><td>$6,69B</td></tr><tr><td><strong>FY 2024</strong></td><td>$4,21B</td><td>$1,39B</td><td>$1,29B</td><td>-$308,1M</td><td>$1,62B / $718,8M</td><td>$7,98B</td></tr><tr><td><strong>FY 2025</strong></td><td>$5,22B</td><td>$1,60B</td><td>$1,53B</td><td>$1,19B</td><td>$2,80B / $655,3M</td><td>$9,54B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','fslr-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','fslr-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>First Solar sở hữu một con hào kinh tế đặc thù nhưng mang tính &#x27;bán nhân tạo&#x27;: công nghệ màng mỏng CadTel là tài sản trí tuệ thực thụ giúp hiệu suất ổn định ở nhiệt độ cao và loại bỏ phụ thuộc polysilicon Trung Quốc, nhưng sức mạnh siêu lợi nhuận hiện tại (ROE 18,71%, biên EBIT 37,69%) được gia cố rất lớn bởi hàng rào thuế quan Mỹ và tín dụng thuế sản xuất IRA 45X. Trong một ngành sản xuất tấm pin mặt trời vốn bị dư cung toàn cầu từ các đối thủ Trung Quốc, quyền định giá của First Solar tại thị trường Mỹ phụ thuộc vào việc chính sách thương mại có tiếp tục bảo hộ nhà sản xuất nội địa hay không. Điểm sáng quản trị phân bổ vốn là ban lãnh đạo giữ bảng cân đối cực kỳ sạch (D/E 2,99%, 1,30 tỷ USD tiền mặt ròng) và linh hoạt khởi động chương trình mua lại cổ phiếu tăng tốc 150 triệu USD khi định giá rơi về 1,51x P/B.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>FSLR là một cổ phiếu chu kỳ phụ thuộc chính sách (Policy-Driven Cyclical) điển hình. Theo kinh nghiệm của Peter Lynch, những cổ phiếu có P/E rất thấp (6,61x Forward P/E, 8,84x Trailing P/E) trong ngành sản xuất hàng hóa công nghiệp thường là cái bẫy nếu biên lợi nhuận đang ở đỉnh chu kỳ được hỗ trợ bởi trợ cấp. Tuy nhiên, trường hợp của First Solar có sự cân bằng thú vị: thị giá đã giảm -52,4% về 152,93 USD (gần vùng đáy 52 tuần 136,71 USD) và P/B 1,51x đã chiết khấu phần lớn kịch bản bi quan về việc thu hẹp chính sách năng lượng sạch, giúp tỷ lệ rủi ro/lợi nhuận trở nên cân xứng hơn cho những nhà đầu tư sẵn sàng đi ngược đám đông.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Đội ngũ lãnh đạo của First Solar có tính ổn định và gắn bó cực cao trong ngành năng lượng sạch đầy biến động: CEO Mark R. Widmar (59 tuổi, điều hành từ năm 2016, tổng thu nhập 2,64 triệu USD), CFO Alexander R. Bradley (44 tuổi, 1,17 triệu USD), Giám đốc Thương mại Georges Antoun (62 tuổi, 1,23 triệu USD), Giám đốc Sản xuất Kuntal Kumar Verma (52 tuổi, 0,95 triệu USD) và CTO Markus Gloeckler (51 tuổi, 0,56 triệu USD). Nhờ đầu tư R&amp;D kỷ luật vào nền tảng Series 6 và Series 7 CadTel (tích hợp tấm pin kích thước lớn phù hợp thị trường Mỹ), FSLR đã tránh được cuộc chiến đốt tiền của các hãng silicon thuần túy và mở rộng quy mô nhà máy có lãi bền vững suốt giai đoạn 2023 - 2025.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>First Solar nằm ở tâm chấn của hai dòng chảy vĩ mô đối nghịch nhau: một mặt là nhu cầu điện sạch giá rẻ tăng cao từ các trung tâm dữ liệu AI và mục tiêu tự chủ sản xuất nội địa (reshoring) tại Mỹ; mặt khác là rủi ro chính trị tại Washington (cuộc chiến ngân sách năng lượng, khả năng sửa đổi Đạo luật IRA và quy tắc thương mại mới đầu tháng 12/2026) cùng mặt bằng lãi suất dài hạn ảnh hưởng đến chi phí tài trợ dự án điện mặt trời quy mô lớn (utility-scale solar IRR). Với Beta 1,709, cổ phiếu FSLR thường xuyên phản ứng dữ dội trước mọi phát biểu chính trị từ Quốc hội Mỹ và dữ liệu tồn kho/giá pin toàn cầu.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Xét về khả năng sống sót trong kịch bản xấu nhất (khi các đối thủ như Canadian Solar đang thua lỗ nặng), First Solar có &#x27;khoảng trống cho sai số&#x27; cực lớn: 1,62 tỷ USD tiền mặt, nợ vay chỉ 325 triệu USD và Current Ratio 2,57x cho phép công ty vượt qua nhiều năm đóng băng đơn hàng hoặc điều chỉnh chính sách mà không bị phá sản hay phải phát hành cổ phiếu pha loãng. Ngược lại, từ góc độ tâm lý thực tế, cú rơi -52,4% từ đỉnh 320,95 USD chứng minh việc cầm giữ một cổ phiếu nhạy cảm chính trị đòi hỏi khả năng chịu đựng biến động rất cao và tỷ trọng vị thế vừa phải.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Bộ máy lãnh đạo First Solar có sự kế thừa lâu dài và cơ cấu lương thưởng thận trọng so với mặt bằng chung các tập đoàn Mỹ: CEO Mark R. Widmar (59 tuổi, tổng thu nhập 2,64 triệu USD), CFO Alexander R. Bradley (44 tuổi, 1,17 triệu USD), Giám đốc Thương mại Georges J. Antoun (62 tuổi, 1,23 triệu USD), Tổng cố vấn Pháp lý Jason E. Dymbort (47 tuổi, 0,97 triệu USD), Giám đốc Sản xuất Kuntal Kumar Verma (52 tuổi, 0,95 triệu USD) và CTO Markus Gloeckler (51 tuổi, 0,56 triệu USD). Tỷ lệ sở hữu nội bộ đạt mức lành mạnh 5,39%, tạo sự gắn kết lợi ích rõ ràng với cổ đông dài hạn. Dù không chi trả cổ tức (0,0%) do ưu tiên tái đầu tư nhà máy giai đoạn 2023 - 2024 (CapEx 1,39 tỷ USD và 1,53 tỷ USD), khi CapEx hạ nhiệt (chỉ 870 triệu USD năm FY25 và ~435 triệu USD trong 9M/26), ban lãnh đạo đã nhanh chóng kích hoạt chương trình mua lại cổ phiếu tăng tốc trị giá 150 triệu USD ngày 01/12/2026 tại vùng định giá thấp kỷ lục.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Mark R. Widmar</strong></td><td>CEO &amp; Director</td><td>59</td><td>$2,6M</td></tr><tr><td><strong>Mr. Alexander R. Bradley</strong></td><td>Chief Financial Officer</td><td>44</td><td>$1,2M</td></tr><tr><td><strong>Mr. Jason E. Dymbort</strong></td><td>General Counsel &amp; Secretary</td><td>47</td><td>$967,8K</td></tr><tr><td><strong>Mr. Georges J. Antoun</strong></td><td>Chief Commercial Officer</td><td>62</td><td>$1,2M</td></tr><tr><td><strong>Mr. Kuntal Kumar Verma</strong></td><td>Chief Manufacturing Officer</td><td>52</td><td>$951,1K</td></tr><tr><td><strong>Mr. Nathan B. Theurer</strong></td><td>VP, Global Controller &amp; Chief Accounting Officer</td><td>44</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T13:23:00</strong> (Zacks): Canadian Solar Q3 Loss Wider Than Estimates, Revenues Fall Y/Y</li><li><strong>2026-12-03T11:44:47</strong> (Investing.com): Forget Overpriced AI Chips: This U.S. Solar Giant Trades at 9x P/E</li><li><strong>2026-12-02T13:00:04</strong> (Zacks): First Solar, Inc. (FSLR) is Attracting Investor Attention: Here is What You Should Know</li><li><strong>2026-12-01T15:14:27</strong> (Simply Wall St.): First Solar Stock And Other U.S. Solar Names Facing New Trade Rules</li><li><strong>2026-12-01T08:10:30</strong> (Investing.com): Washington Energy Battles Knocked First Solar Down to 8.6x Earnings</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Tỷ lệ nắm giữ định chế vượt ngưỡng 107% (tính cả lượng cổ phiếu cho vay bán khống) tại 1.518 tổ chức; đồng loạt ghi nhận mua ròng trong Q3/2026 bất chấp thị giá giảm mạnh</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">107,75% (1.518 tổ chức, bao gồm cho vay/bán khống)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">5,39%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Hai định chế đứng đầu tính đến 30/09/2026 là BlackRock Inc. (13,44%, 14,44 triệu CP, trị giá 2,21 tỷ USD) và Vanguard Capital Management LLC (6,39%, 6,86 triệu CP, trị giá 1,05 tỷ USD).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tăng ròng</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>13,44%</strong></td><td>14,44M cp</td><td>$2,21B</td><td class="text-pos">+2,95% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,39%</strong></td><td>6,86M cp</td><td>$1,05B</td><td class="text-pos">+0,41% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>5,31%</strong></td><td>5,70M cp</td><td>$872,3M</td><td class="text-pos">+1,17% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>5,21%</strong></td><td>5,60M cp</td><td>$856,8M</td><td class="text-pos">+0,48% (2026-09-30)</td></tr><tr><td><strong>Capital World Investors</strong></td><td><strong>3,90%</strong></td><td>4,19M cp</td><td>$641,0M</td><td class="text-pos">+1,87% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>2,94%</strong></td><td>3,16M cp</td><td>$483,4M</td><td class="text-pos">+1,65% (2026-09-30)</td></tr><tr><td><strong>Hill City Capital, Lp</strong></td><td><strong>2,85%</strong></td><td>3,06M cp</td><td>$467,8M</td><td class="text-pos">+16,38% (2026-09-30)</td></tr><tr><td><strong>Invesco Ltd.</strong></td><td><strong>2,47%</strong></td><td>2,66M cp</td><td>$406,5M</td><td class="text-pos">+2,25% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','fslr-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','fslr-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,02% (3,25M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,62% (2,82M cp)</li><li><strong>Growth Fund of America:</strong> 2,61% (2,80M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,33% (1,43M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 1,30% (1,40M cp)</li><li>Điểm nổi bật nhất trong dữ liệu 13F kỳ 30/09/2026 là toàn bộ Top 10 tổ chức lớn nhất đều tăng mua ròng: BlackRock tăng +2,95%, Vanguard Capital Management tăng +0,41%, Vanguard Portfolio Management tăng +1,17%, State Street tăng +0,48%, Capital World Investors tăng +1,87% và Invesco tăng +2,25%.</li><li>Nhóm quỹ chủ động và quỹ đầu cơ giải ngân mạnh trong nhịp điều chỉnh: Hill City Capital LP tăng vị thế +16,38% lên 3,06 triệu CP (2,85%), Morgan Stanley tăng +9,56% và Amundi tăng +9,75%.</li><li>Về phía các quỹ tương hỗ, Growth Fund of America giữ vững vị thế lớn 2,80 triệu CP (2,61%) bên cạnh các quỹ chỉ số S&amp;P 500 của Vanguard, iShares, Fidelity và SPDR đều mua ròng nhẹ từ +0,13% đến +1,22%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Sự đồng thuận tích lũy của cả 10 định chế lớn nhất cùng chương trình mua lại cổ phiếu 150 triệu USD của công ty cho thấy dòng tiền lớn coi vùng 140 - 155 USD là vùng chiết khấu giá trị sâu, dù tỷ lệ định chế &gt;100% cũng hàm ý lượng vị thế bán khống phòng hộ rủi ro chính sách Washington vẫn đang rất cao.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Mô hình DCF 5 năm có điều chỉnh chuẩn hóa biên EBIT (doanh thu nền TTM 5,01 tỷ USD, tăng trưởng 6,0%/năm, biên EBIT chuẩn hóa thận trọng 24,0% thay cho mức 37,69% TTM có trợ cấp đỉnh, thuế suất 18%, WACC 10,5%, tăng trưởng dài hạn 2,0%, cộng tiền mặt ròng 1,30 tỷ USD trên 107,48 triệu cổ phiếu) kết hợp P/E chuẩn hóa 11,0x.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="20" step="0.1" value="5.01" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="5.01" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="24.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="24.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="18.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="18.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="11.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="11.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="6.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="6.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="53.7" max="161.2" step="1" value="107.5" /><input type="number" class="sim-num" id="num-sh" step="1" value="107.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 1,30B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 30%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$110,00</span><span class="scen-delta">-28,1% vs. $152,93</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Quốc hội Mỹ rút ngắn sớm thời hạn hoặc siết chặt điều kiện nhận tín dụng thuế IRA Section 45X và áp dụng quy định thương mại bất lợi cho công suất ngoài Mỹ, kéo biên EBIT dài hạn từ 37,7% về vùng 14% - 16% trong khi doanh thu lùi về ~4,5 tỷ USD; thị trường định giá lại cổ phiếu gần vùng 1,1x giá trị sổ sách.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Dự luật ngân sách năng lượng mới tại Washington chính thức cắt giảm lộ trình ưu đãi 45X hoặc báo cáo Q4/26 tiếp tục ghi nhận OCF âm và tồn kho tăng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Dự luật cắt giảm/rút ngắn IRA 45X được thông qua hoặc ban lãnh đạo hạ mạnh dự báo biên lợi nhuận gộp năm 2027.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 45%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$185,00</span><span class="scen-delta">+21,0% vs. $152,93</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cốt lõi tín dụng thuế sản xuất nội địa Mỹ 45X được giữ lại (dù có thể siết điều kiện nguồn gốc linh kiện FEOC) và hàng rào thuế quan tiếp tục bảo vệ thị phần Mỹ; lượng tồn kho 1,49 tỷ USD được giải phóng dần thành tiền mặt giúp OCF hồi phục và cổ phiếu tái định giá từ 6,6x lên vùng 9x - 10x lợi nhuận chuẩn hóa.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Khung chính sách năng lượng Mỹ giữ nguyên ưu đãi cho sản xuất nội địa Mỹ, kèm giải phóng dòng tiền tồn kho trong Q4/26 - H1/27 và tiếp tục mua lại cổ phiếu quỹ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Dòng tiền OCF chuyển dương mạnh trở lại và lượng hàng tồn kho giảm dần về mức 1,1 - 1,2 tỷ USD.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$245,00</span><span class="scen-delta">+60,2% vs. $152,93</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Rủi ro chính sách Washington qua đi theo hướng có lợi cho nhà sản xuất nội địa Mỹ, các trung tâm dữ liệu AI đẩy mạnh ký hợp đồng mua điện mặt trời kèm lưu trữ (PPA) giúp đơn hàng mới tăng tốc trở lại, đưa cổ phiếu hồi phục về gần mục tiêu trung bình của Phố Wall (250,67 USD).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Thông báo giữ nguyên IRA 45X, mở rộng thuế quan bảo hộ đối thủ châu Á và công bố hợp đồng cung cấp nhiều GW mới kèm nâng quy mô mua lại cổ phiếu.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu quý quay lại tăng trưởng dương YoY và giá bán trung bình (ASP) trên các hợp đồng mới giữ vững trên 30 cent/watt.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$177,50</strong>
+              <span>30% × $110,00 + 45% × $185,00 + 25% × $245,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $152,93</small>
+              <strong class="text-pos">+16,1%</strong>
+              <span>Base Upside: +21,0% | Bear Downside: -28,1%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,75x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>130 - 150 USD (chỉ giải ngân với tỷ trọng kiểm soát chặt khi thị giá quanh vùng 1,3x - 1,5x P/B và sẵn sàng cho biến động chính sách nhị phân tại Washington).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>150 - 205 USD (nắm giữ theo dõi kết quả đàm phán chính sách 45X tại Quốc hội Mỹ và vòng quay giải phóng tồn kho Q4/26 - Q1/27).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 240 USD (khi thị giá tiến sát vùng mục tiêu trung bình 250,67 USD của Phố Wall và phần bù rủi ro chính sách được thu hẹp hoàn toàn).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','fslr-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','fslr-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>First Solar là nghịch lý định giá đáng chú ý nhất trong nhóm năng lượng sạch Mỹ: một doanh nghiệp sở hữu công nghệ CadTel độc quyền, 1,30 tỷ USD tiền mặt ròng, Current Ratio 2,57x và định giá rẻ kỷ lục (Forward P/E 6,61x, EV/EBITDA 6,05x, P/B 1,51x) nhưng thị giá đã giảm -52,4% xuống 152,93 USD. Thị trường đang trừng phạt hai rủi ro thực sự: sự phụ thuộc lớn của biên lợi nhuận 37,69% vào tín dụng thuế IRA 45X đang bị tranh cãi tại Washington và dòng tiền hoạt động 9M/2026 âm -402,7 triệu USD kèm doanh thu Q3 giảm -22,8% YoY. Với xác suất rủi ro chính sách cao (30%), FSLR chỉ phù hợp làm vị thế đầu tư giá trị có giới hạn tỷ trọng chặt chẽ quanh vùng 130 - 150 USD dành cho nhà đầu tư chấp nhận biến động cao.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,5/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','fslr-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','fslr-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Bảng cân đối pháo đài với 1,30 tỷ USD tiền mặt ròng, D/E 2,99%, Current Ratio 2,57x và định giá thấp (P/B 1,51x, Forward P/E 6,61x), nhưng dòng tiền OCF 9M/26 âm và tồn kho tăng cao cần giám sát.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Độ nhạy mô hình DCF cực cao đối với biến số chính sách IRA 45X và khả năng chuyển hóa tồn kho 1,49 tỷ USD thành dòng tiền mặt thực trong năm 2027.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Công nghệ màng mỏng CadTel độc quyền tách biệt khỏi chuỗi cung ứng Trung Quốc cùng đội ngũ lãnh đạo ổn định từ 2016, nhưng quy mô thị trường vẫn gắn chặt với hàng rào bảo hộ Mỹ.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Lợi thế chi phí và pháp lý rõ nét tại Mỹ với ROE 18,71% và kỷ luật mua lại cổ phiếu 150 triệu USD ở P/B 1,51x, song biên lợi nhuận 37,7% phụ thuộc lớn vào trợ cấp nhà nước.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Tư duy phản đề cảnh báo không bị mê hoặc bởi con số Forward P/E 6,61x vì thu nhập đang được hỗ trợ bởi tín dụng thuế 45X; xác suất rủi ro chính sách ở mức đáng kể (30%).</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Cổ phiếu chu kỳ phụ thuộc chính sách đang giao dịch gần đáy 52 tuần sau cú sụt -52,4%; phù hợp bắt đáy có kỷ luật hơn là đầu tư tăng trưởng dài hạn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Rủi ro vĩ mô và chính sách cực cao (Beta 1,709): chịu tác động trực diện từ tranh cãi ngân sách năng lượng tại Washington, quy tắc thương mại mới và lãi suất tài trợ dự án điện mặt trời.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Đệm tiền mặt ròng 1,30 tỷ USD bảo đảm sống sót qua mùa đông khắc nghiệt nhất của ngành solar, nhưng cú giảm -52,4% từ đỉnh đòi hỏi nhà đầu tư phải giữ tỷ trọng thận trọng.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá cổ phiếu FSLR hiện tại là 152,93 USD (giảm -52,4% từ đỉnh 52 tuần 320,95 USD; đáy 52 tuần 136,71 USD), vốn hóa 16,44 tỷ USD, EV 15,02 tỷ USD và Beta 1,709.</li>
+<li>Doanh thu TTM đạt 5,01 tỷ USD nhưng riêng Q3/2026 giảm -22,8% YoY xuống 1,23 tỷ USD; biên lợi nhuận gộp TTM đạt 49,25% và biên EBIT đạt 37,69%.</li>
+<li>Dòng tiền hoạt động OCF trong cả 3 quý đầu năm 2026 đều âm (Q1: -214,9 triệu, Q2: -144,9 triệu, Q3: -42,9 triệu USD; tổng -402,7 triệu USD), đẩy tiền mặt từ 2,80 tỷ USD cuối FY25 xuống 1,58 tỷ USD cuối Q3/26, trong khi tồn kho tăng lên 1,49 tỷ USD và phải thu lên 1,59 tỷ USD.</li>
+<li>Vị thế tài chính vẫn rất an toàn với 1,62 tỷ USD tiền mặt (TTM), 325 triệu USD nợ vay (tiền mặt ròng 1,30 tỷ USD), D/E 2,99% và Current Ratio 2,57x.</li>
+<li>Cả 10 định chế lớn nhất trong kỳ 13F ngày 30/09/2026 đều mua ròng (BlackRock +2,95%, Hill City Capital +16,38%, Morgan Stanley +9,56%), và công ty vừa công bố mua lại cổ phiếu tăng tốc 150 triệu USD ngày 01/12/2026.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Khung tín dụng thuế sản xuất nội địa Mỹ IRA Section 45X không bị xóa bỏ hoàn toàn ngay lập tức mà chỉ có thể bị điều chỉnh điều kiện xuất xứ hoặc rút ngắn nhẹ lộ trình cuối kỳ.</li>
+<li>Biên lợi nhuận EBIT được chuẩn hóa thận trọng về 24,0% trong mô hình DCF (thay vì 37,69% TTM) để phản ánh sự giảm dần đóng góp của trợ cấp trong dài hạn.</li>
+<li>Doanh thu tăng trưởng vừa phải 6,0%/năm trên nền 5,01 tỷ USD nhờ hàng rào thuế quan Mỹ bảo vệ giá bán nội địa và tồn kho 1,49 tỷ USD được giải phóng dần thành tiền mặt.</li>
+<li>Áp dụng WACC 10,5% và P/E mục tiêu 11,0x để phản ánh phần bù rủi ro chính sách và biến động Beta 1,709.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Rủi ro chính sách nhị phân (IRA 45X): Nếu Quốc hội Mỹ thông qua việc cắt giảm hoặc chấm dứt sớm tín dụng thuế sản xuất 45X, nền lợi nhuận của First Solar có thể giảm một nửa.</li>
+<li>Đà kinh doanh ngắn hạn suy yếu: Doanh thu Q3/2026 giảm -22,8% YoY và dòng tiền hoạt động âm liên tiếp trong 9 tháng đầu năm 2026 (-402,7 triệu USD) do phình tồn kho và phải thu.</li>
+<li>Tính chu kỳ và cạnh tranh công nghệ: Công nghệ silicon TOPCon/HJT của đối thủ toàn cầu liên tục nâng hiệu suất và hạ giá bán, tạo áp lực dài hạn lên giá bán trung bình của CadTel tại các thị trường ngoài Mỹ.</li>
+<li>Rủi ro quy tắc thương mại mới (đầu tháng 12/2026) có thể ảnh hưởng đến sản lượng xuất khẩu vào Mỹ từ các nhà máy của First Solar đặt tại Đông Nam Á hoặc Ấn Độ.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Quốc hội Mỹ chính thức thông qua luật bãi bỏ hoặc cắt giảm mạnh tín dụng thuế Section 45X áp dụng trước năm 2030.</li>
+<li>Dòng tiền hoạt động OCF tiếp tục âm sang Q4/2026 và Q1/2027 trong khi hàng tồn kho vượt 1,7 tỷ USD, báo hiệu sự tắc nghẽn giao hàng hoặc hủy hợp đồng từ khách hàng.</li>
+<li>Giá bán trung bình (ASP) các hợp đồng backlog mới ký giảm sâu xuống dưới mức hòa vốn thương mại không trợ cấp do dự án điện mặt trời bị đình trệ bởi lãi suất và thiếu hạ tầng đấu nối.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Tỷ trọng đóng góp chính xác của tín dụng thuế IRA 45X vào biên lợi nhuận gộp Q3/2026 (57,93%) là bao nhiêu và công ty có khả năng bán/chuyển nhượng tín dụng thuế lấy tiền mặt nhanh hơn trong Q4/2026 hay không?</li>
+<li>Nguyên nhân cụ thể khiến tồn kho tăng vọt từ 1,07 tỷ USD lên 1,49 tỷ USD trong 9M/2026 là do chủ động tích trữ trước thay đổi quy tắc thương mại hay do khách hàng trì hoãn nhận tấm pin?</li>
+<li>Tỷ lệ công suất sản xuất tại các nhà máy nội địa Mỹ (Ohio, Alabama, Louisiana) so với công suất tại Malaysia, Việt Nam và Ấn Độ hiện chiếm bao nhiêu phần trăm tổng sản lượng?</li>
+<li>Trong các cuộc đàm phán backlog mới với khách hàng utility và hyperscaler AI, điều khoản điều chỉnh giá hoặc chia sẻ rủi ro thuế quan (tariff pass-through) được quy định ra sao?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "fslr", "symbol": "FSLR", "currency": "USD", "finCurrency": "USD", "price": 152.93, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 1594856000.0, "oi": 466095000.0, "ni": 455943000.0, "ocf": 1273617000.0, "fcf": 1069569000.0}, {"label": "12/2025", "rev": 1682782000.0, "oi": 547918000.0, "ni": 520883000.0, "ocf": 1241893000.0, "fcf": 1070166000.0}, {"label": "03/2026", "rev": 1044240000.0, "oi": 345303000.0, "ni": 346619000.0, "ocf": -214866000.0, "fcf": -333395000.0}, {"label": "06/2026", "rev": 1056193000.0, "oi": 450386000.0, "ni": 422569000.0, "ocf": -144901000.0, "fcf": -306221000.0}, {"label": "09/2026", "rev": 1230936000.0, "oi": 546108000.0, "ni": 571063000.0, "ocf": -42947000.0, "fcf": -197760000.0}], "annuals": [{"label": "FY22", "rev": 2619319000.0, "fcf": -30236000.0, "cash": 1481269000.0, "debt": 234131000.0}, {"label": "FY23", "rev": 3318602000.0, "fcf": -784515000.0, "cash": 1946994000.0, "debt": 624389000.0}, {"label": "FY24", "rev": 4206289000.0, "fcf": -308077000.0, "cash": 1621376000.0, "debt": 718802000.0}, {"label": "FY25", "rev": 5219376000.0, "fcf": 1187230000.0, "cash": 2803514000.0, "debt": 655335000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 13.44, "chg": 2.95}, {"name": "Vanguard Capital Managem", "pct": 6.39, "chg": 0.41}, {"name": "Vanguard Portfolio Manag", "pct": 5.31, "chg": 1.17}, {"name": "State Street Corporation", "pct": 5.21, "chg": 0.48}, {"name": "Capital World Investors", "pct": 3.9, "chg": 1.87}, {"name": "Geode Capital Management", "pct": 2.94, "chg": 1.65}], "instPctStr": "107,75% (1.518 tổ chức, bao gồm cho vay/bán khống)", "insiderPctStr": "5,39%", "scenarios": {"price": 152.93, "bear": {"price": 110.0, "prob": 30}, "base": {"price": 185.0, "prob": 45}, "bull": {"price": 245.0, "prob": 25}, "ev": 177.5, "upside": 16.1}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 7.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.5, "simDefaults": {"price": 152.93, "shares": 107.48, "rev": 5.01, "growth": 6.0, "ebit": 24.0, "tax": 18.0, "pe": 11.0, "wacc": 10.5, "termG": 2.0, "netCash": 1.3, "fxToTrade": 1.0, "bearPrice": 110.0, "basePrice": 185.0, "bullPrice": 245.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "fslr", "fetchedAtCET": "03/12/2026 20:05 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "fslr", "ticker": "FSLR", "symbol": "FSLR", "exchange": "NASDAQ", "currency": "USD", "price": 152.88, "prevClose": 151.82, "changeAbs": 1.06, "changePct": 0.7, "quoteEpoch": 1796324696, "quoteTimeCET": "03/12/2026 20:04 CET", "quoteTimeLocal": "03/12/2026 14:04 EST", "quoteHourLocal": "14:04 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 136.71, "week52High": 320.95, "basePrice": 152.93, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.03}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

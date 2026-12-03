@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Volvo AB (Class B) (VOLVb): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Volvo AB (Class B) (VOLVb) · Công nghiệp &amp; Ô tô</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>VOLVO AB (CLASS B) (STO: VOLVb): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Nhà sản xuất xe tải hạng nặng và máy xây dựng hàng đầu châu Âu giao dịch tại 343,50 SEK (Forward P/E 13,80x, cổ tức 2,53%) khi doanh thu Q3/2026 hồi phục +8,0% YoY và biên EBIT đạt 12,48%, nhưng vẫn đối mặt chu kỳ cước vận tải toàn cầu, áp lực CapEx điện hóa và khối nợ hợp nhất 269,65 tỷ SEK gắn với mảng tài chính khách hàng VFS.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="volvb">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: VOLVb)</div>
+      <div class="mpb-v"><span id="mpb-price">343,50 SEK</span><span id="mpb-chg" class="mpb-pill pos">+7,50 SEK / +2,23%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 336,00 SEK</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 17:29 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">Đóng cửa Nasdaq Stockholm</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">276,50 SEK - 374,50 SEK</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:05 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">343,50 SEK (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">VOLVb: 343,50 SEK · Vốn hóa 698,49B SEK</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Xe tải hạng nặng, Máy xây dựng &amp; Dịch vụ Tài chính Nội bộ (Heavy-Duty Commercial Trucks &amp; Construction Equipment)</span> <span class="chip">8 Huyền thoại: 6,9/10</span> <span class="chip">EV Trọng số: 357,50 SEK (+4,1%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 343,50 SEK / 698,49 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 17,88x / 13,80x</span> <span class="chip">Doanh thu TTM / Biên EBIT TTM: 480,37 tỷ SEK / 10,56%</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 21,51% / 4,69%</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Thành lập từ năm 1915 tại Gothenburg, Thụy Điển (hoạt động độc lập hoàn toàn với hãng xe con Volvo Cars thuộc quyền kiểm soát của Geely), AB Volvo là tập đoàn công nghiệp vận tải thương mại hàng đầu thế giới với gần 89.535 nhân viên, vận hành các thương hiệu xe tải Volvo, Renault Trucks, Mack, liên doanh Eicher/Dongfeng, máy xây dựng Volvo CE/SDLG/Rokbak, xe buýt Prevost/Volvo Bus và động cơ hàng hải - công nghiệp Volvo Penta. Động cơ ổn định lợi nhuận quan trọng nhất của tập đoàn là mạng lưới hợp đồng bảo trì, phụ tùng thay thế (uptime &amp; service agreements) và mảng dịch vụ tài chính khách hàng Volvo Financial Services (VFS). Sau khi đạt đỉnh chu kỳ doanh thu năm 2023 (552,25 tỷ SEK, biên EBIT 14,58%) và điều chỉnh qua năm 2024 - 2025 (FY25 đạt 479,18 tỷ SEK, biên EBIT 10,33%), kết quả Q3/2026 cho thấy tín hiệu tạo đáy rõ nét khi doanh thu đạt 119,53 tỷ SEK (+8,0% YoY so với 110,69 tỷ SEK của Q3/2025) và lợi nhuận hoạt động tăng lên 14,91 tỷ SEK (biên EBIT 12,48%).</p>
+<p>Định giá, dòng tiền và tỷ lệ Lợi nhuận/Rủi ro: Tại thị giá 343,50 SEK, VOLVb giao dịch ở mức Forward P/E 13,80x và EV/EBITDA 15,44x, gần sát mức mục tiêu đồng thuận của 20 chuyên gia là 351,30 SEK (trung vị 352,50 SEK). Điểm sáng là dòng tiền hoạt động TTM đạt 51,47 tỷ SEK và dòng tiền tự do TTM đạt 24,31 tỷ SEK, bất chấp chi tiêu CapEx duy trì cao quanh 25 - 26 tỷ SEK/năm cho chuyển đổi xe tải điện, pin và phần mềm tự hành. Tuy nhiên, cấu trúc nợ hợp nhất 269,65 tỷ SEK (phần lớn tài trợ cho danh mục cho thuê - trả góp VFS gắn với 153,35 tỷ SEK khoản phải thu) cùng tính chu kỳ cao của thị trường xe tải Bắc Mỹ và châu Âu khiến tỷ lệ Lợi nhuận/Rủi ro hiện ở trạng thái cân bằng: Weighted EV đạt 357,50 SEK (+4,1% tăng giá vốn cộng 2,53% cổ tức), phù hợp tích lũy chọn lọc khi điều chỉnh hơn là mua đuổi.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Công nghiệp &amp; Ô tô</strong> · Sub-sector: <strong>Xe tải hạng nặng, Máy xây dựng &amp; Dịch vụ Tài chính Nội bộ (Heavy-Duty Commercial Trucks &amp; Construction Equipment)</strong> · Phân loại Peter Lynch: <strong>Cyclical</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: 351,30 SEK, High: 450,00 SEK, Low: 285,00 SEK).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Chu kỳ Đơn hàng Xe tải &amp; Tăng trưởng Doanh thu (Truck Order Intake &amp; Freight Cycle)</strong></td><td>DT Q3/26 119,53 tỷ SEK (+8,0% YoY) | DT TTM 480,37 tỷ SEK vs Đỉnh FY23 552,25 tỷ SEK</td><td>Tăng trưởng doanh thu dương trở lại sau giai đoạn bình thường hóa hậu 2023 và tỷ lệ Book-to-Bill &gt;= 1,0x</td><td class="text-pos">Doanh thu Q3/2026 tăng +8,0% YoY so với nền thấp Q3/2025 cho thấy nhu cầu thay thế đội xe tải và đơn hàng mới tại châu Âu bắt đầu ổn định lại sau chu kỳ suy giảm cước vận tải 2024 - 2025.</td></tr><tr><td><strong>Biên Lợi nhuận Hoạt động Công nghiệp &amp; Sức bền Hậu mãi</strong></td><td>Biên EBIT Q3/26 12,48% | Biên EBIT TTM 10,56% | Biên gộp Q3/26 26,42%</td><td>Chuẩn chất lượng chu kỳ của hãng xe tải Tier-1 là giữ biên EBIT trên 9% ở đáy chu kỳ và đạt 12% - 14% ở pha thuận lợi</td><td class="text-pos">Biên EBIT Q3/2026 mở rộng từ 9,89% (Q1/26) và 10,56% (Q2/26) lên 12,48%, chứng minh kỷ luật giá bán và đóng góp ổn định từ dịch vụ bảo trì/phụ tùng có biên lợi nhuận cao.</td></tr><tr><td><strong>Tách bạch Nợ Tài chính Nội bộ (Captive VFS Debt) vs Nợ Công nghiệp</strong></td><td>Tổng nợ 269,65 tỷ SEK | Tiền mặt 54,65 tỷ SEK | Khoản phải thu Q3/26 153,35 tỷ SEK (D/E 140,87%)</td><td>Nợ của mảng Tài chính VFS phải đối ứng bằng tài sản sinh lãi/cho thuê chất lượng cao và không làm suy yếu thanh khoản mảng công nghiệp</td><td class="text-warn">Phần lớn khối nợ 269,65 tỷ SEK và D/E 140,87% bắt nguồn từ hoạt động cho vay/thuê mua xe của VFS (phản ánh qua ROA hợp nhất chỉ 4,69% và Quick Ratio 0,81x). Rủi ro vỡ nợ tín dụng của các chủ đội xe nhỏ tăng lên nếu lãi suất neo cao.</td></tr><tr><td><strong>Chuyển hóa Dòng tiền Tự do (FCF Conversion) dưới Áp lực CapEx Điện hóa</strong></td><td>OCF TTM 51,47 tỷ SEK | FCF TTM 24,31 tỷ SEK | CapEx 4 quý gần nhất ~26,07 tỷ SEK</td><td>FCF phải đủ trang trải cổ tức tiền mặt (~44% lợi nhuận) mà không phải vay thêm nợ cho mảng công nghiệp</td><td class="text-warn">CapEx duy trì ở mức cao (~5,4% doanh thu) để đầu tư dây chuyền xe điện và động cơ thế hệ mới làm FCF TTM thu hẹp nhẹ, dù Q4 thường có mùa vụ giải phóng vốn lưu động rất mạnh (Q4/25 FCF đạt 15,71 tỷ SEK).</td></tr><tr><td><strong>Biến động Hàng tồn kho &amp; Vốn lưu động theo Chu kỳ</strong></td><td>Tồn kho Q3/26 82,27 tỷ SEK (tăng từ 65,96 tỷ SEK cuối FY25, +24,7%)</td><td>Tồn kho tăng tương xứng với kế hoạch giao xe theo mùa, tránh tình trạng ứ đọng xe thành phẩm tại đại lý</td><td class="text-warn">Tồn kho tăng lên 82,27 tỷ SEK vào cuối Q3/2026 phản ánh chuẩn bị giao hàng cao điểm Q4 nhưng cũng cần theo dõi sát để tránh phải chiết khấu giải phóng hàng nếu kinh tế châu Âu và Bắc Mỹ chững lại.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Xe tải Hạng nặng và Máy xây dựng (Heavy-Duty Trucks &amp; Construction Equipment) mang tính chu kỳ cao bậc nhất trong nhóm công nghiệp châu Âu, vận hành đồng pha với sản lượng vận tải hàng hóa (freight tonnage), cước vận tải đường bộ, chu kỳ đầu tư hạ tầng và quy định khí thải (Euro 7 / EPA 2027). Khác với các nhà sản xuất ô tô con đại chúng dễ sa vào chiến tranh giá, thị trường xe tải hạng nặng tại châu Âu và Bắc Mỹ có cấu trúc tập trung cao (Volvo, Daimler Truck, Traton, PACCAR) và quyết định mua hàng của doanh nghiệp vận tải dựa trên Tổng chi phí sở hữu (Total Cost of Ownership - TCO) gồm tiêu hao nhiên liệu, thời gian xe lăn bánh (uptime) và giá trị thanh lý. Chính vì vậy, bộ phận dịch vụ hậu mãi, phụ tùng và hợp đồng bảo trì định kỳ đóng vai trò lớp đệm lợi nhuận sống còn giúp Volvo giữ biên EBIT trên 10% ngay cả khi sản lượng xe mới điều chỉnh. Đồng thời, theo chuẩn mực Section 9, nhà phân tích bắt buộc phải tách bạch nợ vay của bộ phận tài chính nội bộ Volvo Financial Services (VFS) khỏi bảng cân đối sản xuất công nghiệp để không hiểu nhầm D/E 140,87% là đòn bẩy sản xuất mất kiểm soát, nhưng vẫn phải theo dõi rủi ro nợ xấu và giá trị xe thu hồi (residual value risk) khi chu kỳ vận tải đi xuống.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>17,9x / 13,8x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>15,4x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>3,65x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>21,5%</strong><span>ROA: 4,7%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>54,65B SEK</strong><span>Nợ: 269,65B SEK</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>140,9%</strong><span>Current Ratio: 1,11x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Trên bảng cân đối kế toán hợp nhất tại ngày 30/09/2026, AB Volvo nắm giữ 54,55 tỷ SEK tiền mặt (54,65 tỷ SEK theo tổng hợp TTM), 153,35 tỷ SEK khoản phải thu, 82,27 tỷ SEK hàng tồn kho và vốn chủ sở hữu đạt 191,31 tỷ SEK đối ứng với tổng nợ vay 269,65 tỷ SEK (D/E 140,87%, Current Ratio 1,11x, Quick Ratio 0,81x). Thoạt nhìn qua bộ lọc Graham thuần túy, nợ ròng hợp nhất -215,01 tỷ SEK trông rất nặng nề, nhưng bản chất phần lớn nợ vay và khoản phải thu lớn xuất phát từ hoạt động tín dụng khách hàng của VFS (captive financial services). Khi đánh giá tài sản sản xuất công nghiệp thuần, Volvo vẫn duy trì nền tảng bảng cân đối lành mạnh đủ sức trả cổ tức tiền mặt đều đặn, song cổ đông phải lưu ý tỷ lệ Quick Ratio 0,81x và sự gia tăng hàng tồn kho từ 65,96 tỷ SEK (cuối FY25) lên 82,27 tỷ SEK (Q3/26).</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Theo dõi chuỗi lợi nhuận thường niên cho thấy rõ biên độ chu kỳ: doanh thu đạt 473,48 tỷ SEK (FY22), vọt lên đỉnh 552,25 tỷ SEK (FY23) với lợi nhuận hoạt động 80,52 tỷ SEK (biên 14,58%), hạ nhiệt về 526,82 tỷ SEK (FY24, EBIT 69,79 tỷ) và 479,18 tỷ SEK (FY25, EBIT 49,48 tỷ, biên 10,33%). Trong 4 quý gần nhất đến Q3/2026, dòng máu hoạt động cho thấy dấu hiệu cải thiện chất lượng: doanh thu TTM 480,37 tỷ SEK, biên EBIT quý Q3/2026 hồi phục lên 12,48% (14,91 tỷ SEK) và lợi nhuận ròng đạt 10,77 tỷ SEK. Dòng tiền hoạt động OCF TTM đạt 51,47 tỷ SEK (vượt xa lợi nhuận ròng ~39,07 tỷ SEK cộng dồn 4 quý, chứng tỏ chất lượng thu tiền tốt), nhưng CapEx hàng năm ở mức 25 - 26 tỷ SEK khiến FCF TTM còn 24,31 tỷ SEK và phân bổ mùa vụ lệch rất mạnh về Q4.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình DCF cho một doanh nghiệp chu kỳ như AB Volvo cực kỳ nhạy cảm với ba giả định đầu vào: (1) biên lợi nhuận EBIT bình quân qua chu kỳ (through-cycle EBIT margin), (2) tỷ lệ chi tiêu vốn CapEx/doanh thu cho quá trình điện hóa và (3) chi phí vốn WACC trong bối cảnh nợ hợp nhất VFS lớn. Với doanh thu nền 480,37 tỷ SEK, tăng trưởng giả định 4,5%/năm, biên EBIT chuẩn hóa 11,5%, thuế suất 24%, WACC 9,2% và P/E mục tiêu 14,5x, chỉ cần biên EBIT chu kỳ giảm 150 điểm cơ bản về 10,0% khi cước vận tải suy yếu hoặc chiến tranh thuế quan nổ ra, giá trị hợp lý có thể lùi ngay về vùng 265 - 285 SEK/CP.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>110,69B SEK</td><td>24,8%</td><td>13,16B SEK (11,9%)</td><td class="text-pos">7,54B SEK</td><td>8,81B SEK</td><td>2,94B SEK</td></tr><tr><td><strong>12/2025</strong></td><td>123,80B SEK</td><td>24,9%</td><td>13,18B SEK (10,6%)</td><td class="text-pos">9,61B SEK</td><td>24,18B SEK</td><td>15,71B SEK</td></tr><tr><td><strong>03/2026</strong></td><td>110,77B SEK</td><td>25,9%</td><td>10,95B SEK (9,9%)</td><td class="text-pos">8,31B SEK</td><td>10,63B SEK</td><td>4,35B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>126,27B SEK</td><td>25,7%</td><td>13,34B SEK (10,6%)</td><td class="text-pos">10,37B SEK</td><td>6,21B SEK</td><td>290,0M SEK</td></tr><tr><td><strong>09/2026</strong></td><td>119,53B SEK</td><td>26,4%</td><td>14,91B SEK (12,5%)</td><td class="text-pos">10,77B SEK</td><td>10,44B SEK</td><td>5,04B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (SEK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','volvb-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','volvb-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (SEK)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>473,48B SEK</td><td>49,65B SEK</td><td>32,72B SEK</td><td>7,40B SEK</td><td>67,09B SEK / 205,05B SEK</td><td>162,72B SEK</td></tr><tr><td><strong>FY 2023</strong></td><td>552,25B SEK</td><td>80,52B SEK</td><td>49,83B SEK</td><td>3,00B SEK</td><td>73,53B SEK / 233,52B SEK</td><td>177,79B SEK</td></tr><tr><td><strong>FY 2024</strong></td><td>526,82B SEK</td><td>69,79B SEK</td><td>50,39B SEK</td><td>28,06B SEK</td><td>73,27B SEK / 258,85B SEK</td><td>194,05B SEK</td></tr><tr><td><strong>FY 2025</strong></td><td>479,18B SEK</td><td>49,48B SEK</td><td>34,46B SEK</td><td>19,46B SEK</td><td>64,76B SEK / 247,00B SEK</td><td>178,40B SEK</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','volvb-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','volvb-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của AB Volvo dựa trên lợi thế quy mô toàn cầu, mạng lưới đại lý và trạm dịch vụ dày đặc tại châu Âu và Bắc Mỹ, cùng chi phí chuyển đổi cao của các đội xe vận tải chuyên nghiệp (tài xế, kỹ thuật viên bảo trì, phụ tùng tiêu chuẩn hóa và hệ thống quản trị đội xe kết nối). Điều này tạo ra nguồn thu hậu mãi lặp lại có biên lợi nhuận cao và giúp Volvo duy trì ROE hợp nhất ấn tượng ở mức 21,51%. Tuy nhiên, đây không phải con hào độc quyền miễn nhiễm chu kỳ: khách hàng đội xe lớn vẫn có quyền mặc cả giá theo lô và cạnh tranh với Daimler Truck, PACCAR hay Traton đòi hỏi tái đầu tư công nghệ liên tục.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>AB Volvo là cổ phiếu &#x27;Cyclical&#x27; (Chu kỳ) điển hình theo khung Peter Lynch. Sai lầm phổ biến nhất của nhà đầu tư với cổ phiếu xe tải là mua vào khi P/E Trailing trông cực thấp ở đỉnh chu kỳ (như năm 2023 khi EBIT đạt 80,52 tỷ SEK) và hoảng loạn bán ra khi P/E mở rộng ở đáy chu kỳ. Hiện tại ở mức Forward P/E 13,80x và Trailing P/E 17,88x, lợi nhuận đang ở pha phục hồi từ nền FY2025 (Q3/26 earnings growth +42,6% YoY), nhưng quy mô doanh thu gần 500 tỷ SEK khiến tốc độ tăng trưởng dài hạn bị giới hạn bởi GDP công nghiệp toàn cầu.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Ban điều hành dưới sự dẫn dắt của CEO Martin Lundstedt (58 tuổi, tại vị từ năm 2015, tổng thu nhập 40,19 triệu SEK) cùng các lãnh đạo kỳ cựu như CFO Mats Backman (57 tuổi), Chủ tịch Volvo Trucks Roger Alm (63 tuổi), Chủ tịch Volvo CE Melker Jernberg (57 tuổi) và CTO Jens Holtinger (55 tuổi) được đánh giá thuộc nhóm kỷ luật nhất ngành xe thương mại châu Âu. Tập đoàn đang đổ ~26 tỷ SEK CapEx mỗi năm cùng chi phí R&amp;D lớn vào ba trụ cột: xe tải điện (BEV), pin nhiên liệu hydro (liên doanh cellcentric với Daimler Truck) và xe tải tự hành (Volvo Autonomous Solutions). Tuy nhiên, tốc độ thương mại hóa xe tải điện nặng thực tế vẫn chậm hơn kỳ vọng ban đầu do thiếu hạ tầng trạm sạc công suất lớn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với Beta 1,016, AB Volvo chịu tác động trực tiếp từ chu kỳ lãi suất, chỉ số sản xuất PMI châu Âu - Mỹ, giá dầu diesel và rủi ro thuế quan thương mại. Lãi suất cao làm tăng chi phí vay mua xe của các doanh nghiệp vận tải vừa và nhỏ, đồng thời tạo áp lực chi phí vốn lên danh mục tài trợ 269,65 tỷ SEK của VFS. Ở chiều ngược lại, các gói đầu tư hạ tầng tại Mỹ/châu Âu và nhu cầu mua xe đón đầu các tiêu chuẩn khí thải mới (như EPA 2027 tại Mỹ) là lực đẩy chu kỳ ngắn - trung hạn quan trọng cho đơn hàng năm 2027.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Lịch sử hơn 110 năm và khả năng giữ biên EBIT trên 10% ngay trong năm điều chỉnh FY2025 mang lại sức chịu đựng vượt trội so với các hãng xe hơi truyền thống. Với chính sách cổ tức linh hoạt (hiện lợi suất 2,53%, payout 44,27%) và các cổ đông neo dài hạn, Volvo đủ sức đi qua các đợt suy giảm cước vận tải. Dù vậy, biên độ 52 tuần từ 276,50 đến 374,50 SEK nhắc nhở nhà đầu tư không được dùng đòn bẩy tài chính cá nhân với một cổ phiếu chu kỳ công nghiệp.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cơ cấu quản trị của AB Volvo mang đậm dấu ấn mô hình Thụy Điển với hai hạng cổ phiếu (Class A có 1 quyền biểu quyết/CP và Class B có 1/10 quyền biểu quyết/CP; dữ liệu raw_yf ghi nhận 1.593,41 triệu cổ phiếu Class B lưu hành trong tổng số ~2.033,45 triệu cổ phiếu A+B tạo nên vốn hóa 698,49 tỷ SEK). Hai cổ đông chiến lược lớn nhất theo cơ cấu sở hữu công khai tại Thụy Điển là tập đoàn đầu tư AB Industrivarden (nắm quyền biểu quyết lớn nhất qua cổ phiếu Class A) và tập đoàn Geely Holding. Ban điều hành gồm CEO Martin Lundstedt (58 tuổi, tổng thù lao 40,19 triệu SEK), CFO Mats Backman (57 tuổi), EVP Volvo Trucks Roger Alm (63 tuổi), EVP Volvo CE Melker Jernberg (57 tuổi), CTO Jens Holtinger (55 tuổi) và CDIO Scott Rafkin (56 tuổi) có thâm niên gắn bó cao và duy trì kỷ luật hoàn trả vốn thận trọng qua cổ tức thường xuyên kết hợp cổ tức đặc biệt khi dư địa tiền mặt công nghiệp cho phép.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Martin  Lundstedt M.Sc.</strong></td><td>CEO, President, Member of the Group Executive Board &amp; Director</td><td>58</td><td>40,2M SEK</td></tr><tr><td><strong>Mr. Mats  Backman</strong></td><td>Executive VP of Group Finance, CFO &amp; Member of Group Executive Board</td><td>57</td><td>N/A</td></tr><tr><td><strong>Ms. Kina  Wileke</strong></td><td>Executive VP of Group Communication &amp; Member of the Group Executive Board</td><td>51</td><td>N/A</td></tr><tr><td><strong>Mr. Scott  Rafkin</strong></td><td>EVP of Digital Technology &amp; Operations Division and CDIO</td><td>56</td><td>N/A</td></tr><tr><td><strong>Mr. Roger  Alm</strong></td><td>Executive VP, Member of Group Executive Board &amp; President of Volvo Trucks</td><td>63</td><td>N/A</td></tr><tr><td><strong>Mr. Melker  Jernberg</strong></td><td>Executive VP, Member of Group Executive Board &amp; President of Volvo Construction Equipment</td><td>57</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-02T08:45:00</strong> (The Wall Street Journal): Volvo Car Sales Drop as Weakness in China, U.S. Persists</li><li><strong>2026-11-30T12:13:33</strong> (Simply Wall St.): Volvo Cars (OM:VOLCAR B) Stock Could Be A Bargain Despite An 86% Slump</li><li><strong>2026-11-30T02:03:00</strong> (TheStreet): Congress&#x27;s &#x27;permanent&#x27; Chinese car ban has an expiration date</li><li><strong>2026-11-26T15:10:01</strong> (Simply Wall St.): Is AB Volvo (OM:VOLV B) Undervalued As Electric Haulers And Truck Orders Gain Traction?</li><li><strong>2026-11-25T11:42:27</strong> (Investing.com): J.P. Morgan sees trucks, luxury cars and tyres leading Europe’s autos in 2027</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu định chế toàn cầu đạt 64,02% (479 tổ chức, tương đương 65,35% free-float), bên cạnh cấu trúc cổ đông chiến lược dài hạn Industrivarden và Geely tại Thụy Điển</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">64,02% (479 tổ chức; 65,35% free-float)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">2,03%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Trong nhóm quỹ tương hỗ quốc tế báo cáo tại raw_yf, dẫn đầu là Capital World Growth &amp; Income Fund (1,79%, 28,59 triệu CP) và Vanguard Total International Stock Index Fund (1,45%, 23,09 triệu CP).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Atlas Capital Advisors Inc</strong></td><td><strong>0,00%</strong></td><td>7,8K cp</td><td>2,7M SEK</td><td class="">0,00% (2026-06-30)</td></tr><tr><td><strong>Pacer Advisors, Inc.</strong></td><td><strong>0,00%</strong></td><td>1,5K cp</td><td>505,3K SEK</td><td class="text-neg">-4,54% (2026-06-30)</td></tr><tr><td><strong>Minot Deblois Advisors LLC</strong></td><td><strong>0,00%</strong></td><td>3,4K cp</td><td>1,2M SEK</td><td class="">0,00% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','volvb-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','volvb-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>Capital World Growth &amp; Income Fund:</strong> 1,79% (28,59M cp)</li><li><strong>VANGUARD STAR FUNDS-Vanguard Total International Stock Index Fund:</strong> 1,45% (23,09M cp)</li><li><strong>Capital Income Builder:</strong> 1,25% (19,84M cp)</li><li><strong>VANGUARD TAX-MANAGED FUNDS-Vanguard Developed Markets Index Fund:</strong> 0,96% (15,33M cp)</li><li><strong>iShares Trust-iShares Core MSCI EAFE ETF:</strong> 0,74% (11,75M cp)</li><li>Quỹ chủ động lớn EuroPacific Growth Fund-EUPAC Fund tăng mạnh tỷ trọng +58,16% trong quý báo cáo đến 30/09/2026 lên 9,01 triệu CP (0,57% vốn).</li><li>Các quỹ chỉ số thụ động lớn như Vanguard Developed Markets Index (+1,68%), iShares Core MSCI EAFE ETF (+1,32%) và Fidelity International Index Fund (+1,14%) tiếp tục mua ròng nhẹ theo dòng vốn châu Âu, trong khi Capital World Growth &amp; Income (1,79%) và Capital Income Builder (1,25%) giữ nguyên vị thế.</li><li>Do niêm yết chính tại Nasdaq Stockholm (VOLV-B.ST), mảng institutional_holders 13F tại Mỹ chỉ ghi nhận các tài khoản nhỏ như Atlas Capital Advisors (7.847 CP) và Minot Deblois Advisors (3.350 CP), phần lớn thanh khoản định chế nằm tại các quỹ châu Âu và cổ đông chiến lược.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Sự hiện diện dày đặc của các quỹ Capital Group (trên 3% cộng gộp qua hai quỹ lớn) cùng động thái giải ngân mạnh của EuroPacific Growth Fund cho thấy dòng tiền tổ chức dài hạn đang định vị sớm cho nhịp phục hồi chu kỳ xe tải châu Âu năm 2027.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Định giá kết hợp giữa bội số Forward P/E chu kỳ chuẩn hóa (14,5x trên EPS dự phóng bình quân chu kỳ) và mô hình DCF (doanh thu nền TTM 480,37 tỷ SEK, biên EBIT chuẩn hóa 11,5%, thuế suất 24%, WACC 9,2%). Lưu ý: valuation_model sử dụng shares_m = 1.593,41 triệu (số cổ phiếu Class B lưu hành theo raw_yf; tổng cổ phiếu A+B khoảng 2.033,45 triệu) và net_cash_b = -215,01 tỷ SEK phản ánh nợ hợp nhất bao gồm mảng tài chính khách hàng VFS.</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ SEK) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="1441.1" step="0.1" value="480.37" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="480.37" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="11.5" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="11.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="24.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="24.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="14.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="14.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="4.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="4.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.2" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="796.7" max="2390.1" step="1" value="1593.4" /><input type="number" class="sim-num" id="num-sh" step="1" value="1593.4" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ SEK)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -215,01B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">265,00 SEK</span><span class="scen-delta">-22,9% vs. 343,50 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Suy thoái cước vận tải kéo dài tại Bắc Mỹ và châu Âu khiến đơn hàng xe tải mới sụt giảm trở lại, tồn kho 82,27 tỷ SEK buộc hãng phải giảm giá bán và rủi ro nợ xấu tại mảng VFS gia tăng. Biên EBIT nén về 8,5% - 9,0%, đẩy cổ phiếu về dưới vùng đáy 52 tuần.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo hạ triển vọng lượng giao xe tải toàn cầu hoặc trích lập dự phòng tín dụng tăng vọt ở VFS.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Tăng trưởng doanh thu quay đầu âm hai quý liên tiếp và biên EBIT rơi xuống dưới 9,0%.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">365,00 SEK</span><span class="scen-delta">+6,3% vs. 343,50 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Đơn hàng xe tải và máy xây dựng phục hồi vừa phải trong năm 2027 nhờ nhu cầu thay thế đội xe cũ, doanh thu tăng trưởng quanh 4,5%/năm, biên EBIT giữ ổn định ở vùng 11,5% nhờ tỷ trọng dịch vụ hậu mãi cao và FCF cải thiện vào mùa giao hàng Q4. Định giá quanh 14,5x lợi nhuận dự phóng.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo Q4/2026 giải phóng mạnh tồn kho thành tiền mặt (giống Q4/25) và công bố mức cổ tức hấp dẫn đầu năm 2027.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu duy trì đà tăng trưởng dương trên 5% YoY và biên EBIT giữ vững trên vùng 11,0%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">435,00 SEK</span><span class="scen-delta">+26,6% vs. 343,50 SEK</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chu kỳ mua xe đón đầu tiêu chuẩn khí thải EPA 2027 tại Bắc Mỹ bùng nổ đồng thời thị trường xây dựng và châu Âu tăng tốc mạnh mẽ, giúp công suất nhà máy tối ưu hóa và đẩy biên EBIT trở lại vùng 13,0% - 13,5%, đưa giá tiến gần mức đỉnh mục tiêu 450 SEK của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Tỷ lệ Book-to-Bill xe tải hạng nặng vượt 1,2x trong hai quý liên tiếp kèm dòng tiền công nghiệp vượt kỳ vọng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Lượng đơn đặt hàng xe tải Bắc Mỹ và châu Âu tăng trên 20% YoY, đẩy biên EBIT vượt 13,0%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">357,50 SEK</strong>
+              <span>25% × 265,00 SEK + 50% × 365,00 SEK + 25% × 435,00 SEK</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. 343,50 SEK</small>
+              <strong class="text-warn">+4,1%</strong>
+              <span>Base Upside: +6,3% | Bear Downside: -22,9%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,27x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>285 - 315 SEK (vùng tích lũy có biên an toàn khi P/E dự phóng lùi về 11,5x - 12,5x và lợi suất cổ tức tiến lên vùng 2,8% - 3,1%).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>315 - 375 SEK (nắm giữ theo dõi đà phục hồi đơn hàng xe tải, mức giải phóng tồn kho Q4 và chất lượng danh mục tín dụng VFS).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; 410 SEK (khi cổ phiếu định giá lại theo kỳ vọng đỉnh chu kỳ mới với biên EBIT &gt;13% nhưng dư địa tăng giá so với đồng thuận đã thu hẹp).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','volvb-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','volvb-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>AB Volvo (VOLVb) tại 343,50 SEK (Forward P/E 13,80x, cổ tức 2,53%) đạt Weighted EV 357,50 SEK (+4,1% tăng giá vốn cộng 2,53% cổ tức) và điểm trung bình 6,88/10. Doanh thu Q3/2026 hồi phục +8,0% YoY và biên EBIT mở rộng lên 12,48% khẳng định chu kỳ xe tải đã qua vùng khó khăn nhất của năm 2025; tuy nhiên, khối nợ tài chính khách hàng VFS 269,65 tỷ SEK, tồn kho tăng lên 82,27 tỷ SEK và CapEx điện hóa lớn khiến vùng giá hiện tại đã khá sát mục tiêu đồng thuận 351,30 SEK, ưu tiên chờ tích lũy ở nhịp điều chỉnh về vùng 285 - 315 SEK.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,9/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','volvb-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','volvb-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dòng tiền hoạt động 51,47 tỷ SEK rất khỏe, nhưng P/B 3,65x, Quick Ratio 0,81x và khối nợ hợp nhất 269,65 tỷ SEK (dù chủ yếu thuộc VFS) khiến biên an toàn tài sản chưa thật dày ở giá 343,50 SEK.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dòng tiền tự do bị co hẹp bởi chu kỳ CapEx điện hóa ~26 tỷ SEK/năm và biến động vốn lưu động lớn, khiến định giá DCF nhạy cảm cao với giả định biên EBIT qua chu kỳ.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Ban lãnh đạo CEO Martin Lundstedt điều hành kỷ luật qua các pha chu kỳ và đầu tư bài bản vào xe điện - pin nhiên liệu - tự hành, dù tốc độ thương mại hóa xe tải không phát thải còn chậm.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Lợi thế quy mô toàn cầu và mảng hậu mãi/phụ tùng tạo ROE 21,51%, nhưng đặc thù thâm dụng vốn và cạnh tranh chu kỳ với Daimler/PACCAR ngăn doanh nghiệp đạt con hào bất khả xâm phạm.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Sự hiện diện của cổ đông neo Industrivarden tạo đối trọng quản trị tốt, nhưng nhà đầu tư phải cảnh giác bẫy &#x27;EPS phục hồi&#x27; nếu đánh giá thấp rủi ro tín dụng ở mảng tài trợ khách hàng VFS.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Đúng chất cổ phiếu Cyclical đang phục hồi từ đáy lợi nhuận FY2025 (Q3/26 DT +8% YoY), nhưng tại 343,50 SEK cổ phiếu đã phản ánh một phần kỳ vọng tăng trưởng năm 2027.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Độ nhạy cao với chu kỳ vận tải hàng hóa Mỹ - Âu, chính sách lãi suất tác động lên hoạt động thuê mua xe và các rào cản thuế quan thương mại xuyên Đại Tây Dương.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Di sản hơn 110 năm và kỷ luật chi phí giúp Volvo sống sót vững vàng qua mọi mùa đông kinh tế, nhưng biến động giá 52 tuần (276,5 - 374,5 SEK) đòi hỏi tầm nhìn giữ xuyên chu kỳ.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 03/12/2026, VOLVb giao dịch tại 343,50 SEK (vốn hóa toàn công ty 698,49 tỷ SEK), tương ứng Trailing P/E 17,88x, Forward P/E 13,80x và lợi suất cổ tức 2,53%.</li>
+<li>Doanh thu Q3/2026 đạt 119,53 tỷ SEK (+8,0% YoY so với Q3/2025), lợi nhuận hoạt động đạt 14,91 tỷ SEK (biên EBIT 12,48%) và lợi nhuận ròng đạt 10,77 tỷ SEK.</li>
+<li>Doanh thu TTM đạt 480,37 tỷ SEK, OCF TTM 51,47 tỷ SEK và FCF TTM 24,31 tỷ SEK trong bối cảnh CapEx duy trì quanh 26 tỷ SEK/năm.</li>
+<li>Bảng cân đối Q3/2026 ghi nhận tiền mặt 54,55 tỷ SEK, tổng nợ vay hợp nhất 269,65 tỷ SEK (D/E 140,87% bao gồm danh mục cho vay VFS), khoản phải thu 153,35 tỷ SEK và tồn kho 82,27 tỷ SEK.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định nhu cầu xe tải Bắc Mỹ và châu Âu tăng trưởng trở lại trong năm 2027 nhờ chu kỳ thay thế đội xe và hiệu ứng đón đầu tiêu chuẩn khí thải mới.</li>
+<li>Giả định chất lượng tín dụng của danh mục cho thuê - trả góp VFS ổn định, không phát sinh làn sóng vỡ nợ từ các công ty vận tải nhỏ.</li>
+<li>Giả định doanh thu dịch vụ hậu mãi và phụ tùng tiếp tục tăng tỷ trọng để giữ biên EBIT hợp nhất quanh vùng 11,5%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Biên độ tăng giá ngắn hạn khiêm tốn: Thị giá 343,50 SEK chỉ còn thấp hơn +2,3% so với giá mục tiêu trung bình của 20 chuyên gia (351,30 SEK), không còn vùng chiết khấu sâu.</li>
+<li>Rủi ro đòn bẩy ẩn trong mảng Tài chính VFS: Tổng nợ vay hợp nhất 269,65 tỷ SEK và khoản phải thu 153,35 tỷ SEK khiến Volvo nhạy cảm với chất lượng tín dụng khách hàng vận tải khi kinh tế giảm tốc.</li>
+<li>Tồn kho tăng nhanh và CapEx nặng: Hàng tồn kho Q3/2026 tăng +24,7% so với cuối năm 2025 lên 82,27 tỷ SEK trong khi CapEx điện hóa ~26 tỷ SEK/năm kìm hãm dòng tiền tự do FCF.</li>
+<li>Rủi ro chính sách thuế quan và chuyển đổi xanh: Bất ổn thuế nhập khẩu Mỹ - Âu - Trung Quốc (liên quan đến Geely và chuỗi cung ứng pin/xe điện) có thể làm đảo lộn kế hoạch biên lợi nhuận.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Đơn đặt hàng xe tải ròng (net order intake) sụt giảm hai quý liên tiếp xuống dưới mức Book-to-Bill 0,85x.</li>
+<li>Tỷ lệ nợ quá hạn hoặc chi phí trích lập dự phòng tín dụng tại Volvo Financial Services tăng đột biến vượt ngưỡng chu kỳ bình thường.</li>
+<li>Biên EBIT hợp nhất trượt xuống dưới 9,0% và hàng tồn kho tiếp tục phình to vượt 90 tỷ SEK sau mùa giao hàng Q4.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Phỏng vấn các đại lý xe tải Volvo và Renault Trucks tại châu Âu - Bắc Mỹ: Tỷ lệ hủy đơn hàng hiện tại là bao nhiêu và khách hàng đang kéo dài thời gian khai thác xe cũ hay đã quay lại ký đơn thay thế cho năm 2027?</li>
+<li>Trao đổi với các doanh nghiệp vận tải đường bộ lớn: Mức giá cước vận tải giao ngay (spot freight rates) đã đủ bù đắp chi phí bảo trì và lãi suất thuê mua xe từ VFS hay chưa?</li>
+<li>Tìm hiểu các quản lý đội xe về xe tải điện Volvo BEV: Tỷ lệ khách hàng mua lặp lại không phụ thuộc trợ cấp chính phủ đang ở mức nào và nút thắt hạ tầng trạm sạc mất bao lâu để tháo gỡ?</li>
+<li>Tham vấn cựu chuyên viên tín dụng tài sản công nghiệp: Giá trị thanh lý xe tải cũ trên thị trường thứ cấp hiện nay biến động ra sao so với giả định giá trị còn lại (residual value) trong sổ sách của VFS?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "volvb", "symbol": "VOLVb", "currency": "SEK", "finCurrency": "SEK", "price": 343.5, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 110692000000.0, "oi": 13161000000.0, "ni": 7540000000.0, "ocf": 8814000000.0, "fcf": 2940000000.0}, {"label": "12/2025", "rev": 123803000000.0, "oi": 13177000000.0, "ni": 9614000000.0, "ocf": 24179000000.0, "fcf": 15710000000.0}, {"label": "03/2026", "rev": 110765000000.0, "oi": 10951000000.0, "ni": 8315000000.0, "ocf": 10635000000.0, "fcf": 4350000000.0}, {"label": "06/2026", "rev": 126273000000.0, "oi": 13338000000.0, "ni": 10371000000.0, "ocf": 6213000000.0, "fcf": 290000000.0}, {"label": "09/2026", "rev": 119525000000.0, "oi": 14911000000.0, "ni": 10767000000.0, "ocf": 10440000000.0, "fcf": 5039000000.0}], "annuals": [{"label": "FY22", "rev": 473479000000.0, "fcf": 7398000000.0, "cash": 67086000000.0, "debt": 205047000000.0}, {"label": "FY23", "rev": 552252000000.0, "fcf": 2998000000.0, "cash": 73526000000.0, "debt": 233516000000.0}, {"label": "FY24", "rev": 526816000000.0, "fcf": 28059000000.0, "cash": 73271000000.0, "debt": 258851000000.0}, {"label": "FY25", "rev": 479183000000.0, "fcf": 19465000000.0, "cash": 64761000000.0, "debt": 247001000000.0}], "holders": [{"name": "Atlas Capital Advisors I", "pct": 0.0, "chg": 0.0}, {"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": -4.54}, {"name": "Minot Deblois Advisors L", "pct": 0.0, "chg": 0.0}], "instPctStr": "64,02% (479 tổ chức; 65,35% free-float)", "insiderPctStr": "2,03%", "scenarios": {"price": 343.5, "bear": {"price": 265.0, "prob": 25}, "base": {"price": 365.0, "prob": 50}, "bull": {"price": 435.0, "prob": 25}, "ev": 357.5, "upside": 4.1}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.0}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.9, "simDefaults": {"price": 343.5, "shares": 1593.41, "rev": 480.37, "growth": 4.5, "ebit": 11.5, "tax": 24.0, "pe": 14.5, "wacc": 9.2, "termG": 2.5, "netCash": -215.01, "fxToTrade": 1.0, "bearPrice": 265.0, "basePrice": 365.0, "bullPrice": 435.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "volvb", "fetchedAtCET": "03/12/2026 20:05 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "volvb", "ticker": "VOLV-B.ST", "symbol": "VOLVb", "exchange": "Nasdaq Stockholm", "currency": "SEK", "price": 343.5, "prevClose": 336.0, "changeAbs": 7.5, "changePct": 2.23, "quoteEpoch": 1796315374, "quoteTimeCET": "03/12/2026 17:29 CET", "quoteTimeLocal": "03/12/2026 17:29 CET", "quoteHourLocal": "17:29 CET", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 276.5, "week52High": 374.5, "basePrice": 343.5, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

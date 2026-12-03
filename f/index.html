@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ford Motor Co. (F): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Ford Motor Co. (F) · Công nghiệp &amp; Ô tô</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>FORD MOTOR CO. (NYQ: F): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Mảng xe thương mại Ford Pro là viên ngọc quý có biên lợi nhuận cao và tỷ suất cổ tức 5,23%, nhưng liên tục bị kéo lùi bởi gánh nặng triệu hồi bảo hành (mới nhất 700 nghìn xe), thua lỗ EV Model e và khối nợ hợp nhất $165,4 tỷ USD.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="f">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: F)</div>
+      <div class="mpb-v"><span id="mpb-price">$11,19</span><span id="mpb-chg" class="mpb-pill neg">-$0,28 / -2,48%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $11,47</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:04 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:04 EST · Trong phiên NYSE</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$11,05 - $17,78</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:05 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$11,16 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,2% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">F: $11,16 · Vốn hóa $44,58B</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Xe thương mại (Ford Pro), Xe động cơ đốt trong/Hybrid (Ford Blue), EV (Model e) &amp; Ford Credit</span> <span class="chip">8 Huyền thoại: 5,2/10</span> <span class="chip">EV Trọng số: $12,35 (+10,6%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $11,17 / $44,58B</span> <span class="chip">P/E Trailing / Forward: Âm (Lỗ TTM) / 5,98x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $186,97 tỷ / -2,0% YoY</span> <span class="chip">Dòng tiền &amp; Cổ tức: OCF $14,97 tỷ / FCF -$6,19 tỷ</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Ford Motor Co. tổ chức hoạt động theo bốn trụ cột minh bạch: Ford Blue (xe xăng và hybrid F-Series, Bronco), Ford Pro (xe thương mại Super Duty, Transit kèm phần mềm quản lý đội xe), Ford Model e (xe điện và phần mềm kỹ thuật số) và tài chính Ford Credit. Trong 12 tháng gần nhất (TTM), doanh thu đạt 186,97 tỷ USD (-2,0% YoY), nhưng biên gộp chỉ đạt 7,39%, biên EBIT co về 0,93% và biên lợi nhuận ròng âm -4,17% (ROE -18,43%) do cú sốc lỗ ròng -11,06 tỷ USD tại Q4/2025 (tái cấu trúc và suy giảm tài sản EV). Sang năm 2026, kết quả dần ổn định hơn với Q3/2026 (30/09/2026) đạt doanh thu 49,53 tỷ USD, EBIT 1,45 tỷ USD (biên 2,94%) và lợi nhuận ròng 2,05 tỷ USD.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Cổ phiếu Ford đã trượt sát đáy 52 tuần ($11,05) về mức $11,17, giao dịch ở P/S chỉ 0,24x, Forward P/E 5,98x và tỷ suất cổ tức 5,23%, thấp hơn cả mục tiêu thấp nhất ($12,00) trong số 19 chuyên gia Phố Wall. Dù mảng thương mại Ford Pro sở hữu con hào thực sự và khả năng tạo tiền ổn định, điểm nghẽn chí mạng là kỷ luật chất lượng kém: ngày 03/12/2026 Ford tiếp tục phải triệu hồi hơn 700.000 xe Bronco và Escape do nguy cơ rò rỉ khí thải vào cabin, nối dài chuỗi chi phí bảo hành ăn mòn lợi nhuận. Kết hợp cùng dòng tiền tự do TTM âm -6,19 tỷ USD (theo yfinance) và khối nợ hợp nhất 165,43 tỷ USD, Ford đang ở ranh giới giữa một cơ hội tái cấu trúc (Turnaround) và một cái bẫy giá trị.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Công nghiệp &amp; Ô tô</strong> · Sub-sector: <strong>Xe thương mại (Ford Pro), Xe động cơ đốt trong/Hybrid (Ford Blue), EV (Model e) &amp; Ford Credit</strong> · Phân loại Peter Lynch: <strong>Turnaround</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $14,96, High: $20,00, Low: $12,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Mảng thương mại Ford Pro (Động cơ lợi nhuận lõi)</strong></td><td>Trụ cột gánh toàn bộ lợi nhuận &amp; dòng tiền tập đoàn</td><td>Biên EBIT &gt; 10% - 12%, doanh thu phần mềm tăng hai chữ số</td><td class="text-pos">Ford Pro thống trị phân khúc xe tải và xe van thương mại tại Mỹ/Châu Âu với chi phí chuyển đổi cao nhờ hệ sinh thái telematics và dịch vụ bảo trì đội xe.</td></tr><tr><td><strong>Chi phí bảo hành &amp; Tần suất triệu hồi (Warranty / Recalls)</strong></td><td>Vừa triệu hồi thêm &gt;700.000 xe Bronco/Escape (03/12/2026)</td><td>Chi phí bảo hành &lt;= 2,0% - 2,5% doanh thu ô tô</td><td class="text-neg">Lỗi chất lượng mãn tính khiến chi phí bảo hành và sửa chữa tiếp tục rò rỉ hàng tỷ USD mỗi năm, giải thích vì sao biên gộp TTM của Ford (7,39%) kém xa GM (11,44%).</td></tr><tr><td><strong>Đốt tiền tại mảng xe điện Ford Model e</strong></td><td>Lỗ nặng FY2025 (-$8,18 tỷ hợp nhất sau đợt ghi giảm Q4)</td><td>Thu hẹp lỗ EBIT Model e &amp; đạt hòa vốn biến phí thế hệ xe $28K</td><td class="text-neg">Ford buộc phải tái cấu trúc kế hoạch EV quy mô lớn ở cuối 2025 và đặt cược vào nền tảng giá rẻ mới (như mẫu Fathom $28K có lái rảnh tay tự phát triển), tiềm ẩn rủi ro thực thi cao.</td></tr><tr><td><strong>Đòn bẩy Ford Credit &amp; Nợ hợp nhất</strong></td><td>Tổng nợ $165,43 tỷ (D/E 447,6%) | Phải thu $65,62 tỷ</td><td>Thanh khoản công ty mẹ &gt;= $20 tỷ, tỷ lệ nợ xấu ổn định</td><td class="text-neg">Quy mô nợ hợp nhất cao hơn cả GM trong khi vốn chủ sở hữu co lại còn $36,92 tỷ (giảm từ $47,39 tỷ Q3/2025), thu hẹp vùng đệm an toàn bảng cân đối.</td></tr><tr><td><strong>Tỷ suất cổ tức &amp; Mức độ an toàn chi trả</strong></td><td>Dividend Yield 5,23% | Payout Ratio 64,1% | FCF TTM -$6,19 tỷ</td><td>Payout &lt; 45% và được bảo chứng hoàn toàn bởi Auto FCF</td><td class="text-warn">Cổ tức 5,23% thu hút quỹ thu nhập (như SCHD) nhưng tỷ lệ chi trả cao trong lúc FCF hợp nhất biến động mạnh đặt ra dấu hỏi về tính bền vững nếu kinh tế suy thoái.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Trong phân ngành Hãng xe truyền thống, Ford có cấu trúc tài sản phân cực nhất: sở hữu một phân khúc B2B gần như độc quyền mang tên Ford Pro (xe thương mại Super Duty, Transit và phần mềm quản lý đội xe có biên lợi nhuận cao và độ gắn kết khách hàng dài hạn), nhưng lại bị kìm kẹp bởi mảng bán lẻ phổ thông (Ford Blue), thua lỗ cơ cấu ở mảng xe điện (Model e) và văn hóa kiểm soát chất lượng yếu kém dẫn đến dẫn đầu ngành về số vụ triệu hồi (recalls). Khi đánh giá Ford, nhà đầu tư không thể chỉ nhìn vào P/S 0,24x hay Forward P/E 5,98x mà phải kiểm toán hai điểm cốt lõi của sub-sector: (1) Khoản trích lập dự phòng bảo hành phát sinh thêm mỗi quý và tỷ lệ lỗi trên các dòng xe mới; (2) Khả năng tự cân đối của Ford Credit (nơi tập trung phần lớn khối nợ 165,43 tỷ USD và 65,62 tỷ USD khoản phải thu) khi mặt bằng lãi suất neo cao và giá xe cũ điều chỉnh.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>N/A / 6,0x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>23,8x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>1,21x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>-18,4%</strong><span>ROA: 0,4%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$25,09B</strong><span>Nợ: $165,43B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>447,6%</strong><span>Current Ratio: 1,08x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Bảng cân đối kế toán của Ford cho thấy mức độ đòn bẩy nặng nề và vùng đệm vốn chủ bị bào mòn đáng kể. Tại Q3/2026 (30/09/2026), vốn chủ sở hữu chỉ còn 36,92 tỷ USD (giảm mạnh so với 47,39 tỷ USD cùng kỳ Q3/2025 sau đợt ghi giảm tài sản và lỗ ròng -11,06 tỷ USD ở Q4/2025). Tổng nợ vay hợp nhất lên tới 165,43 tỷ USD so với 25,09 tỷ USD tiền mặt tổng hợp (22,28 tỷ USD tiền mặt thuần tại Q3/2026), đẩy tỷ lệ Nợ/Vốn chủ sở hữu lên tới 447,6% và Current Ratio ở mức mỏng 1,08x (Quick Ratio 0,89x). Dù phần lớn nợ nằm tại Ford Credit đối ứng với 65,62 tỷ USD khoản phải thu tài chính, sự mỏng đi của vốn chủ sở hữu khiến biên an toàn tài sản theo chuẩn Graham thấp hơn đáng kể so với GM.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Dòng máu hoạt động của Ford bị nhiễu nặng bởi chi phí một lần và gánh nặng bảo hành. Năm tài chính 2025 ghi nhận doanh thu 187,27 tỷ USD nhưng lợi nhuận gộp chỉ còn 1,68 tỷ USD, lỗ hoạt động -9,17 tỷ USD và lỗ ròng -8,18 tỷ USD (chủ yếu do cú hích Q4/2025 ghi nhận lãi gộp âm -8,59 tỷ USD và lỗ hoạt động -11,56 tỷ USD). Trong 3 quý đầu năm 2026, lợi nhuận đã phục hồi từng bước: EBIT Q1 đạt 2,33 tỷ USD, Q2 giảm về 638 triệu USD (lỗ ròng -1,33 tỷ USD) và Q3 đạt 1,45 tỷ USD (lãi ròng 2,05 tỷ USD), nhưng biên gộp TTM chỉ đạt 7,39% (thua xa mức 11,44% của GM). Dòng tiền hoạt động TTM đạt 14,97 tỷ USD, song FCF TTM theo yfinance ở mức âm -6,19 tỷ USD (dù tính thuần OCF trừ CapEx báo cáo trong 3 quý 2026 đạt dương +4,05 tỷ USD nhờ OCF Q3 cải thiện lên 5,43 tỷ USD), phản ánh dòng tiền tự do thiếu ổn định cho một doanh nghiệp trả cổ tức tiền mặt lớn.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền của Ford nhạy cảm cực cao với hai biến số: biên lợi nhuận hoạt động (EBIT Margin) và chi phí vốn WACC trên nền tảng đòn bẩy lớn. Vì vốn hóa chỉ 44,58 tỷ USD trên doanh thu 186,97 tỷ USD (tỷ lệ đòn bẩy doanh thu/vốn hóa hơn 4,2 lần), chỉ một thay đổi 50 điểm cơ bản ở biên EBIT tương đương hơn 930 triệu USD lợi nhuận trước thuế (~2% vốn hóa mỗi năm). Nếu chi phí triệu hồi (như vụ 700 nghìn xe ngày 03/12/2026) và lỗ Model e giữ biên EBIT dưới 2,5% thay vì phục hồi về 4,2% - 5,0%, giá trị cổ phiếu rất dễ bị nén dưới $9.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>09/2025</strong></td><td>$50,53B</td><td>8,5%</td><td>$1,56B (3,1%)</td><td class="text-pos">$2,45B</td><td>$7,40B</td><td>$5,28B</td></tr><tr><td><strong>12/2025</strong></td><td>$45,89B</td><td>-18,7%</td><td>-$11,56B (-25,2%)</td><td class="text-neg">-$11,06B</td><td>$3,88B</td><td>$1,10B</td></tr><tr><td><strong>03/2026</strong></td><td>$43,25B</td><td>11,9%</td><td>$2,33B (5,4%)</td><td class="text-pos">$2,55B</td><td>$1,32B</td><td>-$1,06B</td></tr><tr><td><strong>06/2026</strong></td><td>$48,30B</td><td>6,9%</td><td>$638,0M (1,3%)</td><td class="text-neg">-$1,33B</td><td>$4,34B</td><td>$1,96B</td></tr><tr><td><strong>09/2026</strong></td><td>$49,53B</td><td>9,2%</td><td>$1,45B (2,9%)</td><td class="text-pos">$2,05B</td><td>$5,43B</td><td>$3,14B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','f-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','f-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$158,06B</td><td>$6,28B</td><td>-$1,98B</td><td>-$13,0M</td><td>$25,13B / $140,47B</td><td>$43,24B</td></tr><tr><td><strong>FY 2023</strong></td><td>$176,19B</td><td>$5,46B</td><td>$4,35B</td><td>$6,68B</td><td>$24,86B / $151,11B</td><td>$42,77B</td></tr><tr><td><strong>FY 2024</strong></td><td>$184,99B</td><td>$5,22B</td><td>$5,88B</td><td>$6,74B</td><td>$22,93B / $160,86B</td><td>$44,84B</td></tr><tr><td><strong>FY 2025</strong></td><td>$187,27B</td><td>-$9,17B</td><td>-$8,18B</td><td>$12,47B</td><td>$23,36B / $165,74B</td><td>$35,95B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','f-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','f-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế thực sự duy nhất của Ford nằm ở phân khúc xe thương mại Ford Pro và dòng xe tải F-Series tại Bắc Mỹ. Khách hàng doanh nghiệp vận tải, xây dựng và chính quyền chịu chi phí chuyển đổi rất cao khi thay đổi đội xe do liên quan đến phụ tùng đồng bộ, trạm sửa chữa chuyên dụng và phần mềm giám sát Ford Pro Telematics. Tuy nhiên, lợi thế này không lan tỏa được sang mảng xe du lịch phổ thông Ford Blue hay mảng xe điện Model e. Hiệu quả phân bổ vốn kém (ROE TTM -18,43%, biên EBIT 0,93%) và việc chia cổ tức cao thay vì ưu tiên cải thiện chất lượng/giảm nợ khiến Ford không đạt chuẩn &#x27;doanh nghiệp tuyệt vời&#x27; của Buffett.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Ford là một &#x27;Turnaround&#x27; (Tái cấu trúc) kết hợp &#x27;Cyclical&#x27; (Chu kỳ) đang giao dịch sát đáy 52 tuần ($11,05). Luận điểm của Lynch rất rõ ràng: thị trường đang định giá Ford như một hãng xe bên bờ suy thoái (P/S 0,24x, Forward P/E 5,98x) và bỏ qua giá trị độc lập của Ford Pro. Nếu CEO Jim Farley thực sự giải quyết được lỗi chất lượng sản xuất (tiết kiệm 1 - 2 tỷ USD/năm tiền bảo hành) và thu hẹp lỗ Model e, cổ phiếu có dư địa bật tăng mạnh; ngược lại, nếu các đợt triệu hồi vẫn tái diễn hàng quý, cổ phiếu sẽ kẹt trong vòng xoáy định giá thấp kéo dài.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>CEO Jim Farley (63 tuổi, thù lao 8,65 triệu USD) cùng Chủ tịch điều hành William Clay Ford Jr. (68 tuổi) và lãnh đạo Ford Pro Alicia Boler Davis (55 tuổi) nhận thức rất rõ điểm mạnh và điểm yếu của công ty, thể hiện qua việc tách bạch báo cáo Ford Pro/Blue/Model e để tạo áp lực minh bạch, tuyển dụng Doug Field (59 tuổi) phụ trách EV/Digital và phát triển hệ thống lái rảnh tay tự chủ trên mẫu xe giá $28K Fathom. Tuy nhiên, theo tiêu chuẩn thực địa Philip Fisher, khoảng cách giữa tầm nhìn chiến lược của ban lãnh đạo và khả năng thực thi kỷ luật tại nhà máy vẫn quá lớn khi các đợt triệu hồi quy mô hàng trăm nghìn xe liên tục xảy ra.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Với hệ số Beta lên tới 1,909 (cao nhất trong ba hãng xe Mỹ lớn) và tổng nợ hợp nhất 165,43 tỷ USD, Ford cực kỳ mong manh trước kịch bản thắt chặt tín dụng hoặc suy thoái kinh tế của Dalio. Lãi suất vay mua xe cao trực tiếp bóp nghẹt sức mua phân khúc khách hàng đại chúng của Ford Blue và làm tăng rủi ro quá hạn trả nợ tại Ford Credit. Tương tự GM, Ford cũng chịu ảnh hưởng từ biến động thuế quan chuỗi cung ứng và chi phí hợp đồng lao động UAW cao tại Mỹ.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Lượng tiền mặt 25,09 tỷ USD giúp Ford đủ thanh khoản vượt qua các quý biến động ngắn hạn mà không đối mặt nguy cơ phá sản cận kề. Dù vậy, &#x27;dư địa sai số&#x27; của cổ đông không lớn: khi FCF TTM âm -6,19 tỷ USD và vốn chủ thu hẹp về 36,92 tỷ USD, chính sách duy trì cổ tức 5,23% (payout 64,1%) có thể trở thành gánh nặng buộc phải cắt giảm nếu thị trường ô tô bước vào suy thoái, gây ra áp lực tâm lý nặng nề cho nhà đầu tư ưa cổ tức.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cấu trúc quản trị của Ford có điểm đặc thù là cơ chế cổ phiếu hai hạng (dual-class): dù tỷ lệ sở hữu kinh tế nội bộ hiển thị chỉ 0,29%, gia tộc Ford (Executive Chairman William Clay Ford Jr., 68 tuổi, thù lao 5,57 triệu USD) nắm giữ cổ phiếu hạng B bảo đảm ~40% quyền biểu quyết kiểm soát. Điều này tạo sự ổn định định hướng dài hạn và động lực duy trì cổ tức tiền mặt cao (5,23%), nhưng đồng thời hạn chế áp lực tái cấu trúc quyết liệt từ cổ đông hoạt động (activist investors) và làm Ford kém linh hoạt hơn GM trong việc ưu tiên mua lại cổ phiếu quỹ. CEO Jim Farley (63 tuổi, thù lao 8,65 triệu USD), CFO Sherry House (2,57 triệu USD) và COO Ashwani Galhotra (2,16 triệu USD) đang đối mặt áp lực trực tiếp phải chứng minh hiệu quả kiểm soát chất lượng sản xuất.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. William Clay Ford Jr.</strong></td><td>Executive Chairman</td><td>68</td><td>$5,6M</td></tr><tr><td><strong>Mr. James Duncan Farley Jr.</strong></td><td>President, CEO &amp; Director</td><td>63</td><td>$8,7M</td></tr><tr><td><strong>Ms. Sherry  House CPA</strong></td><td>Chief Financial Officer</td><td>N/A</td><td>$2,6M</td></tr><tr><td><strong>Mr. John Douglas Field</strong></td><td>Chief EV, Digital &amp; Design Officer</td><td>59</td><td>$1,3M</td></tr><tr><td><strong>Ms. Alicia S. Boler Davis</strong></td><td>President of Ford Pro</td><td>55</td><td>$4,3M</td></tr><tr><td><strong>Mr. Ashwani Kumar Galhotra</strong></td><td>Chief Operating Officer</td><td>60</td><td>$2,2M</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T16:33:17</strong> (Yahoo Finance Video): Jensen faces the Senate as an AI encryption scare rocks bitcoin</li><li><strong>2026-12-03T14:35:38</strong> (Yahoo Finance Video): 700K Ford Broncos, Escapes recalled for exhaust leaks</li><li><strong>2026-12-03T14:00:00</strong> (Yahoo Finance): Ford&#x27;s $28K Fathom to feature new, in-house built hands-free driving system</li><li><strong>2026-12-03T18:06:30</strong> (Motley Fool): Blue Bird: 3 Key Takeaways for Long-Term Investors</li><li><strong>2026-12-03T18:00:13</strong> (24/7 Wall St.): Ford Can’t Stop Beating Itself Up</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Tổ chức nắm giữ 70,0% cổ phần với lực mua bổ sung từ các quỹ cổ tức và ngân hàng lớn dù cổ phiếu dò đáy</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">70,0%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">0,29%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock nắm 8,49% (333,05 triệu CP, trị giá 3,72 tỷ USD) và Vanguard Capital Management nắm 6,53% (256,23 triệu CP, trị giá 2,86 tỷ USD).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>8,49%</strong></td><td>333,05M cp</td><td>$3,72B</td><td class="text-neg">-0,42% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>6,53%</strong></td><td>256,23M cp</td><td>$2,86B</td><td class="text-pos">+0,31% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>4,94%</strong></td><td>193,79M cp</td><td>$2,16B</td><td class="text-neg">-0,13% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>4,59%</strong></td><td>180,10M cp</td><td>$2,01B</td><td class="text-neg">-0,81% (2026-09-30)</td></tr><tr><td><strong>Charles Schwab Investment Management, Inc.</strong></td><td><strong>3,75%</strong></td><td>146,91M cp</td><td>$1,64B</td><td class="text-pos">+7,21% (2026-09-30)</td></tr><tr><td><strong>Newport Trust Company, LLC</strong></td><td><strong>3,42%</strong></td><td>134,08M cp</td><td>$1,50B</td><td class="text-pos">+2,27% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>3,07%</strong></td><td>120,29M cp</td><td>$1,34B</td><td class="text-neg">-0,60% (2026-09-30)</td></tr><tr><td><strong>Bank of America Corporation</strong></td><td><strong>2,35%</strong></td><td>92,09M cp</td><td>$1,03B</td><td class="text-pos">+27,15% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','f-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','f-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 3,17% (124,26M cp)</li><li><strong>SCHWAB STRATEGIC TRUST-Schwab US Dividend Equity ETF:</strong> 2,73% (107,03M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 2,62% (102,73M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Mid-Cap Index Fund:</strong> 2,14% (83,86M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,33% (52,27M cp)</li><li>Tại kỳ 30/09/2026, các quỹ thụ động lớn gần như giữ nguyên tỷ trọng: BlackRock (-0,42%), Vanguard Capital (+0,31%), State Street (-0,13%) và Geode (-0,60%).</li><li>Lực cầu đáng chú ý đến từ các quỹ cổ tức và tổ chức tài chính: Schwab US Dividend Equity ETF (SCHD) tăng mạnh +14,35% (tại 31/08/2026) lên 107,03 triệu CP (2,73%), Bank of America tăng +27,15% lên 92,09 triệu CP (2,35%) và Charles Schwab Investment Management tăng +7,21%.</li><li>Newport Trust Company (liên quan các quỹ hưu trí nhân viên) cũng tăng tỷ trọng +2,27% lên 3,42% cổ phần, phản ánh lực đỡ từ dòng tiền tìm kiếm tỷ suất cổ tức 5,2%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Lực mua mạnh của các quỹ cổ tức như SCHD giúp tạo vùng đệm cầu quanh mức đáy 52 tuần ($11,05), nhưng đồng thời khiến cổ phiếu rất nhạy cảm với bất kỳ tín hiệu rủi ro nào nhắm vào sự an toàn của mức chi trả cổ tức 5,23%.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Định giá theo bội số 7,0x trên lợi nhuận chuẩn hóa khi biên EBIT hồi phục về 4,2% (DCF WACC 10,2%), có chiết khấu rủi ro đòn bẩy và chất lượng so với GM, đối chiếu đồng thuận 19 chuyên gia ($14,96 TB / $14,00 TV).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="560.9" step="0.1" value="186.97" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="186.97" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="4.2" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="4.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="18.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="18.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="7.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="7.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="1.8" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="1.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.2" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="1.8" /><input type="number" class="sim-num" id="num-term" step="0.1" value="1.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="1961.2" max="5883.6" step="1" value="3922.4" /><input type="number" class="sim-num" id="num-sh" step="1" value="3922.4" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -140,34B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 30%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$8,50</span><span class="scen-delta">-23,9% vs. $11,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Chi phí bảo hành từ các đợt triệu hồi mới (như 700K Bronco/Escape) tiếp tục kéo lùi biên lợi nhuận, thua lỗ EV Model e kéo dài sang quá trình ra mắt dòng xe $28K và kinh tế Mỹ hạ nhiệt khiến Ford buộc phải cắt giảm cổ tức để bảo vệ bảng cân đối.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Thông báo trích lập dự phòng bảo hành tăng thêm hàng tỷ USD hoặc ban lãnh đạo hạ mạnh dự báo FCF mảng ô tô năm 2027.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất giảm xuống dưới 1,5% hoặc hội đồng quản trị cắt giảm cổ tức.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$13,00</span><span class="scen-delta">+16,4% vs. $11,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Mảng xe thương mại Ford Pro giữ vững phong độ bù đắp thua lỗ Model e thu hẹp dần; vấn đề triệu hồi được kiểm soát phần nào giúp biên EBIT hồi phục về ~4,0% và duy trì cổ tức 5,2%. Thị trường định giá lại Ford lên ~7,0x Forward P/E, tiệm cận vùng $13 - $14.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo quý tới cho thấy chi phí bảo hành bình quân trên mỗi xe giảm xuống và Ford Pro tiếp tục tăng trưởng thuê bao phần mềm.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>OCF ổn định &gt;16 tỷ USD/năm bảo chứng đầy đủ cho CapEx và chi trả cổ tức.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 20%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$16,50</span><span class="scen-delta">+47,8% vs. $11,16</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Tái cấu trúc chất lượng thành công giúp tiết kiệm 1,5 - 2,0 tỷ USD chi phí bảo hành mỗi năm, nền tảng EV giá hợp lý cắt giảm một nửa thua lỗ Model e và Ford Pro mở rộng định giá, kéo cổ phiếu trở lại gần đỉnh 52 tuần ($17,78).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Lợi nhuận hoạt động vượt kỳ vọng trong 2 quý liên tiếp kèm tỷ lệ triệu hồi giảm mạnh theo dữ liệu NHTSA.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất vượt 5,5% và FCF dương bền vững &gt;6 tỷ USD/năm.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-pos">$12,35</strong>
+              <span>30% × $8,50 + 50% × $13,00 + 20% × $16,50</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $11,16</small>
+              <strong class="text-pos">+10,6%</strong>
+              <span>Base Upside: +16,4% | Bear Downside: -23,9%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,69x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$9,50 - $10,80 (chỉ giải ngân giá trị khi chiết khấu đủ sâu cho rủi ro triệu hồi và biến động FCF).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$11,00 - $13,50 (nắm giữ thăm dò để hưởng cổ tức 5,23% trong lúc theo dõi tiến độ cải thiện chất lượng của CEO Jim Farley).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $15,50 (vùng tiệm cận đỉnh chu kỳ định giá gần mục tiêu cao của Phố Wall nếu Model e vẫn chưa hòa vốn).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','f-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','f-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Ford Motor là một câu chuyện hai nửa đối lập: Ford Pro mang lại giá trị thương mại vững chắc và tỷ suất cổ tức 5,23% ở vùng giá $11,17 sát đáy 52 tuần, nhưng vết thương tự gây ra từ các đợt triệu hồi (vừa thêm 700.000 xe ngày 03/12/2026), thua lỗ Model e và đòn bẩy hợp nhất 165,4 tỷ USD đã giữ biên gộp ở mức 7,39%. Giá trị kỳ vọng gia quyền ($12,35, tương ứng +10,6% upside chưa gồm cổ tức) phản ánh tiềm năng hồi phục vừa phải nhưng đi kèm rủi ro cao; chỉ phù hợp tỷ trọng thận trọng cho nhà đầu tư theo dõi sát bước ngoặt kiểm soát chất lượng.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 5,2/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','f-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','f-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>P/S 0,24x và Forward P/E 5,98x trông rất rẻ, nhưng lỗ TTM, ROE -18,4%, Nợ/Vốn CSH 447,6% và FCF âm -$6,19 tỷ vi phạm nguyên tắc an toàn của Graham.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Dòng tiền tự do thất thường và quá nhạy cảm với các khoản trích lập bảo hành bất ngờ cũng như tiến độ cắt lỗ mảng Model e.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Định hướng chiến lược Ford Pro và hệ thống lái rảnh tay tự phát triển trên dòng $28K Fathom đúng đắn, nhưng năng lực thực thi chất lượng tại nhà máy còn yếu.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Ford Pro và F-Series có con hào chuyển đổi tốt ở khách hàng doanh nghiệp, song bị pha loãng bởi mảng bán lẻ/EV đốt tiền và phân bổ vốn kém hơn GM.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Cấu trúc cổ phiếu hai hạng bảo vệ quyền lợi cổ tức gia tộc hơn là tối ưu buyback, trong khi văn hóa lỗi triệu hồi lặp lại cho thấy vấn đề động lực nội bộ.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Ứng viên Turnaround cổ điển ngay đáy 52 tuần với đệm cổ tức 5,23%, nhưng đòi hỏi bằng chứng thực tế về cắt giảm lỗi bảo hành trước khi đặt cược lớn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">4,5/10</span></h4><p>Beta 1,91x và tổng nợ $165,4 tỷ (Ford Credit) khiến Ford rất yếu thế nếu kinh tế Mỹ suy thoái tín dụng hoặc thuế quan leo thang.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Tiền mặt $25,09 tỷ bảo đảm thanh khoản ngắn hạn, nhưng tỷ lệ chi trả cổ tức 64% trên nền FCF âm không tạo đủ dư địa sai số cho kịch bản xấu.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá đóng cửa $11,17 ngày 03/12/2026 sát đáy 52 tuần ($11,05), tương ứng vốn hóa 44,58 tỷ USD, Forward P/E 5,98x và tỷ suất cổ tức 5,23%.</li>
+<li>Doanh thu TTM đạt 186,97 tỷ USD (-2,0% YoY), biên gộp 7,39%, biên EBIT 0,93%, lợi nhuận ròng âm (ROE -18,43%) và FCF TTM âm -6,19 tỷ USD.</li>
+<li>Tổng tiền mặt đạt 25,09 tỷ USD so với tổng nợ hợp nhất 165,43 tỷ USD (D/E 447,6%, vốn chủ Q3/2026 còn 36,92 tỷ USD sau đợt lỗ lớn -11,06 tỷ USD ở Q4/2025).</li>
+<li>Ngày 03/12/2026, Ford công bố triệu hồi hơn 700.000 xe Bronco và Escape do rủi ro rò rỉ khí thải vào cabin; quỹ SCHD nắm 2,73% cổ phần sau khi mua thêm +14,35%.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định mảng xe thương mại Ford Pro duy trì vị thế thống trị và đóng góp dòng tiền ổn định bù đắp quá trình tái cấu trúc Model e.</li>
+<li>Giả định chi phí bảo hành và tần suất triệu hồi giảm dần từ năm 2027 giúp biên EBIT hồi phục về mức 4,2%.</li>
+<li>Giả định thị trường tín dụng tiêu dùng không suy thoái mạnh để Ford Credit giữ được tỷ lệ nợ xấu thấp và công ty tiếp tục duy trì cổ tức hiện hành.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Vấn đề chất lượng và triệu hồi mãn tính: Vụ triệu hồi hơn 700.000 xe Bronco/Escape ngày 03/12/2026 cho thấy lỗ hổng kiểm soát chất lượng vẫn chưa được xử lý triệt để, tiếp tục bòn rút biên lợi nhuận.</li>
+<li>Bảng cân đối đòn bẩy cao và vốn chủ thu hẹp: Tổng nợ hợp nhất 165,43 tỷ USD (D/E 447,6%) trong khi vốn chủ sở hữu sụt từ 47,39 tỷ USD (Q3/2025) xuống còn 36,92 tỷ USD (Q3/2026).</li>
+<li>Tính bền vững cổ tức bị thử thách: Lợi suất 5,23% đi kèm payout ratio 64,1% và FCF TTM âm -6,19 tỷ USD có nguy cơ bị cắt giảm nếu kinh tế Mỹ chững lại.</li>
+<li>Kém hiệu quả hơn đối thủ cùng ngành: Biên gộp (7,39% vs 11,44%) và biên EBIT (0,93% vs 6,83%) của Ford thua kém rõ rệt so với GM, trong khi cơ chế cổ phiếu hai hạng hạn chế cải cách quản trị.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Chi phí bảo hành/triệu hồi tiếp tục phát sinh các khoản điều chỉnh &gt;1,5 tỷ USD/năm khiến biên EBIT bị kẹt dưới 2,0% trong năm 2027.</li>
+<li>Ford công bố cắt giảm hoặc tạm ngưng chi trả cổ tức tiền mặt do FCF mảng ô tô không đủ trang trải.</li>
+<li>Tổn thất tín dụng tại Ford Credit tăng vọt khiến tổng nợ hoặc chi phí dự phòng làm xói mòn thêm vốn chủ sở hữu xuống dưới 30 tỷ USD.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Phỏng vấn quản lý xưởng dịch vụ tại các đại lý Ford lớn: Tỷ lệ giờ công sửa chữa theo diện bảo hành/triệu hồi so với sửa chữa thương mại có dấu hiệu hạ nhiệt ở các đời xe 2025 - 2026 hay vẫn quá tải?</li>
+<li>Trao đổi với các doanh nghiệp vận tải và quản lý đội xe sử dụng Ford Pro: Mức độ gia hạn hợp đồng phần mềm telematics và mức độ hài lòng về chi phí vận hành của Transit/Super Duty so với đối thủ GM/Ram?</li>
+<li>Khảo sát chuỗi cung ứng linh kiện và kỹ sư EV: Khả năng đạt mục tiêu chi phí sản xuất cho dòng xe điện $28K Fathom mới (kèm hệ thống lái rảnh tay tự phát triển) có thực sự mang lại biên gộp dương không?</li>
+<li>Kiểm tra dữ liệu chất lượng ban đầu (J.D. Power / Consumer Reports) và khiếu nại NHTSA: Các biện pháp kiểm tra chất lượng đầu ra trước khi xuất xưởng của COO Galhotra có giảm số lỗi phát sinh trong 90 ngày đầu sử dụng?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "f", "symbol": "F", "currency": "USD", "finCurrency": "USD", "price": 11.165, "quarters": [{"label": "09/2025", "rev": 50534000000.0, "oi": 1558000000.0, "ni": 2447000000.0, "ocf": 7402000000.0, "fcf": 5277000000.0}, {"label": "12/2025", "rev": 45890000000.0, "oi": -11557000000.0, "ni": -11064000000.0, "ocf": 3884000000.0, "fcf": 1100000000.0}, {"label": "03/2026", "rev": 43253000000.0, "oi": 2329000000.0, "ni": 2548000000.0, "ocf": 1316000000.0, "fcf": -1060000000.0}, {"label": "06/2026", "rev": 48296000000.0, "oi": 638000000.0, "ni": -1327000000.0, "ocf": 4345000000.0, "fcf": 1963000000.0}, {"label": "09/2026", "rev": 49526000000.0, "oi": 1454000000.0, "ni": 2049000000.0, "ocf": 5427000000.0, "fcf": 3142000000.0}], "annuals": [{"label": "FY22", "rev": 158057000000.0, "fcf": -13000000.0, "cash": 25134000000.0, "debt": 140474000000.0}, {"label": "FY23", "rev": 176191000000.0, "fcf": 6682000000.0, "cash": 24862000000.0, "debt": 151107000000.0}, {"label": "FY24", "rev": 184992000000.0, "fcf": 6739000000.0, "cash": 22935000000.0, "debt": 160862000000.0}, {"label": "FY25", "rev": 187267000000.0, "fcf": 12467000000.0, "cash": 23356000000.0, "debt": 165738000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 8.49, "chg": -0.42}, {"name": "Vanguard Capital Managem", "pct": 6.53, "chg": 0.31}, {"name": "State Street Corporation", "pct": 4.94, "chg": -0.13}, {"name": "Vanguard Portfolio Manag", "pct": 4.59, "chg": -0.81}, {"name": "Charles Schwab Investmen", "pct": 3.75, "chg": 7.21}, {"name": "Newport Trust Company, L", "pct": 3.42, "chg": 2.27}], "instPctStr": "70,0%", "insiderPctStr": "0,29%", "scenarios": {"price": 11.165, "bear": {"price": 8.5, "prob": 30}, "base": {"price": 13.0, "prob": 50}, "bull": {"price": 16.5, "prob": 20}, "ev": 12.35, "upside": 10.6}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 5.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 5.5}, {"name": "Munger", "full": "Charlie Munger", "score": 5.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 4.5}, {"name": "Housel", "full": "Morgan Housel", "score": 5.0}], "avgScore": 5.2, "simDefaults": {"price": 11.16, "shares": 3922.37, "rev": 186.97, "growth": 1.8, "ebit": 4.2, "tax": 18.0, "pe": 7.0, "wacc": 10.2, "termG": 1.8, "netCash": -140.34, "fxToTrade": 1.0, "bearPrice": 8.5, "basePrice": 13.0, "bullPrice": 16.5}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "f", "fetchedAtCET": "03/12/2026 20:05 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "f", "ticker": "F", "symbol": "F", "exchange": "NYSE", "currency": "USD", "price": 11.185, "prevClose": 11.47, "changeAbs": -0.285, "changePct": -2.48, "quoteEpoch": 1796324692, "quoteTimeCET": "03/12/2026 20:04 CET", "quoteTimeLocal": "03/12/2026 14:04 EST", "quoteHourLocal": "14:04 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 11.05, "week52High": 17.78, "basePrice": 11.165, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.18}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>

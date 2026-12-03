@@ -1,0 +1,1187 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tesla Inc. (TSLA): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.10);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.10);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.10);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.12);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.12);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.12);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: var(--bg-card);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669);
+      color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong);
+      background: var(--bg-card);
+      color: var(--fg);
+      padding: 6px 12px;
+      border-radius: 7px;
+      font-size: 12.5px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px;
+      margin: 0 auto;
+      padding: 24px 20px 64px;
+      display: grid;
+      grid-template-columns: 256px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky;
+      top: 76px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+      font-size: 13px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px;
+      font-size: 11.5px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a {
+      display: block;
+      padding: 5px 8px;
+      border-radius: 6px;
+      color: var(--muted);
+      font-weight: 500;
+      line-height: 1.35;
+    }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle);
+      border: 1px solid var(--border-strong);
+      border-radius: 12px;
+      padding: 18px;
+      border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Tesla Inc. (TSLA) · Công nghiệp &amp; Ô tô</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
+        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
+        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
+        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
+        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>TESLA INC. (NMS: TSLA): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Dẫn đầu hệ sinh thái xe điện và tăng trưởng bùng nổ mảng lưu trữ năng lượng Megapack, nhưng định giá P/E 469,6x và FCF bị nén bởi CapEx AI khiến toàn bộ vốn hóa đặt cược vào thực thi Robotaxi và Optimus.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="tsla">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NASDAQ: TSLA)</div>
+      <div class="mpb-v"><span id="mpb-price">$426,95</span><span id="mpb-chg" class="mpb-pill pos">+$2,36 / +0,56%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $424,59</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 20:04 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">14:04 EST · Trong phiên NASDAQ</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$297,38 - $498,83</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 20:05 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$427,38 (03/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -0,1% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">TSLA: $427,38 · Vốn hóa $1,69T</span> <span class="chip">Nhóm Lynch: Fast Grower</span> <span class="chip">Sub-sector: Xe điện (EV), Lưu trữ năng lượng (Megapack) &amp; Trí tuệ nhân tạo vật lý (Robotaxi / Optimus)</span> <span class="chip">8 Huyền thoại: 5,1/10</span> <span class="chip">EV Trọng số: $383,50 (-10,3%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $427,38 / $1.689T</span> <span class="chip">P/E Trailing / Forward: 469,65x / 197,52x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $103,57 tỷ / -0,2% YoY</span> <span class="chip">Dòng tiền tự do (FCF TTM): $5,21 tỷ (Lợi suất 0,31%)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Sự kiện và mô hình kinh doanh: Tesla Inc. vận hành hai phân khúc cốt lõi gồm Ô tô (xe điện bán trực tiếp, mạng lưới Supercharger, tín chỉ khí thải và phần mềm tự lái FSD) và Năng lượng (Megapack quy mô lưới điện, Powerwall, điện mặt trời). Trong 12 tháng gần nhất (TTM) đến Q3/2026 (30/09/2026), doanh thu đạt 103,57 tỷ USD (-0,2% YoY) nhưng biên lợi nhuận hoạt động nén mạnh về 3,40% (so với 5,11% năm 2025 và 17,0% năm 2022) do cạnh tranh giá xe điện và chi phí R&amp;D AI tăng cao. Quý Q3/2026 ghi nhận doanh thu 28,05 tỷ USD, lợi nhuận gộp 5,49 tỷ USD (biên gộp 19,59%, cải thiện từ mức đáy 16,82% ở Q2/2026), song EBIT chỉ đạt 718 triệu USD (biên 2,56%) và lợi nhuận ròng 787 triệu USD.</p>
+<p>Định giá, tạo tiền và tỷ lệ Lợi nhuận/Rủi ro: Điểm sáng cấu trúc là bảng cân đối pháo đài với 45,45 tỷ USD tiền mặt và đầu tư ngắn hạn so với 16,45 tỷ USD nợ vay (tiền mặt ròng 29,00 tỷ USD), cùng mảng Energy Generation &amp; Storage (Megapack) đóng vai trò động lực nâng biên gộp. Tuy nhiên, chi tiêu vốn (CapEx) bùng nổ lên 5,80 tỷ USD trong Q2/2026 và 4,73 tỷ USD trong Q3/2026 cho hạ tầng tính toán AI, dây chuyền Cybercab và Optimus đã nén FCF TTM xuống còn 5,21 tỷ USD (lợi suất FCF chỉ 0,31%). Ở mức giá $427,38 (P/E trượt 469,65x, P/E dự phóng 197,52x, cao hơn cả mục tiêu trung bình $421,98 của 41 chuyên gia), biên an toàn cho cổ phiếu thuần túy gần như bằng không nếu thương mại hóa Robotaxi hoặc tin đồn sáp nhập SpaceX không tạo giá trị tương xứng.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Công nghiệp &amp; Ô tô</strong> · Sub-sector: <strong>Xe điện (EV), Lưu trữ năng lượng (Megapack) &amp; Trí tuệ nhân tạo vật lý (Robotaxi / Optimus)</strong> · Phân loại Peter Lynch: <strong>Fast Grower</strong> · Đánh giá đồng thuận Phố Wall: <strong>BUY</strong> (Target Mean: $421,98, High: $600,00, Low: $128,11).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên gộp hợp nhất &amp; Ô tô (ex-credits)</strong></td><td>19,29% TTM / 19,59% Q3/2026 (đáy Q2: 16,82%)</td><td>&gt; 20,0% (Biên ô tô ex-credits &gt;= 17%)</td><td class="text-warn">Biên gộp đã phục hồi từ vùng đáy 16,82% của Q2/2026 nhưng vẫn thấp hơn nhiều mức đỉnh 25,6% năm 2022. Sức ép giảm giá EV và sự suy giảm dần doanh thu tín chỉ khí thải (regulatory credits) đòi hỏi Megapack phải gánh biên lợi nhuận.</td></tr><tr><td><strong>Tăng trưởng mảng Năng lượng (Megapack)</strong></td><td>Động lực mở rộng biên gộp &amp; doanh thu phi ô tô</td><td>Tăng trưởng GWh &gt; 40% YoY, biên gộp &gt; 25%</td><td class="text-pos">Megapack và Powerwall đang hưởng lợi trực tiếp từ nhu cầu lưu trữ điện cho trung tâm dữ liệu AI và lưới điện tái tạo, trở thành trụ cột lợi nhuận ổn định nhất của Tesla trong giai đoạn xe điện chững lại.</td></tr><tr><td><strong>Áp lực CapEx AI &amp; Nén dòng tiền tự do (FCF)</strong></td><td>FCF TTM $5,21 tỷ (Q2/2026 âm -$1,10 tỷ)</td><td>FCF Margin &gt;= 8% - 10% doanh thu</td><td class="text-neg">CapEx tăng vọt lên $10,53 tỷ chỉ riêng trong Q2-Q3/2026 cho cụm GPU đào tạo FSD và nhà máy mới khiến biên FCF TTM tụt xuống ~5,0% (0,31% trên vốn hóa $1.689 tỷ).</td></tr><tr><td><strong>Định giá P/E &amp; EV/EBITDA so với tăng trưởng lõi</strong></td><td>P/E 469,65x | Forward P/E 197,52x | EV/EBITDA 161,31x</td><td>OEM ô tô 6x - 10x | Mega-cap AI 25x - 35x</td><td class="text-neg">Định giá phản ánh gần như trọn vẹn kỳ vọng thành công của Robotaxi tự hành và robot hình người Optimus dù doanh thu TTM đi ngang (-0,2% YoY) và lợi nhuận giảm -43,6%.</td></tr><tr><td><strong>Thanh khoản &amp; An toàn bảng cân đối</strong></td><td>Tiền mặt ròng $29,00 tỷ | Nợ/Vốn CSH 18,3%</td><td>Tiền mặt ròng dương, Current Ratio &gt;= 1,5x</td><td class="text-pos">Bảng cân đối siêu khỏe (Current Ratio 1,74x) giúp Tesla hoàn toàn tự chủ tài chính cho chu kỳ CapEx AI nặng mà không cần phát hành pha loãng cổ phiếu.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Phân ngành Xe điện (EV) và Tự hành đang bước vào giai đoạn phân hóa khắc nghiệt giữa kinh tế học sản xuất ô tô truyền thống và định giá phần mềm/AI. Khi tỷ lệ thâm nhập EV toàn cầu chậm lại và các hãng xe Trung Quốc (BYD) cùng OEM truyền thống tung ra hàng loạt mẫu xe cạnh tranh, phần cứng EV thuần túy không còn giữ được biên gộp 25% - 30% như giai đoạn 2021 - 2022; biên lợi nhuận ô tô không tính tín chỉ khí thải (ex-credits) trở thành thước đo sống còn phản ánh năng lực kiểm soát chi phí nền tảng và hiệu ứng quy mô Gigafactory. Điểm khác biệt cấu trúc của Tesla nằm ở ba tầng: (1) Mảng lưu trữ năng lượng Megapack quy mô công nghiệp đang có biên lợi nhuận vượt trội và rào cản tích hợp phần mềm quản lý lưới điện Autobidder cao, giúp bù đắp phần nào sự xói mòn từ cuộc chiến giá xe điện; (2) Hạ tầng Supercharger chuẩn NACS tại Bắc Mỹ tạo nguồn doanh thu dịch vụ định kỳ; và (3) Canh bạc trí tuệ nhân tạo vật lý (Physical AI) gồm FSD không giám sát (Robotaxi/Cybercab) và robot Optimus. Tuy nhiên, đặc thù của sub-sector này là rủi ro thực thi cực đại: nếu tự hành cấp độ L4/L5 bị trì hoãn bởi quy định an toàn liên bang hoặc sự cố thực địa, nhà đầu tư sẽ phải đối mặt với sự tái định giá tàn khốc từ bội số AI (197x Forward P/E) về bội số phần cứng ô tô/năng lượng.</p>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>469,6x / 197,5x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>161,3x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>18,92x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>3,8%</strong><span>ROA: 1,5%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$45,45B</strong><span>Nợ: $16,44B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>18,3%</strong><span>Current Ratio: 1,74x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tesla sở hữu &#x27;bộ xương&#x27; cân đối kế toán vững chắc bậc nhất ngành ô tô toàn cầu. Theo dữ liệu hợp nhất mới nhất, tổng tiền mặt và các khoản đầu tư ngắn hạn đạt 45,45 tỷ USD (trong đó tiền và tương đương tiền tại 30/09/2026 là 17,85 tỷ USD, phần còn lại nằm ở chứng khoán khả mại thanh khoản cao) so với tổng nợ vay 16,45 tỷ USD, tạo ra lượng tiền mặt ròng 29,00 tỷ USD và tỷ lệ Nợ/Vốn chủ sở hữu chỉ 18,3%. Vốn chủ sở hữu đạt 89,29 tỷ USD, Current Ratio 1,74x và Quick Ratio 1,24x. Tuy nhiên, theo chuẩn mực Graham, ở mức P/B 18,92x (vốn hóa 1.689 tỷ USD trên vốn chủ 89,29 tỷ USD), hoàn toàn không tồn tại biên an toàn tài sản hữu hình (NCAV); cổ đông đang trả hơn 1.600 tỷ USD cho tài sản vô hình và kỳ vọng tăng trưởng tương lai.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Kiểm toán &#x27;dòng máu&#x27; lợi nhuận cho thấy sự suy giảm chất lượng sinh lời lõi đáng kể so với đỉnh 2022. Doanh thu năm 2025 đạt 94,83 tỷ USD (giảm từ 97,69 tỷ USD năm 2024), lợi nhuận hoạt động giảm từ 13,83 tỷ USD (2022) xuống 7,76 tỷ USD (2024) và 4,85 tỷ USD (2025). Trong 4 quý gần nhất đến Q3/2026, tổng doanh thu TTM phục hồi lên 103,57 tỷ USD nhưng EBIT TTM chỉ đạt khoảng 3,63 tỷ USD (biên 3,40% - 3,50%), còn lợi nhuận ròng TTM chỉ đạt ~3,22 tỷ USD (ROE 3,84%). Điểm tích cực là dòng tiền hoạt động (OCF) TTM đạt 18,71 tỷ USD nhờ khấu hao lớn và quản trị vốn lưu động tốt (phải thu Q3/2026 ở mức 4,64 tỷ USD giảm nhẹ so với 4,70 tỷ USD cùng kỳ 2025; tồn kho 14,09 tỷ USD tăng vừa phải +14,8% YoY). Nhưng phần lớn OCF đã bị hút vào CapEx tăng tốc (Q2/2026 chi 5,80 tỷ USD khiến FCF quý âm -1,10 tỷ USD; Q3/2026 chi 4,73 tỷ USD để lại FCF 1,53 tỷ USD), làm FCF TTM chỉ còn 5,21 tỷ USD.</p>
+          </div>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền của Tesla ở vốn hóa 1.689 tỷ USD là một trong những tài sản có độ nhạy lớn nhất thị trường chứng khoán Mỹ. Với FCF TTM hiện tại chỉ 5,21 tỷ USD, hơn 95% giá trị hiện tại nằm ở dòng tiền giai đoạn năm 5 đến năm 15+ và giá trị cuối kỳ (Terminal Value). Chỉ cần WACC nhích 100 điểm cơ bản (từ 10,5% lên 11,5%) hoặc thời điểm thương mại hóa quy mô lớn của Robotaxi bị lùi 24 tháng kèm biên EBIT dài hạn đạt 15% thay vì 22%, giá trị nội tại DCF sụt giảm hơn 45% - 55%.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$28,09B</td><td>18,0%</td><td>$1,86B (6,6%)</td><td class="text-pos">$1,37B</td><td>$6,24B</td><td>$3,99B</td></tr><tr><td><strong>12/2025</strong></td><td>$24,90B</td><td>20,1%</td><td>$1,57B (6,3%)</td><td class="text-pos">$840,0M</td><td>$3,81B</td><td>$1,42B</td></tr><tr><td><strong>03/2026</strong></td><td>$22,39B</td><td>21,1%</td><td>$941,0M (4,2%)</td><td class="text-pos">$477,0M</td><td>$3,94B</td><td>$1,44B</td></tr><tr><td><strong>06/2026</strong></td><td>$28,24B</td><td>16,8%</td><td>$398,0M (1,4%)</td><td class="text-pos">$1,11B</td><td>$4,70B</td><td>-$1,10B</td></tr><tr><td><strong>09/2026</strong></td><td>$28,05B</td><td>19,6%</td><td>$718,0M (2,6%)</td><td class="text-pos">$787,0M</td><td>$6,26B</td><td>$1,53B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','tsla-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','tsla-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$81,46B</td><td>$13,83B</td><td>$12,58B</td><td>$7,55B</td><td>$16,25B / $5,75B</td><td>$44,70B</td></tr><tr><td><strong>FY 2023</strong></td><td>$96,77B</td><td>$8,89B</td><td>$15,00B</td><td>$4,36B</td><td>$16,40B / $9,57B</td><td>$62,63B</td></tr><tr><td><strong>FY 2024</strong></td><td>$97,69B</td><td>$7,76B</td><td>$7,13B</td><td>$3,58B</td><td>$16,14B / $13,62B</td><td>$72,91B</td></tr><tr><td><strong>FY 2025</strong></td><td>$94,83B</td><td>$4,85B</td><td>$3,79B</td><td>$6,22B</td><td>$16,51B / $14,72B</td><td>$82,14B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','tsla-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','tsla-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào kinh tế của Tesla tồn tại ở ba mảng: (1) Tích hợp dọc sản xuất phần cứng, pin và chuỗi cung ứng (Gigacasting) mang lại lợi thế chi phí trong sản xuất xe điện phương Tây; (2) Mạng lưới sạc Supercharger thống trị chuẩn NACS tại Bắc Mỹ; và (3) Quy mô cùng phần mềm điều độ Megapack trong lưu trữ năng lượng. Dữ liệu lái xe thực tế hàng tỷ dặm cho FSD tạo lợi thế dữ liệu khó sao chép. Tuy vậy, Buffett sẽ cảnh giác với hai điểm yếu lớn: thứ nhất, quyền định giá xe điện đã suy giảm rõ rệt từ 2023 đến 2026 khi EBIT margin rơi về 3,4% và ROE chỉ đạt 3,84%; thứ hai, bộ lọc giá mua hoàn toàn bị vi phạm ở P/E 469,6x.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Theo phân loại của Peter Lynch, Tesla là trường hợp lai giữa &#x27;Fast Grower&#x27; (ở mảng Megapack và tiềm năng Robotaxi/AI) nhưng mảng kinh doanh lõi tạo doanh thu chính (bán xe EV) lại đang có dấu hiệu chậm lại của một doanh nghiệp quy mô trăm tỷ USD (-0,2% doanh thu YoY). Trả Forward P/E 197,52x cho một doanh nghiệp có tăng trưởng lợi nhuận TTM âm (-43,6%) đồng nghĩa chỉ số PEG truyền thống mất ý nghĩa định lượng. Lynch thường tránh các cổ phiếu &#x27;câu chuyện kỳ diệu&#x27; khi định giá đã phản ánh trước thành công của 5 - 10 năm tới.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Theo tiêu chuẩn Philip Fisher, năng lực R&amp;D và tái đầu tư dài hạn của Tesla rất ấn tượng: hãng liên tục chuyển hóa R&amp;D thành sản phẩm thương mại quy mô lớn từ Model 3/Y đến Megapack, kiến trúc điện 48V và hệ thống tự lái end-to-end neural network. Đội ngũ điều hành kỹ thuật gồm Tom Zhu (45 tuổi, Phó Chủ tịch cấp cao phụ trách sản xuất toàn cầu &amp; APAC), Franz von Holzhausen (Thiết kế trưởng) và CFO Vaibhav Taneja (47 tuổi) giàu năng lực thực thi. Tuy nhiên, rủi ro phân tâm lãnh đạo của CEO Elon Musk giữa Tesla, SpaceX, xAI và các tin tức về khả năng sáp nhập Tesla - SpaceX (bài báo ngày 03/12/2026) là dấu hỏi lớn về quản trị tập trung và lợi ích cổ đông thiểu số.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Tesla mang đặc tính cổ phiếu thời lượng cực dài (ultra-long equity duration) với Beta 1,743, cực kỳ nhạy cảm với chu kỳ lãi suất thực và thanh khoản hệ thống của Dalio. Khi lãi suất vay mua xe neo cao, người tiêu dùng nhạy cảm giá buộc Tesla phải giảm giá hoặc trợ cấp lãi suất, ăn mòn biên lợi nhuận. Ngoài ra, Tesla chịu rủi ro chính sách kép: thay đổi ưu đãi thuế EV/tín chỉ khí thải tại Mỹ và căng thẳng thuế quan Mỹ - Trung - Châu Âu ảnh hưởng trực tiếp tới Gigafactory Thượng Hải và chuỗi cung ứng pin LFP.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Nhờ lượng tiền mặt 45,45 tỷ USD và nợ vay thấp 16,45 tỷ USD, rủi ro phá sản của Tesla gần như bằng không ngay cả trong suy thoái kinh tế sâu. Nhưng &#x27;dư địa sai số&#x27; cho cổ đông ở giá $427,38 lại cực kỳ mong manh: lịch sử Tesla ghi nhận nhiều đợt sụt giảm 40% - 65% (ngay trong 52 tuần qua đã dao động từ $297,38 đến $498,83). Nhà đầu tư thiếu kiên nhẫn hoặc dùng đòn bẩy sẽ dễ bị loại khỏi cuộc chơi trước khi luận điểm Robotaxi/Optimus kịp kiểm chứng.
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <p>Cơ cấu quản trị xoay quanh CEO Elon Musk (54 tuổi, nắm quyền biểu quyết và ảnh hưởng chiến lược chi phối cùng tỷ lệ sở hữu nội bộ toàn công ty 17,82%). Bộ máy vận hành gồm CFO Vaibhav Taneja (thù lao tiền mặt 403 nghìn USD, giá trị quyền chọn thực hiện 15,03 triệu USD) và SVP Xiaotong Zhu (thù lao 376 nghìn USD, quyền chọn thực hiện 4,55 triệu USD) nhận lương cơ bản thấp và gắn chặt với cổ phiếu. Điểm nóng quản trị hiện tại là các thông tin trên truyền thông ngày 03/12/2026 về kịch bản sáp nhập giữa Tesla và SpaceX, tiềm ẩn rủi ro xung đột lợi ích, định giá chéo và pha loãng cấu trúc quản trị nếu diễn ra thiếu minh bạch với cổ đông độc lập.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Elon R. Musk</strong></td><td>Co-Founder, Technoking of Tesla, CEO &amp; Director</td><td>54</td><td>N/A</td></tr><tr><td><strong>Mr. Vaibhav  Taneja</strong></td><td>Chief Financial Officer</td><td>47</td><td>$403,0K</td></tr><tr><td><strong>Mr. Xiaotong  Zhu</strong></td><td>Senior Vice President of APAC &amp; Global Vehicle Manufacturing</td><td>45</td><td>$376,3K</td></tr><tr><td><strong>Travis  Axelrod</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Brandon  Ehrhart</strong></td><td>General Counsel &amp; Corporate Secretary</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Franz  von Holzhausen</strong></td><td>Chief Designer</td><td>N/A</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T16:38:13</strong> (Yahoo Finance): Tesla and SpaceX could merge by Christmas: Report</li><li><strong>2026-12-03T16:33:17</strong> (Yahoo Finance Video): Jensen faces the Senate as an AI encryption scare rocks bitcoin</li><li><strong>2026-12-03T15:00:00</strong> (Yahoo Finance): Subaru, BMW top Consumer Reports&#x27; auto brands again; Tesla notches best-ever finish</li><li><strong>2026-12-03T14:41:32</strong> (Yahoo Finance Video): Tesla shareholder meeting: Will Elon Musk discuss SpaceX merger?</li><li><strong>2026-12-03T17:59:00</strong> (Barrons.com): Why SpaceX Stockholders Won’t Like a Tesla Merger</li></ul>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Sở hữu nội bộ cao 17,8% giúp cô đặc cung cổ phiếu, trong khi tổ chức nắm 44,8% với xu hướng tăng nhẹ từ quỹ chỉ số và Barclays</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">44,8%</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">17,82%</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">BlackRock nắm 5,42% (214,22 triệu CP, trị giá 91,55 tỷ USD) và Vanguard Capital Management nắm 4,67% (184,66 triệu CP, trị giá 78,92 tỷ USD).</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy chọn lọc</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>5,42%</strong></td><td>214,22M cp</td><td>$91,55B</td><td class="text-pos">+0,04% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>4,67%</strong></td><td>184,66M cp</td><td>$78,92B</td><td class="text-pos">+0,35% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>3,00%</strong></td><td>118,77M cp</td><td>$50,76B</td><td class="text-pos">+1,12% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>1,77%</strong></td><td>69,90M cp</td><td>$29,87B</td><td class="text-pos">+1,43% (2026-09-30)</td></tr><tr><td><strong>Barclays Plc</strong></td><td><strong>1,53%</strong></td><td>60,38M cp</td><td>$25,80B</td><td class="text-pos">+424,01% (2026-09-30)</td></tr><tr><td><strong>Invesco Ltd.</strong></td><td><strong>1,47%</strong></td><td>58,04M cp</td><td>$24,81B</td><td class="text-pos">+4,65% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>1,26%</strong></td><td>49,71M cp</td><td>$21,25B</td><td class="text-pos">+0,32% (2026-09-30)</td></tr><tr><td><strong>Capital World Investors</strong></td><td><strong>1,11%</strong></td><td>43,73M cp</td><td>$18,69B</td><td class="text-neg">-4,38% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','tsla-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','tsla-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 2,26% (89,51M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 1,87% (73,92M cp)</li><li><strong>Invesco QQQ Trust, Series 1:</strong> 1,01% (39,75M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 0,95% (37,61M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 0,93% (36,63M cp)</li><li>Tại kỳ 30/09/2026, các quỹ thụ động lớn tăng nhẹ tỷ trọng: BlackRock (+0,04%), Vanguard Capital (+0,35%), State Street (+1,12%) và Geode (+1,43%).</li><li>Dòng tiền tổ chức mua mạnh ghi nhận tại Barclays Plc (+424,01% lên 60,38 triệu CP, chiếm 1,53%), Morgan Stanley (+7,47% lên 41,78 triệu CP) và Invesco (+4,65%).</li><li>Ở chiều ngược lại, các quỹ quản lý chủ động lớn có xu hướng chốt lời thận trọng: Capital World Investors giảm -4,38%, FMR LLC (Fidelity) giảm -2,38% và Growth Fund of America giảm -2,04%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Với 54,5% lượng cổ phiếu trôi nổi nằm trong tay 5.297 tổ chức và gần 18% thuộc sở hữu nội bộ, phần cung tự do còn lại thu hút dòng tiền cá nhân và quyền chọn rất mạnh, khuếch đại biến động hai chiều (Beta 1,74) mỗi khi có tin tức về FSD hoặc Elon Musk.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <p>Kết hợp định giá từng phần (SOTP) giữa mảng Ô tô/Năng lượng lõi (theo DCF WACC 10,5%, biên EBIT chuẩn hóa 8,5%) và quyền chọn thực (real options) cho FSD/Robotaxi và Optimus, đối chiếu với đồng thuận 41 chuyên gia ($421,98 TB / $443,50 TV).</p>
+
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="310.7" step="0.1" value="103.57" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="103.57" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="8.5" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="8.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="18.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="18.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="45.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="45.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="16.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="16.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="10.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="10.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.5" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="1976.4" max="5929.1" step="1" value="3952.8" /><input type="number" class="sim-num" id="num-sh" step="1" value="3952.8" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 29,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 30%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$210,00</span><span class="scen-delta">-50,9% vs. $427,38</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Thương mại hóa Robotaxi bị trì hoãn do rào cản pháp lý hoặc sự cố an toàn; cạnh tranh EV khiến biên EBIT duy trì dưới 4% và CapEx AI tiếp tục hút cạn FCF. Thị trường cắt giảm phần bù quyền chọn AI, kéo vốn hóa về vùng phản ánh mảng xe điện + Megapack tăng trưởng trung bình.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cơ quan an toàn NHTSA hạn chế triển khai FSD không giám sát hoặc biên gộp ô tô giảm trở lại dưới 16% trong năm 2027.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>FCF âm liên tiếp 2 quý hoặc tiến độ cấp phép thương mại Robotaxi lùi sang 2028.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 45%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$390,00</span><span class="scen-delta">-8,7% vs. $427,38</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Mảng Megapack tăng trưởng &gt;35% giúp biên gộp hợp nhất ổn định quanh 19% - 21%; doanh số ô tô phục hồi nhẹ nhờ các phiên bản giá hợp lý hơn và FSD mở rộng có kiểm soát. Tuy vậy, định giá hạ nhiệt dần từ 197x Forward P/E xuống vùng trung dung gần mục tiêu $422 của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo giao hàng quý và biên lợi nhuận mảng Energy duy trì đà cải thiện, bù đắp áp lực biên xe điện.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu tăng trở lại mức 12% - 16%/năm với biên EBIT hồi phục về 7% - 9%.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$580,00</span><span class="scen-delta">+35,7% vs. $427,38</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Tesla đạt đột phá pháp lý và vận hành đội xe Robotaxi tự hành sinh doanh thu phần mềm biên cao, đồng thời Megapack tăng tốc vượt kỳ vọng và Optimus bước vào triển khai thương mại tại nhà máy đối tác, tiệm cận đỉnh dự phóng $600 của Phố Wall.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Công bố hợp đồng thương mại quy mô lớn cho Optimus hoặc mở rộng đội xe Robotaxi không tài xế tại nhiều bang lớn của Mỹ.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu dịch vụ/FSD và Energy chiếm &gt;35% tổng lợi nhuận gộp và biên EBIT vượt 12%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-neg">$383,50</strong>
+              <span>30% × $210,00 + 45% × $390,00 + 25% × $580,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $427,38</small>
+              <strong class="text-neg">-10,3%</strong>
+              <span>Base Upside: -8,7% | Bear Downside: -50,9%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,20x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$260 - $310 (vùng hỗ trợ đáy 52 tuần $297,38, nơi tỷ lệ rủi ro/lợi nhuận cho quyền chọn AI và Megapack trở nên hấp dẫn hơn).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$340 - $440 (chỉ phù hợp nắm giữ tỷ trọng vừa phải với nhà đầu tư đã có giá vốn thấp và chấp nhận biến động cao; theo dõi sát CapEx AI và tiến độ Robotaxi).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $485 (tiệm cận đỉnh 52 tuần $498,83 khi định giá vượt xa đồng thuận Phố Wall).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','tsla-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','tsla-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <p>Tesla là một tổ hợp công nghệ - năng lượng - xe điện có tầm nhìn dài hạn hiếm có với bảng cân đối $29,0 tỷ USD tiền mặt ròng và động cơ Megapack sáng giá, nhưng thị giá $427,38 (P/E 469,6x, EV/EBITDA 161,3x) đã định giá trước phần lớn thành công của Robotaxi và Optimus. Giá trị kỳ vọng gia quyền ($383,50, tương ứng -10,3% so với thị giá) cho thấy biên an toàn không tồn tại ở vùng giá hiện tại; phù hợp quan sát chờ điều chỉnh về vùng $260 - $310 hơn là giải ngân đuổi giá.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 5,1/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','tsla-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','tsla-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge neg" style="float:right;">3,5/10</span></h4><p>P/E 469,6x, P/B 18,9x và lợi suất FCF 0,31% đi ngược hoàn toàn triết lý biên an toàn của Graham, dù bảng cân đối dư tiền mặt ròng $29 tỷ.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">4,0/10</span></h4><p>Dòng tiền tự do hiện tại bị nén mạnh xuống $5,21 tỷ bởi CapEx AI; hơn 95% định giá nằm ở dòng tiền xa rất nhạy cảm với giả định Robotaxi và WACC.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Năng lực R&amp;D và thương mại hóa đột phá từ Megapack đến AI vật lý thuộc hàng hiếm, chỉ trừ điểm vì sự phân tán thời gian của CEO.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Sở hữu lợi thế quy mô Megapack và Supercharger, nhưng lõi sản xuất ô tô thâm dụng vốn với biên EBIT giảm về 3,4% và mức giá hiện quá đắt.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Văn hóa kỹ thuật mạnh mẽ song rủi ro nhân sự chủ chốt, tin tức sáp nhập SpaceX và hiệu ứng đám đông đầu cơ tạo bẫy định giá.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge neg" style="float:right;">4,5/10</span></h4><p>Tăng trưởng doanh thu lõi chững lại (-0,2% YoY) trong khi Forward P/E tới 197,5x khiến bài toán giá so với tăng trưởng cực kỳ bất lợi.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge neg" style="float:right;">5,0/10</span></h4><p>Beta 1,74x rất nhạy cảm với chu kỳ lãi suất thực, thuế quan Mỹ - Trung và thay đổi chính sách trợ cấp xe điện.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Tiền mặt $45,45 tỷ bảo đảm doanh nghiệp sống sót qua mọi suy thoái, nhưng cổ đông mua ở $427 đối mặt rủi ro sụt giảm sâu 40% - 50%.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Giá đóng cửa $427,38 ngày 03/12/2026 tương ứng vốn hóa 1.689,3 tỷ USD, P/E trượt 469,65x, Forward P/E 197,52x và EV/EBITDA 161,31x.</li>
+<li>Doanh thu TTM đạt 103,57 tỷ USD (-0,2% YoY), biên gộp 19,29%, biên EBIT nén xuống 3,40% và FCF TTM đạt 5,21 tỷ USD (lợi suất FCF 0,31%) do CapEx Q2-Q3/2026 vọt lên 10,53 tỷ USD.</li>
+<li>Tổng tiền mặt và đầu tư ngắn hạn đạt 45,45 tỷ USD so với nợ vay 16,45 tỷ USD (tiền mặt ròng 29,00 tỷ USD); sở hữu nội bộ đạt 17,82% và tổ chức đạt 44,80%.</li>
+<li>Truyền thông ngày 03/12/2026 ghi nhận đồn đoán về khả năng sáp nhập Tesla và SpaceX trước kỳ họp cổ đông.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định kịch bản cơ sở mảng Megapack duy trì tăng trưởng &gt;35%/năm và nâng tỷ trọng đóng góp lợi nhuận gộp hợp nhất.</li>
+<li>Giả định biên EBIT hợp nhất phục hồi dần từ mức đáy TTM 3,40% lên mức chuẩn hóa 8,5% trong trung hạn khi chi phí khởi động dây chuyền mới ổn định.</li>
+<li>Giả định không xảy ra tai nạn nghiêm trọng từ phần mềm FSD dẫn đến lệnh cấm thử nghiệm diện rộng của cơ quan quản lý Mỹ.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định giá quá căng so với dòng tiền thực tế: P/E trượt 469,65x, Forward P/E 197,52x và lợi suất FCF chỉ 0,31% tạo biên an toàn bằng không nếu kịch bản AI chậm trễ.</li>
+<li>Biên lợi nhuận lõi suy yếu kéo dài: Biên EBIT TTM giảm từ 17,0% (2022) xuống còn 3,40% và tăng trưởng lợi nhuận TTM âm -43,6% giữa cuộc chiến giá xe điện toàn cầu.</li>
+<li>Áp lực đốt vốn CapEx cho AI và phần cứng mới: Chi tiêu vốn hơn 10,5 tỷ USD chỉ trong 2 quý gần nhất đã đẩy FCF Q2/2026 về mức âm -1,10 tỷ USD và có thể tiếp tục nén dòng tiền tự do.</li>
+<li>Rủi ro quản trị và key-man cao: Mức độ phụ thuộc vào Elon Musk cùng các tin đồn sáp nhập chéo với SpaceX làm tăng bất định về cấu trúc quản trị và lợi ích cổ đông đại chúng.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>FSD không giám sát hoặc dịch vụ Robotaxi gặp sự cố an toàn nghiêm trọng khiến NHTSA đình chỉ triển khai thương mại kéo dài qua năm 2027.</li>
+<li>Biên gộp hợp nhất rơi xuống dưới 16,0% trong 2 quý liên tiếp hoặc tăng trưởng mảng Energy (Megapack) giảm tốc xuống dưới 15% YoY.</li>
+<li>FCF âm kéo dài nhiều quý buộc Tesla phải cắt giảm đầu tư AI hoặc huy động thêm vốn pha loãng.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Trao đổi với các công ty điện lực (utilities) và nhà phát triển hạ tầng AI tại Mỹ: Tốc độ giao hàng, độ tin cậy thực tế và lợi thế phần mềm Autobidder của Tesla Megapack so với các đối thủ pin lưu trữ từ Trung Quốc/Hàn Quốc như thế nào?</li>
+<li>Khảo sát các kỹ sư tự hành và dữ liệu an toàn công khai: Tỷ lệ can thiệp của tài xế (miles per critical disengagement) trên phiên bản FSD mới nhất đã thực sự tiệm cận ngưỡng thương mại không người lái của Waymo hay chưa?</li>
+<li>Phỏng vấn mạng lưới nhà cung ứng linh kiện ô tô Bắc Mỹ và Châu Á: Kế hoạch sản xuất thực tế cho mẫu Cybercab và xe phổ thông chi phí thấp trong 12 tháng tới có dấu hiệu tăng tốc đơn hàng hay đang bị lùi lịch?</li>
+<li>Tham vấn cựu quản lý vận hành dịch vụ và bảo hiểm Tesla: Chi phí sửa chữa, thay thế linh kiện và tỷ lệ khiếu nại chất lượng của dòng Cybertruck và Model Y bản nâng cấp ảnh hưởng ra sao đến dự phòng bảo hành?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "tsla", "symbol": "TSLA", "currency": "USD", "finCurrency": "USD", "price": 427.38, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 28095000000.0, "oi": 1862000000.0, "ni": 1373000000.0, "ocf": 6238000000.0, "fcf": 3990000000.0}, {"label": "12/2025", "rev": 24901000000.0, "oi": 1571000000.0, "ni": 840000000.0, "ocf": 3813000000.0, "fcf": 1420000000.0}, {"label": "03/2026", "rev": 22387000000.0, "oi": 941000000.0, "ni": 477000000.0, "ocf": 3937000000.0, "fcf": 1444000000.0}, {"label": "06/2026", "rev": 28236000000.0, "oi": 398000000.0, "ni": 1114000000.0, "ocf": 4697000000.0, "fcf": -1099000000.0}, {"label": "09/2026", "rev": 28046000000.0, "oi": 718000000.0, "ni": 787000000.0, "ocf": 6263000000.0, "fcf": 1531000000.0}], "annuals": [{"label": "FY22", "rev": 81462000000.0, "fcf": 7552000000.0, "cash": 16253000000.0, "debt": 5748000000.0}, {"label": "FY23", "rev": 96773000000.0, "fcf": 4357000000.0, "cash": 16398000000.0, "debt": 9573000000.0}, {"label": "FY24", "rev": 97690000000.0, "fcf": 3581000000.0, "cash": 16139000000.0, "debt": 13623000000.0}, {"label": "FY25", "rev": 94827000000.0, "fcf": 6220000000.0, "cash": 16513000000.0, "debt": 14719000000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 5.42, "chg": 0.04}, {"name": "Vanguard Capital Managem", "pct": 4.67, "chg": 0.35}, {"name": "State Street Corporation", "pct": 3.0, "chg": 1.12}, {"name": "Geode Capital Management", "pct": 1.77, "chg": 1.43}, {"name": "Barclays Plc", "pct": 1.53, "chg": 424.01}, {"name": "Invesco Ltd.", "pct": 1.47, "chg": 4.65}], "instPctStr": "44,8%", "insiderPctStr": "17,82%", "scenarios": {"price": 427.38, "bear": {"price": 210.0, "prob": 30}, "base": {"price": 390.0, "prob": 45}, "bull": {"price": 580.0, "prob": 25}, "ev": 383.5, "upside": -10.3}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 3.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 4.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 5.5}, {"name": "Munger", "full": "Charlie Munger", "score": 5.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 4.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 5.5}], "avgScore": 5.1, "simDefaults": {"price": 427.38, "shares": 3952.76, "rev": 103.57, "growth": 16.0, "ebit": 8.5, "tax": 18.0, "pe": 45.0, "wacc": 10.5, "termG": 3.5, "netCash": 29.0, "fxToTrade": 1.0, "bearPrice": 210.0, "basePrice": 390.0, "bullPrice": 580.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawQuarterlyChart();
+      drawCashChart();
+      draw13fChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    /* SIMULATOR ENGINE */
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit") / 100;
+      const taxPct = valOf("num-tax") / 100;
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
+      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * ebitPct * (1 - taxPct);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + wacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
+      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      document.documentElement.classList.toggle("dark");
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "tsla", "fetchedAtCET": "03/12/2026 20:05 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "tsla", "ticker": "TSLA", "symbol": "TSLA", "exchange": "NASDAQ", "currency": "USD", "price": 426.95, "prevClose": 424.59, "changeAbs": 2.36, "changePct": 0.56, "quoteEpoch": 1796324694, "quoteTimeCET": "03/12/2026 20:04 CET", "quoteTimeLocal": "03/12/2026 14:04 EST", "quoteHourLocal": "14:04 EST", "sessionCode": "REGULAR", "sessionStatus": "Trong phiên", "week52Low": 297.38, "week52High": 498.83, "basePrice": 427.38, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": -0.1}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+</body>
+</html>
