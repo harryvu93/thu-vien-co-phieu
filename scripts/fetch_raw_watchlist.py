@@ -42,6 +42,7 @@ SLUG_MAP = {
     "MCD": "mcd", "PEP": "pep", "KO": "ko", "COST": "cost", "WMT": "wmt",
     "ABNB": "abnb", "BKNG": "bkng", "HD": "hd",
     "FIA1S": "fia1s", "LHAG": "lhag", "UAL": "ual", "RYAAY": "ryaay", "NAS": "nas", "DAL": "dal", "AAL": "aal",
+    "SPCX": "spcx", "FIG": "fig", "ANT": "ant", "KLAR": "klar",
 }
 
 
@@ -249,6 +250,7 @@ def fetch_one(comp):
                     "week52_high": clean_num(info.get("fiftyTwoWeekHigh")),
                     "beta": clean_num(info.get("beta")),
                     "shares_outstanding": clean_num(info.get("sharesOutstanding")),
+                    "implied_shares_outstanding": clean_num(info.get("impliedSharesOutstanding")),
                     "float_shares": clean_num(info.get("floatShares")),
                 },
                 "multiples": {

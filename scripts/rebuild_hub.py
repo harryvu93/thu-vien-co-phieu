@@ -358,6 +358,11 @@ def main():
     prog_json_str = json.dumps(progress, ensure_ascii=False).replace("</", "<\\/")
     prices_json_str = json.dumps(prices, ensure_ascii=False).replace("</", "<\\/")
 
+    unlisted_note = (
+        f" + {len(progress['unlisted_watch'])} công ty chưa niêm yết: {', '.join(u['symbol'] for u in progress['unlisted_watch'])}"
+        if progress.get("unlisted_watch")
+        else " - đã bao gồm 4 mã IPO mới SPCX, FIG, ANT, KLAR"
+    )
     out_html = f"""<!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -422,7 +427,7 @@ def main():
     <section class="wl-section" id="watchlist-tracker">
       <h2>Tiến độ Danh mục Theo dõi Watchlist ({done_cnt} / {total_cnt} Doanh nghiệp Niêm yết)</h2>
       <p style="color:var(--muted);font-size:14px;margin:4px 0 12px;">
-        Bao phủ 11 nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp + 4 công ty chưa niêm yết: SPCX, FIG, ANT, KLAR).
+        Bao phủ 11 nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp{unlisted_note}).
       </p>
       <div class="wl-grid">
         {''.join(wl_cards)}

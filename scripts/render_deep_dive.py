@@ -296,7 +296,7 @@ def render_one(slug):
 
     # Derive fallback simulator defaults cleanly if omitted
     sim_price = round(price, 2)
-    shares_m = float(vmod.get("shares_m") or ((q.get("shares_outstanding") or 1e9) / 1e6))
+    shares_m = float(vmod.get("shares_m") or ((q.get("implied_shares_outstanding") or q.get("shares_outstanding") or 1e9) / 1e6))
     rev_b = float(vmod.get("base_rev_b") or ((pb.get("total_revenue") or 10e9) / 1e9))
     rev_growth = float(vmod.get("rev_growth_pct") or ((pb.get("revenue_growth") or 0.08) * 100.0))
     ebit_margin = float(vmod.get("ebit_margin_pct") or ((pb.get("operating_margins") or 0.15) * 100.0))
@@ -397,26 +397,32 @@ def render_one(slug):
         off_rows.append('<tr><td colspan="4">Dữ liệu lương thưởng điều hành được công bố trong báo cáo thường niên / AGM của doanh nghiệp.</td></tr>')
 
     # Institutional holders table
+    effective_holders = inst_holders if inst_holders else (f13.get("custom_holders") or [])
     inst_rows = []
-    for idx, h in enumerate(inst_holders[:8]):
+    for idx, h in enumerate(effective_holders[:8]):
         pct_s = fmt_pct_ratio(h.get("pct_held"), 2) if h.get("pct_held") is not None else "N/A"
         sh_s = fmt_int_shares(h.get("shares"))
         val_s = fmt_scale_money(h.get("value"), cur)
-        pc = h.get("pct_change")
-        pc_cls = "text-pos" if (pc or 0) > 0 else ("text-neg" if (pc or 0) < 0 else "")
-        pc_s = fmt_signed_pct((pc or 0) * 100.0, 2) if pc is not None else "0,00%"
+        if h.get("note"):
+            pc_cls = ""
+            chg_cell = esc(h.get("note"))
+        else:
+            pc = h.get("pct_change")
+            pc_cls = "text-pos" if (pc or 0) > 0 else ("text-neg" if (pc or 0) < 0 else "")
+            pc_s = fmt_signed_pct((pc or 0) * 100.0, 2) if pc is not None else "0,00%"
+            dt_s = h.get("date_reported") or "Q3/2026"
+            chg_cell = f"{esc(pc_s)} ({esc(dt_s)})"
         row_cls = ' class="row-highlight"' if idx == 0 else ""
-        dt_s = h.get("date_reported") or "Q3/2026"
         inst_rows.append(
             f"<tr{row_cls}><td><strong>{esc(h.get('holder'))}</strong></td>"
             f"<td><strong>{esc(pct_s)}</strong></td>"
             f"<td>{esc(sh_s)}</td>"
             f"<td>{esc(val_s)}</td>"
-            f"<td class=\"{pc_cls}\">{esc(pc_s)} ({esc(dt_s)})</td></tr>"
+            f"<td class=\"{pc_cls}\">{chg_cell}</td></tr>"
         )
     if not inst_rows:
         inst_rows.append(
-            f"<tr><td colspan=\"5\">Tổ chức ngoài Mỹ niêm yết sở hữu theo sổ cổ đông Euroclear / địa phương "
+            f"<tr><td colspan=\"5\">Chưa phát sinh kỳ Form 13F sau IPO hoặc sở hữu qua sổ cổ đông địa phương / Euroclear "
             f"(Tổng định chế: {esc(f13.get('inst_pct', 'N/A'))}; Nội bộ: {esc(f13.get('insider_pct', 'N/A'))}).</td></tr>"
         )
 
@@ -483,7 +489,7 @@ def render_one(slug):
                 "pct": round((h.get("pct_held") or 0) * 100.0, 2),
                 "chg": round((h.get("pct_change") or 0) * 100.0, 2),
             }
-            for h in inst_holders[:6]
+            for h in effective_holders[:6]
         ],
         "instPctStr": f13.get("inst_pct", "N/A"),
         "insiderPctStr": f13.get("insider_pct", "N/A"),
