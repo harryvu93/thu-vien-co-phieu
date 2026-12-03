@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -30,6 +30,7 @@
       --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
     }
     html.dark {
+      color-scheme: dark;
       --bg-page: #020617;
       --bg-card: #0f172a;
       --bg-subtle: #1e293b;
@@ -372,24 +373,24 @@
 <div class="market-price-bar" id="market-price-bar" data-price-key="duol">
   <div class="mpb-grid">
     <div class="mpb-cell">
-      <div class="mpb-k">Thị giá mới nhất (NASDAQ: DUOL)</div>
-      <div class="mpb-v"><span id="mpb-price">$155,98</span><span id="mpb-chg" class="mpb-pill pos">+$4,32 / +2,85%</span></div>
+      <div class="mpb-k">Thị giá mới nhất (NMS: DUOL)</div>
+      <div class="mpb-v"><span id="mpb-price">$153,76</span><span id="mpb-chg" class="mpb-pill pos">+$2,10 / +1,38%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $151,66</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 22:00 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">16:00 EST · Đóng cửa NASDAQ</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">03/12/2026 19:19 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">NMS · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$87,89 - $213,37</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 22:20 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 03/12/2026 19:19 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">$153,76 (03/12/2026)</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +1,4% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
@@ -1111,9 +1112,15 @@
         n.addEventListener("input", () => { r.value = n.value; updateSim(); });
       }
     });
+    try {
+      if (localStorage.getItem("tvcp_theme") === "light") {
+        document.documentElement.classList.remove("dark");
+      }
+    } catch (e) {}
     document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
     document.getElementById("btn-theme").addEventListener("click", () => {
-      document.documentElement.classList.toggle("dark");
+      const isDark = document.documentElement.classList.toggle("dark");
+      try { localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); } catch (e) {}
       renderAllCharts();
     });
 
@@ -1124,7 +1131,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key": "duol", "fetchedAtCET": "03/12/2026 22:20 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "duol", "ticker": "DUOL", "symbol": "DUOL", "exchange": "NASDAQ", "currency": "USD", "price": 155.98, "prevClose": 151.66, "changeAbs": 4.32, "changePct": 2.85, "quoteEpoch": 1796331601, "quoteTimeCET": "03/12/2026 22:00 CET", "quoteTimeLocal": "03/12/2026 16:00 EST", "quoteHourLocal": "16:00 EST", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 87.89, "week52High": 213.37, "basePrice": 153.76, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 1.44}, "googl": null, "abbn": null};
+  var fallback = {"key": "duol", "fetchedAtCET": "03/12/2026 19:19 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "duol", "ticker": "DUOL", "symbol": "DUOL", "exchange": "NMS", "currency": "USD", "price": 153.76, "prevClose": 151.66, "changeAbs": 2.1, "changePct": 1.38, "quoteEpoch": 1796321952, "quoteTimeCET": "03/12/2026 19:19 CET", "quoteTimeLocal": "03/12/2026 19:19 CET", "quoteHourLocal": "19:19", "sessionCode": "REGULAR", "sessionStatus": "Chốt phiên gần nhất", "week52Low": 87.89, "week52High": 213.37, "basePrice": 153.76, "baseDate": "03/12/2026", "baseLabel": "03/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }

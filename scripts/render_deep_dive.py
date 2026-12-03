@@ -561,7 +561,7 @@ def render_one(slug):
     rr_s = fmt_vi(rr_ratio, 2) + "x"
 
     html_doc = f"""<!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -592,6 +592,7 @@ def render_one(slug):
       --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
     }}
     html.dark {{
+      color-scheme: dark;
       --bg-page: #020617;
       --bg-card: #0f172a;
       --bg-subtle: #1e293b;
@@ -1634,9 +1635,15 @@ def render_one(slug):
         n.addEventListener("input", () => {{ r.value = n.value; updateSim(); }});
       }}
     }});
+    try {{
+      if (localStorage.getItem("tvcp_theme") === "light") {{
+        document.documentElement.classList.remove("dark");
+      }}
+    }} catch (e) {{}}
     document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
     document.getElementById("btn-theme").addEventListener("click", () => {{
-      document.documentElement.classList.toggle("dark");
+      const isDark = document.documentElement.classList.toggle("dark");
+      try {{ localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); }} catch (e) {{}}
       renderAllCharts();
     }});
 

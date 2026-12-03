@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -32,6 +32,7 @@
       --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 4px 16px rgba(15, 23, 42, 0.04);
     }
     html.dark {
+      color-scheme: dark;
       --bg-page: #020617;
       --bg-card: #0f172a;
       --bg-subtle: #1e293b;
@@ -827,7 +828,7 @@
         </div>
       </div>
       <div class="actions">
-        <button class="btn" id="theme-toggle" type="button">🌙 Giao diện Tối</button>
+        <button class="btn" id="theme-toggle" type="button">☀️ Giao diện Sáng</button>
         <button class="btn btn-primary" id="export-all-btn" type="button">⬇ Tải tất cả 8 Sơ đồ (PNG HD)</button>
       </div>
     </div>
@@ -3137,7 +3138,7 @@
     const themeBtn = document.getElementById("theme-toggle");
     themeBtn.addEventListener("click", () => {
       const isDark = document.documentElement.classList.toggle("dark");
-      themeBtn.textContent = isDark ? "☀ Giao diện Sáng" : "🌙 Giao diện Tối";
+      themeBtn.textContent = isDark ? "☀ Giao diện Sáng" : "☀️ Giao diện Sáng";
       renderAll();
     });
 

@@ -336,6 +336,7 @@ def main():
         )
 
     extra_css = """
+    html.dark { color-scheme: dark; }
     .controls-row { display:flex; flex-wrap:wrap; gap:10px; align-items:center; width:100%; }
     .hub-select {
       padding:8px 12px; border-radius:9px; border:1px solid var(--border);
@@ -364,7 +365,7 @@ def main():
         else " - đã bao gồm 4 mã IPO mới SPCX, FIG, ANT, KLAR"
     )
     out_html = f"""<!DOCTYPE html>
-<html lang="vi">
+<html lang="vi" class="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -439,10 +440,16 @@ def main():
   <script id="price-snapshot-data" type="application/json">{prices_json_str}</script>
   <script>
     (function () {{
+      try {{
+        if (localStorage.getItem("tvcp_theme") === "light") {{
+          document.documentElement.classList.remove("dark");
+        }}
+      }} catch (e) {{}}
       var btnTheme = document.getElementById("theme-toggle");
       if (btnTheme) {{
         btnTheme.addEventListener("click", function () {{
-          document.documentElement.classList.toggle("dark");
+          var isDark = document.documentElement.classList.toggle("dark");
+          try {{ localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); }} catch (e) {{}}
         }});
       }}
       var grid = document.getElementById("cards-grid");
