@@ -2,12 +2,13 @@ import html
 import json
 import math
 import sys
-from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw_yf"
 RES_DIR = ROOT / "data" / "research"
+PRICES_PATH = ROOT / "data" / "prices.json"
+CHAT_INDEX_PATH = ROOT / "data" / "chat_index.json"
 REPORTS_DIR = ROOT / "reports"
 REPORTS_DIR.mkdir(parents=True, exist_ok=True)
 
@@ -15,6 +16,31 @@ PROTECTED_SLUGS = {
     "oscr", "nvda", "goog", "amzn", "mu", "saab", "lug",
     "mtrs", "lumi", "unh", "jpm", "sand", "abb",
 }
+
+FX_TO_USD = {
+    "USD": 1.0,
+    "EUR": 1.055,
+    "GBP": 1.27,
+    "GBp": 0.0127,
+    "SEK": 0.0915,
+    "NOK": 0.090,
+    "DKK": 0.1415,
+    "CHF": 1.13,
+    "CAD": 0.71,
+    "TWD": 0.0308,
+    "KRW": 0.000759,
+}
+
+LEGEND_ORDER = [
+    ("graham", "Benjamin Graham", "Sinh tồn & Bảng CĐKT"),
+    ("irving_fisher", "Irving Fisher", "Dòng tiền & Khiêm tốn"),
+    ("philip_fisher", "Philip Fisher", "Scuttlebutt & R&D"),
+    ("buffett", "Warren Buffett", "Con hào & ROIC"),
+    ("munger", "Charlie Munger", "Đảo ngược & Động lực"),
+    ("lynch", "Peter Lynch", "Vòng đời & PEG"),
+    ("dalio", "Ray Dalio", "Chu kỳ Vĩ mô & Tín dụng"),
+    ("housel", "Morgan Housel", "Trụ vững & Sai số"),
+]
 
 
 def sanitize(text):
@@ -56,7 +82,6 @@ def fmt_vi(num, dec=2):
     if num is None or (isinstance(num, float) and (math.isnan(num) or math.isinf(num))):
         return "N/A"
     s = f"{float(num):,.{dec}f}"
-    # Swap US separators (1,234.56) -> VN style (1.234,56)
     s = s.replace(",", "_TMP_").replace(".", ",").replace("_TMP_", ".")
     return s
 
@@ -82,21 +107,6 @@ def fmt_price(val, cur="USD"):
     if cur == "GBP":
         return f"{neg}£{num_s}"
     return f"{neg}{num_s} {cur}"
-
-
-FX_TO_USD = {
-    "USD": 1.0,
-    "EUR": 1.055,
-    "GBP": 1.27,
-    "GBp": 0.0127,
-    "SEK": 0.0915,
-    "NOK": 0.090,
-    "DKK": 0.1415,
-    "CHF": 1.13,
-    "CAD": 0.71,
-    "TWD": 0.0308,
-    "KRW": 0.000759,
-}
 
 
 def fx_fin_to_trade(fin_cur, trade_cur):
@@ -163,32 +173,159 @@ def fmt_int_shares(val):
 def short_period(p):
     if not p:
         return "N/A"
-    # YYYY-MM-DD -> MM/YYYY or FY YYYY
     if len(p) >= 7:
         return f"{p[5:7]}/{p[:4]}"
     return p
 
 
-def build_market_price_bar_html(slug, raw, base_date):
+def load_live_prices():
+    if PRICES_PATH.exists():
+        try:
+            return sanitize_obj(json.loads(PRICES_PATH.read_text(encoding="utf-8")))
+        except Exception:
+            return {}
+    return {}
+
+
+def load_peer_catalog():
+    """Load standardized comparable metrics across all 135 library stocks."""
+    catalog = {}
+    if CHAT_INDEX_PATH.exists():
+        try:
+            ci = sanitize_obj(json.loads(CHAT_INDEX_PATH.read_text(encoding="utf-8")))
+            for st in ci.get("stocks") or []:
+                s = st["slug"]
+                cur = st.get("currency") or "USD"
+                mcap = st.get("market_cap")
+                mcap_usd = float(mcap) * FX_TO_USD.get(cur, 1.0) if mcap is not None else None
+                catalog[s] = {
+                    "slug": s,
+                    "symbol": st.get("symbol") or s.upper(),
+                    "name": st.get("name") or s.upper(),
+                    "category": st.get("category") or "",
+                    "currency": cur,
+                    "mcap": mcap,
+                    "mcap_usd": mcap_usd,
+                    "pe_fwd": st.get("pe_fwd"),
+                    "pe_trail": st.get("pe_trail"),
+                    "ev_ebitda": st.get("ev_ebitda"),
+                    "gross_margin": st.get("gross_margin"),
+                    "ebit_margin": st.get("ebit_margin"),
+                    "rev_growth": st.get("rev_growth"),
+                    "roe": st.get("roe"),
+                    "score_avg": st.get("score_avg"),
+                    "has_full_raw": False,
+                }
+        except Exception:
+            pass
+
+    for rp in RAW_DIR.glob("*.json"):
+        slug = rp.stem
+        try:
+            raw = sanitize_obj(json.loads(rp.read_text(encoding="utf-8")))
+        except Exception:
+            continue
+        q = raw.get("quote") or {}
+        m = raw.get("multiples") or {}
+        pb = raw.get("profitability_and_balance") or {}
+        cur = q.get("currency") or "USD"
+        mcap = q.get("market_cap")
+        mcap_usd = float(mcap) * FX_TO_USD.get(cur, 1.0) if mcap is not None else None
+
+        score_avg = (catalog.get(slug) or {}).get("score_avg")
+        res_p = RES_DIR / f"{slug}.json"
+        if res_p.exists():
+            try:
+                rj = json.loads(res_p.read_text(encoding="utf-8"))
+                lg = rj.get("legends") or {}
+                vals = [float(lg[k]["score"]) for k, _, _ in LEGEND_ORDER if k in lg and lg[k].get("score") is not None]
+                if len(vals) == 8:
+                    score_avg = round(sum(vals) / 8.0, 1)
+                cat = rj.get("category") or raw.get("category") or ""
+            except Exception:
+                cat = raw.get("category") or ""
+        else:
+            cat = raw.get("category") or ""
+
+        catalog[slug] = {
+            "slug": slug,
+            "symbol": raw.get("symbol") or slug.upper(),
+            "name": raw.get("name") or slug.upper(),
+            "category": cat,
+            "currency": cur,
+            "mcap": mcap,
+            "mcap_usd": mcap_usd,
+            "pe_fwd": m.get("forward_pe") or m.get("trailing_pe"),
+            "pe_trail": m.get("trailing_pe"),
+            "ev_ebitda": m.get("ev_to_ebitda"),
+            "gross_margin": pb.get("gross_margins"),
+            "ebit_margin": pb.get("operating_margins"),
+            "rev_growth": pb.get("revenue_growth"),
+            "roe": pb.get("roe"),
+            "score_avg": score_avg,
+            "has_full_raw": True,
+        }
+    return catalog
+
+
+def select_peers(slug, category, res, catalog):
+    """Return [target_peer_dict, peer1, peer2, ...] (target first for consistent highlight)."""
+    target = catalog.get(slug)
+    if not target:
+        return []
+    chosen = []
+    seen = {slug}
+    for ps in (res.get("peer_slugs") or []):
+        if ps in catalog and ps not in seen:
+            chosen.append(catalog[ps])
+            seen.add(ps)
+            if len(chosen) >= 5:
+                break
+
+    if len(chosen) < 4:
+        t_mcap = target.get("mcap_usd") or 1e10
+        same_cat = [
+            v for k, v in catalog.items()
+            if k not in seen and v.get("category") == category and v.get("has_full_raw")
+        ]
+        same_cat.sort(key=lambda x: abs(math.log10(max(1e6, x.get("mcap_usd") or 1e9)) - math.log10(max(1e6, t_mcap))))
+        for item in same_cat:
+            chosen.append(item)
+            seen.add(item["slug"])
+            if len(chosen) >= 5:
+                break
+
+    return [target] + chosen[:5]
+
+
+def build_market_price_bar_html(slug, raw, base_date, live_q=None, live_meta=None):
     q = raw["quote"]
-    cur = q.get("currency") or "USD"
-    price = q.get("price") or 0.0
-    prev_close = q.get("prev_close") or price
-    chg_abs = q.get("change_abs")
+    cur = (live_q or {}).get("currency") or q.get("currency") or "USD"
+    price = float((live_q or {}).get("price") or q.get("price") or 0.0)
+    prev_close = float((live_q or {}).get("prevClose") or q.get("prev_close") or price)
+    chg_abs = (live_q or {}).get("changeAbs")
+    if chg_abs is None:
+        chg_abs = q.get("change_abs")
     if chg_abs is None:
         chg_abs = price - prev_close
-    chg_pct = q.get("change_pct")
+    chg_pct = (live_q or {}).get("changePct")
+    if chg_pct is None:
+        chg_pct = q.get("change_pct")
     if chg_pct is None:
         chg_pct = ((price - prev_close) / prev_close * 100.0) if prev_close else 0.0
     pill_cls = "pos" if chg_pct >= 0 else "neg"
     sign_abs = "+" if chg_abs > 0 else ("-" if chg_abs < 0 else "")
     abs_money = fmt_price(abs(chg_abs), cur)
     chg_text = f"{sign_abs}{abs_money} / {fmt_signed_pct(chg_pct, 2)}"
-    exch = q.get("exchange") or "Market"
-    low52 = fmt_price(q.get("week52_low"), cur) if q.get("week52_low") is not None else "N/A"
-    high52 = fmt_price(q.get("week52_high"), cur) if q.get("week52_high") is not None else "N/A"
-    fetched_cet = raw.get("fetched_at_cet") or f"{base_date} CET"
-    base_str = f"{fmt_price(price, cur)} ({base_date})"
+    exch = (live_q or {}).get("exchange") or q.get("exchange") or "Market"
+    low52_v = (live_q or {}).get("week52Low") if (live_q or {}).get("week52Low") is not None else q.get("week52_low")
+    high52_v = (live_q or {}).get("week52High") if (live_q or {}).get("week52High") is not None else q.get("week52_high")
+    low52 = fmt_price(low52_v, cur) if low52_v is not None else "N/A"
+    high52 = fmt_price(high52_v, cur) if high52_v is not None else "N/A"
+    fetched_cet = (live_q or {}).get("quoteTimeCET") or (live_meta or {}).get("fetchedAtCET") or raw.get("fetched_at_cet") or f"{base_date} CET"
+    base_price_v = float((live_q or {}).get("basePrice") or q.get("price") or price)
+    base_str = f"{fmt_price(base_price_v, cur)} ({base_date})"
+    vs_base = float((live_q or {}).get("vsBasePct") if (live_q or {}).get("vsBasePct") is not None else (((price / base_price_v) - 1.0) * 100.0 if base_price_v else 0.0))
     return f"""<!-- MARKET_PRICE_BAR_START -->
 <div class="market-price-bar" id="market-price-bar" data-price-key="{esc(slug)}">
   <div class="mpb-grid">
@@ -210,14 +347,76 @@ def build_market_price_bar_html(slug, raw, base_date):
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
       <div class="mpb-v" id="mpb-base">{esc(base_str)}</div>
-      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: {esc(fmt_signed_pct(vs_base, 1))} (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
 <!-- MARKET_PRICE_BAR_END -->"""
 
 
-def render_one(slug):
+def compute_stress_fallback(rev_b, ebit_margin, tax_rate, target_pe, shares_m, net_cash_b, fx, cur, price, pb):
+    sh = max(1.0, shares_m)
+    cash = pb.get("total_cash") or 0.0
+    debt = pb.get("total_debt") or 0.0
+    cr = pb.get("current_ratio")
+    surv_note = (
+        f"Tiền mặt gộp {fmt_scale_money(cash, 'USD')} / Nợ {fmt_scale_money(debt, 'USD')}"
+        + (f" (Current Ratio {fmt_num_plain(cr, 2)}x)" if cr else "")
+    )
+    layers = []
+    specs = [
+        ("Tầng 1 - Cơ sở Chuẩn hóa", "Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.", 1.0, 1.0, 1.0),
+        ("Tầng 2 - Nén Biên LN (-25% EBIT)", "Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.", 0.94, 0.75, 0.82),
+        ("Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)", "Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).", 0.85, 0.55, 0.70),
+    ]
+    for title, assump, r_mul, e_mul, p_mul in specs:
+        r_v = rev_b * r_mul
+        e_v = ebit_margin * e_mul if ebit_margin > 0 else ebit_margin - 4.0
+        pe_v = max(6.0, target_pe * p_mul)
+        nopat = r_v * (e_v / 100.0) * (1.0 - tax_rate / 100.0)
+        eq_val = max(0.0, nopat * pe_v + net_cash_b * (0.2 if nopat > 0 else 0.0))
+        fv = ((eq_val * 1000.0) / sh) * fx
+        dd = ((fv / price) - 1.0) * 100.0 if price else 0.0
+        layers.append({
+            "layer": title,
+            "assumptions": assump,
+            "implied_ebit_margin": f"{fmt_vi(e_v, 1)}%",
+            "fair_value": fmt_price(fv, cur),
+            "downside_pct": fmt_signed_pct(dd, 1),
+            "survival_verdict": "Đạt chuẩn an toàn bảng CĐKT: " + surv_note if cash >= debt * 0.5 else "Cần theo dõi kỳ hạn nợ: " + surv_note,
+        })
+    return layers
+
+
+def build_risk_matrix_rows(res):
+    rm = res.get("risk_matrix") or []
+    if rm:
+        return rm
+    out = []
+    for idx, txt in enumerate((res.get("reasons_not_to_buy") or [])[:4]):
+        p = 4 if idx == 0 else 3
+        imp = 4 if idx < 2 else 3
+        out.append({
+            "title": txt[:76] + ("..." if len(txt) > 76 else ""),
+            "category": "Phản đề Munger",
+            "prob": p,
+            "impact": imp,
+            "exposure": txt,
+            "mitigation": "Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.",
+        })
+    for idx, txt in enumerate((res.get("falsification_triggers") or [])[:2]):
+        out.append({
+            "title": txt[:76] + ("..." if len(txt) > 76 else ""),
+            "category": "Ngưỡng Bác bỏ",
+            "prob": 3,
+            "impact": 4,
+            "exposure": txt,
+            "mitigation": "Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.",
+        })
+    return out
+
+
+def render_one(slug, live_prices=None, peer_catalog=None):
     if slug in PROTECTED_SLUGS:
         print(f"[SKIP] {slug} is protected.")
         return
@@ -230,13 +429,17 @@ def render_one(slug):
 
     raw = sanitize_obj(json.loads(raw_path.read_text(encoding="utf-8")))
     res = sanitize_obj(json.loads(res_path.read_text(encoding="utf-8")))
+    if live_prices is None:
+        live_prices = load_live_prices()
+    if peer_catalog is None:
+        peer_catalog = load_peer_catalog()
 
+    live_q = (live_prices.get("quotes") or {}).get(slug)
     q = raw["quote"]
     mult = raw["multiples"]
     pb = raw["profitability_and_balance"]
     tgt = raw.get("analyst_targets", {})
     prof = raw.get("profile", {})
-    own = raw.get("ownership_summary", {})
     inst_holders = raw.get("institutional_holders", [])
     mf_holders = raw.get("mutualfund_holders", [])
     officers = raw.get("officers", [])
@@ -244,14 +447,14 @@ def render_one(slug):
     a_fin = list(reversed((raw.get("annual_financials") or [])[:4]))
     news = raw.get("news", [])
 
-    cur = q.get("currency") or "USD"
+    cur = (live_q or {}).get("currency") or q.get("currency") or "USD"
     fin_cur = q.get("financial_currency") or cur
-    price = float(q.get("price") or 0.0)
-    prev_close = float(q.get("prev_close") or price)
-    chg_abs = q.get("change_abs") if q.get("change_abs") is not None else (price - prev_close)
-    chg_pct = q.get("change_pct") if q.get("change_pct") is not None else ((price - prev_close) / prev_close * 100.0 if prev_close else 0.0)
-    fetched_cet = raw.get("fetched_at_cet") or "03/12/2026 19:20 CET"
-    base_date = fetched_cet.split(" ")[0] if " " in fetched_cet else "03/12/2026"
+    price = float((live_q or {}).get("price") or q.get("price") or 0.0)
+    prev_close = float((live_q or {}).get("prevClose") or q.get("prev_close") or price)
+    chg_abs = (live_q or {}).get("changeAbs") if (live_q or {}).get("changeAbs") is not None else (q.get("change_abs") if q.get("change_abs") is not None else (price - prev_close))
+    chg_pct = (live_q or {}).get("changePct") if (live_q or {}).get("changePct") is not None else (q.get("change_pct") if q.get("change_pct") is not None else ((price - prev_close) / prev_close * 100.0 if prev_close else 0.0))
+    fetched_cet = (live_q or {}).get("quoteTimeCET") or live_prices.get("fetchedAtCET") or raw.get("fetched_at_cet") or "04/12/2026 17:01 CET"
+    base_date = (live_q or {}).get("baseDate") or (raw.get("fetched_at_cet") or "03/12/2026").split(" ")[0]
 
     symbol = raw["symbol"]
     name = raw["name"]
@@ -277,24 +480,13 @@ def render_one(slug):
     rr_ratio = abs((p_base - price) / (price - p_bear)) if (price > p_bear and p_base > price) else (abs(ev_upside / bear_delta) if bear_delta < 0 else 2.0)
 
     legends = res["legends"]
-    legend_order = [
-        ("graham", "Benjamin Graham", "Sinh tồn & Bảng CĐKT"),
-        ("irving_fisher", "Irving Fisher", "Dòng tiền & Khiêm tốn"),
-        ("philip_fisher", "Philip Fisher", "Scuttlebutt & R&D"),
-        ("buffett", "Warren Buffett", "Con hào & ROIC"),
-        ("munger", "Charlie Munger", "Đảo ngược & Động lực"),
-        ("lynch", "Peter Lynch", "Vòng đời & PEG"),
-        ("dalio", "Ray Dalio", "Chu kỳ Vĩ mô & Tín dụng"),
-        ("housel", "Morgan Housel", "Trụ vững & Sai số"),
-    ]
-    avg_score = round(sum(float(legends[k]["score"]) for k, _, _ in legend_order) / 8.0, 1)
+    avg_score = round(sum(float(legends[k]["score"]) for k, _, _ in LEGEND_ORDER) / 8.0, 1)
 
     f13 = res["institutional_13f"]
     acct = res["accounting_audit"]
     moat = res["moat_and_macro"]
     vmod = res.get("valuation_model") or {}
 
-    # Derive fallback simulator defaults cleanly if omitted
     sim_price = round(price, 2)
     shares_m = float(vmod.get("shares_m") or ((q.get("implied_shares_outstanding") or q.get("shares_outstanding") or 1e9) / 1e6))
     rev_b = float(vmod.get("base_rev_b") or ((pb.get("total_revenue") or 10e9) / 1e9))
@@ -309,10 +501,11 @@ def render_one(slug):
         net_cash_b = 0.0
     else:
         net_cash_b = float(vmod.get("net_cash_b") if vmod.get("net_cash_b") is not None else (((pb.get("total_cash") or 0) - (pb.get("total_debt") or 0)) / 1e9))
+    fx_ratio = fx_fin_to_trade(fin_cur, cur)
 
-    # Build HTML blocks
+    # Hero KPI chips
     chips_html = [
-        f'<span class="chip">Cập nhật: {esc(base_date)}</span>',
+        f'<span class="chip">Cập nhật: {esc(fetched_cet.split(" ")[0])}</span>',
         f'<span class="chip">{esc(symbol)}: {esc(fmt_price(price, cur))} · Vốn hóa {esc(fmt_scale_money(q.get("market_cap"), cur))}</span>',
         f'<span class="chip">Nhóm Lynch: {esc(lynch_type)}</span>',
         f'<span class="chip">Sub-sector: {esc(sub_sector)}</span>',
@@ -324,6 +517,7 @@ def render_one(slug):
 
     exec_paras = "\n".join(f"<p>{esc(p)}</p>" for p in (res.get("executive_summary") or []))
 
+    # Subsector KPIs table
     sub_rows = []
     for r in (res.get("subsector_kpis") or []):
         st = r.get("status", "pos")
@@ -335,7 +529,88 @@ def render_one(slug):
             f"<td class=\"{cls}\">{esc(r['assessment'])}</td></tr>"
         )
 
-    # Financial quarterly table
+    # Section 2: Segment P&L + Geographies + Waterfall fallback
+    segments = res.get("segments") or []
+    geographies = res.get("geographies") or []
+    seg_rows_html = []
+    if segments:
+        for sg in segments:
+            yg = sanitize(sg.get("yoy_growth") or "N/A")
+            y_cls = "text-pos" if yg.startswith("+") else ("text-neg" if yg.startswith("-") else "")
+            sh_pct = sg.get("share_pct")
+            sh_s = f"{fmt_vi(sh_pct, 1)}%" if sh_pct is not None else "N/A"
+            seg_rows_html.append(
+                f"<tr><td><strong>{esc(sg.get('name'))}</strong></td>"
+                f"<td>{esc(sg.get('revenue'))}</td>"
+                f"<td><strong>{esc(sh_s)}</strong></td>"
+                f"<td class=\"{y_cls}\">{esc(yg)}</td>"
+                f"<td>{esc(sg.get('margin_or_ebit') or 'N/A')}</td>"
+                f"<td>{esc(sg.get('note'))}</td></tr>"
+            )
+    else:
+        rev_ttm = pb.get("total_revenue")
+        gm_r = pb.get("gross_margins")
+        om_r = pb.get("operating_margins")
+        pm_r = pb.get("profit_margins")
+        fcf_ttm = pb.get("free_cashflow")
+        ocf_ttm = pb.get("operating_cashflow")
+        gp_est = (rev_ttm * gm_r) if (rev_ttm and gm_r is not None) else None
+        oi_est = (rev_ttm * om_r) if (rev_ttm and om_r is not None) else None
+        ni_est = (rev_ttm * pm_r) if (rev_ttm and pm_r is not None) else None
+        bridge_items = [
+            ("Tổng Doanh thu (TTM)", fmt_scale_money(rev_ttm, fin_cur), "100,0%", fmt_pct_ratio(pb.get("revenue_growth"), 1), "Doanh thu hợp nhất toàn tập đoàn"),
+            ("Lợi nhuận Gộp (Gross Profit)", fmt_scale_money(gp_est, fin_cur), fmt_pct_ratio(gm_r, 1), "Đo lường biên gộp", "Sức mạnh định giá trước chi phí OpEx/R&D"),
+            ("Lợi nhuận Hoạt động (EBIT)", fmt_scale_money(oi_est, fin_cur), fmt_pct_ratio(om_r, 1), "Đòn bẩy vận hành", "Hiệu suất cốt lõi sau SG&A và R&D"),
+            ("Lợi nhuận Ròng (Net Income)", fmt_scale_money(ni_est, fin_cur), fmt_pct_ratio(pm_r, 1), fmt_pct_ratio(pb.get("earnings_growth"), 1), "Lợi nhuận thuộc về cổ đông sau thuế/lãi vay"),
+            ("Dòng tiền Hoạt động / FCF", f"{fmt_scale_money(ocf_ttm, fin_cur)} / {fmt_scale_money(fcf_ttm, fin_cur)}", f"{fmt_vi((fcf_ttm / rev_ttm) * 100.0, 1)}%" if (fcf_ttm and rev_ttm) else "N/A", "Chuyển hóa tiền", "Tiền mặt thực tế tạo ra sau CapEx"),
+        ]
+        for b_name, b_val, b_pct, b_yoy, b_note in bridge_items:
+            seg_rows_html.append(
+                f"<tr><td><strong>{esc(b_name)}</strong></td>"
+                f"<td>{esc(b_val)}</td>"
+                f"<td><strong>{esc(b_pct)}</strong></td>"
+                f"<td>{esc(b_yoy)}</td>"
+                f"<td>Biên lợi nhuận hợp nhất</td>"
+                f"<td>{esc(b_note)}</td></tr>"
+            )
+
+    geo_chips = []
+    for g_it in geographies:
+        sh_g = f"{fmt_vi(g_it.get('share_pct'), 1)}%" if g_it.get("share_pct") is not None else ""
+        geo_chips.append(
+            f'<div class="geo-card"><div class="geo-reg">{esc(g_it.get("region"))} <strong>{esc(sh_g)}</strong></div>'
+            f'<div class="geo-val">{esc(g_it.get("revenue_or_note"))}</div>'
+            f'<div class="geo-trend">{esc(g_it.get("trend"))}</div></div>'
+        )
+    geo_block_html = (
+        f'<h3>Phân bổ Địa lý &amp; Động lực Khu vực</h3><div class="geo-grid">{"".join(geo_chips)}</div>'
+        if geo_chips else ""
+    )
+
+    # Working capital & cash conversion audit from raw_yf quarterly/annual
+    latest_q = q_fin[-1] if q_fin else {}
+    latest_a = a_fin[-1] if a_fin else {}
+    wc_rev = latest_q.get("revenue") or latest_a.get("revenue")
+    wc_rec = latest_q.get("receivables") or latest_a.get("receivables")
+    wc_inv = latest_q.get("inventory") or latest_a.get("inventory")
+    wc_ocf = latest_q.get("operating_cashflow") or pb.get("operating_cashflow")
+    wc_capex = latest_q.get("capex")
+    wc_ni = latest_q.get("net_income")
+    rec_pct_s = f"{fmt_vi((wc_rec / wc_rev) * 100.0, 1)}%" if (wc_rec is not None and wc_rev) else "N/A"
+    inv_pct_s = f"{fmt_vi((wc_inv / wc_rev) * 100.0, 1)}%" if (wc_inv is not None and wc_rev) else "N/A (mô hình dịch vụ/tài sản nhẹ)"
+    capex_ocf_s = f"{fmt_vi((abs(wc_capex) / wc_ocf) * 100.0, 1)}%" if (wc_capex is not None and wc_ocf and wc_ocf > 0) else "N/A"
+    cash_conv_s = f"{fmt_vi((wc_ocf / wc_ni) * 100.0, 0)}%" if (wc_ocf is not None and wc_ni and wc_ni > 0) else "N/A"
+    wc_audit_html = (
+        f'<div class="callout">'
+        f'<strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> '
+        f'Phải thu / Doanh thu quý: <strong>{esc(rec_pct_s)}</strong> · '
+        f'Hàng tồn kho / Doanh thu: <strong>{esc(inv_pct_s)}</strong> · '
+        f'Cường độ CapEx / OCF: <strong>{esc(capex_ocf_s)}</strong> · '
+        f'Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>{esc(cash_conv_s)}</strong>.'
+        f'</div>'
+    )
+
+    # Quarterly table + CapEx
     q_rows_html = []
     for row in q_fin:
         rev_v = row.get("revenue")
@@ -343,6 +618,7 @@ def render_one(slug):
         oi_v = row.get("operating_income")
         ni_v = row.get("net_income")
         fcf_v = row.get("free_cashflow")
+        capex_v = row.get("capex")
         gm_s = f"{fmt_vi((gp_v / rev_v) * 100.0, 1)}%" if (gp_v is not None and rev_v) else "N/A"
         om_s = f"{fmt_vi((oi_v / rev_v) * 100.0, 1)}%" if (oi_v is not None and rev_v) else "N/A"
         ni_cls = "text-pos" if (ni_v or 0) > 0 else ("text-neg" if (ni_v or 0) < 0 else "")
@@ -352,7 +628,7 @@ def render_one(slug):
             f"<td>{esc(gm_s)}</td>"
             f"<td>{esc(fmt_scale_money(oi_v, fin_cur))} ({esc(om_s)})</td>"
             f"<td class=\"{ni_cls}\">{esc(fmt_scale_money(ni_v, fin_cur))}</td>"
-            f"<td>{esc(fmt_scale_money(row.get('operating_cashflow'), fin_cur))}</td>"
+            f"<td>{esc(fmt_scale_money(row.get('operating_cashflow'), fin_cur))} / {esc(fmt_scale_money(capex_v, fin_cur))}</td>"
             f"<td>{esc(fmt_scale_money(fcf_v, fin_cur))}</td></tr>"
         )
 
@@ -374,7 +650,6 @@ def render_one(slug):
             f"<td>{esc(fmt_scale_money(eq_v, fin_cur))}</td></tr>"
         )
 
-    # Multiples strip
     pe_t = fmt_num_plain(mult.get("trailing_pe"), 1) + "x" if mult.get("trailing_pe") else "N/A"
     pe_f = fmt_num_plain(mult.get("forward_pe"), 1) + "x" if mult.get("forward_pe") else "N/A"
     pb_v = fmt_num_plain(mult.get("price_to_book"), 2) + "x" if mult.get("price_to_book") else "N/A"
@@ -382,7 +657,86 @@ def render_one(slug):
     roe_s = fmt_pct_ratio(pb.get("roe"), 1) if pb.get("roe") is not None else "N/A"
     de_s = fmt_num_plain(pb.get("debt_to_equity"), 1) + "%" if pb.get("debt_to_equity") is not None else "N/A"
 
-    # Officers table
+    # Section 4: Strategic Events & Earnings Call Highlights
+    strat_events = res.get("strategic_events") or []
+    event_cards_html = []
+    if strat_events:
+        for ev in strat_events:
+            imp = ev.get("impact", "pos")
+            ev_cls = "event-pos" if imp == "pos" else ("event-neg" if imp == "neg" else "event-warn")
+            bdg_cls = "pos" if imp == "pos" else ("neg" if imp == "neg" else "warn")
+            bdg_lbl = "Thuận lợi" if imp == "pos" else ("Rủi ro" if imp == "neg" else "Theo dõi")
+            event_cards_html.append(
+                f'<div class="event-card {ev_cls}">'
+                f'<div class="event-meta"><span class="event-date">{esc(ev.get("date"))}</span>'
+                f'<span class="f13-badge {bdg_cls}">{bdg_lbl}</span></div>'
+                f'<h4>{esc(ev.get("title"))}</h4>'
+                f'<p>{esc(ev.get("detail"))}</p>'
+                f'<div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> {esc(ev.get("takeaway"))}</div>'
+                f'</div>'
+            )
+    else:
+        for idx, (lbl, txt, cat_lbl) in enumerate([
+            ("Chất xúc tác Tăng giá (Bull Catalyst)", bull.get("catalyst"), "pos"),
+            ("Kịch bản Cơ sở (Base Catalyst)", base.get("catalyst"), "warn"),
+            ("Chất xúc tác Giảm giá (Bear Catalyst)", bear.get("catalyst"), "neg"),
+        ]):
+            bdg_lbl = "Tích cực" if cat_lbl == "pos" else ("Bi quan" if cat_lbl == "neg" else "Trung tính")
+            event_cards_html.append(
+                f'<div class="event-card event-{cat_lbl}">'
+                f'<div class="event-meta"><span class="event-date">2026-2027</span>'
+                f'<span class="f13-badge {cat_lbl}">{bdg_lbl}</span></div>'
+                f'<h4>{esc(lbl)}</h4><p>{esc(txt)}</p></div>'
+            )
+
+    ec = res.get("earnings_call_highlights") or {}
+    if ec:
+        debates_li = "".join(f"<li>{esc(x)}</li>" for x in (ec.get("key_debates") or []))
+        ec_html = (
+            f'<div class="f13-grid">'
+            f'<div class="f13-card"><h4>Hướng dẫn &amp; Giọng điệu Ban Lãnh đạo ({esc(ec.get("quarter_label") or "Q3/2026")})</h4>'
+            f'<p><strong>Guidance:</strong> {esc(ec.get("guidance"))}</p>'
+            f'<p><strong>Thái độ điều hành:</strong> {esc(ec.get("management_tone"))}</p></div>'
+            f'<div class="f13-card f13-warn"><h4>Trọng tâm Tranh luận với Giới Phân tích Phố Wall</h4>'
+            f'<ul>{debates_li}</ul></div></div>'
+        )
+    else:
+        ec_html = ""
+
+    news_items_html = []
+    for n in news[:5]:
+        news_items_html.append(f"<li><strong>{esc(n.get('published') or '')}</strong> ({esc(n.get('publisher') or 'News')}): {esc(n.get('title'))}</li>")
+
+    # Section 5: Peer Comparison Table & Chart
+    peers = select_peers(slug, category, res, peer_catalog)
+    peer_rows_html = []
+    peer_chart_data = []
+    for idx, p_it in enumerate(peers):
+        is_t = (idx == 0)
+        rc = ' class="row-highlight"' if is_t else ""
+        pe_s = fmt_num_plain(p_it.get("pe_fwd"), 1) + "x" if p_it.get("pe_fwd") else "N/A"
+        ev_s = fmt_num_plain(p_it.get("ev_ebitda"), 1) + "x" if p_it.get("ev_ebitda") else "N/A"
+        gm_s = fmt_pct_ratio(p_it.get("gross_margin"), 1) if p_it.get("gross_margin") is not None else "N/A"
+        em_s = fmt_pct_ratio(p_it.get("ebit_margin"), 1) if p_it.get("ebit_margin") is not None else "N/A"
+        rg_s = fmt_pct_ratio(p_it.get("rev_growth"), 1) if p_it.get("rev_growth") is not None else "N/A"
+        ro_s = fmt_pct_ratio(p_it.get("roe"), 1) if p_it.get("roe") is not None else "N/A"
+        sc_s = fmt_num_plain(p_it.get("score_avg"), 1) + "/10" if p_it.get("score_avg") is not None else "N/A"
+        mcap_disp = fmt_scale_money(p_it.get("mcap_usd"), "USD") if p_it.get("mcap_usd") else "N/A"
+        tag = " (Mục tiêu)" if is_t else ""
+        peer_rows_html.append(
+            f"<tr{rc}><td><strong>{esc(p_it['symbol'])}{tag}</strong><br/><span style='font-size:11.5px;color:var(--muted);'>{esc(p_it['name'][:30])}</span></td>"
+            f"<td>{esc(mcap_disp)}</td><td>{esc(pe_s)}</td><td>{esc(ev_s)}</td>"
+            f"<td>{esc(gm_s)}</td><td>{esc(em_s)}</td><td>{esc(rg_s)}</td><td>{esc(ro_s)}</td><td><strong>{esc(sc_s)}</strong></td></tr>"
+        )
+        peer_chart_data.append({
+            "symbol": p_it["symbol"],
+            "isTarget": is_t,
+            "pe": round(float(p_it["pe_fwd"]), 1) if (p_it.get("pe_fwd") is not None and float(p_it["pe_fwd"]) > 0 and float(p_it["pe_fwd"]) < 150) else None,
+            "ebitMargin": round(float(p_it["ebit_margin"]) * 100.0, 1) if p_it.get("ebit_margin") is not None else None,
+            "roe": round(float(p_it["roe"]) * 100.0, 1) if p_it.get("roe") is not None else None,
+        })
+
+    # Section 6: Officers & Insider / Capital Allocation
     off_rows = []
     for o in officers[:6]:
         pay_s = fmt_scale_money(o.get("total_pay"), fin_cur) if o.get("total_pay") else "N/A"
@@ -396,7 +750,39 @@ def render_one(slug):
     if not off_rows:
         off_rows.append('<tr><td colspan="4">Dữ liệu lương thưởng điều hành được công bố trong báo cáo thường niên / AGM của doanh nghiệp.</td></tr>')
 
-    # Institutional holders table
+    ic = res.get("insider_and_capital") or {}
+    div_y_s = fmt_pct_ratio(mult.get("dividend_yield"), 2) if mult.get("dividend_yield") else "0,00% (chưa trả hoặc giữ lại tái đầu tư)"
+    pay_r_s = fmt_pct_ratio(mult.get("payout_ratio"), 1) if mult.get("payout_ratio") is not None else "N/A"
+    buyback_txt = ic.get("buyback_dividend") or f"Tỷ suất cổ tức hiện tại: {div_y_s}; Tỷ lệ chi trả lợi nhuận (Payout Ratio): {pay_r_s}."
+    sbc_txt = ic.get("sbc_dilution") or f"Tổng cổ phiếu pha loãng tham chiếu: {fmt_int_shares(shares_m * 1e6)}; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F."
+    insider_txt = ic.get("insider_activity") or f"Tỷ lệ nắm giữ nội bộ & cổ đông sáng lập: {f13.get('insider_pct', 'N/A')}."
+    voting_txt = ic.get("voting_structure") or "Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement."
+
+    # Section 7: Risk Matrix Table + Quadrant Data
+    risk_rows = build_risk_matrix_rows(res)
+    risk_rows_html = []
+    risk_chart_data = []
+    for idx, rk in enumerate(risk_rows[:6], 1):
+        p_sc = int(rk.get("prob") or 3)
+        i_sc = int(rk.get("impact") or 3)
+        sev = p_sc * i_sc
+        sev_cls = "text-neg" if sev >= 15 else ("text-warn" if sev >= 9 else "text-pos")
+        risk_rows_html.append(
+            f"<tr><td><strong>#{idx} {esc(rk.get('title'))}</strong></td>"
+            f"<td>{esc(rk.get('category'))}</td>"
+            f"<td class=\"{sev_cls}\"><strong>{p_sc}/5 · {i_sc}/5</strong> (Điểm {sev})</td>"
+            f"<td>{esc(rk.get('exposure'))}</td>"
+            f"<td>{esc(rk.get('mitigation'))}</td></tr>"
+        )
+        risk_chart_data.append({
+            "idx": idx,
+            "title": rk.get("title") or "",
+            "category": rk.get("category") or "",
+            "prob": max(1, min(5, p_sc)),
+            "impact": max(1, min(5, i_sc)),
+        })
+
+    # Section 8: Form 13F
     effective_holders = inst_holders if inst_holders else (f13.get("custom_holders") or [])
     inst_rows = []
     for idx, h in enumerate(effective_holders[:8]):
@@ -433,13 +819,40 @@ def render_one(slug):
     for note in (f13.get("qoq_notes") or []):
         mf_list_items.append(f"<li>{esc(note)}</li>")
 
-    news_items_html = []
-    for n in news[:5]:
-        news_items_html.append(f"<li><strong>{esc(n.get('published') or '')}</strong> ({esc(n.get('publisher') or 'News')}): {esc(n.get('title'))}</li>")
+    # Section 9: 3-Layer Stress Test
+    stress_rows = res.get("stress_test") or compute_stress_fallback(
+        rev_b, ebit_margin, tax_rate, target_pe, shares_m, net_cash_b, fx_ratio, cur, price, pb
+    )
+    stress_rows_html = []
+    for st in stress_rows:
+        dd_s = sanitize(st.get("downside_pct") or "")
+        dd_cls = "text-pos" if dd_s.startswith("+") else ("text-neg" if dd_s.startswith("-") else "")
+        stress_rows_html.append(
+            f"<tr><td><strong>{esc(st.get('layer'))}</strong></td>"
+            f"<td>{esc(st.get('assumptions'))}</td>"
+            f"<td><strong>{esc(st.get('implied_ebit_margin'))}</strong></td>"
+            f"<td><strong>{esc(st.get('fair_value'))}</strong></td>"
+            f"<td class=\"{dd_cls}\">{esc(dd_s)}</td>"
+            f"<td>{esc(st.get('survival_verdict'))}</td></tr>"
+        )
 
-    # Legend cards
+    # Section 10: Independent Commentary + 8 Legends + 3 Layers
+    ind_comm = res.get("independent_commentary") or [
+        {"title": "Luận điểm Cốt lõi Khác biệt với Đồng thuận", "angle": "info", "body": res.get("verdict_summary")},
+        {"title": "Kiểm tra Phản đề & Kỷ luật Biên an toàn", "angle": "warn", "body": (res.get("reasons_not_to_buy") or [""])[0]},
+    ]
+    ind_cards_html = []
+    for ic_item in ind_comm:
+        ang = ic_item.get("angle", "info")
+        border_c = "var(--success)" if ang == "pos" else ("var(--error)" if ang == "neg" else ("var(--warning)" if ang == "warn" else "var(--primary)"))
+        ind_cards_html.append(
+            f'<div class="commentary-card" style="border-top-color:{border_c};">'
+            f'<h4>{esc(ic_item.get("title"))}</h4>'
+            f'<p>{esc(ic_item.get("body"))}</p></div>'
+        )
+
     legend_cards_html = []
-    for idx, (k, lname, lsub) in enumerate(legend_order):
+    for idx, (k, lname, lsub) in enumerate(LEGEND_ORDER):
         sc = float(legends[k]["score"])
         color_var = f"var(--c{(idx % 6) + 1})"
         badge_cls = "pos" if sc >= 7.5 else ("warn" if sc >= 6.0 else "neg")
@@ -455,17 +868,41 @@ def render_one(slug):
     falsify_li = "\n".join(f"<li>{esc(x)}</li>" for x in (res.get("falsification_triggers") or []))
     scuttle_li = "\n".join(f"<li>{esc(x)}</li>" for x in (res.get("scuttlebutt_questions") or []))
 
-    # Embedded JS chart & price fallback JSON
+    # Waterfall bridge fallback payload for SVG 01
+    rev_ttm_v = pb.get("total_revenue") or (rev_b * 1e9)
+    gp_v_fb = rev_ttm_v * pb["gross_margins"] if pb.get("gross_margins") is not None else None
+    oi_v_fb = rev_ttm_v * pb["operating_margins"] if pb.get("operating_margins") is not None else None
+    ni_v_fb = rev_ttm_v * pb["profit_margins"] if pb.get("profit_margins") is not None else None
+    fcf_v_fb = pb.get("free_cashflow")
+
     chart_payload = {
         "slug": slug,
         "symbol": symbol,
         "currency": cur,
         "finCurrency": fin_cur,
         "price": price,
+        "segments": [
+            {
+                "name": (sg.get("name") or "")[:28],
+                "share": float(sg.get("share_pct") or 0),
+                "rev": sg.get("revenue") or "",
+                "yoy": sg.get("yoy_growth") or "",
+                "margin": sg.get("margin_or_ebit") or "",
+            }
+            for sg in segments[:6]
+        ],
+        "bridge": [
+            {"label": "Doanh thu TTM", "val": rev_ttm_v},
+            {"label": "Lợi nhuận Gộp", "val": gp_v_fb},
+            {"label": "EBIT Hoạt động", "val": oi_v_fb},
+            {"label": "Lợi nhuận Ròng", "val": ni_v_fb},
+            {"label": "Dòng tiền FCF", "val": fcf_v_fb},
+        ],
         "quarters": [
             {
                 "label": short_period(r.get("period")),
                 "rev": r.get("revenue"),
+                "gp": r.get("gross_profit"),
                 "oi": r.get("operating_income"),
                 "ni": r.get("net_income"),
                 "ocf": r.get("operating_cashflow"),
@@ -483,6 +920,8 @@ def render_one(slug):
             }
             for r in a_fin
         ],
+        "peers": peer_chart_data,
+        "risks": risk_chart_data,
         "holders": [
             {
                 "name": (h.get("holder") or "")[:24],
@@ -503,7 +942,7 @@ def render_one(slug):
         },
         "legends": [
             {"name": lname.split(" ")[-1], "full": lname, "score": float(legends[k]["score"])}
-            for k, lname, _ in legend_order
+            for k, lname, _ in LEGEND_ORDER
         ],
         "avgScore": avg_score,
         "simDefaults": {
@@ -517,48 +956,53 @@ def render_one(slug):
             "wacc": round(wacc_pct, 1),
             "termG": round(term_g, 1),
             "netCash": round(net_cash_b, 2),
-            "fxToTrade": fx_fin_to_trade(fin_cur, cur),
+            "fxToTrade": fx_ratio,
             "bearPrice": p_bear,
             "basePrice": p_base,
             "bullPrice": p_bull,
         },
     }
 
-    fallback_price = {
+    fallback_price = live_q if live_q else {
         "key": slug,
-        "fetchedAtCET": fetched_cet,
-        "source": "Yahoo Finance (v8/finance/chart)",
-        "quote": {
-            "key": slug,
-            "ticker": raw["yf_ticker"],
-            "symbol": symbol,
-            "exchange": q.get("exchange") or "Market",
-            "currency": cur,
-            "price": price,
-            "prevClose": prev_close,
-            "changeAbs": round(chg_abs, 4),
-            "changePct": round(chg_pct, 2),
-            "quoteEpoch": raw.get("fetched_at_epoch") or 1796322000,
-            "quoteTimeCET": fetched_cet,
-            "quoteTimeLocal": fetched_cet,
-            "quoteHourLocal": fetched_cet.split(" ")[1] if " " in fetched_cet else "19:20 CET",
-            "sessionCode": "REGULAR",
-            "sessionStatus": "Chốt phiên gần nhất",
-            "week52Low": q.get("week52_low"),
-            "week52High": q.get("week52_high"),
-            "basePrice": price,
-            "baseDate": base_date,
-            "baseLabel": base_date[:5],
-            "vsBasePct": 0.0,
-        },
+        "ticker": raw["yf_ticker"],
+        "symbol": symbol,
+        "exchange": q.get("exchange") or "Market",
+        "currency": cur,
+        "price": price,
+        "prevClose": prev_close,
+        "changeAbs": round(chg_abs, 4),
+        "changePct": round(chg_pct, 2),
+        "quoteEpoch": raw.get("fetched_at_epoch") or 1796400115,
+        "quoteTimeCET": fetched_cet,
+        "quoteTimeLocal": fetched_cet,
+        "quoteHourLocal": fetched_cet.split(" ")[1] if " " in fetched_cet else "17:01 CET",
+        "sessionCode": "REGULAR",
+        "sessionStatus": "Chốt phiên gần nhất",
+        "week52Low": q.get("week52_low"),
+        "week52High": q.get("week52_high"),
+        "basePrice": price,
+        "baseDate": base_date,
+        "baseLabel": base_date[:5],
+        "vsBasePct": 0.0,
+    }
+    fallback_bundle = {
+        "key": slug,
+        "fetchedAtCET": live_prices.get("fetchedAtCET") or fetched_cet,
+        "source": live_prices.get("source") or "Yahoo Finance (v8/finance/chart)",
+        "quote": fallback_price,
         "googl": None,
         "abbn": None,
     }
 
     page_title = f"{name} ({symbol}): Báo cáo Tài chính, Quản trị & Định giá Doanh nghiệp (Q3/2026)"
-    mpb_html = build_market_price_bar_html(slug, raw, base_date)
+    mpb_html = build_market_price_bar_html(slug, raw, base_date, live_q=live_q, live_meta=live_prices)
     ev_cls = "text-pos" if ev_upside >= 10 else ("text-neg" if ev_upside < 0 else "text-warn")
     rr_s = fmt_vi(rr_ratio, 2) + "x"
+    seg_diagram_title = (
+        "Cơ cấu Đóng góp Doanh thu & Tăng trưởng Theo Mảng Kinh doanh"
+        if segments else f"Chuỗi Chuyển hóa Doanh thu -> FCF (Kinh tế học Đơn vị {fin_cur})"
+    )
 
     html_doc = f"""<!DOCTYPE html>
 <html lang="vi" class="dark">
@@ -578,11 +1022,11 @@ def render_one(slug):
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -603,11 +1047,11 @@ def render_one(slug):
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -630,45 +1074,23 @@ def render_one(slug):
     a:hover {{ text-decoration: underline; }}
 
     .topbar {{
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }}
     .topbar-inner {{
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }}
     .brand {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
     .badge {{
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }}
     .brand-title {{ font-weight: 700; font-size: 15px; color: var(--fg); }}
     .actions {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
     .btn {{
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }}
     .btn:hover {{ background: var(--bg-subtle); }}
     .btn-primary {{ background: var(--primary); border-color: var(--primary); color: #ffffff; }}
@@ -676,54 +1098,28 @@ def render_one(slug):
     .btn-primary:hover {{ opacity: 0.92; background: var(--primary); }}
 
     .layout {{
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }}
     @media (max-width: 1040px) {{
       .layout {{ grid-template-columns: 1fr; }}
       .sidebar {{ display: none; }}
     }}
     .sidebar {{
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }}
     .sidebar h3 {{
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }}
     .toc-list {{ list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }}
-    .toc-list a {{
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }}
+    .toc-list a {{ display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }}
     .toc-list a:hover {{ background: var(--bg-subtle); color: var(--fg); text-decoration: none; }}
-    .toc-list a.toc-active {{ background: var(--primary-soft); color: var(--primary); font-weight: 700; }}
 
     .article {{ min-width: 0; display: flex; flex-direction: column; gap: 24px; }}
     .hero, .section-card {{
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }}
     .hero h1 {{ margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }}
     .hero-sub {{ margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }}
@@ -762,15 +1158,34 @@ def render_one(slug):
     .commentary-grid {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }}
     @media (max-width: 820px) {{ .commentary-grid {{ grid-template-columns: 1fr; }} }}
     .commentary-card {{
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }}
     .commentary-card h4 {{ margin: 0 0 8px; font-size: 15px; color: var(--fg); }}
     .commentary-card p {{ margin: 0 0 8px; font-size: 13.5px; }}
     .commentary-card p:last-child {{ margin-bottom: 0; }}
+
+    .geo-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }}
+    .geo-card {{ background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }}
+    .geo-reg {{ font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }}
+    .geo-reg strong {{ color: var(--primary); }}
+    .geo-val {{ font-size: 12.5px; color: var(--fg); font-weight: 600; }}
+    .geo-trend {{ font-size: 11.5px; color: var(--muted); margin-top: 3px; }}
+
+    .event-grid {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }}
+    @media (max-width: 820px) {{ .event-grid {{ grid-template-columns: 1fr; }} }}
+    .event-card {{
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }}
+    .event-card.event-pos {{ border-left-color: var(--success); }}
+    .event-card.event-warn {{ border-left-color: var(--warning); }}
+    .event-card.event-neg {{ border-left-color: var(--error); }}
+    .event-meta {{ display: flex; justify-content: space-between; align-items: center; gap: 8px; }}
+    .event-date {{ font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }}
+    .event-card h4 {{ margin: 2px 0; font-size: 14.5px; color: var(--fg); }}
+    .event-card p {{ margin: 0; font-size: 13px; }}
+    .event-takeaway {{ font-size: 12.5px; color: var(--primary); margin-top: 4px; }}
 
     .pmpm-strip {{ display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }}
     @media (max-width: 960px) {{ .pmpm-strip {{ grid-template-columns: repeat(3, minmax(0, 1fr)); }} }}
@@ -796,7 +1211,6 @@ def render_one(slug):
     @media (max-width: 760px) {{ .sim-grid {{ grid-template-columns: 1fr; }} }}
     .sim-field {{ background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }}
     .sim-field label {{ display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }}
-    .sim-field small {{ display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }}
     .sim-row {{ display: flex; align-items: center; gap: 10px; }}
     .sim-row input[type="range"] {{ flex: 1; accent-color: var(--primary); cursor: pointer; }}
     .sim-num {{ width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }}
@@ -807,6 +1221,14 @@ def render_one(slug):
     .sim-kpi-label {{ font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }}
     .sim-kpi-val {{ font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }}
     .sim-kpi-sub {{ font-size: 11.5px; color: var(--muted); }}
+
+    .heatmap-box {{ margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }}
+    .heatmap-title {{ font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }}
+    .heatmap-table td, .heatmap-table th {{ text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }}
+    .heatmap-table td.cell-pos {{ background: var(--success-soft); color: var(--success); font-weight: 700; }}
+    .heatmap-table td.cell-warn {{ background: var(--warning-soft); color: var(--warning); font-weight: 600; }}
+    .heatmap-table td.cell-neg {{ background: var(--error-soft); color: var(--error); font-weight: 600; }}
+    .heatmap-table td.cell-base {{ background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }}
 
     .f13-kpis {{ display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }}
     @media (max-width: 860px) {{ .f13-kpis {{ grid-template-columns: repeat(2, minmax(0, 1fr)); }} }}
@@ -869,7 +1291,7 @@ def render_one(slug):
     .scen-zone strong {{ display: block; font-size: 12px; margin-bottom: 3px; }}
 
     #tooltip {{
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -915,15 +1337,18 @@ def render_one(slug):
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -955,8 +1380,34 @@ def render_one(slug):
         <p>{esc(res.get('subsector_analysis'))}</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody>{''.join(seg_rows_html)}</tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">{esc(seg_diagram_title)}</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','{esc(slug)}-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','{esc(slug)}-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        {geo_block_html}
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>{esc(pe_t)} / {esc(pe_f)}</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>{esc(ev_eb)}</strong><span>Bội số doanh nghiệp</span></div>
@@ -976,6 +1427,7 @@ def render_one(slug):
             <p>{esc(acct.get('graham_bloodflow'))}</p>
           </div>
         </div>
+        {wc_audit_html}
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> {esc(acct.get('irving_fisher_sensitivity'))}
         </div>
@@ -984,7 +1436,7 @@ def render_one(slug):
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
             <tbody>{''.join(q_rows_html) if q_rows_html else '<tr><td colspan="7">Dữ liệu quý đang đồng bộ theo kỳ báo cáo bán niên/năm.</td></tr>'}</tbody>
           </table>
@@ -993,7 +1445,7 @@ def render_one(slug):
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý ({esc(fin_cur)})</h4>
             </div>
             <div class="actions">
@@ -1002,6 +1454,20 @@ def render_one(slug):
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','{esc(slug)}-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','{esc(slug)}-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất ({esc(fin_cur)})</h3>
@@ -1017,7 +1483,7 @@ def render_one(slug):
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -1029,8 +1495,17 @@ def render_one(slug):
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          {''.join(event_cards_html)}
+        </div>
+        {ec_html}
+        {('<h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul>' + ''.join(news_items_html) + '</ul>') if news_items_html else ''}
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -1052,10 +1527,33 @@ def render_one(slug):
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> {esc(moat.get('morgan_housel_resilience'))}
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành ({esc(category)})</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody>{''.join(peer_rows_html)}</tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','{esc(slug)}-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','{esc(slug)}-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>{esc(res.get('governance_note'))}</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -1064,11 +1562,51 @@ def render_one(slug):
             <tbody>{''.join(off_rows)}</tbody>
           </table>
         </div>
-        {('<h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul>' + ''.join(news_items_html) + '</ul>') if news_items_html else ''}
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> {esc(buyback_txt)}</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> {esc(sbc_txt)}</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> {esc(insider_txt)}</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> {esc(voting_txt)}</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody>{''.join(risk_rows_html)}</tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','{esc(slug)}-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','{esc(slug)}-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>{esc(f13.get('headline'))}</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -1103,7 +1641,7 @@ def render_one(slug):
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -1127,7 +1665,7 @@ def render_one(slug):
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>{esc(scen.get('methodology'))}</p>
 
         <div class="sim-box">
@@ -1140,7 +1678,7 @@ def render_one(slug):
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -1193,6 +1731,22 @@ def render_one(slug):
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng {esc(fmt_vi(net_cash_b, 2))}B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody>{''.join(stress_rows_html)}</tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
@@ -1248,7 +1802,7 @@ def render_one(slug):
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -1261,13 +1815,17 @@ def render_one(slug):
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          {''.join(ind_cards_html)}
+        </div>
         <p>{esc(res.get('verdict_summary'))}</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: {esc(fmt_vi(avg_score, 1))}/10)</h4>
             </div>
             <div class="actions">
@@ -1360,6 +1918,46 @@ def render_one(slug):
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }}
 
+    function drawSegmentsChart() {{
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {{
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${{T.fg}}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${{svgEsc(D.symbol)}} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {{
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${{sg.name}}: ${{sg.rev}} (${{fmtNum(sg.share, 1)}}% DT · YoY ${{sg.yoy}} · ${{sg.margin}})`;
+          out += `<text x="24" y="${{y + 18}}" fill="${{T.fg}}" font-size="12" font-weight="600">${{svgEsc(sg.name)}}</text>`;
+          out += `<rect x="245" y="${{y + 4}}" width="440" height="20" rx="5" fill="${{T.subtle}}"/>`;
+          out += `<rect class="interactive-node" data-tip="${{svgEsc(tip)}}" x="245" y="${{y + 4}}" width="${{bw}}" height="20" rx="5" fill="${{col}}"/>`;
+          out += `<text x="${{253 + bw}}" y="${{y + 18}}" fill="${{col}}" font-size="11.5" font-weight="800">${{fmtNum(sg.share, 1)}}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${{y + 18}}" text-anchor="end" fill="${{yCol}}" font-size="11.5" font-weight="700">${{svgEsc(sg.rev)}} · YoY ${{svgEsc(sg.yoy)}}</text>`;
+        }});
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }}
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${{T.fg}}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${{svgEsc(D.finCurrency)}})</text>`;
+      rows.forEach((b, i) => {{
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${{y + 18}}" fill="${{T.fg}}" font-size="12" font-weight="600">${{svgEsc(b.label)}}</text>`;
+        out += `<rect x="210" y="${{y + 4}}" width="520" height="20" rx="5" fill="${{T.subtle}}"/>`;
+        out += `<rect class="interactive-node" data-tip="${{svgEsc(b.label)}}: ${{svgEsc(fmtShortScale(b.val))}}" x="210" y="${{y + 4}}" width="${{bw}}" height="20" rx="5" fill="${{col}}"/>`;
+        out += `<text x="${{220 + bw}}" y="${{y + 18}}" fill="${{col}}" font-size="11.5" font-weight="800">${{svgEsc(fmtShortScale(b.val))}}</text>`;
+      }});
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }}
+
     function drawQuarterlyChart() {{
       const T = theme();
       const W = 980, H = 330;
@@ -1378,14 +1976,67 @@ def render_one(slug):
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${{svgEsc(r.label)}}: Doanh thu ${{svgEsc(fmtShortScale(rv))}}" x="${{cx - bw - 3}}" y="${{pT + cH - rh}}" width="${{bw}}" height="${{rh}}" rx="4" fill="${{T.c1}}"/>`;
+        out += `<rect class="interactive-node" data-tip="${{svgEsc(r.label)}}: Doanh thu ${{svgEsc(fmtShortScale(rv))}} · FCF ${{svgEsc(fmtShortScale(r.fcf))}}" x="${{cx - bw - 3}}" y="${{pT + cH - rh}}" width="${{bw}}" height="${{rh}}" rx="4" fill="${{T.c1}}"/>`;
         out += `<text x="${{cx - bw * 0.5 - 3}}" y="${{pT + cH - rh - 6}}" text-anchor="middle" fill="${{T.c1}}" font-size="10.5" font-weight="700">${{svgEsc(fmtShortScale(rv))}}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${{svgEsc(r.label)}}: LN ròng ${{svgEsc(fmtShortScale(nv))}}" x="${{cx + 3}}" y="${{pT + cH - nh}}" width="${{bw}}" height="${{nh}}" rx="4" fill="${{nCol}}"/>`;
+        out += `<rect class="interactive-node" data-tip="${{svgEsc(r.label)}}: LN ròng ${{svgEsc(fmtShortScale(nv))}} · OCF ${{svgEsc(fmtShortScale(r.ocf))}}" x="${{cx + 3}}" y="${{pT + cH - nh}}" width="${{bw}}" height="${{nh}}" rx="4" fill="${{nCol}}"/>`;
         out += `<text x="${{cx + bw * 0.5 + 3}}" y="${{pT + cH - nh - 6}}" text-anchor="middle" fill="${{nCol}}" font-size="10.5" font-weight="700">${{svgEsc(fmtShortScale(nv))}}</text>`;
         out += `<text x="${{cx}}" y="${{pT + cH + 22}}" text-anchor="middle" fill="${{T.fg}}" font-size="11.5" font-weight="600">${{svgEsc(r.label)}}</text>`;
       }});
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }}
+
+    function drawMarginsChart() {{
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {{
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${{T.muted}}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }}
+      const series = [
+        {{ key: "gm", label: "Biên Gộp (%)", col: T.c1 }},
+        {{ key: "om", label: "Biên EBIT (%)", col: T.c2 }},
+        {{ key: "fm", label: "Biên FCF (%)", col: T.c3 }}
+      ];
+      const pts = rows.map(r => ({{
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }}));
+      const allV = [];
+      pts.forEach(p => {{ [p.gm, p.om, p.fm].forEach(v => {{ if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }}); }});
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${{T.fg}}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {{
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${{lx}}" cy="20" r="5" fill="${{s.col}}"/><text x="${{lx + 10}}" y="24" fill="${{T.fg}}" font-size="11.5" font-weight="600">${{svgEsc(s.label)}}</text>`;
+      }});
+      const yZero = yPos(0);
+      out += `<line x1="${{pL}}" y1="${{yZero}}" x2="${{W - pR}}" y2="${{yZero}}" stroke="${{T.border}}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${{pL - 8}}" y="${{yZero + 4}}" text-anchor="end" fill="${{T.muted}}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {{
+        const valid = [];
+        pts.forEach((p, i) => {{ if (p[s.key] !== null) valid.push({{ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }}); }});
+        if (valid.length >= 2) {{
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${{dStr}}" fill="none" stroke="${{s.col}}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }}
+        valid.forEach(pt => {{
+          out += `<circle class="interactive-node" data-tip="${{svgEsc(pt.lbl)}} · ${{svgEsc(s.label)}}: ${{fmtNum(pt.v, 1)}}%" cx="${{pt.x}}" cy="${{pt.y}}" r="5" fill="${{s.col}}" stroke="${{T.bg}}" stroke-width="2"/>`;
+          out += `<text x="${{pt.x}}" y="${{pt.y - 9}}" text-anchor="middle" fill="${{s.col}}" font-size="10" font-weight="700">${{fmtNum(pt.v, 1)}}%</text>`;
+        }});
+      }});
+      pts.forEach((p, i) => {{
+        out += `<text x="${{xPos(i)}}" y="${{H - 16}}" text-anchor="middle" fill="${{T.fg}}" font-size="11.5" font-weight="600">${{svgEsc(p.label)}}</text>`;
+      }});
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }}
 
     function drawCashChart() {{
@@ -1415,6 +2066,78 @@ def render_one(slug):
         out += `<text x="${{cx}}" y="${{pT + cH + 22}}" text-anchor="middle" fill="${{T.fg}}" font-size="11.5" font-weight="600">${{svgEsc(r.label)}}</text>`;
       }});
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }}
+
+    function drawPeersChart() {{
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${{T.fg}}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${{svgEsc(D.symbol)}} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${{T.muted}}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${{T.muted}}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {{
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${{y + 18}}" fill="${{p.isTarget ? T.c3 : T.fg}}" font-size="12.5" font-weight="${{p.isTarget ? "800" : "600"}}">${{svgEsc(p.symbol)}}${{p.isTarget ? " *" : ""}}</text>`;
+        out += `<rect x="210" y="${{y + 4}}" width="290" height="19" rx="5" fill="${{T.subtle}}"/>`;
+        if (p.pe !== null) {{
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${{svgEsc(p.symbol)}} · Fwd P/E: ${{fmtNum(p.pe, 1)}}x" x="210" y="${{y + 4}}" width="${{pw}}" height="19" rx="5" fill="${{peCol}}"/>`;
+          out += `<text x="${{218 + pw}}" y="${{y + 18}}" fill="${{peCol}}" font-size="11.5" font-weight="700">${{fmtNum(p.pe, 1)}}x</text>`;
+        }} else {{
+          out += `<text x="218" y="${{y + 18}}" fill="${{T.muted}}" font-size="11">N/A</text>`;
+        }}
+        out += `<rect x="615" y="${{y + 4}}" width="290" height="19" rx="5" fill="${{T.subtle}}"/>`;
+        if (p.ebitMargin !== null) {{
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${{svgEsc(p.symbol)}} · Biên EBIT: ${{fmtNum(p.ebitMargin, 1)}}%" x="615" y="${{y + 4}}" width="${{ew}}" height="19" rx="5" fill="${{ebCol}}"/>`;
+          out += `<text x="${{623 + ew}}" y="${{y + 18}}" fill="${{ebCol}}" font-size="11.5" font-weight="700">${{fmtNum(p.ebitMargin, 1)}}%</text>`;
+        }} else {{
+          out += `<text x="623" y="${{y + 18}}" fill="${{T.muted}}" font-size="11">N/A</text>`;
+        }}
+      }});
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }}
+
+    function drawRisksChart() {{
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${{T.fg}}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${{x0}}" y="${{y0}}" width="${{qW / 2}}" height="${{qH / 2}}" fill="${{T.c3}}" fill-opacity="0.10" stroke="${{T.border}}"/>`;
+      out += `<rect x="${{x0 + qW / 2}}" y="${{y0}}" width="${{qW / 2}}" height="${{qH / 2}}" fill="${{T.neg}}" fill-opacity="0.14" stroke="${{T.border}}"/>`;
+      out += `<rect x="${{x0}}" y="${{y0 + qH / 2}}" width="${{qW / 2}}" height="${{qH / 2}}" fill="${{T.c2}}" fill-opacity="0.10" stroke="${{T.border}}"/>`;
+      out += `<rect x="${{x0 + qW / 2}}" y="${{y0 + qH / 2}}" width="${{qW / 2}}" height="${{qH / 2}}" fill="${{T.c1}}" fill-opacity="0.10" stroke="${{T.border}}"/>`;
+      out += `<text x="${{x0 + qW * 0.75}}" y="${{y0 + 18}}" text-anchor="middle" fill="${{T.neg}}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${{x0 + qW * 0.25}}" y="${{y0 + 18}}" text-anchor="middle" fill="${{T.c3}}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${{x0 + qW / 2}}" y="${{y0 + qH + 22}}" text-anchor="middle" fill="${{T.muted}}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${{y0 + qH / 2}}" text-anchor="middle" fill="${{T.muted}}" font-size="11" font-weight="700" transform="rotate(-90 22 ${{y0 + qH / 2}})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {{}};
+      list.forEach((rk, i) => {{
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${{rk.idx}} ${{svgEsc(rk.title)}} (P=${{rk.prob}}/5, I=${{rk.impact}}/5)" cx="${{cx}}" cy="${{cy}}" r="13" fill="${{col}}" stroke="${{T.bg}}" stroke-width="2"/>`;
+        out += `<text x="${{cx}}" y="${{cy + 4}}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${{rk.idx}}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${{ly}}" r="10" fill="${{col}}"/><text x="535" y="${{ly + 4}}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${{rk.idx}}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${{ly + 4}}" fill="${{T.fg}}" font-size="12" font-weight="600">${{svgEsc(shortT)}}</text>`;
+        out += `<text x="554" y="${{ly + 19}}" fill="${{T.muted}}" font-size="10.5">${{svgEsc(rk.category)}} · P:${{rk.prob}}/5 · I:${{rk.impact}}/5 (Điểm ${{sev}})</text>`;
+      }});
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }}
 
     function draw13fChart() {{
@@ -1489,7 +2212,7 @@ def render_one(slug):
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         }});
         el.addEventListener("mouseleave", () => {{ tip.style.display = "none"; }});
@@ -1497,8 +2220,12 @@ def render_one(slug):
     }}
 
     function renderAllCharts() {{
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1543,38 +2270,65 @@ def render_one(slug):
       img.src = url;
     }}
 
-    /* SIMULATOR ENGINE */
     function valOf(id) {{ return parseFloat(document.getElementById(id).value) || 0; }}
     function setPair(rngId, numId, v) {{
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }}
-    function updateSim() {{
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {{
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {{
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }}
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }}
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {{
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\\\ Biên EBIT</th>" + cols.map(c => `<th>${{fmtNum(c, 1)}}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {{
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${{fmtNum(w, 2)}}%</th>`;
+        cols.forEach((eb, ci) => {{
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${{cls}}">${{svgEsc(fmtCurVal(p, D.currency))}}<br/><span style="font-size:10.5px;">(${{(up >= 0 ? "+" : "") + fmtNum(up, 0)}}%)</span></td>`;
+        }});
+        htmlStr += "</tr>";
+      }});
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }}
+
+    function updateSim() {{
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1589,6 +2343,8 @@ def render_one(slug):
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }}
 
     function applySimPreset(mode) {{
@@ -1654,7 +2410,7 @@ def render_one(slug):
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {{
-  var fallback = {safe_json_for_script(fallback_price)};
+  var fallback = {safe_json_for_script(fallback_bundle)};
   function fmtVi(num, dec) {{
     return Number(num).toLocaleString('vi-VN', {{ minimumFractionDigits: dec, maximumFractionDigits: dec }});
   }}
@@ -1739,31 +2495,64 @@ def render_one(slug):
         md_lines.append(p)
         md_lines.append("")
     md_lines.append(res.get("subsector_analysis") or "")
-    md_lines.extend(["", "## 2. Kiểm toán Kế toán & Độ nhạy Dòng tiền (Graham & Irving Fisher)", ""])
+
+    md_lines.extend(["", "## 2. Bóc tách Mảng Kinh doanh & Địa lý", ""])
+    if segments:
+        for sg in segments:
+            md_lines.append(f"- **{sg.get('name')} ({fmt_vi(sg.get('share_pct'), 1)}%):** {sg.get('revenue')} | YoY: {sg.get('yoy_growth')} | Biên: {sg.get('margin_or_ebit')} - {sg.get('note')}")
+    else:
+        md_lines.append(f"- Doanh thu hợp nhất TTM {fmt_scale_money(pb.get('total_revenue'), fin_cur)} | Biên gộp {fmt_pct_ratio(pb.get('gross_margins'), 1)} | Biên EBIT {fmt_pct_ratio(pb.get('operating_margins'), 1)} | FCF {fmt_scale_money(pb.get('free_cashflow'), fin_cur)}.")
+    for g_it in geographies:
+        md_lines.append(f"- *Khu vực {g_it.get('region')}:* {fmt_vi(g_it.get('share_pct'), 1)}% - {g_it.get('revenue_or_note')} ({g_it.get('trend')})")
+
+    md_lines.extend(["", "## 3. Kiểm toán Kế toán & Độ nhạy Dòng tiền (Graham & Irving Fisher)", ""])
     md_lines.append(f"- **Bộ xương Bảng CĐKT (Graham):** {acct.get('graham_skeleton')}")
     md_lines.append(f"- **Dòng máu Lợi nhuận & Dòng tiền:** {acct.get('graham_bloodflow')}")
     md_lines.append(f"- **Độ nhạy Mô hình (Irving Fisher):** {acct.get('irving_fisher_sensitivity')}")
-    md_lines.extend(["", "## 3. Con hào Kinh tế, Vòng đời & Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)", ""])
+
+    if strat_events or ec:
+        md_lines.extend(["", "## 4. Sự kiện Chiến lược 2026 & Earnings Call", ""])
+        for ev in strat_events:
+            md_lines.append(f"- **[{ev.get('date')}] {ev.get('title')}:** {ev.get('detail')} *Hàm ý:* {ev.get('takeaway')}")
+        if ec:
+            md_lines.append(f"- **Guidance ({ec.get('quarter_label')}):** {ec.get('guidance')} | *Thái độ:* {ec.get('management_tone')}")
+
+    md_lines.extend(["", "## 5. Con hào Kinh tế, So sánh Đối thủ & Vĩ mô", ""])
     md_lines.append(f"- **Buffett (Con hào & ROIC):** {moat.get('buffett_moat')}")
     md_lines.append(f"- **Peter Lynch ({lynch_type}):** {moat.get('peter_lynch_lifecycle')}")
     md_lines.append(f"- **Philip Fisher (R&D & Lãnh đạo):** {moat.get('philip_fisher_rd_and_leadership')}")
     md_lines.append(f"- **Ray Dalio (Chu kỳ Vĩ mô):** {moat.get('ray_dalio_macro')}")
     md_lines.append(f"- **Morgan Housel (Trụ vững & Sai số):** {moat.get('morgan_housel_resilience')}")
-    md_lines.extend(["", "## 4. Ban Lãnh đạo & Sở hữu Tổ chức / Form 13F Q3/2026", ""])
+    for p_it in peers[:5]:
+        md_lines.append(f"- *Peer {p_it['symbol']}:* Fwd P/E {fmt_num_plain(p_it.get('pe_fwd'), 1)}x | Biên EBIT {fmt_pct_ratio(p_it.get('ebit_margin'), 1)} | ROE {fmt_pct_ratio(p_it.get('roe'), 1)} | 8HT {fmt_num_plain(p_it.get('score_avg'), 1)}/10")
+
+    md_lines.extend(["", "## 6. Ban Lãnh đạo, SEC Form 4 & Sở hữu Tổ chức Form 13F Q3/2026", ""])
     md_lines.append(res.get("governance_note") or "")
-    md_lines.append("")
+    md_lines.append(f"- **Buyback & Cổ tức:** {buyback_txt}")
+    md_lines.append(f"- **SBC & Pha loãng:** {sbc_txt}")
+    md_lines.append(f"- **Giao dịch nội bộ:** {insider_txt}")
     md_lines.append(f"- **Tổng Tổ chức:** {f13.get('inst_pct')} | **Nội bộ:** {f13.get('insider_pct')} | **Tín hiệu:** {f13.get('hf_signal')}")
     md_lines.append(f"- **Cổ đông Top 2:** {f13.get('top2_summary')}")
     for note in (f13.get("qoq_notes") or []):
         md_lines.append(f"- {note}")
-    md_lines.extend(["", "## 5. Định giá 3 Kịch bản Bear / Base / Bull & Weighted EV", ""])
+
+    md_lines.extend(["", "## 7. Ma trận Rủi ro Trọng yếu (Key Overhangs)", ""])
+    for idx, rk in enumerate(risk_rows[:6], 1):
+        md_lines.append(f"- **#{idx} {rk.get('title')} ({rk.get('category')}, P:{rk.get('prob')}/5, I:{rk.get('impact')}/5):** {rk.get('exposure')} *Giám sát:* {rk.get('mitigation')}")
+
+    md_lines.extend(["", "## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV", ""])
+    for st in stress_rows:
+        md_lines.append(f"- **{st.get('layer')} (EBIT {st.get('implied_ebit_margin')}):** Giá hợp lý {st.get('fair_value')} ({st.get('downside_pct')}) - {st.get('assumptions')}")
     md_lines.append(f"- **Bear Case ({bear['prob']}%):** {fmt_price(p_bear, cur)} ({fmt_signed_pct(bear_delta, 1)}) - {bear['assumption']}")
     md_lines.append(f"- **Base Case ({base['prob']}%):** {fmt_price(p_base, cur)} ({fmt_signed_pct(base_delta, 1)}) - {base['assumption']}")
     md_lines.append(f"- **Bull Case ({bull['prob']}%):** {fmt_price(p_bull, cur)} ({fmt_signed_pct(bull_delta, 1)}) - {bull['assumption']}")
     md_lines.append(f"- **Weighted EV:** {fmt_price(ev_price, cur)} ({fmt_signed_pct(ev_upside, 1)}) | **R:R:** {rr_s}")
-    md_lines.extend(["", f"## 6. Tổng kết 8 Huyền thoại ({fmt_vi(avg_score, 1)}/10) & Phản đề Munger", ""])
-    for _, lname, _ in legend_order:
-        k = [x[0] for x in legend_order if x[1] == lname][0]
+
+    md_lines.extend(["", f"## 9. Bình luận Độc lập, 8 Huyền thoại ({fmt_vi(avg_score, 1)}/10) & Phản đề Munger", ""])
+    for ic_item in ind_comm:
+        md_lines.append(f"- **{ic_item.get('title')}:** {ic_item.get('body')}")
+    md_lines.append("")
+    for k, lname, _ in LEGEND_ORDER:
         md_lines.append(f"- **{lname} ({fmt_vi(legends[k]['score'], 1)}/10):** {legends[k]['verdict']}")
     md_lines.extend(["", "### Lý do KHÔNG NÊN MUA", ""])
     for x in (res.get("reasons_not_to_buy") or []):
@@ -1783,11 +2572,13 @@ def main():
     targets = sys.argv[1:]
     if not targets:
         targets = sorted(p.stem for p in RES_DIR.glob("*.json"))
+    live_prices = load_live_prices()
+    peer_catalog = load_peer_catalog()
     count = 0
     for slug in targets:
         if slug in PROTECTED_SLUGS:
             continue
-        render_one(slug)
+        render_one(slug, live_prices=live_prices, peer_catalog=peer_catalog)
         count += 1
     print(f"RENDERED={count}")
 

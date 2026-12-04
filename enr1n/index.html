@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -374,29 +355,29 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (XETRA: ENR1n)</div>
-      <div class="mpb-v"><span id="mpb-price">129,74 EUR</span><span id="mpb-chg" class="mpb-pill neg">-3,64 EUR / -2,73%</span></div>
-      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 133,38 EUR</div>
+      <div class="mpb-v"><span id="mpb-price">€129,74</span><span id="mpb-chg" class="mpb-pill neg">-€3,64 / -2,73%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: €133,38</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 16:46 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">16:46 CET · Trong phiên XETRA</div>
+      <div class="mpb-sub" id="mpb-session">XETRA · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
-      <div class="mpb-v" id="mpb-52w">110,92 EUR - 191,66 EUR</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 17:01 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-v" id="mpb-52w">€110,92 - €191,66</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 16:46 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
-      <div class="mpb-v" id="mpb-base">133,38 EUR (03/12/2026)</div>
+      <div class="mpb-v" id="mpb-base">€133,38 (03/12/2026)</div>
       <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: -2,7% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">ENR1n: €133,38 · Vốn hóa 113,49B EUR</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Công nghệ Năng lượng, Tua-bin Khí, Lưới điện HVDC &amp; Điện gió (Energy Tech &amp; Grid Infrastructure)</span> <span class="chip">8 Huyền thoại: 6,8/10</span> <span class="chip">EV Trọng số: €155,00 (+16,2%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 133,38 EUR / 113,49 tỷ EUR</span> <span class="chip">P/E Trailing / Forward: 29,38x / 15,01x</span> <span class="chip">Doanh thu FY26 / Tăng trưởng: 44,24 tỷ EUR (+23,0% YoY Q4)</span> <span class="chip">Dòng tiền OCF / FCF FY26: 9,96 tỷ EUR / 6,38 - 7,99 tỷ EUR</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">ENR1n: €129,74 · Vốn hóa 113,49B EUR</span> <span class="chip">Nhóm Lynch: Turnaround</span> <span class="chip">Sub-sector: Công nghệ Năng lượng, Tua-bin Khí, Lưới điện HVDC &amp; Điện gió (Energy Tech &amp; Grid Infrastructure)</span> <span class="chip">8 Huyền thoại: 6,8/10</span> <span class="chip">EV Trọng số: €155,00 (+19,5%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 133,38 EUR / 113,49 tỷ EUR</span> <span class="chip">P/E Trailing / Forward: 29,38x / 15,01x</span> <span class="chip">Doanh thu FY26 / Tăng trưởng: 44,24 tỷ EUR (+23,0% YoY Q4)</span> <span class="chip">Dòng tiền OCF / FCF FY26: 9,96 tỷ EUR / 6,38 - 7,99 tỷ EUR</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Siemens Energy là đại diện tiêu biểu cho nhóm Công nghệ Năng lượng và Hạ tầng Lưới điện châu Âu, sở hữu cấu trúc kinh doanh gần như soi gương với GE Vernova nhưng với lợi thế đặc thù tại mảng Grid Technologies (đặc biệt là công nghệ truyền tải điện một chiều cao áp HVDC phục vụ kết nối điện gió ngoài khơi Biển Bắc và truyền tải liên vùng). Động lực tăng trưởng kép đến từ: (1) làn sóng xây dựng trung tâm dữ liệu AI và điện khí hóa công nghiệp khiến nhu cầu tua-bin khí linh hoạt và máy biến áp vượt công suất cung ứng toàn cầu, và (2) khoản chi tiêu hàng trăm tỷ EUR của châu Âu để hiện đại hóa lưới truyền tải cũ kỹ. Theo kỷ luật phân tích Section 9, rủi ro cốt lõi của phân ngành này nằm ở hai thái cực đối lập nhau về chất lượng dòng tiền: mảng Gas Services (dịch vụ hậu mãi tua-bin) và Grid Technologies tạo ra biên lợi nhuận hai chữ số cùng dòng tiền đặt cọc dồi dào, trong khi mảng Điện gió Ngoài khơi (Siemens Gamesa) có chuỗi cung ứng phức tạp, hợp đồng kéo dài nhiều năm và dễ tổn thương trước lạm phát chi phí logistics biển. Ngoài ra, đặc thù tài chính của các nhà thầu thiết bị điện nặng là Current Ratio thường nằm dưới 1,0x (0,89x ở ENR.DE) do khoản mục tiền ứng trước của khách hàng nằm bên nợ ngắn hạn; nhà đầu tư phải theo dõi tốc độ chuyển hóa backlog và biên lợi nhuận thực giao hàng thay vì đánh đồng với rủi ro mất thanh khoản.</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>44,24B EUR</td><td><strong>100,0%</strong></td><td>23,0%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>9,85B EUR</td><td><strong>22,3%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>5,11B EUR</td><td><strong>11,5%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>3,78B EUR</td><td><strong>8,6%</strong></td><td>673,8%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>9,96B EUR / 6,38B EUR</td><td><strong>14,4%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị EUR)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','enr1n-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','enr1n-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>29,4x / 15,0x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>15,5x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Chất lượng phục hồi dòng máu lợi nhuận của Siemens Energy qua 4 năm tài khóa rất rõ nét và sạch hơn so với biến động kế toán của một số đối thủ: doanh thu tăng đều từ 31,12 tỷ EUR (FY23), 34,47 tỷ EUR (FY24), 39,08 tỷ EUR (FY25) lên 44,24 tỷ EUR (FY26). Lợi nhuận hoạt động (EBIT) xoay chiều mạnh mẽ từ -3,34 tỷ EUR (FY23) và -86 triệu EUR (FY24) lên +1,57 tỷ EUR (FY25) và +5,11 tỷ EUR (FY26), tương ứng biên EBIT 11,54%. Quan trọng hơn, biên EBIT cải thiện liên tục qua từng quý của FY26 (Q1: 9,10%, Q2: 10,09%, Q3: 13,02%, Q4: 13,24%), chứng tỏ sức bật đến từ hoạt động cốt lõi chứ không phải lãi một lần. Dòng tiền hoạt động OCF FY26 đạt 9,96 tỷ EUR (gấp 2,63 lần lợi nhuận ròng 3,78 tỷ EUR) nhờ thu tiền cọc dự án lớn và quản trị vốn lưu động chặt chẽ, dù CapEx đã tăng lên 1,97 tỷ EUR để mở rộng nhà máy lưới điện. Chỉ cần lưu ý tồn kho tăng từ 9,78 tỷ lên 12,08 tỷ EUR và phải thu tăng từ 7,57 tỷ lên 8,79 tỷ EUR để phục vụ giao hàng năm FY27.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>68,5%</strong> · Hàng tồn kho / Doanh thu: <strong>94,2%</strong> · Cường độ CapEx / OCF: <strong>38,4%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>175%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Với vốn hóa 113,49 tỷ EUR và giá trị doanh nghiệp 100,61 tỷ EUR, mô hình định giá chiết khấu dòng tiền của Siemens Energy nhạy cảm nhất với 3 biến số: (1) biên EBIT hợp nhất sau khi tính cả Siemens Gamesa, (2) mức độ giữ được dòng tiền cọc khi tăng trưởng đơn hàng hạ nhiệt, và (3) chi phí vốn WACC trong bối cảnh Beta cổ phiếu ở mức 1,865. Trên nền doanh thu FY26 là 44,24 tỷ EUR, với giả định tăng trưởng 11,0%/năm, biên EBIT duy trì 12,5%, thuế suất 26,0%, WACC 9,5% và P/E mục tiêu 18,0x, giá trị hợp lý của ENR.DE nằm quanh vùng 155 - 168 EUR/CP. Ngược lại, nếu kịch bản xấu khiến Siemens Gamesa lỗ trở lại làm biên EBIT hợp nhất rơi về 8,0% và hệ số định giá bị ép xuống 12x, giá cổ phiếu sẽ lùi về vùng 95 - 105 EUR/CP.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>03/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>10,43B EUR</td><td>16,0%</td><td>278,0M EUR (2,7%)</td><td class="text-pos">168,0M EUR</td><td>1,84B EUR</td><td>1,16B EUR</td></tr><tr><td><strong>12/2025</strong></td><td>9,68B EUR</td><td>21,6%</td><td>880,0M EUR (9,1%)</td><td class="text-pos">677,0M EUR</td><td>3,15B EUR</td><td>2,81B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>10,29B EUR</td><td>21,9%</td><td>1,04B EUR (10,1%)</td><td class="text-pos">766,0M EUR</td><td>2,08B EUR</td><td>1,72B EUR</td></tr><tr><td><strong>06/2026</strong></td><td>11,45B EUR</td><td>23,3%</td><td>1,49B EUR (13,0%)</td><td class="text-pos">1,08B EUR</td><td>2,52B EUR</td><td>2,11B EUR</td></tr><tr><td><strong>09/2026</strong></td><td>12,83B EUR</td><td>22,1%</td><td>1,70B EUR (13,2%)</td><td class="text-pos">1,26B EUR</td><td>2,20B EUR</td><td>1,35B EUR</td></tr></tbody>
+            <tbody><tr><td><strong>03/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>10,43B EUR</td><td>16,0%</td><td>278,0M EUR (2,7%)</td><td class="text-pos">168,0M EUR</td><td>1,84B EUR / -685,0M EUR</td><td>1,16B EUR</td></tr><tr><td><strong>12/2025</strong></td><td>9,68B EUR</td><td>21,6%</td><td>880,0M EUR (9,1%)</td><td class="text-pos">677,0M EUR</td><td>3,15B EUR / -347,0M EUR</td><td>2,81B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>10,29B EUR</td><td>21,9%</td><td>1,04B EUR (10,1%)</td><td class="text-pos">766,0M EUR</td><td>2,08B EUR / -364,0M EUR</td><td>1,72B EUR</td></tr><tr><td><strong>06/2026</strong></td><td>11,45B EUR</td><td>23,3%</td><td>1,49B EUR (13,0%)</td><td class="text-pos">1,08B EUR</td><td>2,52B EUR / -414,0M EUR</td><td>2,11B EUR</td></tr><tr><td><strong>09/2026</strong></td><td>12,83B EUR</td><td>22,1%</td><td>1,70B EUR (13,2%)</td><td class="text-pos">1,26B EUR</td><td>2,20B EUR / -845,0M EUR</td><td>1,35B EUR</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (EUR)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','enr1n-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','enr1n-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (EUR)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Thông báo công bố lãi ròng tại phân khúc Siemens Gamesa, nâng hướng dẫn biên lợi nhuận FY27 và tăng cường hoàn trả vốn cho cổ đông.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Các báo cáo quý năm FY2027 xác nhận biên EBIT duy trì trên 12% và cổ tức tiếp tục tăng trưởng từ nền FCF dồi dào.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Cảnh báo lợi nhuận từ bộ phận điện gió ngoài khơi hoặc tăng trưởng đơn hàng Grid Technologies chững lại dưới kỳ vọng.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-03T17:49:34</strong> (Reuters): Europe&#x27;s STOXX 600 ends slightly higher as defence, tech offset financials&#x27; slide</li><li><strong>2026-12-03T08:27:00</strong> (The Wall Street Journal): European Stock Indexes All Higher as AI Stocks Rally</li><li><strong>2026-12-02T10:30:00</strong> (The Wall Street Journal): Bipartisan Energy Bill Has Many Winners</li><li><strong>2026-12-02T09:30:01</strong> (Investing.com): Siemens Energy upgraded to Buy at Citi as gas risks look priced in; shares rise</li><li><strong>2026-11-29T10:08:01</strong> (Simply Wall St.): Siemens Energy And 2 More Grid Stocks To Watch</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Việc chuyển từ thế cần bảo lãnh tín dụng năm 2023 sang nắm giữ 11,16 tỷ EUR tiền mặt (Net Cash +8,18 tỷ EUR) ở cuối FY26 mang lại &#x27;khoảng trống cho sai số&#x27; rất lớn cho Siemens Energy trước mọi biến động bất ngờ của ngành điện gió. Dù vậy, Morgan Housel nhấn mạnh yếu tố tâm lý chịu đựng: một cổ phiếu có Beta 1,865 vừa giảm -30,4% từ đỉnh 191,66 EUR xuống 133,38 EUR vẫn có thể tiếp tục rung lắc mạnh 15% - 25% theo tin tức kinh tế Đức hoặc tin tức đơn lẻ của Siemens Gamesa, đòi hỏi nhà đầu tư phân bổ tỷ trọng hợp lý để không bị ép bán tháo ở vùng đáy.
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Công nghiệp &amp; Ô tô)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>ENR1n (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Siemens Energy AG</span></td><td>$119,73B</td><td>15,0x</td><td>15,5x</td><td>22,3%</td><td>11,5%</td><td>23,0%</td><td>36,9%</td><td><strong>6,8/10</strong></td></tr><tr><td><strong>BA</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Boeing Co.</span></td><td>$136,46B</td><td>83,2x</td><td>81,9x</td><td>9,4%</td><td>-0,3%</td><td>3,9%</td><td>N/A</td><td><strong>4,8/10</strong></td></tr><tr><td><strong>GD</strong><br/><span style='font-size:11.5px;color:var(--muted);'>General Dynamics</span></td><td>$101,24B</td><td>19,8x</td><td>15,4x</td><td>15,4%</td><td>10,4%</td><td>12,9%</td><td>18,0%</td><td><strong>7,6/10</strong></td></tr><tr><td><strong>AIR</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Airbus SE</span></td><td>$168,88B</td><td>23,5x</td><td>18,0x</td><td>16,7%</td><td>8,8%</td><td>-2,0%</td><td>23,5%</td><td><strong>6,8/10</strong></td></tr><tr><td><strong>DE</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Deere &amp; Company</span></td><td>$179,07B</td><td>25,1x</td><td>25,7x</td><td>26,1%</td><td>13,8%</td><td>-1,8%</td><td>17,9%</td><td><strong>6,6/10</strong></td></tr><tr><td><strong>ATCOb</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Atlas Copco AB (Class B)</span></td><td>$77,17B</td><td>22,4x</td><td>19,2x</td><td>42,1%</td><td>21,0%</td><td>15,1%</td><td>24,5%</td><td><strong>7,9/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','enr1n-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','enr1n-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>Cấu trúc quản trị hai tầng kiểu Đức (Vorstand - Ban điều hành và Aufsichtsrat - Hội đồng giám sát) của Siemens Energy hiện hoạt động ổn định dưới quyền CEO Dr. Christian Bruch (55 tuổi, Chủ tịch Ban điều hành, thu nhập 5,14 triệu EUR) và CFO Maria Ferraro (52 tuổi, 3,16 triệu EUR), cùng 4 thành viên Ban điều hành phụ trách các mảng kinh doanh và chuyển đổi vận hành là Tim Oliver Holt (56 tuổi, 3,13 triệu EUR), Karim Ahmed Amin Aly Khalil (48 tuổi, 3,35 triệu EUR), Vinod Mohan Philip (51 tuổi, 2,88 triệu EUR) và Anne-Laure Parrical de Chammard (43 tuổi, 2,99 triệu EUR). Nội bộ và các bên liên quan nắm giữ 8,11% cổ phần (bao gồm phần sở hữu còn lại từ hệ sinh thái Siemens AG/Siemens Pension-Trust). Sau giai đoạn tạm ngưng chia cổ tức để tái cấu trúc, công ty đã khôi phục chính sách cổ tức với tỷ suất 0,56% (payout 16,02%), cân bằng hợp lý giữa hoàn trả vốn cho cổ đông và giữ lại tiền mặt tài trợ mở rộng nhà máy lưới điện.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Dr. Christian  Bruch</strong></td><td>CEO, President, Chief Sustainability Officer &amp; Chairman of Executive Board</td><td>55</td><td>5,1M EUR</td></tr><tr><td><strong>Ms. Maria  Ferraro</strong></td><td>CFO &amp; Member of Executive Board</td><td>52</td><td>3,2M EUR</td></tr><tr><td><strong>Mr. Tim Oliver Holt</strong></td><td>Member of the Executive Board</td><td>56</td><td>3,1M EUR</td></tr><tr><td><strong>Mr. Karim Ahmed Amin Aly Khalil</strong></td><td>Member of the Executive Board</td><td>48</td><td>3,4M EUR</td></tr><tr><td><strong>Mr. Vinod Mohan Philip</strong></td><td>Member of the Executive Board</td><td>51</td><td>2,9M EUR</td></tr><tr><td><strong>Ms. Anne-Laure Parrical de Chammard</strong></td><td>Member of the Executive Board</td><td>43</td><td>3,0M EUR</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T17:49:34</strong> (Reuters): Europe&#x27;s STOXX 600 ends slightly higher as defence, tech offset financials&#x27; slide</li><li><strong>2026-12-03T08:27:00</strong> (The Wall Street Journal): European Stock Indexes All Higher as AI Stocks Rally</li><li><strong>2026-12-02T10:30:00</strong> (The Wall Street Journal): Bipartisan Energy Bill Has Many Winners</li><li><strong>2026-12-02T09:30:01</strong> (Investing.com): Siemens Energy upgraded to Buy at Citi as gas risks look priced in; shares rise</li><li><strong>2026-11-29T10:08:01</strong> (Simply Wall St.): Siemens Energy And 2 More Grid Stocks To Watch</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 56,00%; Tỷ lệ chi trả lợi nhuận (Payout Ratio): 16,0%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 850,85M cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 8,11% (bao gồm cổ phần liên kết Siemens).</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Di sản rủi ro Siemens Gamesa: Dù đã kiểm soát phần lớn thiệt hại năm 2023, m...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Di sản rủi ro Siemens Gamesa: Dù đã kiểm soát phần lớn thiệt hại năm 2023, mảng điện gió ngoài khơi vẫn có lịch sử rủi ro kỹ thuật và đội chi phí thi công khó lường.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Biến động giá cực mạnh (Beta 1,865): Cổ phiếu từng giảm hơn 30% từ đỉnh 191,...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Biến động giá cực mạnh (Beta 1,865): Cổ phiếu từng giảm hơn 30% từ đỉnh 191,66 EUR và có thể tiếp tục chịu áp lực nếu kinh tế Đức/EU giảm tốc hoặc lãi suất neo cao.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Rủi ro chu kỳ đơn hàng và tiền cọc: Dòng tiền OCF 9,96 tỷ EUR phụ thuộc lớn ...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Rủi ro chu kỳ đơn hàng và tiền cọc: Dòng tiền OCF 9,96 tỷ EUR phụ thuộc lớn vào tiền ứng trước cho hợp đồng dài hạn (Current Ratio chỉ 0,89x), sẽ chậm lại nếu chu kỳ đầu tư hạ tầng điện bão hòa.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Chiết khấu châu Âu kéo dài: Khoảng cách định giá so với GE Vernova (15x vs 3...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Chiết khấu châu Âu kéo dài: Khoảng cách định giá so với GE Vernova (15x vs 32,6x) có thể tồn tại lâu hơn dự kiến do dòng tiền toàn cầu ưu tiên sàn NYSE và các chính sách thuế quan bảo hộ của Mỹ.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 Siemens Gamesa công bố thêm các khoản lỗ dự phòng chất lượng hoặc phạt chậm ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Siemens Gamesa công bố thêm các khoản lỗ dự phòng chất lượng hoặc phạt chậm tiến độ dự án ngoài khơi vượt 500 triệu EUR/năm.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Biên lợi nhuận hoạt động hợp nhất trượt xuống dưới ngưỡng 9,5% trong hai quý...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Biên lợi nhuận hoạt động hợp nhất trượt xuống dưới ngưỡng 9,5% trong hai quý liên tiếp do áp lực chi phí nguyên liệu hoặc cạnh tranh giá.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','enr1n-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','enr1n-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Sở hữu định chế đạt 57,56% tổng vốn (62,64% lượng cổ phiếu tự do) qua 865 tổ chức, kết hợp 8,11% cổ phần nội bộ/liên kết tạo nền tảng cổ đông ổn định tại sàn Frankfurt</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Định giá theo DCF 5 năm trên nền doanh thu FY26 là 44,24 tỷ EUR (tăng trưởng 11,0%/năm, biên EBIT chuẩn hóa 12,5%, thuế suất 26%, WACC 9,5%, tăng trưởng dài hạn 2,5%, cộng tiền mặt ròng 8,18 tỷ EUR trên 850,85 triệu CP), đối chiếu với hệ số Forward P/E mục tiêu 18,0x và mức chiết khấu cấu trúc so với GE Vernova.</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 8,18B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>12,5%</strong></td><td><strong>€88,49</strong></td><td class="text-neg">-31,8%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $11,16B / Nợ $2,98B (Current Ratio 0,89x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>9,4%</strong></td><td><strong>€51,97</strong></td><td class="text-neg">-59,9%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $11,16B / Nợ $2,98B (Current Ratio 0,89x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>6,9%</strong></td><td><strong>€30,25</strong></td><td class="text-neg">-76,7%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $11,16B / Nợ $2,98B (Current Ratio 0,89x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€98,00</span><span class="scen-delta">-26,5% vs. €133,38</span></div>
+            <div class="scen-price-row"><span class="scen-price">€98,00</span><span class="scen-delta">-24,5% vs. €129,74</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Kinh tế châu Âu suy yếu kèm phát sinh thêm chi phí sửa lỗi hoặc chậm tiến độ tại Siemens Gamesa kéo biên EBIT hợp nhất lùi từ 11,5% về vùng 8,5%, trong khi lo ngại chu kỳ đầu tư hạ tầng AI hạ nhiệt ép Forward P/E xuống vùng 11x - 12x (tiệm cận mục tiêu thấp 100 EUR của giới phân tích).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo lợi nhuận từ bộ phận điện gió ngoài khơi hoặc tăng trưởng đơn hàng Grid Technologies chững lại dưới kỳ vọng.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT quý rơi xuống dưới 9,0% hoặc có thông báo tăng dự phòng bảo hành Siemens Gamesa.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€162,00</span><span class="scen-delta">+21,5% vs. €133,38</span></div>
+            <div class="scen-price-row"><span class="scen-price">€162,00</span><span class="scen-delta">+24,9% vs. €129,74</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Grid Technologies và Gas Services duy trì đà tăng trưởng doanh thu 10% - 12%/năm với biên EBIT hợp nhất ổn định quanh 12,0% - 12,5%, Siemens Gamesa tiến sát điểm hòa vốn, giúp cổ phiếu tái định giá từ mức Forward P/E 15,0x hiện tại lên 18,0x (vẫn chiết khấu thận trọng hơn mục tiêu trung bình 191,78 EUR của giới phân tích).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Các báo cáo quý năm FY2027 xác nhận biên EBIT duy trì trên 12% và cổ tức tiếp tục tăng trưởng từ nền FCF dồi dào.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu tiến sát 49 tỷ EUR kèm dòng tiền FCF duy trì trên 4 - 5 tỷ EUR/năm.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€198,00</span><span class="scen-delta">+48,4% vs. €133,38</span></div>
+            <div class="scen-price-row"><span class="scen-price">€198,00</span><span class="scen-delta">+52,6% vs. €129,74</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Siemens Gamesa chính thức có lãi trở lại, siêu chu kỳ lưới điện HVDC và đơn hàng tua-bin khí cho trung tâm dữ liệu toàn cầu đẩy biên EBIT hợp nhất vượt 13,5%, thu hẹp khoảng cách định giá với GE Vernova và đưa hệ số định giá lên 20x - 21x (tiệm cận mục tiêu trung vị 200 EUR).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Thông báo công bố lãi ròng tại phân khúc Siemens Gamesa, nâng hướng dẫn biên lợi nhuận FY27 và tăng cường hoàn trả vốn cho cổ đông.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Cả 4 mảng kinh doanh đồng loạt có EBIT dương và biên EBIT hợp nhất vượt 13,5%.</div>
@@ -692,13 +802,13 @@
               <span>25% × €98,00 + 50% × €162,00 + 25% × €198,00</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. €133,38</small>
-              <strong class="text-pos">+16,2%</strong>
-              <span>Base Upside: +21,5% | Bear Downside: -26,5%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. €129,74</small>
+              <strong class="text-pos">+19,5%</strong>
+              <span>Base Upside: +24,9% | Bear Downside: -24,5%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,81x</strong>
+              <strong>1,02x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>Siemens Energy (ENR.DE) mang lại phương án tiếp cận siêu chu kỳ lưới điện và tua-bin khí với mức định giá hấp dẫn hơn hẳn so với các đối thủ Mỹ: doanh thu 44,24 tỷ EUR, biên EBIT 11,54% (riêng Q4/FY26 đạt 13,24%), tiền mặt ròng 8,18 tỷ EUR nhưng giao dịch ở Forward P/E chỉ 15,01x và EV/EBITDA 15,52x sau nhịp điều chỉnh -30,4% từ đỉnh. Điểm trừ duy nhất cần tiếp tục kiểm chứng là khả năng duy trì kỷ luật vận hành không phát sinh lỗ mới tại Siemens Gamesa và sức chịu đựng trước biến động Beta 1,865 của thị trường chứng khoán châu Âu. Đây là lựa chọn Turnaround kết hợp giá trị hợp lý để tích lũy từng phần trong vùng 115 - 135 EUR.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Di sản rủi ro Siemens Gamesa: Dù đã kiểm soát phần lớn thiệt hại năm 2023, mảng điện gió ngoài khơi vẫn có lịch sử rủi ro kỹ thuật và đội chi phí thi công khó lường.</p></div>
+        </div>
         <p>Siemens Energy (ENR.DE) mang lại phương án tiếp cận siêu chu kỳ lưới điện và tua-bin khí với mức định giá hấp dẫn hơn hẳn so với các đối thủ Mỹ: doanh thu 44,24 tỷ EUR, biên EBIT 11,54% (riêng Q4/FY26 đạt 13,24%), tiền mặt ròng 8,18 tỷ EUR nhưng giao dịch ở Forward P/E chỉ 15,01x và EV/EBITDA 15,52x sau nhịp điều chỉnh -30,4% từ đỉnh. Điểm trừ duy nhất cần tiếp tục kiểm chứng là khả năng duy trì kỷ luật vận hành không phát sinh lỗ mới tại Siemens Gamesa và sức chịu đựng trước biến động Beta 1,865 của thị trường chứng khoán châu Âu. Đây là lựa chọn Turnaround kết hợp giá trị hợp lý để tích lũy từng phần trong vùng 115 - 135 EUR.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,8/10)</h4>
             </div>
             <div class="actions">
@@ -789,7 +903,7 @@
   </div>
 
   <script>
-    const D = {"slug": "enr1n", "symbol": "ENR1n", "currency": "EUR", "finCurrency": "EUR", "price": 133.38, "quarters": [{"label": "03/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 10428000000.0, "oi": 278000000.0, "ni": 168000000.0, "ocf": 1842000000.0, "fcf": 1157000000.0}, {"label": "12/2025", "rev": 9675000000.0, "oi": 880000000.0, "ni": 677000000.0, "ocf": 3154000000.0, "fcf": 2807000000.0}, {"label": "03/2026", "rev": 10294000000.0, "oi": 1039000000.0, "ni": 766000000.0, "ocf": 2080000000.0, "fcf": 1716000000.0}, {"label": "06/2026", "rev": 11447000000.0, "oi": 1490000000.0, "ni": 1083000000.0, "ocf": 2525000000.0, "fcf": 2111000000.0}, {"label": "09/2026", "rev": 12826000000.0, "oi": 1698000000.0, "ni": 1257000000.0, "ocf": 2199000000.0, "fcf": 1354000000.0}], "annuals": [{"label": "FY23", "rev": 31119000000.0, "fcf": 394000000.0, "cash": 4588000000.0, "debt": 4781000000.0}, {"label": "FY24", "rev": 34465000000.0, "fcf": 1375000000.0, "cash": 6363000000.0, "debt": 3766000000.0}, {"label": "FY25", "rev": 39077000000.0, "fcf": 4097000000.0, "cash": 9162000000.0, "debt": 3966000000.0}, {"label": "FY26", "rev": 44243000000.0, "fcf": 7988000000.0, "cash": 11156000000.0, "debt": 2975000000.0}], "holders": [{"name": "Scopus Asset Management,", "pct": 0.01, "chg": -66.93}, {"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 1.38}, {"name": "Gamma Investing LLC", "pct": 0.0, "chg": 0.0}, {"name": "Generali Investments Cee", "pct": 0.0, "chg": 0.0}, {"name": "Main Street Group, Ltd", "pct": 0.0, "chg": 0.0}, {"name": "DRW Securities, LLC", "pct": 0.0, "chg": 300.73}], "instPctStr": "57,56% (62,64% free-float, 865 tổ chức)", "insiderPctStr": "8,11% (bao gồm cổ phần liên kết Siemens)", "scenarios": {"price": 133.38, "bear": {"price": 98.0, "prob": 25}, "base": {"price": 162.0, "prob": 50}, "bull": {"price": 198.0, "prob": 25}, "ev": 155.0, "upside": 16.2}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.8, "simDefaults": {"price": 133.38, "shares": 850.85, "rev": 44.24, "growth": 11.0, "ebit": 12.5, "tax": 26.0, "pe": 18.0, "wacc": 9.5, "termG": 2.5, "netCash": 8.18, "fxToTrade": 1.0, "bearPrice": 98.0, "basePrice": 162.0, "bullPrice": 198.0}};
+    const D = {"slug": "enr1n", "symbol": "ENR1n", "currency": "EUR", "finCurrency": "EUR", "price": 129.74, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 44243001344.0}, {"label": "Lợi nhuận Gộp", "val": 9848049669.160961}, {"label": "EBIT Hoạt động", "val": 5106084785.11104}, {"label": "Lợi nhuận Ròng", "val": 3783219044.9254403}, {"label": "Dòng tiền FCF", "val": 6375875072.0}], "quarters": [{"label": "03/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 10428000000.0, "gp": 1667000000.0, "oi": 278000000.0, "ni": 168000000.0, "ocf": 1842000000.0, "fcf": 1157000000.0}, {"label": "12/2025", "rev": 9675000000.0, "gp": 2093000000.0, "oi": 880000000.0, "ni": 677000000.0, "ocf": 3154000000.0, "fcf": 2807000000.0}, {"label": "03/2026", "rev": 10294000000.0, "gp": 2257000000.0, "oi": 1039000000.0, "ni": 766000000.0, "ocf": 2080000000.0, "fcf": 1716000000.0}, {"label": "06/2026", "rev": 11447000000.0, "gp": 2669000000.0, "oi": 1490000000.0, "ni": 1083000000.0, "ocf": 2525000000.0, "fcf": 2111000000.0}, {"label": "09/2026", "rev": 12826000000.0, "gp": 2829000000.0, "oi": 1698000000.0, "ni": 1257000000.0, "ocf": 2199000000.0, "fcf": 1354000000.0}], "annuals": [{"label": "FY23", "rev": 31119000000.0, "fcf": 394000000.0, "cash": 4588000000.0, "debt": 4781000000.0}, {"label": "FY24", "rev": 34465000000.0, "fcf": 1375000000.0, "cash": 6363000000.0, "debt": 3766000000.0}, {"label": "FY25", "rev": 39077000000.0, "fcf": 4097000000.0, "cash": 9162000000.0, "debt": 3966000000.0}, {"label": "FY26", "rev": 44243000000.0, "fcf": 7988000000.0, "cash": 11156000000.0, "debt": 2975000000.0}], "peers": [{"symbol": "ENR1n", "isTarget": true, "pe": 15.0, "ebitMargin": 11.5, "roe": 36.9}, {"symbol": "BA", "isTarget": false, "pe": 83.2, "ebitMargin": -0.3, "roe": null}, {"symbol": "GD", "isTarget": false, "pe": 19.8, "ebitMargin": 10.4, "roe": 18.0}, {"symbol": "AIR", "isTarget": false, "pe": 23.5, "ebitMargin": 8.8, "roe": 23.5}, {"symbol": "DE", "isTarget": false, "pe": 25.1, "ebitMargin": 13.8, "roe": 17.9}, {"symbol": "ATCOb", "isTarget": false, "pe": 22.4, "ebitMargin": 21.0, "roe": 24.5}], "risks": [{"idx": 1, "title": "Di sản rủi ro Siemens Gamesa: Dù đã kiểm soát phần lớn thiệt hại năm 2023, m...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Biến động giá cực mạnh (Beta 1,865): Cổ phiếu từng giảm hơn 30% từ đỉnh 191,...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Rủi ro chu kỳ đơn hàng và tiền cọc: Dòng tiền OCF 9,96 tỷ EUR phụ thuộc lớn ...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Chiết khấu châu Âu kéo dài: Khoảng cách định giá so với GE Vernova (15x vs 3...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "Siemens Gamesa công bố thêm các khoản lỗ dự phòng chất lượng hoặc phạt chậm ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Biên lợi nhuận hoạt động hợp nhất trượt xuống dưới ngưỡng 9,5% trong hai quý...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Scopus Asset Management,", "pct": 0.01, "chg": -66.93}, {"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 1.38}, {"name": "Gamma Investing LLC", "pct": 0.0, "chg": 0.0}, {"name": "Generali Investments Cee", "pct": 0.0, "chg": 0.0}, {"name": "Main Street Group, Ltd", "pct": 0.0, "chg": 0.0}, {"name": "DRW Securities, LLC", "pct": 0.0, "chg": 300.73}], "instPctStr": "57,56% (62,64% free-float, 865 tổ chức)", "insiderPctStr": "8,11% (bao gồm cổ phần liên kết Siemens)", "scenarios": {"price": 129.74, "bear": {"price": 98.0, "prob": 25}, "base": {"price": 162.0, "prob": 50}, "bull": {"price": 198.0, "prob": 25}, "ev": 155.0, "upside": 19.5}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.0}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 6.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 6.8, "simDefaults": {"price": 129.74, "shares": 850.85, "rev": 44.24, "growth": 11.0, "ebit": 12.5, "tax": 26.0, "pe": 18.0, "wacc": 9.5, "termG": 2.5, "netCash": 8.18, "fxToTrade": 1.0, "bearPrice": 98.0, "basePrice": 162.0, "bullPrice": 198.0}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -839,6 +953,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -857,14 +1011,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -894,6 +1101,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -968,7 +1247,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -976,8 +1255,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1022,38 +1305,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1068,6 +1378,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {

@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -374,29 +355,29 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (XETRA: LHAG)</div>
-      <div class="mpb-v"><span id="mpb-price">8,90 EUR</span><span id="mpb-chg" class="mpb-pill pos">+0,05 EUR / +0,54%</span></div>
-      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 8,85 EUR</div>
+      <div class="mpb-v"><span id="mpb-price">€8,90</span><span id="mpb-chg" class="mpb-pill pos">+€0,048 / +0,54%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: €8,85</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 16:46 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">16:46 CET · Trong phiên XETRA</div>
+      <div class="mpb-sub" id="mpb-session">XETRA · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
-      <div class="mpb-v" id="mpb-52w">6,94 EUR - 10,29 EUR</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 17:01 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-v" id="mpb-52w">€6,94 - €10,29</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 16:46 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
-      <div class="mpb-v" id="mpb-base">8,85 EUR (03/12/2026)</div>
+      <div class="mpb-v" id="mpb-base">€8,85 (03/12/2026)</div>
       <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +0,5% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">LHAG: €8,85 · Vốn hóa 10,64B EUR</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Hàng không Mạng lưới Truyền thống, Vận tải Hàng hóa &amp; Bảo dưỡng MRO (Legacy Network Carrier, Cargo &amp; MRO)</span> <span class="chip">8 Huyền thoại: 5,4/10</span> <span class="chip">EV Trọng số: €9,38 (+6,0%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 8,85 EUR / 10,64 tỷ EUR</span> <span class="chip">P/E Trailing / Forward: 11,20x / 7,15x</span> <span class="chip">Doanh thu TTM / Biên EBIT TTM: 42,14 tỷ EUR / 2,89%</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 7,69% / 1,50%</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">LHAG: €8,90 · Vốn hóa 10,64B EUR</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Hàng không Mạng lưới Truyền thống, Vận tải Hàng hóa &amp; Bảo dưỡng MRO (Legacy Network Carrier, Cargo &amp; MRO)</span> <span class="chip">8 Huyền thoại: 5,4/10</span> <span class="chip">EV Trọng số: €9,38 (+5,4%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 8,85 EUR / 10,64 tỷ EUR</span> <span class="chip">P/E Trailing / Forward: 11,20x / 7,15x</span> <span class="chip">Doanh thu TTM / Biên EBIT TTM: 42,14 tỷ EUR / 2,89%</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 7,69% / 1,50%</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Phân ngành Hàng không Mạng lưới Truyền thống (Legacy Network Carrier) tại châu Âu là một trong những mô hình kinh doanh khắc nghiệt nhất về cấu trúc chi phí cố định và quan hệ lao động. Không giống các hãng giá rẻ điểm-tới-điểm (Ryanair, Wizz Air) có thể linh hoạt đóng mở đường bay và thuê lao động theo thị trường tự do, Lufthansa phải duy trì mô hình trục-nan (hub-and-spoke) đắt đỏ tại Frankfurt, Munich, Zurich, Vienna và Brussels, đồng thời đối mặt với sức mạnh mặc cả cực lớn từ các công đoàn phi công, tiếp viên và nhân viên mặt đất Đức. Do đó, các chỉ số sống còn theo Section 9 bao gồm: chênh lệch RASM trừ CASM ex-fuel, hệ số lấp đầy (Load Factor), tỷ lệ phòng ngừa giá nhiên liệu (Fuel Hedging), tổng nợ gộp gồm nợ thuê máy bay (Net Debt/EBITDAR) và tốc độ đốt tiền mặt qua chu kỳ CapEx đổi mới đội bay 737 chiếc. Điểm neo giữ giá trị chiến lược độc nhất của Lufthansa nằm ở Lufthansa Technik (mảng MRO toàn cầu) và Lufthansa Cargo - hai đơn vị giúp tập đoàn giữ vị thế trung tâm kỹ thuật hàng không châu Âu ngay cả khi thương hiệu chở khách Lufthansa Airlines vật lộn tái cơ cấu và hấp thụ thương vụ ITA Airways.</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>42,14B EUR</td><td><strong>100,0%</strong></td><td>9,3%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>7,46B EUR</td><td><strong>17,7%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>1,22B EUR</td><td><strong>2,9%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>960,8M EUR</td><td><strong>2,3%</strong></td><td>29,6%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>3,51B EUR / -4,89B EUR</td><td><strong>-11,6%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị EUR)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','lhag-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','lhag-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>11,2x / 7,2x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>5,1x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Chuỗi báo cáo năm FY2022 - FY2025 cho thấy doanh thu phục hồi liên tục từ 30,90 tỷ EUR (FY22) -&gt; 35,44 tỷ EUR (FY23) -&gt; 37,58 tỷ EUR (FY24) -&gt; 39,60 tỷ EUR (FY25) và đạt 42,14 tỷ EUR TTM (+9,3% YoY). Thế nhưng, chất lượng chuyển hóa lợi nhuận đang đi xuống đáng kể: biên EBIT trượt dốc từ 6,39% (FY23: 2,27 tỷ EUR) xuống 4,07% (FY24: 1,53 tỷ EUR), 4,04% (FY25: 1,60 tỷ EUR) và chỉ còn 2,89% TTM (tổng 4 quý đạt 1,59 tỷ EUR nhờ Q3/26 đạt 1,28 tỷ EUR gánh cho Q1/26 lỗ -420 triệu EUR). Về dòng tiền, OCF TTM đạt 3,51 tỷ EUR (với Q1/26 thu trước tiền vé mùa hè lên tới 2,08 tỷ EUR), nhưng CapEx 4 quý gần nhất phình lên 5,26 tỷ EUR (sau 4,48 tỷ EUR ở FY25) khiến FCF 4 quý âm -1,75 tỷ EUR và chỉ số FCF TTM báo cáo ở mức -4,89 tỷ EUR. Cổ tức 3,85% (Payout 41,04%) hiện được chi trả bằng cách tăng nợ ròng chứ chưa được hậu thuẫn bởi FCF dương.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>46,9%</strong> · Hàng tồn kho / Doanh thu: <strong>14,9%</strong> · Cường độ CapEx / OCF: <strong>95,7%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>91%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Khi FCF TTM đang âm (-4,89 tỷ EUR báo cáo hoặc -1,75 tỷ EUR theo chuỗi CapEx quý) do pha đầu tư thay thế máy bay thân rộng và thân hẹp, mọi mô hình DCF cho Lufthansa đều cực kỳ nhạy cảm với giả định biên EBIT chuẩn hóa và mức CapEx duy trì sau năm 2027. Trong mô hình tham chiếu (doanh thu nền 42,14 tỷ EUR, tăng trưởng 4,5%/năm, biên EBIT chuẩn hóa 4,2%, thuế suất 25%, WACC 9,5%, P/E mục tiêu 8,5x, nợ ròng 5,89 tỷ EUR), chỉ cần biên EBIT thực tế kẹt dưới 3,0% do đình công mới hoặc CapEx tiếp tục vượt 4,5 tỷ EUR/năm, giá trị nội tại cho cổ đông sẽ trượt thẳng về vùng 6,0 - 6,8 EUR/CP vì đòn bẩy nợ ròng 5,89 tỷ EUR khuếch đại toàn bộ sụt giảm EV lên vốn chủ sở hữu.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>11,20B EUR</td><td>18,5%</td><td>1,19B EUR (10,6%)</td><td class="text-pos">966,0M EUR</td><td>1,11B EUR</td><td>414,0M EUR</td></tr><tr><td><strong>12/2025</strong></td><td>9,95B EUR</td><td>14,4%</td><td>387,0M EUR (3,9%)</td><td class="text-pos">246,0M EUR</td><td>98,0M EUR</td><td>-1,89B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>8,75B EUR</td><td>3,6%</td><td>-420,0M EUR (-4,8%)</td><td class="text-neg">-665,0M EUR</td><td>2,08B EUR</td><td>965,0M EUR</td></tr><tr><td><strong>06/2026</strong></td><td>11,14B EUR</td><td>10,0%</td><td>344,0M EUR (3,1%)</td><td class="text-pos">123,0M EUR</td><td>181,0M EUR</td><td>-874,0M EUR</td></tr><tr><td><strong>09/2026</strong></td><td>12,24B EUR</td><td>16,9%</td><td>1,28B EUR (10,4%)</td><td class="text-pos">1,26B EUR</td><td>1,15B EUR</td><td>49,0M EUR</td></tr></tbody>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>11,20B EUR</td><td>18,5%</td><td>1,19B EUR (10,6%)</td><td class="text-pos">966,0M EUR</td><td>1,11B EUR / -694,0M EUR</td><td>414,0M EUR</td></tr><tr><td><strong>12/2025</strong></td><td>9,95B EUR</td><td>14,4%</td><td>387,0M EUR (3,9%)</td><td class="text-pos">246,0M EUR</td><td>98,0M EUR / -1,99B EUR</td><td>-1,89B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>8,75B EUR</td><td>3,6%</td><td>-420,0M EUR (-4,8%)</td><td class="text-neg">-665,0M EUR</td><td>2,08B EUR / -1,12B EUR</td><td>965,0M EUR</td></tr><tr><td><strong>06/2026</strong></td><td>11,14B EUR</td><td>10,0%</td><td>344,0M EUR (3,1%)</td><td class="text-pos">123,0M EUR</td><td>181,0M EUR / -1,05B EUR</td><td>-874,0M EUR</td></tr><tr><td><strong>09/2026</strong></td><td>12,24B EUR</td><td>16,9%</td><td>1,28B EUR (10,4%)</td><td class="text-pos">1,26B EUR</td><td>1,15B EUR / -1,10B EUR</td><td>49,0M EUR</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (EUR)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','lhag-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','lhag-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (EUR)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Công bố thương vụ chiến lược tại Lufthansa Technik hoặc nâng mạnh hướng dẫn FCF năm 2027 - 2028.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Lộ trình bàn giao máy bay mới từ Airbus/Boeing bớt trễ hẹn, giảm chi phí bảo trì máy bay cũ và kết quả Q2 - Q3/2027 xác nhận cải thiện CASM ex-fuel.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Cảnh báo hạ dự báo EBIT cả năm, đình công kéo dài của phi công/mặt đất hoặc phát sinh thua lỗ ngoài dự kiến từ ITA Airways.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-03T14:18:45</strong> (Simply Wall St.): What Could Airbus (ENXTPA:AIR) Learn From The Proposed A220 Lease Transfer?</li><li><strong>2026-12-02T14:30:00</strong> (Proactive): Citi sees increasingly bearish positioning in European airlines, with Wizz still most shorted</li><li><strong>2026-12-01T16:00:00</strong> (Proactive): JP Morgan favours airlines over logistics as supply risks return</li><li><strong>2026-12-01T08:56:20</strong> (Investing.com): JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook</li><li><strong>2026-11-30T13:46:52</strong> (FreightWaves): Lufthansa rents Poste Italiane cargo jets to serve Israel market</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Xác suất phá sản trong ngắn hạn của Lufthansa thấp nhờ quy mô 42,14 tỷ EUR doanh thu, vai trò hạ tầng thiết yếu của nước Đức và kho đệm thanh khoản 9,17 tỷ EUR. Tuy nhiên, dư địa sai số (margin for error) cho cổ đông nhỏ lẻ lại khá hẹp vì FCF TTM âm, cổ phiếu từng có lịch sử pha loãng lớn trong đại dịch và biến động tâm lý dữ dội quanh tin tức đình công hay khuyến nghị hạ bậc từ các ngân hàng lớn (như JPMorgan ngày 01/12/2026). Chỉ những nhà đầu tư chịu được giai đoạn đi ngang kéo dài và biến động 25% - 35% mới phù hợp nắm giữ vị thế tỷ trọng nhỏ.
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Hàng không)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>LHAG (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Deutsche Lufthansa AG</span></td><td>$11,22B</td><td>7,2x</td><td>5,1x</td><td>17,7%</td><td>2,9%</td><td>9,3%</td><td>7,7%</td><td><strong>5,4/10</strong></td></tr><tr><td><strong>AAL</strong><br/><span style='font-size:11.5px;color:var(--muted);'>American Airlines Group</span></td><td>$8,23B</td><td>11,2x</td><td>10,8x</td><td>20,8%</td><td>1,8%</td><td>19,3%</td><td>N/A</td><td><strong>4,0/10</strong></td></tr><tr><td><strong>RYAAY</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Ryanair Holdings (ADR)</span></td><td>$28,98B</td><td>13,2x</td><td>8,1x</td><td>27,2%</td><td>12,1%</td><td>4,0%</td><td>17,3%</td><td><strong>7,9/10</strong></td></tr><tr><td><strong>UAL</strong><br/><span style='font-size:11.5px;color:var(--muted);'>United Airlines Holdings</span></td><td>$35,27B</td><td>9,0x</td><td>7,7x</td><td>30,9%</td><td>6,5%</td><td>17,4%</td><td>22,3%</td><td><strong>6,2/10</strong></td></tr><tr><td><strong>DAL</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Delta Air Lines</span></td><td>$55,20B</td><td>11,3x</td><td>9,4x</td><td>17,9%</td><td>7,3%</td><td>21,1%</td><td>15,9%</td><td><strong>6,0/10</strong></td></tr><tr><td><strong>NAS</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Norwegian Air Shuttle</span></td><td>$1,26B</td><td>9,2x</td><td>5,9x</td><td>17,9%</td><td>4,3%</td><td>4,0%</td><td>10,7%</td><td><strong>5,4/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','lhag-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','lhag-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>Cơ cấu quản trị hai tầng kiểu Đức của Lufthansa đặt trọng tâm vào CEO Carsten Spohr (59 tuổi, gắn bó lâu năm và nhận tổng thù lao 5,12 triệu EUR) cùng CFO Dr. Till Streichert (52 tuổi, 3,75 triệu EUR) và CTO Grazia Vittadini (56 tuổi, 2,58 triệu EUR). Trong bảng cổ đông theo raw_yf, tỷ lệ nắm giữ của cổ đông nội bộ/chiến lược (insiders) đạt 20,04% (phản ánh vị thế cổ đông mỏ neo lớn tại Đức), giúp tạo đối trọng giám sát kỷ luật phân bổ vốn bên cạnh 305 định chế nắm 29,77%. Điểm tích cực là ban lãnh đạo duy trì chính sách cổ tức tiền mặt (lợi suất 3,85%, payout 41,04%) và tránh mở rộng ồ ạt bằng nợ mới cho các đường bay kém hiệu quả; điểm trừ là áp lực chính trị và công đoàn tại Đức hạn chế tốc độ sa thải nhân sự và linh hoạt đóng tuyến, trong khi việc hấp thụ ITA Airways đòi hỏi nhiều nguồn lực quản trị.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Mr. Carsten  Spohr</strong></td><td>Chairman of the Executive Board &amp; CEO</td><td>59</td><td>5,1M EUR</td></tr><tr><td><strong>Dr. Till  Streichert</strong></td><td>CFO &amp; Member of Executive Board</td><td>52</td><td>3,7M EUR</td></tr><tr><td><strong>Dr. Michael  Niggemann</strong></td><td>Chief HR &amp; Legal Officer and Member of the Executive Board</td><td>51</td><td>2,3M EUR</td></tr><tr><td><strong>Mr. Dieter  Vranckx</strong></td><td>Chief Commercial Officer &amp; Member of Management Board</td><td>52</td><td>2,6M EUR</td></tr><tr><td><strong>Ms. Grazia  Vittadini</strong></td><td>CTO &amp; Member of the Executive Board</td><td>56</td><td>2,6M EUR</td></tr><tr><td><strong>Mr. Marc-Dominic  Nettesheim</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T14:18:45</strong> (Simply Wall St.): What Could Airbus (ENXTPA:AIR) Learn From The Proposed A220 Lease Transfer?</li><li><strong>2026-12-02T14:30:00</strong> (Proactive): Citi sees increasingly bearish positioning in European airlines, with Wizz still most shorted</li><li><strong>2026-12-01T16:00:00</strong> (Proactive): JP Morgan favours airlines over logistics as supply risks return</li><li><strong>2026-12-01T08:56:20</strong> (Investing.com): JPMorgan cuts Lufthansa, sees Maersk most at risk in 2027 Europe transport outlook</li><li><strong>2026-11-30T13:46:52</strong> (FreightWaves): Lufthansa rents Poste Italiane cargo jets to serve Israel market</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 385,00%; Tỷ lệ chi trả lợi nhuận (Payout Ratio): 41,0%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 1,20B cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 20,04%.</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Đốt tiền mặt mạnh trong chu kỳ CapEx: FCF TTM âm (-4,89 tỷ EUR báo cáo; -1,7...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Đốt tiền mặt mạnh trong chu kỳ CapEx: FCF TTM âm (-4,89 tỷ EUR báo cáo; -1,75 tỷ EUR theo tổng 4 quý) khi đầu tư đội bay vượt xa OCF, buộc phải gánh thêm nợ ròng để tài trợ cổ tức và tài sản cố định.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Biên lợi nhuận lõi suy yếu liên tục: Biên EBIT giảm từ 6,39% (FY23) xuống 4,...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Biên lợi nhuận lõi suy yếu liên tục: Biên EBIT giảm từ 6,39% (FY23) xuống 4,04% (FY25) và 2,89% (TTM) dưới sức ép CASM ex-fuel từ công đoàn, phí sân bay Đức và chậm trễ giao máy bay.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Đòn bẩy nợ gộp cao và thanh khoản ngắn hạn dưới chuẩn: Tổng nợ 15,06 tỷ EUR ...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Đòn bẩy nợ gộp cao và thanh khoản ngắn hạn dưới chuẩn: Tổng nợ 15,06 tỷ EUR (gấp 4,65x EBITDA TTM) với Current Ratio 0,97x và Quick Ratio 0,73x khiến cấu trúc tài chính thiếu dư địa khi kinh tế suy thoái.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Rủi ro hợp nhất ITA Airways và tâm lý thị trường xấu đi: Tin đầu tháng 12/20...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Rủi ro hợp nhất ITA Airways và tâm lý thị trường xấu đi: Tin đầu tháng 12/2026 cho thấy JPMorgan hạ đánh giá Lufthansa và Citi cảnh báo áp lực bán khống gia tăng trong nhóm hàng không châu Âu.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 Biên EBIT cả năm trượt xuống dưới 2,0% hoặc Q3 cao điểm không đủ bù đắp khoả...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Biên EBIT cả năm trượt xuống dưới 2,0% hoặc Q3 cao điểm không đủ bù đắp khoản lỗ mùa đông Q1 - Q4.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Tổng nợ ròng vượt 7,5 tỷ EUR do FCF tiếp tục âm nặng qua năm 2027, buộc hội ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Tổng nợ ròng vượt 7,5 tỷ EUR do FCF tiếp tục âm nặng qua năm 2027, buộc hội đồng quản trị cắt giảm hoặc tạm ngừng cổ tức.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','lhag-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','lhag-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Cổ đông chiến lược/nội bộ nắm 20,04% giúp cô đặc cấu trúc sở hữu, còn 305 quỹ tổ chức nắm 29,77% tổng vốn (37,23% free-float) với xu hướng phân hóa giữa quỹ giá trị và ngân hàng đầu tư</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Định giá kết hợp bội số chuẩn hóa ngành hàng không mạng lưới châu Âu (target P/E 8,5x lợi nhuận bình thường hóa, chiết khấu nhẹ so với trung bình lịch sử do nợ ròng 5,89 tỷ EUR) và kiểm chéo mô hình DCF (doanh thu nền 42,14 tỷ EUR, tăng trưởng 4,5%/năm, biên EBIT chuẩn hóa 4,2%, thuế suất 25,0%, WACC 9,5%, tăng trưởng vĩnh viễn 2,0%, shares_m = 1.202,05 triệu, net_cash_b = -5,89 tỷ EUR).</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -5,89B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>4,2%</strong></td><td><strong>€8,41</strong></td><td class="text-neg">-5,5%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $9,17B / Nợ $15,06B (Current Ratio 0,97x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>3,2%</strong></td><td><strong>€4,45</strong></td><td class="text-neg">-50,0%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $9,17B / Nợ $15,06B (Current Ratio 0,97x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>2,3%</strong></td><td><strong>€2,12</strong></td><td class="text-neg">-76,2%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $9,17B / Nợ $15,06B (Current Ratio 0,97x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€6,50</span><span class="scen-delta">-26,6% vs. €8,85</span></div>
+            <div class="scen-price-row"><span class="scen-price">€6,50</span><span class="scen-delta">-26,9% vs. €8,90</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Đình công mới tại Đức hoặc chi phí nhiên liệu bật tăng trong khi kinh tế khu vực Eurozone trì trệ làm giảm nhu cầu hạng thương gia, kéo biên EBIT rơi về dưới 2,0%. FCF tiếp tục âm nặng khiến nợ ròng vượt 7,5 tỷ EUR và thị trường định giá cổ phiếu quanh vùng đáy 52 tuần / mục tiêu thấp nhất của Phố Wall (6,50 EUR).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo hạ dự báo EBIT cả năm, đình công kéo dài của phi công/mặt đất hoặc phát sinh thua lỗ ngoài dự kiến từ ITA Airways.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT 4 quý trượt xuống dưới 2,0% và FCF âm kéo dài buộc công ty cắt giảm cổ tức.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€9,40</span><span class="scen-delta">+6,2% vs. €8,85</span></div>
+            <div class="scen-price-row"><span class="scen-price">€9,40</span><span class="scen-delta">+5,6% vs. €8,90</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Chương trình tái cấu trúc hãng mẹ Lufthansa Airlines dần phát huy tác dụng kết hợp với nguồn thu ổn định từ Lufthansa Technik và Lufthansa Cargo, đưa biên EBIT phục hồi lên vùng 4,0% - 4,5%. Doanh thu tăng ~4,5%/năm và cổ phiếu giao dịch gần sát mục tiêu trung bình của 19 chuyên gia (9,49 EUR, tương ứng ~7,6x Forward P/E).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Lộ trình bàn giao máy bay mới từ Airbus/Boeing bớt trễ hẹn, giảm chi phí bảo trì máy bay cũ và kết quả Q2 - Q3/2027 xác nhận cải thiện CASM ex-fuel.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất ổn định trên 4,0% và CapEx đạt đỉnh giúp FCF tiến về điểm hòa vốn.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€12,20</span><span class="scen-delta">+37,9% vs. €8,85</span></div>
+            <div class="scen-price-row"><span class="scen-price">€12,20</span><span class="scen-delta">+37,1% vs. €8,90</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Giá nhiên liệu giảm bền vững, hòa bình lao động được duy trì, quá trình hợp nhất ITA Airways tạo hiệu ứng cộng hưởng tại Nam Âu và ban lãnh đạo công bố phương án mở khóa giá trị mảng Lufthansa Technik (như bán cổ phần thiểu số hoặc tách niêm yết), nâng biên EBIT lên 6,0% và tái định giá cổ phiếu lên ~9,5x lợi nhuận.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Công bố thương vụ chiến lược tại Lufthansa Technik hoặc nâng mạnh hướng dẫn FCF năm 2027 - 2028.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT vượt 5,5% kèm FCF chuyển dương bền vững trên 1,0 tỷ EUR/năm.</div>
@@ -692,13 +802,13 @@
               <span>25% × €6,50 + 50% × €9,40 + 25% × €12,20</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. €8,85</small>
-              <strong class="text-warn">+6,0%</strong>
-              <span>Base Upside: +6,2% | Bear Downside: -26,6%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. €8,90</small>
+              <strong class="text-warn">+5,4%</strong>
+              <span>Base Upside: +5,6% | Bear Downside: -26,9%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,23x</strong>
+              <strong>0,21x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>Deutsche Lufthansa AG (LHAG) tại 8,85 EUR (P/B 0,76x, Forward P/E 7,15x) đạt Weighted EV 9,38 EUR (+5,9% tăng giá vốn cộng 3,85% lợi suất cổ tức) và điểm trung bình 5,44/10. Dù sở hữu tài sản kỹ thuật chất lượng cao Lufthansa Technik và được định giá khá thấp trên sổ sách, việc biên EBIT TTM co về 2,89%, FCF TTM âm sâu cùng gánh nặng CapEx 5,26 tỷ EUR và áp lực công đoàn Đức khiến cổ phiếu hiện phù hợp quan sát hoặc tích lũy thận trọng khi điều chỉnh về vùng 7,00 - 7,90 EUR thay vì mua đuổi.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Đốt tiền mặt mạnh trong chu kỳ CapEx: FCF TTM âm (-4,89 tỷ EUR báo cáo; -1,75 tỷ EUR theo tổng 4 quý) khi đầu tư đội bay vượt xa OCF, buộc phải gánh thêm nợ ròng để tài trợ cổ tức và tài sản cố định.</p></div>
+        </div>
         <p>Deutsche Lufthansa AG (LHAG) tại 8,85 EUR (P/B 0,76x, Forward P/E 7,15x) đạt Weighted EV 9,38 EUR (+5,9% tăng giá vốn cộng 3,85% lợi suất cổ tức) và điểm trung bình 5,44/10. Dù sở hữu tài sản kỹ thuật chất lượng cao Lufthansa Technik và được định giá khá thấp trên sổ sách, việc biên EBIT TTM co về 2,89%, FCF TTM âm sâu cùng gánh nặng CapEx 5,26 tỷ EUR và áp lực công đoàn Đức khiến cổ phiếu hiện phù hợp quan sát hoặc tích lũy thận trọng khi điều chỉnh về vùng 7,00 - 7,90 EUR thay vì mua đuổi.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 5,4/10)</h4>
             </div>
             <div class="actions">
@@ -787,7 +901,7 @@
   </div>
 
   <script>
-    const D = {"slug": "lhag", "symbol": "LHAG", "currency": "EUR", "finCurrency": "EUR", "price": 8.85, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 11199000000.0, "oi": 1189000000.0, "ni": 966000000.0, "ocf": 1108000000.0, "fcf": 414000000.0}, {"label": "12/2025", "rev": 9949000000.0, "oi": 387000000.0, "ni": 246000000.0, "ocf": 98000000.0, "fcf": -1892000000.0}, {"label": "03/2026", "rev": 8746000000.0, "oi": -420000000.0, "ni": -665000000.0, "ocf": 2083000000.0, "fcf": 965000000.0}, {"label": "06/2026", "rev": 11141000000.0, "oi": 344000000.0, "ni": 123000000.0, "ocf": 181000000.0, "fcf": -874000000.0}, {"label": "09/2026", "rev": 12240000000.0, "oi": 1278000000.0, "ni": 1257000000.0, "ocf": 1145000000.0, "fcf": 49000000.0}], "annuals": [{"label": "FY22", "rev": 30895000000.0, "fcf": 2660000000.0, "cash": 1784000000.0, "debt": 15172000000.0}, {"label": "FY23", "rev": 35442000000.0, "fcf": 895000000.0, "cash": 1590000000.0, "debt": 13947000000.0}, {"label": "FY24", "rev": 37581000000.0, "fcf": -6000000.0, "cash": 1790000000.0, "debt": 14232000000.0}, {"label": "FY25", "rev": 39597000000.0, "fcf": -438000000.0, "cash": 1160000000.0, "debt": 14554000000.0}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 0.0}], "instPctStr": "29,77% (305 tổ chức; 37,23% free-float)", "insiderPctStr": "20,04%", "scenarios": {"price": 8.85, "bear": {"price": 6.5, "prob": 25}, "base": {"price": 9.4, "prob": 50}, "bull": {"price": 12.2, "prob": 25}, "ev": 9.38, "upside": 6.0}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 6.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 5.5}, {"name": "Munger", "full": "Charlie Munger", "score": 5.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 5.5}], "avgScore": 5.4, "simDefaults": {"price": 8.85, "shares": 1202.05, "rev": 42.14, "growth": 4.5, "ebit": 4.2, "tax": 25.0, "pe": 8.5, "wacc": 9.5, "termG": 2.0, "netCash": -5.89, "fxToTrade": 1.0, "bearPrice": 6.5, "basePrice": 9.4, "bullPrice": 12.2}};
+    const D = {"slug": "lhag", "symbol": "LHAG", "currency": "EUR", "finCurrency": "EUR", "price": 8.898, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 42140999680.0}, {"label": "Lợi nhuận Gộp", "val": 7461906813.3376}, {"label": "EBIT Hoạt động", "val": 1217874890.7519999}, {"label": "Lợi nhuận Ròng", "val": 960814792.704}, {"label": "Dòng tiền FCF", "val": -4887000064.0}], "quarters": [{"label": "06/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 11199000000.0, "gp": 2067000000.0, "oi": 1189000000.0, "ni": 966000000.0, "ocf": 1108000000.0, "fcf": 414000000.0}, {"label": "12/2025", "rev": 9949000000.0, "gp": 1436000000.0, "oi": 387000000.0, "ni": 246000000.0, "ocf": 98000000.0, "fcf": -1892000000.0}, {"label": "03/2026", "rev": 8746000000.0, "gp": 319000000.0, "oi": -420000000.0, "ni": -665000000.0, "ocf": 2083000000.0, "fcf": 965000000.0}, {"label": "06/2026", "rev": 11141000000.0, "gp": 1115000000.0, "oi": 344000000.0, "ni": 123000000.0, "ocf": 181000000.0, "fcf": -874000000.0}, {"label": "09/2026", "rev": 12240000000.0, "gp": 2070000000.0, "oi": 1278000000.0, "ni": 1257000000.0, "ocf": 1145000000.0, "fcf": 49000000.0}], "annuals": [{"label": "FY22", "rev": 30895000000.0, "fcf": 2660000000.0, "cash": 1784000000.0, "debt": 15172000000.0}, {"label": "FY23", "rev": 35442000000.0, "fcf": 895000000.0, "cash": 1590000000.0, "debt": 13947000000.0}, {"label": "FY24", "rev": 37581000000.0, "fcf": -6000000.0, "cash": 1790000000.0, "debt": 14232000000.0}, {"label": "FY25", "rev": 39597000000.0, "fcf": -438000000.0, "cash": 1160000000.0, "debt": 14554000000.0}], "peers": [{"symbol": "LHAG", "isTarget": true, "pe": 7.2, "ebitMargin": 2.9, "roe": 7.7}, {"symbol": "AAL", "isTarget": false, "pe": 11.2, "ebitMargin": 1.8, "roe": null}, {"symbol": "RYAAY", "isTarget": false, "pe": 13.2, "ebitMargin": 12.1, "roe": 17.3}, {"symbol": "UAL", "isTarget": false, "pe": 9.0, "ebitMargin": 6.5, "roe": 22.3}, {"symbol": "DAL", "isTarget": false, "pe": 11.3, "ebitMargin": 7.3, "roe": 15.9}, {"symbol": "NAS", "isTarget": false, "pe": 9.2, "ebitMargin": 4.3, "roe": 10.7}], "risks": [{"idx": 1, "title": "Đốt tiền mặt mạnh trong chu kỳ CapEx: FCF TTM âm (-4,89 tỷ EUR báo cáo; -1,7...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Biên lợi nhuận lõi suy yếu liên tục: Biên EBIT giảm từ 6,39% (FY23) xuống 4,...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Đòn bẩy nợ gộp cao và thanh khoản ngắn hạn dưới chuẩn: Tổng nợ 15,06 tỷ EUR ...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Rủi ro hợp nhất ITA Airways và tâm lý thị trường xấu đi: Tin đầu tháng 12/20...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "Biên EBIT cả năm trượt xuống dưới 2,0% hoặc Q3 cao điểm không đủ bù đắp khoả...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Tổng nợ ròng vượt 7,5 tỷ EUR do FCF tiếp tục âm nặng qua năm 2027, buộc hội ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 0.0}], "instPctStr": "29,77% (305 tổ chức; 37,23% free-float)", "insiderPctStr": "20,04%", "scenarios": {"price": 8.898, "bear": {"price": 6.5, "prob": 25}, "base": {"price": 9.4, "prob": 50}, "bull": {"price": 12.2, "prob": 25}, "ev": 9.38, "upside": 5.4}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.0}, {"name": "Fisher", "full": "Philip Fisher", "score": 6.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 5.5}, {"name": "Munger", "full": "Charlie Munger", "score": 5.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 5.5}], "avgScore": 5.4, "simDefaults": {"price": 8.9, "shares": 1202.05, "rev": 42.14, "growth": 4.5, "ebit": 4.2, "tax": 25.0, "pe": 8.5, "wacc": 9.5, "termG": 2.0, "netCash": -5.89, "fxToTrade": 1.0, "bearPrice": 6.5, "basePrice": 9.4, "bullPrice": 12.2}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -837,6 +951,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -855,14 +1009,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -892,6 +1099,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -966,7 +1245,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -974,8 +1253,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1020,38 +1303,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1066,6 +1376,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {

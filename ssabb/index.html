@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -374,13 +355,13 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (Nasdaq Stockholm: SSABb)</div>
-      <div class="mpb-v"><span id="mpb-price">95,74 SEK</span><span id="mpb-chg" class="mpb-pill pos">+0,80 SEK / +0,84%</span></div>
+      <div class="mpb-v"><span id="mpb-price">95,74 SEK</span><span id="mpb-chg" class="mpb-pill pos">+0,800 SEK / +0,84%</span></div>
       <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 94,94 SEK</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 17:01 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-sub" id="mpb-session">Nasdaq Stockholm · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
@@ -396,7 +377,7 @@
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">SSABb: 94,94 SEK · Vốn hóa 94,72B SEK</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Thép Đặc chủng Cường lực cao &amp; Thép Tấm/Cuộn Bắc Âu - Bắc Mỹ (Specialty &amp; Heavy Plate Steelmaking)</span> <span class="chip">8 Huyền thoại: 6,2/10</span> <span class="chip">EV Trọng số: 96,00 SEK (+1,1%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 94,94 SEK / 94,72 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 16,66x / 15,82x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 100,56 tỷ SEK / +11,6% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 8,02% / 4,28%</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">SSABb: 95,74 SEK · Vốn hóa 94,72B SEK</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Thép Đặc chủng Cường lực cao &amp; Thép Tấm/Cuộn Bắc Âu - Bắc Mỹ (Specialty &amp; Heavy Plate Steelmaking)</span> <span class="chip">8 Huyền thoại: 6,2/10</span> <span class="chip">EV Trọng số: 96,00 SEK (+0,3%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 94,94 SEK / 94,72 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 16,66x / 15,82x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 100,56 tỷ SEK / +11,6% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 8,02% / 4,28%</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Theo khung phân tích Section 9 cho ngành Khai khoáng &amp; Kim loại (phân ngành Thép), nhà đầu tư không thể đánh giá SSAB bằng doanh thu thuần mà phải soi sâu vào chênh lệch giá thép đầu ra trừ chi phí quặng sắt/than cốc/phế liệu (steel-to-raw-material spreads) và cơ cấu công nghệ luyện kim. SSAB là trường hợp lai ghép thú vị giữa hai thế giới: tại Bắc Mỹ (SSAB Americas), công ty vận hành các nhà máy lò điện hồ quang (EAF) sản xuất thép tấm dày (heavy plate) từ phế liệu với cấu trúc chi phí biến đổi linh hoạt, hưởng lợi trực tiếp từ các hàng rào thuế quan của Mỹ; ngược lại, tại Thụy Điển và Phần Lan (SSAB Europe), tập đoàn vẫn phụ thuộc vào lò cao truyền thống (BF-BOF) dùng quặng sắt và than luyện cốc với chi phí cố định cao và áp lực thị trường xây dựng Bắc Âu trầm lắng. Điểm neo giá trị tạo nên biên an toàn cho SSAB chính là phân khúc SSAB Special Steels (thép cường lực Hardox, Strenx), nơi hàm lượng luyện kim và dịch vụ kỹ thuật tạo ra quyền định giá bán lẻ ổn định hơn hẳn thép cuộn cán nóng (HRC) đại trà. Tuy nhiên, bài toán lớn nhất giai đoạn 2025 - 2028 là đại dự án chuyển đổi xanh ở Oxelosund và đặc biệt là nhà máy mini-mill không hóa thạch tại Lulea tiêu tốn hàng chục tỷ SEK CapEx: nếu chi phí điện công nghiệp Bắc Âu biến động hoặc khách hàng không sẵn sàng trả mức phụ phí xanh (green steel premium) đủ lớn khi hoàn thành, tỷ suất sinh lời trên vốn đầu tư mới (incremental ROIC) có thể thấp hơn kỳ vọng của thị trường.</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>100,56B SEK</td><td><strong>100,0%</strong></td><td>11,6%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>14,07B SEK</td><td><strong>14,0%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>7,56B SEK</td><td><strong>7,5%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>5,68B SEK</td><td><strong>5,6%</strong></td><td>4,7%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>12,46B SEK / -5,07B SEK</td><td><strong>-5,0%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị SEK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','ssabb-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','ssabb-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>16,7x / 15,8x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>7,8x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Dòng máu lợi nhuận của SSAB cho thấy tính chu kỳ cực mạnh đặc trưng của ngành thép: năm 2022 ghi nhận EBITDA kỷ lục 32,58 tỷ SEK nhưng lợi nhuận hoạt động âm 5,39 tỷ SEK và lỗ ròng 10,89 tỷ SEK do khoản ghi giảm giá trị tài sản lớn không lặp lại; năm 2023 lợi nhuận ròng đạt 13,03 tỷ SEK (OCF 21,47 tỷ SEK); sau đó hạ nhiệt về 6,52 tỷ SEK (2024) và đáy 4,90 tỷ SEK (2025). Trong TTM đến Q3/2026, dòng tiền hoạt động (OCF) đạt 12,46 tỷ SEK (riêng Q3/2026 đạt 3,50 tỷ SEK và Q2 đạt 3,35 tỷ SEK), chứng tỏ khả năng tạo tiền lõi vẫn khỏe ở mức EBITDA margin 10,84%. Vấn đề nằm ở phần sử dụng tiền: CapEx 4 quý gần nhất ngốn tới 12,94 tỷ SEK (sau khi đã chi 13,53 tỷ SEK trong FY2025), khiến FCF TTM âm 5,07 tỷ SEK. Do đó, cổ tức 2,13% hiện tại thực chất đang được chi trả từ lượng tiền mặt dự trữ chứ chưa phải từ FCF dương.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>48,7%</strong> · Hàng tồn kho / Doanh thu: <strong>122,6%</strong> · Cường độ CapEx / OCF: <strong>109,0%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>224%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Áp dụng mô hình chiết khấu dòng tiền cho SSAB trong giai đoạn đỉnh CapEx khiến định giá nhạy cảm cực độ với ba biến số: (1) biên EBIT chuẩn hóa sau chuyển đổi (giả định 8,0% trong mô hình cơ sở, so với 7,52% TTM và 6,32% FY2025), (2) tổng mức giải ngân và khả năng đội vốn của siêu dự án Lulea trong 3 năm tới, và (3) chi phí vốn WACC (9,5%) cùng tốc độ tăng trưởng vĩnh viễn (2,0%). Nếu biên EBIT dài hạn chỉ dừng ở 6,0% do cạnh tranh thép nhập khẩu giá rẻ hoặc chi phí khấu hao nhà máy mới tăng mạnh, đồng thời CapEx kéo dài làm nợ ròng tăng thêm 10 tỷ SEK, giá trị hợp lý sẽ lùi về vùng 65 - 72 SEK/CP.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>06/2025</strong></td><td>25,63B SEK</td><td>14,6%</td><td>2,13B SEK (8,3%)</td><td class="text-pos">1,85B SEK</td><td>2,40B SEK</td><td>-1,37B SEK</td></tr><tr><td><strong>12/2025</strong></td><td>22,11B SEK</td><td>10,5%</td><td>733,0M SEK (3,3%)</td><td class="text-pos">434,0M SEK</td><td>5,27B SEK</td><td>-175,0M SEK</td></tr><tr><td><strong>03/2026</strong></td><td>25,34B SEK</td><td>14,9%</td><td>2,18B SEK (8,6%)</td><td class="text-pos">1,60B SEK</td><td>355,0M SEK</td><td>-1,86B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>27,49B SEK</td><td>15,6%</td><td>2,66B SEK (9,7%)</td><td class="text-pos">2,08B SEK</td><td>3,35B SEK</td><td>1,88B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>25,63B SEK</td><td>14,4%</td><td>2,13B SEK (8,3%)</td><td class="text-pos">1,56B SEK</td><td>3,50B SEK</td><td>-316,0M SEK</td></tr></tbody>
+            <tbody><tr><td><strong>06/2025</strong></td><td>25,63B SEK</td><td>14,6%</td><td>2,13B SEK (8,3%)</td><td class="text-pos">1,85B SEK</td><td>2,40B SEK / -3,77B SEK</td><td>-1,37B SEK</td></tr><tr><td><strong>12/2025</strong></td><td>22,11B SEK</td><td>10,5%</td><td>733,0M SEK (3,3%)</td><td class="text-pos">434,0M SEK</td><td>5,27B SEK / -5,44B SEK</td><td>-175,0M SEK</td></tr><tr><td><strong>03/2026</strong></td><td>25,34B SEK</td><td>14,9%</td><td>2,18B SEK (8,6%)</td><td class="text-pos">1,60B SEK</td><td>355,0M SEK / -2,22B SEK</td><td>-1,86B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>27,49B SEK</td><td>15,6%</td><td>2,66B SEK (9,7%)</td><td class="text-pos">2,08B SEK</td><td>3,35B SEK / -1,47B SEK</td><td>1,88B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>25,63B SEK</td><td>14,4%</td><td>2,13B SEK (8,3%)</td><td class="text-pos">1,56B SEK</td><td>3,50B SEK / -3,81B SEK</td><td>-316,0M SEK</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (SEK)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','ssabb-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','ssabb-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (SEK)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Kỷ lục lợi nhuận phân khúc Special Steels &amp; SSAB Americas kèm thông báo nhận được trợ cấp/hợp đồng bao tiêu thép xanh có phụ phí cao.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Kết quả Q4/2026 và 2027 xác nhận giá thép tấm và thép đặc chủng giữ vững biên gộp 14% - 15% dù bảo trì định kỳ.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Cảnh báo đội vốn dự án chuyển đổi xanh Lulea hoặc biên lợi nhuận SSAB Americas sụt giảm mạnh hơn kỳ vọng.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-11-19T08:09:05</strong> (Simply Wall St.): What SSAB Doubters Overlooked</li><li><strong>2026-10-28T08:22:34</strong> (Investing.com): SSAB posts 6% EBITDA beat as as higher steel prices offset maintenance costs</li><li><strong>2026-10-19T12:40:03</strong> (Zacks): Are Investors Undervaluing SSAB (SSAAY) Right Now?</li><li><strong>2026-10-19T10:10:01</strong> (Zacks): Cleveland-Cliffs (CLF) Q3 Earnings and Revenues Beat Estimates</li><li><strong>2026-10-09T09:08:03</strong> (Investing.com): 4 steel stocks to buy as pullback creates a buying opportunity: UBS</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Khoảng trống cho sai số của SSAB nằm ở hai chữ: &#x27;không nợ ròng&#x27;. Quyết định giữ lại lượng tiền mặt khổng lồ từ siêu chu kỳ 2022 - 2023 để bước vào giai đoạn đầu tư Lulea với vị thế Net Cash +8,81 tỷ SEK và tỷ lệ D/E chỉ 14,91% giúp SSAB không bị các ngân hàng ép vào thế bí ngay cả khi FCF âm hơn 5 tỷ SEK trong năm 2026. Dù vậy, với Beta 1,204 và biên độ 52 tuần dao động rộng từ 64,80 đến 109,70 SEK, nhà đầu tư cần khả năng chịu đựng tâm lý tốt trước các nhịp rung lắc 25% - 35% mỗi khi dữ liệu PMI châu Âu suy yếu hoặc xuất hiện tin tức đội vốn dự án.
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Khai khoáng &amp; Kim loại)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>SSABb (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>SSAB AB (Class B)</span></td><td>$8,67B</td><td>15,8x</td><td>7,8x</td><td>14,0%</td><td>7,5%</td><td>11,6%</td><td>8,0%</td><td><strong>6,2/10</strong></td></tr><tr><td><strong>MP</strong><br/><span style='font-size:11.5px;color:var(--muted);'>MP Materials Corp.</span></td><td>$7,36B</td><td>130,4x</td><td>117,4x</td><td>46,5%</td><td>-12,7%</td><td>190,9%</td><td>-1,7%</td><td><strong>6,2/10</strong></td></tr><tr><td><strong>BOL</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Boliden AB</span></td><td>$13,07B</td><td>16,5x</td><td>5,6x</td><td>19,4%</td><td>17,0%</td><td>38,6%</td><td>18,0%</td><td><strong>6,6/10</strong></td></tr><tr><td><strong>MSA</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Mineros S.A.</span></td><td>$1,62B</td><td>8,3x</td><td>5,3x</td><td>43,4%</td><td>34,2%</td><td>42,5%</td><td>39,0%</td><td><strong>6,0/10</strong></td></tr><tr><td><strong>NUE</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Nucor Corp.</span></td><td>$59,12B</td><td>11,1x</td><td>9,4x</td><td>17,4%</td><td>13,3%</td><td>32,0%</td><td>17,6%</td><td><strong>7,2/10</strong></td></tr><tr><td><strong>B</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Barrick Mining Corporation</span></td><td>$60,67B</td><td>8,9x</td><td>5,0x</td><td>56,0%</td><td>52,0%</td><td>22,3%</td><td>27,0%</td><td><strong>6,3/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','ssabb-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','ssabb-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>SSAB áp dụng cấu trúc hai hạng cổ phiếu tại Nasdaq Stockholm (Class A có 1 quyền biểu quyết/CP và Class B có 1/10 quyền biểu quyết/CP; raw_yf ghi nhận 700,65 triệu cổ phiếu Class B lưu hành trong tổng lượng vốn hóa hợp nhất 94,72 tỷ SEK, với 996,33 triệu cổ phiếu trôi nổi/lưu hành chung A+B). Ban điều hành có kinh nghiệm ngành dày dặn gồm CEO Johnny Sjöström (51 tuổi, thù lao 21,84 triệu SEK), CFO Leena Craelius (54 tuổi), CTO &amp; Trưởng bộ phận Chuyển đổi Carl Orrling (53 tuổi), Phó Chủ tịch phụ trách kỹ thuật SSAB Americas Steven Hansen (75 tuổi), Trưởng bộ phận Dịch vụ Gregoire Parenty (63 tuổi) và Giám đốc IR Per Hillström. Tỷ lệ sở hữu nội bộ và cổ đông chiến lược/nhà nước (bao gồm LKAB và nhóm cổ đông lớn Thụy Điển/Phần Lan được phân loại trong nhóm insider 13,09% trên raw_yf) giúp định hướng chiến lược chuyển đổi xanh dài hạn, nhưng cũng đặt ra câu hỏi về sự cân bằng giữa mục tiêu khử carbon quốc gia và kỷ luật sinh lời cho cổ đông thiểu số. Chính sách cổ tức duy trì ở mức 2,13% (payout 35,10%) cần được cân nhắc thận trọng trong các năm cao điểm CapEx.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Mr. Johnny  Sjöström</strong></td><td>President &amp; CEO</td><td>51</td><td>21,8M SEK</td></tr><tr><td><strong>Ms. Leena  Craelius M.Sc.</strong></td><td>CFO &amp; Executive VP</td><td>54</td><td>N/A</td></tr><tr><td><strong>Mr. Carl  Orrling</strong></td><td>Executive VP, CTO &amp; Head of Transformation</td><td>53</td><td>N/A</td></tr><tr><td><strong>Mr. Per  Hillström</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Helena  Norrman</strong></td><td>EVP &amp; Head of Group Communications</td><td>55</td><td>N/A</td></tr><tr><td><strong>Ms. Maria  Langberg BSc, MBA</strong></td><td>Executive Vice President of People, Culture &amp; Sustainability</td><td>55</td><td>N/A</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-19T08:09:05</strong> (Simply Wall St.): What SSAB Doubters Overlooked</li><li><strong>2026-10-28T08:22:34</strong> (Investing.com): SSAB posts 6% EBITDA beat as as higher steel prices offset maintenance costs</li><li><strong>2026-10-19T12:40:03</strong> (Zacks): Are Investors Undervaluing SSAB (SSAAY) Right Now?</li><li><strong>2026-10-19T10:10:01</strong> (Zacks): Cleveland-Cliffs (CLF) Q3 Earnings and Revenues Beat Estimates</li><li><strong>2026-10-09T09:08:03</strong> (Investing.com): 4 steel stocks to buy as pullback creates a buying opportunity: UBS</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 213,00%; Tỷ lệ chi trả lợi nhuận (Payout Ratio): 35,1%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 700,65M cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 13,09% (bao gồm nhóm cổ đông chiến lược và nội bộ theo phân loại raw_yf).</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Dòng tiền tự do âm kéo dài ở đỉnh CapEx: FCF FY2025 âm 3,45 tỷ SEK và FCF TT...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Dòng tiền tự do âm kéo dài ở đỉnh CapEx: FCF FY2025 âm 3,45 tỷ SEK và FCF TTM đến Q3/2026 tiếp tục âm 5,07 tỷ SEK do gánh nặng đầu tư dự án Lulea - Oxelosund, làm bào mòn quỹ tiền mặt dự trữ.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Định giá thiếu biên an toàn hấp dẫn: Thị giá 94,94 SEK đã vượt mục tiêu trun...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Định giá thiếu biên an toàn hấp dẫn: Thị giá 94,94 SEK đã vượt mục tiêu trung bình 93,00 SEK của Phố Wall (khuyến nghị Hold) với Forward P/E 15,82x, khá đắt cho một hãng thép chu kỳ.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Rủi ro kinh tế học thép xanh (Green Steel ROI): Chi phí CapEx khổng lồ phụ t...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Rủi ro kinh tế học thép xanh (Green Steel ROI): Chi phí CapEx khổng lồ phụ thuộc vào giả định khách hàng châu Âu sẵn sàng trả mức phụ phí xanh đủ lớn và giá điện Bắc Thụy Điển duy trì ổn định.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Áp lực tồn kho tăng cao: Hàng tồn kho lên tới 31,43 tỷ SEK chiếm gần 1/3 doa...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Áp lực tồn kho tăng cao: Hàng tồn kho lên tới 31,43 tỷ SEK chiếm gần 1/3 doanh thu năm, tiềm ẩn rủi ro trích lập giảm giá hàng tồn kho nếu giá thép HRC và quặng sắt đảo chiều giảm mạnh.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 SSAB công bố nâng dự toán tổng mức đầu tư (CapEx) cho dự án Lulea thêm trên ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>SSAB công bố nâng dự toán tổng mức đầu tư (CapEx) cho dự án Lulea thêm trên 20% hoặc lùi mốc vận hành thương mại quá 12 tháng.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Biên EBIT hợp nhất suy giảm xuống dưới 5,5% và vị thế tiền mặt ròng +8,81 tỷ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Biên EBIT hợp nhất suy giảm xuống dưới 5,5% và vị thế tiền mặt ròng +8,81 tỷ SEK chuyển thành nợ ròng vượt 1,0x EBITDA do kết hợp giữa biên thép giảm và CapEx cao.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','ssabb-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','ssabb-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Khối tổ chức nắm 46,78% cổ phần Class B (190 định chế; 53,83% free-float), nổi bật là dòng tiền quỹ chỉ số toàn cầu và ETF giá trị quốc tế</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Kết hợp định giá P/E chuẩn hóa cho chu kỳ thép (11,0x EBIT chuẩn hóa sau thuế) và mô hình DCF trên nền doanh thu TTM 100,56 tỷ SEK, tăng trưởng 3,0%, biên EBIT chuẩn hóa 8,0%, WACC 9,5% và tăng trưởng vĩnh viễn 2,0%. Lưu ý: valuation_model sử dụng shares_m = 700,65 triệu (cổ phiếu Class B theo raw_yf; tổng A+B ~997,7 triệu CP cấu thành vốn hóa 94,72 tỷ SEK) và net_cash_b = +8,81 tỷ SEK.</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 8,81B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>8,0%</strong></td><td><strong>102,29 SEK</strong></td><td class="text-pos">+6,8%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $19,77B / Nợ $10,96B (Current Ratio 2,34x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>6,0%</strong></td><td><strong>60,20 SEK</strong></td><td class="text-neg">-37,1%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $19,77B / Nợ $10,96B (Current Ratio 2,34x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>4,4%</strong></td><td><strong>35,17 SEK</strong></td><td class="text-neg">-63,3%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $19,77B / Nợ $10,96B (Current Ratio 2,34x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">70,00 SEK</span><span class="scen-delta">-26,3% vs. 94,94 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">70,00 SEK</span><span class="scen-delta">-26,9% vs. 95,74 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Kinh tế công nghiệp và xây dựng châu Âu suy thoái kéo dài, đồng thời biên thép tấm SSAB Americas hạ nhiệt mạnh do nguồn cung EAF mới tại Mỹ tăng lên. Doanh thu giảm về vùng 92 tỷ SEK, biên EBIT lùi về 5,5% trong khi CapEx Lulea vượt dự toán buộc SSAB phải cắt giảm cổ tức hoặc tăng vay nợ đáng kể, kéo cổ phiếu quay lại vùng đáy 52 tuần (P/B ~0,95x).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo đội vốn dự án chuyển đổi xanh Lulea hoặc biên lợi nhuận SSAB Americas sụt giảm mạnh hơn kỳ vọng.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất rơi xuống dưới 5,5% hai quý liên tiếp và vị thế tiền mặt ròng chuyển sang nợ ròng trên 5 tỷ SEK.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">96,00 SEK</span><span class="scen-delta">+1,1% vs. 94,94 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">96,00 SEK</span><span class="scen-delta">+0,3% vs. 95,74 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Thị trường thép tấm Mỹ và mảng Special Steels giữ được nhịp phục hồi ổn định, giúp doanh thu tăng trưởng khiêm tốn 3,0%/năm và biên EBIT chuẩn hóa quanh 8,0%. Tuy nhiên, CapEx duy trì trên 12 - 14 tỷ SEK/năm trong giai đoạn 2026 - 2027 khiến FCF vẫn chịu áp lực, neo định giá quanh bội số 11,0x lợi nhuận chuẩn hóa (tương đương mục tiêu 93 - 96 SEK).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Kết quả Q4/2026 và 2027 xác nhận giá thép tấm và thép đặc chủng giữ vững biên gộp 14% - 15% dù bảo trì định kỳ.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu đi ngang quanh 100 - 105 tỷ SEK, biên EBIT đạt 7,5% - 8,5% và tồn kho Q4 giải phóng tốt.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">122,00 SEK</span><span class="scen-delta">+28,5% vs. 94,94 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">122,00 SEK</span><span class="scen-delta">+27,4% vs. 95,74 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Chu kỳ công nghiệp châu Âu hồi phục mạnh nhờ kích thích hạ tầng/quốc phòng cùng nhu cầu thép cường lực Hardox/Strenx tăng vọt và biên thép tấm Mỹ mở rộng. Biên EBIT bứt phá lên 10,5%, dòng tiền OCF đạt &gt;16 tỷ SEK giúp tự cân bằng được CapEx Lulea, mở đường tái định giá lên ~13x lợi nhuận chuẩn hóa.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Kỷ lục lợi nhuận phân khúc Special Steels &amp; SSAB Americas kèm thông báo nhận được trợ cấp/hợp đồng bao tiêu thép xanh có phụ phí cao.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT vượt mốc 10,0% và FCF quay lại mức dương sớm hơn kế hoạch.</div>
@@ -692,13 +802,13 @@
               <span>25% × 70,00 SEK + 50% × 96,00 SEK + 25% × 122,00 SEK</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. 94,94 SEK</small>
-              <strong class="text-warn">+1,1%</strong>
-              <span>Base Upside: +1,1% | Bear Downside: -26,3%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. 95,74 SEK</small>
+              <strong class="text-warn">+0,3%</strong>
+              <span>Base Upside: +0,3% | Bear Downside: -26,9%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,04x</strong>
+              <strong>0,01x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>SSAB AB (SSABb) tại 94,94 SEK (Trailing P/E 16,66x, Forward P/E 15,82x, P/B 1,29x, cổ tức 2,13%) đạt Weighted EV 96,00 SEK (+1,1% tăng giá vốn cộng 2,13% cổ tức) và điểm trung bình 6,25/10. Doanh nghiệp sở hữu bảng cân đối vững chắc với +8,81 tỷ SEK tiền mặt ròng và phân khúc thép đặc chủng Hardox/Strenx chất lượng cao giúp kết quả năm 2026 phục hồi lên 100,56 tỷ SEK doanh thu TTM, nhưng đỉnh chu kỳ CapEx chuyển đổi lò điện tại Lulea và Oxelosund (kéo FCF TTM âm 5,07 tỷ SEK) khiến dư địa tăng giá từ vùng 95 SEK khá hạn chế; nhà đầu tư nên kiên nhẫn chờ vùng tích lũy 72 - 82 SEK.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Dòng tiền tự do âm kéo dài ở đỉnh CapEx: FCF FY2025 âm 3,45 tỷ SEK và FCF TTM đến Q3/2026 tiếp tục âm 5,07 tỷ SEK do gánh nặng đầu tư dự án Lulea - Oxelosund, làm bào mòn quỹ tiền mặt dự trữ.</p></div>
+        </div>
         <p>SSAB AB (SSABb) tại 94,94 SEK (Trailing P/E 16,66x, Forward P/E 15,82x, P/B 1,29x, cổ tức 2,13%) đạt Weighted EV 96,00 SEK (+1,1% tăng giá vốn cộng 2,13% cổ tức) và điểm trung bình 6,25/10. Doanh nghiệp sở hữu bảng cân đối vững chắc với +8,81 tỷ SEK tiền mặt ròng và phân khúc thép đặc chủng Hardox/Strenx chất lượng cao giúp kết quả năm 2026 phục hồi lên 100,56 tỷ SEK doanh thu TTM, nhưng đỉnh chu kỳ CapEx chuyển đổi lò điện tại Lulea và Oxelosund (kéo FCF TTM âm 5,07 tỷ SEK) khiến dư địa tăng giá từ vùng 95 SEK khá hạn chế; nhà đầu tư nên kiên nhẫn chờ vùng tích lũy 72 - 82 SEK.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,2/10)</h4>
             </div>
             <div class="actions">
@@ -787,7 +901,7 @@
   </div>
 
   <script>
-    const D = {"slug": "ssabb", "symbol": "SSABb", "currency": "SEK", "finCurrency": "SEK", "price": 94.94, "quarters": [{"label": "06/2025", "rev": 25631000000.0, "oi": 2134000000.0, "ni": 1854000000.0, "ocf": 2396000000.0, "fcf": -1370000000.0}, {"label": "12/2025", "rev": 22106000000.0, "oi": 733000000.0, "ni": 434000000.0, "ocf": 5266000000.0, "fcf": -175000000.0}, {"label": "03/2026", "rev": 25336000000.0, "oi": 2179000000.0, "ni": 1601000000.0, "ocf": 355000000.0, "fcf": -1864000000.0}, {"label": "06/2026", "rev": 27489000000.0, "oi": 2659000000.0, "ni": 2081000000.0, "ocf": 3348000000.0, "fcf": 1881000000.0}, {"label": "09/2026", "rev": 25632000000.0, "oi": 2134000000.0, "ni": 1559000000.0, "ocf": 3495000000.0, "fcf": -316000000.0}], "annuals": [{"label": "FY22", "rev": 124979000000.0, "fcf": 13208000000.0, "cash": 24900000000.0, "debt": 10676000000.0}, {"label": "FY23", "rev": 116471000000.0, "fcf": 14906000000.0, "cash": 28915000000.0, "debt": 10622000000.0}, {"label": "FY24", "rev": 100483000000.0, "fcf": 3681000000.0, "cash": 27810000000.0, "debt": 10152000000.0}, {"label": "FY25", "rev": 93774000000.0, "fcf": -3453000000.0, "cash": 22766000000.0, "debt": 11344000000.0}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.17, "chg": -1.22}], "instPctStr": "46,78% (190 tổ chức; 53,83% free-float)", "insiderPctStr": "13,09% (bao gồm nhóm cổ đông chiến lược và nội bộ theo phân loại raw_yf)", "scenarios": {"price": 94.94, "bear": {"price": 70.0, "prob": 25}, "base": {"price": 96.0, "prob": 50}, "bull": {"price": 122.0, "prob": 25}, "ev": 96.0, "upside": 1.1}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.2, "simDefaults": {"price": 94.94, "shares": 700.65, "rev": 100.56, "growth": 3.0, "ebit": 8.0, "tax": 21.0, "pe": 11.0, "wacc": 9.5, "termG": 2.0, "netCash": 8.81, "fxToTrade": 1.0, "bearPrice": 70.0, "basePrice": 96.0, "bullPrice": 122.0}};
+    const D = {"slug": "ssabb", "symbol": "SSABb", "currency": "SEK", "finCurrency": "SEK", "price": 95.74, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 100563001344.0}, {"label": "Lợi nhuận Gộp", "val": 14065746997.98528}, {"label": "EBIT Hoạt động", "val": 7558315181.01504}, {"label": "Lợi nhuận Ròng", "val": 5675775795.85536}, {"label": "Dòng tiền FCF", "val": -5072500224.0}], "quarters": [{"label": "06/2025", "rev": 25631000000.0, "gp": 3738000000.0, "oi": 2134000000.0, "ni": 1854000000.0, "ocf": 2396000000.0, "fcf": -1370000000.0}, {"label": "12/2025", "rev": 22106000000.0, "gp": 2317000000.0, "oi": 733000000.0, "ni": 434000000.0, "ocf": 5266000000.0, "fcf": -175000000.0}, {"label": "03/2026", "rev": 25336000000.0, "gp": 3782000000.0, "oi": 2179000000.0, "ni": 1601000000.0, "ocf": 355000000.0, "fcf": -1864000000.0}, {"label": "06/2026", "rev": 27489000000.0, "gp": 4290000000.0, "oi": 2659000000.0, "ni": 2081000000.0, "ocf": 3348000000.0, "fcf": 1881000000.0}, {"label": "09/2026", "rev": 25632000000.0, "gp": 3679000000.0, "oi": 2134000000.0, "ni": 1559000000.0, "ocf": 3495000000.0, "fcf": -316000000.0}], "annuals": [{"label": "FY22", "rev": 124979000000.0, "fcf": 13208000000.0, "cash": 24900000000.0, "debt": 10676000000.0}, {"label": "FY23", "rev": 116471000000.0, "fcf": 14906000000.0, "cash": 28915000000.0, "debt": 10622000000.0}, {"label": "FY24", "rev": 100483000000.0, "fcf": 3681000000.0, "cash": 27810000000.0, "debt": 10152000000.0}, {"label": "FY25", "rev": 93774000000.0, "fcf": -3453000000.0, "cash": 22766000000.0, "debt": 11344000000.0}], "peers": [{"symbol": "SSABb", "isTarget": true, "pe": 15.8, "ebitMargin": 7.5, "roe": 8.0}, {"symbol": "MP", "isTarget": false, "pe": 130.4, "ebitMargin": -12.7, "roe": -1.7}, {"symbol": "BOL", "isTarget": false, "pe": 16.5, "ebitMargin": 17.0, "roe": 18.0}, {"symbol": "MSA", "isTarget": false, "pe": 8.3, "ebitMargin": 34.2, "roe": 39.0}, {"symbol": "NUE", "isTarget": false, "pe": 11.1, "ebitMargin": 13.3, "roe": 17.6}, {"symbol": "B", "isTarget": false, "pe": 8.9, "ebitMargin": 52.0, "roe": 27.0}], "risks": [{"idx": 1, "title": "Dòng tiền tự do âm kéo dài ở đỉnh CapEx: FCF FY2025 âm 3,45 tỷ SEK và FCF TT...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Định giá thiếu biên an toàn hấp dẫn: Thị giá 94,94 SEK đã vượt mục tiêu trun...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Rủi ro kinh tế học thép xanh (Green Steel ROI): Chi phí CapEx khổng lồ phụ t...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Áp lực tồn kho tăng cao: Hàng tồn kho lên tới 31,43 tỷ SEK chiếm gần 1/3 doa...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "SSAB công bố nâng dự toán tổng mức đầu tư (CapEx) cho dự án Lulea thêm trên ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Biên EBIT hợp nhất suy giảm xuống dưới 5,5% và vị thế tiền mặt ròng +8,81 tỷ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Pacer Advisors, Inc.", "pct": 0.17, "chg": -1.22}], "instPctStr": "46,78% (190 tổ chức; 53,83% free-float)", "insiderPctStr": "13,09% (bao gồm nhóm cổ đông chiến lược và nội bộ theo phân loại raw_yf)", "scenarios": {"price": 95.74, "bear": {"price": 70.0, "prob": 25}, "base": {"price": 96.0, "prob": 50}, "bull": {"price": 122.0, "prob": 25}, "ev": 96.0, "upside": 0.3}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.5}, {"name": "Housel", "full": "Morgan Housel", "score": 7.0}], "avgScore": 6.2, "simDefaults": {"price": 95.74, "shares": 700.65, "rev": 100.56, "growth": 3.0, "ebit": 8.0, "tax": 21.0, "pe": 11.0, "wacc": 9.5, "termG": 2.0, "netCash": 8.81, "fxToTrade": 1.0, "bearPrice": 70.0, "basePrice": 96.0, "bullPrice": 122.0}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -837,6 +951,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -855,14 +1009,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -892,6 +1099,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -966,7 +1245,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -974,8 +1253,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1020,38 +1303,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1066,6 +1376,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {

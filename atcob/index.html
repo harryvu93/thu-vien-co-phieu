@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -380,7 +361,7 @@
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 17:01 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">Trong phiên Nasdaq Stockholm</div>
+      <div class="mpb-sub" id="mpb-session">Nasdaq Stockholm · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
@@ -396,7 +377,7 @@
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">ATCOb: 172,80 SEK · Vốn hóa 843,34B SEK</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Thiết bị Công nghiệp Chuyên dụng, Máy nén khí &amp; Công nghệ Chân không Bán dẫn (Specialty Industrial Machinery &amp; Semicon Vacuum)</span> <span class="chip">8 Huyền thoại: 7,9/10</span> <span class="chip">EV Trọng số: 187,50 SEK (+8,5%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 172,80 SEK / 843,34 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 30,48x / 22,35x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 176,22 tỷ SEK / +15,1% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 24,54% / 10,46%</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">ATCOb: 169,80 SEK · Vốn hóa 843,34B SEK</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Thiết bị Công nghiệp Chuyên dụng, Máy nén khí &amp; Công nghệ Chân không Bán dẫn (Specialty Industrial Machinery &amp; Semicon Vacuum)</span> <span class="chip">8 Huyền thoại: 7,9/10</span> <span class="chip">EV Trọng số: 187,50 SEK (+10,4%)</span> <span class="chip">Giá hiện tại / Vốn hóa: 172,80 SEK / 843,34 tỷ SEK</span> <span class="chip">P/E Trailing / Forward: 30,48x / 22,35x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: 176,22 tỷ SEK / +15,1% YoY</span> <span class="chip">Hiệu quả Sinh lời (ROE / ROA): 24,54% / 10,46%</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Atlas Copco đứng ở phân khúc cao cấp nhất của ngành Thiết bị Công nghiệp Chuyên dụng (Specialty Industrial Machinery), nơi giá trị không nằm ở thép hay số lượng máy nặng bán ra mà ở độ tin cậy vận hành không được phép dừng (mission-critical uptime) và hiệu suất tiết kiệm năng lượng. Một chiếc máy nén khí trong nhà máy dược phẩm, thực phẩm hay ô tô tiêu tốn lượng điện năng trong suốt vòng đời gấp nhiều lần giá mua thiết bị ban đầu; do đó, khách hàng sẵn sàng trả giá cao cho máy nén không dầu (oil-free) tiết kiệm điện và ký hợp đồng bảo trì định kỳ với Atlas Copco. Ở nhánh thứ hai, mảng Vacuum Technique (sau thương vụ lịch sử mua Edwards) biến Atlas Copco thành mắt xích không thể thiếu của chuỗi cung ứng bán dẫn toàn cầu: các buồng khắc, lắng đọng và in quang khắc EUV đòi hỏi môi trường chân không siêu sạch và hệ thống xử lý khí thải độc hại (abatement) đồng bộ. Điểm then chốt theo Section 9 là sự kết hợp hiếm có giữa tăng trưởng chu kỳ công nghệ cao (Vacuum Technique) với nền tảng tiền mặt cực kỳ ổn định và nhẹ tài sản của Compressor Technique (doanh thu hậu mãi chiếm tỷ trọng lớn), giúp Atlas Copco vừa phòng thủ tốt hơn nhóm máy công cụ truyền thống, vừa bứt phá mạnh mỗi khi chu kỳ đầu tư fab bán dẫn vào pha tăng tốc.</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>176,22B SEK</td><td><strong>100,0%</strong></td><td>15,1%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>74,26B SEK</td><td><strong>42,1%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>37,02B SEK</td><td><strong>21,0%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>27,66B SEK</td><td><strong>15,7%</strong></td><td>15,3%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>32,15B SEK / 25,98B SEK</td><td><strong>14,7%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị SEK)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','atcob-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','atcob-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>30,5x / 22,4x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>19,2x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Dòng máu lợi nhuận qua các năm cho thấy độ bền đáng kinh ngạc: doanh thu FY22 - FY25 lần lượt là 141,33 tỷ, 172,66 tỷ, 176,77 tỷ và 168,34 tỷ SEK, với biên EBIT dao động cực kỳ ổn định trong dải hẹp 20,68% - 22,29% ngay cả khi ngành bán dẫn điều chỉnh năm 2024 - 2025. Trong TTM đến Q3/2026, doanh thu phục hồi lên 176,22 tỷ SEK (+15,1% YoY), biên gộp đạt 42,14%, biên EBIT đạt 21,01% và lợi nhuận ròng đạt ~27,66 tỷ SEK (biên ròng 15,70%). Chất lượng dòng tiền ở mức thượng hạng: OCF TTM đạt 32,15 tỷ SEK và FCF TTM đạt 25,98 tỷ SEK nhờ CapEx TTM rất thấp (~5,51 tỷ SEK trong 4 quý gần nhất), chứng minh lợi nhuận kế toán được chuyển hóa thành tiền thật gần như trọn vẹn.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>112,1%</strong> · Hàng tồn kho / Doanh thu: <strong>65,7%</strong> · Cường độ CapEx / OCF: <strong>13,5%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>133%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Khi áp dụng mô hình chiết khấu dòng tiền cho một cổ phiếu chất lượng cao có P/E Trailing 30,48x và P/E mục tiêu 25,0x, định giá nhạy cảm nhất với hai biến số: (1) tốc độ tăng trưởng doanh thu dài hạn (giả định 7,5%/năm trong 5 năm tới nhờ Vacuum Technique và M&amp;A nhỏ) và (2) chi phí vốn WACC (8,5%) cùng tốc độ tăng trưởng vĩnh viễn (3,0%). Nếu chu kỳ đầu tư fab bán dẫn chậm lại khiến tăng trưởng doanh thu chỉ đạt 3% - 4%/năm và bội số P/E nén từ 25x về 20x, giá trị hợp lý sẽ lùi về vùng 135 - 145 SEK/CP, cho thấy biên an toàn từ định giá hiện tại khá mỏng nếu tăng trưởng hụt nhịp.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>06/2025</strong></td><td>41,21B SEK</td><td>44,0%</td><td>8,49B SEK (20,6%)</td><td class="text-pos">6,52B SEK</td><td>7,35B SEK</td><td>5,95B SEK</td></tr><tr><td><strong>09/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>42,78B SEK</td><td>42,0%</td><td>8,47B SEK (19,8%)</td><td class="text-pos">6,62B SEK</td><td>8,39B SEK</td><td>6,76B SEK</td></tr><tr><td><strong>03/2026</strong></td><td>40,54B SEK</td><td>42,2%</td><td>8,26B SEK (20,4%)</td><td class="text-pos">6,26B SEK</td><td>5,36B SEK</td><td>4,24B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>44,97B SEK</td><td>42,2%</td><td>9,25B SEK (20,6%)</td><td class="text-pos">7,06B SEK</td><td>8,16B SEK</td><td>6,78B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>47,92B SEK</td><td>42,1%</td><td>9,95B SEK (20,8%)</td><td class="text-pos">7,72B SEK</td><td>10,24B SEK</td><td>8,86B SEK</td></tr></tbody>
+            <tbody><tr><td><strong>06/2025</strong></td><td>41,21B SEK</td><td>44,0%</td><td>8,49B SEK (20,6%)</td><td class="text-pos">6,52B SEK</td><td>7,35B SEK / -1,40B SEK</td><td>5,95B SEK</td></tr><tr><td><strong>09/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>42,78B SEK</td><td>42,0%</td><td>8,47B SEK (19,8%)</td><td class="text-pos">6,62B SEK</td><td>8,39B SEK / -1,63B SEK</td><td>6,76B SEK</td></tr><tr><td><strong>03/2026</strong></td><td>40,54B SEK</td><td>42,2%</td><td>8,26B SEK (20,4%)</td><td class="text-pos">6,26B SEK</td><td>5,36B SEK / -1,12B SEK</td><td>4,24B SEK</td></tr><tr><td><strong>06/2026</strong></td><td>44,97B SEK</td><td>42,2%</td><td>9,25B SEK (20,6%)</td><td class="text-pos">7,06B SEK</td><td>8,16B SEK / -1,38B SEK</td><td>6,78B SEK</td></tr><tr><td><strong>09/2026</strong></td><td>47,92B SEK</td><td>42,1%</td><td>9,95B SEK (20,8%)</td><td class="text-pos">7,72B SEK</td><td>10,24B SEK / -1,38B SEK</td><td>8,86B SEK</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (SEK)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','atcob-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','atcob-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (SEK)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Kỷ lục đơn hàng mới (order intake) ở hai phân khúc Vacuum Technique và Compressor Technique kèm nâng hướng dẫn biên lợi nhuận.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Cập nhật kết quả Q4/2026 và H1/2027 cho thấy dòng tiền thu hồi khoản phải thu tốt cùng đơn hàng Vacuum Technique tăng trưởng dương.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Cảnh báo cắt giảm CapEx từ các hãng đúc chip hàng đầu hoặc đơn hàng Vacuum Technique âm YoY.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-11-11T21:15:12</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Stock Looks Undervalued Despite Its 52% Five Year Run</li><li><strong>2026-10-24T13:10:10</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Q3 Results Spotlight Vacuum Technique Strength</li><li><strong>2026-10-24T07:11:06</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Stock Gets Fair Value Bump As Analyst Targets Split</li><li><strong>2026-10-09T09:34:45</strong> (Investing.com): RBC upgrades Rational after its valuation premium shrinks to 10%</li><li><strong>2026-10-08T06:13:08</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Pullback Tests The Case For A Fairly Valued Stock</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Khả năng sinh tồn của Atlas Copco suốt từ năm 1873 qua hai cuộc thế chiến và vô số chu kỳ suy thoái công nghiệp bắt nguồn từ cấu trúc bảng cân đối cực kỳ bảo thủ (Net Debt/EBITDA 0,30x) và dòng tiền dịch vụ hậu mãi chảy đều ngay cả khi khách hàng ngừng mua máy mới. Với nhà đầu tư cá nhân, rủi ro tâm lý lớn nhất khi nắm giữ ATCOb không phải nguy cơ phá sản doanh nghiệp mà là những giai đoạn đi ngang hoặc điều chỉnh 15% - 25% khi kỳ vọng ngành bán dẫn đảo chiều (vùng 52 tuần 135,80 - 186,50 SEK).
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Công nghiệp &amp; Ô tô)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>ATCOb (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Atlas Copco AB (Class B)</span></td><td>$77,17B</td><td>22,4x</td><td>19,2x</td><td>42,1%</td><td>21,0%</td><td>15,1%</td><td>24,5%</td><td><strong>7,9/10</strong></td></tr><tr><td><strong>GM</strong><br/><span style='font-size:11.5px;color:var(--muted);'>General Motors</span></td><td>$68,19B</td><td>5,5x</td><td>9,2x</td><td>11,4%</td><td>6,8%</td><td>2,9%</td><td>6,3%</td><td><strong>6,5/10</strong></td></tr><tr><td><strong>VOLVb</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Volvo AB (Class B)</span></td><td>$63,91B</td><td>13,8x</td><td>15,4x</td><td>24,7%</td><td>10,6%</td><td>8,0%</td><td>21,5%</td><td><strong>6,9/10</strong></td></tr><tr><td><strong>GD</strong><br/><span style='font-size:11.5px;color:var(--muted);'>General Dynamics</span></td><td>$101,24B</td><td>19,8x</td><td>15,4x</td><td>15,4%</td><td>10,4%</td><td>12,9%</td><td>18,0%</td><td><strong>7,6/10</strong></td></tr><tr><td><strong>ENR1n</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Siemens Energy AG</span></td><td>$119,73B</td><td>15,0x</td><td>15,5x</td><td>22,3%</td><td>11,5%</td><td>23,0%</td><td>36,9%</td><td><strong>6,8/10</strong></td></tr><tr><td><strong>F</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Ford Motor Co.</span></td><td>$44,58B</td><td>6,0x</td><td>23,8x</td><td>7,4%</td><td>0,9%</td><td>-2,0%</td><td>-18,4%</td><td><strong>5,2/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','atcob-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','atcob-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>Atlas Copco áp dụng cấu trúc hai hạng cổ phiếu truyền thống của Thụy Điển (Class A có 1 quyền biểu quyết/CP và Class B có 1/10 quyền biểu quyết/CP; dữ liệu raw_yf ghi nhận 1.560,88 triệu cổ phiếu Class B và tổng lượng cổ phiếu niêm yết A+B khoảng 4,88 tỷ CP tạo nên vốn hóa 843,34 tỷ SEK). Cổ đông neo quyền lực nhất là Investor AB của gia tộc Wallenberg, nổi tiếng với triết lý quản trị dài hạn, không can thiệp vi mô nhưng đòi hỏi kỷ luật ROIC khắt khe. Đội ngũ điều hành hiện tại gồm Chủ tịch và CEO Vagner Rego (53 tuổi, tổng thù lao 25,50 triệu SEK), CFO Peter Kinnart (56 tuổi), CIO Marcus Hvied (47 tuổi), VP IR Daniel Althoff, CLO Eva Klasen (50 tuổi), CCO Sara Hagg Liljedal (45 tuổi), CHRO Cecilia Sandberg (57 tuổi) và EVP Power Technique Andrew Walker (64 tuổi). Chính sách cổ tức ổn định (payout 52,91%, lợi suất 1,76%) kết hợp phân bổ vốn vào các thương vụ M&amp;A bổ sung nhỏ lẻ tạo ra sự đồng nhất lợi ích rất cao với cổ đông dài hạn.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Mr. Vagner  Rego</strong></td><td>President, CEO &amp; Director</td><td>53</td><td>25,5M SEK</td></tr><tr><td><strong>Mr. Peter  Kinnart</strong></td><td>Senior VP &amp; CFO</td><td>56</td><td>N/A</td></tr><tr><td><strong>Mr. Marcus  Hvied</strong></td><td>Senior VP &amp; Chief Information Officer</td><td>47</td><td>N/A</td></tr><tr><td><strong>Mr. Daniel  Althoff</strong></td><td>Vice President of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Ms. Eva  Klasen</strong></td><td>Senior VP &amp; Chief Legal Officer</td><td>50</td><td>N/A</td></tr><tr><td><strong>Ms. Sara Hagg Liljedal</strong></td><td>Senior VP &amp; Chief Communications Officer</td><td>45</td><td>N/A</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-11-11T21:15:12</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Stock Looks Undervalued Despite Its 52% Five Year Run</li><li><strong>2026-10-24T13:10:10</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Q3 Results Spotlight Vacuum Technique Strength</li><li><strong>2026-10-24T07:11:06</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Stock Gets Fair Value Bump As Analyst Targets Split</li><li><strong>2026-10-09T09:34:45</strong> (Investing.com): RBC upgrades Rational after its valuation premium shrinks to 10%</li><li><strong>2026-10-08T06:13:08</strong> (Simply Wall St.): Atlas Copco (OM:ATCO A) Pullback Tests The Case For A Fairly Valued Stock</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 176,00%; Tỷ lệ chi trả lợi nhuận (Payout Ratio): 52,9%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 1,56B cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 0,02% (cổ phiếu Class B trực tiếp; quyền kiểm soát dài hạn qua Class A thuộc Investor AB).</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Định giá đòi hỏi cao: Trailing P/E 30,48x, EV/EBITDA 19,23x và P/B 7,10x để ...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Định giá đòi hỏi cao: Trailing P/E 30,48x, EV/EBITDA 19,23x và P/B 7,10x để lại biên an toàn mỏng nếu tăng trưởng doanh thu hụt khỏi kỳ vọng hai chữ số.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Nhạy cảm với chu kỳ bán dẫn: Mảng Vacuum Technique (Edwards) giúp tăng trưởn...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Nhạy cảm với chu kỳ bán dẫn: Mảng Vacuum Technique (Edwards) giúp tăng trưởng bứt phá ở pha lên nhưng cũng làm biến động đơn hàng mạnh hơn mỗi khi ngành chip điều chỉnh tồn kho.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Khoản phải thu tăng nhanh: Khoản phải thu tại 30/09/2026 tăng từ 29,89 tỷ SE...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Khoản phải thu tăng nhanh: Khoản phải thu tại 30/09/2026 tăng từ 29,89 tỷ SEK cuối FY2025 lên 53,74 tỷ SEK, cần kiểm chứng khả năng giải phóng vốn lưu động ở các quý tới.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Độ phủ phân tích trên dữ liệu trích xuất thấp và tỷ suất cổ tức 1,76% khiêm ...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Độ phủ phân tích trên dữ liệu trích xuất thấp và tỷ suất cổ tức 1,76% khiêm tốn: Không phù hợp với nhà đầu tư tìm kiếm thu nhập cổ tức cao ngay lập tức.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 Đơn đặt hàng ở cả Vacuum Technique và Compressor Technique sụt giảm cùng lúc...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Đơn đặt hàng ở cả Vacuum Technique và Compressor Technique sụt giảm cùng lúc hai quý liên tiếp kèm biên EBIT rơi xuống dưới 19,0%.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Tỷ lệ chuyển hóa tiền mặt FCF/Lợi nhuận ròng trượt xuống dưới 70% trong hai ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Tỷ lệ chuyển hóa tiền mặt FCF/Lợi nhuận ròng trượt xuống dưới 70% trong hai kỳ báo cáo do phình to khoản phải thu hoặc hàng tồn kho.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','atcob-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','atcob-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Khối định chế quốc tế nắm 54,70% cổ phiếu Class B (344 tổ chức), đồng hành cùng cổ đông kiểm soát trường vốn Investor AB (Wallenberg) nắm quyền biểu quyết qua Class A</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Kết hợp định giá P/E chất lượng cao chuẩn hóa (25,0x cho doanh nghiệp công nghiệp nhẹ tài sản, biên EBIT &gt;21%) và mô hình DCF (doanh thu nền TTM 176,22 tỷ SEK, tăng trưởng 7,5%, biên EBIT 21,5%, WACC 8,5%, tăng trưởng vĩnh viễn 3,0%). Lưu ý: valuation_model sử dụng shares_m = 1.560,88 triệu (số cổ phiếu Class B theo raw_yf; tổng cổ phiếu A+B khoảng 4,88 tỷ CP cấu thành vốn hóa 843,34 tỷ SEK) và net_cash_b = -13,23 tỷ SEK.</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -13,23B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>21,5%</strong></td><td><strong>465,56 SEK</strong></td><td class="text-pos">+174,2%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $24,28B / Nợ $37,51B (Current Ratio 1,44x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>16,1%</strong></td><td><strong>268,43 SEK</strong></td><td class="text-pos">+58,1%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $24,28B / Nợ $37,51B (Current Ratio 1,44x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>11,8%</strong></td><td><strong>151,21 SEK</strong></td><td class="text-neg">-10,9%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $24,28B / Nợ $37,51B (Current Ratio 1,44x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">138,00 SEK</span><span class="scen-delta">-20,1% vs. 172,80 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">138,00 SEK</span><span class="scen-delta">-18,7% vs. 169,80 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Đầu tư thiết bị sản xuất bán dẫn (WFE) hạ nhiệt trở lại trong năm 2027 khiến đơn hàng Vacuum Technique suy giảm, đồng thời PMI sản xuất châu Âu yếu làm chậm mảng Industrial Technique. Doanh thu chỉ tăng 2%, biên EBIT lùi về 19,0% và thị trường nén bội số về ~19x - 20x P/E dự phóng (tương đương đáy 52 tuần 135,80 SEK).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Cảnh báo cắt giảm CapEx từ các hãng đúc chip hàng đầu hoặc đơn hàng Vacuum Technique âm YoY.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Tăng trưởng đơn hàng hợp nhất âm hai quý liên tiếp và biên EBIT giảm xuống dưới 19,5%.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">192,00 SEK</span><span class="scen-delta">+11,1% vs. 172,80 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">192,00 SEK</span><span class="scen-delta">+13,1% vs. 169,80 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Vacuum Technique tiếp tục đà phục hồi ổn định cùng chu kỳ bán dẫn AI/HBM trong khi Compressor Technique và mảng dịch vụ hậu mãi giữ vững tăng trưởng đều đặn. Doanh thu tăng ~7,5%/năm, biên EBIT mở rộng nhẹ lên 21,5% và FCF duy trì trên 26 tỷ SEK/năm, hỗ trợ bội số chất lượng cao ~25x lợi nhuận dự phóng.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Cập nhật kết quả Q4/2026 và H1/2027 cho thấy dòng tiền thu hồi khoản phải thu tốt cùng đơn hàng Vacuum Technique tăng trưởng dương.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu duy trì tốc độ tăng trưởng 6% - 10% YoY và biên EBIT giữ vững trên 21,0%.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">228,00 SEK</span><span class="scen-delta">+31,9% vs. 172,80 SEK</span></div>
+            <div class="scen-price-row"><span class="scen-price">228,00 SEK</span><span class="scen-delta">+34,3% vs. 169,80 SEK</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Làn sóng xây dựng fab bán dẫn thế hệ mới (EUV/2nm/HBM) thúc đẩy đơn hàng Vacuum Technique bứt phá mạnh, đòn bẩy hoạt động kéo biên EBIT lên trên 23,0% và các thương vụ bolt-on M&amp;A đóng góp tăng trưởng vượt kỳ vọng, đưa giá tiến sát mục tiêu 235 SEK của giới phân tích.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Kỷ lục đơn hàng mới (order intake) ở hai phân khúc Vacuum Technique và Compressor Technique kèm nâng hướng dẫn biên lợi nhuận.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Biên EBIT hợp nhất vượt mốc 22,5% và tăng trưởng doanh thu hữu cơ vượt 12% YoY.</div>
@@ -688,17 +798,17 @@
           <div class="scen-ev-top">
             <div class="scen-ev-metric">
               <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
-              <strong class="text-warn">187,50 SEK</strong>
+              <strong class="text-pos">187,50 SEK</strong>
               <span>25% × 138,00 SEK + 50% × 192,00 SEK + 25% × 228,00 SEK</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. 172,80 SEK</small>
-              <strong class="text-warn">+8,5%</strong>
-              <span>Base Upside: +11,1% | Bear Downside: -20,1%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. 169,80 SEK</small>
+              <strong class="text-pos">+10,4%</strong>
+              <span>Base Upside: +13,1% | Bear Downside: -18,7%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,55x</strong>
+              <strong>0,70x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>Atlas Copco AB (ATCOb) tại 172,80 SEK (Trailing P/E 30,48x, Forward P/E 22,35x, cổ tức 1,76%) đạt Weighted EV 187,50 SEK (+8,5% tăng giá vốn cộng 1,76% cổ tức) và điểm trung bình 7,88/10. Doanh thu Q3/2026 đạt 47,92 tỷ SEK nhờ đà phục hồi của Vacuum Technique cùng biên EBIT 21,01%, FCF TTM 25,98 tỷ SEK và nợ ròng siêu thấp 0,30x EBITDA khẳng định vị thế doanh nghiệp công nghiệp chất lượng hàng đầu châu Âu; do định giá hiện tại đã phản ánh nhiều kỳ vọng tốt, nhà đầu tư giá trị nên tích lũy từng phần ở các nhịp điều chỉnh về vùng 145 - 162 SEK.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Định giá đòi hỏi cao: Trailing P/E 30,48x, EV/EBITDA 19,23x và P/B 7,10x để lại biên an toàn mỏng nếu tăng trưởng doanh thu hụt khỏi kỳ vọng hai chữ số.</p></div>
+        </div>
         <p>Atlas Copco AB (ATCOb) tại 172,80 SEK (Trailing P/E 30,48x, Forward P/E 22,35x, cổ tức 1,76%) đạt Weighted EV 187,50 SEK (+8,5% tăng giá vốn cộng 1,76% cổ tức) và điểm trung bình 7,88/10. Doanh thu Q3/2026 đạt 47,92 tỷ SEK nhờ đà phục hồi của Vacuum Technique cùng biên EBIT 21,01%, FCF TTM 25,98 tỷ SEK và nợ ròng siêu thấp 0,30x EBITDA khẳng định vị thế doanh nghiệp công nghiệp chất lượng hàng đầu châu Âu; do định giá hiện tại đã phản ánh nhiều kỳ vọng tốt, nhà đầu tư giá trị nên tích lũy từng phần ở các nhịp điều chỉnh về vùng 145 - 162 SEK.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,9/10)</h4>
             </div>
             <div class="actions">
@@ -787,7 +901,7 @@
   </div>
 
   <script>
-    const D = {"slug": "atcob", "symbol": "ATCOb", "currency": "SEK", "finCurrency": "SEK", "price": 172.8, "quarters": [{"label": "06/2025", "rev": 41210000000.0, "oi": 8493000000.0, "ni": 6523000000.0, "ocf": 7352000000.0, "fcf": 5953000000.0}, {"label": "09/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 42782000000.0, "oi": 8470000000.0, "ni": 6623000000.0, "ocf": 8393000000.0, "fcf": 6759000000.0}, {"label": "03/2026", "rev": 40540000000.0, "oi": 8261000000.0, "ni": 6258000000.0, "ocf": 5356000000.0, "fcf": 4236000000.0}, {"label": "06/2026", "rev": 44974000000.0, "oi": 9249000000.0, "ni": 7060000000.0, "ocf": 8158000000.0, "fcf": 6782000000.0}, {"label": "09/2026", "rev": 47920000000.0, "oi": 9950000000.0, "ni": 7717000000.0, "ocf": 10240000000.0, "fcf": 8856000000.0}], "annuals": [{"label": "FY22", "rev": 141325000000.0, "fcf": 16346000000.0, "cash": 11254000000.0, "debt": 36301000000.0}, {"label": "FY23", "rev": 172664000000.0, "fcf": 22633000000.0, "cash": 10887000000.0, "debt": 32591000000.0}, {"label": "FY24", "rev": 176771000000.0, "fcf": 30863000000.0, "cash": 18968000000.0, "debt": 34708000000.0}, {"label": "FY25", "rev": 168343000000.0, "fcf": 26379000000.0, "cash": 15523000000.0, "debt": 34830000000.0}], "holders": [{"name": "Boston Common Asset Mana", "pct": 0.0, "chg": 14.02}], "instPctStr": "54,70% (344 tổ chức; 54,71% free-float)", "insiderPctStr": "0,02% (cổ phiếu Class B trực tiếp; quyền kiểm soát dài hạn qua Class A thuộc Investor AB)", "scenarios": {"price": 172.8, "bear": {"price": 138.0, "prob": 25}, "base": {"price": 192.0, "prob": 50}, "bull": {"price": 228.0, "prob": 25}, "ev": 187.5, "upside": 8.5}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 9.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 9.0}, {"name": "Munger", "full": "Charlie Munger", "score": 8.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 8.5}], "avgScore": 7.9, "simDefaults": {"price": 172.8, "shares": 1560.88, "rev": 176.22, "growth": 7.5, "ebit": 21.5, "tax": 23.0, "pe": 25.0, "wacc": 8.5, "termG": 3.0, "netCash": -13.23, "fxToTrade": 1.0, "bearPrice": 138.0, "basePrice": 192.0, "bullPrice": 228.0}};
+    const D = {"slug": "atcob", "symbol": "ATCOb", "currency": "SEK", "finCurrency": "SEK", "price": 169.8, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 176215998464.0}, {"label": "Lợi nhuận Gộp", "val": 74259183912.71425}, {"label": "EBIT Hoạt động", "val": 37019456957.317116}, {"label": "Lợi nhuận Ròng", "val": 27658863118.90944}, {"label": "Dòng tiền FCF", "val": 25982124032.0}], "quarters": [{"label": "06/2025", "rev": 41210000000.0, "gp": 18146000000.0, "oi": 8493000000.0, "ni": 6523000000.0, "ocf": 7352000000.0, "fcf": 5953000000.0}, {"label": "09/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 42782000000.0, "gp": 17981000000.0, "oi": 8470000000.0, "ni": 6623000000.0, "ocf": 8393000000.0, "fcf": 6759000000.0}, {"label": "03/2026", "rev": 40540000000.0, "gp": 17118000000.0, "oi": 8261000000.0, "ni": 6258000000.0, "ocf": 5356000000.0, "fcf": 4236000000.0}, {"label": "06/2026", "rev": 44974000000.0, "gp": 18990000000.0, "oi": 9249000000.0, "ni": 7060000000.0, "ocf": 8158000000.0, "fcf": 6782000000.0}, {"label": "09/2026", "rev": 47920000000.0, "gp": 20171000000.0, "oi": 9950000000.0, "ni": 7717000000.0, "ocf": 10240000000.0, "fcf": 8856000000.0}], "annuals": [{"label": "FY22", "rev": 141325000000.0, "fcf": 16346000000.0, "cash": 11254000000.0, "debt": 36301000000.0}, {"label": "FY23", "rev": 172664000000.0, "fcf": 22633000000.0, "cash": 10887000000.0, "debt": 32591000000.0}, {"label": "FY24", "rev": 176771000000.0, "fcf": 30863000000.0, "cash": 18968000000.0, "debt": 34708000000.0}, {"label": "FY25", "rev": 168343000000.0, "fcf": 26379000000.0, "cash": 15523000000.0, "debt": 34830000000.0}], "peers": [{"symbol": "ATCOb", "isTarget": true, "pe": 22.4, "ebitMargin": 21.0, "roe": 24.5}, {"symbol": "GM", "isTarget": false, "pe": 5.5, "ebitMargin": 6.8, "roe": 6.3}, {"symbol": "VOLVb", "isTarget": false, "pe": 13.8, "ebitMargin": 10.6, "roe": 21.5}, {"symbol": "GD", "isTarget": false, "pe": 19.8, "ebitMargin": 10.4, "roe": 18.0}, {"symbol": "ENR1n", "isTarget": false, "pe": 15.0, "ebitMargin": 11.5, "roe": 36.9}, {"symbol": "F", "isTarget": false, "pe": 6.0, "ebitMargin": 0.9, "roe": -18.4}], "risks": [{"idx": 1, "title": "Định giá đòi hỏi cao: Trailing P/E 30,48x, EV/EBITDA 19,23x và P/B 7,10x để ...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Nhạy cảm với chu kỳ bán dẫn: Mảng Vacuum Technique (Edwards) giúp tăng trưởn...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Khoản phải thu tăng nhanh: Khoản phải thu tại 30/09/2026 tăng từ 29,89 tỷ SE...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Độ phủ phân tích trên dữ liệu trích xuất thấp và tỷ suất cổ tức 1,76% khiêm ...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "Đơn đặt hàng ở cả Vacuum Technique và Compressor Technique sụt giảm cùng lúc...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Tỷ lệ chuyển hóa tiền mặt FCF/Lợi nhuận ròng trượt xuống dưới 70% trong hai ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Boston Common Asset Mana", "pct": 0.0, "chg": 14.02}], "instPctStr": "54,70% (344 tổ chức; 54,71% free-float)", "insiderPctStr": "0,02% (cổ phiếu Class B trực tiếp; quyền kiểm soát dài hạn qua Class A thuộc Investor AB)", "scenarios": {"price": 169.8, "bear": {"price": 138.0, "prob": 25}, "base": {"price": 192.0, "prob": 50}, "bull": {"price": 228.0, "prob": 25}, "ev": 187.5, "upside": 10.4}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 9.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 9.0}, {"name": "Munger", "full": "Charlie Munger", "score": 8.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 8.5}], "avgScore": 7.9, "simDefaults": {"price": 169.8, "shares": 1560.88, "rev": 176.22, "growth": 7.5, "ebit": 21.5, "tax": 23.0, "pe": 25.0, "wacc": 8.5, "termG": 3.0, "netCash": -13.23, "fxToTrade": 1.0, "bearPrice": 138.0, "basePrice": 192.0, "bullPrice": 228.0}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -837,6 +951,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -855,14 +1009,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -892,6 +1099,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -966,7 +1245,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -974,8 +1253,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1020,38 +1303,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1066,6 +1376,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {

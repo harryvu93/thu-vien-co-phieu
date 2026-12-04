@@ -77,7 +77,12 @@ def check_html(slug, path, errors):
     if slug in PROTECTED_SLUGS:
         req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-scenarios"', 'svg-13f', 'svg-legend']
     else:
-        req_markers = ['id="hub-back-link"', 'id="market-price-bar"', 'id="sec-13f"', 'id="sec-scenarios"', 'id="sec-legend-audit"']
+        req_markers = [
+            'id="hub-back-link"', 'id="market-price-bar"', 'id="sec-segments"',
+            'id="sec-catalysts"', 'id="sec-risks"', 'id="sec-13f"',
+            'id="sec-scenarios"', 'id="dcf-heatmap"', 'id="sec-legend-audit"',
+            'wrap-margins', 'wrap-peers', 'wrap-risks',
+        ]
     for marker in req_markers + ["CHATBOT_WIDGET_START"]:
         if marker not in txt:
             errors.append(f"SECTION_ERR({slug}): missing {marker}")

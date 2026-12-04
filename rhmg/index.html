@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -374,29 +355,29 @@
   <div class="mpb-grid">
     <div class="mpb-cell">
       <div class="mpb-k">Thị giá mới nhất (XETRA: RHMG)</div>
-      <div class="mpb-v"><span id="mpb-price">797,40 EUR</span><span id="mpb-chg" class="mpb-pill pos">+32,00 EUR / +4,18%</span></div>
-      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: 765,40 EUR</div>
+      <div class="mpb-v"><span id="mpb-price">€797,40</span><span id="mpb-chg" class="mpb-pill pos">+€32,00 / +4,18%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: €765,40</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 16:46 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">16:46 CET · Trong phiên XETRA</div>
+      <div class="mpb-sub" id="mpb-session">XETRA · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
-      <div class="mpb-v" id="mpb-52w">692,30 EUR - 1.966,00 EUR</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 17:01 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-v" id="mpb-52w">€692,30 - €1.966,00</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 04/12/2026 16:46 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
-      <div class="mpb-v" id="mpb-base">765,40 EUR (03/12/2026)</div>
+      <div class="mpb-v" id="mpb-base">€765,40 (03/12/2026)</div>
       <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: +4,2% (bảng định giá neo giá nền)</div>
     </div>
   </div>
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">RHMG: €765,40 · Vốn hóa 35,72B EUR</span> <span class="chip">Nhóm Lynch: Fast Grower</span> <span class="chip">Sub-sector: Quốc phòng Lục quân, Đạn pháo 155mm &amp; Hệ thống Xe thiết giáp NATO (European Land Defense &amp; Ammunition Prime)</span> <span class="chip">8 Huyền thoại: 7,1/10</span> <span class="chip">EV Trọng số: €905,00 (+18,2%)</span> <span class="chip">Thị giá &amp; Vốn hóa: 765,40 EUR / 35,72 tỷ EUR</span> <span class="chip">Bội số Định giá: 27,11x P/E | 16,44x Fwd P/E</span> <span class="chip">Doanh thu TTM &amp; Tăng trưởng: 12,25 tỷ EUR (+36,4% YoY)</span> <span class="chip">Biên Lợi nhuận &amp; ROE: Gộp 51,98% | EBIT 16,94%</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">RHMG: €797,40 · Vốn hóa 35,72B EUR</span> <span class="chip">Nhóm Lynch: Fast Grower</span> <span class="chip">Sub-sector: Quốc phòng Lục quân, Đạn pháo 155mm &amp; Hệ thống Xe thiết giáp NATO (European Land Defense &amp; Ammunition Prime)</span> <span class="chip">8 Huyền thoại: 7,1/10</span> <span class="chip">EV Trọng số: €905,00 (+13,5%)</span> <span class="chip">Thị giá &amp; Vốn hóa: 765,40 EUR / 35,72 tỷ EUR</span> <span class="chip">Bội số Định giá: 27,11x P/E | 16,44x Fwd P/E</span> <span class="chip">Doanh thu TTM &amp; Tăng trưởng: 12,25 tỷ EUR (+36,4% YoY)</span> <span class="chip">Biên Lợi nhuận &amp; ROE: Gộp 51,98% | EBIT 16,94%</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Phân ngành Quốc phòng Lục quân &amp; Đạn dược châu Âu (European Land Defense &amp; Ammunition) vận hành theo kinh tế học khác biệt hoàn toàn so với ngành hàng không vũ trụ thương mại hay quốc phòng Mỹ. Đặc trưng cốt lõi là độ dài chu kỳ ngân sách chính phủ (multi-year NATO procurement), tiêu chuẩn hóa kỹ thuật nghiêm ngặt (đạn pháo 155mm NATO, tháp pháo và hệ thống giáp xe chiến đấu Lynx/Boxer), và tính mùa vụ cực đoan về dòng tiền: doanh thu và dòng tiền hoạt động thường dồn mạnh vào Quý 4 khi các bộ quốc phòng châu Âu chốt nghiệm thu và giải ngân thanh toán cuối năm tài khóa (như Q4/2025 một mình tạo ra 2,50 tỷ EUR OCF và 968 triệu EUR EBIT). Về cấu trúc chi phí, Rheinmetall hưởng lợi lớn từ quá trình tích hợp dọc thuốc phóng (nitrocellulose/propellants), vỏ đạn và hệ thống điện tử phòng không, giúp biên EBIT tăng từ 11,8% (FY22) lên 16,94% (TTM). Tuy nhiên, rủi ro đặc thù lớn nhất của phân ngành trong giai đoạn 2026 - 2028 không còn là thiếu nhu cầu, mà là &#x27;nút thắt công suất và ký duyệt chính trị&#x27; (execution capacity &amp; parliamentary approval bottlenecks): việc xây dựng dây chuyền đạn dược và bàn giao xe thiết giáp tiêu tốn lượng vốn lưu động khổng lồ (tồn kho 6,79 tỷ EUR) trước khi thu được tiền mặt, trong khi bất kỳ sự chậm trễ nghiệm thu hoặc hủy hợp đồng (như cú sốc cắt giảm mục tiêu 2030 vào cuối tháng 11/2026) đều khiến thị trường định giá lại bội số ngay lập tức.</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>12,25B EUR</td><td><strong>100,0%</strong></td><td>36,4%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>6,37B EUR</td><td><strong>52,0%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>2,08B EUR</td><td><strong>16,9%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>860,0M EUR</td><td><strong>7,0%</strong></td><td>92,7%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>1,41B EUR / 806,5M EUR</td><td><strong>6,6%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị EUR)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','rhmg-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','rhmg-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>27,1x / 16,4x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>15,8x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Chất lượng lợi nhuận kế toán trên báo cáo kết quả kinh doanh rất tích cực nhưng dòng tiền theo quý lại biến động mạnh. Doanh thu năm tăng đều từ 6,41 tỷ EUR (FY22) -&gt; 7,18 tỷ (FY23) -&gt; 7,72 tỷ (FY24) -&gt; 9,94 tỷ (FY25) -&gt; 12,25 tỷ EUR (TTM), với lợi nhuận hoạt động lặp lại (EBIT) đạt 2,08 tỷ EUR TTM (biên 16,94%) và EBITDA 2,50 tỷ EUR (biên 20,40%). Trong Q3/2026, doanh thu đạt 3,15 tỷ EUR (+36,4% YoY), EBIT đạt 455 triệu EUR (+49,7% YoY) và lợi nhuận ròng đạt 296 triệu EUR (+94,7% YoY). Tuy nhiên, OCF 9 tháng đầu năm 2026 âm tổng cộng -1,09 tỷ EUR (Q1 -155M, Q2 -1.111M, Q3 +177M) và FCF 9 tháng âm -1,73 tỷ EUR do tồn kho tăng phi mã và CapEx 643 triệu EUR. Tương tự năm FY2025 (khi Q4/25 một mình đóng góp 2,50 tỷ EUR OCF giúp cả năm đạt FCF 1,42 tỷ EUR), độ tin cậy dòng tiền của Rheinmetall phụ thuộc sống còn vào mùa bàn giao Q4.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>84,1%</strong> · Hàng tồn kho / Doanh thu: <strong>215,7%</strong> · Cường độ CapEx / OCF: <strong>136,2%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>60%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền 5 năm của Rheinmetall rất nhạy cảm với ba tham số: (1) tốc độ tăng trưởng doanh thu sau cú cắt giảm mục tiêu 2030, (2) biên EBIT hợp nhất khi cơ cấu sản phẩm dịch chuyển giữa đạn dược biên cao và xe cơ giới biên thấp hơn, và (3) chi phí vốn WACC cộng nhu cầu vốn lưu động ròng (NWC). Ở mức cơ sở (doanh thu nền 12,25 tỷ EUR, tăng trưởng 18%/năm trong giai đoạn tái vũ trang, biên EBIT 16,5%, thuế suất 28%, WACC 9,0%, P/E mục tiêu 18,0x, trừ nợ ròng 2,90 tỷ EUR), giá trị hợp lý xoay quanh vùng 900 - 940 EUR. Nếu dự án tiếp tục trễ khiến tăng trưởng hạ về 11%/năm và biên EBIT lùi về 14,5% trong khi WACC tăng lên 10%, định giá DCF rơi thẳng về vùng 580 - 630 EUR. Ngược lại, nếu NWC giải phóng nhanh và tăng trưởng giữ &gt;22%, vùng giá trên 1.150 EUR hoàn toàn khả thi.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>2,31B EUR</td><td>52,3%</td><td>304,0M EUR (13,2%)</td><td class="text-pos">152,0M EUR</td><td>77,0M EUR</td><td>-169,0M EUR</td></tr><tr><td><strong>12/2025</strong></td><td>2,42B EUR</td><td>51,9%</td><td>968,0M EUR (40,0%)</td><td class="text-pos">328,0M EUR</td><td>2,50B EUR</td><td>2,23B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>1,94B EUR</td><td>61,7%</td><td>176,0M EUR (9,1%)</td><td class="text-pos">111,0M EUR</td><td>-155,0M EUR</td><td>-305,0M EUR</td></tr><tr><td><strong>06/2026</strong></td><td>3,29B EUR</td><td>50,5%</td><td>475,0M EUR (14,4%)</td><td class="text-pos">124,0M EUR</td><td>-1,11B EUR</td><td>-1,36B EUR</td></tr><tr><td><strong>09/2026</strong></td><td>3,15B EUR</td><td>51,3%</td><td>455,0M EUR (14,4%)</td><td class="text-pos">296,0M EUR</td><td>177,0M EUR</td><td>-64,0M EUR</td></tr></tbody>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>2,31B EUR</td><td>52,3%</td><td>304,0M EUR (13,2%)</td><td class="text-pos">152,0M EUR</td><td>77,0M EUR / -246,0M EUR</td><td>-169,0M EUR</td></tr><tr><td><strong>12/2025</strong></td><td>2,42B EUR</td><td>51,9%</td><td>968,0M EUR (40,0%)</td><td class="text-pos">328,0M EUR</td><td>2,50B EUR / -274,0M EUR</td><td>2,23B EUR</td></tr><tr><td><strong>03/2026</strong></td><td>1,94B EUR</td><td>61,7%</td><td>176,0M EUR (9,1%)</td><td class="text-pos">111,0M EUR</td><td>-155,0M EUR / -150,0M EUR</td><td>-305,0M EUR</td></tr><tr><td><strong>06/2026</strong></td><td>3,29B EUR</td><td>50,5%</td><td>475,0M EUR (14,4%)</td><td class="text-pos">124,0M EUR</td><td>-1,11B EUR / -252,0M EUR</td><td>-1,36B EUR</td></tr><tr><td><strong>09/2026</strong></td><td>3,15B EUR</td><td>51,3%</td><td>455,0M EUR (14,4%)</td><td class="text-pos">296,0M EUR</td><td>177,0M EUR / -241,0M EUR</td><td>-64,0M EUR</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (EUR)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','rhmg-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','rhmg-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (EUR)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Ký kết loạt siêu hợp đồng xe bọc thép Lynx/Boxer và phòng không Skynex mới tại Đức, Anh và Đông Âu trong nửa đầu 2027.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Báo cáo cả năm FY2026 cho thấy giải phóng mạnh tồn kho sang FCF dương rõ rệt và cập nhật kế hoạch 2027 ổn định sau cú sốc tháng 11.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Hướng dẫn năm 2027 thận trọng hơn kỳ vọng, tiếp tục hủy hoặc lùi hợp đồng xe bọc thép lớn, hoặc xuất hiện thỏa thuận ngừng bắn sớm tại Đông Âu.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-03T13:14:02</strong> (Investing.com): Rheinmetall bull-bear valuation split: Is it now time to buy this stock?</li><li><strong>2026-12-03T04:35:05</strong> (Simply Wall St.): Is Exosens (ENXTPA:EXENS) Priced For Its Future Cash Flow?</li><li><strong>2026-12-02T15:30:00</strong> (Proactive): Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs</li><li><strong>2026-11-30T21:54:00</strong> (The Wall Street Journal): Auto &amp; Transport Roundup: Market Talk</li><li><strong>2026-11-27T17:12:44</strong> (MarketBeat): Rheinmetall Cuts 2030 Revenue Target as Project Delays and Naval Cancellation Bite</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Diễn biến giá 52 tuần từ 1.966,00 EUR rơi xuống 765,40 EUR (-61,1%) là bài học sống động của Morgan Housel: ngay cả một nhà thầu quốc phòng nắm đơn hàng nhiều năm vẫn có thể mất hơn một nửa vốn hóa khi kỳ vọng quá hưng phấn va chạm với thực tế trễ tiến độ. Dù doanh nghiệp có nền tảng sống sót vững nhờ hậu thuẫn của chính phủ Đức và NATO, tỷ lệ Quick Ratio 0,37x và nhu cầu vốn lưu động khổng lồ đòi hỏi nhà đầu tư cá nhân phải giữ tỷ trọng vừa phải, giải ngân từng phần và tuyệt đối không dùng margin khi bắt đáy.
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Quốc phòng &amp; An ninh)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>RHMG (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Rheinmetall AG</span></td><td>$37,68B</td><td>16,4x</td><td>15,8x</td><td>52,0%</td><td>16,9%</td><td>36,4%</td><td>26,7%</td><td><strong>7,1/10</strong></td></tr><tr><td><strong>LDOF</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Leonardo S.p.A.</span></td><td>$33,69B</td><td>19,1x</td><td>13,0x</td><td>38,2%</td><td>10,2%</td><td>18,1%</td><td>13,0%</td><td><strong>7,2/10</strong></td></tr><tr><td><strong>DAST</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Dassault Systèmes</span></td><td>$32,08B</td><td>15,9x</td><td>16,2x</td><td>84,2%</td><td>25,5%</td><td>6,3%</td><td>14,9%</td><td><strong>7,4/10</strong></td></tr><tr><td><strong>NTRS</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Northern Trust Corp.</span></td><td>$30,91B</td><td>13,1x</td><td>N/A</td><td>0,0%</td><td>35,0%</td><td>12,1%</td><td>18,4%</td><td><strong>7,1/10</strong></td></tr><tr><td><strong>KOG</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Kongsberg Gruppen</span></td><td>$30,46B</td><td>33,6x</td><td>44,1x</td><td>52,8%</td><td>16,5%</td><td>48,4%</td><td>32,7%</td><td><strong>6,6/10</strong></td></tr><tr><td><strong>TCFP</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Thales S.A.</span></td><td>$56,10B</td><td>20,9x</td><td>16,7x</td><td>26,9%</td><td>10,4%</td><td>6,7%</td><td>19,4%</td><td><strong>7,5/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','rhmg-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','rhmg-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>Ban điều hành Rheinmetall AG do Chủ tịch Hội đồng Quản trị Điều hành kiêm CEO Armin Theodor Papperger (62 tuổi, tổng thù lao 6,04 triệu EUR) dẫn dắt, cùng COO Rene Gansauge (52 tuổi, 2,02 triệu EUR), CFO Klaus Jürgen Neumann (55 tuổi, 1,91 triệu EUR) và CHRO Dr. Vera Saal (47 tuổi, 0,93 triệu EUR). Cơ cấu cổ đông rất phân tán theo chuẩn đại chúng Đức: tỷ lệ sở hữu nội bộ chỉ đạt 1,65% (46,54 triệu cổ phiếu trôi nổi trên tổng 46,67 triệu cổ phiếu lưu hành), trong khi các nhà đầu tư tổ chức nắm 46,32%. Chính sách phân bổ vốn ưu tiên tái đầu tư công suất (CapEx ~0,9 tỷ EUR/năm) và chia cổ tức tiền mặt vừa phải (tỷ suất 1,50%, payout ratio 39,76%). Việc liên tiếp phải điều chỉnh giảm dự báo trung hạn cuối tháng 11/2026 đòi hỏi ban lãnh đạo sớm khôi phục uy tín thực thi.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Mr. Armin Theodor Papperger</strong></td><td>Chairman of the Executive Board &amp; CEO</td><td>62</td><td>6,0M EUR</td></tr><tr><td><strong>Mr. Klaus Jürgen Neumann</strong></td><td>CFO &amp; Member of Executive Board</td><td>55</td><td>1,9M EUR</td></tr><tr><td><strong>Mr. Rene  Gansauge</strong></td><td>COO &amp; Member of Executive Board</td><td>52</td><td>2,0M EUR</td></tr><tr><td><strong>Dr. Vera  Saal</strong></td><td>CHRO, Director of Labor Relations &amp; Member of Executive Board</td><td>47</td><td>926,0K EUR</td></tr><tr><td><strong>Dirk  Winkels</strong></td><td>Head of Investor Relations</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Michael  Salzmann</strong></td><td>Chief Compliance Officer</td><td>N/A</td><td>N/A</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T13:14:02</strong> (Investing.com): Rheinmetall bull-bear valuation split: Is it now time to buy this stock?</li><li><strong>2026-12-03T04:35:05</strong> (Simply Wall St.): Is Exosens (ENXTPA:EXENS) Priced For Its Future Cash Flow?</li><li><strong>2026-12-02T15:30:00</strong> (Proactive): Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs</li><li><strong>2026-11-30T21:54:00</strong> (The Wall Street Journal): Auto &amp; Transport Roundup: Market Talk</li><li><strong>2026-11-27T17:12:44</strong> (MarketBeat): Rheinmetall Cuts 2030 Revenue Target as Project Delays and Naval Cancellation Bite</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 150,00%; Tỷ lệ chi trả lợi nhuận (Payout Ratio): 39,8%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 46,67M cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 1,65%.</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Rủi ro tiếp tục hạ dự báo (guidance downgrade cycle): sau lần cắt giảm mục t...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Rủi ro tiếp tục hạ dự báo (guidance downgrade cycle): sau lần cắt giảm mục tiêu 2030 ngày 27/11/2026, nếu thêm các dự án xe bọc thép hoặc hải quân bị hoãn/hủy, tâm lý &#x27;crowded long&#x27; chưa giải tỏa hết có thể đẩy cổ phiếu thủng đáy 692 EUR.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Áp lực thanh khoản và vốn lưu động căng thẳng: Quick Ratio chỉ còn 0,37x, ti...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Áp lực thanh khoản và vốn lưu động căng thẳng: Quick Ratio chỉ còn 0,37x, tiền mặt 636 triệu EUR khá mỏng so với quy mô tồn kho 6,79 tỷ EUR và tổng nợ 3,54 tỷ EUR.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Rủi ro đảo chiều địa chính trị: một thỏa thuận đình chiến bền vững tại Ukrai...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Rủi ro đảo chiều địa chính trị: một thỏa thuận đình chiến bền vững tại Ukraine có thể khiến các chính phủ châu Âu trì hoãn tốc độ bổ sung đạn dược khẩn cấp và nén bội số toàn ngành.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Biến động giá cực lớn và cổ tức mỏng: mức sụt giảm -61,1% từ đỉnh cùng tỷ su...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Biến động giá cực lớn và cổ tức mỏng: mức sụt giảm -61,1% từ đỉnh cùng tỷ suất cổ tức chỉ 1,50% không mang lại vùng đệm thu nhập thụ động nếu cổ phiếu đi ngang kéo dài.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 Dòng tiền hoạt động Q4/2026 không bật tăng mạnh như chu kỳ mùa vụ (OCF Q4 dư...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Dòng tiền hoạt động Q4/2026 không bật tăng mạnh như chu kỳ mùa vụ (OCF Q4 dưới 1,2 tỷ EUR), khiến nợ ròng tăng vượt 3,5 tỷ EUR và tồn kho tiếp tục phình trên 7,5 tỷ EUR.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Ban lãnh đạo tiếp tục cắt giảm hướng dẫn doanh thu hoặc biên EBIT năm tài ch...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Ban lãnh đạo tiếp tục cắt giảm hướng dẫn doanh thu hoặc biên EBIT năm tài chính 2027 xuống dưới 15%.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','rhmg-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','rhmg-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Cổ phiếu đại chúng trôi nổi gần như hoàn toàn (99,7% free float), tổ chức nắm 46,32% qua 654 định chế trong bối cảnh vị thế &#x27;crowded long&#x27; vừa trải qua đợt giải chấp mạnh cuối tháng 11/2026</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Kết hợp DCF 5 năm (doanh thu nền TTM 12,25 tỷ EUR, tăng trưởng chuẩn hóa 18,0%/năm hậu điều chỉnh kế hoạch 2030, biên EBIT 16,5%, thuế suất Đức 28,0%, WACC 9,0%, P/E mục tiêu 18,0x, trừ nợ ròng 2,90 tỷ EUR) và đối chiếu vùng bội số Forward P/E lịch sử của nhà thầu lục quân châu Âu.</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -2,90B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>16,5%</strong></td><td><strong>€548,86</strong></td><td class="text-neg">-31,2%</td><td>Cần theo dõi kỳ hạn nợ: Tiền mặt gộp $636,0M / Nợ $3,54B (Current Ratio 1,00x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>12,4%</strong></td><td><strong>€312,05</strong></td><td class="text-neg">-60,9%</td><td>Cần theo dõi kỳ hạn nợ: Tiền mặt gộp $636,0M / Nợ $3,54B (Current Ratio 1,00x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>9,1%</strong></td><td><strong>€171,25</strong></td><td class="text-neg">-78,5%</td><td>Cần theo dõi kỳ hạn nợ: Tiền mặt gộp $636,0M / Nợ $3,54B (Current Ratio 1,00x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€600,00</span><span class="scen-delta">-21,6% vs. €765,40</span></div>
+            <div class="scen-price-row"><span class="scen-price">€600,00</span><span class="scen-delta">-24,8% vs. €797,40</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Các nút thắt chuỗi cung ứng và chậm phê duyệt ngân sách kéo dài sang 2027 khiến doanh thu chỉ tăng ~10% - 12%/năm, biên EBIT thu hẹp về 14,5% và tồn kho 6,79 tỷ EUR chậm chuyển hóa thành tiền mặt trong Q4/2026. Thị trường tiếp tục nén bội số về ~13x Forward P/E tương đương mặt bằng quốc phòng cũ.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Hướng dẫn năm 2027 thận trọng hơn kỳ vọng, tiếp tục hủy hoặc lùi hợp đồng xe bọc thép lớn, hoặc xuất hiện thỏa thuận ngừng bắn sớm tại Đông Âu.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>OCF Q4/2026 yếu hơn 1,5 tỷ EUR khiến nợ ròng vượt 3,5 tỷ EUR hoặc biên EBIT rơi xuống dưới 15%.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€920,00</span><span class="scen-delta">+20,2% vs. €765,40</span></div>
+            <div class="scen-price-row"><span class="scen-price">€920,00</span><span class="scen-delta">+15,4% vs. €797,40</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Rheinmetall hoàn tất nhịp bàn giao cao điểm Q4/2026 để kéo nợ ròng giảm trở lại, duy trì CAGR doanh thu 17% - 19%/năm giai đoạn 2027 - 2029 nhờ hợp đồng đạn 155mm và xe chiến đấu bộ binh đã ký, giữ biên EBIT 16,5% - 17,0%. Cổ phiếu phục hồi dần về vùng định giá hợp lý ~19,5x lợi nhuận dự phóng (vẫn thấp hơn mức trung bình 1.158,55 EUR của giới phân tích).</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo cả năm FY2026 cho thấy giải phóng mạnh tồn kho sang FCF dương rõ rệt và cập nhật kế hoạch 2027 ổn định sau cú sốc tháng 11.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>OCF Q4/2026 vượt 2,0 tỷ EUR, đưa nợ ròng/EBITDA về dưới 1,0x và biên EBIT giữ vững trên 16%.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">€1.180,00</span><span class="scen-delta">+54,2% vs. €765,40</span></div>
+            <div class="scen-price-row"><span class="scen-price">€1.180,00</span><span class="scen-delta">+48,0% vs. €797,40</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Các quốc gia NATO châu Âu đẩy nhanh hợp đồng đa năm ở ngưỡng 2,5% - 3%+ GDP để lấp đầy kho dự trữ, các nhà máy đạn 155mm mới đạt hiệu suất tối đa giúp tăng trưởng doanh thu giữ trên 22%/năm và biên EBIT mở rộng lên 18,0%+. Niềm tin Phố Wall phục hồi đưa giá trở lại mức mục tiêu trung bình ~1.159 - 1.200 EUR.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Ký kết loạt siêu hợp đồng xe bọc thép Lynx/Boxer và phòng không Skynex mới tại Đức, Anh và Đông Âu trong nửa đầu 2027.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Doanh thu FY2027 hướng dẫn tăng &gt;20% YoY kèm tồn kho quay vòng nhanh giúp FCF margin vượt 10%.</div>
@@ -692,13 +802,13 @@
               <span>25% × €600,00 + 50% × €920,00 + 25% × €1.180,00</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. €765,40</small>
-              <strong class="text-pos">+18,2%</strong>
-              <span>Base Upside: +20,2% | Bear Downside: -21,6%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. €797,40</small>
+              <strong class="text-pos">+13,5%</strong>
+              <span>Base Upside: +15,4% | Bear Downside: -24,8%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,93x</strong>
+              <strong>0,62x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>Rheinmetall AG sở hữu vị thế trụ cột không thể thay thế trong chuỗi cung ứng đạn pháo 155mm và xe thiết giáp của NATO tại châu Âu (doanh thu TTM 12,25 tỷ EUR, +36,4% YoY, biên EBIT 16,94%, ROE 26,71%). Cú sốc hạ mục tiêu doanh thu 2030 cuối tháng 11/2026 đã thổi bay -61,1% thị giá từ đỉnh 1.966 EUR về 765,40 EUR, đưa định giá về mức dễ tiếp cận hơn (Forward P/E 16,44x, EV/EBITDA 15,81x). Với giá trị kỳ vọng trọng số đạt 905,00 EUR (+18,2% dư địa), RHMG phù hợp cho chiến lược tích lũy từng phần có kỷ luật tại vùng 680 - 780 EUR, với điều kiện tiên quyết là Q4/2026 chứng minh được khả năng giải phóng tồn kho 6,79 tỷ EUR thành dòng tiền tự do dương.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Rủi ro tiếp tục hạ dự báo (guidance downgrade cycle): sau lần cắt giảm mục tiêu 2030 ngày 27/11/2026, nếu thêm các dự án xe bọc thép hoặc hải quân bị hoãn/hủy, tâm lý &#x27;crowded long&#x27; chưa giải tỏa hết có thể đẩy cổ phiếu thủng đáy 692 EUR.</p></div>
+        </div>
         <p>Rheinmetall AG sở hữu vị thế trụ cột không thể thay thế trong chuỗi cung ứng đạn pháo 155mm và xe thiết giáp của NATO tại châu Âu (doanh thu TTM 12,25 tỷ EUR, +36,4% YoY, biên EBIT 16,94%, ROE 26,71%). Cú sốc hạ mục tiêu doanh thu 2030 cuối tháng 11/2026 đã thổi bay -61,1% thị giá từ đỉnh 1.966 EUR về 765,40 EUR, đưa định giá về mức dễ tiếp cận hơn (Forward P/E 16,44x, EV/EBITDA 15,81x). Với giá trị kỳ vọng trọng số đạt 905,00 EUR (+18,2% dư địa), RHMG phù hợp cho chiến lược tích lũy từng phần có kỷ luật tại vùng 680 - 780 EUR, với điều kiện tiên quyết là Q4/2026 chứng minh được khả năng giải phóng tồn kho 6,79 tỷ EUR thành dòng tiền tự do dương.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 7,1/10)</h4>
             </div>
             <div class="actions">
@@ -789,7 +903,7 @@
   </div>
 
   <script>
-    const D = {"slug": "rhmg", "symbol": "RHMG", "currency": "EUR", "finCurrency": "EUR", "price": 765.4, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 2308000000.0, "oi": 304000000.0, "ni": 152000000.0, "ocf": 77000000.0, "fcf": -169000000.0}, {"label": "12/2025", "rev": 2420000000.0, "oi": 968000000.0, "ni": 328000000.0, "ocf": 2502000000.0, "fcf": 2228000000.0}, {"label": "03/2026", "rev": 1938000000.0, "oi": 176000000.0, "ni": 111000000.0, "ocf": -155000000.0, "fcf": -305000000.0}, {"label": "06/2026", "rev": 3289000000.0, "oi": 475000000.0, "ni": 124000000.0, "ocf": -1111000000.0, "fcf": -1363000000.0}, {"label": "09/2026", "rev": 3149000000.0, "oi": 455000000.0, "ni": 296000000.0, "ocf": 177000000.0, "fcf": -64000000.0}], "annuals": [{"label": "FY22", "rev": 6410000000.0, "fcf": -175000000.0, "cash": 545000000.0, "debt": 972000000.0}, {"label": "FY23", "rev": 7176000000.0, "fcf": 345000000.0, "cash": 850000000.0, "debt": 1914000000.0}, {"label": "FY24", "rev": 7715000000.0, "fcf": 988000000.0, "cash": 1184000000.0, "debt": 2423000000.0}, {"label": "FY25", "rev": 9935000000.0, "fcf": 1415000000.0, "cash": 1650000000.0, "debt": 1282000000.0}], "holders": [{"name": "Generali Investments Cee", "pct": 0.01, "chg": 0.0}, {"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 2.76}, {"name": "Gamma Investing LLC", "pct": 0.0, "chg": 0.0}, {"name": "Ascentis Independent Adv", "pct": 0.0, "chg": 100.0}, {"name": "Financial Gravity Asset ", "pct": 0.0, "chg": 0.0}], "instPctStr": "46,32% (47,10% free-float, 654 tổ chức)", "insiderPctStr": "1,65%", "scenarios": {"price": 765.4, "bear": {"price": 600.0, "prob": 25}, "base": {"price": 920.0, "prob": 50}, "bull": {"price": 1180.0, "prob": 25}, "ev": 905.0, "upside": 18.2}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 7.1, "simDefaults": {"price": 765.4, "shares": 46.67, "rev": 12.25, "growth": 18.0, "ebit": 16.5, "tax": 28.0, "pe": 18.0, "wacc": 9.0, "termG": 2.8, "netCash": -2.9, "fxToTrade": 1.0, "bearPrice": 600.0, "basePrice": 920.0, "bullPrice": 1180.0}};
+    const D = {"slug": "rhmg", "symbol": "RHMG", "currency": "EUR", "finCurrency": "EUR", "price": 797.4, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 12254000128.0}, {"label": "Lợi nhuận Gộp", "val": 6369996886.53824}, {"label": "EBIT Hoạt động", "val": 2075950161.68448}, {"label": "Lợi nhuận Ròng", "val": 859985728.9830401}, {"label": "Dòng tiền FCF", "val": 806515008.0}], "quarters": [{"label": "06/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 2308000000.0, "gp": 1206000000.0, "oi": 304000000.0, "ni": 152000000.0, "ocf": 77000000.0, "fcf": -169000000.0}, {"label": "12/2025", "rev": 2420000000.0, "gp": 1256000000.0, "oi": 968000000.0, "ni": 328000000.0, "ocf": 2502000000.0, "fcf": 2228000000.0}, {"label": "03/2026", "rev": 1938000000.0, "gp": 1196000000.0, "oi": 176000000.0, "ni": 111000000.0, "ocf": -155000000.0, "fcf": -305000000.0}, {"label": "06/2026", "rev": 3289000000.0, "gp": 1660000000.0, "oi": 475000000.0, "ni": 124000000.0, "ocf": -1111000000.0, "fcf": -1363000000.0}, {"label": "09/2026", "rev": 3149000000.0, "gp": 1616000000.0, "oi": 455000000.0, "ni": 296000000.0, "ocf": 177000000.0, "fcf": -64000000.0}], "annuals": [{"label": "FY22", "rev": 6410000000.0, "fcf": -175000000.0, "cash": 545000000.0, "debt": 972000000.0}, {"label": "FY23", "rev": 7176000000.0, "fcf": 345000000.0, "cash": 850000000.0, "debt": 1914000000.0}, {"label": "FY24", "rev": 7715000000.0, "fcf": 988000000.0, "cash": 1184000000.0, "debt": 2423000000.0}, {"label": "FY25", "rev": 9935000000.0, "fcf": 1415000000.0, "cash": 1650000000.0, "debt": 1282000000.0}], "peers": [{"symbol": "RHMG", "isTarget": true, "pe": 16.4, "ebitMargin": 16.9, "roe": 26.7}, {"symbol": "LDOF", "isTarget": false, "pe": 19.1, "ebitMargin": 10.2, "roe": 13.0}, {"symbol": "DAST", "isTarget": false, "pe": 15.9, "ebitMargin": 25.5, "roe": 14.9}, {"symbol": "NTRS", "isTarget": false, "pe": 13.1, "ebitMargin": 35.0, "roe": 18.4}, {"symbol": "KOG", "isTarget": false, "pe": 33.6, "ebitMargin": 16.5, "roe": 32.7}, {"symbol": "TCFP", "isTarget": false, "pe": 20.9, "ebitMargin": 10.4, "roe": 19.4}], "risks": [{"idx": 1, "title": "Rủi ro tiếp tục hạ dự báo (guidance downgrade cycle): sau lần cắt giảm mục t...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Áp lực thanh khoản và vốn lưu động căng thẳng: Quick Ratio chỉ còn 0,37x, ti...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Rủi ro đảo chiều địa chính trị: một thỏa thuận đình chiến bền vững tại Ukrai...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Biến động giá cực lớn và cổ tức mỏng: mức sụt giảm -61,1% từ đỉnh cùng tỷ su...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "Dòng tiền hoạt động Q4/2026 không bật tăng mạnh như chu kỳ mùa vụ (OCF Q4 dư...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Ban lãnh đạo tiếp tục cắt giảm hướng dẫn doanh thu hoặc biên EBIT năm tài ch...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Generali Investments Cee", "pct": 0.01, "chg": 0.0}, {"name": "Pacer Advisors, Inc.", "pct": 0.0, "chg": 2.76}, {"name": "Gamma Investing LLC", "pct": 0.0, "chg": 0.0}, {"name": "Ascentis Independent Adv", "pct": 0.0, "chg": 100.0}, {"name": "Financial Gravity Asset ", "pct": 0.0, "chg": 0.0}], "instPctStr": "46,32% (47,10% free-float, 654 tổ chức)", "insiderPctStr": "1,65%", "scenarios": {"price": 797.4, "bear": {"price": 600.0, "prob": 25}, "base": {"price": 920.0, "prob": 50}, "bull": {"price": 1180.0, "prob": 25}, "ev": 905.0, "upside": 13.5}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.0}, {"name": "Fisher", "full": "Irving Fisher", "score": 6.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 7.5}, {"name": "Munger", "full": "Charlie Munger", "score": 7.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.5}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.5}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 7.1, "simDefaults": {"price": 797.4, "shares": 46.67, "rev": 12.25, "growth": 18.0, "ebit": 16.5, "tax": 28.0, "pe": 18.0, "wacc": 9.0, "termG": 2.8, "netCash": -2.9, "fxToTrade": 1.0, "bearPrice": 600.0, "basePrice": 920.0, "bullPrice": 1180.0}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -839,6 +953,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -857,14 +1011,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -894,6 +1101,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -968,7 +1247,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -976,8 +1255,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1022,38 +1305,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1068,6 +1378,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {

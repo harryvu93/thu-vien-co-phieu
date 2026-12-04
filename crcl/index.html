@@ -16,11 +16,11 @@
       --primary: #0284c7;
       --primary-soft: #e0f2fe;
       --success: #059669;
-      --success-soft: rgba(5, 150, 105, 0.10);
+      --success-soft: rgba(5, 150, 105, 0.12);
       --warning: #b45309;
-      --warning-soft: rgba(180, 83, 9, 0.10);
+      --warning-soft: rgba(180, 83, 9, 0.12);
       --error: #dc2626;
-      --error-soft: rgba(220, 38, 38, 0.10);
+      --error-soft: rgba(220, 38, 38, 0.12);
       --c1: #0284c7;
       --c2: #059669;
       --c3: #d97706;
@@ -41,11 +41,11 @@
       --primary: #38bdf8;
       --primary-soft: rgba(56, 189, 248, 0.14);
       --success: #10b981;
-      --success-soft: rgba(16, 185, 129, 0.12);
+      --success-soft: rgba(16, 185, 129, 0.14);
       --warning: #f59e0b;
-      --warning-soft: rgba(245, 158, 11, 0.12);
+      --warning-soft: rgba(245, 158, 11, 0.14);
       --error: #ef4444;
-      --error-soft: rgba(239, 68, 68, 0.12);
+      --error-soft: rgba(239, 68, 68, 0.14);
       --c1: #38bdf8;
       --c2: #10b981;
       --c3: #f59e0b;
@@ -68,45 +68,23 @@
     a:hover { text-decoration: underline; }
 
     .topbar {
-      position: sticky;
-      top: 0;
-      z-index: 40;
-      background: var(--bg-card);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow);
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
     }
     .topbar-inner {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 12px 20px;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
     }
     .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
     .badge {
-      display: inline-block;
-      padding: 3px 9px;
-      border-radius: 6px;
-      font-size: 12px;
-      font-weight: 700;
-      background: linear-gradient(135deg, #0284c7, #059669);
-      color: #ffffff;
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
     }
     .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
     .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .btn {
-      border: 1px solid var(--border-strong);
-      background: var(--bg-card);
-      color: var(--fg);
-      padding: 6px 12px;
-      border-radius: 7px;
-      font-size: 12.5px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: background 0.15s ease, opacity 0.15s ease, border-color 0.15s ease;
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
     }
     .btn:hover { background: var(--bg-subtle); }
     .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
@@ -114,54 +92,28 @@
     .btn-primary:hover { opacity: 0.92; background: var(--primary); }
 
     .layout {
-      max-width: 1340px;
-      margin: 0 auto;
-      padding: 24px 20px 64px;
-      display: grid;
-      grid-template-columns: 256px minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
     }
     @media (max-width: 1040px) {
       .layout { grid-template-columns: 1fr; }
       .sidebar { display: none; }
     }
     .sidebar {
-      position: sticky;
-      top: 76px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 16px;
-      box-shadow: var(--shadow);
-      font-size: 13px;
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
     }
     .sidebar h3 {
-      margin: 0 0 10px;
-      font-size: 11.5px;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--muted);
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
     }
     .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
-    .toc-list a {
-      display: block;
-      padding: 5px 8px;
-      border-radius: 6px;
-      color: var(--muted);
-      font-weight: 500;
-      line-height: 1.35;
-    }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
     .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
-    .toc-list a.toc-active { background: var(--primary-soft); color: var(--primary); font-weight: 700; }
 
     .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
     .hero, .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 26px;
-      box-shadow: var(--shadow);
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
     }
     .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
     .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
@@ -200,15 +152,34 @@
     .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
     @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
     .commentary-card {
-      background: var(--bg-subtle);
-      border: 1px solid var(--border-strong);
-      border-radius: 12px;
-      padding: 18px;
-      border-top: 4px solid var(--primary);
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
     }
     .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
     .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
     .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
 
     .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
     @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
@@ -234,7 +205,6 @@
     @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
     .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
     .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
-    .sim-field small { display: block; margin-top: 6px; font-size: 11.5px; color: var(--muted); }
     .sim-row { display: flex; align-items: center; gap: 10px; }
     .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
     .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
@@ -245,6 +215,14 @@
     .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
     .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
     .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
 
     .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
     @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
@@ -307,7 +285,7 @@
     .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
 
     #tooltip {
-      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 330px;
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
       padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
       background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
       font-size: 12px; line-height: 1.45;
@@ -353,15 +331,18 @@
 
   <div class="layout">
     <aside class="sidebar">
-      <h3>Mục lục Chuyên sâu</h3>
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-accounting">2. Kiểm toán Graham &amp; I. Fisher</a></li>
-        <li><a href="#sec-moat">3. Con hào, Lynch &amp; Vĩ mô Dalio</a></li>
-        <li><a href="#sec-governance">4. Ban lãnh đạo &amp; Quản trị</a></li>
-        <li><a href="#sec-13f">5. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">6. Mô phỏng Định giá &amp; EV 3 Kịch bản</a></li>
-        <li><a href="#sec-legend-audit">7. Tổng hợp 8 Huyền thoại &amp; Phản đề</a></li>
+        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
 
@@ -380,7 +361,7 @@
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
       <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">04/12/2026 17:01 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">11:01 EST · Trong phiên NYSE</div>
+      <div class="mpb-sub" id="mpb-session">NYSE · Phiên tham chiếu Yahoo Finance</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
@@ -396,7 +377,7 @@
 </div>
 <!-- MARKET_PRICE_BAR_END -->
         <div class="kpi-chips">
-          <span class="chip">Cập nhật: 03/12/2026</span> <span class="chip">CRCL: $45,62 · Vốn hóa $11,70B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Hạ tầng Stablecoin &amp; Thanh toán Blockchain được quản lý (USDC / EURC)</span> <span class="chip">8 Huyền thoại: 5,9/10</span> <span class="chip">EV Trọng số: $52,50 (+15,1%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $45,62 / $11,70B</span> <span class="chip">P/E Trailing / Forward: 26,37x / 32,29x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $3,03 tỷ / +16,9% YoY</span> <span class="chip">Dòng tiền hoạt động / FCF: $772,1M (OCF TTM) / $261,6M (FCF)</span>
+          <span class="chip">Cập nhật: 04/12/2026</span> <span class="chip">CRCL: $44,07 · Vốn hóa $11,70B</span> <span class="chip">Nhóm Lynch: Cyclical</span> <span class="chip">Sub-sector: Hạ tầng Stablecoin &amp; Thanh toán Blockchain được quản lý (USDC / EURC)</span> <span class="chip">8 Huyền thoại: 5,9/10</span> <span class="chip">EV Trọng số: $52,50 (+19,1%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $45,62 / $11,70B</span> <span class="chip">P/E Trailing / Forward: 26,37x / 32,29x</span> <span class="chip">Doanh thu TTM / Tăng trưởng: $3,03 tỷ / +16,9% YoY</span> <span class="chip">Dòng tiền hoạt động / FCF: $772,1M (OCF TTM) / $261,6M (FCF)</span>
         </div>
       </section>
 
@@ -419,8 +400,34 @@
         <p>Phân ngành Phát hành Stablecoin được quản lý (Regulated Stablecoin Infrastructure) vận hành theo cơ chế tương tự một ngân hàng hẹp (narrow bank) kết hợp mạng lưới thanh toán toàn cầu: doanh nghiệp phát hành token neo 1:1 với USD, gửi toàn bộ tài sản bảo chứng vào tín phiếu Kho bạc Mỹ ngắn hạn, repo qua đêm và tiền gửi tại các ngân hàng lớn (như BNY Mellon), rồi hưởng phần chênh lệch lãi suất ròng sau khi trả hoa hồng phân phối cho các sàn giao dịch và ví đối tác. Hai động lực sống còn quyết định định giá sub-sector này là: (1) Mạng lưới phân phối và thị phần: Tether (USDT) vẫn thống trị thanh khoản toàn cầu ngoài Mỹ nhờ hiệu ứng mạng lưới lâu đời, trong khi Circle dựa vào lợi thế tuân thủ pháp lý (đạo luật GENIUS Act tại Mỹ và MiCA tại châu Âu) để chinh phục định chế tài chính, fintech và doanh nghiệp truyền thống; (2) Cấu trúc chia sẻ doanh thu (revenue-sharing): vì người dùng cuối nắm giữ USDC không nhận lãi trực tiếp từ Circle (do quy định chứng khoán/ngân hàng), quyền lực đàm phán nghiêng về các cổng phân phối nắm giữ người dùng như Coinbase (nơi giữ 30% tổng lượng USDC và hút phần lớn chi phí phân phối). Để thoát khỏi bẫy định giá thuần túy theo chu kỳ lãi suất Fed (rate-sensitive spread business), nhà phát hành bắt buộc phải thương mại hóa phí giao dịch thanh toán B2B xuyên biên giới, hoán đổi ngoại hối on-chain (StableFX) và tài sản token hóa (USYC).</p>
       </section>
 
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tổng Doanh thu (TTM)</strong></td><td>$3,03B</td><td><strong>100,0%</strong></td><td>16,9%</td><td>Biên lợi nhuận hợp nhất</td><td>Doanh thu hợp nhất toàn tập đoàn</td></tr><tr><td><strong>Lợi nhuận Gộp (Gross Profit)</strong></td><td>$805,4M</td><td><strong>26,6%</strong></td><td>Đo lường biên gộp</td><td>Biên lợi nhuận hợp nhất</td><td>Sức mạnh định giá trước chi phí OpEx/R&amp;D</td></tr><tr><td><strong>Lợi nhuận Hoạt động (EBIT)</strong></td><td>$342,9M</td><td><strong>11,3%</strong></td><td>Đòn bẩy vận hành</td><td>Biên lợi nhuận hợp nhất</td><td>Hiệu suất cốt lõi sau SG&amp;A và R&amp;D</td></tr><tr><td><strong>Lợi nhuận Ròng (Net Income)</strong></td><td>$462,9M</td><td><strong>15,3%</strong></td><td>32,1%</td><td>Biên lợi nhuận hợp nhất</td><td>Lợi nhuận thuộc về cổ đông sau thuế/lãi vay</td></tr><tr><td><strong>Dòng tiền Hoạt động / FCF</strong></td><td>$772,1M / $261,6M</td><td><strong>8,6%</strong></td><td>Chuyển hóa tiền</td><td>Biên lợi nhuận hợp nhất</td><td>Tiền mặt thực tế tạo ra sau CapEx</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <h4 class="diagram-title">Chuỗi Chuyển hóa Doanh thu -&gt; FCF (Kinh tế học Đơn vị USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-segments','crcl-segments.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-segments','crcl-segments.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-segments"></div>
+        </div>
+        
+      </section>
+
       <section id="sec-accounting" class="section-card">
-        <h2>2. Kiểm toán Kế toán, Sức khỏe Bảng cân đối &amp; Dòng tiền (Graham &amp; I. Fisher)</h2>
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
         <div class="pmpm-strip">
           <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>26,4x / 32,3x</strong><span>Định giá lợi nhuận</span></div>
           <div class="pmpm-item"><small>EV / EBITDA</small><strong>31,3x</strong><span>Bội số doanh nghiệp</span></div>
@@ -440,6 +447,7 @@
             <p>Kiểm toán dòng máu lợi nhuận phát hiện điểm nhiễu trọng yếu nhất trong báo cáo Q3 2026. Nhìn bề mặt, doanh thu TTM đạt 3,03 tỷ USD (+16,9% YoY), lợi nhuận hoạt động Q3 đạt 206,2 triệu USD và lãi ròng Q3 đạt 226,0 triệu USD. Tuy nhiên, trong Q3 2026 có tới 182 triệu USD doanh thu bán trước token ARC mang tính phi lặp lại (one-off) với chi phí giá vốn gần như bằng không. Khi gạt khoản này ra, hoạt động cốt lõi trong Q1 2026 (EBIT 45,9 triệu USD, biên 6,61%) và Q2 2026 (EBIT 33,7 triệu USD, biên 4,80%) chỉ tạo ra lợi nhuận hoạt động rất khiêm tốn, trong khi năm tài chính 2025 từng ghi nhận lỗ hoạt động -91,1 triệu USD và lỗ ròng -69,5 triệu USD do chi phí SBC và niêm yết. Dòng tiền cũng biến động mạnh theo thời điểm thanh toán với đối tác phân phối và thuế: OCF TTM đạt 772,1 triệu USD nhưng FCF TTM chỉ đạt 261,6 triệu USD, và riêng Q3 2026 ghi nhận OCF âm -15,5 triệu USD cùng FCF âm -37,3 triệu USD.</p>
           </div>
         </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>30,7%</strong> · Hàng tồn kho / Doanh thu: <strong>N/A (mô hình dịch vụ/tài sản nhẹ)</strong> · Cường độ CapEx / OCF: <strong>N/A</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>-7%</strong>.</div>
         <div class="callout callout-warn">
           <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình chiết khấu dòng tiền (DCF) của Circle nhạy cảm cực đoan với ba biến số: (1) Lãi suất điều hành của Fed (Reserve Return Rate): do chi phí vận hành (OpEx) phần lớn mang tính cố định (~$120-$135M/quý), mỗi mức giảm 50 điểm cơ bản của lợi suất danh mục dự trữ (từ 3,5% về 3,0% trên quy mô $74 tỷ) sẽ thổi bay ~$370 triệu doanh thu gộp/năm và trực tiếp cắt giảm mạnh biên EBIT nếu lượng USDC không tăng bù; (2) Tỷ lệ USDC lưu giữ trên nền tảng Coinbase (đã tăng từ 26% lên 30%) làm tăng chi phí chia sẻ doanh thu; và (3) Quy mô phát hành USDC mới. Nếu lãi suất duy trì quanh 2,75% - 3,0% và USDC đi ngang ở $70B - $75B, biên EBIT bình thường hóa chỉ đạt ~7% - 8%, kéo giá trị nội tại DCF về vùng $26 - $30/cp (thấp hơn thị giá hiện tại 35% - 43%). Ngược lại, nếu USDC đạt $115B+ và phí dịch vụ ngoài lãi suất cất cánh đưa biên EBIT lên 18%, giá trị hợp lý vượt $75/cp.
         </div>
@@ -448,16 +456,16 @@
         <div class="table-wrap">
           <table>
             <thead>
-              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF</th><th>FCF</th></tr>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
             </thead>
-            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$739,8M</td><td>22,0%</td><td>$79,3M (10,7%)</td><td class="text-pos">$214,4M</td><td>-$10,7M</td><td>-$26,3M</td></tr><tr><td><strong>12/2025</strong></td><td>$770,2M</td><td>22,4%</td><td>$56,6M (7,3%)</td><td class="text-pos">$133,4M</td><td>$249,1M</td><td>$233,4M</td></tr><tr><td><strong>03/2026</strong></td><td>$694,1M</td><td>21,5%</td><td>$45,9M (6,6%)</td><td class="text-pos">$55,3M</td><td>$21,1M</td><td>$5,5M</td></tr><tr><td><strong>06/2026</strong></td><td>$701,3M</td><td>22,1%</td><td>$33,7M (4,8%)</td><td class="text-pos">$48,2M</td><td>$517,4M</td><td>$497,3M</td></tr><tr><td><strong>09/2026</strong></td><td>$864,9M</td><td>38,1%</td><td>$206,2M (23,8%)</td><td class="text-pos">$226,0M</td><td>-$15,5M</td><td>-$37,3M</td></tr></tbody>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$739,8M</td><td>22,0%</td><td>$79,3M (10,7%)</td><td class="text-pos">$214,4M</td><td>-$10,7M / -$15,6M</td><td>-$26,3M</td></tr><tr><td><strong>12/2025</strong></td><td>$770,2M</td><td>22,4%</td><td>$56,6M (7,3%)</td><td class="text-pos">$133,4M</td><td>$249,1M / -$15,7M</td><td>$233,4M</td></tr><tr><td><strong>03/2026</strong></td><td>$694,1M</td><td>21,5%</td><td>$45,9M (6,6%)</td><td class="text-pos">$55,3M</td><td>$21,1M / -$15,6M</td><td>$5,5M</td></tr><tr><td><strong>06/2026</strong></td><td>$701,3M</td><td>22,1%</td><td>$33,7M (4,8%)</td><td class="text-pos">$48,2M</td><td>$517,4M / -$20,2M</td><td>$497,3M</td></tr><tr><td><strong>09/2026</strong></td><td>$864,9M</td><td>38,1%</td><td>$206,2M (23,8%)</td><td class="text-pos">$226,0M</td><td>-$15,5M / -$21,8M</td><td>-$37,3M</td></tr></tbody>
           </table>
         </div>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 01</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
               <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
             </div>
             <div class="actions">
@@ -466,6 +474,20 @@
             </div>
           </div>
           <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','crcl-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','crcl-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
         </div>
 
         <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
@@ -481,7 +503,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
               <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
             </div>
             <div class="actions">
@@ -493,8 +515,17 @@
         </div>
       </section>
 
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge pos">Tích cực</span></div><h4>Chất xúc tác Tăng giá (Bull Catalyst)</h4><p>Doanh thu phí giao dịch và dịch vụ ngoài lãi suất vượt $150 triệu/quý mang tính lặp lại ổn định.</p></div><div class="event-card event-warn"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge warn">Trung tính</span></div><h4>Kịch bản Cơ sở (Base Catalyst)</h4><p>Công bố hợp tác thanh toán lớn với ngân hàng/tập đoàn đa quốc gia và tăng trưởng lượng USDC ngoài sàn Coinbase.</p></div><div class="event-card event-neg"><div class="event-meta"><span class="event-date">2026-2027</span><span class="f13-badge neg">Bi quan</span></div><h4>Chất xúc tác Giảm giá (Bear Catalyst)</h4><p>Báo cáo Q4 2026 - Q1 2027 ghi nhận doanh thu sụt mạnh sau khi hết hiệu ứng ARC và hướng dẫn tăng trưởng lưu hành USDC chậm lại.</p></div>
+        </div>
+        
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-03T17:57:49</strong> (TheStreet): Bitcoin crash drags Strategy, Coinbase, Circle stocks down</li><li><strong>2026-12-03T16:04:00</strong> (CryptoProwl): Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges</li><li><strong>2026-12-03T16:02:00</strong> (CryptoProwl): Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets</li><li><strong>2026-12-03T15:24:54</strong> (TIKR): Strategy Sinks 14% as Bitcoin Plunges on Quantum Encryption Warning: Cloudflare CEO Says “No Longer a Drill”</li><li><strong>2026-12-03T15:12:19</strong> (Yahoo Finance): Strategy, Coinbase, and Robinhood stocks slide as bitcoin drops</li></ul>
+      </section>
+
       <section id="sec-moat" class="section-card">
-        <h2>3. Con hào Kinh tế, Phân loại Vòng đời &amp; Chu kỳ Vĩ mô (Buffett, Lynch, P. Fisher, Dalio, Housel)</h2>
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
         <div class="commentary-grid">
           <div class="commentary-card" style="border-top-color:var(--c1);">
             <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
@@ -516,10 +547,33 @@
         <div class="callout callout-ok">
           <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Với 1,70 tỷ USD tiền mặt doanh nghiệp đối đầu chỉ 17,2 triệu USD nợ vay và mức CapEx hàng năm chỉ khoảng $55M - $75M, khả năng sinh tồn tài chính của Circle gần như tuyệt đối trước mọi mùa đông crypto hay suy thoái kinh tế. Tuy nhiên, hành trình tâm lý đối với cổ đông cực kỳ khắc nghiệt: cổ phiếu đã lao dốc -67,4% từ đỉnh 52 tuần $140,00 xuống $45,62 chỉ trong vòng hơn một năm hậu IPO. Nhà đầu tư phải giữ khoảng trống sai số rất rộng, tuyệt đối không dùng đòn bẩy ký quỹ và tách biệt tâm lý khỏi biến động ngắn hạn của giá Bitcoin.
         </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Tài chính &amp; Ngân hàng)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>CRCL (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Circle Internet (USDC)</span></td><td>$11,70B</td><td>32,3x</td><td>31,3x</td><td>26,6%</td><td>11,3%</td><td>16,9%</td><td>13,4%</td><td><strong>5,9/10</strong></td></tr><tr><td><strong>SOFI</strong><br/><span style='font-size:11.5px;color:var(--muted);'>SoFi Technologies</span></td><td>$17,51B</td><td>15,1x</td><td>N/A</td><td>84,2%</td><td>19,4%</td><td>43,9%</td><td>7,4%</td><td><strong>6,4/10</strong></td></tr><tr><td><strong>KLAR</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Klarna Group plc</span></td><td>$5,63B</td><td>22,5x</td><td>-124,9x</td><td>38,1%</td><td>0,1%</td><td>11,7%</td><td>-3,1%</td><td><strong>5,9/10</strong></td></tr><tr><td><strong>AVANZ</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Avanza Bank Holding</span></td><td>$5,53B</td><td>29,4x</td><td>N/A</td><td>90,8%</td><td>62,8%</td><td>12,1%</td><td>36,9%</td><td><strong>6,9/10</strong></td></tr><tr><td><strong>COIN</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Coinbase Global</span></td><td>$25,55B</td><td>38,1x</td><td>98,3x</td><td>85,3%</td><td>0,1%</td><td>-34,2%</td><td>-4,7%</td><td><strong>5,2/10</strong></td></tr><tr><td><strong>SHBa</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Svenska Handelsbanken A</span></td><td>$29,24B</td><td>14,0x</td><td>N/A</td><td>0,0%</td><td>52,8%</td><td>-2,1%</td><td>12,1%</td><td><strong>6,5/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','crcl-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','crcl-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
       </section>
 
       <section id="sec-governance" class="section-card">
-        <h2>4. Bộ máy Điều hành, Quản trị &amp; Sự kiện Tin tức gần nhất</h2>
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
         <p>Cơ cấu điều hành Circle gồm Đồng sáng lập, Chủ tịch &amp; CEO Jeremy D. Allaire (53 tuổi, tổng thù lao $7,26 triệu), Chủ tịch &amp; CLO Heath P. Tarbert (48 tuổi, $1,86 triệu), CFO Jeremy Fox-Geen (51 tuổi, $1,77 triệu), CPTO Nikhil Chandhok (47 tuổi, $1,88 triệu) và CCO Hossein Razzaghi (51 tuổi, $2,59 triệu). Điểm tích cực là đội ngũ pháp lý và điều hành có uy tín cao tại Washington, giúp Circle định hình khung pháp lý stablecoin Mỹ. Tuy nhiên, tỷ lệ sở hữu nội bộ báo cáo trên yfinance chỉ còn 2,26%, trong khi CFO ($11,05M), CCO ($11,33M) và CPTO ($6,41M) đã thực hiện giá trị quyền chọn đáng kể; đồng thời cổ đông quỹ đầu tư mạo hiểm giai đoạn sớm như IDG China vẫn nắm lượng cổ phần lớn sau khi hết hạn khóa cổ phiếu (lock-up) cuối 2025.</p>
         <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
         <div class="table-wrap">
@@ -528,11 +582,51 @@
             <tbody><tr><td><strong>Mr. Jeremy D. Allaire</strong></td><td>Co-Founder, Chairman &amp; CEO</td><td>53</td><td>$7,3M</td></tr><tr><td><strong>Mr. Heath P. Tarbert</strong></td><td>President &amp; Chief Legal Officer</td><td>48</td><td>$1,9M</td></tr><tr><td><strong>Mr. Jeremy  Fox-Geen</strong></td><td>Chief Financial Officer</td><td>51</td><td>$1,8M</td></tr><tr><td><strong>Mr. Nikhil  Chandhok</strong></td><td>Chief Product &amp; Technology Officer</td><td>47</td><td>$1,9M</td></tr><tr><td><strong>Mr. Hossein  Razzaghi</strong></td><td>Chief Commercial Officer</td><td>51</td><td>$2,6M</td></tr><tr><td><strong>Mr. Mandeep  Walia</strong></td><td>Chief, Risk, Operating &amp; Compliance Officer</td><td>N/A</td><td>N/A</td></tr></tbody>
           </table>
         </div>
-        <h3>Tiêu điểm Tin tức &amp; Dữ liệu Gần nhất</h3><ul><li><strong>2026-12-03T17:57:49</strong> (TheStreet): Bitcoin crash drags Strategy, Coinbase, Circle stocks down</li><li><strong>2026-12-03T16:04:00</strong> (CryptoProwl): Strategy, Coinbase Shares Plunge Amid Quantum Security Fears, Gold Surges</li><li><strong>2026-12-03T16:02:00</strong> (CryptoProwl): Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets</li><li><strong>2026-12-03T15:24:54</strong> (TIKR): Strategy Sinks 14% as Bitcoin Plunges on Quantum Encryption Warning: Cloudflare CEO Says “No Longer a Drill”</li><li><strong>2026-12-03T15:12:19</strong> (Yahoo Finance): Strategy, Coinbase, and Robinhood stocks slide as bitcoin drops</li></ul>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Tỷ suất cổ tức hiện tại: 0,00% (chưa trả hoặc giữ lại tái đầu tư); Tỷ lệ chi trả lợi nhuận (Payout Ratio): 0,0%.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tổng cổ phiếu pha loãng tham chiếu: 237,49M cp; cần đối chiếu tốc độ phát hành cổ phiếu thưởng SBC hàng năm trên 10-Q/20-F.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Tỷ lệ nắm giữ nội bộ &amp; cổ đông sáng lập: 2,26%.</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cần kiểm tra cơ cấu cổ phiếu phổ thông / quyền biểu quyết kép (Dual-class) trong tài liệu ủy quyền Proxy Statement.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Lợi nhuận Q3 2026 bị bóp méo bởi khoản một lần: $182 triệu doanh thu presale...</strong></td><td>Phản đề Munger</td><td class="text-neg"><strong>4/5 · 4/5</strong> (Điểm 16)</td><td>Lợi nhuận Q3 2026 bị bóp méo bởi khoản một lần: $182 triệu doanh thu presale token ARC che lấp thực tế doanh thu dự trữ cốt lõi giảm -8% YoY và biên EBIT Q1-Q2 chỉ đạt 4,8% - 6,6%.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#2 Rủi ro đứt gãy động lực từ chu kỳ giảm lãi suất của Fed: mỗi đợt cắt giảm lã...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Rủi ro đứt gãy động lực từ chu kỳ giảm lãi suất của Fed: mỗi đợt cắt giảm lãi suất trực tiếp bào mòn lợi suất trên $74 tỷ tài sản dự trữ mà Circle gần như không có công cụ bù đắp tức thời.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#3 Sự phụ thuộc ngày càng lớn vào Coinbase: lượng USDC nằm trên Coinbase tăng l...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Sự phụ thuộc ngày càng lớn vào Coinbase: lượng USDC nằm trên Coinbase tăng lên 30% tổng cung ($22 tỷ) khiến đối tác này nắm quyền đàm phán chia sẻ doanh thu rất lớn, kìm hãm biên RLDC.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#4 Định giá Forward P/E 32,29x chưa thực sự rẻ cho một mô hình nhạy cảm lãi suấ...</strong></td><td>Phản đề Munger</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Định giá Forward P/E 32,29x chưa thực sự rẻ cho một mô hình nhạy cảm lãi suất và crypto, trong khi ban điều hành bán thực hiện quyền chọn đáng kể và quỹ VC IDG China vẫn nắm 6,67% cổ phần.</td><td>Theo dõi qua BCTC quý và ngưỡng phá vỡ trong mục Phản đề.</td></tr><tr><td><strong>#5 Lượng USDC lưu hành cuối kỳ giảm dưới $68 tỷ trong 2 quý liên tiếp (mất thị ...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Lượng USDC lưu hành cuối kỳ giảm dưới $68 tỷ trong 2 quý liên tiếp (mất thị phần trước USDT hoặc stablecoin do ngân hàng/fintech lớn tự phát hành).</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr><tr><td><strong>#6 Tỷ trọng chi phí phân phối vượt 68% doanh thu dự trữ kéo biên lợi nhuận hoạt...</strong></td><td>Ngưỡng Bác bỏ</td><td class="text-warn"><strong>3/5 · 4/5</strong> (Điểm 12)</td><td>Tỷ trọng chi phí phân phối vượt 68% doanh thu dự trữ kéo biên lợi nhuận hoạt động bình thường hóa rơi xuống dưới 6%.</td><td>Kích hoạt hạ tỷ trọng hoặc tái đánh giá nếu xảy ra 2 quý liên tiếp.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','crcl-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','crcl-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
       </section>
 
       <section id="sec-13f" class="section-card">
-        <h2>5. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
         <p>Tổ chức nắm 72,23% cổ phần với lực mua thụ động/tăng trưởng mạnh từ BlackRock và Vanguard trong Q3 2026, song nguồn cung từ quỹ VC đời đầu IDG China vẫn hiện hữu</p>
         <div class="f13-kpis">
           <div class="f13-kpi">
@@ -567,7 +661,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Sở hữu 03</div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
               <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
             </div>
             <div class="actions">
@@ -591,7 +685,7 @@
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>6. Bộ Mô phỏng Định giá Tương tác &amp; Kịch bản Bear / Base / Bull Case (EV)</h2>
+        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
         <p>Sử dụng mô hình DCF 2 giai đoạn với WACC 10,5% (phản ánh rủi ro chu kỳ lãi suất và thanh khoản crypto) kết hợp bội số 28x EPS bình thường hóa (biên EBIT 12,5% trên doanh thu cơ sở $3,03 tỷ tăng trưởng 11%/năm) cộng $1,68 tỷ tiền mặt ròng doanh nghiệp ($7,09/cp). Mức định giá thận trọng hơn đáng kể so với giá mục tiêu trung bình $94,68 của Phố Wall do chiết khấu yếu tố một lần từ token ARC.</p>
 
         <div class="sim-box">
@@ -604,7 +698,7 @@
           </div>
           <div class="sim-tabs">
             <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
-            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5 Năm (DCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
           </div>
           <div class="sim-presets">
             <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
@@ -657,27 +751,43 @@
             <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
             <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
           </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa</strong></td><td>Doanh thu giữ nền TTM, biên EBIT bình thường hóa theo Base Case, bội số mục tiêu giữ nguyên.</td><td><strong>12,5%</strong></td><td><strong>$35,28</strong></td><td class="text-neg">-20,0%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $1,70B / Nợ $17,2M (Current Ratio 1,04x)</td></tr><tr><td><strong>Tầng 2 - Nén Biên LN (-25% EBIT)</strong></td><td>Tăng trưởng chậm lại (-6% doanh thu) và áp lực cạnh tranh/chi phí ép biên EBIT giảm 25%, bội số nén 18%.</td><td><strong>9,4%</strong></td><td><strong>$20,39</strong></td><td class="text-neg">-53,7%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $1,70B / Nợ $17,2M (Current Ratio 1,04x)</td></tr><tr><td><strong>Tầng 3 - Suy thoái Vĩ mô (-45% EBIT)</strong></td><td>Cú sốc cầu hệ thống (-15% doanh thu), đòn bẩy hoạt động kéo giảm 45% biên EBIT, bội số về vùng phòng thủ (-30%).</td><td><strong>6,9%</strong></td><td><strong>$11,54</strong></td><td class="text-neg">-73,8%</td><td>Đạt chuẩn an toàn bảng CĐKT: Tiền mặt gộp $1,70B / Nợ $17,2M (Current Ratio 1,04x)</td></tr></tbody>
+          </table>
         </div>
 
         <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
         <div class="scen-grid">
           <div class="scen-card scen-bear">
             <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">$28,00</span><span class="scen-delta">-38,6% vs. $45,62</span></div>
+            <div class="scen-price-row"><span class="scen-price">$28,00</span><span class="scen-delta">-36,5% vs. $44,07</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Fed tiếp tục hạ lãi suất kéo lợi suất danh mục dự trữ về 2,5% - 2,75% trong khi mùa đông crypto khiến lượng USDC lưu hành thu hẹp dưới $65 tỷ và thị phần Coinbase tăng vượt 35%. Doanh thu không còn khoản đột biến ARC đẩy biên EBIT cốt lõi về ~7% (EPS bình thường hóa ~$1,00); cổ phiếu bị chiết khấu về ~21x EPS cộng tiền ròng doanh nghiệp.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Báo cáo Q4 2026 - Q1 2027 ghi nhận doanh thu sụt mạnh sau khi hết hiệu ứng ARC và hướng dẫn tăng trưởng lưu hành USDC chậm lại.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Lượng USDC lưu hành giảm xuống dưới $68 tỷ hoặc lợi suất dự trữ ròng sau chi phí phân phối rơi xuống dưới 1,1%.</div>
           </div>
           <div class="scen-card scen-base">
             <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
-            <div class="scen-price-row"><span class="scen-price">$52,00</span><span class="scen-delta">+14,0% vs. $45,62</span></div>
+            <div class="scen-price-row"><span class="scen-price">$52,00</span><span class="scen-delta">+18,0% vs. $44,07</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Khung pháp lý GENIUS Act giúp USDC tăng trưởng trở lại +10% - 12%/năm lên vùng $82 - $90 tỷ; lợi suất dự trữ ổn định quanh 3,25% - 3,50% cùng đóng góp tăng dần từ CPN và StableFX đưa doanh thu hướng tới $3,35 tỷ và biên EBIT bình thường hóa đạt 12,5% (EPS bình thường hóa ~$1,60). Định giá ở 28x lợi nhuận bình thường hóa cộng $1,68 tỷ tiền ròng.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Công bố hợp tác thanh toán lớn với ngân hàng/tập đoàn đa quốc gia và tăng trưởng lượng USDC ngoài sàn Coinbase.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Lưu hành USDC vượt $80 tỷ đồng thời biên gộp cốt lõi (RLDC trừ các khoản một lần) duy trì ổn định trên 25%.</div>
           </div>
           <div class="scen-card scen-bull">
             <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
-            <div class="scen-price-row"><span class="scen-price">$78,00</span><span class="scen-delta">+71,0% vs. $45,62</span></div>
+            <div class="scen-price-row"><span class="scen-price">$78,00</span><span class="scen-delta">+77,0% vs. $44,07</span></div>
             <div class="scen-block"><strong>Giả định cốt lõi</strong>Siết chặt tuân thủ tại Mỹ và EU thúc đẩy dòng tiền tổ chức chuyển mạnh từ USDT sang USDC đưa quy mô lưu hành vượt $110 tỷ; mặt bằng lãi suất neo cao hơn kỳ vọng (&gt;3,5%) và hạ tầng Arc/CPN thương mại hóa thành công giúp biên EBIT vươn lên 18% - 20%. Thị trường tái định giá cổ phiếu hạ tầng tài chính tăng trưởng cao.</div>
             <div class="scen-block"><strong>Chất xúc tác</strong>Doanh thu phí giao dịch và dịch vụ ngoài lãi suất vượt $150 triệu/quý mang tính lặp lại ổn định.</div>
             <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Lượng USDC lưu hành tăng &gt;+25% YoY và tỷ trọng doanh thu ngoài lãi suất đạt trên 12% tổng doanh thu.</div>
@@ -692,13 +802,13 @@
               <span>25% × $28,00 + 50% × $52,00 + 25% × $78,00</span>
             </div>
             <div class="scen-ev-metric">
-              <small>Biên Sinh lời Kỳ vọng vs. $45,62</small>
-              <strong class="text-pos">+15,1%</strong>
-              <span>Base Upside: +14,0% | Bear Downside: -38,6%</span>
+              <small>Biên Sinh lời Kỳ vọng vs. $44,07</small>
+              <strong class="text-pos">+19,1%</strong>
+              <span>Base Upside: +18,0% | Bear Downside: -36,5%</span>
             </div>
             <div class="scen-ev-metric">
               <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
-              <strong>0,36x</strong>
+              <strong>0,49x</strong>
               <span>Chuẩn phòng thủ biên an toàn Graham</span>
             </div>
           </div>
@@ -712,7 +822,7 @@
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Kịch bản 04</div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
               <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
             </div>
             <div class="actions">
@@ -725,13 +835,17 @@
       </section>
 
       <section id="sec-legend-audit" class="section-card">
-        <h2>7. Tổng hợp Phê bình 8 Huyền thoại, Phản đề (Munger) &amp; Điều tra Scuttlebutt</h2>
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--primary);"><h4>Luận điểm Cốt lõi Khác biệt với Đồng thuận</h4><p>Circle Internet (CRCL) là hạ tầng stablecoin tuân thủ pháp lý hàng đầu tại Mỹ với $1,68 tỷ tiền mặt ròng doanh nghiệp, song thị giá $45,62 (Forward P/E 32,29x) vẫn tiềm ẩn rủi ro bẫy định giá nếu nhà đầu tư chỉ nhìn bề nổi tăng trưởng Q3. Bóc tách kiểm toán cho thấy doanh thu dự trữ cốt lõi Q3 2026 giảm -8% YoY do lãi suất hạ và tổng cung USDC đi ngang quanh $73,9 tỷ, trong khi khoản $182 triệu bán trước token ARC mang tính một lần đã thổi phồng biên lợi nhuận quý. Với giá trị kỳ vọng gia quyền $52,50 (+15,08% EV), CRCL phù hợp xếp vào danh sách theo dõi tích lũy ở vùng chiết khấu sâu ($34 - $42) hoặc chờ tín hiệu tổng cung USDC tăng tốc trở lại và doanh thu phí CPN/Arc thay thế được phần sụt giảm từ lãi suất.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Kiểm tra Phản đề &amp; Kỷ luật Biên an toàn</h4><p>Lợi nhuận Q3 2026 bị bóp méo bởi khoản một lần: $182 triệu doanh thu presale token ARC che lấp thực tế doanh thu dự trữ cốt lõi giảm -8% YoY và biên EBIT Q1-Q2 chỉ đạt 4,8% - 6,6%.</p></div>
+        </div>
         <p>Circle Internet (CRCL) là hạ tầng stablecoin tuân thủ pháp lý hàng đầu tại Mỹ với $1,68 tỷ tiền mặt ròng doanh nghiệp, song thị giá $45,62 (Forward P/E 32,29x) vẫn tiềm ẩn rủi ro bẫy định giá nếu nhà đầu tư chỉ nhìn bề nổi tăng trưởng Q3. Bóc tách kiểm toán cho thấy doanh thu dự trữ cốt lõi Q3 2026 giảm -8% YoY do lãi suất hạ và tổng cung USDC đi ngang quanh $73,9 tỷ, trong khi khoản $182 triệu bán trước token ARC mang tính một lần đã thổi phồng biên lợi nhuận quý. Với giá trị kỳ vọng gia quyền $52,50 (+15,08% EV), CRCL phù hợp xếp vào danh sách theo dõi tích lũy ở vùng chiết khấu sâu ($34 - $42) hoặc chờ tín hiệu tổng cung USDC tăng tốc trở lại và doanh thu phí CPN/Arc thay thế được phần sụt giảm từ lãi suất.</p>
 
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Tổng kết 05</div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
               <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 5,9/10)</h4>
             </div>
             <div class="actions">
@@ -787,7 +901,7 @@
   </div>
 
   <script>
-    const D = {"slug": "crcl", "symbol": "CRCL", "currency": "USD", "finCurrency": "USD", "price": 45.6189, "quarters": [{"label": "06/2025", "rev": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 739759000.0, "oi": 79349000.0, "ni": 214385000.0, "ocf": -10682000.0, "fcf": -26328000.0}, {"label": "12/2025", "rev": 770232000.0, "oi": 56574000.0, "ni": 133416000.0, "ocf": 249095000.0, "fcf": 233399000.0}, {"label": "03/2026", "rev": 694133000.0, "oi": 45858000.0, "ni": 55253000.0, "ocf": 21076000.0, "fcf": 5473000.0}, {"label": "06/2026", "rev": 701315000.0, "oi": 33661000.0, "ni": 48221000.0, "ocf": 517429000.0, "fcf": 497268000.0}, {"label": "09/2026", "rev": 864888000.0, "oi": 206176000.0, "ni": 226024000.0, "ocf": -15527000.0, "fcf": -37298000.0}], "annuals": [{"label": "FY22", "rev": 772052000.0, "fcf": -91008000.0, "cash": null, "debt": null}, {"label": "FY23", "rev": 1450466000.0, "fcf": 106706000.0, "cash": 368623000.0, "debt": 58487000.0}, {"label": "FY24", "rev": 1676253000.0, "fcf": 305478000.0, "cash": 750981000.0, "debt": 40717000.0}, {"label": "FY25", "rev": 2746642000.0, "fcf": 485929000.0, "cash": 1526046000.0, "debt": 36821000.0}], "holders": [{"name": "Blackrock Inc.", "pct": 5.01, "chg": 42.22}, {"name": "IDG China Capital Fund I", "pct": 3.73, "chg": -0.56}, {"name": "Vanguard Capital Managem", "pct": 3.13, "chg": 50.0}, {"name": "Morgan Stanley", "pct": 2.96, "chg": -15.4}, {"name": "Idg-accel China Capital ", "pct": 2.94, "chg": 0.0}, {"name": "ARK Investment Managemen", "pct": 2.89, "chg": 50.44}], "instPctStr": "72,23%", "insiderPctStr": "2,26%", "scenarios": {"price": 45.6189, "bear": {"price": 28.0, "prob": 25}, "base": {"price": 52.0, "prob": 50}, "bull": {"price": 78.0, "prob": 25}, "ev": 52.5, "upside": 15.1}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 4.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 5.9, "simDefaults": {"price": 45.62, "shares": 237.49, "rev": 3.03, "growth": 11.0, "ebit": 12.5, "tax": 21.0, "pe": 28.0, "wacc": 10.5, "termG": 3.0, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 28.0, "basePrice": 52.0, "bullPrice": 78.0}};
+    const D = {"slug": "crcl", "symbol": "CRCL", "currency": "USD", "finCurrency": "USD", "price": 44.07, "segments": [], "bridge": [{"label": "Doanh thu TTM", "val": 3030567936.0}, {"label": "Lợi nhuận Gộp", "val": 805403734.67136}, {"label": "EBIT Hoạt động", "val": 342878456.27904004}, {"label": "Lợi nhuận Ròng", "val": 462919252.224}, {"label": "Dòng tiền FCF", "val": 261649872.0}], "quarters": [{"label": "06/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 739759000.0, "gp": 162852000.0, "oi": 79349000.0, "ni": 214385000.0, "ocf": -10682000.0, "fcf": -26328000.0}, {"label": "12/2025", "rev": 770232000.0, "gp": 172211000.0, "oi": 56574000.0, "ni": 133416000.0, "ocf": 249095000.0, "fcf": 233399000.0}, {"label": "03/2026", "rev": 694133000.0, "gp": 149225000.0, "oi": 45858000.0, "ni": 55253000.0, "ocf": 21076000.0, "fcf": 5473000.0}, {"label": "06/2026", "rev": 701315000.0, "gp": 154846000.0, "oi": 33661000.0, "ni": 48221000.0, "ocf": 517429000.0, "fcf": 497268000.0}, {"label": "09/2026", "rev": 864888000.0, "gp": 329124000.0, "oi": 206176000.0, "ni": 226024000.0, "ocf": -15527000.0, "fcf": -37298000.0}], "annuals": [{"label": "FY22", "rev": 772052000.0, "fcf": -91008000.0, "cash": null, "debt": null}, {"label": "FY23", "rev": 1450466000.0, "fcf": 106706000.0, "cash": 368623000.0, "debt": 58487000.0}, {"label": "FY24", "rev": 1676253000.0, "fcf": 305478000.0, "cash": 750981000.0, "debt": 40717000.0}, {"label": "FY25", "rev": 2746642000.0, "fcf": 485929000.0, "cash": 1526046000.0, "debt": 36821000.0}], "peers": [{"symbol": "CRCL", "isTarget": true, "pe": 32.3, "ebitMargin": 11.3, "roe": 13.4}, {"symbol": "SOFI", "isTarget": false, "pe": 15.1, "ebitMargin": 19.4, "roe": 7.4}, {"symbol": "KLAR", "isTarget": false, "pe": 22.5, "ebitMargin": 0.1, "roe": -3.1}, {"symbol": "AVANZ", "isTarget": false, "pe": 29.4, "ebitMargin": 62.8, "roe": 36.9}, {"symbol": "COIN", "isTarget": false, "pe": 38.1, "ebitMargin": 0.1, "roe": -4.7}, {"symbol": "SHBa", "isTarget": false, "pe": 14.0, "ebitMargin": 52.8, "roe": 12.1}], "risks": [{"idx": 1, "title": "Lợi nhuận Q3 2026 bị bóp méo bởi khoản một lần: $182 triệu doanh thu presale...", "category": "Phản đề Munger", "prob": 4, "impact": 4}, {"idx": 2, "title": "Rủi ro đứt gãy động lực từ chu kỳ giảm lãi suất của Fed: mỗi đợt cắt giảm lã...", "category": "Phản đề Munger", "prob": 3, "impact": 4}, {"idx": 3, "title": "Sự phụ thuộc ngày càng lớn vào Coinbase: lượng USDC nằm trên Coinbase tăng l...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 4, "title": "Định giá Forward P/E 32,29x chưa thực sự rẻ cho một mô hình nhạy cảm lãi suấ...", "category": "Phản đề Munger", "prob": 3, "impact": 3}, {"idx": 5, "title": "Lượng USDC lưu hành cuối kỳ giảm dưới $68 tỷ trong 2 quý liên tiếp (mất thị ...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}, {"idx": 6, "title": "Tỷ trọng chi phí phân phối vượt 68% doanh thu dự trữ kéo biên lợi nhuận hoạt...", "category": "Ngưỡng Bác bỏ", "prob": 3, "impact": 4}], "holders": [{"name": "Blackrock Inc.", "pct": 5.01, "chg": 42.22}, {"name": "IDG China Capital Fund I", "pct": 3.73, "chg": -0.56}, {"name": "Vanguard Capital Managem", "pct": 3.13, "chg": 50.0}, {"name": "Morgan Stanley", "pct": 2.96, "chg": -15.4}, {"name": "Idg-accel China Capital ", "pct": 2.94, "chg": 0.0}, {"name": "ARK Investment Managemen", "pct": 2.89, "chg": 50.44}], "instPctStr": "72,23%", "insiderPctStr": "2,26%", "scenarios": {"price": 44.07, "bear": {"price": 28.0, "prob": 25}, "base": {"price": 52.0, "prob": 50}, "bull": {"price": 78.0, "prob": 25}, "ev": 52.5, "upside": 19.1}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 5.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 4.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.0}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 5.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.5}], "avgScore": 5.9, "simDefaults": {"price": 44.07, "shares": 237.49, "rev": 3.03, "growth": 11.0, "ebit": 12.5, "tax": 21.0, "pe": 28.0, "wacc": 10.5, "termG": 3.0, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 28.0, "basePrice": 52.0, "bullPrice": 78.0}};
 
     function theme() {
       const dark = document.documentElement.classList.contains("dark");
@@ -837,6 +951,46 @@
       return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
     }
 
+    function drawSegmentsChart() {
+      const T = theme();
+      const W = 980;
+      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
+      if (D.segments && D.segments.length >= 2) {
+        const list = D.segments;
+        const H = Math.max(240, 62 + list.length * 42);
+        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
+        let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${svgEsc(D.symbol)} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
+        list.forEach((sg, i) => {
+          const y = 48 + i * 40;
+          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
+          const col = palette[i % palette.length];
+          const tip = `${sg.name}: ${sg.rev} (${fmtNum(sg.share, 1)}% DT · YoY ${sg.yoy} · ${sg.margin})`;
+          out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(sg.name)}</text>`;
+          out += `<rect x="245" y="${y + 4}" width="440" height="20" rx="5" fill="${T.subtle}"/>`;
+          out += `<rect class="interactive-node" data-tip="${svgEsc(tip)}" x="245" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+          out += `<text x="${253 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${fmtNum(sg.share, 1)}%</text>`;
+          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
+          out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${yCol}" font-size="11.5" font-weight="700">${svgEsc(sg.rev)} · YoY ${svgEsc(sg.yoy)}</text>`;
+        });
+        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+        return;
+      }
+      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
+      const H = 260;
+      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${svgEsc(D.finCurrency)})</text>`;
+      rows.forEach((b, i) => {
+        const y = 48 + i * 40;
+        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
+        const col = b.val < 0 ? T.neg : palette[i % palette.length];
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(b.label)}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(b.label)}: ${svgEsc(fmtShortScale(b.val))}" x="210" y="${y + 4}" width="${bw}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + bw}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="800">${svgEsc(fmtShortScale(b.val))}</text>`;
+      });
+      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+    }
+
     function drawQuarterlyChart() {
       const T = theme();
       const W = 980, H = 330;
@@ -855,14 +1009,67 @@
         const nv = r.ni || 0;
         const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
         const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
         out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
         const nCol = nv >= 0 ? T.c2 : T.neg;
-        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
         out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
     }
 
     function drawCashChart() {
@@ -892,6 +1099,78 @@
         out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
       });
       document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
     }
 
     function draw13fChart() {
@@ -966,7 +1245,7 @@
           if (!msg) return;
           tip.textContent = msg;
           tip.style.display = "block";
-          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 345) + "px";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
           tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
         });
         el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
@@ -974,8 +1253,12 @@
     }
 
     function renderAllCharts() {
+      drawSegmentsChart();
       drawQuarterlyChart();
+      drawMarginsChart();
       drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
       draw13fChart();
       drawScenariosChart();
       drawLegendChart();
@@ -1020,38 +1303,65 @@
       img.src = url;
     }
 
-    /* SIMULATOR ENGINE */
     function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
     function setPair(rngId, numId, v) {
       const r = document.getElementById(rngId), n = document.getElementById(numId);
       if (r) r.value = v;
       if (n) n.value = v;
     }
-    function updateSim() {
-      const rev = valOf("num-rev");
-      const ebitPct = valOf("num-ebit") / 100;
-      const taxPct = valOf("num-tax") / 100;
-      const pe = valOf("num-pe");
-      const g = valOf("num-growth") / 100;
-      const wacc = Math.max(0.03, valOf("num-wacc") / 100);
-      const tg = Math.min(wacc - 0.01, valOf("num-term") / 100);
-      const shM = Math.max(1, valOf("num-sh"));
 
-      const fx = D.simDefaults.fxToTrade || 1;
-      const nopat = rev * ebitPct * (1 - taxPct);
-      const peEquity = Math.max(0, nopat * pe);
-      const pePrice = ((peEquity * 1000) / shM) * fx;
-
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
       let pv = 0, currNopat = nopat;
       for (let yr = 1; yr <= 5; yr++) {
         currNopat *= (1 + g);
         const fcf = currNopat * 0.90;
-        pv += fcf / Math.pow(1 + wacc, yr);
+        pv += fcf / Math.pow(1 + safeWacc, yr);
       }
-      const tv = (currNopat * 0.90 * (1 + tg)) / (wacc - tg);
-      const pvTv = tv / Math.pow(1 + wacc, 5);
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
       const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
-      const dcfPrice = ((dcfEquity * 1000) / shM) * fx;
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
       const blend = (pePrice + dcfPrice) / 2;
 
       const curPrice = D.price || 1;
@@ -1066,6 +1376,8 @@
       document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
       document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
       document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
     }
 
     function applySimPreset(mode) {
