@@ -1,5 +1,351 @@
 {
   "total_stocks": 135,
+  "indicators": [
+    {
+      "id": "core_pce",
+      "name": "Core PCE (% YoY)",
+      "role": "Mục tiêu số 1 của Fed",
+      "min": 0.5,
+      "max": 5.0,
+      "step": 0.1,
+      "default": 2.4,
+      "unit": "%",
+      "zones": [
+        {
+          "from": 0.5,
+          "to": 1.8,
+          "tone": "pos",
+          "label": "< 1,8% Giảm phát",
+          "effect": "Mở cửa cắt lãi mạnh / Nới lỏng"
+        },
+        {
+          "from": 1.8,
+          "to": 2.2,
+          "tone": "neutral",
+          "label": "1,8-2,2% Mục tiêu",
+          "effect": "Vùng Goldilocks cân bằng ~2%"
+        },
+        {
+          "from": 2.2,
+          "to": 3.0,
+          "tone": "warn",
+          "label": "2,2-3,0% Dai dẳng",
+          "effect": "Trì hoãn hạ lãi / Neo lãi cao"
+        },
+        {
+          "from": 3.0,
+          "to": 5.0,
+          "tone": "neg",
+          "label": "> 3,0% Quá nóng",
+          "effect": "Nguy cơ tăng lãi / WACC cao"
+        }
+      ],
+      "cb_target": "Fed nhắm Core PCE 2,0% (trọng số nhà ở ~15%, tính cả hiệu ứng thay thế hàng hóa); ECB nhắm Eurozone HICP 2,0%; Riksbank nhắm CPIF 2,0%.",
+      "rate_transmission": "Quyết định trực tiếp hàm phản ứng của FOMC. Nếu Core PCE neo trên 2,6% nhiều tháng liên tiếp, Fed không thể hạ lãi nhanh, giữ lợi suất US 2Y và chi phí chiết khấu WACC ở mức cao.",
+      "pitfall": "Cần bóc tách lạm phát hàng hóa (Goods) đang giảm hay tăng do thuế quan khỏi dịch vụ lõi trừ nhà ở (Supercore Services) gắn với tiền lương."
+    },
+    {
+      "id": "cpi",
+      "name": "CPI Toàn phần (% YoY)",
+      "role": "Tâm lý Thị trường & Trái phiếu",
+      "min": 0.5,
+      "max": 6.0,
+      "step": 0.1,
+      "default": 2.7,
+      "unit": "%",
+      "zones": [
+        {
+          "from": 0.5,
+          "to": 2.0,
+          "tone": "pos",
+          "label": "< 2,0% Hạ nhiệt",
+          "effect": "Lợi suất 10Y giảm / Hỗ trợ định giá"
+        },
+        {
+          "from": 2.0,
+          "to": 2.6,
+          "tone": "neutral",
+          "label": "2,0-2,6% Ổn định",
+          "effect": "Tương thích lộ trình giữ/cắt nhẹ"
+        },
+        {
+          "from": 2.6,
+          "to": 3.5,
+          "tone": "warn",
+          "label": "2,6-3,5% Căng thẳng",
+          "effect": "Áp lực giữ lãi cao & tăng lợi suất 10Y"
+        },
+        {
+          "from": 3.5,
+          "to": 6.0,
+          "tone": "neg",
+          "label": "> 3,5% Bùng phát",
+          "effect": "Bán tháo trái phiếu / Diều hâu mạnh"
+        }
+      ],
+      "cb_target": "CPI không phải thước đo chính thức số 1 của Fed nhưng ra sớm hơn PCE ~2 tuần; tại Châu Âu, HICP toàn phần/lõi lại là thước đo chính thức của ECB.",
+      "rate_transmission": "Tạo cú sốc tức thì lên lợi suất US 2Y/10Y và chỉ số USD (DXY) ngay giờ công bố, đồng thời kéo kỳ vọng lạm phát hộ gia đình qua giá xăng dầu và thực phẩm.",
+      "pitfall": "CPI Mỹ có trọng số tiền thuê nhà (Shelter ~35%) phản ánh chậm hơn giá thuê thị trường thực 9-12 tháng, dễ khiến thị trường đánh giá nhầm xu hướng lạm phát hiện tại."
+    },
+    {
+      "id": "ppi",
+      "name": "PPI - Giá Sản xuất (% YoY)",
+      "role": "Dẫn dắt Lạm phát (Leading 1-3 tháng)",
+      "min": -1.5,
+      "max": 7.0,
+      "step": 0.1,
+      "default": 2.3,
+      "unit": "%",
+      "zones": [
+        {
+          "from": -1.5,
+          "to": 0.5,
+          "tone": "pos",
+          "label": "< 0,5% Giảm chi phí",
+          "effect": "Nới biên doanh nghiệp & báo dịu PCE"
+        },
+        {
+          "from": 0.5,
+          "to": 2.2,
+          "tone": "neutral",
+          "label": "0,5-2,2% Cân bằng",
+          "effect": "Ít áp lực đẩy giá sang người mua"
+        },
+        {
+          "from": 2.2,
+          "to": 4.0,
+          "tone": "warn",
+          "label": "2,2-4,0% Nóng dần",
+          "effect": "Dẫn truyền dần sang CPI/PCE sau 1-3 tháng"
+        },
+        {
+          "from": 4.0,
+          "to": 7.0,
+          "tone": "neg",
+          "label": "> 4,0% Sốc đầu vào",
+          "effect": "Chi phí thuế quan/dầu đẩy lãi neo cao"
+        }
+      ],
+      "cb_target": "Không có mục tiêu riêng, nhưng nhiều cấu phần PPI dịch vụ (y tế bệnh viện, vé máy bay, phí quản lý danh mục) chảy thẳng vào công thức tính Core PCE của Fed.",
+      "rate_transmission": "Báo trước xu hướng chi phí tại cổng nhà máy và dịch vụ bán buôn trước 1-3 tháng. PPI bật tăng cùng giá dầu/thuế quan buộc thị trường nâng dự báo Core PCE kỳ tới.",
+      "pitfall": "Nếu PPI tăng mạnh nhưng CPI đi ngang, nghĩa là doanh nghiệp KHÔNG chuyển được giá sang người tiêu dùng -> biên lợi nhuận gộp cổ phiếu sản xuất/bán lẻ sẽ bị nén nặng."
+    },
+    {
+      "id": "pmi",
+      "name": "ISM PMI Sản xuất & Dịch vụ (Điểm)",
+      "role": "Dẫn dắt Chu kỳ (Leading 1-2 quý)",
+      "min": 38.0,
+      "max": 62.0,
+      "step": 0.5,
+      "default": 51.5,
+      "unit": " điểm",
+      "zones": [
+        {
+          "from": 38.0,
+          "to": 45.0,
+          "tone": "neg",
+          "label": "< 45 Co hẹp sâu",
+          "effect": "Tín hiệu suy thoái -> Fed buộc cắt lãi khẩn"
+        },
+        {
+          "from": 45.0,
+          "to": 50.0,
+          "tone": "warn",
+          "label": "45-50 Dưới ngưỡng 50",
+          "effect": "Hoạt động chậm lại -> Nghiêng hạ lãi"
+        },
+        {
+          "from": 50.0,
+          "to": 55.0,
+          "tone": "pos",
+          "label": "50-55 Mở rộng khỏe",
+          "effect": "Tăng trưởng cân bằng hỗ trợ lợi nhuận"
+        },
+        {
+          "from": 55.0,
+          "to": 62.0,
+          "tone": "warn",
+          "label": "> 55 Quá nóng",
+          "effect": "Đơn hàng dồn đẩy giá đầu vào & lãi cao"
+        }
+      ],
+      "cb_target": "Mốc 50,0 điểm là ranh giới mở rộng hay thu hẹp. Fed và ECB theo dõi sát chỉ số phụ New Orders (đơn hàng mới) và Prices Paid (giá đầu vào) trong bộ PMI hàng tháng.",
+      "rate_transmission": "Đi trước GDP 1-2 quý. Khi PMI tụt dưới 47 kéo dài, kỳ vọng cắt giảm lãi suất bùng lên nhanh bất chấp số liệu GDP quá khứ còn dương; ngược lại PMI > 55 làm lãi suất dài hạn giữ cao.",
+      "pitfall": "Kinh tế Mỹ/Châu Âu hiện đại chiếm >70% là dịch vụ: PMI Sản xuất (ISM Manufacturing) có thể dưới 50 suốt nhiều quý trong khi PMI Dịch vụ > 52 vẫn giữ việc làm và lạm phát cao."
+    },
+    {
+      "id": "gdp",
+      "name": "Real GDP (% YoY)",
+      "role": "Đồng thời / Trễ (Lagging theo quý)",
+      "min": -2.0,
+      "max": 5.0,
+      "step": 0.1,
+      "default": 2.2,
+      "unit": "%",
+      "zones": [
+        {
+          "from": -2.0,
+          "to": 0.5,
+          "tone": "neg",
+          "label": "< 0,5% Nguy cơ suy thoái",
+          "effect": "Cắt lãi mạnh hỗ trợ thanh khoản"
+        },
+        {
+          "from": 0.5,
+          "to": 1.7,
+          "tone": "warn",
+          "label": "0,5-1,7% Chậm lại",
+          "effect": "Dư địa nới lỏng dần nếu lạm phát ổn"
+        },
+        {
+          "from": 1.7,
+          "to": 2.8,
+          "tone": "pos",
+          "label": "1,7-2,8% Tiềm năng",
+          "effect": "Tăng trưởng khỏe (Mỹ ~2% / EU ~1,5%)"
+        },
+        {
+          "from": 2.8,
+          "to": 5.0,
+          "tone": "warn",
+          "label": "> 2,8% Quá nóng",
+          "effect": "Cầu kéo lạm phát -> Khó cắt lãi"
+        }
+      ],
+      "cb_target": "Ước tính tăng trưởng tiềm năng dài hạn của Mỹ ~1,8%-2,2%/năm và Eurozone ~1,2%-1,5%/năm. Chênh lệch GDP Mỹ vs. EU giải thích sự phân kỳ lãi suất Fed vs. ECB.",
+      "rate_transmission": "Khi Real GDP tăng trên 2,5%-3% cùng thất nghiệp thấp, Fed cho rằng lãi suất hiện tại chưa đủ thắt chặt và giữ nguyên hoặc nâng thêm; ngược lại GDP < 1% mở đường cắt lãi.",
+      "pitfall": "GDP là 'gương chiếu hậu' công bố chậm sau khi hết quý và sửa số 3 lần. Đợi GDP âm 2 quý mới hành động thường bị trễ 3-6 tháng so với thị trường cổ phiếu và trái phiếu."
+    },
+    {
+      "id": "unemp",
+      "name": "Tỷ lệ Thất nghiệp Mỹ U-3 (%)",
+      "role": "Nhiệm vụ kép thứ 2 của Fed",
+      "min": 3.0,
+      "max": 7.0,
+      "step": 0.1,
+      "default": 4.1,
+      "unit": "%",
+      "zones": [
+        {
+          "from": 3.0,
+          "to": 3.8,
+          "tone": "warn",
+          "label": "< 3,8% Quá chặt",
+          "effect": "Áp lực tăng lương -> Fed diều hâu"
+        },
+        {
+          "from": 3.8,
+          "to": 4.4,
+          "tone": "pos",
+          "label": "3,8-4,4% Cân bằng",
+          "effect": "Toàn dụng không gây sốc lương"
+        },
+        {
+          "from": 4.4,
+          "to": 5.0,
+          "tone": "warn",
+          "label": "4,4-5,0% Hạ nhiệt",
+          "effect": "Ưu tiên bảo vệ việc làm -> Cắt lãi"
+        },
+        {
+          "from": 5.0,
+          "to": 7.0,
+          "tone": "neg",
+          "label": "> 5,0% Sahm Trigger",
+          "effect": "Cắt lãi khẩn cấp / Nợ xấu NCO tăng"
+        }
+      ],
+      "cb_target": "Fed có nhiệm vụ kép (Dual Mandate: Ổn định giá & Toàn dụng việc làm, NAIRU ~4,0%-4,2%); ECB và Riksbank ưu tiên lạm phát hơn nhưng vẫn theo dõi thất nghiệp Eurozone/Thụy Điển.",
+      "rate_transmission": "Khi U-3 tăng +0,5 điểm % so với đáy 12 tháng (Quy tắc Sahm), lịch sử cho thấy suy thoái sắp xảy ra và Fed lập tức xoay trục cắt lãi mạnh, bỏ qua nỗi lo lạm phát ngắn hạn.",
+      "pitfall": "Phải phân biệt thất nghiệp tăng do nhiều người mới gia nhập lực lượng lao động (tích cực cho cung) với thất nghiệp tăng do sa thải hàng loạt (kiểm tra thêm NFP và đơn trợ cấp thất nghiệp)."
+    },
+    {
+      "id": "yc_10_2",
+      "name": "Đường cong Lợi suất US 10Y - 2Y (%)",
+      "role": "Tín hiệu Trái phiếu & NIM Ngân hàng",
+      "min": -1.2,
+      "max": 2.0,
+      "step": 0.05,
+      "default": 0.45,
+      "unit": "%",
+      "zones": [
+        {
+          "from": -1.2,
+          "to": -0.25,
+          "tone": "neg",
+          "label": "< -0,25% Đảo ngược sâu",
+          "effect": "Nén NIM ngân hàng / Báo suy thoái"
+        },
+        {
+          "from": -0.25,
+          "to": 0.2,
+          "tone": "warn",
+          "label": "-0,25..+0,20% Phẳng",
+          "effect": "Chuyển pha nhạy cảm cho tài chính"
+        },
+        {
+          "from": 0.2,
+          "to": 1.2,
+          "tone": "pos",
+          "label": "+0,20..+1,20% Dốc chuẩn",
+          "effect": "Mở rộng NIM ngân hàng Mỹ khi kinh tế ổn"
+        },
+        {
+          "from": 1.2,
+          "to": 2.0,
+          "tone": "warn",
+          "label": "> +1,20% Dốc gắt",
+          "effect": "Lo thâm hụt/lạm phát dài hạn hoặc cắt khẩn"
+        }
+      ],
+      "cb_target": "Phản ánh chênh lệch giữa kỳ vọng lãi suất điều hành 2 năm tới (2Y) và tăng trưởng + lạm phát + rủi ro tài khóa dài hạn (10Y). Ngân hàng huy động ngắn (2Y) và cho vay dài (10Y).",
+      "rate_transmission": "Khi đường cong đảo ngược âm, tín dụng thắt chặt tự nhiên (ngân hàng ngại cho vay). Khi đường cong dốc bình thường nhưng không kèm suy thoái, ngân hàng Mỹ như JPM/WFC đạt hiệu quả NIM tối ưu.",
+      "pitfall": "Bẫy kinh điển nhất phố Wall: Suy thoái thường KHÔNG nổ ra lúc 10Y-2Y âm sâu nhất, mà thường bắt đầu ngay lúc đường cong dốc dương trở lại (Bull Steepening) do 2Y lao dốc khi Fed phải cắt lãi gấp."
+    },
+    {
+      "id": "hy_spread",
+      "name": "US High Yield Credit Spread (bps)",
+      "role": "Nhiệt kế Rủi ro Tín dụng & Tái cấp vốn",
+      "min": 220,
+      "max": 900,
+      "step": 10,
+      "default": 340,
+      "unit": " bps",
+      "zones": [
+        {
+          "from": 220,
+          "to": 320,
+          "tone": "pos",
+          "label": "< 320 bps Rất lỏng",
+          "effect": "Tín dụng dồi dào (nhưng ít đệm an toàn)"
+        },
+        {
+          "from": 320,
+          "to": 450,
+          "tone": "neutral",
+          "label": "320-450 bps Bình thường",
+          "effect": "Hoạt động đảo nợ doanh nghiệp thông suốt"
+        },
+        {
+          "from": 450,
+          "to": 650,
+          "tone": "warn",
+          "label": "450-650 bps Căng thẳng",
+          "effect": "Ép nhóm nợ cao (AAL, CRWV, KLAR, SOFI)"
+        },
+        {
+          "from": 650,
+          "to": 900,
+          "tone": "neg",
+          "label": "> 650 bps Khủng hoảng",
+          "effect": "Tắc nghẽn tín dụng -> Fed bơm thanh khoản"
+        }
+      ],
+      "cb_target": "Đo phần bù rủi ro trái phiếu doanh nghiệp dưới chuẩn đầu tư (Junk Bonds) so với Trái phiếu Kho bạc Mỹ. Đây là chỉ báo dẫn dắt điều kiện tài chính thực tế (Financial Conditions).",
+      "rate_transmission": "Dù Fed chưa tăng thêm lãi, nhưng nếu HY Spread vọt qua 500-600 bps thì chi phí vay thực của doanh nghiệp đã tăng tương đương vài lần tăng lãi, buộc Fed dừng thắt chặt hoặc nới lỏng.",
+      "pitfall": "Khi HY Spread xuống dưới 280-300 bps, thị trường tín dụng đang định giá kịch bản hoàn hảo với biên an toàn bằng 0 - rất dễ giãn sốc khi có sự cố lợi nhuận bất ngờ."
+    }
+  ],
   "scenarios": [
     {
       "id": "fed_hike",

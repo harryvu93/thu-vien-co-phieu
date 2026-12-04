@@ -415,6 +415,161 @@ SCENARIOS = [
 ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b"}
 EU_SLUGS = {"nvo", "azn", "ryaay", "eqnr", "sheli"}
 
+INDICATORS = [
+    {
+        "id": "core_pce",
+        "name": "Core PCE (% YoY)",
+        "role": "Mục tiêu số 1 của Fed",
+        "min": 0.5,
+        "max": 5.0,
+        "step": 0.1,
+        "default": 2.4,
+        "unit": "%",
+        "zones": [
+            {"from": 0.5, "to": 1.8, "tone": "pos", "label": "< 1,8% Giảm phát", "effect": "Mở cửa cắt lãi mạnh / Nới lỏng"},
+            {"from": 1.8, "to": 2.2, "tone": "neutral", "label": "1,8-2,2% Mục tiêu", "effect": "Vùng Goldilocks cân bằng ~2%"},
+            {"from": 2.2, "to": 3.0, "tone": "warn", "label": "2,2-3,0% Dai dẳng", "effect": "Trì hoãn hạ lãi / Neo lãi cao"},
+            {"from": 3.0, "to": 5.0, "tone": "neg", "label": "> 3,0% Quá nóng", "effect": "Nguy cơ tăng lãi / WACC cao"},
+        ],
+        "cb_target": "Fed nhắm Core PCE 2,0% (trọng số nhà ở ~15%, tính cả hiệu ứng thay thế hàng hóa); ECB nhắm Eurozone HICP 2,0%; Riksbank nhắm CPIF 2,0%.",
+        "rate_transmission": "Quyết định trực tiếp hàm phản ứng của FOMC. Nếu Core PCE neo trên 2,6% nhiều tháng liên tiếp, Fed không thể hạ lãi nhanh, giữ lợi suất US 2Y và chi phí chiết khấu WACC ở mức cao.",
+        "pitfall": "Cần bóc tách lạm phát hàng hóa (Goods) đang giảm hay tăng do thuế quan khỏi dịch vụ lõi trừ nhà ở (Supercore Services) gắn với tiền lương.",
+    },
+    {
+        "id": "cpi",
+        "name": "CPI Toàn phần (% YoY)",
+        "role": "Tâm lý Thị trường & Trái phiếu",
+        "min": 0.5,
+        "max": 6.0,
+        "step": 0.1,
+        "default": 2.7,
+        "unit": "%",
+        "zones": [
+            {"from": 0.5, "to": 2.0, "tone": "pos", "label": "< 2,0% Hạ nhiệt", "effect": "Lợi suất 10Y giảm / Hỗ trợ định giá"},
+            {"from": 2.0, "to": 2.6, "tone": "neutral", "label": "2,0-2,6% Ổn định", "effect": "Tương thích lộ trình giữ/cắt nhẹ"},
+            {"from": 2.6, "to": 3.5, "tone": "warn", "label": "2,6-3,5% Căng thẳng", "effect": "Áp lực giữ lãi cao & tăng lợi suất 10Y"},
+            {"from": 3.5, "to": 6.0, "tone": "neg", "label": "> 3,5% Bùng phát", "effect": "Bán tháo trái phiếu / Diều hâu mạnh"},
+        ],
+        "cb_target": "CPI không phải thước đo chính thức số 1 của Fed nhưng ra sớm hơn PCE ~2 tuần; tại Châu Âu, HICP toàn phần/lõi lại là thước đo chính thức của ECB.",
+        "rate_transmission": "Tạo cú sốc tức thì lên lợi suất US 2Y/10Y và chỉ số USD (DXY) ngay giờ công bố, đồng thời kéo kỳ vọng lạm phát hộ gia đình qua giá xăng dầu và thực phẩm.",
+        "pitfall": "CPI Mỹ có trọng số tiền thuê nhà (Shelter ~35%) phản ánh chậm hơn giá thuê thị trường thực 9-12 tháng, dễ khiến thị trường đánh giá nhầm xu hướng lạm phát hiện tại.",
+    },
+    {
+        "id": "ppi",
+        "name": "PPI - Giá Sản xuất (% YoY)",
+        "role": "Dẫn dắt Lạm phát (Leading 1-3 tháng)",
+        "min": -1.5,
+        "max": 7.0,
+        "step": 0.1,
+        "default": 2.3,
+        "unit": "%",
+        "zones": [
+            {"from": -1.5, "to": 0.5, "tone": "pos", "label": "< 0,5% Giảm chi phí", "effect": "Nới biên doanh nghiệp & báo dịu PCE"},
+            {"from": 0.5, "to": 2.2, "tone": "neutral", "label": "0,5-2,2% Cân bằng", "effect": "Ít áp lực đẩy giá sang người mua"},
+            {"from": 2.2, "to": 4.0, "tone": "warn", "label": "2,2-4,0% Nóng dần", "effect": "Dẫn truyền dần sang CPI/PCE sau 1-3 tháng"},
+            {"from": 4.0, "to": 7.0, "tone": "neg", "label": "> 4,0% Sốc đầu vào", "effect": "Chi phí thuế quan/dầu đẩy lãi neo cao"},
+        ],
+        "cb_target": "Không có mục tiêu riêng, nhưng nhiều cấu phần PPI dịch vụ (y tế bệnh viện, vé máy bay, phí quản lý danh mục) chảy thẳng vào công thức tính Core PCE của Fed.",
+        "rate_transmission": "Báo trước xu hướng chi phí tại cổng nhà máy và dịch vụ bán buôn trước 1-3 tháng. PPI bật tăng cùng giá dầu/thuế quan buộc thị trường nâng dự báo Core PCE kỳ tới.",
+        "pitfall": "Nếu PPI tăng mạnh nhưng CPI đi ngang, nghĩa là doanh nghiệp KHÔNG chuyển được giá sang người tiêu dùng -> biên lợi nhuận gộp cổ phiếu sản xuất/bán lẻ sẽ bị nén nặng.",
+    },
+    {
+        "id": "pmi",
+        "name": "ISM PMI Sản xuất & Dịch vụ (Điểm)",
+        "role": "Dẫn dắt Chu kỳ (Leading 1-2 quý)",
+        "min": 38.0,
+        "max": 62.0,
+        "step": 0.5,
+        "default": 51.5,
+        "unit": " điểm",
+        "zones": [
+            {"from": 38.0, "to": 45.0, "tone": "neg", "label": "< 45 Co hẹp sâu", "effect": "Tín hiệu suy thoái -> Fed buộc cắt lãi khẩn"},
+            {"from": 45.0, "to": 50.0, "tone": "warn", "label": "45-50 Dưới ngưỡng 50", "effect": "Hoạt động chậm lại -> Nghiêng hạ lãi"},
+            {"from": 50.0, "to": 55.0, "tone": "pos", "label": "50-55 Mở rộng khỏe", "effect": "Tăng trưởng cân bằng hỗ trợ lợi nhuận"},
+            {"from": 55.0, "to": 62.0, "tone": "warn", "label": "> 55 Quá nóng", "effect": "Đơn hàng dồn đẩy giá đầu vào & lãi cao"},
+        ],
+        "cb_target": "Mốc 50,0 điểm là ranh giới mở rộng hay thu hẹp. Fed và ECB theo dõi sát chỉ số phụ New Orders (đơn hàng mới) và Prices Paid (giá đầu vào) trong bộ PMI hàng tháng.",
+        "rate_transmission": "Đi trước GDP 1-2 quý. Khi PMI tụt dưới 47 kéo dài, kỳ vọng cắt giảm lãi suất bùng lên nhanh bất chấp số liệu GDP quá khứ còn dương; ngược lại PMI > 55 làm lãi suất dài hạn giữ cao.",
+        "pitfall": "Kinh tế Mỹ/Châu Âu hiện đại chiếm >70% là dịch vụ: PMI Sản xuất (ISM Manufacturing) có thể dưới 50 suốt nhiều quý trong khi PMI Dịch vụ > 52 vẫn giữ việc làm và lạm phát cao.",
+    },
+    {
+        "id": "gdp",
+        "name": "Real GDP (% YoY)",
+        "role": "Đồng thời / Trễ (Lagging theo quý)",
+        "min": -2.0,
+        "max": 5.0,
+        "step": 0.1,
+        "default": 2.2,
+        "unit": "%",
+        "zones": [
+            {"from": -2.0, "to": 0.5, "tone": "neg", "label": "< 0,5% Nguy cơ suy thoái", "effect": "Cắt lãi mạnh hỗ trợ thanh khoản"},
+            {"from": 0.5, "to": 1.7, "tone": "warn", "label": "0,5-1,7% Chậm lại", "effect": "Dư địa nới lỏng dần nếu lạm phát ổn"},
+            {"from": 1.7, "to": 2.8, "tone": "pos", "label": "1,7-2,8% Tiềm năng", "effect": "Tăng trưởng khỏe (Mỹ ~2% / EU ~1,5%)"},
+            {"from": 2.8, "to": 5.0, "tone": "warn", "label": "> 2,8% Quá nóng", "effect": "Cầu kéo lạm phát -> Khó cắt lãi"},
+        ],
+        "cb_target": "Ước tính tăng trưởng tiềm năng dài hạn của Mỹ ~1,8%-2,2%/năm và Eurozone ~1,2%-1,5%/năm. Chênh lệch GDP Mỹ vs. EU giải thích sự phân kỳ lãi suất Fed vs. ECB.",
+        "rate_transmission": "Khi Real GDP tăng trên 2,5%-3% cùng thất nghiệp thấp, Fed cho rằng lãi suất hiện tại chưa đủ thắt chặt và giữ nguyên hoặc nâng thêm; ngược lại GDP < 1% mở đường cắt lãi.",
+        "pitfall": "GDP là 'gương chiếu hậu' công bố chậm sau khi hết quý và sửa số 3 lần. Đợi GDP âm 2 quý mới hành động thường bị trễ 3-6 tháng so với thị trường cổ phiếu và trái phiếu.",
+    },
+    {
+        "id": "unemp",
+        "name": "Tỷ lệ Thất nghiệp Mỹ U-3 (%)",
+        "role": "Nhiệm vụ kép thứ 2 của Fed",
+        "min": 3.0,
+        "max": 7.0,
+        "step": 0.1,
+        "default": 4.1,
+        "unit": "%",
+        "zones": [
+            {"from": 3.0, "to": 3.8, "tone": "warn", "label": "< 3,8% Quá chặt", "effect": "Áp lực tăng lương -> Fed diều hâu"},
+            {"from": 3.8, "to": 4.4, "tone": "pos", "label": "3,8-4,4% Cân bằng", "effect": "Toàn dụng không gây sốc lương"},
+            {"from": 4.4, "to": 5.0, "tone": "warn", "label": "4,4-5,0% Hạ nhiệt", "effect": "Ưu tiên bảo vệ việc làm -> Cắt lãi"},
+            {"from": 5.0, "to": 7.0, "tone": "neg", "label": "> 5,0% Sahm Trigger", "effect": "Cắt lãi khẩn cấp / Nợ xấu NCO tăng"},
+        ],
+        "cb_target": "Fed có nhiệm vụ kép (Dual Mandate: Ổn định giá & Toàn dụng việc làm, NAIRU ~4,0%-4,2%); ECB và Riksbank ưu tiên lạm phát hơn nhưng vẫn theo dõi thất nghiệp Eurozone/Thụy Điển.",
+        "rate_transmission": "Khi U-3 tăng +0,5 điểm % so với đáy 12 tháng (Quy tắc Sahm), lịch sử cho thấy suy thoái sắp xảy ra và Fed lập tức xoay trục cắt lãi mạnh, bỏ qua nỗi lo lạm phát ngắn hạn.",
+        "pitfall": "Phải phân biệt thất nghiệp tăng do nhiều người mới gia nhập lực lượng lao động (tích cực cho cung) với thất nghiệp tăng do sa thải hàng loạt (kiểm tra thêm NFP và đơn trợ cấp thất nghiệp).",
+    },
+    {
+        "id": "yc_10_2",
+        "name": "Đường cong Lợi suất US 10Y - 2Y (%)",
+        "role": "Tín hiệu Trái phiếu & NIM Ngân hàng",
+        "min": -1.2,
+        "max": 2.0,
+        "step": 0.05,
+        "default": 0.45,
+        "unit": "%",
+        "zones": [
+            {"from": -1.2, "to": -0.25, "tone": "neg", "label": "< -0,25% Đảo ngược sâu", "effect": "Nén NIM ngân hàng / Báo suy thoái"},
+            {"from": -0.25, "to": 0.2, "tone": "warn", "label": "-0,25..+0,20% Phẳng", "effect": "Chuyển pha nhạy cảm cho tài chính"},
+            {"from": 0.2, "to": 1.2, "tone": "pos", "label": "+0,20..+1,20% Dốc chuẩn", "effect": "Mở rộng NIM ngân hàng Mỹ khi kinh tế ổn"},
+            {"from": 1.2, "to": 2.0, "tone": "warn", "label": "> +1,20% Dốc gắt", "effect": "Lo thâm hụt/lạm phát dài hạn hoặc cắt khẩn"},
+        ],
+        "cb_target": "Phản ánh chênh lệch giữa kỳ vọng lãi suất điều hành 2 năm tới (2Y) và tăng trưởng + lạm phát + rủi ro tài khóa dài hạn (10Y). Ngân hàng huy động ngắn (2Y) và cho vay dài (10Y).",
+        "rate_transmission": "Khi đường cong đảo ngược âm, tín dụng thắt chặt tự nhiên (ngân hàng ngại cho vay). Khi đường cong dốc bình thường nhưng không kèm suy thoái, ngân hàng Mỹ như JPM/WFC đạt hiệu quả NIM tối ưu.",
+        "pitfall": "Bẫy kinh điển nhất phố Wall: Suy thoái thường KHÔNG nổ ra lúc 10Y-2Y âm sâu nhất, mà thường bắt đầu ngay lúc đường cong dốc dương trở lại (Bull Steepening) do 2Y lao dốc khi Fed phải cắt lãi gấp.",
+    },
+    {
+        "id": "hy_spread",
+        "name": "US High Yield Credit Spread (bps)",
+        "role": "Nhiệt kế Rủi ro Tín dụng & Tái cấp vốn",
+        "min": 220,
+        "max": 900,
+        "step": 10,
+        "default": 340,
+        "unit": " bps",
+        "zones": [
+            {"from": 220, "to": 320, "tone": "pos", "label": "< 320 bps Rất lỏng", "effect": "Tín dụng dồi dào (nhưng ít đệm an toàn)"},
+            {"from": 320, "to": 450, "tone": "neutral", "label": "320-450 bps Bình thường", "effect": "Hoạt động đảo nợ doanh nghiệp thông suốt"},
+            {"from": 450, "to": 650, "tone": "warn", "label": "450-650 bps Căng thẳng", "effect": "Ép nhóm nợ cao (AAL, CRWV, KLAR, SOFI)"},
+            {"from": 650, "to": 900, "tone": "neg", "label": "> 650 bps Khủng hoảng", "effect": "Tắc nghẽn tín dụng -> Fed bơm thanh khoản"},
+        ],
+        "cb_target": "Đo phần bù rủi ro trái phiếu doanh nghiệp dưới chuẩn đầu tư (Junk Bonds) so với Trái phiếu Kho bạc Mỹ. Đây là chỉ báo dẫn dắt điều kiện tài chính thực tế (Financial Conditions).",
+        "rate_transmission": "Dù Fed chưa tăng thêm lãi, nhưng nếu HY Spread vọt qua 500-600 bps thì chi phí vay thực của doanh nghiệp đã tăng tương đương vài lần tăng lãi, buộc Fed dừng thắt chặt hoặc nới lỏng.",
+        "pitfall": "Khi HY Spread xuống dưới 280-300 bps, thị trường tín dụng đang định giá kịch bản hoàn hảo với biên an toàn bằng 0 - rất dễ giãn sốc khi có sự cố lợi nhuận bất ngờ.",
+    },
+]
+
 
 def infer_region(st):
     slug = st["slug"]
@@ -1032,6 +1187,7 @@ def main():
 
     matrix_obj = {
         "total_stocks": len(items),
+        "indicators": INDICATORS,
         "scenarios": SCENARIOS,
         "stocks": items,
     }
@@ -1203,6 +1359,28 @@ def main():
     details.neutral-box {{ margin-top: 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--bg-subtle); padding: 10px 14px; }}
     details.neutral-box summary {{ cursor: pointer; font-weight: 700; font-size: 13.5px; color: var(--fg); }}
 
+    .ind-grid {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 16px; }}
+    @media (max-width: 920px) {{ .ind-grid {{ grid-template-columns: 1fr; }} }}
+    .ind-card {{ background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 11px; padding: 13px 15px; display: flex; flex-direction: column; gap: 7px; }}
+    .ind-head {{ display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; flex-wrap: wrap; }}
+    .ind-role {{ font-size: 10.8px; font-weight: 700; color: var(--primary); background: var(--primary-soft); padding: 2px 7px; border-radius: 5px; display: inline-block; margin-top: 2px; }}
+    .ind-val-wrap {{ text-align: right; }}
+    .ind-val {{ font-size: 18px; font-weight: 800; color: var(--fg); display: block; line-height: 1.1; }}
+    .ind-zone-pill {{ font-size: 11px; font-weight: 700; padding: 2px 7px; border-radius: 999px; display: inline-block; margin-top: 3px; }}
+    .gauge-wrap {{ position: relative; padding: 6px 0 4px; }}
+    .gauge-bar {{ display: flex; height: 11px; border-radius: 999px; overflow: hidden; border: 1px solid var(--border-strong); }}
+    .gauge-seg {{ height: 100%; }}
+    .gauge-seg.pos {{ background: rgba(16, 185, 129, 0.72); }}
+    .gauge-seg.neutral {{ background: rgba(56, 189, 248, 0.68); }}
+    .gauge-seg.warn {{ background: rgba(245, 158, 11, 0.74); }}
+    .gauge-seg.neg {{ background: rgba(239, 68, 68, 0.76); }}
+    .gauge-needle {{ position: absolute; top: 2px; width: 4px; height: 19px; border-radius: 3px; background: var(--fg); border: 1px solid var(--bg-page); transform: translateX(-50%); pointer-events: none; box-shadow: 0 0 6px rgba(0,0,0,0.45); }}
+    .gauge-legend {{ display: flex; flex-wrap: wrap; gap: 5px; font-size: 10.6px; color: var(--muted); }}
+    .gauge-legend span {{ background: var(--bg-card); border: 1px solid var(--border); padding: 1px 6px; border-radius: 4px; }}
+    .ind-slider {{ width: 100%; accent-color: var(--primary); cursor: pointer; margin: 2px 0; }}
+    .ind-notes {{ font-size: 12px; color: var(--muted); display: flex; flex-direction: column; gap: 3px; border-top: 1px dashed var(--border-strong); padding-top: 6px; }}
+    .ind-notes strong {{ color: var(--fg); }}
+
     .svg-box {{ border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; background: var(--bg-subtle); margin-bottom: 18px; }}
     .svg-head {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }}
     .svg-box svg {{ width: 100%; height: auto; display: block; border-radius: 8px; }}
@@ -1304,6 +1482,7 @@ def main():
     <section class="card">
       <div class="tabs">
         <button class="tab-btn active" data-tab="tab-single" type="button">Phân tích Sâu từng Biến cố Vĩ mô</button>
+        <button class="tab-btn" data-tab="tab-indicators" type="button">Chỉ số GDP · PCE · PPI · PMI -&gt; Lãi suất</button>
         <button class="tab-btn" data-tab="tab-multi" type="button">Kết hợp Nhiều Cú sốc Đồng thời (Multi-Shock)</button>
         <button class="tab-btn" data-tab="tab-heatmap" type="button">Ma trận Nhiệt 10 Kịch bản × Toàn Thư viện</button>
       </div>
@@ -1389,6 +1568,57 @@ def main():
           <table id="tbl-heatmap"></table>
         </div>
       </div>
+
+      <div class="tab-pane" id="tab-indicators">
+        <div class="callout" style="margin-bottom:14px;">
+          <h3>Phòng Thí nghiệm Chỉ số Vĩ mô &amp; Thanh chiếu Tác động Lãi suất (Leading vs. Coincident vs. Lagging)</h3>
+          <p>
+            Kéo từng thanh chỉ số (<strong>Core PCE, CPI, PPI, ISM PMI, Real GDP, Thất nghiệp U-3, Đường cong 10Y-2Y, High Yield Spread</strong>) hoặc chọn nhanh 5 chế độ vĩ mô bên dưới để xem thanh chiếu vượt ngưỡng nào sẽ ép <strong>Fed (Mỹ)</strong> và <strong>ECB / Riksbank (Châu Âu &amp; Bắc Âu)</strong> giữ/tăng/cắt lãi suất, đồng thời lọc ra ngay Top cổ phiếu hưởng lợi và tổn thương nhất.
+          </p>
+        </div>
+
+        <div class="preset-row">
+          <button class="btn btn-primary" onclick="applyIndPreset('goldilocks')" type="button">Hạ cánh Mềm (Goldilocks)</button>
+          <button class="btn" onclick="applyIndPreset('overheat')" type="button">Kinh tế Quá nóng / Neo Lãi Cao</button>
+          <button class="btn" onclick="applyIndPreset('stagflation')" type="button">Đình lạm (Stagflation)</button>
+          <button class="btn" onclick="applyIndPreset('recession')" type="button">Suy thoái Tín dụng (Cắt Khẩn cấp)</button>
+          <button class="btn" onclick="applyIndPreset('divergence')" type="button">Phân kỳ Mỹ Khỏe - EU/Bắc Âu Chậm</button>
+          <button class="btn" onclick="pushIndicatorsToMulti()" type="button" style="margin-left:auto;border-color:var(--primary);color:var(--primary);">Đẩy tổ hợp sang Tab Multi-Shock -&gt;</button>
+        </div>
+
+        <div class="callout" id="ind-policy-summary"></div>
+
+        <div class="svg-box">
+          <div class="svg-head">
+            <strong style="font-size:14px;">Thanh chiếu Áp lực Lãi suất &amp; Động lực Chính sách Tổng hợp (Dovish &lt;- 0 -&gt; Hawkish)</strong>
+            <button class="btn" onclick="exportSVG('svg-rate-meter','macro-rate-meter.svg')" type="button">Tải SVG</button>
+          </div>
+          <div id="wrap-rate-meter"></div>
+        </div>
+
+        <div class="ind-grid" id="ind-sliders-grid"></div>
+
+        <div class="dual-tables" id="ind-stock-impact">
+          <div>
+            <h3 style="margin:0 0 8px;color:var(--success);">Top Cổ phiếu Hưởng lợi với Bộ Chỉ số Đang chọn</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Mã &amp; Khu vực</th><th>Điểm Tổng hợp</th><th>8HT / EV</th><th>Động lực Truyền dẫn Chính</th></tr></thead>
+                <tbody id="tbl-ind-win"></tbody>
+              </table>
+            </div>
+          </div>
+          <div>
+            <h3 style="margin:0 0 8px;color:var(--error);">Top Cổ phiếu Chịu Áp lực với Bộ Chỉ số Đang chọn</h3>
+            <div class="table-wrap">
+              <table>
+                <thead><tr><th>Mã &amp; Khu vực</th><th>Điểm Tổng hợp</th><th>8HT / EV</th><th>Rủi ro Chính &amp; Điểm Giảm nhẹ</th></tr></thead>
+                <tbody id="tbl-ind-lose"></tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
     </section>
   </main>
 
@@ -1396,7 +1626,8 @@ def main():
   <script>
     (function () {{
       var M = JSON.parse(document.getElementById("macro-matrix-data").textContent);
-      var activeSc = (window.location.hash || "").replace("#", "");
+      var rawHash = (window.location.hash || "").replace("#", "");
+      var activeSc = rawHash;
       if (!M.scenarios.some(function (s) {{ return s.id === activeSc; }})) activeSc = M.scenarios[0].id;
       var onlyPortfolio = false;
       var picked = [];
@@ -1759,12 +1990,237 @@ def main():
         renderMultiShock();
       }};
 
+      // Tab 4: Macro Indicators & Rate-Transmission Lab
+      var indValues = {{}};
+      (M.indicators || []).forEach(function (ind) {{ indValues[ind.id] = ind.default; }});
+      function clamp(v, lo, hi) {{ return Math.max(lo, Math.min(hi, v)); }}
+
+      function findIndZone(ind, val) {{
+        var zs = ind.zones || [];
+        for (var i = 0; i < zs.length; i++) {{
+          if (val <= zs[i].to || i === zs.length - 1) return zs[i];
+        }}
+        return zs[0] || {{ tone: "neutral", label: "", effect: "" }};
+      }}
+
+      function toneColors(tone) {{
+        if (tone === "pos") return {{ bg: "rgba(16,185,129,0.18)", fg: "var(--success)" }};
+        if (tone === "neg") return {{ bg: "rgba(239,68,68,0.20)", fg: "var(--error)" }};
+        if (tone === "warn") return {{ bg: "rgba(245,158,11,0.18)", fg: "var(--warning)" }};
+        return {{ bg: "rgba(56,189,248,0.16)", fg: "var(--primary)" }};
+      }}
+
+      function computeIndicatorState() {{
+        var v = indValues;
+        var infScore = clamp((v.core_pce - 2.0) * 45 + (v.cpi - 2.2) * 20 + (v.ppi - 2.0) * 16, -100, 100);
+        var groScore = clamp((v.pmi - 50.0) * 6.5 + (v.gdp - 2.0) * 18 + (4.2 - v.unemp) * 32, -100, 100);
+        var crdPart = v.yc_10_2 < 0 ? (v.yc_10_2 * 45) : (groScore < -20 ? -20 : Math.min(25, v.yc_10_2 * 20));
+        var crdScore = clamp(((380 - v.hy_spread) / 4.2) + crdPart, -100, 100);
+        var rateBias = clamp(0.58 * infScore + 0.32 * groScore + 0.28 * crdScore, -100, 100);
+
+        var regimeTitle = "", fedStance = "", euStance = "";
+        if (infScore >= 35 && groScore <= -20) {{
+          regimeTitle = "Bế tắc Đình lạm (Stagflation Dilemma): Lạm phát neo cao ép Fed giữ lãi cao dù tăng trưởng chậm";
+          fedStance = "Fed bị trói tay (Neo lãi cao / Chần chừ cắt) vì Core PCE/PPI vượt mục tiêu dù PMI/GDP yếu.";
+          euStance = "ECB & Riksbank gặp khó hơn Mỹ: chi phí năng lượng/thuế quan giữ lạm phát trong khi công nghiệp EU/CRE Bắc Âu yếu.";
+        }} else if (rateBias > 30) {{
+          regimeTitle = "Áp lực Diều hâu (Hawkish / Higher for Longer): Lạm phát & Tăng trưởng nóng giữ lãi cao";
+          fedStance = "Fed nghiêng về GIỮ LÃI CAO kéo dài hoặc cân nhắc TĂNG thêm nếu Core PCE > 2,6%-3,0%.";
+          euStance = "Fed neo lãi cao giữ USD mạnh, hạn chế dư địa ECB/Riksbank cắt lãi nhanh và tăng áp lực lên vay thả nổi Bắc Âu.";
+        }} else if (rateBias < -15 && groScore < -25) {{
+          regimeTitle = "Tín hiệu Suy thoái / Thắt chặt Tín dụng: Fed buộc Cắt Lãi Khẩn cấp (Recession Cut)";
+          fedStance = "Mất việc làm (U-3 tăng) + PMI < 46 + HY Spread giãn rộng kích hoạt chu kỳ cắt lãi nhanh cứu thanh khoản.";
+          euStance = "ECB & Riksbank cắt lãi đồng pha nhưng hiệu quả nén NIM ngân hàng Bắc Âu rất nhanh; nhóm phòng thủ & vàng thắng lớn.";
+        }} else if (rateBias < -15) {{
+          regimeTitle = "Hạ cánh Mềm / Giảm phát Lành mạnh: Fed có dư địa Cắt Lãi Chủ động (Maintenance Cut)";
+          fedStance = "Core PCE tiến sát 2,0% trong khi việc làm & tín dụng ổn cho phép Fed hạ dần lãi suất về mức trung tính.";
+          euStance = "NHTW Châu Âu & Bắc Âu dễ dàng nới lỏng đồng bộ, giải tỏa gánh nặng BĐS thương mại Thụy Điển và thúc đẩy M&A.";
+        }} else {{
+          regimeTitle = "Vùng Cân bằng Phụ thuộc Dữ liệu (Hold / Data-Dependent Goldilocks)";
+          fedStance = "Chưa đủ áp lực tăng thêm hay cắt gấp; thị trường xoay quanh từng số liệu Core PCE, PMI và Bảng lương hàng tháng.";
+          euStance = "Châu Âu theo dõi sát chênh lệch lãi suất với Mỹ (Fed vs. ECB) và phục hồi đơn hàng công nghiệp.";
+        }}
+
+        var implied = {{}};
+        var hW = clamp(Math.round(rateBias > 15 ? rateBias : 0), 0, 100);
+        var cW = clamp(Math.round(rateBias < -10 ? Math.abs(rateBias) : (infScore < 10 && groScore > -10 ? 35 : 0)), 0, 100);
+        var iW = clamp(Math.round(infScore > 15 ? infScore * 0.9 : 0), 0, 100);
+        var rW = clamp(Math.round(groScore < -15 || crdScore < -20 ? Math.max(-groScore, -crdScore) : 0), 0, 100);
+        var uW = clamp(Math.round(rateBias > 25 ? rateBias * 0.75 : 0), 0, 100);
+        if (hW) implied.fed_hike = hW;
+        if (cW) implied.fed_cut = cW;
+        if (iW) implied.inflation_oil_shock = iW;
+        if (rW) implied.credit_recession = rW;
+        if (uW) implied.usd_surge = uW;
+        if (!Object.keys(implied).length) implied.fed_cut = 40;
+
+        return {{
+          infScore: infScore, groScore: groScore, crdScore: crdScore, rateBias: rateBias,
+          regimeTitle: regimeTitle, fedStance: fedStance, euStance: euStance, implied: implied
+        }};
+      }}
+
+      function initIndicatorControls() {{
+        var box = document.getElementById("ind-sliders-grid");
+        if (!box) return;
+        box.innerHTML = (M.indicators || []).map(function (ind) {{
+          var span = ind.max - ind.min;
+          var segs = (ind.zones || []).map(function (z) {{
+            var pct = ((z.to - z.from) / span) * 100;
+            return '<div class="gauge-seg ' + esc(z.tone) + '" style="width:' + pct.toFixed(2) + '%;" title="' + esc(z.label + ': ' + z.effect) + '"></div>';
+          }}).join("");
+          var legends = (ind.zones || []).map(function (z) {{
+            return '<span>' + esc(z.label) + '</span>';
+          }}).join("");
+          return '<div class="ind-card" data-ind-card="' + esc(ind.id) + '">' +
+            '<div class="ind-head">' +
+              '<div><strong>' + esc(ind.name) + '</strong><br/><span class="ind-role">' + esc(ind.role) + '</span></div>' +
+              '<div class="ind-val-wrap"><span class="ind-val" id="ind-val-' + esc(ind.id) + '"></span><span class="ind-zone-pill" id="ind-pill-' + esc(ind.id) + '"></span></div>' +
+            '</div>' +
+            '<div class="gauge-wrap">' +
+              '<div class="gauge-bar">' + segs + '</div>' +
+              '<div class="gauge-needle" id="ind-needle-' + esc(ind.id) + '"></div>' +
+            '</div>' +
+            '<input type="range" class="ind-slider" id="ind-rng-' + esc(ind.id) + '" min="' + ind.min + '" max="' + ind.max + '" step="' + ind.step + '" value="' + ind.default + '" />' +
+            '<div class="gauge-legend">' + legends + '</div>' +
+            '<div class="ind-notes">' +
+              '<div><strong>Chuẩn NHTW:</strong> ' + esc(ind.cb_target) + '</div>' +
+              '<div><strong>Truyền dẫn Lãi suất:</strong> ' + esc(ind.rate_transmission) + '</div>' +
+              '<div><strong>Mặt trái / Bẫy đọc số:</strong> ' + esc(ind.pitfall) + '</div>' +
+            '</div>' +
+          '</div>';
+        }}).join("");
+
+        (M.indicators || []).forEach(function (ind) {{
+          var rng = document.getElementById("ind-rng-" + ind.id);
+          if (!rng) return;
+          rng.addEventListener("input", function () {{
+            indValues[ind.id] = Number(rng.value);
+            updateIndicatorViews();
+          }});
+        }});
+      }}
+
+      function updateIndicatorViews() {{
+        if (!M.indicators || !M.indicators.length) return;
+        M.indicators.forEach(function (ind) {{
+          var v = indValues[ind.id];
+          var pct = clamp(((v - ind.min) / (ind.max - ind.min)) * 100, 1, 99);
+          var z = findIndZone(ind, v);
+          var tc = toneColors(z.tone);
+          var valEl = document.getElementById("ind-val-" + ind.id);
+          var pillEl = document.getElementById("ind-pill-" + ind.id);
+          var needleEl = document.getElementById("ind-needle-" + ind.id);
+          var rngEl = document.getElementById("ind-rng-" + ind.id);
+          if (valEl) {{
+            var dec = ind.step < 0.1 ? 2 : (ind.step < 1 ? 1 : 0);
+            valEl.textContent = (v > 0 && ind.id === "yc_10_2" ? "+" : "") + fmtN(v, dec) + ind.unit;
+          }}
+          if (pillEl) {{
+            pillEl.textContent = z.label + " -> " + z.effect;
+            pillEl.style.background = tc.bg;
+            pillEl.style.color = tc.fg;
+          }}
+          if (needleEl) needleEl.style.left = pct.toFixed(1) + "%";
+          if (rngEl && Number(rngEl.value) !== v) rngEl.value = v;
+        }});
+
+        var st = computeIndicatorState();
+        var sumBox = document.getElementById("ind-policy-summary");
+        if (sumBox) {{
+          sumBox.innerHTML =
+            '<h3>' + esc(st.regimeTitle) + '</h3>' +
+            '<p><strong>Phản ứng Fed (Mỹ):</strong> ' + esc(st.fedStance) + '</p>' +
+            '<p style="margin:0;"><strong>Phản ứng ECB / Riksbank (EU &amp; Bắc Âu):</strong> ' + esc(st.euStance) + '</p>';
+        }}
+
+        // Render SVG Rate Meter
+        var T = theme(), W = 1040, H = 200, cx = 670, maxB = 185;
+        var bars = [
+          {{ label: "1. Áp lực Lạm phát (Core PCE, CPI, PPI)", val: st.infScore, txt: st.infScore >= 15 ? "Đẩy lãi Cao" : (st.infScore <= -15 ? "Mở đường Cắt" : "Trung tính") }},
+          {{ label: "2. Sức nóng Tăng trưởng & Việc làm (PMI, GDP, U-3)", val: st.groScore, txt: st.groScore >= 15 ? "Kinh tế Nóng" : (st.groScore <= -15 ? "Chậm / Suy yếu" : "Cân bằng") }},
+          {{ label: "3. Điều kiện Tín dụng & Đường cong (HY, 10Y-2Y)", val: st.crdScore, txt: st.crdScore < -15 ? "Căng thẳng Tín dụng" : (st.crdScore > 15 ? "Lỏng / Dốc chuẩn" : "Ổn định") }},
+          {{ label: "=> ĐỊNH HƯỚNG LÃI SUẤT FED TỔNG HỢP", val: st.rateBias, txt: st.rateBias > 25 ? "HAWKISH (Neo/Tăng)" : (st.rateBias < -15 ? "DOVISH (Cắt lãi)" : "HOLD / Trung tính"), bold: true }}
+        ];
+        var inner = '<text x="20" y="24" fill="' + T.fg + '" font-size="13.5" font-weight="700">Thanh chiếu Áp lực Lãi suất từ 8 Chỉ số Vĩ mô (-100 Dovish -&gt; +100 Hawkish)</text>';
+        inner += '<rect x="' + (cx - maxB) + '" y="40" width="' + (maxB * 2) + '" height="' + (H - 54) + '" rx="6" fill="' + T.subtle + '" opacity="0.55"/>';
+        inner += '<line x1="' + cx + '" y1="40" x2="' + cx + '" y2="' + (H - 14) + '" stroke="' + T.border + '" stroke-width="1.5"/>';
+        bars.forEach(function (b, i) {{
+          var y = 48 + i * 34;
+          var bw = Math.max(4, (Math.abs(b.val) / 100) * maxB);
+          var col = b.val >= 15 ? T.neg : (b.val <= -15 ? T.pos : T.primary);
+          if (i === 2) col = b.val < -15 ? T.warn : T.pos;
+          var xB = b.val >= 0 ? cx : (cx - bw);
+          inner += '<text x="20" y="' + (y + 15) + '" fill="' + T.fg + '" font-size="' + (b.bold ? "12.5" : "11.5") + '" font-weight="' + (b.bold ? "800" : "600") + '">' + esc(b.label) + '</text>';
+          inner += '<rect x="' + xB + '" y="' + y + '" width="' + bw + '" height="20" rx="5" fill="' + col + '" opacity="' + (b.bold ? "1" : "0.85") + '"/>';
+          inner += '<text x="' + (cx + maxB + 14) + '" y="' + (y + 14) + '" text-anchor="start" fill="' + col + '" font-size="11.2" font-weight="800">' + (b.val >= 0 ? "+" : "") + Math.round(b.val) + ' (' + esc(b.txt) + ')</text>';
+        }});
+        var meterWrap = document.getElementById("wrap-rate-meter");
+        if (meterWrap) meterWrap.innerHTML = svgWrap("svg-rate-meter", W, H, inner, T);
+
+        // Compute implied stock impacts
+        var activeIds = Object.keys(st.implied);
+        var totW = activeIds.reduce(function (a, k) {{ return a + st.implied[k]; }}, 0) || 100;
+        var ranked = getFilteredStocks().map(function (s) {{
+          var sum = 0, top = null;
+          activeIds.forEach(function (id) {{
+            var w = st.implied[id] / 100;
+            var sc = s.scores[id];
+            var contrib = sc.score * w;
+            sum += contrib;
+            if (!top || Math.abs(contrib) > Math.abs(top.c)) top = {{ c: contrib, r: sc.reason, cav: sc.caveat }};
+          }});
+          return {{ st: s, comb: sum / (totW / 100), top: top }};
+        }}).sort(function (a, b) {{ return b.comb - a.comb; }});
+
+        function buildIndRows(list) {{
+          if (!list.length) return '<tr><td colspan="4" style="color:var(--muted);">Không có mã phù hợp bộ lọc.</td></tr>';
+          return list.map(function (r) {{
+            var s = r.st;
+            var cCls = r.comb >= 0.4 ? "imp-p2" : (r.comb <= -0.4 ? "imp-n2" : "imp-0");
+            var evS = s.ev_upside != null ? ((s.ev_upside >= 0 ? "+" : "") + fmtN(s.ev_upside, 1) + "%") : "N/A";
+            return '<tr>' +
+              '<td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a><span class="reg-badge">' + esc(shortReg(s.region)) + '</span><br/><span style="font-size:11px;color:var(--muted);">' + esc(s.category) + '</span></td>' +
+              '<td><span class="imp-pill ' + cCls + '">' + (r.comb >= 0 ? "+" : "") + fmtN(r.comb, 2) + '</span></td>' +
+              '<td><strong>' + (s.score_avg != null ? fmtN(s.score_avg, 1) : "N/A") + '/10</strong><br/><span style="font-size:11px;color:var(--muted);">EV: ' + evS + '</span></td>' +
+              '<td>' + (r.top ? esc(r.top.r) + (r.top.cav ? '<div class="caveat-line"><strong>Lưu ý:</strong> ' + esc(r.top.cav) + '</div>' : '') : '-') + '</td></tr>';
+          }}).join("");
+        }}
+        var topW = ranked.filter(function (r) {{ return r.comb > 0; }}).slice(0, 6);
+        var topL = ranked.filter(function (r) {{ return r.comb < 0; }}).slice(-6).reverse();
+        var wEl = document.getElementById("tbl-ind-win");
+        var lEl = document.getElementById("tbl-ind-lose");
+        if (wEl) wEl.innerHTML = buildIndRows(topW);
+        if (lEl) lEl.innerHTML = buildIndRows(topL);
+      }}
+
+      window.applyIndPreset = function (mode) {{
+        var p = {{}};
+        if (mode === "goldilocks") p = {{ core_pce: 2.1, cpi: 2.3, ppi: 1.8, pmi: 52.0, gdp: 2.3, unemp: 4.1, yc_10_2: 0.55, hy_spread: 330 }};
+        else if (mode === "overheat") p = {{ core_pce: 3.1, cpi: 3.4, ppi: 3.8, pmi: 56.5, gdp: 3.2, unemp: 3.6, yc_10_2: -0.30, hy_spread: 360 }};
+        else if (mode === "stagflation") p = {{ core_pce: 3.4, cpi: 3.9, ppi: 4.6, pmi: 47.0, gdp: 0.8, unemp: 4.6, yc_10_2: 0.10, hy_spread: 520 }};
+        else if (mode === "recession") p = {{ core_pce: 1.7, cpi: 1.8, ppi: 0.2, pmi: 43.0, gdp: -0.4, unemp: 5.4, yc_10_2: 0.85, hy_spread: 720 }};
+        else if (mode === "divergence") p = {{ core_pce: 2.7, cpi: 2.9, ppi: 2.6, pmi: 52.5, gdp: 2.6, unemp: 3.9, yc_10_2: 0.35, hy_spread: 380 }};
+        Object.keys(p).forEach(function (k) {{ indValues[k] = p[k]; }});
+        updateIndicatorViews();
+      }};
+
+      window.pushIndicatorsToMulti = function () {{
+        var st = computeIndicatorState();
+        comboWeights = Object.assign({{}}, st.implied);
+        renderComboControls();
+        renderMultiShock();
+        document.querySelectorAll(".tab-btn").forEach(function (x) {{ x.classList.toggle("active", x.getAttribute("data-tab") === "tab-multi"); }});
+        document.querySelectorAll(".tab-pane").forEach(function (x) {{ x.classList.toggle("active", x.id === "tab-multi"); }});
+      }};
+
       function renderAll() {{
         renderChipPicker();
         renderPortfolioDiag();
         renderSingleScenario();
         renderMultiShock();
         renderHeatmap();
+        updateIndicatorViews();
         bindTips();
       }}
 
@@ -1774,9 +2230,9 @@ def main():
         renderAll();
       }});
       document.getElementById("pick-search").addEventListener("input", renderChipPicker);
-      document.getElementById("filter-text").addEventListener("input", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
-      document.getElementById("filter-sector").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
-      document.getElementById("filter-region").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
+      document.getElementById("filter-text").addEventListener("input", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); updateIndicatorViews(); bindTips(); }});
+      document.getElementById("filter-sector").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); updateIndicatorViews(); bindTips(); }});
+      document.getElementById("filter-region").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); updateIndicatorViews(); bindTips(); }});
       document.querySelectorAll("#sc-buttons .sc-btn").forEach(function (b) {{
         b.addEventListener("click", function () {{
           activeSc = b.getAttribute("data-sc");
@@ -1787,10 +2243,14 @@ def main():
       }});
       document.querySelectorAll(".tab-btn").forEach(function (b) {{
         b.addEventListener("click", function () {{
+          var tid = b.getAttribute("data-tab");
           document.querySelectorAll(".tab-btn").forEach(function (x) {{ x.classList.remove("active"); }});
           document.querySelectorAll(".tab-pane").forEach(function (x) {{ x.classList.remove("active"); }});
           b.classList.add("active");
-          document.getElementById(b.getAttribute("data-tab")).classList.add("active");
+          document.getElementById(tid).classList.add("active");
+          if (tid === "tab-indicators") {{
+            try {{ history.replaceState(null, "", "#indicators"); }} catch (e) {{}}
+          }}
         }});
       }});
       document.getElementById("btn-theme").addEventListener("click", function () {{
@@ -1799,11 +2259,17 @@ def main():
         renderPortfolioDiag();
         renderSingleScenario();
         renderMultiShock();
+        updateIndicatorViews();
         bindTips();
       }});
 
+      initIndicatorControls();
       renderComboControls();
       renderAll();
+      if (rawHash === "indicators") {{
+        document.querySelectorAll(".tab-btn").forEach(function (x) {{ x.classList.toggle("active", x.getAttribute("data-tab") === "tab-indicators"); }});
+        document.querySelectorAll(".tab-pane").forEach(function (x) {{ x.classList.toggle("active", x.id === "tab-indicators"); }});
+      }}
     }})();
   </script>
   <a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>

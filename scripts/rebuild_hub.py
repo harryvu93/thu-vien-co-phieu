@@ -425,6 +425,7 @@ def main():
       <div class="macro-pills">
         <a class="macro-pill" href="./macro/index.html#fed_hike">Fed Tăng Lãi suất</a>
         <a class="macro-pill" href="./macro/index.html#fed_cut">Fed Hạ Lãi suất</a>
+        <a class="macro-pill" style="background:rgba(16,185,129,0.16);color:#10b981;border-color:#10b981;" href="./macro/index.html#indicators">Chỉ số GDP · PCE · PPI · PMI -&gt; Lãi suất</a>
         <a class="macro-pill" href="./macro/index.html#trade_war_tariffs">Thuế quan &amp; Thương chiến</a>
         <a class="macro-pill" href="./macro/index.html#us_elections_policy">Bầu cử &amp; Chính sách Mỹ</a>
         <a class="macro-pill" href="./macro/index.html#inflation_oil_shock">Lạm phát &amp; Giá dầu</a>

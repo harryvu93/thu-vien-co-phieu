@@ -120,6 +120,12 @@ def main():
         mm = json.loads(mm_path.read_text(encoding="utf-8"))
         if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != 135:
             errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])}")
+        inds = mm.get("indicators") or []
+        if len(inds) != 8:
+            errors.append(f"MACRO_INDICATORS_ERR: count={len(inds)}")
+        for ind in inds:
+            if len(ind.get("zones") or []) < 3 or not ind.get("cb_target") or not ind.get("rate_transmission") or not ind.get("pitfall"):
+                errors.append(f"MACRO_IND_FIELDS_ERR({ind.get('id')})")
         for sc in mm.get("scenarios") or []:
             an = sc.get("analysis") or {}
             if (
@@ -150,7 +156,7 @@ def main():
     else:
         mtxt = macro_html_p.read_text(encoding="utf-8")
         check_dashes("macro/index.html", mtxt, errors)
-        for req_m in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-sector-impact', 'wrap-portfolio-stress', 'tvcp_my_portfolio', 'sc-deep-analysis', 'filter-region', 'tbl-neutral']:
+        for req_m in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-sector-impact', 'wrap-portfolio-stress', 'tvcp_my_portfolio', 'sc-deep-analysis', 'filter-region', 'tbl-neutral', 'tab-indicators', 'wrap-rate-meter', 'ind-sliders-grid', 'core_pce']:
             if req_m not in mtxt:
                 errors.append(f"MACRO_HTML_ERR: missing {req_m}")
         for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
