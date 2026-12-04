@@ -110,9 +110,35 @@ def main():
         check_dashes(p.relative_to(ROOT), p.read_text(encoding="utf-8"), errors)
         check_research_json(p, errors)
 
-    for jf in [PROGRESS_PATH, PRICES_PATH, ROOT / "data" / "chat_index.json", ROOT / "assets" / "chatbot.css", ROOT / "assets" / "chatbot.js"]:
+    for jf in [PROGRESS_PATH, PRICES_PATH, ROOT / "data" / "chat_index.json", ROOT / "data" / "macro_matrix.json", ROOT / "assets" / "chatbot.css", ROOT / "assets" / "chatbot.js"]:
         if jf.exists():
             check_dashes(jf.relative_to(ROOT), jf.read_text(encoding="utf-8"), errors)
+
+    # Check Macro Matrix JSON & macro/index.html
+    mm_path = ROOT / "data" / "macro_matrix.json"
+    if mm_path.exists():
+        mm = json.loads(mm_path.read_text(encoding="utf-8"))
+        if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != 135:
+            errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])}")
+        for ms in mm.get("stocks") or []:
+            for sc in mm.get("scenarios") or []:
+                ent = (ms.get("scores") or {}).get(sc["id"])
+                if not ent or not isinstance(ent.get("score"), int) or not (-3 <= ent["score"] <= 3) or not ent.get("reason"):
+                    errors.append(f"MACRO_SCORE_ERR({ms.get('slug')}:{sc['id']})")
+                    break
+
+    macro_html_p = ROOT / "macro" / "index.html"
+    if not macro_html_p.exists():
+        errors.append("MISSING_HTML: macro/index.html")
+    else:
+        mtxt = macro_html_p.read_text(encoding="utf-8")
+        check_dashes("macro/index.html", mtxt, errors)
+        for req_m in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-sector-impact', 'wrap-portfolio-stress', 'tvcp_my_portfolio']:
+            if req_m not in mtxt:
+                errors.append(f"MACRO_HTML_ERR: missing {req_m}")
+        for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
+            if bad in mtxt.lower():
+                errors.append(f"MACRO_CDN_ERR: found {bad}")
 
     # Check Hub HTML
     hub_path = ROOT / "index.html"

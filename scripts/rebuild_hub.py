@@ -356,6 +356,19 @@ def main():
     .wl-chip.done { background:rgba(16,185,129,0.14); color:#059669; border:1px solid rgba(16,185,129,0.35); }
     html.dark .wl-chip.done { color:#34d399; }
     .wl-chip.queued { background:rgba(148,163,184,0.12); color:var(--muted); border:1px solid var(--border); }
+    .btn-macro { background:linear-gradient(135deg,#0284c7,#10b981); color:#ffffff !important; border:none; font-weight:700; text-decoration:none; }
+    .btn-macro:hover { opacity:0.92; text-decoration:none; }
+    .macro-strip {
+      background:var(--bg-card); border:1px solid var(--border); border-radius:14px;
+      padding:14px 18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
+    }
+    .macro-pills { display:flex; flex-wrap:wrap; gap:7px; align-items:center; }
+    .macro-pill {
+      display:inline-flex; align-items:center; gap:5px; padding:5px 10px; border-radius:999px;
+      background:var(--bg-subtle, rgba(148,163,184,0.12)); border:1px solid var(--border);
+      color:var(--fg); font-size:12px; font-weight:700; text-decoration:none;
+    }
+    .macro-pill:hover { border-color:var(--primary, #38bdf8); color:var(--primary, #38bdf8); text-decoration:none; }
     """
 
     prog_json_str = json.dumps(progress, ensure_ascii=False).replace("</", "<\\/")
@@ -385,6 +398,7 @@ def main():
         <span class="brand-title">Thư viện Cổ phiếu 8 Huyền thoại &amp; Form 13F</span>
       </div>
       <div class="top-actions">
+        <a class="btn btn-macro" href="./macro/index.html">Dashboard Vĩ mô &amp; Danh mục</a>
         <span class="chip" id="hdr-count">{done_cnt} / {total_cnt} Công ty Niêm yết ({fmt_vi(pct_done, 1)}%)</span>
         <button class="btn" id="theme-toggle" type="button">Đổi Sáng / Tối</button>
       </div>
@@ -400,6 +414,24 @@ def main():
       <div class="price-sync-bar">
         <span><span class="status-dot live"></span><strong>Cập nhật giá thị trường:</strong> <span id="sync-time">{esc(fetched_cet)}</span> · <span id="sync-count">{done_cnt} mã đang hiển thị</span></span>
         <span>Nguồn: Yahoo Finance (v8/finance/chart) · Tự động đồng bộ khi truy cập</span>
+      </div>
+    </section>
+
+    <section class="macro-strip" id="macro-quick-strip">
+      <div>
+        <strong style="font-size:14.5px;">Dashboard Tác động Vĩ mô &amp; Stress-Test Danh mục (Ray Dalio · 135 Mã)</strong>
+        <div style="font-size:12.5px;color:var(--muted);">Chọn nhanh cú sốc vĩ mô để xem nhóm Cổ phiếu Hưởng lợi vs. Tổn thương, hoặc kiểm tra riêng các mã bạn đang nắm giữ:</div>
+      </div>
+      <div class="macro-pills">
+        <a class="macro-pill" href="./macro/index.html#fed_hike">Fed Tăng Lãi suất</a>
+        <a class="macro-pill" href="./macro/index.html#fed_cut">Fed Hạ Lãi suất</a>
+        <a class="macro-pill" href="./macro/index.html#trade_war_tariffs">Thuế quan &amp; Thương chiến</a>
+        <a class="macro-pill" href="./macro/index.html#us_elections_policy">Bầu cử &amp; Chính sách Mỹ</a>
+        <a class="macro-pill" href="./macro/index.html#inflation_oil_shock">Lạm phát &amp; Giá dầu</a>
+        <a class="macro-pill" href="./macro/index.html#geopolitics_nato">Địa chính trị &amp; NATO</a>
+        <a class="macro-pill" href="./macro/index.html#ai_capex_slowdown">Chững CapEx AI</a>
+        <a class="macro-pill" href="./macro/index.html#credit_recession">Suy thoái &amp; Tín dụng</a>
+        <a class="macro-pill" style="background:rgba(56,189,248,0.16);color:var(--primary,#38bdf8);border-color:var(--primary,#38bdf8);" href="./macro/index.html#portfolio-section">Kiểm tra Danh mục Tôi -&gt;</a>
       </div>
     </section>
 
