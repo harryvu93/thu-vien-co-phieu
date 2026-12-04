@@ -76,8 +76,14 @@ Cơ cấu quản trị kế nhiệm tại BAC đã định hình rõ: Chairman &
 - **#5 Suy giảm Phí Ngân hàng Đầu tư & Giao dịch FICC (Global Markets) (Doanh thu Chu kỳ, P:3/5, I:3/5):** Trong Q3/2026, IB fees giảm -11% về \$1,8B và Global Markets giảm -6% YoY do FICC yếu. *Giám sát:* Mảng GWIM (\$7,1B, +13% YoY) và Consumer Banking (\$11,6B, +4% YoY) tạo nguồn thu ổn định bù đắp.
 - **#6 Rủi ro Cạnh tranh Lãi suất Tiền gửi Từ Fintech & MMF (Cạnh tranh Ngành, P:3/5, I:3/5):** Quỹ thị trường tiền tệ (MMF) giữ lợi suất cao có thể tiếp tục hút tiền gửi nhàn rỗi nếu lãi suất Fed neo cao. *Giám sát:* Mạng lưới 31 quý tăng tài khoản thanh toán cá nhân (checking) và hệ sinh thái Merrill giữ chân dòng tiền tổng thể.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$114,87B (+4,0%) | Biên EBIT 35,3% | LN ròng \$32,44B | EPS \$4,70 | FCF/cp \$4,23
+- **FY2027E (Base):** Doanh thu \$119,12B (+3,7%) | Biên EBIT 35,3% | LN ròng \$33,64B | EPS \$4,80 | FCF/cp \$4,32
+- **FY2028E (Base):** Doanh thu \$123,17B (+3,4%) | Biên EBIT 35,3% | LN ròng \$34,78B | EPS \$4,89 | FCF/cp \$4,40
+- **FY2029E (Base):** Doanh thu \$126,99B (+3,1%) | Biên EBIT 35,3% | LN ròng \$35,86B | EPS \$4,97 | FCF/cp \$4,47
+- **FY2030E (Base):** Doanh thu \$130,58B (+2,8%) | Biên EBIT 35,3% | LN ròng \$36,88B | EPS \$5,04 | FCF/cp \$4,53
+- **Định giá Ngược 2030 tại \$46,74:** Cần giá 2030 đạt \$68,44 (P/E 9,9x, EPS \$6,89, LN \$50,45B vs Base \$36,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +37% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 35,3%):** Giá hợp lý \$54,76 (+15,0%) - Doanh thu 2027E tăng +4,0% lên \$119,46B nhờ NII tăng ~8% như guidance và GWIM tăng trưởng tốt; biên EBIT giữ 35,3% (NOPAT \$33,74B); bội số 11,2x trên 6.900,2M cp (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Lãi suất Cao 2027 & Áp lực Deposit Beta (EBIT 30,0%):** Giá hợp lý \$37,01 (-22,3%) - Fed giữ/tăng lãi suất 2027 làm deposit beta vọt và Global Markets yếu, kéo doanh thu về \$112,00B (-2,5%); biên EBIT co về 30,0% (NOPAT \$26,88B); bội số nén về 9,5x.
 - **Tầng 3 - Suy thoái Tín dụng Mỹ & Tăng Trích lập Nợ xấu (EBIT 24,0%):** Giá hợp lý \$24,60 (-48,3%) - Suy thoái kéo nợ xấu tiêu dùng/thương mại tăng buộc trích lập dự phòng lớn, doanh thu giảm về \$104,00B (-9,5%); biên EBIT hạ về 24,0% (NOPAT \$19,97B); bội số 8,5x (~0,85x P/B).

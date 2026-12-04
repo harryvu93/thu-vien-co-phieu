@@ -75,8 +75,14 @@ Cơ cấu ban điều hành LULU đang ở thời điểm chuyển giao bản l�
 - **#5 Giảm tốc Tăng trưởng tại Trung Quốc Đại lục & Biến động Tỷ giá (Vĩ mô / Địa chính trị, P:3/5, I:3/5):** Trung Quốc chiếm 17% doanh thu nhưng tăng trưởng Q2 FY26 chậm lại rõ (+4% báo cáo, -2% comps theo tiền tệ không đổi) so với mức +29% năm FY25. *Giám sát:* Độ nhận diện thương hiệu cao cấp tại Trung Quốc vẫn vững và kênh RoW (Châu Âu, APAC) còn dư địa mở rộng cửa hàng.
 - **#6 Bẫy Định giá Rẻ Ảo (Forward P/E 12,24x > Trailing 8,54x) (Định giá / Thị trường, P:4/5, I:3/5):** Nếu EPS tiếp tục bị cắt giảm xuống dưới \$8,00 trong năm 2027, bội số Trailing 8,5x sẽ tự động biến mất và giá cổ phiếu có thể kiểm tra lại mục tiêu thấp \$44. *Giám sát:* Duy trì mua lại cổ phiếu chọn lọc ở vùng giá thấp và cắt giảm chi phí SG&A để bảo vệ EPS.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$11,09B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,26B | EPS \$11,97 | FCF/cp \$10,77
+- **FY2027E (Base):** Doanh thu \$11,37B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,30B | EPS \$12,45 | FCF/cp \$11,21
+- **FY2028E (Base):** Doanh thu \$11,65B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,33B | EPS \$12,96 | FCF/cp \$11,66
+- **FY2029E (Base):** Doanh thu \$11,94B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,36B | EPS \$13,48 | FCF/cp \$12,13
+- **FY2030E (Base):** Doanh thu \$12,24B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,39B | EPS \$14,03 | FCF/cp \$12,63
+- **Định giá Ngược 2030 tại \$104,57:** Cần giá 2030 đạt \$153,10 (P/E 11,5x, EPS \$13,31, LN \$1,32B vs Base \$1,39B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch -5%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Ổn định Turnaround (2027E) (EBIT 15,5%):** Giá hợp lý \$112,55 (+8,4%) - Doanh thu giữ nền \$11,09B khi Châu Mỹ ngừng rơi (-1% đến 0%) và Quốc tế bù đắp; biên EBIT chuẩn hóa 15,5% (NOPAT \$1.26B); P/E phục hồi nhẹ về 10,0x trừ \$0,75B nợ ròng trên 105.59M CP.
 - **Tầng 2 - Sốc Kéo dài Suy giảm Bắc Mỹ & Xả Tồn kho (-25% EBIT) (EBIT 11,6%):** Giá hợp lý \$73,44 (-29,2%) - Doanh thu lùi về \$10,50B (cận trên guidance FY26); tồn kho buộc tăng markdowns kéo biên EBIT giảm 25% về 11,6% (NOPAT \$0.90B); bội số 9,5x trừ \$0,75B nợ ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng & Mất Thị phần Nặng (-45% EBIT) (EBIT 8,5%):** Giá hợp lý \$42,18 (-59,4%) - Suy thoái Mỹ cộng cạnh tranh Alo/Vuori đẩy doanh thu về \$9,80B (-11,6%), biên EBIT tụt về 8,5% tương đồng bán lẻ đại trà (NOPAT \$0.61B); bội số 8,5x trừ \$0,75B nợ ròng.

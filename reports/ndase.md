@@ -77,8 +77,14 @@ Nordea là trường hợp độc nhất trong ngành ngân hàng Bắc Âu khi 
 - **#5 Biến động Fair Value LC&I & Rủi ro Tín dụng CRE Xuyên vùng (Tín dụng & Thị trường Vốn, P:2/5, I:4/5):** Biến động lãi suất cuối Q3 làm thu nhập fair value giảm -19% YoY, trong khi danh mục BĐS thương mại (CRE) Bắc Âu vẫn chịu áp lực lãi suất tái cấp vốn. *Giám sát:* Danh mục CRE phân tán đều qua 4 quốc gia phát triển và tỷ lệ tổn thất tín dụng Q3 thực tế chỉ đạt 7 bps (dưới chuẩn 10 bps).
 - **#6 Dư chấn Giám sát Tuân thủ AML Châu Âu (Pháp lý & Tuân thủ, P:1/5, I:3/5):** Dù tòa Copenhagen đã xử nhẹ 155M DKK (10/11/2026) và bác 5/7 cáo buộc, các cơ quan giám sát EU vẫn duy trì chuẩn mực kiểm tra AML nghiêm ngặt. *Giám sát:* Đã trích lập đủ dự phòng cho án phạt Đan Mạch và đầu tư hàng trăm triệu EUR vào hạ tầng tuân thủ suốt thập kỷ qua.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 11,58B EUR (+1,5%) | Biên EBIT 52,8% | LN ròng 4,68B EUR | EPS 15,89 SEK | FCF/cp 14,30 SEK
+- **FY2027E (Base):** Doanh thu 11,77B EUR (+1,6%) | Biên EBIT 51,8% | LN ròng 4,66B EUR | EPS 15,61 SEK | FCF/cp 14,04 SEK
+- **FY2028E (Base):** Doanh thu 11,97B EUR (+1,7%) | Biên EBIT 50,8% | LN ròng 4,65B EUR | EPS 15,33 SEK | FCF/cp 13,80 SEK
+- **FY2029E (Base):** Doanh thu 12,18B EUR (+1,8%) | Biên EBIT 49,8% | LN ròng 4,64B EUR | EPS 15,08 SEK | FCF/cp 13,57 SEK
+- **FY2030E (Base):** Doanh thu 12,41B EUR (+1,9%) | Biên EBIT 48,8% | LN ròng 4,63B EUR | EPS 14,83 SEK | FCF/cp 13,35 SEK
+- **Định giá Ngược 2030 tại 180,75 SEK:** Cần giá 2030 đạt 264,64 SEK (P/E 12,4x, EPS 21,31 SEK, LN 6,66B EUR vs Base 4,63B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +44% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 52,8%):** Giá hợp lý 201,56 SEK (+10,9%) - Doanh thu FY27E tăng +1,5% lên €11,75B nhờ Wealth Management (€509B AuM); biên EBIT giữ 52,8% (thuế 23,5%, NOPAT €4,75B); P/E 12,5x quy đổi tỷ giá 11,53 SEK/EUR trên 3.393,8M CP, net_cash_b = 0.
 - **Tầng 2 - Hoãn Buyback kéo dài & Nén NIM (EBIT 47,5%):** Giá hợp lý 158,31 SEK (-12,9%) - ECB siết REA buộc hoãn buyback hết 2027 và lãi suất giảm kéo doanh thu về €11,15B (-3,7%); biên EBIT nén về 47,5% (NOPAT €4,05B); bội số 11,5x quy đổi SEK.
 - **Tầng 3 - Sốc Tín dụng CRE Bắc Âu & Suy thoái (EBIT 41,0%):** Giá hợp lý 121,91 SEK (-32,9%) - Suy thoái toàn vùng Bắc Âu kéo doanh thu về €10,40B (-10,2%) và trích lập dự phòng CRE tăng lên 30-40 bps ép biên EBIT còn 41,0% (NOPAT €3,26B); bội số phòng thủ 11,0x.

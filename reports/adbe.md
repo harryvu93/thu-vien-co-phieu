@@ -76,8 +76,14 @@ Shantanu Narayen (61 tuổi, Chủ tịch & CEO, tổng thù lao \$5,80 triệu)
 - **#5 Khoảng trống lãnh đạo CFO & Niềm tin nội bộ thấp (Quản trị Doanh nghiệp, P:3/5, I:3/5):** CFO Dan Durn rời đi để lại vị trí tạm quyền kéo dài; sở hữu nội bộ chỉ 0,26% và CEO tiếp tục bán cổ phiếu theo Form 4 trong năm 2026. *Giám sát:* Áp lực từ cổ đông định chế (87,6%) buộc HĐQT sớm bổ nhiệm CFO chính thức giàu kinh nghiệm phần mềm AI và duy trì kỷ luật buyback.
 - **#6 Rủi ro suy giảm ngân sách Marketing doanh nghiệp theo chu kỳ vĩ mô (Vĩ mô / Chu kỳ, P:2/5, I:3/5):** Kinh tế Mỹ/Châu Âu giảm tốc sẽ khiến các tập đoàn trì hoãn dự án Experience Cloud, kéo RPO (+8% YoY) tiếp tục giảm tốc. *Giám sát:* Gần 97% doanh thu là thuê bao định kỳ và Document Cloud (BP&C +16% YoY) mang tính thiết yếu cao, giảm độ nhạy chu kỳ.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$25,97B (+8,5%) | Biên EBIT 34,5% | LN ròng \$7,17B | EPS \$18,42 | FCF/cp \$16,57
+- **FY2027E (Base):** Doanh thu \$27,84B (+7,2%) | Biên EBIT 34,5% | LN ròng \$7,68B | EPS \$20,04 | FCF/cp \$18,04
+- **FY2028E (Base):** Doanh thu \$29,48B (+5,9%) | Biên EBIT 34,5% | LN ròng \$8,14B | EPS \$21,55 | FCF/cp \$19,39
+- **FY2029E (Base):** Doanh thu \$30,84B (+4,6%) | Biên EBIT 34,5% | LN ròng \$8,51B | EPS \$22,88 | FCF/cp \$20,60
+- **FY2030E (Base):** Doanh thu \$31,90B (+3,4%) | Biên EBIT 34,5% | LN ròng \$8,80B | EPS \$24,03 | FCF/cp \$21,63
+- **Định giá Ngược 2030 tại \$224,51:** Cần giá 2030 đạt \$328,71 (P/E 12,4x, EPS \$26,47, LN \$9,70B vs Base \$8,80B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +10%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY26-27) (EBIT 34,5%):** Giá hợp lý \$245,68 (+12,9%) - Doanh thu giữ nền TTM \$25,97B (trước đà tăng FY27), biên EBIT chuẩn hóa 34,5%, thuế 20% (NOPAT \$7,17B), P/E mục tiêu 13,5x trừ \$1,15B nợ ròng trên 389,2M CP.
 - **Tầng 2 - Sốc Nén Biên AI & Rời ghế SMB (-25% EBIT) (EBIT 25,9%):** Giá hợp lý \$141,31 (-35,1%) - Doanh thu giảm -6% về \$24,41B do mất thị phần SMB, chi phí GPU và chiến tranh giá ép biên EBIT giảm 25% về 25,9% (NOPAT \$5,06B), P/E nén 18% về 11,1x trừ \$1,15B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Gián đoạn GenAI Nặng (-45% EBIT) (EBIT 19,0%):** Giá hợp lý \$78,93 (-63,7%) - Cú sốc cầu + AI thay thế diện rộng làm doanh thu giảm -15% về \$22,07B, biên EBIT lùi 45% về 19,0% (NOPAT \$3,35B), P/E phòng thủ 9,5x trừ \$1,15B nợ ròng.

@@ -77,8 +77,14 @@ Ban điều hành dày dạn bậc nhất ngành hàng không gồm Group CEO Mi
 - **#5 Tỷ giá EUR/USD & Hạn chế quyền biểu quyết ADR ngoài EU (Tài chính & Quản trị, P:3/5, I:2/5):** BCTC bằng EUR trong khi ADR định giá bằng USD và chi phí máy bay/nhiên liệu neo theo USD; nhà đầu tư ngoài EU bị hạn chế quyền biểu quyết. *Giám sát:* Duy trì quỹ tiền mặt lớn bằng cả EUR/USD để tự nhiên cân bằng dòng tiền mua sắm tàu bay và phòng hộ FX định kỳ.
 - **#6 Đình công nhân sự & Rủi ro chuyển giao thế hệ lãnh đạo sau 2028 (Vận hành & Nhân sự, P:2/5, I:3/5):** Rủi ro gián đoạn lịch bay mùa cao điểm tại các căn cứ châu Âu nếu đàm phán công đoàn phi công/tiếp viên căng thẳng. *Giám sát:* Hợp đồng lao động ổn định hậu đại dịch, gia hạn Michael O'Leary đến 07/2028 và chuẩn bị lớp kế cận kỳ cựu (Edward Wilson, Neil Sorahan).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 15,81B EUR (+6,0%) | Biên EBIT 13,0% | LN ròng 1,80B EUR | EPS \$3,66 | FCF/cp \$3,30
+- **FY2027E (Base):** Doanh thu 16,65B EUR (+5,3%) | Biên EBIT 13,0% | LN ròng 1,89B EUR | EPS \$3,80 | FCF/cp \$3,42
+- **FY2028E (Base):** Doanh thu 17,41B EUR (+4,6%) | Biên EBIT 13,0% | LN ròng 1,98B EUR | EPS \$3,92 | FCF/cp \$3,52
+- **FY2029E (Base):** Doanh thu 18,09B EUR (+3,9%) | Biên EBIT 13,0% | LN ròng 2,06B EUR | EPS \$4,01 | FCF/cp \$3,61
+- **FY2030E (Base):** Doanh thu 18,68B EUR (+3,3%) | Biên EBIT 13,0% | LN ròng 2,13B EUR | EPS \$4,08 | FCF/cp \$3,67
+- **Định giá Ngược 2030 tại \$56,31:** Cần giá 2030 đạt \$82,44 (P/E 13,8x, EPS \$5,97, LN 3,11B EUR vs Base 2,13B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E-FY28E Ổn định & Nhận MAX-10) (EBIT 13,0%):** Giá hợp lý \$62,28 (+11,3%) - Doanh thu mở rộng +6,0% lên €16,76B nhờ nhận 16 chiếc MAX-10 đầu năm 2027; biên EBIT 13,0% (thuế 12,5%, NOPAT €1.91B); bội số 15,0x EV/NOPAT cộng €1,98B tiền mặt ròng trên 517,92M ADR (FX 1,055 USD/EUR).
 - **Tầng 2 - Sốc Nhiên liệu Đáo hạn Hedge & Nén Giá vé (EBIT 10,0%):** Giá hợp lý \$43,48 (-22,3%) - Doanh thu đi ngang €15,81B khi tăng trưởng khách chậm lại; giá jet fuel neo cao kéo biên EBIT về 10,0% (NOPAT €1.38B); bội số chiết khấu về 14,0x cộng €1,98B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Châu Âu + Đóng băng Giao Boeing MAX-10 (EBIT 7,5%):** Giá hợp lý \$28,60 (-48,9%) - Cầu du lịch châu Âu suy giảm kéo doanh thu xuống €14,70B (-7,0% vs TTM); biên EBIT nén về 7,5% (NOPAT €0.96B); bội số phòng thủ 12,5x cộng €1,98B tiền mặt ròng.

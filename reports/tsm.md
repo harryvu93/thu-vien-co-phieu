@@ -79,8 +79,14 @@ Văn hóa quản trị kỹ trị mẫu mực kế thừa từ nhà sáng lập 
 - **#5 Phụ thuộc Độc nguồn Thiết bị EUV (ASML) & Nút thắt Điện/Nước (Chuỗi cung ứng & Hạ tầng, P:3/5, I:3/5):** Lộ trình N2/A16 phụ thuộc 100% nguồn cung máy quang khắc EUV/High-NA EUV và ổn định lưới điện Đài Loan. *Giám sát:* Ký hợp đồng cung ứng thiết bị đa năm và đầu tư hạ tầng điện năng lượng tái tạo/dự phòng tại các khu công nghệ.
 - **#6 Biến động Tỷ giá USD/TWD & Rủi ro Cạnh tranh Dài hạn (Tài chính & Cạnh tranh, P:3/5, I:3/5):** Doanh thu thu bằng USD nhưng báo cáo bằng TWD; Samsung/Intel nỗ lực giành đơn hàng từ khách hàng muốn tìm nguồn dự phòng. *Giám sát:* Duy trì khoảng cách yield vượt trội trên N2/A16 và vị thế trung lập không cạnh tranh thiết kế chip với khách hàng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 4,94T TWD (+21,0%) | Biên EBIT 56,0% | LN ròng 2,35T TWD | EPS \$13,98 | FCF/cp \$12,58
+- **FY2027E (Base):** Doanh thu 5,81T TWD (+17,4%) | Biên EBIT 55,0% | LN ròng 2,71T TWD | EPS \$16,37 | FCF/cp \$14,73
+- **FY2028E (Base):** Doanh thu 6,61T TWD (+13,9%) | Biên EBIT 54,0% | LN ròng 3,04T TWD | EPS \$18,58 | FCF/cp \$16,72
+- **FY2029E (Base):** Doanh thu 7,30T TWD (+10,3%) | Biên EBIT 53,0% | LN ròng 3,29T TWD | EPS \$20,42 | FCF/cp \$18,38
+- **FY2030E (Base):** Doanh thu 7,81T TWD (+7,1%) | Biên EBIT 52,0% | LN ròng 3,45T TWD | EPS \$21,79 | FCF/cp \$19,61
+- **Định giá Ngược 2030 tại \$356,71:** Cần giá 2030 đạt \$522,26 (P/E 22,1x, EPS \$23,65, LN 3,75T TWD vs Base 3,45T TWD). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +9%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 56,0%):** Giá hợp lý \$423,42 (+12,9%) - Doanh thu 2027E tăng +21% lên 5.983,2B TWD nhờ N2 và CoWoS; biên EBIT 56,0%, thuế 15,0% (NOPAT 2.848,0B TWD); 24,0x EV/NOPAT cộng tiền ròng 2.947,2B TWD quy đổi tỷ giá 0,0308 trên 5.186,5M ADR.
 - **Tầng 2 - Pha loãng Fab Ngoại & Thuế quan Mỹ (EBIT 48,0%):** Giá hợp lý \$242,23 (-35,4%) - Tăng trưởng chậm lại còn 5.300,0B TWD (+7,2% vs TTM); chi phí Arizona + thuế quan kéo biên EBIT giảm 800 bps về 48,0% (NOPAT 2.162,4B TWD); bội số nén về 17,5x cộng tiền ròng 2.947,2B TWD.
 - **Tầng 3 - Sốc Địa chính trị & Hạ nhiệt AI (EBIT 40,0%):** Giá hợp lý \$137,44 (-63,4%) - Cú sốc căng thẳng thương mại/cầu kéo doanh thu lùi về 4.400,0B TWD (-11% vs TTM) và biên EBIT về 40,0% (NOPAT 1.496,0B TWD); bội số chiết khấu địa chính trị 13,5x cộng tiền ròng 2.947,2B TWD.

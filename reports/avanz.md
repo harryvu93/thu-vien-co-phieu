@@ -76,8 +76,14 @@ Tuân thủ khung kiểm toán Section 9, bẫy phân tích phổ biến nhất 
 - **#5 Cạnh tranh Gay gắt từ Nordnet & Ngân hàng Truyền thống Số hóa (Cạnh tranh, P:3/5, I:3/5):** Nordnet bám đuổi quyết liệt ở phân khúc khách hàng giao dịch tích cực và có sẵn độ phủ toàn Bắc Âu, hạn chế dư địa tăng phí môi giới của Avanza. *Giám sát:* Chi phí vận hành siêu thấp (C/I 28,2%, chỉ 812 nhân viên) và trải nghiệm người dùng số 1 Thụy Điển giữ chân khách hàng ISK/hưu trí rất hiệu quả.
 - **#6 Rủi ro Gián đoạn Hạ tầng IT & Giám sát Pháp lý Tài chính (Vận hành / Pháp lý, P:2/5, I:4/5):** Bất kỳ sự cố sập hệ thống giao dịch trong giờ cao điểm hoặc chế tài từ Finansinspektionen đều gây tổn hại trực tiếp tới uy tín thương hiệu tiết kiệm quốc dân. *Giám sát:* Liên tục nâng cấp hạ tầng đám mây và an ninh mạng dưới sự điều hành của CTO Fredrik Broman với tỷ suất đầu tư công nghệ ổn định.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 5,53B SEK (+6,0%) | Biên EBIT 56,0% | LN ròng 2,46B SEK | EPS 15,54 SEK | FCF/cp 13,99 SEK
+- **FY2027E (Base):** Doanh thu 5,83B SEK (+5,4%) | Biên EBIT 55,0% | LN ròng 2,55B SEK | EPS 15,85 SEK | FCF/cp 14,27 SEK
+- **FY2028E (Base):** Doanh thu 6,11B SEK (+4,8%) | Biên EBIT 54,0% | LN ròng 2,62B SEK | EPS 16,07 SEK | FCF/cp 14,46 SEK
+- **FY2029E (Base):** Doanh thu 6,36B SEK (+4,2%) | Biên EBIT 53,0% | LN ròng 2,68B SEK | EPS 16,19 SEK | FCF/cp 14,57 SEK
+- **FY2030E (Base):** Doanh thu 6,60B SEK (+3,7%) | Biên EBIT 52,0% | LN ròng 2,72B SEK | EPS 16,22 SEK | FCF/cp 14,60 SEK
+- **Định giá Ngược 2030 tại 381,40 SEK:** Cần giá 2030 đạt 558,41 SEK (P/E 23,0x, EPS 24,28 SEK, LN 4,08B SEK vs Base 2,72B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case Hậu Đỉnh NII) (EBIT 56,0%):** Giá hợp lý 388,57 SEK (+1,7%) - Doanh thu nền 5,53 tỷ SEK, biên EBIT chuẩn hóa về 56,0% (từ 62,85% TTM do NII hạ nhiệt & chi phí Đan Mạch), thuế 20,6% (NOPAT 2,46 tỷ SEK), P/E mục tiêu 25,0x trên 158,2 triệu CP.
 - **Tầng 2 - Sốc Giao dịch Trầm lắng & Nén NII (-18% EBIT) (EBIT 45,9%):** Giá hợp lý 240,37 SEK (-37,1%) - Thị trường đi ngang kéo doanh thu giảm -8% về 5,09 tỷ SEK, mất đòn bẩy NII khiến biên EBIT giảm 18% về 45,9% (NOPAT 1,86 tỷ SEK), thị trường tái định giá P/E về 20,5x.
 - **Tầng 3 - Thị trường Giá xuống Kéo dài & Đội vốn Đan Mạch (-32% EBIT) (EBIT 38,1%):** Giá hợp lý 147,33 SEK (-61,5%) - AUM giảm giá và giao dịch đóng băng làm doanh thu giảm -18% về 4,53 tỷ SEK, chi phí mở rộng Đan Mạch & IT kéo biên EBIT giảm 32% về 38,1% (NOPAT 1,37 tỷ SEK), P/E 17,0x.

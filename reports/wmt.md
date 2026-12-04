@@ -74,8 +74,14 @@ Quản trị của Walmart nổi bật với cấu trúc sở hữu gia đình W
 - **#5 Biến động Thị trường Quốc tế & Thực thi IPO PhonePe (Địa lý & M&A, P:3/5, I:3/5):** Chi phí SBC phi tiền mặt tại PhonePe, cạnh tranh thương mại nhanh tại Ấn Độ và biến động tỷ giá Mỹ Latinh có thể làm nhiễu lợi nhuận ròng. *Giám sát:* Tái cấu trúc ban điều hành Flipkart dưới thời Rohit Bhagat và tách dần hoạt động tín dụng PhonePe chuẩn bị IPO.
 - **#6 Áp lực Lương Nhân sự & Quy định Giá Dược phẩm (Vận hành & Pháp lý, P:3/5, I:2/5):** Quy định giá thuốc tối đa đã kéo giảm ~70 bps SSSG tại Walmart U.S. trong Q3 FY27, bên cạnh chi phí lương cho 2,1 triệu nhân viên. *Giám sát:* Tự động hóa kho bãi và nâng cao năng suất bán hàng đa kênh giúp bù đắp áp lực chi phí lao động.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$745,18B (+5,2%) | Biên EBIT 4,4% | LN ròng \$24,75B | EPS \$3,13 | FCF/cp \$2,81
+- **FY2027E (Base):** Doanh thu \$780,35B (+4,7%) | Biên EBIT 6,8% | LN ròng \$40,06B | EPS \$5,06 | FCF/cp \$4,55
+- **FY2028E (Base):** Doanh thu \$813,44B (+4,2%) | Biên EBIT 9,2% | LN ròng \$56,50B | EPS \$7,14 | FCF/cp \$6,42
+- **FY2029E (Base):** Doanh thu \$844,02B (+3,8%) | Biên EBIT 11,6% | LN ròng \$73,92B | EPS \$9,34 | FCF/cp \$8,40
+- **FY2030E (Base):** Doanh thu \$872,11B (+3,3%) | Biên EBIT 14,0% | LN ròng \$92,18B | EPS \$11,64 | FCF/cp \$10,48
+- **Định giá Ngược 2030 tại \$128,10:** Cần giá 2030 đạt \$187,55 (P/E 32,2x, EPS \$5,82, LN \$46,12B vs Base \$92,18B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 50% mức dự phóng Base Case (\$92,18B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (Theo Target P/E 35x & EBIT 4,4%) (EBIT 4,4%):** Giá hợp lý \$106,38 (-15,6%) - Doanh thu tăng +5,2% lên \$783,93B, biên EBIT mở rộng lên 4,4% (NOPAT \$26,04B) nhờ quảng cáo & tự động hóa; áp dụng bội số mục tiêu 35,0x trừ nợ ròng \$69,10B trên 7.918,5M cp.
 - **Tầng 2 - Thuế quan Ép Biên & Quảng cáo Chậm lại (EBIT 3,7%):** Giá hợp lý \$59,15 (-53,1%) - Doanh thu đi ngang \$740,00B, biên EBIT lùi về 3,7% (NOPAT \$20,67B) do hấp thụ thuế quan và chi phí giao hàng; bội số nén về 26,0x trừ nợ ròng \$69,10B.
 - **Tầng 3 - Suy thoái Vĩ mô & Chiến tranh Giá Bán lẻ (EBIT 3,0%):** Giá hợp lý \$31,89 (-74,7%) - Suy thoái kéo doanh thu về \$710,00B, biên EBIT nén về 3,0% (NOPAT \$16,08B) khi phải giảm giá sâu bảo vệ lưu lượng; bội số phòng thủ 20,0x trừ nợ ròng \$69,10B.

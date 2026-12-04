@@ -577,6 +577,38 @@
 
     html.dark { color-scheme: dark; }
   </style>
+<!-- NVDA_MODULES_CSS_START -->
+<style id="nvda-v3-module-css">
+  .nvda-v3-module { margin: 18px 0; }
+  .nvda-v3-module h3 { margin: 20px 0 10px; font-size: 16.5px; color: var(--fg, #f8fafc); }
+  .nvda-v3-module .table-wrap { overflow-x: auto; border: 1px solid var(--border, #334155); border-radius: 10px; margin: 12px 0 16px; }
+  .nvda-v3-module table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+  .nvda-v3-module thead { background: var(--bg-subtle, #1e293b); border-bottom: 1px solid var(--border-strong, #334155); }
+  .nvda-v3-module th, .nvda-v3-module td { padding: 9px 12px; border-bottom: 1px solid var(--border, #1e293b); vertical-align: top; }
+  .nvda-v3-module tbody tr:last-child td { border-bottom: none; }
+  .nvda-v3-module .row-highlight { background: rgba(56, 189, 248, 0.14); font-weight: 600; }
+  .nvda-v3-module .text-pos { color: #10b981; font-weight: 600; }
+  .nvda-v3-module .text-neg { color: #ef4444; font-weight: 600; }
+  .nvda-v3-module .callout-warn { border-left: 4px solid #f59e0b; background: rgba(245, 158, 11, 0.12); border-radius: 8px; padding: 14px 16px; margin: 12px 0 16px; font-size: 14px; }
+  .nvda-v3-module .diagram-box { margin: 16px 0; border: 1px solid var(--border-strong, #334155); border-radius: 12px; padding: 15px; background: var(--bg-subtle, #1e293b); }
+  .nvda-v3-module .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+  .nvda-v3-module .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: #38bdf8; }
+  .nvda-v3-module .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; color: var(--fg, #f8fafc); }
+  .nvda-v3-module .actions { display: flex; gap: 8px; flex-wrap: wrap; }
+  .nvda-v3-module .btn { border: 1px solid var(--border-strong, #334155); background: var(--bg-card, #0f172a); color: var(--fg, #f8fafc); padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer; }
+  .nvda-v3-module .btn-primary { background: #38bdf8; border-color: #38bdf8; color: #020617; }
+  .nvda-v3-module .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+  html:not(.dark) .nvda-v3-module .row-highlight { background: #e0f2fe; }
+  html:not(.dark) .nvda-v3-module .text-pos { color: #059669; }
+  html:not(.dark) .nvda-v3-module .text-neg { color: #dc2626; }
+  html:not(.dark) .nvda-v3-module .diagram-tag { color: #0284c7; }
+  html:not(.dark) .nvda-v3-module .diagram-box { background: #f1f5f9; border-color: #cbd5e1; }
+  html:not(.dark) .nvda-v3-module .diagram-title { color: #0f172a; }
+  html:not(.dark) .nvda-v3-module .btn { background: #ffffff; color: #0f172a; border-color: #cbd5e1; }
+  html:not(.dark) .nvda-v3-module .btn-primary { background: #0284c7; border-color: #0284c7; color: #ffffff; }
+  @media print { .nvda-v3-module .actions { display: none !important; } }
+</style>
+<!-- NVDA_MODULES_CSS_END -->
 </head>
 <body>
   <div id="tooltip"></div>
@@ -836,6 +868,25 @@
           </div>
           <div id="wrap-d4" class="svg-container"></div>
         </div>
+      <!-- NVDA_SANKEY_MODULE_START -->
+<div class="nvda-v3-module" id="nvda-sankey-box">
+  <h3>Bức tranh Dòng chảy Báo cáo Thu nhập Hợp nhất (Chuẩn NVDA Sankey)</h3>
+  <ul><li><strong>Giá vốn &amp; Lợi nhuận Gộp:</strong> Giá vốn hàng bán TTM khoảng <strong>$22,13B</strong> (59,9% doanh thu), tạo ra <strong>$14,83B</strong> lợi nhuận gộp (biên gộp <strong>40,1%</strong>).</li><li><strong>Đòn bẩy Chi phí Hoạt động &amp; EBIT:</strong> Chi phí vận hành (R&amp;D, SG&amp;A) ước tính <strong>$8,29B</strong>, đưa EBIT hoạt động đạt <strong>$6,54B</strong> (biên hoạt động <strong>17,7%</strong>).</li><li><strong>Lợi nhuận Ròng &amp; Chuyển hóa Tiền mặt:</strong> Lợi nhuận ròng GAAP TTM đạt <strong>$5,01B</strong> (biên ròng <strong>13,6%</strong>); Dòng tiền Tự do (FCF) TTM đạt <strong>$2,04B</strong> (biên FCF <strong>5,5%</strong>).</li></ul>
+  <div class="diagram-box">
+    <div class="diagram-head">
+      <div>
+        <div class="diagram-tag">Sơ đồ Dòng chảy Tài chính (Chuẩn NVDA Sankey)</div>
+        <h4 class="diagram-title">Dòng chảy Sankey Báo cáo Thu nhập Hợp nhất ABB (USD)</h4>
+      </div>
+      <div class="actions">
+        <button class="btn" onclick="exportSVG('svg-nvda-sankey','abb-sankey.svg')" type="button">Tải SVG</button>
+        <button class="btn btn-primary" onclick="exportPNG('svg-nvda-sankey','abb-sankey.png')" type="button">Xuất PNG 2x</button>
+      </div>
+    </div>
+    <div class="svg-container" id="wrap-nvda-sankey"></div>
+  </div>
+</div>
+<!-- NVDA_SANKEY_MODULE_END -->
       </section>
 
       <!-- SECTION 4: GOVERNANCE, LEADERSHIP & CAPITAL ALLOCATION -->
@@ -1051,6 +1102,56 @@
       <!-- SECTION 6B: SCENARIO ANALYSIS & EXPECTED VALUE -->
       <section id="sec-scenarios" class="section-card">
         <h2>6B. Phân tích Kịch bản Bear / Base / Bull Case, Giá trị Kỳ vọng (EV) &amp; Vùng Giải ngân</h2>
+<!-- NVDA_FUTURE_VAL_MODULE_START -->
+<div class="nvda-v3-module" id="nvda-future-val-box">
+
+        <h3>9.1. Dự phóng Kịch bản Cơ sở 5 Năm (FY2026E - FY2030E)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ tiêu Dự phóng (USD / SEK)</th><th>FY2026E</th><th>FY2027E</th><th>FY2028E</th><th>FY2029E</th><th>FY2030E</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu Hợp nhất</strong></td><td>$36,96B</td><td><strong>$41,40B</strong></td><td>$45,41B</td><td>$48,77B</td><td><strong>$51,37B</strong></td></tr>
+              <tr><td><strong>Tăng trưởng Doanh thu</strong></td><td class="text-pos">+14,3%</td><td class="text-pos">+12,0%</td><td class="text-pos">+9,7%</td><td class="text-pos">+7,4%</td><td class="text-pos">+5,3%</td></tr>
+              <tr><td><strong>Biên EBIT Dự phóng</strong></td><td>17,7%</td><td>17,7%</td><td>17,7%</td><td>17,7%</td><td>17,7%</td></tr>
+              <tr><td><strong>Lợi nhuận Ròng (NOPAT / Chuẩn hóa)</strong></td><td>$5,36B</td><td><strong>$6,01B</strong></td><td>$6,59B</td><td>$7,07B</td><td><strong>$7,45B</strong></td></tr>
+              <tr><td><strong>Số Cổ phiếu Pha loãng Ước tính</strong></td><td>1,80B</td><td>1,78B</td><td>1,75B</td><td>1,72B</td><td>1,70B</td></tr>
+              <tr class="row-highlight"><td>EPS Dự phóng (SEK)</td><td><strong>32,49 SEK</strong></td><td><strong>36,95 SEK</strong></td><td><strong>41,15 SEK</strong></td><td><strong>44,87 SEK</strong></td><td><strong>47,98 SEK</strong></td></tr>
+              <tr><td><strong>Dòng tiền Tự do (FCF / cp)</strong></td><td>29,24 SEK</td><td>33,25 SEK</td><td>37,03 SEK</td><td>40,38 SEK</td><td>43,18 SEK</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>9.2. Phân bổ 3 Kịch bản Xác suất &amp; Định giá Ngược đến Năm 2030</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kịch bản (Trọng số)</th><th>EPS FY27E</th><th>P/E 12T</th><th>Mục tiêu 12 Tháng</th><th>LN Ròng 2030E</th><th>Giá cuối 2030E</th><th>Giá trị Hợp lý Hôm nay (Chiết khấu 10%/năm)</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Bear (25%)</strong></td><td>30,30 SEK</td><td>22,8x</td><td class="text-neg"><strong>690,00 SEK (-19,7%)</strong></td><td>$4,62B</td><td>904,78 SEK</td><td class="text-neg"><strong>617,98 SEK (-28,1%)</strong></td></tr><tr class="row-highlight"><td><strong>Base (50%)</strong></td><td>36,95 SEK</td><td>26,9x</td><td class="text-pos"><strong>995,00 SEK (+15,8%)</strong></td><td>$7,45B</td><td>1.418,18 SEK</td><td class="text-pos"><strong>968,64 SEK (+12,8%)</strong></td></tr><tr><td><strong>Bull (25%)</strong></td><td>43,60 SEK</td><td>27,1x</td><td class="text-pos"><strong>1.180,00 SEK (+37,4%)</strong></td><td>$10,28B</td><td>1.816,41 SEK</td><td class="text-pos"><strong>1.240,63 SEK (+44,4%)</strong></td></tr><tr><td><strong>Kỳ vọng Xác suất (100%)</strong></td><td>-</td><td>-</td><td class="text-pos"><strong>965,00 SEK (+12,3%)</strong></td><td>$7,45B</td><td>-</td><td class="text-pos"><strong>948,97 SEK (+10,5%)</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Góc nhìn Định giá Ngược tại 859,00 SEK:</strong> Để đạt tỷ suất sinh lời 10%/năm tới cuối 2030 (giá cần đạt <strong>1.257,66 SEK</strong> tại P/E cuối kỳ <strong>30,1x</strong>), thị giá hiện tại đang ngầm định EPS năm 2030 ở mức <strong>41,81 SEK</strong> (tương đương <strong>$6,49B</strong> lợi nhuận ròng, so với Base Case <strong>$7,45B</strong>). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 87% mức dự phóng Base Case ($7,45B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Định giá Tương lai 2026-2030</div>
+              <h4 class="diagram-title">Quỹ đạo Giá 2026-2030 &amp; Thác Kiểm tra Sức chịu đựng 3 Lớp (ABB)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-future-val','abb-future-valuation.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-future-val','abb-future-valuation.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-future-val"></div>
+        </div>
+    
+</div>
+<!-- NVDA_FUTURE_VAL_MODULE_END -->
+
         <p>
           Đánh giá phân phối xác suất 12-18 tháng cho <code>ABB.ST</code> / <code>ABBN.SW</code> so với <strong>thị giá tham chiếu live 874,20 SEK / 71,66 CHF</strong> (cập nhật 03/12/2026 16:51 CET; giá nền đóng cửa trước đó 869,40 SEK / 71,00 CHF). Khung kịch bản kết hợp khả năng thực thi lượng backlog kỷ lục $32,3B, giải pháp xử lý mảng Robotics sau lệnh chặn của Trung Quốc với SoftBank và tác động tích hợp thương vụ Rotork (~$5,5B).
         </p>
@@ -2026,5 +2127,400 @@
 <link rel="stylesheet" href="../assets/chatbot.css?v=1" />
 <script src="../assets/chatbot.js?v=1" data-root=".." data-slug="abb" defer></script>
 <!-- CHATBOT_WIDGET_END -->
+<!-- NVDA_MODULES_JS_START -->
+<script>
+(function () {
+  var S = {"symbol": "ABB", "finCur": "USD", "mode": "corporate", "revB": 36.962, "gpB": 14.83, "ebitB": 6.537, "niB": 5.009, "fcfB": 2.044, "gmPct": 40.1, "omPct": 17.7, "nmPct": 13.6, "fcfPct": 5.5, "segments": [{"name": "Electrification (Crown Jew", "valB": 20.124, "pct": "54,4%", "yoy": "+21% YoY", "sub": "Biên Op EBITA 25,6%"}, {"name": "Motion", "valB": 8.604, "pct": "23,3%", "yoy": "+11% YoY", "sub": "Biên Op EBITA 19,1%"}, {"name": "Process Automation", "valB": 7.865, "pct": "21,3%", "yoy": "+1% đơn hàng", "sub": "Q3 ~$2,11B đơn"}, {"name": "Khác / Corporate", "valB": 0.369, "pct": "1,0%", "yoy": "Hợp nhất", "sub": "Loại trừ Robotics tách bán"}]};
+  var F = {"symbol": "ABB", "currency": "SEK", "curPrice": 859.0, "w52Low": 665.0, "ev12m": 965.0, "pBear12m": 690.0, "pBase12m": 995.0, "pBull12m": 1180.0, "pBase30": 1418.18, "pBull30": 1816.41, "stressFloor": 469.74, "stressTitle": "2. Thác Kiểm tra Sức chịu đựng 3 Lớp (EPS FY2027E)", "stressMode": "eps", "stressSteps": [{"label": "Base 27E", "v0": 0.0, "v1": 36.95, "valStr": "36,95 SEK", "sub": "P/E 23,2x", "kind": "base"}, {"label": "A. Chậm Cầu", "v0": 34.73, "v1": 36.95, "valStr": "-2,22 SEK", "sub": "-6% DT", "kind": "warn"}, {"label": "B. Nén Biên", "v0": 27.34, "v1": 34.73, "valStr": "-7,39 SEK", "sub": "-25% EBIT", "kind": "neg"}, {"label": "C. Sốc Vĩ mô", "v0": 19.95, "v1": 27.34, "valStr": "-7,39 SEK", "sub": "-45% EBIT", "kind": "neg"}, {"label": "EPS Sạch", "v0": 0.0, "v1": 19.95, "valStr": "19,95 SEK", "sub": "P/E 43,1x", "kind": "pos"}], "bottomKpis": [{"k": "Kỳ vọng Xác suất (25/50/25)", "v": "965,00 SEK (+12,3%)", "s": "LN 2030 xác suất $7,45B | PV 948,97 SEK", "tone": "pos"}, {"k": "Mục tiêu Base Case 2030E", "v": "1.418,18 SEK (+65%)", "s": "LN 2030E $7,45B · Exit P/E 30,1x", "tone": "primary"}, {"k": "Định giá Ngược tại 859,00 SEK", "v": "EPS 30E 41,81 SEK", "s": "Đòi hỏi LN 2030 $6,49B (10%/năm)", "tone": "warn"}, {"k": "Vùng Sàn Stress Test Tầng 3", "v": "469,74 SEK (-45%)", "s": "EPS sạch 19,95 SEK | Nén bội số phòng thủ", "tone": "neg"}]};
+
+  function nvTheme() {
+    var dark = document.documentElement.classList.contains("dark");
+    return {
+      dark: dark,
+      bg: dark ? "#0f172a" : "#ffffff",
+      subtle: dark ? "#1e293b" : "#f1f5f9",
+      border: dark ? "#334155" : "#cbd5e1",
+      fg: dark ? "#f8fafc" : "#0f172a",
+      muted: dark ? "#94a3b8" : "#475569",
+      c1: dark ? "#38bdf8" : "#0284c7",
+      c2: dark ? "#10b981" : "#059669",
+      c3: dark ? "#f59e0b" : "#d97706",
+      c4: dark ? "#a78bfa" : "#7c3aed",
+      c5: dark ? "#f472b6" : "#db2777",
+      neg: dark ? "#ef4444" : "#dc2626"
+    };
+  }
+
+  function svgEsc(s) {
+    return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  }
+
+  function svgWrap(id, w, h, inner, T) {
+    return '<svg id="' + id + '" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + w + ' ' + h + '" width="' + w + '" height="' + h + '" style="background:' + T.bg + ';font-family:system-ui,-apple-system,sans-serif;">' + inner + '</svg>';
+  }
+
+  function fmtNum(v, d) {
+    return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+
+  function fmtCurVal(v, cur) {
+    var sg = v < 0 ? "-" : "";
+    var av = Math.abs(v);
+    var dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+    var abs = fmtNum(av, dec);
+    return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+  }
+
+  if (typeof window.exportSVG !== "function") {
+    window.exportSVG = function (svgId, filename) {
+      var svg = document.getElementById(svgId);
+      if (!svg) return;
+      var xml = new XMLSerializer().serializeToString(svg);
+      var blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+    };
+  }
+
+  if (typeof window.exportPNG !== "function") {
+    window.exportPNG = function (svgId, filename) {
+      var svg = document.getElementById(svgId);
+      if (!svg) return;
+      var w = Number(svg.getAttribute("width")) || 1080;
+      var h = Number(svg.getAttribute("height")) || 540;
+      var xml = new XMLSerializer().serializeToString(svg);
+      var blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var img = new Image();
+      img.onload = function () {
+        var canvas = document.createElement("canvas");
+        canvas.width = w * 2; canvas.height = h * 2;
+        var ctx = canvas.getContext("2d");
+        ctx.scale(2, 2);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(function (pngBlob) {
+          var pUrl = URL.createObjectURL(pngBlob);
+          var a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(function () { URL.revokeObjectURL(pUrl); }, 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    };
+  }
+
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function fmtSankeyB(b, cur) {
+      if (b === null || b === undefined) return "N/A";
+      const av = Math.abs(b);
+      const sg = b < 0 ? "-" : "";
+      const pre = cur === "USD" ? "$" : (cur === "EUR" ? "€" : (cur === "GBP" ? "£" : ""));
+      const suf = (cur === "USD" || cur === "EUR" || cur === "GBP") ? "" : (" " + cur);
+      if (av >= 1000) return sg + pre + fmtNum(av / 1000, 2) + "T" + suf;
+      if (av >= 1) return sg + pre + fmtNum(av, 2) + "B" + suf;
+      return sg + pre + fmtNum(av * 1000, 1) + "M" + suf;
+    }
+
+    function renderNvdaSankey(wrapId, svgId, S, T) {
+      const W = 1080, H = 530;
+      const rev = Math.max(0.05, S.revB || 1);
+      const scale = 290 / rev;
+      const topY = 86;
+      const wBar = 16;
+      const segs = S.segments && S.segments.length ? S.segments : [{ name: S.symbol, valB: rev, pct: "100%", yoy: "", sub: "" }];
+      const segCols = [T.c1, T.c2, T.c3, T.c4, T.c5];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">${svgEsc(S.symbol)} - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT SANKEY (${svgEsc(S.finCur)})</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Tổng Doanh thu TTM ${svgEsc(fmtSankeyB(rev, S.finCur))} · Biên EBIT ${fmtNum(S.omPct, 1)}% · Biên Ròng ${fmtNum(S.nmPct, 1)}%${S.fcfB !== null ? " · FCF " + svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : ""}</text>`;
+
+      const x1 = 235, x2 = 425;
+      let curY1 = topY + 10, curY2 = topY + 22;
+      const gap = Math.max(6, Math.min(12, 42 / segs.length));
+      segs.forEach((sg, idx) => {
+        const h = Math.max(6, (sg.valB / rev) * 290);
+        const y1a = curY1, y1b = curY1 + h;
+        const y2a = curY2, y2b = curY2 + h;
+        const col = segCols[idx % segCols.length];
+        const tip = `${sg.name}: ${fmtSankeyB(sg.valB, S.finCur)} (${sg.pct}${sg.yoy ? " | " + sg.yoy : ""})${sg.sub ? " - " + sg.sub : ""}`;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${col}" fill-opacity="0.26" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${col}" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 2}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="600">${svgEsc(sg.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${svgEsc(fmtSankeyB(sg.valB, S.finCur))} (${svgEsc(sg.pct)})${sg.yoy ? " · " + svgEsc(sg.yoy) : ""}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 22;
+      const revH = Math.max(24, curY2 - revTop);
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu Hợp nhất: ${svgEsc(fmtSankeyB(rev, S.finCur))}"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+
+      if (S.mode === "corporate") {
+        const x3 = 620, x4 = 815, x5 = 985;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB));
+        const cogs = Math.max(0.0, rev - gp);
+        const gpH = Math.max(12, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28" class="interactive-node" data-tip="Lợi nhuận Gộp: ${svgEsc(fmtSankeyB(gp, S.finCur))} (Biên ${fmtNum(S.gmPct || 0, 1)}%)"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.26" class="interactive-node" data-tip="Giá vốn Hàng bán: ${svgEsc(fmtSankeyB(cogs, S.finCur))}"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 0, 1)}%)</text>`;
+
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(10, Math.min(gpH, (ebit / gp) * gpH));
+        const opexH = Math.max(8, gpH - ebitH);
+        const opexV = Math.max(0, gp - ebit);
+        const ebitTop = topY;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + ebitH, x4, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.34" class="interactive-node" data-tip="EBIT Hoạt động: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (Biên ${fmtNum(S.omPct, 1)}%)"/>`;
+        if (opexV > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH, gpTop + gpH, x4, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Vận hành (R&amp;D, SG&amp;A): ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+          out += `<rect x="${x4}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+          out += `<text x="${x4 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">EBIT Hoạt động</text>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(10, Math.min(ebitH * 1.15, (ni / ebit) * ebitH));
+        const taxH = Math.max(6, Math.abs(ebitH - niH));
+        const netTop = topY;
+        const taxTop = netTop + Math.min(ebitH, niH) + 28;
+        out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + Math.min(ebitH, niH), x5, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34" class="interactive-node" data-tip="Lợi nhuận Ròng: ${svgEsc(fmtSankeyB(ni, S.finCur))} (Biên ${fmtNum(S.nmPct, 1)}%)"/>`;
+        out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+
+        const taxDiff = ebit - ni;
+        const taxCol = taxDiff >= 0 ? T.neg : T.c2;
+        const taxLbl = taxDiff >= 0 ? `Thuế &amp; Khác: -${fmtSankeyB(taxDiff, S.finCur)}` : `Thuế/TC Ròng: +${fmtSankeyB(-taxDiff, S.finCur)}`;
+        if (Math.abs(taxDiff) > 0.001) {
+          out += `<path d="${ribbonPath(x4 + wBar, ebitTop + Math.min(ebitH, niH), ebitTop + ebitH, x5, taxTop, taxTop + taxH)}" fill="${taxCol}" fill-opacity="0.22"/>`;
+          out += `<rect x="${x5}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${taxCol}"/>`;
+          out += `<text x="${x5 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${taxCol}" font-size="10.5" font-weight="600">${taxLbl}</text>`;
+        }
+      } else if (S.mode === "bank") {
+        const x3 = 685, x4 = 960;
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(18, Math.min(revH, (ebit / rev) * revH));
+        const opexH = Math.max(12, revH - ebitH);
+        const opexV = Math.max(0, rev - ebit);
+        const ebitTop = topY + 4;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + ebitH, x3, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.32" class="interactive-node" data-tip="Lợi nhuận Trước Thuế / EBIT: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)"/>`;
+        out += `<path d="${ribbonPath(x2 + wBar, revTop + ebitH, revTop + revH, x3, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Hoạt động &amp; Dự phòng Tín dụng: ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+        out += `<rect x="${x3}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Hoạt động / EBT</text>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+        out += `<rect x="${x3}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x3 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx &amp; Dự phòng (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(14, Math.min(ebitH, (ni / ebit) * ebitH));
+        const taxH = Math.max(8, ebitH - niH);
+        const netTop = topY + 4;
+        const taxTop = netTop + niH + 28;
+        out += `<path d="${ribbonPath(x3 + wBar, ebitTop, ebitTop + niH, x4, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34"/>`;
+        out += `<rect x="${x4}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+        if (ebit - ni > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, ebitTop + niH, ebitTop + ebitH, x4, taxTop, taxTop + taxH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x4}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x4 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${T.neg}" font-size="10.5" font-weight="600">Thuế &amp; Khác: -${svgEsc(fmtSankeyB(ebit - ni, S.finCur))}</text>`;
+        }
+      } else {
+        // Growth / Loss or Margin Compression mode
+        const x3 = 685, x4 = 960;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB !== null && S.gpB > 0 ? S.gpB : rev * 0.5));
+        const cogs = Math.max(0, rev - gp);
+        const gpH = Math.max(18, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 50, 1)}%)</text>`;
+
+        const opexTot = Math.max(gp, gp - S.ebitB);
+        const opH = Math.min(250, Math.max(24, gpH * 1.15));
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + gpH, x4, topY + 6, topY + 6 + opH)}" fill="${T.c3}" fill-opacity="0.28"/>`;
+        out += `<rect x="${x4}" y="${topY + 6}" width="${wBar}" height="${opH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x4 - 8}" y="${topY + 34}" text-anchor="end" fill="${T.c3}" font-size="12" font-weight="700">OpEx Tái đầu tư: ${svgEsc(fmtSankeyB(opexTot, S.finCur))}</text>`;
+        out += `<text x="${x4 - 8}" y="${topY + 54}" text-anchor="end" fill="${T.neg}" font-size="11.5" font-weight="700">EBIT: ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} | LN Ròng: ${svgEsc(fmtSankeyB(S.niB, S.finCur))}</text>`;
+      }
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="6" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="700">Điểm nhấn ${svgEsc(S.symbol)}:</text>`;
+      out += `<text x="190" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="600">Doanh thu ${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+      out += `<text x="410" y="${sy + 24}" fill="${T.c2}" font-size="11.5" font-weight="600">EBIT ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+      out += `<text x="655" y="${sy + 24}" fill="${S.niB >= 0 ? T.c4 : T.neg}" font-size="11.5" font-weight="600">LN Ròng ${svgEsc(fmtSankeyB(S.niB, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+      out += `<text x="900" y="${sy + 24}" fill="${T.muted}" font-size="11.5">FCF: ${S.fcfB !== null ? svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : "N/A"}</text>`;
+
+      const wrap = document.getElementById(wrapId);
+      if (wrap) wrap.innerHTML = svgWrap(svgId, W, H, out, T);
+    }
+
+    function renderNvdaFuture(wrapId, svgId, F, T) {
+      const W = 1080, H = 544;
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">ĐỊNH GIÁ TƯƠNG LAI 2026-2030, ĐỊNH GIÁ NGƯỢC &amp; STRESS TEST 3 LỚP (${svgEsc(F.symbol)})</text>`;
+      out += `<text x="28" y="52" fill="${T.muted}" font-size="11.5">Trái: Quỹ đạo từ Đáy 52W (${svgEsc(fmtCurVal(F.w52Low, F.currency))}) → Thị giá (${svgEsc(fmtCurVal(F.curPrice, F.currency))}) → Đích 2027-2030 | Phải: Thác Stress Test 3 lớp</text>`;
+
+      // Left panel
+      const tx = 28, ty = 68, tw = 560, th = 318;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="8" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${tx + 16}" y="${ty + 22}" fill="${T.fg}" font-size="12" font-weight="700">1. Quỹ đạo 52W → Thị giá Hiện tại → Vùng Đích 2027-2030</text>`;
+
+      const pricesAll = [F.w52Low, F.curPrice, F.ev12m, F.pBear12m, F.pBase12m, F.pBase30, F.pBull30, F.stressFloor].filter(v => isFinite(v) && v > 0);
+      const minP = Math.max(0, Math.min(...pricesAll) * 0.85);
+      const maxP = Math.max(...pricesAll) * 1.12;
+      const py = p => ty + 48 + (th - 82) * (1 - (Math.max(minP, Math.min(maxP, p)) - minP) / Math.max(0.01, maxP - minP));
+
+      const pts = [
+        [tx + 50, py(F.w52Low), "Đáy 52W", T.muted],
+        [tx + 150, py((F.w52Low + F.curPrice) / 2), "Tích lũy", T.c4],
+        [tx + 260, py(F.curPrice), "Hiện tại", T.c1]
+      ];
+      const splitX = tx + 260;
+      for (let i = 0; i < pts.length - 1; i++) {
+        out += `<line x1="${pts[i][0]}" y1="${pts[i][1]}" x2="${pts[i + 1][0]}" y2="${pts[i + 1][1]}" stroke="${T.c1}" stroke-width="2.6"/>`;
+      }
+      pts.forEach((p, idx) => {
+        out += `<circle cx="${p[0]}" cy="${p[1]}" r="5" fill="${p[3]}" stroke="${T.bg}" stroke-width="1.5"/>`;
+        out += `<text x="${p[0]}" y="${idx === 1 ? p[1] + 15 : p[1] - 10}" text-anchor="middle" fill="${p[3]}" font-size="9.5" font-weight="700">${svgEsc(p[2])}</text>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 32}" x2="${splitX}" y2="${ty + th - 14}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1.2"/>`;
+      const endX = tx + tw - 166;
+      let targets = [
+        { p: F.pBull30, label: `Bull 2030: ${fmtCurVal(F.pBull30, F.currency)}`, col: T.c2 },
+        { p: F.pBase30, label: `Base 2030: ${fmtCurVal(F.pBase30, F.currency)}`, col: T.c1 },
+        { p: F.ev12m, label: `EV 12T: ${fmtCurVal(F.ev12m, F.currency)}`, col: T.c4 },
+        { p: F.pBear12m, label: `Bear 12T: ${fmtCurVal(F.pBear12m, F.currency)}`, col: T.c3 },
+        { p: F.stressFloor, label: `Stress T3: ${fmtCurVal(F.stressFloor, F.currency)}`, col: T.neg }
+      ].sort((a, b) => py(a.p) - py(b.p));
+
+      // Collision-free vertical spacing
+      const minY = ty + 34, maxY = ty + th - 26;
+      for (let i = 0; i < targets.length; i++) {
+        let yRaw = Math.max(minY, Math.min(maxY, py(targets[i].p) - 10));
+        if (i > 0 && yRaw < targets[i - 1].pillY + 23) yRaw = targets[i - 1].pillY + 23;
+        targets[i].pillY = yRaw;
+      }
+      for (let i = targets.length - 1; i >= 0; i--) {
+        if (i === targets.length - 1 && targets[i].pillY > maxY) targets[i].pillY = maxY;
+        if (i < targets.length - 1 && targets[i].pillY > targets[i + 1].pillY - 23) targets[i].pillY = targets[i + 1].pillY - 23;
+      }
+
+      targets.forEach(tg => {
+        const yEnd = Math.max(minY + 10, Math.min(maxY + 10, tg.pillY + 10));
+        out += `<line x1="${splitX}" y1="${py(F.curPrice)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="1.8" stroke-dasharray="5,3"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="3.5" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 6}" y="${tg.pillY}" width="152" height="20" rx="4" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 12}" y="${tg.pillY + 13.5}" fill="#ffffff" font-size="8.7" font-weight="700">${svgEsc(tg.label)}</text>`;
+      });
+
+      // Right panel: 3-Layer Stress Test Waterfall
+      const sx = 606, sy = 68, sw = 446, sh = 318;
+      out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="8" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${sx + 16}" y="${sy + 22}" fill="${T.fg}" font-size="12" font-weight="700">${svgEsc(F.stressTitle)}</text>`;
+
+      const baseS = sy + sh - 46;
+      const maxBar = Math.max(0.01, ...F.stressSteps.map(st => Math.max(st.v0, st.v1)));
+      const scS = 195 / maxBar;
+      F.stressSteps.forEach((st, i) => {
+        const bx = sx + 22 + i * 83;
+        const top = baseS - Math.max(st.v0, st.v1) * scS;
+        const h = Math.max(10, Math.abs(st.v1 - st.v0) * scS);
+        const col = st.kind === "pos" ? T.c2 : (st.kind === "neg" ? T.neg : (st.kind === "warn" ? T.c3 : T.c1));
+        out += `<rect x="${bx}" y="${top}" width="54" height="${h}" rx="4" fill="${col}" class="interactive-node" data-tip="${svgEsc(st.label + ': ' + st.valStr + ' (' + st.sub + ')')}"/>`;
+        out += `<text x="${bx + 27}" y="${top - 6}" text-anchor="middle" fill="${col}" font-size="10" font-weight="700">${svgEsc(st.valStr)}</text>`;
+        out += `<text x="${bx + 27}" y="${baseS + 14}" text-anchor="middle" fill="${T.fg}" font-size="9" font-weight="600">${svgEsc(st.label)}</text>`;
+        out += `<text x="${bx + 27}" y="${baseS + 26}" text-anchor="middle" fill="${T.muted}" font-size="8">${svgEsc(st.sub)}</text>`;
+      });
+
+      const by = 402;
+      (F.bottomKpis || []).forEach((c, i) => {
+        const cx = 28 + i * 260;
+        const col = c.tone === "pos" ? T.c2 : (c.tone === "neg" ? T.neg : (c.tone === "warn" ? T.c3 : T.c1));
+        out += `<rect x="${cx}" y="${by}" width="244" height="122" rx="8" fill="${T.subtle}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 14}" y="${by + 28}" fill="${T.muted}" font-size="10.5" font-weight="600">${svgEsc(c.k)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 66}" fill="${col}" font-size="18.5" font-weight="800">${svgEsc(c.v)}</text>`;
+        out += `<text x="${cx + 14}" y="${by + 98}" fill="${T.muted}" font-size="9.5">${svgEsc(c.s)}</text>`;
+      });
+
+      const wrap = document.getElementById(wrapId);
+      if (wrap) wrap.innerHTML = svgWrap(svgId, W, H, out, T);
+    }
+
+
+  function bindLocalTooltips() {
+    var tip = document.getElementById("tooltip");
+    if (!tip) return;
+    document.querySelectorAll(".nvda-v3-module .interactive-node").forEach(function (el) {
+      el.addEventListener("mousemove", function (e) {
+        var msg = el.getAttribute("data-tip");
+        if (!msg) return;
+        tip.textContent = msg;
+        tip.style.display = "block";
+        tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
+        tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+      });
+      el.addEventListener("mouseleave", function () { tip.style.display = "none"; });
+    });
+  }
+
+  function renderAllInjected() {
+    var T = nvTheme();
+    if (S && document.getElementById("wrap-nvda-sankey")) {
+      renderNvdaSankey("wrap-nvda-sankey", "svg-nvda-sankey", S, T);
+    }
+    if (F && document.getElementById("wrap-future-val")) {
+      renderNvdaFuture("wrap-future-val", "svg-future-val", F, T);
+    }
+    bindLocalTooltips();
+  }
+
+  renderAllInjected();
+  try {
+    var obs = new MutationObserver(function (muts) {
+      muts.forEach(function (m) {
+        if (m.attributeName === "class") renderAllInjected();
+      });
+    });
+    obs.observe(document.documentElement, { attributes: true });
+  } catch (e) {}
+})();
+</script>
+<!-- NVDA_MODULES_JS_END -->
 </body>
 </html>

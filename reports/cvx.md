@@ -76,8 +76,14 @@ Ban lãnh đạo cấp cao tại Chevron duy trì cơ cấu ổn định và g�
 - **#5 Áp lực CapEx Liên kết (+73%) & Dư cung CPChem (Phân bổ Vốn, P:3/5, I:3/5):** Ngân sách CapEx liên kết 2027 vọt lên \$2,4B - \$2,8B (+73%) cho Venezuela và CPChem trong bối cảnh mảng hóa dầu toàn cầu còn yếu. *Giám sát:* Cơ cấu Venezuela vận hành theo mô hình tự tài trợ dòng tiền và thoái vốn các tài sản trung nguồn không cốt lõi (Hess Midstream/DJ).
 - **#6 Định giá Sát Đỉnh 52 Tuần & Hiệu suất Buyback Giảm (Định giá & Thị trường, P:3/5, I:3/5):** Thị giá \$213,48 (gần đỉnh \$236,48) chỉ cho Weighted EV +4,6%, trong khi cổ phiếu quỹ mua lại ở >2,1x P/B có suất sinh lời thấp hơn giai đoạn dầu rẻ. *Giám sát:* Cổ tức 3,30% an toàn cao và lực cầu từ các quỹ ETF cổ tức (SCHD +9,65%) giúp giảm áp lực bán tháo.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$226,26B (+2,5%) | Biên EBIT 13,5% | LN ròng \$23,52B | EPS \$12,05 | FCF/cp \$10,85
+- **FY2027E (Base):** Doanh thu \$231,69B (+2,4%) | Biên EBIT 13,5% | LN ròng \$24,08B | EPS \$12,53 | FCF/cp \$11,28
+- **FY2028E (Base):** Doanh thu \$237,02B (+2,3%) | Biên EBIT 13,5% | LN ròng \$24,64B | EPS \$13,01 | FCF/cp \$11,71
+- **FY2029E (Base):** Doanh thu \$242,23B (+2,2%) | Biên EBIT 13,5% | LN ròng \$25,18B | EPS \$13,50 | FCF/cp \$12,15
+- **FY2030E (Base):** Doanh thu \$247,34B (+2,1%) | Biên EBIT 13,5% | LN ròng \$25,71B | EPS \$14,00 | FCF/cp \$12,60
+- **Định giá Ngược 2030 tại \$211,59:** Cần giá 2030 đạt \$309,79 (P/E 12,4x, EPS \$24,94, LN \$45,81B vs Base \$25,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +78% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$70-\$78/thùng) (EBIT 13,5%):** Giá hợp lý \$224,12 (+5,0%) - Doanh thu tăng +2,5% lên \$231,92B, biên EBIT chuẩn hóa 13,5% (NOPAT thuế 23% đạt \$24,11B); áp dụng bội số 19,0x EV/NOPAT trừ nợ ròng \$20,73B trên 1.951,25M cp.
 - **Tầng 2 - Sốc Dầu Brent \$60 & CPC/Lọc dầu Hạ nhiệt (EBIT 10,5%):** Giá hợp lý \$150,25 (-29,6%) - Doanh thu giảm -12% về \$199,11B (gần mức FY2025 \$184,4B), biên EBIT nén về 10,5% (NOPAT \$16,10B); bội số 19,5x EV/NOPAT trừ nợ ròng \$20,73B.
 - **Tầng 3 - Suy thoái Vĩ mô & Sốc Địa chính trị (Brent \$48) (EBIT 8,0%):** Giá hợp lý \$87,09 (-59,2%) - Doanh thu giảm -24% về \$171,96B, biên EBIT co về 8,0% (NOPAT \$10,59B); bội số phòng thủ chu kỳ 18,0x EV/NOPAT trừ nợ ròng \$20,73B.

@@ -74,8 +74,14 @@ Phân ngành Thiết bị Nguồn điện, Tua-bin Khí và Lưới điện Cao 
 - **#5 Ách tắc Cấp phép Đấu nối Lưới điện & Hạ nhiệt CapEx AI (Chu kỳ & Chính sách, P:3/5, I:4/5):** Nếu các công ty điện lực Mỹ chậm được cấp phép đấu nối hoặc hyperscaler giãn đầu tư AI Data Center, lịch giao tua-bin 2028 - 2030 sẽ bị kéo giãn. *Giám sát:* Hợp đồng slot reservation có phí phạt hủy và đa dạng hóa 58% doanh thu tại thị trường quốc tế.
 - **#6 Lạm phát Thép Kỹ thuật Điện & Thuế quan Chuỗi cung ứng (Chi phí & Chuỗi cung ứng, P:3/5, I:3/5):** Giá thép điện grain-oriented và đồng tăng cùng thuế quan nhập khẩu thiết bị có thể ăn mòn biên lợi nhuận của backlog cố định giá. *Giám sát:* Tích hợp nguồn cung nội địa Bắc Mỹ qua Prolec GE và đàm phán điều khoản trượt giá trong hợp đồng mới.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$44,04B (+14,0%) | Biên EBIT 13,5% | LN ròng \$4,70B | EPS \$17,75 | FCF/cp \$15,97
+- **FY2027E (Base):** Doanh thu \$49,24B (+11,8%) | Biên EBIT 13,5% | LN ròng \$5,25B | EPS \$20,14 | FCF/cp \$18,13
+- **FY2028E (Base):** Doanh thu \$53,96B (+9,6%) | Biên EBIT 13,5% | LN ròng \$5,76B | EPS \$22,41 | FCF/cp \$20,17
+- **FY2029E (Base):** Doanh thu \$57,96B (+7,4%) | Biên EBIT 13,5% | LN ròng \$6,18B | EPS \$24,44 | FCF/cp \$21,99
+- **FY2030E (Base):** Doanh thu \$61,10B (+5,4%) | Biên EBIT 13,5% | LN ròng \$6,52B | EPS \$26,15 | FCF/cp \$23,54
+- **Định giá Ngược 2030 tại \$780,66:** Cần giá 2030 đạt \$1.142,96 (P/E 25,8x, EPS \$44,37, LN \$11,05B vs Base \$6,52B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng 2028E (Chuẩn hóa sau tiền cọc) (EBIT 13,5%):** Giá hợp lý \$854,81 (-0,1%) - Doanh thu 2028E tăng CAGR 14,0% lên \$57,23B, biên EBIT chuẩn hóa 13,5%, thuế 21% -> NOPAT \$6,10B; nhân bội số 35,0x EV/NOPAT cộng tiền mặt ròng \$12,62B trên 264,68M cp.
 - **Tầng 2 - Chuẩn hóa Bội số (Nén về 25x) & Ách tắc Lưới điện (EBIT 11,0%):** Giá hợp lý \$457,58 (-46,5%) - Doanh thu đạt \$50,00B, chi phí Wind và tích hợp Trench kéo biên EBIT về 11,0%, thuế 21% -> NOPAT \$4,35B; thị trường nén EV/NOPAT về 25,0x cộng \$12,62B tiền ròng trên 264,68M cp.
 - **Tầng 3 - Sốc Đảo chiều CapEx AI & Lỗ Offshore Wind tái phát (EBIT 7,0%):** Giá hợp lý \$198,11 (-76,8%) - Khách hàng hoãn nhận tua-bin kéo doanh thu về \$40,00B, biên EBIT giảm về 7,0%, thuế 21% -> NOPAT \$2,21B; bội số chu kỳ 18,0x cộng \$12,62B tiền ròng trên 264,68M cp.

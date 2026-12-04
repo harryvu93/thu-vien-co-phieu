@@ -75,8 +75,14 @@ Hai cơ chế kỹ thuật sống còn quyết định thành bại của Centen
 - **#5 Rủi ro Sai số Dự phòng Claims \$21,5 tỷ (IBNR) & Risk Adjustment (Kế toán & Định phí, P:3/5, I:4/5):** Ước tính sai số nhỏ trên khoản phải trả bồi thường \$21,5B (48 ngày DCP) hoặc quyết toán Risk Adjustment có thể xóa sạch lãi cả quý. *Giám sát:* Tăng ngày chờ thanh toán thêm +1 ngày lên 48 ngày DCP để giữ đệm thận trọng và áp dụng dữ liệu Wakely sớm.
 - **#6 Chuyển giao CFO Cuối năm 2026 & Rủi ro Thực thi Tái cấu trúc (Quản trị & Chiến lược, P:2/5, I:3/5):** CFO Andrew Asher rời vị trí ngày 31/12/2026 đúng giai đoạn hoàn tất giảm nhân sự và ổn định bảng cân đối. *Giám sát:* Asher ở lại làm Cố vấn Chiến lược hết 2027 để đảm bảo bàn giao trơn tru cho tân CFO Chris Neczypor.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$180,41B (+3,0%) | Biên EBIT 2,3% | LN ròng \$3,15B | EPS \$6,37 | FCF/cp \$5,73
+- **FY2027E (Base):** Doanh thu \$185,53B (+2,8%) | Biên EBIT 4,8% | LN ròng \$6,77B | EPS \$13,67 | FCF/cp \$12,30
+- **FY2028E (Base):** Doanh thu \$190,51B (+2,7%) | Biên EBIT 7,3% | LN ròng \$10,57B | EPS \$21,35 | FCF/cp \$19,21
+- **FY2029E (Base):** Doanh thu \$195,31B (+2,5%) | Biên EBIT 9,8% | LN ròng \$14,55B | EPS \$29,38 | FCF/cp \$26,44
+- **FY2030E (Base):** Doanh thu \$199,95B (+2,4%) | Biên EBIT 12,3% | LN ròng \$18,69B | EPS \$37,75 | FCF/cp \$33,98
+- **Định giá Ngược 2030 tại \$65,86:** Cần giá 2030 đạt \$96,42 (P/E 11,5x, EPS \$8,38, LN \$4,15B vs Base \$18,69B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 22% mức dự phóng Base Case (\$18,69B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Ổn định (FY27E) (EBIT 2,3%):** Giá hợp lý \$72,01 (+11,4%) - Doanh thu FY27E tăng nhẹ +3,0% lên \$185,82B khi Medicaid bù đắp ACA co hẹp; HBR ổn định ~90,8% và Adj SG&A 6,5% đưa biên EBIT chuẩn hóa về 2,3% (NOPAT \$3,25B sau thuế 24%); EV/NOPAT 8,5x cộng tiền ròng hợp nhất \$8,04B trên 495,07M cp.
 - **Tầng 2 - Sốc Phí Medicaid Trễ & Bất lợi ACA (EBIT 1,5%):** Giá hợp lý \$45,25 (-30,0%) - Bù trừ Risk Adjustment thấp hơn kỳ vọng và lạm phát y tế kéo doanh thu về \$175,00B, biên EBIT tụt xuống 1,5% (NOPAT \$2,00B); bội số EV/NOPAT nén về 7,2x cộng tiền ròng hợp nhất \$8,04B.
 - **Tầng 3 - Sốc Hết Trợ cấp Toàn diện & Khóa Vốn RBC (EBIT 1,0%):** Giá hợp lý \$32,70 (-49,4%) - Sàn ACA co cụm thêm kèm các bang siết ngân sách Medicaid đẩy doanh thu về \$165,00B, biên EBIT nén còn 1,0% (NOPAT \$1,25B); bội số khủng hoảng 6,5x cộng tiền ròng hợp nhất \$8,04B.

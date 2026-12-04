@@ -76,8 +76,14 @@ Cơ cấu quản trị của Kongsberg Gruppen mang đậm dấu ấn mô hình 
 - **#5 Tập trung Khách hàng & Phụ thuộc Đối tác Chính (RTX, Lockheed Martin) (Chuỗi giá trị & Cạnh tranh, P:2/5, I:3/5):** NASAMS đồng phát triển cùng RTX và JSM phụ thuộc tích hợp phần mềm - lộ trình giao hàng tiêm kích F-35 của Lockheed Martin. *Giám sát:* NSM hoạt động độc lập trên tàu chiến/bệ phóng mặt đất và đã được 14+ hải quân đồng minh chuẩn hóa.
 - **#6 Áp lực Chính sách Cổ đông Nhà nước (50,004% Chính phủ Na Uy) (Quản trị Doanh nghiệp, P:2/5, I:2/5):** Nhà nước Na Uy ưu tiên an ninh chuỗi cung ứng và giữ việc làm công nghiệp trong nước hơn là tối ưu hóa cổ tức lớn hoặc buyback quy mô lớn. *Giám sát:* Duy trì ổn định chiến lược dài hạn và kỷ luật tài chính thận trọng (D/E chỉ 24,05%).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 39,26B NOK (+20,0%) | Biên EBIT 17,0% | LN ròng 5,21B NOK | EPS 5,92 NOK | FCF/cp 5,33 NOK
+- **FY2027E (Base):** Doanh thu 45,78B NOK (+16,6%) | Biên EBIT 17,0% | LN ròng 6,07B NOK | EPS 7,01 NOK | FCF/cp 6,31 NOK
+- **FY2028E (Base):** Doanh thu 51,82B NOK (+13,2%) | Biên EBIT 17,0% | LN ròng 6,87B NOK | EPS 8,05 NOK | FCF/cp 7,25 NOK
+- **FY2029E (Base):** Doanh thu 56,90B NOK (+9,8%) | Biên EBIT 17,0% | LN ròng 7,54B NOK | EPS 8,98 NOK | FCF/cp 8,08 NOK
+- **FY2030E (Base):** Doanh thu 60,73B NOK (+6,7%) | Biên EBIT 17,0% | LN ròng 8,05B NOK | EPS 9,73 NOK | FCF/cp 8,76 NOK
+- **Định giá Ngược 2030 tại 388,60 NOK:** Cần giá 2030 đạt 568,95 NOK (P/E 23,9x, EPS 23,79 NOK, LN 19,69B NOK vs Base 8,05B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +144% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Mở rộng Công suất (2028E Ramp) (EBIT 17,5%):** Giá hợp lý 409,11 NOK (+6,3%) - Doanh thu tiến tới 63,0 tỷ NOK (+20%/năm từ nền FY26E) khi nhà máy tên lửa mới vào nhịp; biên EBIT 17,5% (thuế 22,0%, NOPAT 8,60 tỷ NOK); EV/NOPAT 41,5x + 2,89 tỷ NOK tiền ròng trên 879,39 triệu CP.
 - **Tầng 2 - Sốc Chậm Công suất & Nén Biên (Margin Squeeze) (EBIT 15,0%):** Giá hợp lý 278,29 NOK (-27,7%) - Chuỗi cung ứng tên lửa tắc nghẽn giữ doanh thu ở 53,0 tỷ NOK; chi phí mở rộng kéo biên EBIT về 15,0% (NOPAT 6,20 tỷ NOK); bội số nén nhẹ về 39,0x + 2,89 tỷ NOK tiền ròng.
 - **Tầng 3 - Ngừng bắn Châu Âu & Nén Bội số Toàn Ngành (EBIT 13,0%):** Giá hợp lý 188,93 NOK (-50,9%) - Đơn hàng bổ sung chậm lại kéo doanh thu về 46,0 tỷ NOK; biên EBIT hạ về 13,0% (NOPAT 4,66 tỷ NOK); tâm lý rút khỏi nhóm quốc phòng ép EV/NOPAT về 35,0x + 2,89 tỷ NOK tiền ròng.

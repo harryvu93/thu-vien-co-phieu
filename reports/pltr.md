@@ -74,8 +74,14 @@ Quyền lực quản trị tại Palantir được khóa chặt thông qua cổ 
 - **#5 Độ nhạy Vĩ mô & Lợi suất Trái phiếu (High-Duration Beta 1,61x) (Vĩ mô & Lãi suất, P:3/5, I:4/5):** Với tỷ suất FCF chỉ ~0,6% - 0,9% trên vốn hóa \$439,5B và Beta 1,61x, cổ phiếu cực kỳ dễ tổn thương nếu lợi suất trái phiếu 10Y bật tăng hoặc thị trường rút vốn khỏi nhóm AI. *Giám sát:* +\$10,34B tiền ròng hưởng lãi suất cao giúp tạo thêm thu nhập tài chính và hoàn toàn không chịu rủi ro nợ vay.
 - **#6 Nút thắt Mở rộng Đội ngũ FDE & Rủi ro Chính trị Hợp đồng Quốc phòng (Vận hành & Pháp lý, P:2/5, I:3/5):** Mô hình triển khai kỹ sư thực địa (FDE) trên 4.634 nhân sự có thể gặp giới hạn mở rộng nếu số lượng dự án tăng quá nhanh, cùng tranh cãi ESG/nhân quyền ở khối chính phủ. *Giám sát:* Liên minh với PwC và sản phẩm Regna AI/Apollo tự động hóa giúp nhân rộng triển khai qua đối tác bên thứ ba.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$7,29B (+42,0%) | Biên EBIT 45,0% | LN ròng \$2,76B | EPS \$1,19 | FCF/cp \$1,08
+- **FY2027E (Base):** Doanh thu \$9,79B (+34,3%) | Biên EBIT 45,0% | LN ròng \$3,70B | EPS \$1,63 | FCF/cp \$1,47
+- **FY2028E (Base):** Doanh thu \$12,39B (+26,6%) | Biên EBIT 45,0% | LN ròng \$4,69B | EPS \$2,09 | FCF/cp \$1,88
+- **FY2029E (Base):** Doanh thu \$14,74B (+18,9%) | Biên EBIT 45,0% | LN ròng \$5,57B | EPS \$2,53 | FCF/cp \$2,27
+- **FY2030E (Base):** Doanh thu \$16,50B (+12,0%) | Biên EBIT 45,0% | LN ròng \$6,24B | EPS \$2,87 | FCF/cp \$2,59
+- **Định giá Ngược 2030 tại \$178,54:** Cần giá 2030 đạt \$261,40 (P/E 35,0x, EPS \$7,47, LN \$16,22B vs Base \$6,24B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +160% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hoàn hảo (Base 5Y DCF) (EBIT 45,0%):** Giá hợp lý \$183,41 (+2,7%) - CAGR 5Y đạt 42% (DT 2031 ~\$42,1B), biên EBIT GAAP giữ 45,0%, Exit P/E 40x, WACC 10,5%, cộng +\$10,34B tiền ròng.
 - **Tầng 2 - Giảm tốc AI & Nén Bội số (-25% EBIT) (EBIT 33,8%):** Giá hợp lý \$63,38 (-64,5%) - Cạnh tranh hyperscaler kéo CAGR về 29,4%, tăng chi phí bán hàng/SBC ép biên EBIT về 33,8%, Exit P/E nén về 28x, WACC 11,5%.
 - **Tầng 3 - Chuẩn hóa SaaS Trưởng thành (-45% EBIT) (EBIT 24,8%):** Giá hợp lý \$27,84 (-84,4%) - CAGR 5Y hạ còn 20%, biên EBIT bình thường hóa về 24,8% (giống SaaS trưởng thành), Exit P/E phòng thủ 22x, WACC 12,5%.

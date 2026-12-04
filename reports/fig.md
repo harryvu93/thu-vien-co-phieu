@@ -73,8 +73,14 @@ Figma do thế hệ lãnh đạo sáng lập trẻ dẫn dắt gồm CEO, Presid
 - **#5 Cạnh tranh từ Adobe (Freemium AI), Canva & Công cụ Thiết kế AI mới (Cạnh tranh Ngành, P:3/5, I:3/5):** Adobe đẩy mạnh chiến lược Freemium tích hợp Firefly và các startup thiết kế AI cạnh tranh ở phân khúc SMB (<\$10k ARR, ~30% ARR của Figma). *Giám sát:* Khóa chặt 16.566 khách hàng >\$10k ARR (~70% ARR) và 1.717 khách hàng >\$100k ARR bằng Design System đa vai trò.
 - **#6 Định giá High-Duration nhạy cảm Lãi suất & Quyền biểu quyết Dual-Class (Vĩ mô & Quản trị, P:3/5, I:3/5):** Chưa có lãi GAAP và Forward P/E Non-GAAP 44,6x khiến cổ phiếu nhạy cảm với lợi suất trái phiếu 10Y, trong khi Class B siêu biểu quyết hạn chế quyền cổ đông nhỏ. *Giám sát:* Bảng cân đối pháo đài với \$1,62B tiền ròng và FCF dương liên tục (\$41,5M Q3) miễn nhiễm rủi ro tín dụng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$1,40B (+22,0%) | Biên EBIT 18,0% | LN ròng \$199,1M | EPS \$0,372 | FCF/cp \$0,335
+- **FY2027E (Base):** Doanh thu \$1,65B (+18,2%) | Biên EBIT 18,0% | LN ròng \$235,3M | EPS \$0,446 | FCF/cp \$0,401
+- **FY2028E (Base):** Doanh thu \$1,89B (+14,4%) | Biên EBIT 18,0% | LN ròng \$269,2M | EPS \$0,518 | FCF/cp \$0,466
+- **FY2029E (Base):** Doanh thu \$2,09B (+10,6%) | Biên EBIT 18,0% | LN ròng \$297,7M | EPS \$0,582 | FCF/cp \$0,523
+- **FY2030E (Base):** Doanh thu \$2,24B (+7,2%) | Biên EBIT 18,0% | LN ròng \$319,1M | EPS \$0,633 | FCF/cp \$0,570
+- **Định giá Ngược 2030 tại \$18,20:** Cần giá 2030 đạt \$26,65 (P/E 25,8x, EPS \$1,03, LN \$521,6M vs Base \$319,1M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base 5Y DCF) (EBIT 18,0%):** Giá hợp lý \$22,24 (+22,2%) - CAGR 5Y đạt 22% (hạ cánh mềm từ +42% FY26), SBC giảm dần giúp biên EBIT kinh tế đạt 18,0%, Exit P/E 28x, WACC 10,5% trên 535,63M CP.
 - **Tầng 2 - Giảm tốc + Chi phí AI cao (-28% EBIT) (EBIT 13,0%):** Giá hợp lý \$10,86 (-40,4%) - Coding agents làm chậm seat growth khiến CAGR còn 15%, chi phí LLM + SBC giữ biên EBIT kinh tế ở 13,0%, P/E nén về 21x, WACC 11,5%.
 - **Tầng 3 - Suy thoái SaaS & Co hẹp Ghế (-47% EBIT) (EBIT 9,5%):** Giá hợp lý \$6,54 (-64,1%) - CAGR tụt về 9,5%, biên gộp trượt dưới 77% và SBC >25% ép biên EBIT kinh tế về 9,5%, Exit P/E phòng thủ 16x, WACC 12,5%.

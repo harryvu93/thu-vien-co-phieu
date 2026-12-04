@@ -75,8 +75,14 @@ Cấu trúc quản trị của Eli Lilly thuộc nhóm kỷ luật và có tính
 - **#5 Tồn kho tăng +49,4% YoY (\$18,19B) & Quick Ratio 0,64x (Vốn lưu động & Vận hành, P:3/5, I:3/5):** Tồn kho tăng nhanh hơn doanh thu (+38,6%) để dự trữ nguyên liệu API và thuốc mới (~\$1,5B cho Foundayo), làm thanh khoản nhanh xuống 0,64x. *Giám sát:* Cầu vượt cung kéo dài với tirzepatide và thời hạn sử dụng API hóa học dài hơn sinh học.
 - **#6 Rủi ro An toàn Dài hạn & Tranh tụng Compounding / Thuế quan (Pháp lý & Lâm sàng, P:2/5, I:4/5):** Biến cố an toàn hiếm gặp trên hàng triệu bệnh nhân dùng GLP-1 lâu dài hoặc thuế quan lên chuỗi cung ứng Ireland/Châu Âu. *Giám sát:* Mở rộng mạnh sản xuất nội địa Mỹ (Indiana, North Carolina, Texas, Virginia) trong gói \$50B+.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$86,46B (+18,0%) | Biên EBIT 48,0% | LN ròng \$34,03B | EPS \$38,20 | FCF/cp \$34,38
+- **FY2027E (Base):** Doanh thu \$99,46B (+15,0%) | Biên EBIT 47,0% | LN ròng \$38,33B | EPS \$43,69 | FCF/cp \$39,32
+- **FY2028E (Base):** Doanh thu \$111,48B (+12,1%) | Biên EBIT 46,0% | LN ròng \$42,05B | EPS \$48,66 | FCF/cp \$43,79
+- **FY2029E (Base):** Doanh thu \$121,65B (+9,1%) | Biên EBIT 45,0% | LN ròng \$44,89B | EPS \$52,73 | FCF/cp \$47,46
+- **FY2030E (Base):** Doanh thu \$129,50B (+6,5%) | Biên EBIT 44,0% | LN ròng \$46,72B | EPS \$55,72 | FCF/cp \$50,15
+- **Định giá Ngược 2030 tại \$1.422,98:** Cần giá 2030 đạt \$2.083,39 (P/E 23,9x, EPS \$87,10, LN \$73,03B vs Base \$46,72B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +56% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 48,0%):** Giá hợp lý \$1.392,19 (+0,3%) - Doanh thu FY27E đạt \$102,0B (+18,0% vs TTM \$86,46B; +11,5% vs guidance FY26); biên EBIT giữ 48,0%, thuế 18,0% (NOPAT \$40,15B); bội số EV/NOPAT 32,0x trừ nợ ròng \$44,62B trên 890,75M cp.
 - **Tầng 2 - Sốc Ép giá GLP-1 & Cạnh tranh Viên uống (EBIT 41,0%):** Giá hợp lý \$852,73 (-38,5%) - Doanh thu đi ngang \$92,0B (bằng guidance FY26) do giảm giá thực thu sâu hơn và cạnh tranh từ Wegovy/Ozempic pill; biên EBIT lùi 700 bps về 41,0% (NOPAT \$30,93B); bội số nén về 26,0x trừ nợ ròng \$44,62B.
 - **Tầng 3 - Sốc Chính sách IRA & Sụt giảm Khấu hao (EBIT 35,0%):** Giá hợp lý \$531,16 (-61,7%) - Siết chi trả bảo hiểm béo phì tại Mỹ và trục trặc lâm sàng/thị phần kéo doanh thu về \$82,0B và biên EBIT về 35,0% (NOPAT \$23,53B); bội số phòng thủ 22,0x trừ nợ ròng \$44,62B.

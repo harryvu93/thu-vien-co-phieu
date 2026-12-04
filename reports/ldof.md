@@ -78,8 +78,14 @@ Cấu trúc quản trị của Leonardo S.p.A. đứng đầu bởi GM & CEO Lor
 - **#5 Biến động Tỷ giá EUR/USD & Lạm phát Chuỗi cung ứng Hàng không (Vĩ mô & Chi phí, P:4/5, I:3/5):** Leonardo DRS (Mỹ ~20,5% DT tập đoàn) và các hợp đồng xuất khẩu trực thăng chịu tác động trực tiếp khi USD suy yếu so với EUR; động cơ tuabin và chip quân sự vẫn có độ trễ giao hàng. *Giám sát:* Chi phí sản xuất của DRS bằng USD tạo phòng ngừa tự nhiên (natural hedge) và các hợp đồng mới dần bổ sung điều khoản trượt giá lạm phát.
 - **#6 Đảo chiều Tâm lý Nhóm Quốc phòng khi Địa chính trị Hạ nhiệt (Thị trường & Định giá, P:3/5, I:4/5):** Tin tức đàm phán ngừng bắn tại Đông Âu có thể kích hoạt làn sóng bán tháo chốt lời toàn bộ rổ cổ phiếu quốc phòng châu Âu (đã có nhịp giảm -16,4% từ đỉnh €66,26). *Giám sát:* Backlog kỷ lục €60,4 tỷ (>2,7 năm) cùng cam kết tái thiết kho dự trữ NATO đến năm 2035 bảo vệ dòng tiền thực chất ngay cả khi định giá rung lắc ngắn hạn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 21,41B EUR (+8,5%) | Biên EBIT 11,0% | LN ròng 1,74B EUR | EPS €3,02 | FCF/cp €2,72
+- **FY2027E (Base):** Doanh thu 22,99B EUR (+7,4%) | Biên EBIT 11,0% | LN ròng 1,87B EUR | EPS €3,29 | FCF/cp €2,96
+- **FY2028E (Base):** Doanh thu 24,42B EUR (+6,2%) | Biên EBIT 11,0% | LN ròng 1,99B EUR | EPS €3,55 | FCF/cp €3,20
+- **FY2029E (Base):** Doanh thu 25,66B EUR (+5,1%) | Biên EBIT 11,0% | LN ròng 2,09B EUR | EPS €3,79 | FCF/cp €3,41
+- **FY2030E (Base):** Doanh thu 26,70B EUR (+4,1%) | Biên EBIT 11,0% | LN ròng 2,17B EUR | EPS €4,00 | FCF/cp €3,60
+- **Định giá Ngược 2030 tại €55,67:** Cần giá 2030 đạt €81,51 (P/E 17,9x, EPS €4,54, LN 2,47B EUR vs Base 2,17B EUR). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +14%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hợp nhất IDV & Giảm lỗ 787) (EBIT 11,0%):** Giá hợp lý €63,01 (+13,8%) - Doanh thu FY27E đạt €23,80 tỷ (+7,7% từ guidance FY26 €22,1B); biên EBIT đạt 11,0% (thuế 26%, NOPAT €1,94B); bội số EV/NOPAT 20,5x trừ €3,37B nợ ròng trên 576,8M cp.
 - **Tầng 2 - Sốc Chuỗi cung ứng & Trì hoãn Aerostructures/FX (EBIT 9,0%):** Giá hợp lý €42,34 (-23,5%) - USD suy yếu và tắc nghẽn linh kiện kìm doanh thu ở €21,40 tỷ; lỗ Aerostructures thu hẹp chậm và chi phí tích hợp IDV ép biên EBIT xuống 9,0% (NOPAT €1,43B); bội số nén về 19,5x trừ €3,37B nợ ròng.
 - **Tầng 3 - Giãn Tiến độ Ngân sách NATO & Nén Bội số Toàn ngành (EBIT 7,5%):** Giá hợp lý €26,99 (-51,3%) - Hạ nhiệt địa chính trị làm chậm giải ngân đơn hàng mới đưa doanh thu về €19,50 tỷ; đòn bẩy hoạt động kéo biên EBIT về 7,5% (NOPAT €1,08B); bội số phòng thủ 17,5x trừ €3,37B nợ ròng.

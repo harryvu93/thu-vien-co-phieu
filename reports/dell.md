@@ -75,8 +75,14 @@ Sự hiện diện của Nhà sáng lập/Chủ tịch kiêm CEO Michael Saul De
 - **#5 Cấu trúc Cổ phần Đa hạng & Chuyển Pháp nhân sang Texas (Quản trị Công ty, P:3/5, I:3/5):** Cổ đông Class C (1 phiếu) không thể bác bỏ quyết định của Michael Dell (Class A/B 10 phiếu), tăng rủi ro xung đột lợi ích dài hạn. *Giám sát:* Lợi ích tài chính trực tiếp của Michael Dell (7,71%+ cổ phần) và cam kết hoàn trả 80% FCF tạo sự đồng pha tương đối.
 - **#6 Siết Kiểm soát Xuất khẩu Công nghệ AI & Thuế quan Chuỗi cung ứng (Pháp lý & Địa chính trị, P:3/5, I:4/5):** 44,4% doanh thu từ thị trường quốc tế; quy định xuất khẩu GPU Nvidia sang một số quốc gia châu Á/Trung Đông từng buộc Dell tạm hoãn giao hàng. *Giám sát:* Thẩm định tuân thủ nghiêm ngặt và dịch chuyển đơn hàng về khối doanh nghiệp Mỹ/EU/đồng minh.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$179,13B (+14,0%) | Biên EBIT 12,0% | LN ròng \$17,63B | EPS \$27,72 | FCF/cp \$24,95
+- **FY2027E (Base):** Doanh thu \$200,09B (+11,7%) | Biên EBIT 12,0% | LN ròng \$19,69B | EPS \$30,51 | FCF/cp \$27,46
+- **FY2028E (Base):** Doanh thu \$218,90B (+9,4%) | Biên EBIT 12,0% | LN ròng \$21,54B | EPS \$32,88 | FCF/cp \$29,59
+- **FY2029E (Base):** Doanh thu \$234,44B (+7,1%) | Biên EBIT 12,0% | LN ròng \$23,07B | EPS \$34,70 | FCF/cp \$31,23
+- **FY2030E (Base):** Doanh thu \$246,23B (+5,0%) | Biên EBIT 12,0% | LN ròng \$24,23B | EPS \$35,90 | FCF/cp \$32,31
+- **Định giá Ngược 2030 tại \$357,56:** Cần giá 2030 đạt \$523,51 (P/E 12,0x, EPS \$43,77, LN \$29,54B vs Base \$24,23B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +22% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E \$202B -> Chuẩn hóa) (EBIT 12,0%):** Giá hợp lý \$399,72 (+5,0%) - Doanh thu đạt \$202,0B (khớp hướng dẫn FY27 nâng mới), biên EBIT chuẩn hóa giữ 12,0% (thận trọng hơn 13,5% Q3 FY27), thuế 18% (NOPAT \$19,88B); áp dụng 14,0x EV/NOPAT trừ nợ ròng \$24,14B trên 635,81M cp tổng.
 - **Tầng 2 - Nén Biên LN (Sốc Thiếu Bộ nhớ & Tỷ trọng AI Server Biên mỏng) (EBIT 9,0%):** Giá hợp lý \$212,73 (-44,1%) - Doanh thu lùi về \$180,0B, chi phí DRAM/cạnh tranh OEM ép biên EBIT giảm 300 bps về 9,0% (NOPAT \$13,28B); bội số nén về 12,0x trừ nợ ròng \$24,14B trên 635,81M cp.
 - **Tầng 3 - Đảo chiều Chu kỳ CapEx AI & Suy thoái PC Doanh nghiệp (EBIT 6,5%):** Giá hợp lý \$83,59 (-78,0%) - Backlog hủy/trì hoãn kéo doanh thu về \$145,0B, đòn bẩy hoạt động kéo biên EBIT xuống 6,5% (NOPAT \$7,73B); bội số phòng thủ 10,0x trừ nợ ròng \$24,14B.

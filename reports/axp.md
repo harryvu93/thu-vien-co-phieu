@@ -76,8 +76,14 @@ Quản trị của American Express được neo giữ bởi cổ đông lớn n
 - **#5 Áp lực Pháp lý Phí Chiết khấu Thương nhân & Trần Lãi suất Thẻ (Pháp lý & Chính sách, P:3/5, I:4/5):** Tranh luận chính sách tại Mỹ về giới hạn lãi suất thẻ tín dụng hoặc quy định phí chiết khấu thương nhân có thể ảnh hưởng trực tiếp lên NII và discount revenue. *Giám sát:* Mô hình 3 chân kiềng cân bằng (phí thường niên + phí thương nhân + NII) giảm phụ thuộc vào riêng lãi suất cho vay.
 - **#6 Rủi ro Độ phủ Chấp nhận Thẻ Quốc tế & FX (Thị trường & Địa lý, P:2/5, I:3/5):** Thị phần chấp nhận thẻ tại các cửa hàng nhỏ ngoài Mỹ vẫn hẹp hơn mạng lưới song hành Visa/Mastercard. *Giám sát:* Đã mở rộng lên >190 triệu điểm chấp nhận toàn cầu (quốc tế tăng >2x trong 4 năm), giúp ICS tăng +11% YoY.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$72,85B (+9,5%) | Biên EBIT 19,5% | LN ròng \$11,22B | EPS \$16,74 | FCF/cp \$15,06
+- **FY2027E (Base):** Doanh thu \$78,79B (+8,2%) | Biên EBIT 19,5% | LN ròng \$12,14B | EPS \$17,83 | FCF/cp \$16,05
+- **FY2028E (Base):** Doanh thu \$84,17B (+6,8%) | Biên EBIT 19,5% | LN ròng \$12,97B | EPS \$18,77 | FCF/cp \$16,89
+- **FY2029E (Base):** Doanh thu \$88,78B (+5,5%) | Biên EBIT 19,5% | LN ròng \$13,68B | EPS \$19,51 | FCF/cp \$17,55
+- **FY2030E (Base):** Doanh thu \$92,58B (+4,3%) | Biên EBIT 19,5% | LN ròng \$14,26B | EPS \$20,04 | FCF/cp \$18,03
+- **Định giá Ngược 2030 tại \$311,67:** Cần giá 2030 đạt \$456,32 (P/E 16,1x, EPS \$28,34, LN \$20,17B vs Base \$14,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +41% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 19,5%):** Giá hợp lý \$357,36 (+14,2%) - Doanh thu 2027E tăng +9,5% lên \$79,77B nhờ Net Card Fees (+14%) và tiêu dùng cao cấp; biên EBIT giữ 19,5% (NOPAT \$12,29B); bội số 19,5x trên 670,6M cp (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Tín dụng Chu kỳ & Lạm phát Phần thưởng (EBIT 16,0%):** Giá hợp lý \$210,65 (-32,7%) - Kinh tế Mỹ giảm tốc khiến doanh thu chỉ tăng +2,3% (\$74,50B); dự phòng nợ xấu và chi phí rewards kéo biên EBIT giảm 350 bps về 16,0% (NOPAT \$9,42B); bội số nén về 15,0x.
 - **Tầng 3 - Suy thoái Thất nghiệp White-Collar & Nén Bội số (EBIT 13,0%):** Giá hợp lý \$135,39 (-56,7%) - Suy thoái mạnh đánh vào nhóm khách hàng thu nhập cao và doanh nghiệp SME, doanh thu co về \$68,00B (-6,7%); biên EBIT về 13,0% (NOPAT \$6,98B); bội số phòng thủ 13,0x.

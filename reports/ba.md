@@ -76,8 +76,14 @@ Cơ cấu lãnh đạo đã được tái thiết sau khủng hoảng dưới s�
 - **#5 Rủi ro An toàn Hàng không & Pháp lý / Đình công Lao động (Pháp lý & Nhân sự, P:2/5, I:5/5):** Vừa chi ~\$700M dàn xếp DOJ trong Q3/26; bất kỳ sự cố chất lượng mới hoặc đình công công đoàn nào cũng có thể đóng băng dây chuyền. *Giám sát:* Văn hóa kỹ trị an toàn của CEO Kelly Ortberg và chấp nhận tốc độ tăng sản lượng chậm để triệt tiêu lỗi làm lại (rework).
 - **#6 Căng thẳng Thuế quan Mỹ - Trung & Chậm Bàn giao 777X (Địa chính trị & Sản phẩm, P:3/5, I:3/5):** Châu Á - TBD chiếm 18,4% doanh thu (\$16,47B FY25); chậm chứng nhận/giao 777X sang sau 2027 sẽ kéo dài thời gian kẹt vốn. *Giám sát:* Nhu cầu thay thế mạnh tại Mỹ (53,7% DT), Trung Đông và thị trường vận tải hàng hóa (đơn hàng FedEx 12/2026).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$94,91B (+7,5%) | Biên EBIT 6,5% | LN ròng \$4,87B | EPS \$6,15 | FCF/cp \$5,54
+- **FY2027E (Base):** Doanh thu \$101,08B (+6,5%) | Biên EBIT 6,5% | LN ròng \$5,19B | EPS \$6,55 | FCF/cp \$5,89
+- **FY2028E (Base):** Doanh thu \$106,64B (+5,5%) | Biên EBIT 6,5% | LN ròng \$5,48B | EPS \$6,91 | FCF/cp \$6,22
+- **FY2029E (Base):** Doanh thu \$111,44B (+4,5%) | Biên EBIT 6,5% | LN ròng \$5,72B | EPS \$7,22 | FCF/cp \$6,50
+- **FY2030E (Base):** Doanh thu \$115,45B (+3,6%) | Biên EBIT 6,5% | LN ròng \$5,93B | EPS \$7,48 | FCF/cp \$6,73
+- **Định giá Ngược 2030 tại \$173,59:** Cần giá 2030 đạt \$254,15 (P/E 20,2x, EPS \$12,56, LN \$9,95B vs Base \$5,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +68% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Tái cấu trúc (FY27E-28E Recovery) (EBIT 6,5%):** Giá hợp lý \$182,66 (+6,1%) - Doanh thu đạt \$105,00B (737 lên 47->52/tháng, 787 lên 10/tháng, BDS/BGS tăng); biên EBIT hồi phục về 6,5% (thuế 21,0%, NOPAT \$5,39B); bội số 32,0x chuyển tiếp trừ \$27,79B nợ ròng trên 792,45M cp.
 - **Tầng 2 - Chậm Nâng Sản lượng & Chi phí Spirit Kéo dài (EBIT 5,0%):** Giá hợp lý \$132,41 (-23,1%) - Nút thắt xưởng cánh và ghế 787 kìm doanh thu ở \$96,00B; chi phí Spirit và BDS ép biên EBIT chỉ đạt 5,0% (NOPAT \$3,79B); bội số 35,0x trừ \$27,79B nợ ròng.
 - **Tầng 3 - Sốc Dừng Dây chuyền / Suy thoái & Trích lập BDS (EBIT 2,5%):** Giá hợp lý \$66,83 (-61,2%) - Sự cố chất lượng hoặc đình công kéo doanh thu về \$85,00B (-10% vs TTM), biên EBIT nén về 2,5% (NOPAT \$1,68B); định giá theo sàn tài sản EV/Sales 0,95x (\$80,75B) trừ \$27,79B nợ ròng trên 792,45M cp.

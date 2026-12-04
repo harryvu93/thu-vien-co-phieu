@@ -73,8 +73,14 @@ Lãnh đạo cấp cao đều là những nhân sự dày dạn kinh nghiệm tr
 - **#5 Áp lực Cạnh tranh Trực diện từ Lowe's tại Phân khúc Pro (Cạnh tranh Ngành, P:3/5, I:3/5):** Lowe's đẩy mạnh ưu đãi giá và chương trình Pro nhằm giành lại thị phần trong thế lưỡng độc quyền tại Mỹ. *Giám sát:* Hệ sinh thái Pro Xtra, giao hàng tới công trường của SRS/GMS và vị trí cửa hàng đắc địa giúp duy trì chi phí chuyển đổi cao.
 - **#6 Biến động Thời tiết Bất thường & Thiếu Bão Lớn (Mùa vụ & Vận hành, P:3/5, I:2/5):** Như Q3/2026 cho thấy, năm ít bão làm sụt giảm nhu cầu thay mái nhà tại mảng lợp mái chủ lực của SRS Distribution. *Giám sát:* Thương vụ GMS bổ sung nhóm thạch cao, trần và khung thép nội thất ít phụ thuộc vào yếu tố bão.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$171,22B (+4,8%) | Biên EBIT 12,4% | LN ròng \$16,03B | EPS \$16,06 | FCF/cp \$14,46
+- **FY2027E (Base):** Doanh thu \$178,75B (+4,4%) | Biên EBIT 12,4% | LN ròng \$16,73B | EPS \$17,03 | FCF/cp \$15,32
+- **FY2028E (Base):** Doanh thu \$185,90B (+4,0%) | Biên EBIT 12,4% | LN ròng \$17,40B | EPS \$17,98 | FCF/cp \$16,18
+- **FY2029E (Base):** Doanh thu \$192,60B (+3,6%) | Biên EBIT 12,4% | LN ròng \$18,03B | EPS \$18,91 | FCF/cp \$17,02
+- **FY2030E (Base):** Doanh thu \$198,84B (+3,2%) | Biên EBIT 12,4% | LN ròng \$18,62B | EPS \$19,82 | FCF/cp \$17,84
+- **Định giá Ngược 2030 tại \$362,48:** Cần giá 2030 đạt \$530,71 (P/E 21,2x, EPS \$25,08, LN \$23,56B vs Base \$18,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +27% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Theo Guidance Biên EBIT 12,4% & P/E 23x) (EBIT 12,4%):** Giá hợp lý \$327,08 (-7,6%) - Doanh thu tăng +4,8% lên \$179,44B, biên EBIT đạt 12,4% (NOPAT \$16,80B) khớp guidance FY26; bội số 23,0x trừ nợ ròng \$60,00B trên 997,85M cp.
 - **Tầng 2 - Lãi suất Thế chấp >7% Kéo dài & Nén Biên B2B (EBIT 10,8%):** Giá hợp lý \$196,05 (-44,6%) - Thanh khoản nhà cũ tiếp tục đóng băng đẩy doanh thu về \$165,00B, biên EBIT nén về 10,8% (NOPAT \$13,45B); bội số lùi về 19,0x trừ nợ ròng \$60,00B.
 - **Tầng 3 - Suy thoái Xây dựng & Nợ xấu Tín dụng Nhà thầu Pro (EBIT 9,2%):** Giá hợp lý \$109,16 (-69,1%) - Suy thoái kéo doanh thu về \$152,00B (-11%), trích lập dự phòng phải thu B2B ép biên EBIT về 9,2% (NOPAT \$10,56B); bội số phòng thủ 16,0x trừ nợ ròng \$60,00B.

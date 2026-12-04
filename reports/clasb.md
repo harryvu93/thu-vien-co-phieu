@@ -75,8 +75,14 @@ Clas Ohlson áp dụng cấu trúc cổ phiếu hai hạng (dual-class): cổ ph
 - **#5 Rủi ro Mùa vụ Cực cao vào Quý Giáng sinh (Q3 Tài chính) (Vận hành & Mùa vụ, P:2/5, I:4/5):** Riêng Q3 (kết thúc 31/01) thường đóng góp >40% EBIT cả năm; bất kỳ cú sốc thời tiết, đình công vận tải hay sự cố IT tại kho Insjön đều ảnh hưởng nặng cả năm. *Giám sát:* Khởi đầu tháng 11/2026 đạt doanh thu 1.717M SEK (+23% YoY) và kiểm soát tồn kho chặt (+6,5% YoY).
 - **#6 Rủi ro Quản trị Dual-Class (Gia đình Haid/Tidstrand >64% Quyền biểu quyết) (Quản trị Công ty, P:2/5, I:2/5):** Cổ đông hạng B không có tiếng nói quyết định trước gia đình sáng lập nếu phát sinh bất đồng về phân bổ vốn hay M&A. *Giám sát:* Lịch sử gia đình Haid/Tidstrand bảo toàn vốn kỷ luật, duy trì tiền mặt ròng dương và chia cổ tức hào phóng (>50% EPS).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 12,98B SEK (+8,0%) | Biên EBIT 12,5% | LN ròng 1,28B SEK | EPS 22,18 SEK | FCF/cp 19,96 SEK
+- **FY2027E (Base):** Doanh thu 13,88B SEK (+6,9%) | Biên EBIT 12,5% | LN ròng 1,37B SEK | EPS 24,07 SEK | FCF/cp 21,66 SEK
+- **FY2028E (Base):** Doanh thu 14,68B SEK (+5,8%) | Biên EBIT 12,5% | LN ròng 1,45B SEK | EPS 25,85 SEK | FCF/cp 23,27 SEK
+- **FY2029E (Base):** Doanh thu 15,37B SEK (+4,7%) | Biên EBIT 12,5% | LN ròng 1,52B SEK | EPS 27,48 SEK | FCF/cp 24,73 SEK
+- **FY2030E (Base):** Doanh thu 15,94B SEK (+3,7%) | Biên EBIT 12,5% | LN ròng 1,57B SEK | EPS 28,93 SEK | FCF/cp 26,04 SEK
+- **Định giá Ngược 2030 tại 547,50 SEK:** Cần giá 2030 đạt 801,59 SEK (P/E 19,3x, EPS 41,49 SEK, LN 2,26B SEK vs Base 1,57B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY26/27E Chuẩn hóa) (EBIT 12,8%):** Giá hợp lý 507,98 SEK (-1,0%) - Doanh thu FY26/27E đạt ~14,00 tỷ SEK (+11,9% vs FY26 nhờ Q2 & tháng 11 bứt tốc), biên EBIT giữ 12,8% và thuế 21,0% (NOPAT 1,416 tỷ SEK), P/E mục tiêu 20,5x cộng tiền mặt ròng +0,34 tỷ SEK trên 57,80M CP.
 - **Tầng 2 - Sốc Đồng USD Mạnh & Cước Biển (-22% Biên EBIT) (EBIT 10,0%):** Giá hợp lý 307,94 SEK (-40,0%) - USD tăng giá đẩy giá vốn nhập hàng châu Á làm biên gộp lùi về ~44,5% và biên EBIT giảm về 10,0% trên doanh thu 13,00 tỷ SEK (NOPAT 1,027 tỷ SEK), thị trường nén P/E về 17,0x.
 - **Tầng 3 - Suy thoái Tiêu dùng Bắc Âu & Cạnh tranh Temu (-35% Biên EBIT) (EBIT 8,3%):** Giá hợp lý 199,98 SEK (-61,0%) - Sức mua DIY/gia dụng suy yếu kéo doanh thu về 11,80 tỷ SEK, đòn bẩy chi phí thuê cố định kéo biên EBIT về 8,3% (NOPAT 0,774 tỷ SEK), P/E phòng thủ 14,5x.

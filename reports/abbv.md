@@ -76,8 +76,14 @@ Bốn đặc thù kiểm toán sống còn của sub-sector này gồm: (1) Tác
 - **#5 Rủi ro Tích hợp & ROI của Chuỗi M&A (Cerevel, ImmunoGen, Apogee) (Chiến lược & R&D, P:3/5, I:4/5):** Sau thất bại của emraclidine (Cerevel), nếu zumilokibart (Apogee \$10,9B) gặp trở ngại pha 3 sẽ gây suy giảm tài sản vô hình lớn. *Giám sát:* FDA vừa duyệt Juvmo (tavapadon) và Elahere/Emrelis đang thương mại hóa thuận lợi.
 - **#6 Biên độ Giá Mỏng ở Vùng Đỉnh (\$284,65 vs Đỉnh \$302,98) (Định giá & Thị trường, P:3/5, I:3/5):** Giá chỉ cách đỉnh 52 tuần 6% với upside kỳ vọng gia quyền +7,15%, dễ rung lắc nếu thị trường xoay vòng khỏi cổ phiếu phòng thủ. *Giám sát:* Forward P/E 17,55x và cổ tức 2,42% tạo nền hỗ trợ tốt quanh vùng \$235 - \$260.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$66,01B (+8,0%) | Biên EBIT 36,5% | LN ròng \$20,12B | EPS \$11,38 | FCF/cp \$10,24
+- **FY2027E (Base):** Doanh thu \$70,56B (+6,9%) | Biên EBIT 36,5% | LN ròng \$21,51B | EPS \$12,35 | FCF/cp \$11,12
+- **FY2028E (Base):** Doanh thu \$74,66B (+5,8%) | Biên EBIT 36,5% | LN ròng \$22,75B | EPS \$13,27 | FCF/cp \$11,94
+- **FY2029E (Base):** Doanh thu \$78,17B (+4,7%) | Biên EBIT 36,5% | LN ròng \$23,82B | EPS \$14,10 | FCF/cp \$12,69
+- **FY2030E (Base):** Doanh thu \$81,07B (+3,7%) | Biên EBIT 36,5% | LN ròng \$24,71B | EPS \$14,85 | FCF/cp \$13,36
+- **Định giá Ngược 2030 tại \$288,56:** Cần giá 2030 đạt \$422,48 (P/E 17,5x, EPS \$24,17, LN \$40,22B vs Base \$24,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 36,5%):** Giá hợp lý \$285,87 (+0,4%) - Doanh thu FY27E tăng +8,0% lên \$71,30B nhờ Skyrizi, Rinvoq và Juvmo; biên EBIT 36,5%, thuế 16,5% (NOPAT \$21,73B); bội số EV/NOPAT 26,5x trừ nợ ròng \$70,54B trên 1.767,62M cp.
 - **Tầng 2 - Giảm tốc Miễn dịch & Áp lực Đòn bẩy Nợ (EBIT 33,0%):** Giá hợp lý \$200,31 (-29,6%) - Tăng trưởng chững lại đẩy doanh thu về \$67,00B (+1,5% vs TTM), cạnh tranh PBM kéo biên EBIT về 33,0% (NOPAT \$18,46B); bội số nén về 23,0x trừ nợ ròng \$70,54B.
 - **Tầng 3 - Sốc IRA, Thẩm mỹ & Rủi ro M&A Impairment (EBIT 29,0%):** Giá hợp lý \$127,22 (-55,3%) - Mảng Thẩm mỹ giảm sâu kết hợp xói mòn giá IRA/cạnh tranh kéo doanh thu về \$61,00B và biên EBIT về 29,0% (NOPAT \$14,77B); bội số phòng thủ 20,0x trừ nợ ròng \$70,54B.

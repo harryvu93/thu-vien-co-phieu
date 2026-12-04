@@ -74,8 +74,14 @@ Apotea AB duy trì cấu trúc quản trị đậm chất doanh nhân thực chi
 - **#5 Rủi ro Thực thi & Chi phí Mở rộng Sang Na Uy (apotea.no) (Chiến lược Mở rộng, P:3/5, I:3/5):** Thị trường Na Uy có cấu trúc chuỗi nhà thuốc vật lý chặt chẽ và rào cản logistics ngoài EU đòi hỏi đầu tư marketing để xây dựng tệp khách hàng. *Giám sát:* Triển khai thận trọng từ soft-launch mùa xuân 2026 trước khi tăng tốc từ mùa thu, hạn chế đốt vốn ồ ạt.
 - **#6 Độ Phủ Phân tích Mỏng & Thanh khoản Free-Float Cô đặc (Thanh khoản & Quản trị, P:2/5, I:3/5):** Chỉ có 2 chuyên gia Phố Wall theo dõi và gần 69% free-float thuộc 61 định chế Bắc Âu bên cạnh 39,71% nội bộ, dễ gây biến động mạnh khi quỹ tái cơ cấu. *Giám sát:* CEO Pär Svärdson và ban điều hành nắm giữ ổn định lâu dài, tạo cam kết đồng hành vốn bền vững.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 7,81B SEK (+12,0%) | Biên EBIT 5,1% | LN ròng 314,7M SEK | EPS 3,02 SEK | FCF/cp 2,72 SEK
+- **FY2027E (Base):** Doanh thu 8,60B SEK (+10,2%) | Biên EBIT 5,1% | LN ròng 346,6M SEK | EPS 3,33 SEK | FCF/cp 3,00 SEK
+- **FY2028E (Base):** Doanh thu 9,32B SEK (+8,3%) | Biên EBIT 5,1% | LN ròng 375,5M SEK | EPS 3,61 SEK | FCF/cp 3,25 SEK
+- **FY2029E (Base):** Doanh thu 9,92B SEK (+6,5%) | Biên EBIT 5,1% | LN ròng 399,8M SEK | EPS 3,84 SEK | FCF/cp 3,46 SEK
+- **FY2030E (Base):** Doanh thu 10,40B SEK (+4,8%) | Biên EBIT 5,1% | LN ròng 419,1M SEK | EPS 4,03 SEK | FCF/cp 3,62 SEK
+- **Định giá Ngược 2030 tại 109,10 SEK:** Cần giá 2030 đạt 159,73 SEK (P/E 23,0x, EPS 6,94 SEK, LN 722,8M SEK vs Base 419,1M SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +72% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hậu Varberg) (EBIT 5,4%):** Giá hợp lý 98,89 SEK (-6,9%) - Doanh thu FY27E tăng ~14% lên 8,90 tỷ SEK nhờ Rx và giao hàng cùng ngày; tự động hóa Varberg giữ biên EBIT ở 5,4% và thuế 21,0% (NOPAT 0,380 tỷ SEK); áp bội số 27,5x trừ nợ ròng 0,15 tỷ SEK trên 104,07M CP.
 - **Tầng 2 - Sốc Cạnh tranh Giá & Chi phí Chặng cuối (-20% Biên EBIT) (EBIT 4,3%):** Giá hợp lý 58,88 SEK (-44,6%) - Tăng trưởng chậm lại về 8,40 tỷ SEK, tỷ trọng Rx cao kết hợp cước last-mile tăng kéo biên EBIT giảm về 4,3% (NOPAT 0,285 tỷ SEK), thị trường tái định giá bội số về chuẩn bán lẻ 22,0x trừ nợ ròng 0,15 tỷ SEK.
 - **Tầng 3 - Chiến tranh Giá OTC & Ách tắc Tồn kho (-35% Biên EBIT) (EBIT 3,5%):** Giá hợp lý 35,86 SEK (-66,2%) - Cạnh tranh từ Apoteket/Meds buộc khuyến mãi sâu và trích lập hàng cận date trong khối tồn kho 837,7M SEK, doanh thu 7,80 tỷ SEK, biên EBIT lùi về 3,5% (NOPAT 0,216 tỷ SEK), P/E nén về 18,0x.

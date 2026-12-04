@@ -75,8 +75,14 @@ Nucor Corp. là chuẩn mực quản trị doanh nghiệp kiểu Mỹ trong ngà
 - **#5 Rủi ro Thay đổi Chính sách Thuế quan Bảo hộ (Mục 232 / USMCA) (Chính sách & Thương mại, P:2/5, I:4/5):** Việc nới lỏng thuế nhập khẩu thép hoặc miễn trừ hạn ngạch rộng rãi sẽ cho phép thép giá rẻ châu Á/châu Âu ép mặt bằng giá thép Mỹ. *Giám sát:* Vận hành với chi phí EAF thuộc nhóm thấp nhất thế giới và lợi thế giao hàng nhanh nội địa tại Mỹ.
 - **#6 Rủi ro Kỹ thuật trong Giai đoạn Tăng tải West Virginia & Phình Vốn lưu động (Vận hành & Dòng tiền, P:2/5, I:3/5):** Phải thu Q3 tăng lên 4,30 tỷ USD và tồn kho 6,02 tỷ USD; ngoài ra việc nâng công suất West Virginia và Brandenburg đòi hỏi kiểm soát lỗi phế phẩm ban đầu. *Giám sát:* Kinh nghiệm quản lý phân quyền 100+ cơ sở tại Mỹ và tiền mặt dự trữ 3,64 tỷ USD.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$38,83B (+5,0%) | Biên EBIT 12,5% | LN ròng \$3,74B | EPS \$16,62 | FCF/cp \$14,95
+- **FY2027E (Base):** Doanh thu \$40,60B (+4,6%) | Biên EBIT 12,5% | LN ròng \$3,91B | EPS \$17,64 | FCF/cp \$15,87
+- **FY2028E (Base):** Doanh thu \$42,27B (+4,1%) | Biên EBIT 12,5% | LN ròng \$4,07B | EPS \$18,64 | FCF/cp \$16,78
+- **FY2029E (Base):** Doanh thu \$43,83B (+3,7%) | Biên EBIT 12,5% | LN ròng \$4,22B | EPS \$19,62 | FCF/cp \$17,66
+- **FY2030E (Base):** Doanh thu \$45,27B (+3,3%) | Biên EBIT 12,5% | LN ròng \$4,36B | EPS \$20,58 | FCF/cp \$18,52
+- **Định giá Ngược 2030 tại \$269,85:** Cần giá 2030 đạt \$395,08 (P/E 12,4x, EPS \$31,81, LN \$6,74B vs Base \$4,36B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +55% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E Chuẩn hóa) (EBIT 14,0%):** Giá hợp lý \$267,98 (+2,0%) - Doanh thu tăng +5,0% lên 40,77 tỷ USD khi West Virginia tăng tải; biên EBIT giữ ở mức trên trung bình chu kỳ 14,0% (thận trọng hơn Q3 16,73%; NOPAT 4,40 tỷ USD); EV/NOPAT 14,5x trừ nợ ròng 3,45 tỷ USD trên 224,94M CP.
 - **Tầng 2 - Dư cung EAF & Nén Spread về Mid-Low (EBIT 10,0%):** Giá hợp lý \$151,03 (-42,5%) - Cạnh tranh thép dẹt EAF mới kéo doanh thu về 36,00 tỷ USD và ép biên EBIT về 10,0% (NOPAT 2,77 tỷ USD); bội số nén về 13,5x trừ nợ ròng 3,45 tỷ USD.
 - **Tầng 3 - Suy thoái Xây dựng Mỹ (Đáy Biên FY25) (EBIT 8,2%):** Giá hợp lý \$103,26 (-60,7%) - Cầu xây dựng thương mại giảm kéo doanh thu về 32,50 tỷ USD (mức FY25) và biên EBIT lùi về đáy 8,2% của năm 2025 (NOPAT 2,05 tỷ USD); bội số phòng thủ 13,0x trừ nợ ròng 3,45 tỷ USD.

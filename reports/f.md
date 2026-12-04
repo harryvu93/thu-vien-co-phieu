@@ -77,8 +77,14 @@ Theo kỷ luật Section 9, nhà đầu tư theo dõi Ford bắt buộc phải k
 - **#5 Rủi ro Thuế quan Bắc Mỹ & Chu kỳ Kinh tế (Beta 1,909) (Vĩ mô & Chính sách, P:3/5, I:4/5):** Hệ số Beta 1,909 cao nhất nhóm OEM Mỹ; chuỗi cung ứng qua Canada (nhà máy Oakville)/Mexico và nhu cầu xe thương mại Ford Pro chịu tác động mạnh nếu kinh tế giảm tốc. *Giám sát:* Tỷ trọng sản xuất tại Mỹ lớn nhất trong Detroit 3 đối với dòng F-Series và Super Duty.
 - **#6 Xung đột Lợi ích từ Cấu trúc Dual-Class 40% Quyền Biểu quyết (Quản trị Doanh nghiệp, P:4/5, I:2/5):** Gia tộc Ford nắm 40% quyền biểu quyết qua 70,85M cp hạng B (1,8% vốn), ưu tiên giữ cổ tức thay vì cải tổ quyết liệt hoặc bị thúc ép bởi cổ đông hoạt động. *Giám sát:* Tách bạch minh bạch 4 mảng Ford Pro / Blue / Model e / Credit để thị trường giám sát trực tiếp hiệu quả từng mảng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$186,97B (+1,8%) | Biên EBIT 4,2% | LN ròng \$6,44B | EPS \$1,64 | FCF/cp \$1,48
+- **FY2027E (Base):** Doanh thu \$190,34B (+1,8%) | Biên EBIT 6,7% | LN ròng \$10,38B | EPS \$2,61 | FCF/cp \$2,35
+- **FY2028E (Base):** Doanh thu \$193,76B (+1,8%) | Biên EBIT 9,1% | LN ròng \$14,46B | EPS \$3,58 | FCF/cp \$3,22
+- **FY2029E (Base):** Doanh thu \$197,25B (+1,8%) | Biên EBIT 11,6% | LN ròng \$18,68B | EPS \$4,55 | FCF/cp \$4,10
+- **FY2030E (Base):** Doanh thu \$200,80B (+1,8%) | Biên EBIT 14,0% | LN ròng \$23,05B | EPS \$5,54 | FCF/cp \$4,98
+- **Định giá Ngược 2030 tại \$11,74:** Cần giá 2030 đạt \$17,19 (P/E 8,0x, EPS \$2,15, LN \$8,95B vs Base \$23,05B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 39% mức dự phóng Base Case (\$23,05B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Phục hồi (Ford Pro giữ nhịp & Giảm lỗ EV) (EBIT 4,2%):** Giá hợp lý \$13,04 (+16,8%) - Doanh thu tăng +1,8% lên \$190,34 tỷ, biên EBIT hồi phục về 4,2% (NOPAT \$6,56B sau thuế 18%), bội số P/E trên NOPAT 7,8x (tách biệt nợ tự thanh khoản của Ford Credit) trên 3.922,37M cp.
 - **Tầng 2 - Sốc Chi phí Triệu hồi Kéo dài & Biên Model e Chậm cải thiện (EBIT 2,8%):** Giá hợp lý \$8,52 (-23,7%) - Doanh thu giảm -2,7% về \$182,00 tỷ; trích lập bảo hành mới và giảm giá xe giữ biên EBIT ở 2,8% (NOPAT \$4,18B), bội số P/E trên NOPAT 8,0x.
 - **Tầng 3 - Suy thoái Kinh tế Mỹ, Tín dụng Ford Credit & Cắt Cổ tức (EBIT 1,8%):** Giá hợp lý \$5,59 (-50,0%) - Doanh số Ford Pro và Ford Blue sụt giảm đẩy doanh thu về \$165,00 tỷ (-11,7% vs TTM), biên EBIT co về 1,8% (NOPAT \$2,44B) kèm nợ xấu Ford Credit tăng; bội số P/E trên NOPAT 9,0x.

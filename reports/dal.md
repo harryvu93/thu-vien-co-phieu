@@ -79,8 +79,14 @@ Bộ máy lãnh đạo Delta là tiêu chuẩn vàng về tính kế thừa và 
 - **#5 Bán ròng của Định chế lớn ở vùng \$80+ (Chốt lời chu kỳ) (Dòng tiền thị trường, P:3/5, I:3/5):** BlackRock, Vanguard, FMR, State Street đồng loạt giảm 6,8% - 8,8% vị thế trong Q3/2026 sau nhịp tăng +50% từ đáy; Beta cao 1,42. *Giám sát:* Berkshire Hathaway tăng +12,44% lên 9,80% cổ phần và 24 chuyên gia Phố Wall vẫn giữ mục tiêu trung bình \$101,86.
 - **#6 Áp lực CapEx Đội bay (~\$4,5B-\$5,3B/năm) & Tồn kho Lọc dầu (Phân bổ vốn, P:3/5, I:3/5):** CapEx cao ngốn 69% OCF TTM (chỉ còn \$2,49B FCF) trong khi tồn kho tăng lên \$2,64B (+65% vs cuối 2025) vì mảng lọc dầu. *Giám sát:* Đơn hàng Boeing 787-10 giao từ 2031 giúp giãn áp lực CapEx thân rộng và Delta TechOps MRO tạo dòng tiền bù đắp.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$71,80B (+4,5%) | Biên EBIT 8,2% | LN ròng \$4,53B | EPS \$6,89 | FCF/cp \$6,20
+- **FY2027E (Base):** Doanh thu \$74,70B (+4,0%) | Biên EBIT 8,2% | LN ròng \$4,72B | EPS \$7,17 | FCF/cp \$6,45
+- **FY2028E (Base):** Doanh thu \$77,38B (+3,6%) | Biên EBIT 8,2% | LN ròng \$4,89B | EPS \$7,43 | FCF/cp \$6,68
+- **FY2029E (Base):** Doanh thu \$79,79B (+3,1%) | Biên EBIT 8,2% | LN ròng \$5,04B | EPS \$7,66 | FCF/cp \$6,89
+- **FY2030E (Base):** Doanh thu \$81,95B (+2,7%) | Biên EBIT 8,2% | LN ròng \$5,17B | EPS \$7,86 | FCF/cp \$7,08
+- **Định giá Ngược 2030 tại \$84,02:** Cần giá 2030 đạt \$123,01 (P/E 10,6x, EPS \$11,63, LN \$7,65B vs Base \$5,17B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +48% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hạ nhiệt CASM-ex & Giảm nợ) (EBIT 8,5%):** Giá hợp lý \$94,88 (+13,1%) - Doanh thu tăng +4,5% lên \$75,03B; CASM-ex hạ về tăng thấp 1 chữ số giúp biên EBIT hồi phục về 8,5% (thuế 23,0%, NOPAT \$4.91B); bội số 16,0x EV/NOPAT trừ \$16,15B nợ ròng trên 657,91M cp.
 - **Tầng 2 - Giá dầu Neo cao & Cạnh tranh Vé Nội địa (EBIT 6,8%):** Giá hợp lý \$61,17 (-27,1%) - Doanh thu giữ nền TTM \$71,80B; giá jet fuel cao kéo dài ép biên EBIT xuống 6,8% (NOPAT \$3.76B); bội số EV/NOPAT nén về 15,0x trừ \$16,15B nợ ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng Mỹ & Giảm Tốc Thẻ Amex (EBIT 5,2%):** Giá hợp lý \$32,81 (-60,9%) - Cầu hạng thương gia và chi tiêu Amex giảm kéo doanh thu về \$65,00B (-9,5% vs TTM); biên EBIT rơi về 5,2% (NOPAT \$2.6B); bội số phòng thủ 14,5x trừ \$16,15B nợ ròng.

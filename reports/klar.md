@@ -74,8 +74,14 @@ Cơ cấu lãnh đạo mang đậm dấu ấn nhà sáng lập với CEO Sebasti
 - **#5 Chậm đạt lợi nhuận GAAP bền vững & Rủi ro SBC cao (Kế toán & Lợi nhuận, P:3/5, I:4/5):** Công ty vẫn lỗ GAAP -\$65M trong Q3/2026 (SBC nhảy vọt lên \$54M) và giữ lại nhiều dư nợ Fair Financing trên bảng cân đối làm giảm pull-forward TMD ngắn hạn. *Giám sát:* Đòn bẩy chi phí vận hành AI (chỉ 2.831 nhân sự) giúp Adj. OI dương +\$21M và hướng tới mục tiêu Adj. OI \$280 - \$300M cả năm FY2026.
 - **#6 Rủi ro Pháp lý BNPL & Quản trị Dual-Class (Pháp lý & Quản trị, P:2/5, I:3/5):** Siết chặt quy định bảo vệ người tiêu dùng BNPL tại Anh (FCA), EU (CCD2) và Mỹ (CFPB), cộng cấu trúc cổ phiếu Class B (10 phiếu/CP) hạn chế tiếng nói cổ đông thiểu số. *Giám sát:* Sở hữu giấy phép ngân hàng EU chuẩn mực cao, dự phòng tín dụng cải thiện về 0,56% GMV và tỷ lệ gắn kết lợi ích lớn của nhà sáng lập (21,8% nội bộ).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$4,15B (+13,5%) | Biên EBIT 11,0% | LN ròng \$356,1M | EPS \$0,936 | FCF/cp \$0,843
+- **FY2027E (Base):** Doanh thu \$4,62B (+11,4%) | Biên EBIT 11,0% | LN ròng \$396,5M | EPS \$1,03 | FCF/cp \$0,924
+- **FY2028E (Base):** Doanh thu \$5,05B (+9,2%) | Biên EBIT 11,0% | LN ròng \$433,1M | EPS \$1,11 | FCF/cp \$0,995
+- **FY2029E (Base):** Doanh thu \$5,40B (+7,1%) | Biên EBIT 11,0% | LN ròng \$463,7M | EPS \$1,17 | FCF/cp \$1,05
+- **FY2030E (Base):** Doanh thu \$5,68B (+5,2%) | Biên EBIT 11,0% | LN ròng \$487,6M | EPS \$1,21 | FCF/cp \$1,09
+- **Định giá Ngược 2030 tại \$14,71:** Cần giá 2030 đạt \$21,54 (P/E 16,1x, EPS \$1,34, LN \$540,2M vs Base \$487,6M). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +11%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 11,0%):** Giá hợp lý \$17,00 (+14,9%) - Doanh thu FY27E tăng +13,5% lên \$4,71B nhờ Fair Financing và Klarna Card; biên EBIT chuẩn hóa 11,0% (thuế 22%, NOPAT \$404M); bội số 16,0x EV/NOPAT trên 380,35M CP, net_cash_b = \$0.
 - **Tầng 2 - Sốc Tín dụng Mỹ & Thắt chặt Forward-Flow (EBIT 7,5%):** Giá hợp lý \$10,37 (-29,9%) - Dự phòng rủi ro tín dụng tăng +20 bps lên 0,76% GMV khi tiêu dùng Mỹ chậm lại; doanh thu chỉ đạt \$4,35B và biên EBIT bị nén về 7,5% (NOPAT \$255M); bội số 15,5x, net_cash_b = \$0.
 - **Tầng 3 - Suy thoái Tiêu dùng & Đóng băng Thanh khoản (EBIT 3,5%):** Giá hợp lý \$7,00 (-52,7%) - Kinh tế Mỹ - EU suy thoái kéo doanh thu lùi -6% về \$3,90B, mất tín dụng vượt 0,85% GMV khiến biên EBIT thu hẹp còn 3,5% (NOPAT \$106,5M); định giá theo 1,2x P/B phòng thủ (~25,0x đáy chu kỳ).

@@ -74,8 +74,14 @@ Nhóm sáng lập Brian Armstrong (42 tuổi, thù lao \$9,71M, thực hiện qu
 - **#5 Rủi ro tập trung pháp lý & thuế quan/quy định tài sản số tại Mỹ (Pháp lý & Địa lý, P:3/5, I:4/5):** 84% doanh thu Q3 và 9T/2026 vẫn phụ thuộc thị trường Mỹ; mọi thay đổi quy định staking (\$85,7M/quý) hay prediction markets đều tác động trực diện. *Giám sát:* Đón đầu khung pháp lý GENIUS Act tại Mỹ, tích hợp Deribit mở rộng tỷ trọng doanh thu quốc tế (hiện 16%).
 - **#6 Rủi ro Lưu ký & An ninh mạng quy mô 12,5% vốn hóa crypto (Vận hành & Bảo mật, P:2/5, I:5/5):** Nắm giữ 12,5% tổng vốn hóa crypto toàn cầu và làm đối tác lưu ký cho hầu hết ETF Mỹ; bất kỳ sự cố tấn công ví lạnh/hệ thống nào đều mang tính sống còn. *Giám sát:* Hạ tầng lưu ký tách biệt chuẩn SOC/kiểm toán công khai, bảo hiểm định chế và nguồn lực R&D nâng cấp lộ trình hậu lượng tử.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$5,44B (+14,0%) | Biên EBIT 20,0% | LN ròng \$870,4M | EPS \$3,89 | FCF/cp \$3,50
+- **FY2027E (Base):** Doanh thu \$6,08B (+11,8%) | Biên EBIT 20,0% | LN ròng \$973,1M | EPS \$4,42 | FCF/cp \$3,97
+- **FY2028E (Base):** Doanh thu \$6,67B (+9,6%) | Biên EBIT 20,0% | LN ròng \$1,07B | EPS \$4,91 | FCF/cp \$4,42
+- **FY2029E (Base):** Doanh thu \$7,16B (+7,4%) | Biên EBIT 20,0% | LN ròng \$1,15B | EPS \$5,36 | FCF/cp \$4,82
+- **FY2030E (Base):** Doanh thu \$7,55B (+5,4%) | Biên EBIT 20,0% | LN ròng \$1,21B | EPS \$5,73 | FCF/cp \$5,16
+- **Định giá Ngược 2030 tại \$93,06:** Cần giá 2030 đạt \$136,26 (P/E 22,1x, EPS \$6,17, LN \$1,30B vs Base \$1,21B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +8%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Xuyên Chu kỳ (Base Model) (EBIT 20,0%):** Giá hợp lý \$79,75 (-14,3%) - Doanh thu TTM \$5,44B tăng trưởng +14,0%/năm nhờ USDC, Deribit, Base & Prediction Markets; biên EBIT bình thường hóa 20,0% (tương đương FY25), thuế 20%, P/E 24,0x, WACC 11,5% (net_cash_b=0,0).
 - **Tầng 2 - Mùa đông Crypto Kéo dài & Hạ Lãi suất (-30% EBIT) (EBIT 14,0%):** Giá hợp lý \$36,80 (-60,5%) - Doanh thu lùi về \$4,80B (+6,0% CAGR) khi spot trầm lắng và lãi suất USDC giảm; biên EBIT nén về 14,0%, P/E mục tiêu 20,0x, WACC 12,5%.
 - **Tầng 3 - Sốc Đóng băng Thanh khoản & Phí (-60% EBIT) (EBIT 8,0%):** Giá hợp lý \$13,70 (-85,3%) - Bitcoin suy giảm kéo dài dưới \$45.000, doanh thu thu hẹp về \$4,10B (0% CAGR), biên EBIT còn 8,0%, bội số phòng thủ 16,0x, WACC 13,5%.

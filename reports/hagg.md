@@ -74,8 +74,14 @@ Ban điều hành Hensoldt AG gồm CEO kiêm Chủ tịch Hội đồng điều
 - **#5 Độ trễ Phê duyệt Ngân sách Quốc hội Đức (Bundestag) (Chính trị & Chính sách, P:3/5, I:3/5):** Thị trường Đức chiếm ~58% doanh thu; tranh luận trần nợ công có thể làm trễ các gói mua sắm (như dời gói PEGASUS top-up sang 2027). *Giám sát:* Đa dạng hóa doanh thu ngoài Đức hướng tới mục tiêu 50% (châu Âu ngoài Đức đã đạt ~31%).
 - **#6 Rủi ro Thực thi M&A Tương lai (Dư địa ~€1 tỷ M&A Headroom) (Phân bổ Vốn, P:2/5, I:3/5):** Tham vọng đạt €10 tỷ vào 2035 phụ thuộc một phần vào M&A; mua lại ở vùng định giá ngành cao dễ làm giảm ROIC ngắn hạn. *Giám sát:* Giám sát kỷ luật tích hợp ESG GmbH trước khi mở rộng thêm các thương vụ lớn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 2,78B EUR (+14,0%) | Biên EBIT 12,5% | LN ròng 246,7M EUR | EPS €2,14 | FCF/cp €1,92
+- **FY2027E (Base):** Doanh thu 3,11B EUR (+11,8%) | Biên EBIT 12,5% | LN ròng 275,8M EUR | EPS €2,42 | FCF/cp €2,18
+- **FY2028E (Base):** Doanh thu 3,41B EUR (+9,6%) | Biên EBIT 12,5% | LN ròng 302,3M EUR | EPS €2,70 | FCF/cp €2,43
+- **FY2029E (Base):** Doanh thu 3,66B EUR (+7,4%) | Biên EBIT 12,5% | LN ròng 324,7M EUR | EPS €2,94 | FCF/cp €2,65
+- **FY2030E (Base):** Doanh thu 3,86B EUR (+5,4%) | Biên EBIT 12,5% | LN ròng 342,3M EUR | EPS €3,15 | FCF/cp €2,83
+- **Định giá Ngược 2030 tại €91,30:** Cần giá 2030 đạt €133,67 (P/E 25,8x, EPS €5,19, LN 564,2M EUR vs Base 342,3M EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +65% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Mở rộng Công suất (2027E - 2028E Scale) (EBIT 12,5%):** Giá hợp lý €91,42 (-0,4%) - Doanh thu đạt €3,50B (hướng tới mục tiêu €6B năm 2030); biên EBIT mở rộng lên 12,5% (thuế Đức 29,0%, NOPAT €0,311B); EV/NOPAT 37,5x trừ €1,09B nợ ròng theo raw_yf trên 115,50M CP.
 - **Tầng 2 - Sốc Chuỗi Cung ứng & Tắc nghẽn Tồn kho (EBIT 11,0%):** Giá hợp lý €64,81 (-29,4%) - Linh kiện GaN/sản xuất radar chậm khiến doanh thu dừng ở €3,05B; chi phí vận hành giữ biên EBIT ở 11,0% (NOPAT €0,238B); bội số lùi về 36,0x trừ €1,09B nợ ròng.
 - **Tầng 3 - Trì hoãn Ngân sách Đức & Nén Bội số Ngành (EBIT 9,5%):** Giá hợp lý €40,89 (-55,5%) - Doanh thu đi ngang nền TTM €2,78B; biên EBIT nén về 9,5% (NOPAT €0,188B); bội số phòng thủ 31,0x trừ €1,09B nợ ròng.

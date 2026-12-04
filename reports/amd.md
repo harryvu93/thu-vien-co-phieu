@@ -77,8 +77,14 @@ Cấu trúc kinh tế này tạo cơ hội doanh thu hàng chục tỷ USD nhưn
 - **#5 Định giá Kéo căng (P/S 17,7x) & Biến động GAAP từ Warrant Khách hàng (Định giá & Kế toán, P:3/5, I:4/5):** Beta 2,54x và P/S 17,7x không có biên an toàn nếu tăng trưởng hụt hơi; biến động giá cổ phiếu tạo chi phí phi tiền mặt hàng tỷ USD từ warrant OpenAI. *Giám sát:* Duy trì +\$6,57B tiền mặt ròng và quản trị kỳ vọng rõ ràng bằng chỉ số Non-GAAP hoạt động cốt lõi.
 - **#6 Nút thắt Chuỗi cung ứng TSMC N2/CoWoS & Bộ nhớ HBM4 (Vận hành & Chuỗi cung ứng, P:3/5, I:4/5):** Mô hình fabless phụ thuộc hoàn toàn vào phân bổ công suất đóng gói CoWoS tại TSMC và nguồn cung HBM từ SK Hynix/Micron/Samsung. *Giám sát:* Đặt cọc công suất dài hạn (thể hiện qua bước nhảy tồn kho Q3) và đa dạng hóa nhà cung cấp HBM.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$45,44B (+28,0%) | Biên EBIT 26,0% | LN ròng \$10,04B | EPS \$6,07 | FCF/cp \$5,46
+- **FY2027E (Base):** Doanh thu \$55,94B (+23,1%) | Biên EBIT 26,0% | LN ròng \$12,36B | EPS \$7,58 | FCF/cp \$6,82
+- **FY2028E (Base):** Doanh thu \$66,12B (+18,2%) | Biên EBIT 26,0% | LN ròng \$14,61B | EPS \$9,10 | FCF/cp \$8,19
+- **FY2029E (Base):** Doanh thu \$74,91B (+13,3%) | Biên EBIT 26,0% | LN ròng \$16,56B | EPS \$10,47 | FCF/cp \$9,42
+- **FY2030E (Base):** Doanh thu \$81,57B (+8,9%) | Biên EBIT 26,0% | LN ròng \$18,03B | EPS \$11,57 | FCF/cp \$10,41
+- **Định giá Ngược 2030 tại \$441,66:** Cần giá 2030 đạt \$646,63 (P/E 32,2x, EPS \$20,08, LN \$31,29B vs Base \$18,03B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +74% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Ramp Helios) (EBIT 27,0%):** Giá hợp lý \$492,07 (+1,5%) - Doanh thu FY27E đạt \$88,00B (phản ánh nền Q4/2026 \$17B/quý và đà ramp Helios/MI450); biên EBIT chuẩn hóa (ex-warrant) đạt 27,0%, thuế 15%, bội số EV/NOPAT 40,0x cộng \$6,57B tiền ròng trên 1.655,07M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Cạnh tranh ASIC & Chậm Ramp) (EBIT 21,0%):** Giá hợp lý \$215,36 (-55,6%) - Cạnh tranh Nvidia/ASIC kìm doanh thu FY27E ở mức \$70,00B; chi phí hệ thống rack-scale và ROCm nén biên EBIT về 21,0%; bội số tái định giá giảm về 28,0x NOPAT cộng \$6,57B tiền ròng.
 - **Tầng 3 - Suy thoái Chu kỳ AI & Giãn CapEx Hyperscaler (EBIT 15,0%):** Giá hợp lý \$81,01 (-83,3%) - Nhóm Big Tech cắt giảm CapEx AI khiến doanh thu lùi về \$50,00B; trích lập tồn kho ép biên EBIT về 15,0%; bội số phòng thủ 20,0x NOPAT cộng \$6,57B tiền ròng.

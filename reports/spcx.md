@@ -74,8 +74,14 @@ Quyền lực quản trị tại SpaceX tập trung tuyệt đối vào Founder,
 - **#5 Trì hoãn Kỹ thuật Starship & Cạnh tranh Vệ tinh LEO (Vận hành & Kỹ thuật, P:3/5, I:4/5):** Mục tiêu phóng hàng tuần Starship V3 để giữ đà mở rộng Starlink (>13,6M thuê bao) có thể bị lùi nếu phát sinh sự cố kỹ thuật hoặc cấp phép FAA, trong khi Amazon Kuiper tăng tốc. *Giám sát:* Falcon 9 đã đạt độ tin cậy thương mại gần như tuyệt đối (35 chuyến Q3) làm lưới an toàn cho chuỗi cung ứng quỹ đạo.
 - **#6 Phình to Khoản phải thu (\$4,77B) & Đòn bẩy Nợ \$39,2B (Kế toán & Vĩ mô, P:3/5, I:3/5):** Phải thu tăng gấp 3 lần từ \$1,58B (cuối 2025) lên \$4,77B (Q3/26), nhanh hơn đà doanh thu; nợ vay tăng lên \$39,22B trong bối cảnh lãi suất thực còn nhạy cảm. *Giám sát:* Current Ratio ở mức 3,08x và Quick Ratio 2,95x đảm bảo khả năng thanh toán ngắn hạn an toàn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$32,04B (+42,0%) | Biên EBIT 24,0% | LN ròng \$6,31B | EPS \$0,464 | FCF/cp \$0,418
+- **FY2027E (Base):** Doanh thu \$43,06B (+34,4%) | Biên EBIT 24,0% | LN ròng \$8,47B | EPS \$0,615 | FCF/cp \$0,553
+- **FY2028E (Base):** Doanh thu \$54,60B (+26,8%) | Biên EBIT 24,0% | LN ròng \$10,75B | EPS \$0,768 | FCF/cp \$0,691
+- **FY2029E (Base):** Doanh thu \$65,09B (+19,2%) | Biên EBIT 24,0% | LN ròng \$12,81B | EPS \$0,902 | FCF/cp \$0,812
+- **FY2030E (Base):** Doanh thu \$73,13B (+12,4%) | Biên EBIT 24,0% | LN ròng \$14,39B | EPS \$0,998 | FCF/cp \$0,899
+- **Định giá Ngược 2030 tại \$131,81:** Cần giá 2030 đạt \$192,98 (P/E 35,0x, EPS \$5,52, LN \$79,57B vs Base \$14,39B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +453% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base 5Y DCF) (EBIT 24,0%):** Giá hợp lý \$105,63 (-19,9%) - CAGR 5Y đạt 55% trên nền TTM \$32,04B (Q1/27 đạt \$33B-\$37B), biên EBIT bình thường hóa 24,0% sau khấu hao GPU, WACC 10,5%, P/E kết thúc 38x.
 - **Tầng 2 - Chậm Compute & Khấu hao Nặng (-25% EBIT) (EBIT 18,0%):** Giá hợp lý \$35,54 (-73,0%) - Tăng trưởng CAGR hạ về 38,5% do khách hàng lớn tự chủ GPU, khấu hao Colossus kéo biên EBIT về 18,0%, P/E nén về 28x, WACC 11,5%.
 - **Tầng 3 - Mùa đông AI & Co hẹp Bội số (-45% EBIT) (EBIT 13,2%):** Giá hợp lý \$14,76 (-88,8%) - CAGR giảm còn 25% (chủ yếu dựa vào Starlink ~40% EBIT), mảng SI lỗ sau khấu hao kéo biên hợp nhất về 13,2%, P/E về 22x, WACC 12,5%.

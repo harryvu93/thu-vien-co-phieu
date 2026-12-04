@@ -75,8 +75,14 @@ Cấu trúc quản trị của Oracle mang đậm dấu ấn nhà sáng lập: C
 - **#5 Nút thắt Điện năng & Khấu hao GPU nhanh hơn Tuổi thọ Kinh tế (Hạ tầng & Công nghệ, P:3/5, I:4/5):** Xây dựng >1 GW trung tâm dữ liệu phụ thuộc nguồn điện lưới/máy phát và tốc độ lỗi thời của thế hệ GPU cũ. *Giám sát:* Hiệu suất lấp đầy hiện đạt 97,9% và thời gian bàn giao rút ngắn xuống 24 giờ tại Abilene.
 - **#6 Rủi ro Kế nhiệm Lãnh đạo & Quyền lực Tập trung ở Larry Ellison (Quản trị Doanh nghiệp, P:2/5, I:4/5):** Chủ tịch/CTO Larry Ellison (81 tuổi) nắm 37,4% cổ phần là kiến trúc sư trưởng đằng sau canh bạc nợ OCI. *Giám sát:* Chuyển giao điều hành hằng ngày cho hai đồng CEO trẻ Michael Sicilia (54) và Clayton Magouyrk (39).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$71,78B (+20,0%) | Biên EBIT 32,0% | LN ròng \$18,84B | EPS \$6,04 | FCF/cp \$5,44
+- **FY2027E (Base):** Doanh thu \$83,70B (+16,6%) | Biên EBIT 32,0% | LN ròng \$21,96B | EPS \$6,94 | FCF/cp \$6,25
+- **FY2028E (Base):** Doanh thu \$94,74B (+13,2%) | Biên EBIT 32,0% | LN ròng \$24,86B | EPS \$7,74 | FCF/cp \$6,97
+- **FY2029E (Base):** Doanh thu \$104,03B (+9,8%) | Biên EBIT 32,0% | LN ròng \$27,30B | EPS \$8,37 | FCF/cp \$7,54
+- **FY2030E (Base):** Doanh thu \$111,04B (+6,7%) | Biên EBIT 32,0% | LN ròng \$29,14B | EPS \$8,81 | FCF/cp \$7,92
+- **Định giá Ngược 2030 tại \$98,51:** Cần giá 2030 đạt \$144,23 (P/E 13,8x, EPS \$10,45, LN \$34,58B vs Base \$29,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Guidance) (EBIT 32,0%):** Giá hợp lý \$116,99 (+7,8%) - Doanh thu đạt \$90,0B (+25,4% vs TTM, khớp guidance >=\$90B); biên EBIT 32,0% / EBITDA 46,0% (\$41,4B); áp dụng EV/EBITDA 12,0x trừ nợ ròng \$132,07B trên 3.117,7M cp.
 - **Tầng 2 - Nén Biên OCI & Trễ Backlog (EBIT 26,0%):** Giá hợp lý \$65,41 (-39,8%) - Giải ngân RPO chậm kéo doanh thu FY27E về \$80,0B; cạnh tranh giá thuê GPU ép biên EBIT xuống 26,0% / EBITDA 40,0% (\$32,0B); bội số nén về 10,5x EV/EBITDA trừ nợ ròng \$132,07B.
 - **Tầng 3 - Sốc Tín dụng & Khấu hao GPU (EBIT 21,0%):** Giá hợp lý \$30,38 (-72,0%) - Suy thoái AI kéo doanh thu về \$72,0B, khấu hao cố định kéo biên EBIT về 21,0% / EBITDA 35,0% (\$25,2B); bội số về vùng phòng thủ 9,0x EV/EBITDA trừ nợ ròng \$132,07B.

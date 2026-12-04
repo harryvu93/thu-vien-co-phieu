@@ -74,8 +74,14 @@ Ban lãnh đạo dưới quyền Chủ tịch kiêm CEO Matthew J. Murphy (52 tu
 - **#5 Rủi ro Địa chính trị Trung Quốc/Đài Loan & Hạn chế Xuất khẩu (Chuỗi cung ứng & Pháp lý, P:3/5, I:4/5):** 36,2% hóa đơn giao hàng tại Trung Quốc và 20,2% tại Đài Loan (cộng phụ thuộc đúc wafer TSMC 3nm) đặt MRVL trước rủi ro thuế quan và lệnh cấm xuất khẩu chip mạng. *Giám sát:* Phần lớn hàng giao tại Trung Quốc là cho nhà máy ODM của khách hàng Mỹ/quốc tế; mở rộng chuỗi đóng gói ngoài Trung Quốc.
 - **#6 Thay đổi Chuẩn Kết nối Scale-up (Ethernet vs UALink vs NVLink) (Công nghệ Ngành, P:3/5, I:3/5):** Sự dịch chuyển nhanh trong kiến trúc kết nối cụm AI (như CEO nhận định thu hẹp switch UALink độc lập) có thể làm giảm ROI của một số khoản đầu tư R&D/M&A. *Giám sát:* Sở hữu danh mục đa chuẩn (Ethernet, PCIe/CXL qua XConn, Photonic Fabric qua Celestial AI) để thích ứng theo lựa chọn của hyperscaler.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$10,53B (+18,0%) | Biên EBIT 24,0% | LN ròng \$2,17B | EPS \$2,47 | FCF/cp \$2,23
+- **FY2027E (Base):** Doanh thu \$12,11B (+15,0%) | Biên EBIT 24,0% | LN ròng \$2,50B | EPS \$2,89 | FCF/cp \$2,60
+- **FY2028E (Base):** Doanh thu \$13,58B (+12,1%) | Biên EBIT 24,0% | LN ròng \$2,80B | EPS \$3,29 | FCF/cp \$2,96
+- **FY2029E (Base):** Doanh thu \$14,82B (+9,1%) | Biên EBIT 24,0% | LN ròng \$3,06B | EPS \$3,64 | FCF/cp \$3,28
+- **FY2030E (Base):** Doanh thu \$15,77B (+6,5%) | Biên EBIT 24,0% | LN ròng \$3,26B | EPS \$3,94 | FCF/cp \$3,54
+- **Định giá Ngược 2030 tại \$150,81:** Cần giá 2030 đạt \$220,81 (P/E 25,8x, EPS \$8,57, LN \$7,09B vs Base \$3,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +118% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở FY28E (Hấp thụ Đà Q4 \$3,90B/quý) (EBIT 24,0%):** Giá hợp lý \$179,38 (+10,8%) - Doanh thu tiến lên \$17,50B (tương đương bình quân ~\$4,38B/quý), biên EBIT GAAP mở rộng từ 20,4% (Q3) lên 24,0% nhờ đòn bẩy quy mô, thuế 14% (NOPAT \$3,61B); áp dụng EV/NOPAT 44,0x trừ nợ ròng \$1,37B trên 878,2M cp.
 - **Tầng 2 - Nén Biên LN (ASIC Biên mỏng & Chậm tích hợp Lumentum) (EBIT 18,0%):** Giá hợp lý \$102,79 (-36,5%) - Tỷ trọng Custom XPU biên thấp và chậm hiệp lực kéo doanh thu chững ở \$14,80B, biên EBIT GAAP lùi về 18,0% (NOPAT \$2,29B); bội số nén về 40,0x NOPAT trừ nợ ròng \$1,37B.
 - **Tầng 3 - Sốc Vĩ mô (Hyperscaler cắt CapEx & Mất Socket XPU) (EBIT 13,0%):** Giá hợp lý \$49,85 (-69,2%) - Cú sốc cắt giảm CapEx AI và mất một chương trình ASIC lớn kéo doanh thu về \$11,50B, biên EBIT GAAP nén còn 13,0% (NOPAT \$1,29B); bội số phòng thủ 35,0x trừ nợ ròng \$1,37B.

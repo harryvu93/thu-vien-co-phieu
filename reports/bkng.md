@@ -73,8 +73,14 @@ Booking Holdings được dẫn dắt bởi Chủ tịch & CEO Glenn D. Fogel (6
 - **#5 Nén Take Rate khi tỷ trọng Vé máy bay & Connected Trip tăng (Cơ cấu Sản phẩm, P:3/5, I:2/5):** Vé máy bay (+19% YoY) có take rate thấp hơn nhiều so với lưu trú, đã kéo Adjusted Take Rate Q3 giảm nhẹ -15 bps về ~18,0%. *Giám sát:* Dùng vé máy bay làm phễu đầu vào thu hút khách hàng mới để bán chéo phòng khách sạn, bảo hiểm du lịch và thuê xe biên lợi nhuận cao.
 - **#6 Áp lực thoái vốn ngắn hạn từ các Quỹ Chủ động (13F) (Dòng tiền Thị trường, P:3/5, I:3/5):** Q3/2026 ghi nhận Capital World (-39,6%), T. Rowe Price (-12,0%) và Dodge & Cox (-9,7%) đồng loạt bán ròng, đè nén thị giá về sát đáy 52 tuần. *Giám sát:* Hạn mức mua lại cổ phiếu quỹ còn lại \$12,4 tỷ (\$2,1 tỷ giải ngân riêng Q3) hoạt động như lực cầu hấp thụ trực tiếp ở P/E 12x.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$28,13B (+8,5%) | Biên EBIT 34,5% | LN ròng \$7,86B | EPS \$10,57 | FCF/cp \$9,51
+- **FY2027E (Base):** Doanh thu \$30,18B (+7,3%) | Biên EBIT 34,5% | LN ròng \$8,43B | EPS \$11,51 | FCF/cp \$10,36
+- **FY2028E (Base):** Doanh thu \$32,02B (+6,1%) | Biên EBIT 34,5% | LN ròng \$8,95B | EPS \$12,40 | FCF/cp \$11,16
+- **FY2029E (Base):** Doanh thu \$33,59B (+4,9%) | Biên EBIT 34,5% | LN ròng \$9,39B | EPS \$13,21 | FCF/cp \$11,89
+- **FY2030E (Base):** Doanh thu \$34,88B (+3,8%) | Biên EBIT 34,5% | LN ròng \$9,75B | EPS \$13,92 | FCF/cp \$12,53
+- **Định giá Ngược 2030 tại \$152,62:** Cần giá 2030 đạt \$223,45 (P/E 13,8x, EPS \$16,19, LN \$11,34B vs Base \$9,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 15,0x) (EBIT 34,5%):** Giá hợp lý \$165,33 (+11,6%) - Doanh thu bình thường hóa tăng +8,5% từ nền TTM lên \$30,52 tỷ, biên EBIT sạch 34,5%, thuế 19,0% (NOPAT \$8,53 tỷ); áp dụng P/E mục tiêu 15,0x trừ \$4,99 tỷ nợ ròng trên 743,70 triệu CP hậu chia tách 25:1.
 - **Tầng 2 - Cạnh tranh AI & Nén Biên (-25% EBIT) (EBIT 25,9%):** Giá hợp lý \$85,03 (-42,6%) - Mất lưu lượng miễn phí buộc tăng chi Google/AI marketing: doanh thu giảm -6% về \$26,44 tỷ, biên EBIT giảm 25% về 25,9% (NOPAT \$5,55 tỷ), P/E nén -18% về 12,3x trừ \$4,99 tỷ nợ ròng.
 - **Tầng 3 - Suy thoái Du lịch Toàn cầu (-45% EBIT) (EBIT 19,0%):** Giá hợp lý \$45,25 (-69,4%) - Suy thoái kéo cầu du lịch giảm (-15% doanh thu về \$23,91 tỷ), biên EBIT giảm 45% về 19,0% (NOPAT \$3,68 tỷ), P/E về 10,5x (-30%) trừ \$4,99 tỷ nợ ròng.

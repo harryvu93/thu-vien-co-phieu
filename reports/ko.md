@@ -77,8 +77,14 @@ Cơ cấu quản trị chuyển giao thế hệ tại Coca-Cola được đánh 
 - **#5 Xu hướng sức khỏe dài hạn, Thuốc GLP-1 & Thuế đường (Xu hướng Tiêu dùng, P:3/5, I:3/5):** Nước ngọt có đường truyền thống đối mặt áp lực thuế tiêu thụ đặc biệt tại nhiều quốc gia và sự thay đổi thói quen ăn uống từ thuốc GLP-1. *Giám sát:* Chuyển dịch danh mục Total Beverage sang đồ uống không đường (Zero Sugar), nước tinh khiết, trà/cà phê (Costa, Fuze Tea) và sữa giàu đạm (fairlife, Core Power).
 - **#6 Nhiễu hợp nhất & Thực thi chuỗi đối tác sau tái nhượng quyền CCBA (Vận hành Hệ sinh thái, P:2/5, I:2/5):** Việc bán 75% CCBA gây tác động kỹ thuật -8 điểm % doanh thu so sánh ngắn hạn và đòi hỏi điều phối chặt chẽ với Coca-Cola HBC tại thị trường châu Phi. *Giám sát:* Giữ 25% cổ phần liên kết và hợp đồng đóng chai dài hạn với đối tác chiến lược giàu kinh nghiệm vận hành.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$51,05B (+5,8%) | Biên EBIT 32,2% | LN ròng \$13,23B | EPS \$3,08 | FCF/cp \$2,77
+- **FY2027E (Base):** Doanh thu \$53,70B (+5,2%) | Biên EBIT 32,2% | LN ròng \$13,92B | EPS \$3,29 | FCF/cp \$2,96
+- **FY2028E (Base):** Doanh thu \$56,18B (+4,6%) | Biên EBIT 32,2% | LN ròng \$14,56B | EPS \$3,49 | FCF/cp \$3,14
+- **FY2029E (Base):** Doanh thu \$58,42B (+4,0%) | Biên EBIT 32,2% | LN ròng \$15,14B | EPS \$3,68 | FCF/cp \$3,32
+- **FY2030E (Base):** Doanh thu \$60,44B (+3,5%) | Biên EBIT 32,2% | LN ròng \$15,67B | EPS \$3,87 | FCF/cp \$3,48
+- **Định giá Ngược 2030 tại \$95,73:** Cần giá 2030 đạt \$140,16 (P/E 22,1x, EPS \$6,35, LN \$25,71B vs Base \$15,67B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +64% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E mục tiêu 24,0x) (EBIT 32,2%):** Giá hợp lý \$76,90 (-18,9%) - Doanh thu tăng +5,8% lên \$54,01 tỷ, biên EBIT giữ 32,2%, thuế suất 19,5% (NOPAT \$14,00 tỷ); áp dụng target P/E 24,0x và điều chỉnh 20% nợ ròng (-\$5,18 tỷ) theo chuẩn mô hình trên 4.301,9 triệu CP.
 - **Tầng 2 - Cạn Price/Mix & Sốc Thuế (-25% EBIT) (EBIT 24,2%):** Giá hợp lý \$41,61 (-56,1%) - Doanh thu giảm -6% về \$47,99 tỷ do FX mạnh và mất đà giá, biên EBIT nén 25% về 24,2% do tăng chi phí marketing/trợ giá, thuế 19,5% (NOPAT \$9,35 tỷ), P/E nén -18% về 19,7x, trừ -\$5,18 tỷ điều chỉnh nợ ròng.
 - **Tầng 3 - Suy thoái Toàn cầu & Án phạt IRS (-45% EBIT) (EBIT 17,7%):** Giá hợp lý \$22,94 (-75,8%) - Cú sốc cầu & tỷ giá (-15% doanh thu về \$43,39 tỷ), biên EBIT giảm 45% về 17,7% (NOPAT \$6,18 tỷ), thị trường định giá phòng thủ ở P/E 16,8x (-30%), trừ -\$5,18 tỷ điều chỉnh nợ ròng.

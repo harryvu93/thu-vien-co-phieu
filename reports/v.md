@@ -77,8 +77,14 @@ Cơ cấu quản trị của Visa rất ổn định và có tính kế thừa n
 - **#5 Cạnh tranh Cấu trúc từ Đường ray A2A & Stablecoin (Công nghệ & Đột phá, P:3/5, I:3/5):** Hệ thống thanh toán tức thời quốc gia (FedNow, Pix, UPI) và stablecoin có thể bỏ qua đường ray thẻ truyền thống ở mảng B2B/nội địa. *Giám sát:* Chủ động tích hợp thanh toán bù trừ USDC (Solana, Canton) và mở rộng Visa Direct cho chuyển tiền tài khoản-tới-tài khoản.
 - **#6 Khoản Phải thu Tăng Nhanh (+19,9% YoY) & Chậm lại FX Quốc tế (Kế toán & Vĩ mô, P:2/5, I:3/5):** Phải thu Q4 FY26 đạt \$3,75 tỷ (+19,9% vs doanh thu +13,2%); doanh thu International Transaction chỉ tăng +8% bất chấp volume +13%. *Giám sát:* Thời gian thu tiền bình quân vẫn cực ngắn (~28 ngày) và bộ đệm OCF \$23,73 tỷ đảm bảo thanh khoản tuyệt đối.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$45,90B (+11,0%) | Biên EBIT 66,0% | LN ròng \$24,84B | EPS \$14,41 | FCF/cp \$12,96
+- **FY2027E (Base):** Doanh thu \$50,21B (+9,4%) | Biên EBIT 65,0% | LN ròng \$26,76B | EPS \$15,76 | FCF/cp \$14,18
+- **FY2028E (Base):** Doanh thu \$54,13B (+7,8%) | Biên EBIT 64,0% | LN ròng \$28,41B | EPS \$16,98 | FCF/cp \$15,28
+- **FY2029E (Base):** Doanh thu \$57,49B (+6,2%) | Biên EBIT 63,0% | LN ròng \$29,70B | EPS \$18,02 | FCF/cp \$16,22
+- **FY2030E (Base):** Doanh thu \$60,22B (+4,8%) | Biên EBIT 62,0% | LN ròng \$30,62B | EPS \$18,86 | FCF/cp \$16,98
+- **Định giá Ngược 2030 tại \$434,30:** Cần giá 2030 đạt \$635,86 (P/E 24,8x, EPS \$25,60, LN \$41,55B vs Base \$30,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +36% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 66,0%):** Giá hợp lý \$458,56 (+6,9%) - Doanh thu FY27E tăng +11,0% lên \$50,95B nhờ VAS (+22%) và cross-border bù đắp tái ký 25% hợp đồng; biên EBIT giữ 66,0% (NOPAT \$27,57B); bội số EV/NOPAT 29,0x trừ nợ ròng \$8,87B trên 1.724,5M cp.
 - **Tầng 2 - Sốc Pháp lý DOJ & Incentives Leo thang (EBIT 61,0%):** Giá hợp lý \$325,52 (-24,1%) - Án lệ định tuyến thẻ ghi nợ DOJ và tái ký hợp đồng đẩy client incentives >31% làm doanh thu chỉ tăng +3,5% lên \$47,50B; biên EBIT co 500 bps về 61,0% (NOPAT \$23,76B); bội số nén về 24,0x.
 - **Tầng 3 - Suy thoái Du lịch Xuyên biên giới & Nén Bội số (EBIT 57,0%):** Giá hợp lý \$230,66 (-46,2%) - Suy thoái toàn cầu kéo cross-border và TMĐT giảm, doanh thu lùi về \$43,50B (-5,2% vs FY26); biên EBIT co về 57,0% (NOPAT \$20,33B); bội số phòng thủ 20,0x.

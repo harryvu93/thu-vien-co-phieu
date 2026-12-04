@@ -73,8 +73,14 @@ Phân ngành EdTech tiêu dùng theo mô hình Freemium vận hành trên kinh t
 - **#5 Phí nền tảng Apple/Google & Rủi ro Chính sách Visa (DET) (Hệ sinh thái & Pháp lý, P:2/5, I:3/5):** Mất 15% - 30% hoa hồng thanh toán in-app cho Apple/Google và mảng DET (\$9,9M/quý) tăng trưởng chậm (+2%) do siết visa du học. *Giám sát:* Đẩy mạnh thanh toán trực tiếp qua web (direct web checkout) tại các thị trường cho phép.
 - **#6 Định giá nhạy cảm & Biến động giá cao (\$88 - \$213) (Thị trường Vốn, P:3/5, I:4/5):** Sở hữu tổ chức tới 98,1% trên Class A khiến cổ phiếu dễ giảm sốc 15% - 25% mỗi khi chỉ số Bookings hoặc biên gộp hụt nhẹ kỳ vọng. *Giám sát:* Duy trì pháo đài \$1,29 tỷ tiền ròng (chiếm ~18% vốn hóa) và chỉ giải ngân khi biên an toàn định giá đủ lớn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$1,18B (+15,0%) | Biên EBIT 15,0% | LN ròng \$139,8M | EPS \$2,96 | FCF/cp \$2,67
+- **FY2027E (Base):** Doanh thu \$1,33B (+12,6%) | Biên EBIT 15,0% | LN ròng \$157,4M | EPS \$3,39 | FCF/cp \$3,05
+- **FY2028E (Base):** Doanh thu \$1,46B (+10,2%) | Biên EBIT 15,0% | LN ròng \$173,5M | EPS \$3,79 | FCF/cp \$3,41
+- **FY2029E (Base):** Doanh thu \$1,58B (+7,8%) | Biên EBIT 15,0% | LN ròng \$187,0M | EPS \$4,15 | FCF/cp \$3,73
+- **FY2030E (Base):** Doanh thu \$1,67B (+5,6%) | Biên EBIT 15,0% | LN ròng \$197,6M | EPS \$4,45 | FCF/cp \$4,00
+- **Định giá Ngược 2030 tại \$164,78:** Cần giá 2030 đạt \$241,25 (P/E 22,1x, EPS \$10,93, LN \$485,3M vs Base \$197,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +146% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E Quy mô mới & Phục hồi EBIT) (EBIT 15,0%):** Giá hợp lý \$109,32 (-28,9%) - Doanh thu đạt \$1,36 tỷ (+15% YoY trên nền \$1,18B TTM), biên EBIT phục hồi từ 7,8% về 15,0% khi doanh thu hấp thụ R&D/AI, P/E 24x trên 47,18M cổ phần pha loãng + \$1,29B tiền ròng.
 - **Tầng 2 - Cạnh tranh GenAI Nén Biên (-25% EBIT) (EBIT 10,1%):** Giá hợp lý \$63,95 (-58,4%) - Tăng trưởng chậm về \$1,11B (-6% vs nền TTM), chi phí suy luận và marketing phòng thủ giữ biên EBIT ở 10,1%, thị trường nén bội số P/E về 19,5x + \$1,29B tiền ròng.
 - **Tầng 3 - Sốc Mất Khách vào AI Miễn phí (-45% EBIT) (EBIT 7,4%):** Giá hợp lý \$47,17 (-69,3%) - Bookings đảo chiều khiến doanh thu lùi về \$1,00B (-15%), biên EBIT kẹt tại 7,4% (tương đương đáy Q3/2026), bội số nén về 16,0x + \$1,29B tiền ròng.

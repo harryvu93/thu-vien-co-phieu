@@ -76,8 +76,14 @@ Cơ cấu quản trị kỹ trị gắn bó lâu năm dưới sự điều hành
 - **#5 Biến động Tỷ giá USD/KRW & Thu nhập Tài chính Ngoài hoạt động (Tài chính & Kế toán, P:4/5, I:3/5):** Q3/2026 chứng kiến Net Income (39,8T KRW) thấp hơn một nửa EBIT (83,3T KRW) do biến động tỷ giá và định giá lại tài sản. *Giám sát:* Báo cáo và đánh giá hiệu quả vận hành theo dòng EBIT và OCF, giữ tiền mặt ròng lớn bằng cả USD và KRW.
 - **#6 Biến động Giá Cổ phiếu Rất Mạnh (Beta 2,47x) (Thị trường & Tâm lý, P:4/5, I:3/5):** Biên độ 52W từ \$101,91 đến \$199,87 cho thấy cổ phiếu dễ giảm 25% - 35% trong các nhịp xoay vòng dòng tiền rời khỏi AI. *Giám sát:* Cam kết hoàn trả >50% FCF (đã hủy 40T KRW cổ phiếu quỹ) tạo lực đỡ giá trị nội tại cho mỗi ADS.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 269,34T KRW (+5,0%) | Biên EBIT 45,0% | LN ròng 94,54T KRW | EPS \$10,18 | FCF/cp \$9,16
+- **FY2027E (Base):** Doanh thu 281,46T KRW (+4,5%) | Biên EBIT 45,0% | LN ròng 98,79T KRW | EPS \$10,48 | FCF/cp \$9,43
+- **FY2028E (Base):** Doanh thu 292,72T KRW (+4,0%) | Biên EBIT 45,0% | LN ròng 102,74T KRW | EPS \$10,73 | FCF/cp \$9,66
+- **FY2029E (Base):** Doanh thu 302,96T KRW (+3,5%) | Biên EBIT 45,0% | LN ròng 106,34T KRW | EPS \$10,95 | FCF/cp \$9,85
+- **FY2030E (Base):** Doanh thu 312,20T KRW (+3,1%) | Biên EBIT 45,0% | LN ròng 109,58T KRW | EPS \$11,11 | FCF/cp \$10,00
+- **Định giá Ngược 2030 tại \$130,30:** Cần giá 2030 đạt \$190,77 (P/E 9,2x, EPS \$20,74, LN 204,48T KRW vs Base 109,58T KRW). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +87% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa Chu kỳ HBM (USD/ADS) (EBIT 50,0%):** Giá hợp lý \$179,33 (+27,7%) - Doanh thu chuẩn hóa đạt 350.000B KRW (giữa mức TTM 269,3T và run-rate Q3 >418T); biên EBIT bình thường hóa từ 74,5% về 50,0%, thuế 22,0% (NOPAT 136.500B KRW); 11,5x EV/NOPAT cộng tiền ròng 96.337,2B KRW quy đổi tỷ giá 0,000759 trên 7.051,7M ADS.
 - **Tầng 2 - Cạnh tranh HBM4 & Bốc hơi Phí ADR (EBIT 32,0%):** Giá hợp lý \$73,23 (-47,8%) - Samsung/Micron giành thị phần kéo doanh thu về 260.000B KRW và biên EBIT giảm về 32,0% (NOPAT 64.896B KRW); bội số chu kỳ nén về 9,0x cộng tiền ròng 96.337,2B KRW (tương đương xóa bỏ phí ADR về định giá KRX).
 - **Tầng 3 - Mùa đông Bộ nhớ & Cắt giảm AI CapEx (EBIT 18,0%):** Giá hợp lý \$30,20 (-78,5%) - Dư cung toàn ngành kéo doanh thu về 175.000B KRW và biên EBIT lùi về 18,0% (NOPAT 24.570B KRW); bội số 7,5x cộng tiền ròng 96.337,2B KRW (ghi nhận mức sàn tài sản tiền mặt + fab).

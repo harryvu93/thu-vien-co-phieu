@@ -75,8 +75,14 @@ Với việc Fed gỡ bỏ lệnh giới hạn tài sản \$1,95 nghìn tỷ (As
 - **#5 Rủi ro Chu kỳ Lãi suất & Cạnh tranh Biên NIM (2,43%) (Vĩ mô & Lãi suất, P:3/5, I:3/5):** Nếu Fed cắt giảm lãi suất sâu bất ngờ do kinh tế suy yếu, tài sản cho vay lãi suất thả nổi tái định giá xuống nhanh hơn tiền gửi. *Giám sát:* Cấu trúc tiền gửi bán lẻ lõi (14 quý tăng checking) và tăng trưởng phí từ WIM/CIB giảm nhạy cảm lãi suất.
 - **#6 Rủi ro Thực thi Mở rộng CIB & Kỷ luật Tuân thủ Hậu Asset Cap (Chiến lược & Pháp lý, P:2/5, I:4/5):** Mở rộng nhanh mảng IB và thị trường vốn đòi hỏi chi phí nhân sự cao và kiểm soát rủi ro vận hành nghiêm ngặt để không tái phạm sai sót tuân thủ. *Giám sát:* Ban điều hành giàu kinh nghiệm (Scharf, Rivas) đã vượt qua quy trình kiểm tra khắt khe nhất của Fed năm 2025.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$83,11B (+2,5%) | Biên EBIT 32,9% | LN ròng \$22,15B | EPS \$7,38 | FCF/cp \$6,64
+- **FY2027E (Base):** Doanh thu \$85,19B (+2,5%) | Biên EBIT 32,9% | LN ròng \$22,70B | EPS \$7,45 | FCF/cp \$6,71
+- **FY2028E (Base):** Doanh thu \$87,32B (+2,5%) | Biên EBIT 32,9% | LN ròng \$23,27B | EPS \$7,52 | FCF/cp \$6,77
+- **FY2029E (Base):** Doanh thu \$89,50B (+2,5%) | Biên EBIT 32,9% | LN ròng \$23,85B | EPS \$7,60 | FCF/cp \$6,84
+- **FY2030E (Base):** Doanh thu \$91,74B (+2,5%) | Biên EBIT 32,9% | LN ròng \$24,45B | EPS \$7,67 | FCF/cp \$6,91
+- **Định giá Ngược 2030 tại \$81,14:** Cần giá 2030 đạt \$118,80 (P/E 10,3x, EPS \$11,53, LN \$36,73B vs Base \$24,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 32,9%):** Giá hợp lý \$89,24 (+10,3%) - Doanh thu 2027E tăng +2,5% lên \$85,19B nhờ NII (~\$50B+ năm) và CIB/WIM mở rộng hậu Asset Cap; biên EBIT giữ 32,9% (NOPAT \$22,70B); bội số 11,8x trên 3.001,9M cp (Net Cash = \$0,0B).
 - **Tầng 2 - Sốc Dự phòng CRE Văn phòng & NIM Co hẹp (EBIT 28,0%):** Giá hợp lý \$61,20 (-24,3%) - Tổn thất CRE văn phòng buộc tăng dự phòng và NIM lùi về 2,25% kéo doanh thu về \$81,00B (-2,5%); biên EBIT co về 28,0% (NOPAT \$18,37B); bội số nén về 10,0x (~1,15x P/B).
 - **Tầng 3 - Suy thoái Tín dụng Nội địa Mỹ & Nén P/B (EBIT 22,0%):** Giá hợp lý \$40,60 (-49,8%) - Suy thoái nội địa Mỹ đẩy NCOs tăng mạnh và phí CIB suy giảm, kéo doanh thu về \$76,00B (-8,6%); biên EBIT về 22,0% (NOPAT \$13,54B); bội số phòng thủ 9,0x (~0,80x P/B).

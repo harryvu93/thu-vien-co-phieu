@@ -77,8 +77,14 @@ Dưới sự lãnh đạo của Chủ tịch/CEO H. Lawrence Culp Jr. (62 tuổi
 - **#5 Suy thoái Kinh tế Giảm Giờ bay (RPK) & Nghỉ hưu Máy bay Cũ (Chu kỳ Vĩ mô, P:2/5, I:4/5):** Các hãng hàng không cắt giảm công suất bay sẽ lập tức làm chậm tần suất vào xưởng đại tu CFM56 và GE90 biên cao. *Giám sát:* Backlog dịch vụ >\$170B và mảng quốc phòng DPT (24,6% DT, hợp đồng F414 \$2,9B) đóng vai trò bộ đệm ổn định.
 - **#6 Rủi ro Thuế quan Hàng không Mỹ - EU (Liên doanh CFM) (Pháp lý & Thương mại, P:3/5, I:3/5):** Căng thẳng thương mại xuyên Đại Tây Dương tác động đến luồng linh kiện và động cơ lắp ráp giữa GE (Mỹ) và Safran (Pháp). *Giám sát:* Tận dụng hiệp định miễn thuế hàng không dân dụng lịch sử và vận hành chuỗi lắp ráp kép tại Mỹ - Pháp.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$52,58B (+10,5%) | Biên EBIT 21,5% | LN ròng \$9,04B | EPS \$8,75 | FCF/cp \$7,88
+- **FY2027E (Base):** Doanh thu \$57,33B (+9,0%) | Biên EBIT 21,5% | LN ròng \$9,86B | EPS \$9,69 | FCF/cp \$8,72
+- **FY2028E (Base):** Doanh thu \$61,68B (+7,6%) | Biên EBIT 21,5% | LN ròng \$10,61B | EPS \$10,58 | FCF/cp \$9,52
+- **FY2029E (Base):** Doanh thu \$65,45B (+6,1%) | Biên EBIT 21,5% | LN ròng \$11,26B | EPS \$11,40 | FCF/cp \$10,26
+- **FY2030E (Base):** Doanh thu \$68,60B (+4,8%) | Biên EBIT 21,5% | LN ròng \$11,80B | EPS \$12,13 | FCF/cp \$10,92
+- **Định giá Ngược 2030 tại \$337,81:** Cần giá 2030 đạt \$494,59 (P/E 26,7x, EPS \$18,54, LN \$18,03B vs Base \$11,80B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng 2028E (Thực thi trọn vẹn Backlog \$212B) (EBIT 21,5%):** Giá hợp lý \$331,51 (-2,4%) - Doanh thu 2028E tăng 10,5%/năm từ nền TTM \$52,58B lên \$64,20B, biên EBIT chuẩn hóa 21,5%, thuế 20% -> NOPAT \$11,04B; nhân bội số 32,0x EV/NOPAT trừ nợ ròng \$10,79B trên 1.033,35M cp.
 - **Tầng 2 - Pha loãng GE9X & Nén Bội số về Mức Công nghiệp Cao cấp (EBIT 19,0%):** Giá hợp lý \$207,99 (-38,8%) - Doanh thu đạt \$55,00B, chi phí OE/GE9X kéo biên EBIT về 19,0%, thuế 20% -> NOPAT \$8,36B; thị trường nén bội số về 27,0x EV/NOPAT trừ nợ ròng \$10,79B trên 1.033,35M cp.
 - **Tầng 3 - Sốc Giờ bay RPK & Đình trệ Chuỗi cung ứng (EBIT 15,5%):** Giá hợp lý \$112,31 (-66,9%) - Suy thoái hàng không kéo doanh thu lùi về \$46,50B và biên EBIT về 15,5%, thuế 20% -> NOPAT \$5,77B; bội số phòng thủ 22,0x trừ nợ ròng \$10,79B trên 1.033,35M cp.

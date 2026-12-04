@@ -74,8 +74,14 @@ Cơ cấu quản trị mang đậm dấu ấn Bắc Âu dưới quyền kiểm s
 - **#5 Rủi ro Thực thi Tái cấu trúc >13.000 Nhân sự & R&D Pipeline (Vận hành & Chiến lược, P:3/5, I:4/5):** Cắt giảm >13.000 vị trí và xóa sổ ziltivekimab (4,6B DKK impairment) tạo áp lực tinh thần tổ chức và thu hẹp pipeline ngoài béo phì. *Giám sát:* Lãnh đạo mới hành động dứt khoát và hợp tác AI với Anthropic, Orbis Medicines để tăng hiệu suất R&D.
 - **#6 Biến động Tỷ giá DKK/USD & Thuế quan Dược phẩm Châu Âu (Vĩ mô & Địa chính trị, P:3/5, I:3/5):** Thu doanh thu chủ lực bằng USD nhưng báo cáo bằng DKK; nguy cơ thuế nhập khẩu của Mỹ nhắm vào dược phẩm sản xuất tại Đan Mạch/EU. *Giám sát:* Mở rộng các nhà máy đóng gói và API tại Mỹ (bao gồm các cơ sở từ Catalent) để nội địa hóa chuỗi cung ứng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 333,65B DKK (+5,5%) | Biên EBIT 38,0% | LN ròng 100,16B DKK | EPS \$3,22 | FCF/cp \$2,90
+- **FY2027E (Base):** Doanh thu 350,00B DKK (+4,9%) | Biên EBIT 38,0% | LN ròng 105,07B DKK | EPS \$3,43 | FCF/cp \$3,08
+- **FY2028E (Base):** Doanh thu 365,05B DKK (+4,3%) | Biên EBIT 38,0% | LN ròng 109,59B DKK | EPS \$3,63 | FCF/cp \$3,27
+- **FY2029E (Base):** Doanh thu 378,56B DKK (+3,7%) | Biên EBIT 38,0% | LN ròng 113,64B DKK | EPS \$3,82 | FCF/cp \$3,44
+- **FY2030E (Base):** Doanh thu 390,52B DKK (+3,2%) | Biên EBIT 38,0% | LN ròng 117,23B DKK | EPS \$4,00 | FCF/cp \$3,60
+- **Định giá Ngược 2030 tại \$41,58:** Cần giá 2030 đạt \$60,88 (P/E 12,4x, EPS \$4,90, LN 143,64B DKK vs Base 117,23B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +23% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 38,0%):** Giá hợp lý \$41,91 (+0,2%) - Doanh thu chuẩn hóa 320,0B DKK (loại trừ 26,8B DKK hoàn nhập 340B Q1/26); biên EBIT điều chỉnh 38,0%, thuế 21,0% (NOPAT 96,06B DKK); EV/NOPAT 14,5x trừ nợ ròng 88,13B DKK, quy đổi 0,1415 USD/DKK trên 4.405,15M cp A+B.
 - **Tầng 2 - Sốc Cạnh tranh Thuốc uống & Chiết khấu Mỹ (EBIT 34,0%):** Giá hợp lý \$30,82 (-26,3%) - Doanh thu lùi về 300,0B DKK do mất thị phần vào Foundayo và tăng chiết khấu PBM; biên EBIT giảm về 34,0% (NOPAT 80,58B DKK); bội số 13,0x trừ nợ ròng 88,13B DKK (tỷ giá 0,1415).
 - **Tầng 3 - Xói mòn Semaglutide Quốc tế & Cú sốc IRA (EBIT 28,0%):** Giá hợp lý \$18,66 (-55,4%) - Generic semaglutide tại các thị trường ngoài Mỹ kết hợp cắt giảm giá IRA mạnh đẩy doanh thu về 275,0B DKK và biên EBIT về 28,0% (NOPAT 60,83B DKK); bội số phòng thủ 11,0x trừ nợ ròng 88,13B DKK.

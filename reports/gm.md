@@ -75,8 +75,14 @@ Theo kỷ luật Section 9, bốn chỉ số vận hành cốt lõi quyết đ�
 - **#5 Chi phí Lao động UAW & Lạm phát Nguyên liệu (Chi phí Vận hành, P:3/5, I:3/5):** Chi phí nhân công theo thỏa thuận UAW và biến động giá thép/nhôm/linh kiện nội địa hóa đang gây sức ép lên chi phí sản xuất mỗi xe. *Giám sát:* Bù đắp bằng cơ cấu bán hàng tập trung vào các phiên bản cao cấp (High Country, Denali, Escalade) và giảm chi phí bảo hành.
 - **#6 Rút vốn Chủ động của Định chế (13F Q3/26) & Cạnh tranh Quốc tế (Thị trường & Địa lý, P:3/5, I:2/5):** Một số quỹ chủ động lớn (FMR -10,2%, Capital World -8,8%, Putnam -22,8%) giảm tỷ trọng ở Q3/26 giữa lo ngại đỉnh chu kỳ, trong khi GMI gần như hòa vốn ngoài Trung Quốc. *Giám sát:* Gói buyback \$20 tỷ của chính GM và lực mua từ các quỹ định lượng giá trị (AQR +11,2%) hấp thụ nguồn cung.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$186,95B (+2,5%) | Biên EBIT 6,5% | LN ròng \$9,84B | EPS \$11,67 | FCF/cp \$10,50
+- **FY2027E (Base):** Doanh thu \$191,44B (+2,4%) | Biên EBIT 6,5% | LN ròng \$10,08B | EPS \$11,95 | FCF/cp \$10,75
+- **FY2028E (Base):** Doanh thu \$195,84B (+2,3%) | Biên EBIT 6,5% | LN ròng \$10,31B | EPS \$12,22 | FCF/cp \$11,00
+- **FY2029E (Base):** Doanh thu \$200,15B (+2,2%) | Biên EBIT 6,5% | LN ròng \$10,54B | EPS \$12,49 | FCF/cp \$11,24
+- **FY2030E (Base):** Doanh thu \$204,37B (+2,1%) | Biên EBIT 6,5% | LN ròng \$10,76B | EPS \$12,76 | FCF/cp \$11,48
+- **Định giá Ngược 2030 tại \$84,72:** Cần giá 2030 đạt \$124,05 (P/E 8,0x, EPS \$15,51, LN \$13,08B vs Base \$10,76B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +22% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Giữ Biên GMNA & Buyback) (EBIT 6,5%):** Giá hợp lý \$95,69 (+18,4%) - Doanh thu tăng +2,5% lên \$191,62 tỷ, biên EBIT chuẩn hóa 6,5% (NOPAT \$10,09B sau thuế 19%), bội số P/E trên NOPAT 8,0x (tách biệt nợ tự thanh khoản của GM Financial) trên 843,55M cp.
 - **Tầng 2 - Sốc Thuế quan USMCA & Tăng Khuyến mãi (EBIT 4,8%):** Giá hợp lý \$57,42 (-29,0%) - Doanh thu giảm -4,8% về \$178,00 tỷ; chi phí thuế quan và giảm giá bán kéo biên EBIT về 4,8% (NOPAT \$6,92B), bội số P/E trên NOPAT nén về 7,0x.
 - **Tầng 3 - Suy thoái Tiêu dùng & Nợ xấu GM Financial (EBIT 3,5%):** Giá hợp lý \$34,98 (-56,7%) - Suy thoái Mỹ đẩy doanh thu giảm -14,4% xuống \$160,00 tỷ và biên EBIT co về 3,5% (NOPAT \$4,54B) kèm trích lập dự phòng tín dụng tại GM Financial; bội số P/E trên NOPAT 6,5x.

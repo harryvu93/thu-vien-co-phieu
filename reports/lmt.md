@@ -77,8 +77,14 @@ Cơ cấu lãnh đạo của LMT có kinh nghiệm tác chiến và vận hành 
 - **#5 Nút thắt Chuỗi Cung ứng Động cơ Tên lửa Rắn (Solid Rocket Motors) (Chuỗi cung ứng, P:3/5, I:4/5):** Backlog MFC phình lên \$142,5B đòi hỏi tăng gấp nhiều lần sản lượng PAC-3, GMLRS, PrSM nhưng nguồn cung vật liệu nổ/động cơ rắn toàn ngành còn hẹp. *Giám sát:* LMT đầu tư mở rộng dây chuyền nội bộ và đa dạng hóa nhà cung cấp bậc 2 để đẩy nhanh tốc độ chuyển đổi backlog.
 - **#6 Trần Định giá & Biên An toàn Hạn chế tại Vùng \$620 (Định giá & Thị trường, P:3/5, I:3/5):** Tại \$620,13 (Forward P/E 18,6x), giá cổ phiếu chỉ cách mục tiêu Phố Wall \$660,86 khoảng +6,6%, dễ bị nén bội số nếu tăng trưởng chậm lại. *Giám sát:* Beta 0,081 và lợi suất cổ tức 2,37% hỗ trợ sàn giá tốt; chờ tích lũy ở vùng \$530 - \$575.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$79,12B (+6,5%) | Biên EBIT 11,3% | LN ròng \$7,47B | EPS \$32,32 | FCF/cp \$29,09
+- **FY2027E (Base):** Doanh thu \$83,63B (+5,7%) | Biên EBIT 11,3% | LN ròng \$7,89B | EPS \$34,68 | FCF/cp \$31,21
+- **FY2028E (Base):** Doanh thu \$87,73B (+4,9%) | Biên EBIT 11,3% | LN ròng \$8,28B | EPS \$36,93 | FCF/cp \$33,24
+- **FY2029E (Base):** Doanh thu \$91,32B (+4,1%) | Biên EBIT 11,3% | LN ròng \$8,62B | EPS \$39,03 | FCF/cp \$35,13
+- **FY2030E (Base):** Doanh thu \$94,41B (+3,4%) | Biên EBIT 11,3% | LN ròng \$8,91B | EPS \$40,97 | FCF/cp \$36,87
+- **Định giá Ngược 2030 tại \$623,85:** Cần giá 2030 đạt \$913,38 (P/E 17,9x, EPS \$50,91, LN \$11,07B vs Base \$8,91B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +24% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog \$292B Conversion) (EBIT 11,3%):** Giá hợp lý \$666,67 (+7,5%) - Doanh thu FY27E tăng +6,5% lên \$84,26B nhờ MFC (+15%+) và nhịp giao F-35 Lots 21-30; biên EBIT giữ 11,3% (thuế 16,5%, NOPAT \$7,95B); EV/NOPAT 21,2x trừ \$14,54B nợ ròng trên 231,0M cp.
 - **Tầng 2 - Áp lực Fixed-Price & Điều chỉnh DOGE / Thuế 2027 (EBIT 10,0%):** Giá hợp lý \$495,06 (-20,2%) - Chậm nghiệm thu F-35 Block 4 hoặc sức ép ngân sách DOGE giữ doanh thu đi ngang \$79,12B, biên EBIT lùi về 10,0% (NOPAT \$6,61B); bội số nén về 19,5x trừ \$14,54B nợ ròng.
 - **Tầng 3 - Cắt giảm Lô F-35 & Trích lập Lỗ Chương trình Mật Mới (EBIT 8,8%):** Giá hợp lý \$346,15 (-44,2%) - Quốc hội cắt giảm sản lượng F-35 kết hợp trích lập lỗ mới tại Skunk Works kéo doanh thu xuống \$73,50B, biên EBIT 8,8% (NOPAT \$5,40B); bội số phòng thủ 17,5x trừ \$14,54B nợ ròng.

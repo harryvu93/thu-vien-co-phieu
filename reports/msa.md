@@ -74,8 +74,14 @@ Phân ngành Khai thác Vàng Mỹ Latinh mang những đặc thù kinh tế và
 - **#5 Chi phối của Cổ đông Kiểm soát Sun Valley & Thanh khoản Float Mỏng (29,7%) (Quản trị & Thanh khoản, P:3/5, I:3/5):** Chỉ 87,90 triệu CP trôi nổi tự do (còn thu hẹp thêm qua buyback \$175M), dễ dẫn tới biên độ trượt giá mạnh khi các quỹ chủ động thoái vốn. *Giám sát:* Dòng tiền ETF ngành vàng (VanEck, Sprott) đang mua ròng và chính sách cổ tức cao thu hút nhà đầu tư giá trị.
 - **#6 Rủi ro Thực thi & Đội vốn Dự án Porvenir (\$206,8M CapEx) (Dự án & CapEx, P:3/5, I:4/5):** Chuyển đổi từ nghiên cứu PFS sang xây dựng mỏ đa kim loại hầm lò tại Nicaragua năm 2027 thường tiềm ẩn rủi ro chậm tiến độ hoặc lạm phát thiết bị. *Giám sát:* Đã thu xếp xong hạn mức tài trợ quốc tế \$150M từ BTG Pactual trước khi ra quyết định đầu tư chính thức đầu 2027.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$1,10B (+4,0%) | Biên EBIT 26,0% | LN ròng \$194,5M | EPS 0,926 CAD | FCF/cp 0,833 CAD
+- **FY2027E (Base):** Doanh thu \$1,14B (+3,7%) | Biên EBIT 26,0% | LN ròng \$201,7M | EPS 0,946 CAD | FCF/cp 0,852 CAD
+- **FY2028E (Base):** Doanh thu \$1,18B (+3,4%) | Biên EBIT 26,0% | LN ròng \$208,5M | EPS 0,964 CAD | FCF/cp 0,867 CAD
+- **FY2029E (Base):** Doanh thu \$1,22B (+3,1%) | Biên EBIT 26,0% | LN ròng \$215,0M | EPS 0,979 CAD | FCF/cp 0,881 CAD
+- **FY2030E (Base):** Doanh thu \$1,25B (+2,8%) | Biên EBIT 26,0% | LN ròng \$221,1M | EPS 0,992 CAD | FCF/cp 0,893 CAD
+- **Định giá Ngược 2030 tại 7,47 CAD:** Cần giá 2030 đạt 10,94 CAD (P/E 8,3x, EPS 1,32 CAD, LN \$294,4M vs Base \$221,1M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +33% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 26,0%):** Giá hợp lý 8,80 CAD (+14,0%) - Doanh thu đạt \$1,14 tỷ USD (+4,0%), biên EBIT chuẩn hóa 26,0% (thấp hơn đỉnh TTM 34,2%; NOPAT \$201,6M), bội số EV/NOPAT 9,5x trừ nợ ròng \$66,3M (quy đổi tỷ giá USD/CAD 1,4085 trên 295,78M CP).
 - **Tầng 2 - Sốc Giá Vàng -18% & Chi phí Quặng Thủ công Bám Dính (EBIT 20,0%):** Giá hợp lý 4,71 CAD (-39,0%) - Giá vàng hạ nhiệt kéo doanh thu về \$960M USD, AISC cứng khiến biên EBIT co về 20,0% (NOPAT \$130,6M); bội số chiết khấu 8,5x trừ nợ ròng tăng lên \$120M (do rút tín dụng trả cổ tức đặc biệt/CapEx).
 - **Tầng 3 - Khủng hoảng Chính sách Nicaragua & Suy giảm Giá Vàng Mạnh (EBIT 15,0%):** Giá hợp lý 2,27 CAD (-70,6%) - Giá vàng rơi sâu kết hợp tăng thuế/gián đoạn vận hành tại Nicaragua đẩy doanh thu xuống \$780M USD, biên EBIT còn 15,0% (NOPAT \$79,6M); bội số 7,5x trừ nợ ròng \$120M.

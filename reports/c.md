@@ -76,8 +76,14 @@ Trong phân ngành Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank
 - **#5 Cạnh tranh tiền gửi doanh nghiệp & áp lực NIM khi lãi suất biến động (Cấu trúc Lãi suất, P:3/5, I:3/5):** Thiếu mạng lưới chi nhánh bán lẻ khổng lồ như BAC hay JPM khiến chi phí tiền gửi định chế của Citi bám sát lãi suất điều hành (deposit beta cao hơn). *Giám sát:* Tiền gửi vận hành gắn với phần mềm quản trị thanh khoản TTS tại >160 thị trường có độ gắn bó cao (tiền gửi TB tăng +16% YoY) và kỳ hạn trái phiếu ngắn.
 - **#6 Rủi ro địa chính trị & thuế quan xuyên biên giới (Vĩ mô Toàn cầu, P:3/5, I:3/5):** Beta 1,15 cùng hiện diện sâu tại châu Âu, Anh, châu Á và Mỹ Latinh khiến dòng chảy thương mại, tỷ giá USD và tài sản toàn cầu chịu rủi ro thuế quan 2027. *Giám sát:* Độ biến động FX và phòng hộ tỷ giá thực tế lại kích thích nhu cầu giao dịch ngoại hối (FX) và thanh khoản phòng vệ tại mảng Markets & TTS.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$83,30B (+5,5%) | Biên EBIT 32,0% | LN ròng \$20,53B | EPS \$12,40 | FCF/cp \$11,16
+- **FY2027E (Base):** Doanh thu \$87,38B (+4,9%) | Biên EBIT 32,0% | LN ròng \$21,53B | EPS \$12,82 | FCF/cp \$11,53
+- **FY2028E (Base):** Doanh thu \$91,14B (+4,3%) | Biên EBIT 32,0% | LN ròng \$22,46B | EPS \$13,17 | FCF/cp \$11,85
+- **FY2029E (Base):** Doanh thu \$94,51B (+3,7%) | Biên EBIT 32,0% | LN ròng \$23,29B | EPS \$13,45 | FCF/cp \$12,11
+- **FY2030E (Base):** Doanh thu \$97,50B (+3,2%) | Biên EBIT 32,0% | LN ròng \$24,02B | EPS \$13,67 | FCF/cp \$12,31
+- **Định giá Ngược 2030 tại \$116,38:** Cần giá 2030 đạt \$170,39 (P/E 9,2x, EPS \$18,52, LN \$32,54B vs Base \$24,02B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 32,0%):** Giá hợp lý \$148,55 (+27,6%) - Doanh thu TTM \$83,30B tăng trưởng +5,5%/năm nhờ Services & Banking, biên EBIT chuẩn hóa 32,0%, thuế 23%, P/E mục tiêu 10,0x, WACC 10,0% (net_cash_b=0,0 theo chuẩn Ngân hàng).
 - **Tầng 2 - Bình thường hóa Thẻ Tín dụng & Chi phí Tuân thủ (-16% EBIT) (EBIT 27,0%):** Giá hợp lý \$96,13 (-17,4%) - Doanh thu chậm lại về \$80,00B (+3,0% CAGR) do Markets hạ nhiệt, dự phòng thẻ USPB và chi phí Consent Orders kéo biên EBIT về 27,0%, P/E nén 8,5x, WACC 11,0%.
 - **Tầng 3 - Suy thoái Tiêu dùng Mỹ & Phạt Pháp lý (-31% EBIT) (EBIT 22,0%):** Giá hợp lý \$62,32 (-46,5%) - Thất nghiệp Mỹ tăng mạnh đẩy NCO thẻ USPB vọt lên >5%, doanh thu lùi về \$76,00B (+1,0% CAGR), biên EBIT giảm về 22,0%, P/E phòng thủ 7,5x, WACC 12,0%.

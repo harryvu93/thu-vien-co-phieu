@@ -72,8 +72,14 @@ Phân ngành Ngân hàng Số & Nền tảng Fintech Tiêu dùng (Neobank & BaaS
 - **#5 Cạnh tranh Lãi suất Tiền gửi & Áp lực NIM 6,14% (Vĩ mô & Lãi suất, P:3/5, I:3/5):** Khác ngân hàng chi nhánh có CASA miễn phí, SoFi phải giữ lãi suất tiết kiệm hấp dẫn để kéo tiền gửi (\$51,3B); nếu lãi suất giảm quá nhanh hoặc cạnh tranh tăng, NIM có thể co hẹp. *Giám sát:* Tỷ lệ thành viên chuyển lương trực tiếp (direct deposit) cao giúp giữ chân tiền gửi và bán chéo sang Lending/Invest.
 - **#6 Biến động Thị trường Cao (Beta 2,24) & Bán ròng của một số Định chế (Tâm lý Thị trường, P:4/5, I:3/5):** 47% float thuộc nhà đầu tư cá nhân cùng động thái giảm vị thế của UBS (-15,3%) và Goldman Sachs (-15,5%) trong Q3/26 khiến giá rơi -55% từ đỉnh. *Giám sát:* Sự tham gia mua ròng của D.E. Shaw (+40,0%), Morgan Stanley (+34,2%) và CEO Anthony Noto tạo vùng hỗ trợ quanh \$11,50 - \$13,00.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$4,69B (+24,0%) | Biên EBIT 21,0% | LN ròng \$778,1M | EPS \$0,600 | FCF/cp \$0,540
+- **FY2027E (Base):** Doanh thu \$5,62B (+19,8%) | Biên EBIT 21,0% | LN ròng \$932,1M | EPS \$0,708 | FCF/cp \$0,637
+- **FY2028E (Base):** Doanh thu \$6,50B (+15,6%) | Biên EBIT 21,0% | LN ròng \$1,08B | EPS \$0,806 | FCF/cp \$0,725
+- **FY2029E (Base):** Doanh thu \$7,24B (+11,4%) | Biên EBIT 21,0% | LN ròng \$1,20B | EPS \$0,885 | FCF/cp \$0,796
+- **FY2030E (Base):** Doanh thu \$7,79B (+7,6%) | Biên EBIT 21,0% | LN ròng \$1,29B | EPS \$0,938 | FCF/cp \$0,844
+- **Định giá Ngược 2030 tại \$13,04:** Cần giá 2030 đạt \$19,10 (P/E 16,6x, EPS \$1,15, LN \$1,59B vs Base \$1,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +23% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 21,0%):** Giá hợp lý \$13,92 (+6,7%) - Doanh thu TTM \$4,69B tăng trưởng 24,0%/năm (hướng tới mục tiêu \$6,4B FY27), biên EBIT 21,0%, thuế 21%, P/E 18,0x, WACC 10,5% (net_cash_b=0,0 theo chuẩn Ngân hàng).
 - **Tầng 2 - Tín dụng Bình thường hóa & Tech Platform Chậm (-24% EBIT) (EBIT 16,0%):** Giá hợp lý \$6,85 (-47,5%) - NCO tăng lên 4,5% khiến định giá khoản vay giảm và giải ngân chậm lại: doanh thu nền \$4,50B (tăng trưởng 14,0%), biên EBIT về 16,0%, P/E 15,0x, WACC 11,5%.
 - **Tầng 3 - Suy thoái Lao động Mỹ & Đóng băng Bán buôn Khoản vay (-48% EBIT) (EBIT 11,0%):** Giá hợp lý \$3,06 (-76,6%) - Thất nghiệp tăng vọt đẩy NCO vượt 5,5% gây lỗ điều chỉnh fair-value lớn: doanh thu về \$4,10B (+6,0% CAGR), biên EBIT lùi về 11,0%, P/E 12,0x, WACC 12,5%.

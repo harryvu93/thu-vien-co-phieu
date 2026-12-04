@@ -76,8 +76,14 @@ Quản trị doanh nghiệp tại Shell ghi nhận sự chuyển biến tích c�
 - **#5 Rủi ro trượt kỷ luật CapEx qua M&A vô cơ quy mô lớn (Phân bổ Vốn, P:2/5, I:4/5):** Nếu ban điều hành nới trần CapEx vượt \$26 - \$28 tỷ/năm hoặc thực hiện thương vụ M&A lớn đắt đỏ trong pha giá dầu cao, ROIC tập đoàn sẽ bị pha loãng. *Giám sát:* Khung hướng dẫn CapEx 2026 giới hạn ở \$23 - \$25 tỷ và bộ lọc IRR chặt chẽ dưới thời CEO Wael Sawan.
 - **#6 Biến động tỷ giá GBP/USD & Chiết khấu định giá EU vs Mỹ (Tiền tệ & Thị trường, P:3/5, I:2/5):** BCTC và cổ tức tính bằng USD nhưng cổ phiếu SHEL.L giao dịch bằng GBp; đồng Bảng tăng giá mạnh làm giảm thị giá quy đổi GBp dù kết quả USD không đổi. *Giám sát:* Đa dạng hóa thanh khoản qua chứng chỉ ADR tại NYSE (SHEL) và buyback liên tục giúp nâng EPS trên mỗi cổ phiếu.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$321,29B (+1,5%) | Biên EBIT 12,0% | LN ròng \$27,76B | EPS 388,5 GBp | FCF/cp 349,6 GBp
+- **FY2027E (Base):** Doanh thu \$326,43B (+1,6%) | Biên EBIT 12,0% | LN ròng \$28,20B | EPS 400,7 GBp | FCF/cp 360,6 GBp
+- **FY2028E (Base):** Doanh thu \$331,98B (+1,7%) | Biên EBIT 12,0% | LN ròng \$28,68B | EPS 413,7 GBp | FCF/cp 372,3 GBp
+- **FY2029E (Base):** Doanh thu \$337,96B (+1,8%) | Biên EBIT 12,0% | LN ròng \$29,20B | EPS 427,6 GBp | FCF/cp 384,8 GBp
+- **FY2030E (Base):** Doanh thu \$344,34B (+1,9%) | Biên EBIT 12,0% | LN ròng \$29,75B | EPS 442,3 GBp | FCF/cp 398,0 GBp
+- **Định giá Ngược 2030 tại 3.761,0 GBp:** Cần giá 2030 đạt 5.506,5 GBp (P/E 9,0x, EPS 610,7 GBp, LN \$41,08B vs Base \$29,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +38% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$68 - \$72, Crack Spread Hạ nhiệt) (EBIT 12,0%):** Giá hợp lý 3.968 GBp (+5,4%) - Doanh thu giữ nền \$321,29 tỷ, biên EBIT bình thường hóa từ 15,25% TTM về 12,0%, thuế 28% -> NOPAT \$27,76B; EV/NOPAT 10,5x trừ 20% trọng số nợ ròng (-\$7,93B, phản ánh đệm tiền mặt \$36,43B & buyback) trên 5.626,81M cp.
 - **Tầng 2 - Dư cung LNG & Lọc hóa dầu Kém sắc (-21% EBIT) (EBIT 9,5%):** Giá hợp lý 2.491 GBp (-33,9%) - Doanh thu lùi -6% về \$302,00 tỷ, biên lọc dầu hạ về trung bình lịch sử kéo biên EBIT về 9,5%, thuế 28% -> NOPAT \$20,66B; bội số nén còn 9,0x trừ 20% nợ ròng (-\$7,93B) trên 5.626,81M cp.
 - **Tầng 3 - Suy thoái Vĩ mô Toàn cầu (Brent <\$55, Hóa dầu Thua lỗ) (EBIT 7,0%):** Giá hợp lý 1.441 GBp (-61,7%) - Cú sốc cầu đẩy doanh thu xuống \$275,00 tỷ, biên EBIT co về 7,0%, thuế 28% -> NOPAT \$13,86B; bội số phòng thủ 8,0x trừ 20% nợ ròng (-\$7,93B) trên 5.626,81M cp.

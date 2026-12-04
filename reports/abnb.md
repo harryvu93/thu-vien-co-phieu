@@ -75,8 +75,14 @@ Airbnb được điều hành bởi bộ ba đồng sáng lập Brian Chesky (Ch
 - **#5 Nhạy cảm với suy thoái tiêu dùng tùy ý & Rủi ro hủy đặt phòng RNPL (Vĩ mô & Vận hành, P:3/5, I:3/5):** Tính năng Reserve Now, Pay Later giúp đẩy GBV Q3 lên +21% nhưng có thể làm tăng tỷ lệ hủy phòng sát ngày nếu kinh tế Mỹ/Âu xấu đi đột ngột. *Giám sát:* Quản lý chính sách hủy linh hoạt theo mùa, giữ \$10,08 tỷ tiền mặt ròng và lãi tiền gửi cao trên nguồn tiền giữ hộ.
 - **#6 Chi phí đầu tư mở rộng Experiences, Services & Tích hợp AI (Thực thi Sản phẩm, P:2/5, I:3/5):** Thử nghiệm các mảng dịch vụ ngoài lưu trú từng tốn nhiều ngân sách marketing/R&D trong quá khứ nếu tỷ lệ sử dụng chéo của du khách không đạt kỳ vọng. *Giám sát:* Tích hợp mượt mà ngay trong ứng dụng chính (66% lưu lượng mobile) và ứng dụng AI tối ưu chi phí vận hành chăm sóc khách hàng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$13,93B (+13,5%) | Biên EBIT 23,5% | LN ròng \$2,59B | EPS \$6,09 | FCF/cp \$5,48
+- **FY2027E (Base):** Doanh thu \$15,52B (+11,4%) | Biên EBIT 23,5% | LN ròng \$2,88B | EPS \$6,89 | FCF/cp \$6,20
+- **FY2028E (Base):** Doanh thu \$16,96B (+9,3%) | Biên EBIT 23,5% | LN ròng \$3,15B | EPS \$7,64 | FCF/cp \$6,88
+- **FY2029E (Base):** Doanh thu \$18,18B (+7,2%) | Biên EBIT 23,5% | LN ròng \$3,38B | EPS \$8,32 | FCF/cp \$7,49
+- **FY2030E (Base):** Doanh thu \$19,15B (+5,3%) | Biên EBIT 23,5% | LN ròng \$3,55B | EPS \$8,89 | FCF/cp \$8,00
+- **Định giá Ngược 2030 tại \$182,16:** Cần giá 2030 đạt \$266,70 (P/E 24,8x, EPS \$10,74, LN \$4,29B vs Base \$3,55B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 27,0x) (EBIT 23,5%):** Giá hợp lý \$149,71 (-17,6%) - Doanh thu tăng +13,5% lên \$15,81 tỷ, biên EBIT 23,5%, thuế 21,0% (NOPAT \$2,94 tỷ); áp dụng target P/E 27,0x cộng \$10,08 tỷ tiền mặt ròng (\$89,33 tỷ) chia cho ~596,7 triệu cổ phần kinh tế (Class A + Class B).
 - **Tầng 2 - Hết đà RNPL & Đầu tư Dịch vụ Mới (-25% EBIT) (EBIT 17,6%):** Giá hợp lý \$84,02 (-53,8%) - Cầu du lịch chững lại (-6% doanh thu về \$13,09 tỷ), chi phí AI/Services kéo biên EBIT giảm 25% về 17,6% (NOPAT \$1,82 tỷ), P/E nén về 22,0x cộng \$10,08 tỷ tiền mặt ròng trên 596,7 triệu CP kinh tế.
 - **Tầng 3 - Suy thoái Du lịch & Siết Đô thị Toàn cầu (-45% EBIT) (EBIT 12,9%):** Giá hợp lý \$53,35 (-70,6%) - Suy thoái kéo doanh thu giảm -15% về \$11,84 tỷ, biên EBIT giảm 45% về 12,9% (NOPAT \$1,21 tỷ), P/E phòng thủ 18,0x cộng \$10,08 tỷ tiền mặt ròng trên 596,7 triệu CP kinh tế.

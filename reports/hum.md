@@ -75,8 +75,14 @@ Thứ ba, tính mùa vụ Q1-Q4 và chu kỳ dự phòng IBNR tạo ra độ l�
 - **#5 Rủi ro Thực thi Hội viên Mới (New Member MLR Penalty) (Cạnh tranh & Tăng trưởng, P:3/5, I:3/5):** Tăng trưởng doanh thu +26,1% YoY kéo theo tỷ trọng hội viên MA mới cao, vốn có tỷ lệ bồi thường năm đầu cao hơn do chưa tối ưu hồ sơ rủi ro. *Giám sát:* Chuyển đổi dần các nhóm hội viên mới vào mô hình chăm sóc ban đầu CenterWell từ năm thứ 2 trở đi.
 - **#6 Áp lực Biên Lợi nhuận CenterWell & Chi phí Thuốc Chuyên khoa (Vận hành & Chuỗi cung ứng, P:2/5, I:3/5):** Operating Cost Ratio của CenterWell tăng lên 95,9% trong Q3/26 do pha cuối V28 và tỷ trọng thuốc specialty có biên thấp hơn. *Giám sát:* Tăng trưởng bệnh nhân Primary Care +30% YTD giúp tối ưu công suất các phòng khám hiện hữu trong trung hạn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$154,19B (+7,5%) | Biên EBIT 3,0% | LN ròng \$3,52B | EPS \$29,27 | FCF/cp \$26,34
+- **FY2027E (Base):** Doanh thu \$164,21B (+6,5%) | Biên EBIT 5,5% | LN ròng \$6,86B | EPS \$57,15 | FCF/cp \$51,44
+- **FY2028E (Base):** Doanh thu \$173,24B (+5,5%) | Biên EBIT 8,0% | LN ròng \$10,53B | EPS \$87,70 | FCF/cp \$78,93
+- **FY2029E (Base):** Doanh thu \$181,04B (+4,5%) | Biên EBIT 10,5% | LN ròng \$14,45B | EPS \$120,29 | FCF/cp \$108,26
+- **FY2030E (Base):** Doanh thu \$187,56B (+3,6%) | Biên EBIT 13,0% | LN ròng \$18,53B | EPS \$154,29 | FCF/cp \$138,86
+- **Định giá Ngược 2030 tại \$437,08:** Cần giá 2030 đạt \$639,93 (P/E 17,0x, EPS \$37,60, LN \$4,52B vs Base \$18,53B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 24% mức dự phóng Base Case (\$18,53B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Phục hồi (FY27E-28E) (EBIT 3,0%):** Giá hợp lý \$484,70 (+11,6%) - Doanh thu tăng +7,5% lên \$165,75B; tái định giá gói MA và kiểm soát SG&A đưa biên EBIT chuẩn hóa về 3,0% (NOPAT \$3,78B sau thuế 24%); EV/NOPAT 12,3x cộng tiền ròng hợp nhất \$11,73B (lưu ý phần lớn khóa tại RBC) trên 120,1M cp.
 - **Tầng 2 - Sốc Chi phí Y tế & Sức ép CMS (EBIT 2,0%):** Giá hợp lý \$307,63 (-29,2%) - Medical cost trend vượt 9% và hội viên mới làm chậm đà phục hồi; doanh thu đạt \$158,00B, biên EBIT bị nén về 2,0% (NOPAT \$2,40B); thị trường chiết khấu EV/NOPAT về 10,5x cộng tiền ròng hợp nhất \$11,73B.
 - **Tầng 3 - Sốc Chính sách Nghiêm trọng (RADV & Tụt Star) (EBIT 1,3%):** Giá hợp lý \$219,42 (-49,5%) - Chính phủ siết mạnh thanh toán MA hoặc bùng phát lạm phát y tế kéo doanh thu giảm về \$148,00B, biên EBIT rơi xuống 1,3% (NOPAT \$1,46B); bội số phòng thủ 10,0x cộng tiền ròng hợp nhất \$11,73B.

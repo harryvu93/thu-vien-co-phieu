@@ -76,8 +76,14 @@ Ban điều hành gồm 8 thành viên giàu kinh nghiệm với CEO Carsten Ras
 - **#5 Rủi ro Pháp lý Đơn lẻ & Kiện tụng tại Na Uy (Havila Shipping) (Pháp lý / Tuân thủ, P:2/5, I:3/5):** Dù đã thắng ở Tòa Phúc thẩm Borgarting (10/2026), vụ tranh chấp tái cấu trúc năm 2020 với Havila Shipping có thể được đưa lên Tòa án Tối cao Na Uy, cộng thêm lịch sử phạt NOK 50M đầu 2025. *Giám sát:* Quy mô tài chính của các vụ việc đơn lẻ nhỏ hơn rất nhiều so với vụ Estonia AML năm 2022 và bộ máy tuân thủ đã được nâng cấp toàn diện.
 - **#6 Rủi ro Thực thi Tài chính & Cạnh tranh Thị phần Tài sản (AuM) Bắc Âu (Cạnh tranh, P:3/5, I:3/5):** Tham vọng mở rộng Mass-Affluent/Wealth tại Thụy Điển và Phần Lan đối đầu trực tiếp với Nordea, SEB, Handelsbanken và Avanza/Nordnet. *Giám sát:* Quan hệ đối tác công nghệ Aladdin Wealth/Panorama và tốc độ tăng trưởng AuM +18% YoY lên 1.126 tỷ DKK chứng tỏ khả năng thu hút dòng vốn tốt.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 58,99B DKK (+3,5%) | Biên EBIT 55,6% | LN ròng 24,60B DKK | EPS 30,68 DKK | FCF/cp 27,62 DKK
+- **FY2027E (Base):** Doanh thu 60,90B DKK (+3,2%) | Biên EBIT 54,6% | LN ròng 24,94B DKK | EPS 30,65 DKK | FCF/cp 27,58 DKK
+- **FY2028E (Base):** Doanh thu 62,72B DKK (+3,0%) | Biên EBIT 53,6% | LN ròng 25,21B DKK | EPS 30,53 DKK | FCF/cp 27,47 DKK
+- **FY2029E (Base):** Doanh thu 64,42B DKK (+2,7%) | Biên EBIT 52,6% | LN ròng 25,41B DKK | EPS 30,32 DKK | FCF/cp 27,29 DKK
+- **FY2030E (Base):** Doanh thu 66,02B DKK (+2,5%) | Biên EBIT 51,6% | LN ròng 25,55B DKK | EPS 30,03 DKK | FCF/cp 27,03 DKK
+- **Định giá Ngược 2030 tại 368,00 DKK:** Cần giá 2030 đạt 538,79 DKK (P/E 11,1x, EPS 48,40 DKK, LN 41,18B DKK vs Base 25,55B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +61% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case 2026-27) (EBIT 55,6%):** Giá hợp lý 371,28 DKK (+0,2%) - Doanh thu nền 58,99 tỷ DKK, biên EBIT chuẩn hóa 55,6%, thuế 25,0% (NOPAT 24,60 tỷ DKK), P/E mục tiêu 12,1x (Net Cash = 0,0) trên 801,68 triệu CP.
 - **Tầng 2 - Sốc Nén NIM ECB & Dự phòng Bình thường hóa (-18% EBIT) (EBIT 45,6%):** Giá hợp lý 243,82 DKK (-34,2%) - Doanh thu giảm -5% về 56,04 tỷ DKK do lãi suất giảm, dự phòng quay lại mức bình thường làm biên EBIT giảm 18% về 45,6% (NOPAT 19,17 tỷ DKK), P/E nén về 10,2x.
 - **Tầng 3 - Suy thoái Bắc Âu & Áp lực Nhà ở (-32% EBIT) (EBIT 37,8%):** Giá hợp lý 156,08 DKK (-57,9%) - Kinh tế Bắc Âu suy thoái làm doanh thu giảm -12% về 51,91 tỷ DKK, nợ xấu thế chấp/SME tăng mạnh ép biên EBIT giảm 32% về 37,8% (NOPAT 14,72 tỷ DKK), P/E phòng thủ 8,5x.

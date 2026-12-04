@@ -74,8 +74,14 @@ Cú lột xác của ANF giai đoạn FY24 - FY26 đưa biên gộp từ 56,9% (
 - **#5 Đòn bẩy Nghĩa vụ Thuê Mặt bằng (\$1,26B) & Quick Ratio Thấp (0,69x) (Tài chính / Thanh khoản, P:2/5, I:4/5):** Tổng nợ gồm nghĩa vụ thuê cửa hàng đạt \$1,26 tỷ (D/E 87,4%) và Quick Ratio 0,69x tạo đòn bẩy chi phí cố định lớn nếu lưu lượng khách sụt giảm. *Giám sát:* Tiền mặt \$733,9M và OCF TTM \$885,9M giúp Nợ ròng/EBITDA chỉ ở mức an toàn ~0,64x.
 - **#6 Biến động Bán khống Cao (Sở hữu Định chế 112,9%) & Insider Bán theo Kế hoạch (Thị trường / Quản trị, P:3/5, I:3/5):** Tỷ lệ cho vay cổ phiếu cao (biên độ 52 tuần \$69,68 - \$193,48) khiến giá dễ sụt 25%-35% chỉ sau một quý hướng dẫn thận trọng. *Giám sát:* Kỷ luật không mua đuổi gần đỉnh \$180-\$193 và chờ biên an toàn \$130-\$150.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$5,49B (+6,0%) | Biên EBIT 12,2% | LN ròng \$509,0M | EPS \$12,00 | FCF/cp \$10,80
+- **FY2027E (Base):** Doanh thu \$5,78B (+5,3%) | Biên EBIT 12,2% | LN ròng \$536,0M | EPS \$12,83 | FCF/cp \$11,54
+- **FY2028E (Base):** Doanh thu \$6,05B (+4,6%) | Biên EBIT 12,2% | LN ròng \$560,7M | EPS \$13,62 | FCF/cp \$12,26
+- **FY2029E (Base):** Doanh thu \$6,28B (+3,9%) | Biên EBIT 12,2% | LN ròng \$582,5M | EPS \$14,37 | FCF/cp \$12,93
+- **FY2030E (Base):** Doanh thu \$6,49B (+3,3%) | Biên EBIT 12,2% | LN ròng \$601,6M | EPS \$15,06 | FCF/cp \$13,56
+- **Định giá Ngược 2030 tại \$183,59:** Cần giá 2030 đạt \$268,79 (P/E 12,4x, EPS \$21,64, LN \$864,4M vs Base \$601,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +44% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa Hậu Hoàn thuế (FY27E) (EBIT 12,2%):** Giá hợp lý \$184,64 (+3,6%) - Doanh thu tăng +6,0% lên \$5,82B; loại trừ hoàn thuế IEEPA, biên EBIT lõi chuẩn hóa 12,2% (NOPAT \$0.54B); bội số 15,5x trừ \$0,53B nợ ròng trên 42.43M CP.
 - **Tầng 2 - Sốc Khuyến mãi 41% & Thuế quan Mới (-25% EBIT) (EBIT 9,2%):** Giá hợp lý \$109,64 (-38,5%) - Doanh thu đi ngang tại \$5,49B; cạnh tranh giảm giá ép biên EBIT giảm 25% về 9,2% (NOPAT \$0.38B); bội số chu kỳ nén về 13,5x trừ \$0,53B nợ ròng.
 - **Tầng 3 - Đảo chiều Chu kỳ Thời trang & Định phí Thuê (-45% EBIT) (EBIT 6,7%):** Giá hợp lý \$53,51 (-70,0%) - Gu thẩm mỹ lệch pha kéo doanh thu giảm -9% về \$5,00B và đòn bẩy thuê mặt bằng ép biên EBIT về 6,7% (NOPAT \$0.25B); bội số 11,0x trừ \$0,53B nợ ròng.

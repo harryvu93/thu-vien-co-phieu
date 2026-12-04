@@ -88,7 +88,7 @@ def extract_orig_details(slug, card_html, wp_comp, q):
     sec_scen_idx = txt.find('id="sec-scenarios"')
     probs = [25, 50, 25]
     if sec_scen_idx != -1:
-        found_probs = re.findall(r'scen-prob[^>]*>[^0-9]*(\d+)%', txt[sec_scen_idx : sec_scen_idx + 6000])
+        found_probs = re.findall(r'scen-prob[^>]*>[^0-9]*(\d+)%', txt[sec_scen_idx : sec_scen_idx + 18000])
         if len(found_probs) >= 3:
             probs = [int(found_probs[0]), int(found_probs[1]), int(found_probs[2])]
 

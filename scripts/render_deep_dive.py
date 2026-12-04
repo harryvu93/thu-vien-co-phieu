@@ -4,6 +4,14 @@ import math
 import sys
 from pathlib import Path
 
+from nvda_modules import (
+    NVDA_JS_HELPERS,
+    build_future_val_html,
+    build_pnl_bullets_html,
+    compute_future_model_2026_2030,
+    compute_sankey_payload,
+)
+
 ROOT = Path(__file__).resolve().parent.parent
 RAW_DIR = ROOT / "data" / "raw_yf"
 RES_DIR = ROOT / "data" / "research"
@@ -529,9 +537,58 @@ def render_one(slug, live_prices=None, peer_catalog=None):
             f"<td class=\"{cls}\">{esc(r['assessment'])}</td></tr>"
         )
 
-    # Section 2: Segment P&L + Geographies + Waterfall fallback
+    # Section 2: Segment P&L + NVDA Income Statement Sankey + Geographies
     segments = res.get("segments") or []
     geographies = res.get("geographies") or []
+    rev_ttm = pb.get("total_revenue") or (rev_b * 1e9)
+    gm_r = pb.get("gross_margins")
+    om_r = pb.get("operating_margins")
+    pm_r = pb.get("profit_margins")
+    fcf_ttm = pb.get("free_cashflow")
+    ocf_ttm = pb.get("operating_cashflow")
+    gp_est = (rev_ttm * gm_r) if (rev_ttm and gm_r is not None) else None
+    oi_est = (rev_ttm * om_r) if (rev_ttm and om_r is not None) else None
+    ni_est = (rev_ttm * pm_r) if (rev_ttm and pm_r is not None) else None
+
+    sankey_payload = compute_sankey_payload(
+        symbol=symbol,
+        fin_cur=fin_cur,
+        rev_ttm=rev_ttm,
+        gross_profit=gp_est,
+        ebit=oi_est,
+        net_income=ni_est,
+        fcf=fcf_ttm,
+        segments=segments,
+        is_bank=is_bank,
+    )
+    pnl_bullets_html = build_pnl_bullets_html(sankey_payload)
+
+    w52_low_v = (live_q or {}).get("week52Low") if (live_q or {}).get("week52Low") is not None else q.get("week52_low")
+    future_model = compute_future_model_2026_2030(
+        rev_b=rev_b,
+        rev_growth=rev_growth,
+        ebit_margin=ebit_margin,
+        tax_rate=tax_rate,
+        target_pe=target_pe,
+        term_g=term_g,
+        shares_m=shares_m,
+        net_cash_b=net_cash_b,
+        fx_ratio=fx_ratio,
+        price=price,
+        cur=cur,
+        fin_cur=fin_cur,
+        p_bear=p_bear,
+        p_base=p_base,
+        p_bull=p_bull,
+        w_bear=w_bear,
+        w_base=w_base,
+        w_bull=w_bull,
+        fcf_ttm=fcf_ttm,
+        week52_low=w52_low_v,
+    )
+    future_model["svg_payload"]["symbol"] = symbol
+    future_val_html = build_future_val_html(future_model, symbol, fin_cur, cur, slug)
+
     seg_rows_html = []
     if segments:
         for sg in segments:
@@ -548,15 +605,6 @@ def render_one(slug, live_prices=None, peer_catalog=None):
                 f"<td>{esc(sg.get('note'))}</td></tr>"
             )
     else:
-        rev_ttm = pb.get("total_revenue")
-        gm_r = pb.get("gross_margins")
-        om_r = pb.get("operating_margins")
-        pm_r = pb.get("profit_margins")
-        fcf_ttm = pb.get("free_cashflow")
-        ocf_ttm = pb.get("operating_cashflow")
-        gp_est = (rev_ttm * gm_r) if (rev_ttm and gm_r is not None) else None
-        oi_est = (rev_ttm * om_r) if (rev_ttm and om_r is not None) else None
-        ni_est = (rev_ttm * pm_r) if (rev_ttm and pm_r is not None) else None
         bridge_items = [
             ("Tổng Doanh thu (TTM)", fmt_scale_money(rev_ttm, fin_cur), "100,0%", fmt_pct_ratio(pb.get("revenue_growth"), 1), "Doanh thu hợp nhất toàn tập đoàn"),
             ("Lợi nhuận Gộp (Gross Profit)", fmt_scale_money(gp_est, fin_cur), fmt_pct_ratio(gm_r, 1), "Đo lường biên gộp", "Sức mạnh định giá trước chi phí OpEx/R&D"),
@@ -881,6 +929,8 @@ def render_one(slug, live_prices=None, peer_catalog=None):
         "currency": cur,
         "finCurrency": fin_cur,
         "price": price,
+        "sankey": sankey_payload,
+        "futureVal": future_model["svg_payload"],
         "segments": [
             {
                 "name": (sg.get("name") or "")[:28],
@@ -999,10 +1049,7 @@ def render_one(slug, live_prices=None, peer_catalog=None):
     mpb_html = build_market_price_bar_html(slug, raw, base_date, live_q=live_q, live_meta=live_prices)
     ev_cls = "text-pos" if ev_upside >= 10 else ("text-neg" if ev_upside < 0 else "text-warn")
     rr_s = fmt_vi(rr_ratio, 2) + "x"
-    seg_diagram_title = (
-        "Cơ cấu Đóng góp Doanh thu & Tăng trưởng Theo Mảng Kinh doanh"
-        if segments else f"Chuỗi Chuyển hóa Doanh thu -> FCF (Kinh tế học Đơn vị {fin_cur})"
-    )
+    seg_diagram_title = f"Dòng chảy Sankey Báo cáo Thu nhập Hợp nhất {symbol}: Doanh thu -> Lợi nhuận -> FCF ({fin_cur})"
 
     html_doc = f"""<!DOCTYPE html>
 <html lang="vi" class="dark">
@@ -1340,14 +1387,14 @@ def render_one(slug, live_prices=None, peer_catalog=None):
       <h3>Mục lục Chuyên sâu (10 Phần)</h3>
       <ul class="toc-list">
         <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
-        <li><a href="#sec-segments">2. Bóc tách Mảng KD &amp; Địa lý</a></li>
+        <li><a href="#sec-segments">2. Bức tranh TC Sankey &amp; Mảng KD</a></li>
         <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
         <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
         <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
         <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
         <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
         <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
-        <li><a href="#sec-scenarios">9. DCF Heatmap, Stress Test &amp; EV</a></li>
+        <li><a href="#sec-scenarios">9. Định giá 2026-2030 &amp; DCF</a></li>
         <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
       </ul>
     </aside>
@@ -1381,7 +1428,7 @@ def render_one(slug, live_prices=None, peer_catalog=None):
       </section>
 
       <section id="sec-segments" class="section-card">
-        <h2>2. Bóc tách Mảng Kinh doanh, Địa lý &amp; Kinh tế học Đơn vị (Segment P&amp;L)</h2>
+        <h2>2. Bức tranh Tài chính Q3/2026, Dòng chảy Sankey &amp; Bóc tách Mảng Kinh doanh</h2>
         <div class="table-wrap">
           <table>
             <thead>
@@ -1390,18 +1437,19 @@ def render_one(slug, live_prices=None, peer_catalog=None):
             <tbody>{''.join(seg_rows_html)}</tbody>
           </table>
         </div>
+        {pnl_bullets_html}
         <div class="diagram-box">
           <div class="diagram-head">
             <div>
-              <div class="diagram-tag">Biểu đồ Cơ cấu 01</div>
+              <div class="diagram-tag">Sơ đồ Dòng chảy Tài chính 01 (Chuẩn NVDA Sankey)</div>
               <h4 class="diagram-title">{esc(seg_diagram_title)}</h4>
             </div>
             <div class="actions">
-              <button class="btn" onclick="exportSVG('svg-segments','{esc(slug)}-segments.svg')" type="button">Tải SVG</button>
-              <button class="btn btn-primary" onclick="exportPNG('svg-segments','{esc(slug)}-segments.png')" type="button">Xuất PNG 2x</button>
+              <button class="btn" onclick="exportSVG('svg-sankey','{esc(slug)}-sankey.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-sankey','{esc(slug)}-sankey.png')" type="button">Xuất PNG 2x</button>
             </div>
           </div>
-          <div class="svg-container" id="wrap-segments"></div>
+          <div class="svg-container" id="wrap-sankey"></div>
         </div>
         {geo_block_html}
       </section>
@@ -1665,9 +1713,9 @@ def render_one(slug, live_prices=None, peer_catalog=None):
       </section>
 
       <section id="sec-scenarios" class="section-card">
-        <h2>9. Mô phỏng Định giá, Ma trận Nhạy cảm DCF 5x5, Stress Test 3 Lớp &amp; EV</h2>
+        <h2>9. Định giá Tương lai 2026-2030, Định giá Ngược, Stress Test 3 Lớp &amp; Mô phỏng DCF</h2>
         <p>{esc(scen.get('methodology'))}</p>
-
+        {future_val_html}
         <div class="sim-box">
           <div class="sim-header">
             <div>
@@ -1919,43 +1967,11 @@ def render_one(slug, live_prices=None, peer_catalog=None):
     }}
 
     function drawSegmentsChart() {{
-      const T = theme();
-      const W = 980;
-      const palette = [T.c1, T.c2, T.c3, T.c4, T.c5, T.c1];
-      if (D.segments && D.segments.length >= 2) {{
-        const list = D.segments;
-        const H = Math.max(240, 62 + list.length * 42);
-        const maxSh = Math.max(10, ...list.map(x => x.share || 0));
-        let out = `<text x="24" y="26" fill="${{T.fg}}" font-size="13.5" font-weight="700">Cơ cấu Mảng Kinh doanh ${{svgEsc(D.symbol)}} (Tỷ trọng Doanh thu &amp; Tăng trưởng YoY)</text>`;
-        list.forEach((sg, i) => {{
-          const y = 48 + i * 40;
-          const bw = Math.max(10, ((sg.share || 0) / maxSh) * 440);
-          const col = palette[i % palette.length];
-          const tip = `${{sg.name}}: ${{sg.rev}} (${{fmtNum(sg.share, 1)}}% DT · YoY ${{sg.yoy}} · ${{sg.margin}})`;
-          out += `<text x="24" y="${{y + 18}}" fill="${{T.fg}}" font-size="12" font-weight="600">${{svgEsc(sg.name)}}</text>`;
-          out += `<rect x="245" y="${{y + 4}}" width="440" height="20" rx="5" fill="${{T.subtle}}"/>`;
-          out += `<rect class="interactive-node" data-tip="${{svgEsc(tip)}}" x="245" y="${{y + 4}}" width="${{bw}}" height="20" rx="5" fill="${{col}}"/>`;
-          out += `<text x="${{253 + bw}}" y="${{y + 18}}" fill="${{col}}" font-size="11.5" font-weight="800">${{fmtNum(sg.share, 1)}}%</text>`;
-          const yCol = String(sg.yoy).startsWith("-") ? T.neg : (String(sg.yoy).startsWith("+") ? T.c2 : T.muted);
-          out += `<text x="955" y="${{y + 18}}" text-anchor="end" fill="${{yCol}}" font-size="11.5" font-weight="700">${{svgEsc(sg.rev)}} · YoY ${{svgEsc(sg.yoy)}}</text>`;
-        }});
-        document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
-        return;
-      }}
-      const rows = (D.bridge || []).filter(b => b.val !== null && b.val !== undefined);
-      const H = 260;
-      const maxV = Math.max(1, ...rows.map(b => Math.abs(b.val)));
-      let out = `<text x="24" y="26" fill="${{T.fg}}" font-size="13.5" font-weight="700">Cầu Chuyển hóa Kinh tế Đơn vị TTM: Doanh thu -> Lợi nhuận -> Dòng tiền (${{svgEsc(D.finCurrency)}})</text>`;
-      rows.forEach((b, i) => {{
-        const y = 48 + i * 40;
-        const bw = Math.max(10, (Math.abs(b.val) / maxV) * 520);
-        const col = b.val < 0 ? T.neg : palette[i % palette.length];
-        out += `<text x="24" y="${{y + 18}}" fill="${{T.fg}}" font-size="12" font-weight="600">${{svgEsc(b.label)}}</text>`;
-        out += `<rect x="210" y="${{y + 4}}" width="520" height="20" rx="5" fill="${{T.subtle}}"/>`;
-        out += `<rect class="interactive-node" data-tip="${{svgEsc(b.label)}}: ${{svgEsc(fmtShortScale(b.val))}}" x="210" y="${{y + 4}}" width="${{bw}}" height="20" rx="5" fill="${{col}}"/>`;
-        out += `<text x="${{220 + bw}}" y="${{y + 18}}" fill="${{col}}" font-size="11.5" font-weight="800">${{svgEsc(fmtShortScale(b.val))}}</text>`;
-      }});
-      document.getElementById("wrap-segments").innerHTML = svgWrap("svg-segments", W, H, out, T);
+      renderNvdaSankey("wrap-sankey", "svg-sankey", D.sankey, theme());
+    }}
+
+    function drawFutureValChart() {{
+      renderNvdaFuture("wrap-future-val", "svg-future-val", D.futureVal, theme());
     }}
 
     function drawQuarterlyChart() {{
@@ -2227,10 +2243,13 @@ def render_one(slug, live_prices=None, peer_catalog=None):
       drawPeersChart();
       drawRisksChart();
       draw13fChart();
+      drawFutureValChart();
       drawScenariosChart();
       drawLegendChart();
       bindTooltips();
     }}
+
+{NVDA_JS_HELPERS}
 
     function exportSVG(svgId, filename) {{
       const svg = document.getElementById(svgId);
@@ -2540,7 +2559,11 @@ def render_one(slug, live_prices=None, peer_catalog=None):
     for idx, rk in enumerate(risk_rows[:6], 1):
         md_lines.append(f"- **#{idx} {rk.get('title')} ({rk.get('category')}, P:{rk.get('prob')}/5, I:{rk.get('impact')}/5):** {rk.get('exposure')} *Giám sát:* {rk.get('mitigation')}")
 
-    md_lines.extend(["", "## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV", ""])
+    md_lines.extend(["", "## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV", ""])
+    for y in future_model["years"]:
+        md_lines.append(f"- **{y['year']} (Base):** Doanh thu {y['rev_s']} ({y['growth_s']}) | Biên EBIT {y['margin_s']} | LN ròng {y['ni_s']} | EPS {y['eps_s']} | FCF/cp {y['fcf_ps_s']}")
+    rv = future_model["reverse_val"]
+    md_lines.append(f"- **Định giá Ngược 2030 tại {rv['price_s']}:** Cần giá 2030 đạt {rv['req_price_30_s']} (P/E {rv['exit_pe_s']}, EPS {rv['req_eps_30_s']}, LN {rv['req_ni_30_s']} vs Base {rv['base_ni_30_s']}). {rv['verdict']}")
     for st in stress_rows:
         md_lines.append(f"- **{st.get('layer')} (EBIT {st.get('implied_ebit_margin')}):** Giá hợp lý {st.get('fair_value')} ({st.get('downside_pct')}) - {st.get('assumptions')}")
     md_lines.append(f"- **Bear Case ({bear['prob']}%):** {fmt_price(p_bear, cur)} ({fmt_signed_pct(bear_delta, 1)}) - {bear['assumption']}")

@@ -76,8 +76,14 @@ Lam Research nắm vị thế gần như độc quyền nhóm trong khắc tỷ 
 - **#5 Biến động Thị giá Cực Lớn (Beta 2,01x; -52% từ Đỉnh) (Tâm lý & Thị trường, P:4/5, I:3/5):** Biên độ 52 tuần \$153,60 - \$438,50 cho thấy dòng tiền tổ chức xoay tua cực gắt quanh tin tức vĩ mô và xuất khẩu. *Giám sát:* Gói buyback \$25 tỷ tạo lực đỡ kỹ thuật lớn ở vùng định giá Forward P/E dưới 17x.
 - **#6 Rủi ro Chậm Tiến độ Mở rộng Fab tại Mỹ/Châu Âu (CHIPS Act) (Thực thi Khách hàng, P:3/5, I:3/5):** Thiếu nhân lực kỹ sư và chi phí xây dựng cao tại Mỹ/Đức có thể làm trễ lịch lắp đặt thiết bị WFE của khách hàng. *Giám sát:* Phân bổ đơn hàng đa khu vực từ Hàn Quốc (20%), Đài Loan (18%) và Nhật Bản (9%).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$26,13B (+12,0%) | Biên EBIT 36,5% | LN ròng \$8,15B | EPS \$6,53 | FCF/cp \$5,88
+- **FY2027E (Base):** Doanh thu \$28,80B (+10,2%) | Biên EBIT 36,5% | LN ròng \$8,99B | EPS \$7,30 | FCF/cp \$6,57
+- **FY2028E (Base):** Doanh thu \$31,21B (+8,4%) | Biên EBIT 36,5% | LN ròng \$9,74B | EPS \$8,04 | FCF/cp \$7,23
+- **FY2029E (Base):** Doanh thu \$33,27B (+6,6%) | Biên EBIT 36,5% | LN ròng \$10,38B | EPS \$8,70 | FCF/cp \$7,83
+- **FY2030E (Base):** Doanh thu \$34,93B (+5,0%) | Biên EBIT 36,5% | LN ròng \$10,90B | EPS \$9,27 | FCF/cp \$8,34
+- **Định giá Ngược 2030 tại \$195,52:** Cần giá 2030 đạt \$286,26 (P/E 20,2x, EPS \$14,14, LN \$16,63B vs Base \$10,90B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Run-Rate) (EBIT 38,0%):** Giá hợp lý \$215,20 (+2,6%) - Doanh thu FY27E đạt \$34,00B (phản ánh nền Q1 \$8,22B và Q2 guidance \$8,60B dù Trung Quốc hạ nhiệt nhẹ); biên EBIT chuẩn hóa 38,0%, thuế 14,5%, EV/NOPAT 24,0x cộng \$3,70B tiền ròng trên 1.249,17M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Cắt giảm Trung Quốc) (EBIT 32,5%):** Giá hợp lý \$125,31 (-40,3%) - Lệnh siết xuất khẩu kéo tỷ trọng Trung Quốc từ 35% về ~18%, đưa doanh thu về \$27,50B; đòn bẩy hoạt động nén biên EBIT về 32,5%, bội số giảm về 20,0x NOPAT cộng \$3,70B tiền ròng.
 - **Tầng 3 - Suy thoái Chu kỳ WFE (-25% CapEx Fab) (EBIT 27,0%):** Giá hợp lý \$68,01 (-67,6%) - Đóng băng mở rộng fab bộ nhớ/logic khiến doanh thu lùi về \$22,00B (vùng giữa FY25-FY26); biên EBIT lùi về 27,0% (thấp hơn đáy FY24 28,7%), bội số phòng thủ 16,0x NOPAT cộng \$3,70B.

@@ -77,8 +77,14 @@ Atlas Copco áp dụng cấu trúc hai hạng cổ phiếu truyền thống củ
 - **#5 Áp lực Tỷ giá Đa Tiền tệ lên Báo cáo SEK & Biên Compressor (Vĩ mô & Tiền tệ, P:3/5, I:3/5):** Biên EBIT Compressor giảm từ 25,3% về 23,6% trong Q3 phần lớn do biến động tỷ giá (SEK mạnh lên hoặc chéo USD/EUR) và cơ cấu dự án LNG. *Giám sát:* Sản xuất phân tán toàn cầu giúp khớp tự nhiên phần lớn chi phí và doanh thu theo địa phương.
 - **#6 Rủi ro Tích hợp Hàng chục Thương vụ M&A Nhỏ (Bolt-on) (Chiến lược & M&A, P:2/5, I:3/5):** Tần suất mua lại liên tục (như Novasen) đòi hỏi bộ máy phân quyền duy trì kỷ luật giá mua để không pha loãng ROCE 24%+. *Giám sát:* Văn hóa phân quyền với 20+ bộ phận độc lập và giám sát kỷ luật vốn khắt khe của Investor AB (Wallenberg).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 176,22B SEK (+7,5%) | Biên EBIT 21,5% | LN ròng 29,17B SEK | EPS 5,98 SEK | FCF/cp 5,38 SEK
+- **FY2027E (Base):** Doanh thu 187,85B SEK (+6,6%) | Biên EBIT 21,5% | LN ròng 31,10B SEK | EPS 6,47 SEK | FCF/cp 5,82 SEK
+- **FY2028E (Base):** Doanh thu 198,56B SEK (+5,7%) | Biên EBIT 21,5% | LN ròng 32,87B SEK | EPS 6,94 SEK | FCF/cp 6,25 SEK
+- **FY2029E (Base):** Doanh thu 208,09B SEK (+4,8%) | Biên EBIT 21,5% | LN ròng 34,45B SEK | EPS 7,39 SEK | FCF/cp 6,65 SEK
+- **FY2030E (Base):** Doanh thu 216,39B SEK (+4,0%) | Biên EBIT 21,5% | LN ròng 35,82B SEK | EPS 7,80 SEK | FCF/cp 7,02 SEK
+- **Định giá Ngược 2030 tại 169,80 SEK:** Cần giá 2030 đạt 248,60 SEK (P/E 23,0x, EPS 10,81 SEK, LN 49,66B SEK vs Base 35,82B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +39% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E WFE & Compressor) (EBIT 21,5%):** Giá hợp lý 189,42 SEK (+9,6%) - Doanh thu FY27E đạt 192,00 tỷ SEK (khớp run-rate Q3 47,92B x 4 nhờ đà đơn hàng 52,34B SEK); biên EBIT 21,5% (thuế 23,0%, NOPAT 31,79 tỷ SEK); bội số EV/NOPAT 29,5x trừ 13,23 tỷ SEK nợ ròng trên 4.880,45M cp A+B.
 - **Tầng 2 - Hạ nhiệt WFE Bán dẫn & Chậm PMI Châu Âu (EBIT 19,0%):** Giá hợp lý 133,68 SEK (-22,6%) - Chi tiêu fab bán dẫn chững lại kéo doanh thu về 175,00 tỷ SEK (-1% vs TTM); áp lực cạnh tranh/tỷ giá nén biên EBIT về 19,0% (NOPAT 25,60B SEK); bội số lùi về 26,0x trừ 13,23B nợ ròng.
 - **Tầng 3 - Suy thoái Công nghiệp Kép & Giãn Fab Bán dẫn (EBIT 17,0%):** Giá hợp lý 92,91 SEK (-46,2%) - Suy thoái đồng thời châu Âu - Mỹ - bán dẫn kéo doanh thu lùi về 155,00 tỷ SEK, biên EBIT giảm về 17,0% (NOPAT 20,29B SEK); bội số phòng thủ 23,0x trừ 13,23B nợ ròng.

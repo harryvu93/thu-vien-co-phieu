@@ -74,8 +74,14 @@ Ban lãnh đạo có độ tuổi rất cao trên tổng quy mô chỉ 100 nhân
 - **#5 Rủi ro Kế nhiệm Ban lãnh đạo Cao tuổi (68 - 80 tuổi) & Quy mô 100 Nhân sự (Quản trị & Nhân sự, P:3/5, I:4/5):** CEO Gary Evans (68 tuổi), Chủ tịch Antimony John Gustavsen (76 tuổi) và Kỹ sư mỏ trưởng Lloyd Bardswich (80 tuổi) đều ở độ tuổi rất cao. *Giám sát:* Tuyển dụng quản lý quốc gia mới tại Mexico (Madero) và thế hệ quản lý trẻ hơn ở mảng IR/Bán hàng (39 tuổi) & Zeolite (40 tuổi).
 - **#6 Biến động Định giá Đầu tư Chứng khoán (Larvotto) & Chi phí Thăm dò (Vận hành & P&L, P:3/5, I:3/5):** Q3/2026 ghi nhận -\$3,8M lỗ chưa thực hiện cổ phiếu Larvotto Resources và -\$3,4M chi phí thăm dò ở Montana/Alaska. *Giám sát:* Các khoản lỗ đầu tư cổ phần mang tính phi tiền mặt, trong khi thăm dò nội địa có thể được tài trợ một phần qua hỗ trợ chính phủ.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$50,0M (+18,0%) | Biên EBIT 8,0% | LN ròng \$3,2M | EPS \$0,021 | FCF/cp \$0,019
+- **FY2027E (Base):** Doanh thu \$57,5M (+14,9%) | Biên EBIT 8,0% | LN ròng \$3,6M | EPS \$0,024 | FCF/cp \$0,022
+- **FY2028E (Base):** Doanh thu \$64,2M (+11,8%) | Biên EBIT 8,0% | LN ròng \$4,1M | EPS \$0,026 | FCF/cp \$0,024
+- **FY2029E (Base):** Doanh thu \$69,8M (+8,7%) | Biên EBIT 8,0% | LN ròng \$4,4M | EPS \$0,028 | FCF/cp \$0,025
+- **FY2030E (Base):** Doanh thu \$73,9M (+5,9%) | Biên EBIT 8,0% | LN ròng \$4,7M | EPS \$0,029 | FCF/cp \$0,027
+- **Định giá Ngược 2030 tại \$2,42:** Cần giá 2030 đạt \$3,54 (P/E 16,6x, EPS \$0,214, LN \$33,8M vs Base \$4,7M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +624% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hợp đồng DLA (FY27E) (EBIT 6,0%):** Giá hợp lý \$2,37 (-9,4%) - Doanh thu mở rộng lên \$55,0M (+45% vs TTM) nhờ giao hàng DLA đều đặn và Zeolite tăng trưởng; kiểm soát chi phí giúp biên EBIT chạm +6,0%; bội số nén về 5,8x EV/Doanh thu + \$34,5M tiền mặt ròng TTM trên 149,33M CP.
 - **Tầng 2 - Giá Antimon Hạ nhiệt & Chậm Nghiệm thu DLA (EBIT -12,0%):** Giá hợp lý \$1,02 (-61,0%) - Doanh thu chỉ đạt \$42,0M, chi phí cố định và thăm dò giữ biên EBIT âm -12,0%; bội số tái định giá về 3,2x EV/Doanh thu (mặt bằng chế biến khoáng sản nhỏ) + \$18,0M tiền mặt ròng (giảm do đốt OCF).
 - **Tầng 3 - Trung Quốc Nới Xuất khẩu & Pha loãng lên 180M Cổ phiếu (EBIT -30,0%):** Giá hợp lý \$0,41 (-84,3%) - Giá antimon toàn cầu sụp đổ kéo doanh thu về \$32,0M, biên EBIT -30,0%, công ty buộc phát hành cổ phiếu pha loãng lên 180M CP; định giá nén về 2,0x EV/Doanh thu + \$10,0M tiền mặt.

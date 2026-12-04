@@ -73,8 +73,14 @@ Bộ máy quản trị Aker ASA quy tụ Chủ tịch Kjell Inge Rokke (67 tuổ
 - **#5 Nợ vay hợp nhất 45,77 tỷ NOK & Thanh khoản Quick Ratio 0,40x (Bảng CĐKT Hợp nhất, P:3/5, I:3/5):** Áp lực nợ vay tại các công ty con công nghiệp hợp nhất và lãi suất Bắc Âu neo cao có thể buộc công ty mẹ hỗ trợ thanh khoản nếu kinh tế chậm lại. *Giám sát:* Tách biệt rõ nợ hợp nhất với nợ ròng cấp HoldCo (~16,3 tỷ NOK Q3) sắp tiến về gần 0 sau khi nhận tiền Cognite Q4/2026.
 - **#6 Thanh khoản trôi nổi mỏng (32,6% float) gây biến động giá mạnh (Thị trường & Thanh khoản, P:4/5, I:2/5):** Chỉ có 24,03 triệu CP trôi nổi tự do; vùng giá 52 tuần dao động tới 718 - 1.638 NOK (vừa giảm -34,4% từ đỉnh chỉ trong vài tháng). *Giám sát:* Giải ngân từng phần theo kỷ luật vùng giá 920 - 1.050 NOK và tránh dùng đòn bẩy margin.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 40,26B NOK (+2,0%) | Biên EBIT 38,0% | LN ròng 11,93B NOK | EPS 161,87 NOK | FCF/cp 145,68 NOK
+- **FY2027E (Base):** Doanh thu 41,11B NOK (+2,1%) | Biên EBIT 38,0% | LN ròng 12,18B NOK | EPS 167,79 NOK | FCF/cp 151,01 NOK
+- **FY2028E (Base):** Doanh thu 42,01B NOK (+2,2%) | Biên EBIT 38,0% | LN ròng 12,45B NOK | EPS 174,09 NOK | FCF/cp 156,68 NOK
+- **FY2029E (Base):** Doanh thu 42,98B NOK (+2,3%) | Biên EBIT 38,0% | LN ròng 12,74B NOK | EPS 180,80 NOK | FCF/cp 162,72 NOK
+- **FY2030E (Base):** Doanh thu 44,00B NOK (+2,4%) | Biên EBIT 38,0% | LN ròng 13,04B NOK | EPS 187,95 NOK | FCF/cp 169,15 NOK
+- **Định giá Ngược 2030 tại 1.058,00 NOK:** Cần giá 2030 đạt 1.549,02 NOK (P/E 12,9x, EPS 120,27 NOK, LN 8,35B NOK vs Base 13,04B NOK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 64% mức dự phóng Base Case (13,04B NOK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa SOTP (Q3 NAV 1.509 NOK, Chiết khấu HoldCo 20%) (EBIT 38,0% (Chuẩn hóa HoldCo)):** Giá hợp lý 1.207 NOK (+12,4%) - GAV giữ nền 127,5 tỷ NOK (Niêm yết 64,0B + Chưa niêm yết 60,5B gồm Nscale \$14,6B & Cognite \$3,1B + Tiền 3,0B), trừ nợ HoldCo 16,3B -> NAV 111,2B NOK (1.509 NOK/cp); áp chiết khấu HoldCo lịch sử 20%.
 - **Tầng 2 - Điều chỉnh Bội số AI (Nscale -25%) & Giá dầu (Niêm yết -15%) (EBIT 26,0% (Áp lực chu kỳ)):** Giá hợp lý 922 NOK (-14,1%) - Danh mục chưa niêm yết giảm -18% về 49,6B NOK và niêm yết giảm -15% về 54,4B NOK -> NAV lùi về 90,7B NOK (1.230 NOK/cp); chiết khấu HoldCo nới rộng lên 25%.
 - **Tầng 3 - Sốc Kép (Brent <\$55 + Đóng băng IPO AI/Nscale -45%) (EBIT 16,0% (Đáy chu kỳ)):** Giá hợp lý 683 NOK (-36,4%) - Danh mục niêm yết mất -25% (còn 48,0B NOK) và chưa niêm yết mất -35% (còn 39,3B NOK) -> NAV thu hẹp về 74,0B NOK (1.004 NOK/cp); chiết khấu HoldCo bi quan 32%.

@@ -77,8 +77,14 @@ Cơ cấu quản trị của AMAT nổi bật với tính kỷ luật và mức 
 - **#5 Phình to Khoản Phải Thu (\$7,69B tại 31/07/2026) & Rủi ro Tín dụng Khách hàng (Vốn Lưu Động, P:3/5, I:3/5):** Khoản phải thu tăng nhanh hơn doanh thu ở Q3 FY26 có thể kéo dài chu kỳ chuyển đổi tiền mặt nếu khách hàng fab gặp khó dòng tiền. *Giám sát:* Cơ cấu khách hàng chủ yếu là TSMC, Samsung, Micron, Intel có xếp hạng tín nhiệm tốt; dòng tiền Q4 thu hồi mạnh.
 - **#6 Cạnh tranh Đặc chủng từ Lam Research, Tokyo Electron & Besi (Cạnh tranh Công nghệ, P:3/5, I:3/5):** Trong từng ngách riêng lẻ như khắc sâu (LRCX), EUV/metrology (ASML/KLAC) hay hybrid bonding (Besi), đối thủ chuyên biệt có thể giành thị phần. *Giám sát:* Tích hợp đa công đoạn trên một cụm chân không (Integrated Materials Solutions) và phòng thí nghiệm chung EPIC Center.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$34,45B (+9,5%) | Biên EBIT 32,0% | LN ròng \$9,54B | EPS \$12,02 | FCF/cp \$10,81
+- **FY2027E (Base):** Doanh thu \$37,26B (+8,2%) | Biên EBIT 32,0% | LN ròng \$10,31B | EPS \$13,19 | FCF/cp \$11,87
+- **FY2028E (Base):** Doanh thu \$39,80B (+6,8%) | Biên EBIT 32,0% | LN ròng \$11,02B | EPS \$14,31 | FCF/cp \$12,88
+- **FY2029E (Base):** Doanh thu \$41,98B (+5,5%) | Biên EBIT 32,0% | LN ròng \$11,62B | EPS \$15,32 | FCF/cp \$13,79
+- **FY2030E (Base):** Doanh thu \$43,78B (+4,3%) | Biên EBIT 32,0% | LN ròng \$12,12B | EPS \$16,22 | FCF/cp \$14,60
+- **Định giá Ngược 2030 tại \$320,20:** Cần giá 2030 đạt \$468,81 (P/E 17,5x, EPS \$26,82, LN \$20,04B vs Base \$12,12B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +65% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Run-Rate) (EBIT 34,0%):** Giá hợp lý \$348,75 (+1,4%) - Doanh thu FY27E đạt \$40,50B (từ nền Q4 \$10,41B/quý nhờ GAA 2nm, DRAM/HBM và AGS); biên EBIT đạt 34,0% (thận trọng hơn Q4 35,1%), thuế 13,5%, EV/NOPAT 23,0x cộng \$2,81B tiền ròng trên 793,60M cp.
 - **Tầng 2 - Nén Biên LN (Sốc ICAPS & Giảm tốc Trung Quốc) (EBIT 29,0%):** Giá hợp lý \$194,14 (-43,6%) - Cạnh tranh nội địa Trung Quốc và siết xuất khẩu kéo doanh thu lùi về \$33,50B; biên EBIT co về 29,0% (gần mức FY24); bội số tái định giá giảm về 18,0x NOPAT cộng \$2,81B tiền ròng.
 - **Tầng 3 - Suy thoái WFE & Đóng băng Mở rộng Fab (EBIT 25,0%):** Giá hợp lý \$115,94 (-66,3%) - Chu kỳ công nghệ hạ nhiệt mạnh kéo doanh thu về \$27,50B (mức FY24-FY25); đòn bẩy hoạt động ép biên EBIT về 25,0%; bội số phòng thủ 15,0x NOPAT cộng \$2,81B tiền ròng.

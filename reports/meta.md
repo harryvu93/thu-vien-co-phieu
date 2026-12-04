@@ -75,8 +75,14 @@ Meta vận hành theo mô hình kiểm soát tuyệt đối của nhà sáng l�
 - **#5 Suy thoái Ngân sách Quảng cáo SME khi Tín dụng Thắt chặt (Chu kỳ Vĩ mô, P:3/5, I:4/5):** 97,6% doanh thu phụ thuộc vào quảng cáo số; nếu tiêu dùng suy yếu, giá đấu giá quảng cáo (+14% hiện tại) có thể đảo chiều nhanh. *Giám sát:* Tối ưu hóa ROAS cho nhà quảng cáo thông qua bộ công cụ tự động Advantage+ và mở rộng API/Muse AI.
 - **#6 Nghĩa vụ Ngoại bảng & Rủi ro Năng lượng Hạ tầng AI (Hạ tầng & Tín dụng, P:3/5, I:3/5):** Bảo lãnh hợp đồng vay \$4,3B cho CoreWeave và thách thức nguồn điện buộc Meta xem xét lại mục tiêu Net-Zero 2030. *Giám sát:* Đa dạng hóa nhà cung cấp điện sạch dài hạn và phân bổ hợp đồng thuê compute nhiều kỳ hạn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$241,61B (+15,5%) | Biên EBIT 32,0% | LN ròng \$64,94B | EPS \$29,33 | FCF/cp \$26,39
+- **FY2027E (Base):** Doanh thu \$273,02B (+13,0%) | Biên EBIT 32,0% | LN ròng \$73,39B | EPS \$33,64 | FCF/cp \$30,28
+- **FY2028E (Base):** Doanh thu \$301,69B (+10,5%) | Biên EBIT 32,0% | LN ròng \$81,09B | EPS \$37,74 | FCF/cp \$33,97
+- **FY2029E (Base):** Doanh thu \$325,82B (+8,0%) | Biên EBIT 32,0% | LN ròng \$87,58B | EPS \$41,38 | FCF/cp \$37,25
+- **FY2030E (Base):** Doanh thu \$344,56B (+5,8%) | Biên EBIT 32,0% | LN ròng \$92,62B | EPS \$44,43 | FCF/cp \$39,99
+- **Định giá Ngược 2030 tại \$630,59:** Cần giá 2030 đạt \$923,25 (P/E 18,9x, EPS \$48,95, LN \$102,04B vs Base \$92,62B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +10%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Bình thường hóa (FY27E) (EBIT 32,0%):** Giá hợp lý \$679,75 (+7,6%) - Doanh thu tăng +15,5% lên \$279,05B; loại trừ khoản phạt pháp lý \$9,89B và hạch toán khấu hao tăng đưa biên EBIT về 32,0%; áp dụng EV/NOPAT 20,5x trừ nợ ròng \$32,39B trên 2.214,5M cp.
 - **Tầng 2 - Nén Biên LN (CapEx & Phạt EU) (EBIT 24,0%):** Giá hợp lý \$391,63 (-38,0%) - Doanh thu chỉ đạt \$255,0B (+5,5%); chi phí khấu hao GPU, Reality Labs và phạt tuân thủ EU ép biên EBIT xuống 24,0%; bội số nén về 17,5x NOPAT trừ nợ ròng \$32,39B.
 - **Tầng 3 - Suy thoái Quảng cáo SME (EBIT 18,0%):** Giá hợp lý \$220,93 (-65,0%) - Suy thoái kéo doanh thu lùi về \$230,0B (-4,8% vs TTM), đòn bẩy chi phí cố định từ data center kéo biên EBIT xuống 18,0%; bội số nén về 15,0x NOPAT trừ nợ ròng \$32,39B.

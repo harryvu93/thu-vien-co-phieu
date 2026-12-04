@@ -76,8 +76,14 @@ Trong hệ sinh thái Hàng không Vũ trụ & Quốc phòng toàn cầu, RTX đ
 - **#5 Nút thắt Chuỗi Cung ứng Rèn đúc & Tiến độ Boeing / Airbus (Chuỗi cung ứng, P:3/5, I:4/5):** Airbus chiếm ~14% doanh thu OEM thương mại; đình trệ sản xuất máy bay mới làm chậm doanh thu thiết bị gốc của Collins và P&W. *Giám sát:* Đội bay cũ kéo dài tuổi thọ giúp bù đắp bằng doanh thu phụ tùng hậu mãi biên cao (Collins biên 21,3%, P&W hậu mãi +21%).
 - **#6 Biến động Thuế quan & Chính sách Ngân sách Quốc phòng Mỹ (Chính sách & Vĩ mô, P:2/5, I:3/5):** Lợi nhuận Q3 hưởng lợi \$0,25 EPS từ hoàn thuế IEEPA không lặp lại; 38% doanh thu từ Chính phủ Mỹ chịu giám sát ngân sách. *Giám sát:* Nhu cầu bổ sung kho tên lửa Patriot/AMRAAM/SM-6 tại Raytheon (\$164B backlog quốc phòng) mang tính ưu tiên cao toàn cầu.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$95,99B (+8,5%) | Biên EBIT 13,8% | LN ròng \$10,80B | EPS \$8,00 | FCF/cp \$7,20
+- **FY2027E (Base):** Doanh thu \$103,09B (+7,4%) | Biên EBIT 13,8% | LN ròng \$11,59B | EPS \$8,72 | FCF/cp \$7,85
+- **FY2028E (Base):** Doanh thu \$109,59B (+6,3%) | Biên EBIT 13,8% | LN ròng \$12,33B | EPS \$9,41 | FCF/cp \$8,47
+- **FY2029E (Base):** Doanh thu \$115,29B (+5,2%) | Biên EBIT 13,8% | LN ròng \$12,97B | EPS \$10,05 | FCF/cp \$9,05
+- **FY2030E (Base):** Doanh thu \$120,14B (+4,2%) | Biên EBIT 13,8% | LN ròng \$13,51B | EPS \$10,64 | FCF/cp \$9,57
+- **Định giá Ngược 2030 tại \$207,87:** Cần giá 2030 đạt \$304,34 (P/E 22,5x, EPS \$13,50, LN \$17,15B vs Base \$13,51B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +27% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog \$340B & Hậu mãi) (EBIT 13,8%):** Giá hợp lý \$227,91 (+11,2%) - Doanh thu FY27E tăng +8,5% lên \$104,15B nhờ hậu mãi Collins/P&W và giao hàng Raytheon; biên EBIT mở rộng lên 13,8% (thuế 18,5%, NOPAT \$11,71B); EV/NOPAT 28,8x trừ \$29,70B nợ ròng trên 1.349,44M cp.
 - **Tầng 2 - Kéo dài AOG GTF & Phá sản Khách hàng / Nghẽn Rèn đúc (EBIT 11,8%):** Giá hợp lý \$165,67 (-19,1%) - Chi phí bảo dưỡng GTF dai dẳng và thiếu hụt vật liệu rèn đúc giữ doanh thu ở \$97,50B, biên EBIT lùi về 11,8% (NOPAT \$9,38B); EV/NOPAT nén về 27,0x trừ \$29,70B nợ ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Lỗi Kỹ thuật Mới (EBIT 9,5%):** Giá hợp lý \$96,59 (-52,9%) - Suy thoái làm giảm giờ bay thương mại và phát sinh sự cố mới trên GTF Advantage kéo doanh thu về \$88,00B, biên EBIT 9,5% (NOPAT \$6,81B); EV/NOPAT phòng thủ 23,5x trừ \$29,70B nợ ròng.

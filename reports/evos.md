@@ -76,8 +76,14 @@ Cấu trúc quản trị Evolution AB nổi bật với cấu trúc một hạng
 - **#5 Cạnh tranh Giá Hoa hồng từ Pragmatic Play Live & Playtech (Cạnh tranh Ngành, P:3/5, I:3/5):** Các đối thủ B2B chấp nhận tỷ lệ chia sẻ doanh thu thấp hơn cho các nhà cái tầm trung tại thị trường mới nổi và châu Âu. *Giám sát:* Giữ độc quyền các game show thanh khoản cao (Crazy Time, Monopoly Roll'em) và bán chéo kho slots NetEnt/Nolimit City (+10,1% YoY).
 - **#6 Độ Lệch Kỳ vọng sau Nhịp Hồi +66% & Bán ròng của Quỹ Chủ động (Định giá & Dòng tiền, P:3/5, I:3/5):** Thị giá 856,00 SEK vượt mục tiêu trung bình 804,48 SEK của Phố Wall trong khi quỹ American Funds cắt giảm -45,1% và AQR giảm -18,1% vị thế trong Q3/2026. *Giám sát:* Lực cầu mua lại cổ phiếu quỹ liên tục từ hạn mức còn lại (~€675M của gói €2B) và Forward P/E thấp (11,94x) tạo sàn đỡ giá.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 2,07B EUR (+6,5%) | Biên EBIT 55,5% | LN ròng 970,8M EUR | EPS 62,68 SEK | FCF/cp 56,41 SEK
+- **FY2027E (Base):** Doanh thu 2,19B EUR (+5,7%) | Biên EBIT 54,5% | LN ròng 1,01B EUR | EPS 66,05 SEK | FCF/cp 59,44 SEK
+- **FY2028E (Base):** Doanh thu 2,30B EUR (+4,9%) | Biên EBIT 53,5% | LN ròng 1,04B EUR | EPS 69,05 SEK | FCF/cp 62,14 SEK
+- **FY2029E (Base):** Doanh thu 2,39B EUR (+4,1%) | Biên EBIT 52,5% | LN ròng 1,06B EUR | EPS 71,61 SEK | FCF/cp 64,45 SEK
+- **FY2030E (Base):** Doanh thu 2,47B EUR (+3,4%) | Biên EBIT 51,5% | LN ròng 1,07B EUR | EPS 73,73 SEK | FCF/cp 66,35 SEK
+- **Định giá Ngược 2030 tại 877,80 SEK:** Cần giá 2030 đạt 1.285,19 SEK (P/E 12,4x, EPS 103,48 SEK, LN 1,51B EUR vs Base 1,07B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +40% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case 2027E) (EBIT 55,5%):** Giá hợp lý 881,67 SEK (+3,0%) - Doanh thu giữ nền 2,07 tỷ EUR (ổn định châu Á/châu Âu, bù đắp tạm đóng Brazil), biên EBIT chuẩn hóa 55,5%, thuế suất 15,5% (NOPAT 0,971 tỷ EUR), P/E mục tiêu 13,5x cộng tiền mặt ròng 0,55 tỷ EUR chia 178,58M CP (quy đổi tỷ giá EUR/SEK 11,53x).
 - **Tầng 2 - Sốc Pháp lý UKGC/Brazil & Áp lực Châu Á (-20% EBIT) (EBIT 44,4%):** Giá hợp lý 530,65 SEK (-38,0%) - Siết chặt thêm thị trường xám kéo doanh thu giảm -5% về 1,97 tỷ EUR, chi phí tuân thủ & phân tán studio ép biên EBIT giảm 20% về 44,4%, thuế Pillar Two nhích lên 16,5% (NOPAT 0,730 tỷ EUR), thị trường nén P/E về 10,5x.
 - **Tầng 3 - Siết Thị trường Xám Diện rộng & Cạnh tranh Giá (-35% EBIT) (EBIT 36,1%):** Giá hợp lý 331,18 SEK (-61,3%) - Châu Âu và châu Á đồng loạt chặn luồng chưa cấp phép kéo doanh thu giảm -12% về 1,82 tỷ EUR, biên EBIT co về 36,1% và thuế 18,0% (NOPAT 0,539 tỷ EUR), bội số định giá nén sâu về vùng phòng thủ 8,5x P/E.

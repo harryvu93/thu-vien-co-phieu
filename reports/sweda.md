@@ -77,8 +77,14 @@ Ban điều hành giàu kinh nghiệm do Chủ tịch kiêm CEO Jens Henriksson 
 - **#5 Cạnh tranh Thế chấp Nội địa Thụy Điển (Cạnh tranh Ngành, P:3/5, I:3/5):** Cạnh tranh chiết khấu lãi suất cho vay mua nhà giữa Swedbank, Handelsbanken, SEB, Nordea và các ngân hàng trực tuyến như SBAB/Avanza. *Giám sát:* Mạng lưới khách hàng gắn kết qua BankID/Swish và giữ được 19% thị phần tăng trưởng thế chấp mới qua kênh riêng trong T7-8/2026.
 - **#6 Giám sát Tuân thủ Hậu Án phạt & Quy định Vốn EU (Pháp lý & Tuân thủ, P:2/5, I:3/5):** Dù đã khép lại điều tra DOJ Mỹ (01/2026) và NY DFS (\$50M, 07/2026), mọi sai sót kiểm soát AML tại Baltic vẫn chịu giám sát gắt gao từ Finansinspektionen. *Giám sát:* Đầu tư cố định mạnh mẽ vào đội ngũ pháp lý/tuân thủ (CLO Charlotte Rydin, CCO Eva Wilhelmsson) và kiểm soát giao dịch tự động.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 70,37B SEK (+1,5%) | Biên EBIT 55,0% | LN ròng 30,19B SEK | EPS 26,87 SEK | FCF/cp 24,18 SEK
+- **FY2027E (Base):** Doanh thu 71,50B SEK (+1,6%) | Biên EBIT 54,0% | LN ròng 30,11B SEK | EPS 26,40 SEK | FCF/cp 23,76 SEK
+- **FY2028E (Base):** Doanh thu 72,71B SEK (+1,7%) | Biên EBIT 53,0% | LN ròng 30,06B SEK | EPS 25,97 SEK | FCF/cp 23,37 SEK
+- **FY2029E (Base):** Doanh thu 74,02B SEK (+1,8%) | Biên EBIT 52,0% | LN ròng 30,02B SEK | EPS 25,55 SEK | FCF/cp 23,00 SEK
+- **FY2030E (Base):** Doanh thu 75,42B SEK (+1,9%) | Biên EBIT 51,0% | LN ròng 30,00B SEK | EPS 25,16 SEK | FCF/cp 22,64 SEK
+- **Định giá Ngược 2030 tại 410,00 SEK:** Cần giá 2030 đạt 600,28 SEK (P/E 13,8x, EPS 43,50 SEK, LN 51,88B SEK vs Base 30,00B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 55,0%):** Giá hợp lý 409,05 SEK (-0,3%) - Doanh thu FY27E tăng nhẹ +1,5% lên 71,43B SEK; biên EBIT giữ ổn định 55,0% (thuế 22%, NOPAT 30,64B SEK); P/E mục tiêu 15,0x trên 1.123,7M CP, net_cash_b = 0.
 - **Tầng 2 - Hết Hoàn nhập Dự phòng & Nén NIM (EBIT 48,0%):** Giá hợp lý 326,10 SEK (-20,5%) - Lãi suất Riksbank giảm sâu làm doanh thu lùi -4,1% về 67,50B SEK; chi phí tín dụng quay lại mức chuẩn 15 bps kéo biên EBIT về 48,0% (NOPAT 25,27B SEK); P/E nén nhẹ về 14,5x.
 - **Tầng 3 - Sốc BĐS Thương mại (CRE) & Căng thẳng Baltic (EBIT 40,0%):** Giá hợp lý 253,65 SEK (-38,2%) - Suy thoái khu vực Bắc Âu - Baltic đẩy doanh thu về 63,00B SEK (-10,5%) và trích lập dự phòng CRE tăng mạnh ép biên EBIT còn 40,0% (NOPAT 19,66B SEK); bội số 14,5x.

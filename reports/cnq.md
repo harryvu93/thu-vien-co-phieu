@@ -74,8 +74,14 @@ Ban điều hành CNQ có sự liên kết lợi ích tốt với cổ đông: t
 - **#5 Biến động Tỷ giá USD/CAD & Nhiễu Kế toán Thu nhập Một lần (Tiền tệ & Kế toán, P:3/5, I:3/5):** BCTC bằng CAD nhưng niêm yết NYSE bằng USD (tỷ giá quy đổi ~0,71); ngoài ra Q4/2025 ghi nhận lãi ròng 5,30B CAD từ mục một lần làm P/E trượt 9,71x trông thấp hơn thực chất (Forward P/E 11,22x). *Giám sát:* Doanh thu dầu gắn USD trong khi phần lớn OpEx bằng CAD tạo phòng vệ tự nhiên (CAD yếu hỗ trợ biên CAD).
 - **#6 Thuế Carbon Canada (TIER) & Chi phí Khử Carbon Pathways (Chính sách & ESG, P:3/5, I:4/5):** Quy định trần phát thải và chi phí tín chỉ carbon tại Alberta có thể làm tăng chi phí đơn vị hoặc đòi hỏi CapEx dài hạn cho CCS. *Giám sát:* Chuyển chu kỳ bảo trì Horizon lên 3 năm giúp giảm phát thải cường độ và liên minh Pathways chia sẻ hạ tầng CCS ngành.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 47,95B CAD (+3,0%) | Biên EBIT 25,0% | LN ròng 9,11B CAD | EPS \$3,18 | FCF/cp \$2,86
+- **FY2027E (Base):** Doanh thu 49,34B CAD (+2,9%) | Biên EBIT 25,0% | LN ròng 9,37B CAD | EPS \$3,32 | FCF/cp \$2,99
+- **FY2028E (Base):** Doanh thu 50,72B CAD (+2,8%) | Biên EBIT 25,0% | LN ròng 9,64B CAD | EPS \$3,47 | FCF/cp \$3,12
+- **FY2029E (Base):** Doanh thu 52,09B CAD (+2,7%) | Biên EBIT 25,0% | LN ròng 9,90B CAD | EPS \$3,61 | FCF/cp \$3,25
+- **FY2030E (Base):** Doanh thu 53,45B CAD (+2,6%) | Biên EBIT 25,0% | LN ròng 10,16B CAD | EPS \$3,76 | FCF/cp \$3,39
+- **Định giá Ngược 2030 tại \$47,09:** Cần giá 2030 đạt \$68,94 (P/E 10,6x, EPS \$6,52, LN 17,58B CAD vs Base 10,16B CAD). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (WTI \$65-\$72/thùng, FX 0,71) (EBIT 25,0%):** Giá hợp lý \$46,47 (-1,9%) - Doanh thu CAD tăng +3,0% lên 49,39 tỷ CAD, biên EBIT chuẩn hóa 25,0% (NOPAT thuế 24% đạt 9,38B CAD); bội số 15,8x EV/NOPAT trừ nợ ròng 15,06B CAD trên 2.035,13M cp (quy đổi USD x0,71).
 - **Tầng 2 - Sốc Dầu WTI \$55 & Chiết khấu WCS Giãn rộng (EBIT 20,0%):** Giá hợp lý \$31,67 (-33,2%) - Doanh thu lùi -12% về 42,20 tỷ CAD, biên EBIT co về 20,0% (NOPAT 6,41B CAD); bội số 16,5x EV/NOPAT trừ nợ ròng 15,06B CAD (x0,71 USD/CAD).
 - **Tầng 3 - Suy thoái Sâu (WTI \$45 & Tắc nghẽn Đường ống) (EBIT 15,0%):** Giá hợp lý \$19,77 (-58,3%) - Doanh thu giảm -25% về 35,96 tỷ CAD, biên EBIT nén về 15,0% (NOPAT 4,10B CAD); bội số phòng thủ tài sản 17,5x EV/NOPAT trừ nợ ròng 15,06B CAD (x0,71).

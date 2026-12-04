@@ -74,8 +74,14 @@ Theo kỷ luật kiểm toán Section 9 cho phân ngành Trust & Custody Bank, �
 - **#5 Rủi ro Vận hành, Thanh toán Bù trừ & An ninh Mạng Lưu ký (Rủi ro Hệ thống, P:2/5, I:5/5):** Với \$19,9T tài sản lưu ký, bất kỳ sự cố an ninh mạng, lỗi thanh toán bù trừ hoặc sai phạm tuân thủ nào đều đe dọa uy tín 137 năm. *Giám sát:* Đầu tư hạ tầng công nghệ lớn và bộ đệm vốn CET1 12,4% vượt xa yêu cầu tối thiểu.
 - **#6 Cạnh tranh Gay gắt Từ BNY, State Street & Private Banks (JPM/GS) (Cạnh tranh Ngành, P:3/5, I:3/5):** Biên phí lưu ký tổ chức chịu áp lực đàm phán từ các quỹ ETF/hưu trí khổng lồ, còn Wealth Management cạnh tranh trực diện với JPM Private Bank. *Giám sát:* Tập trung phân khúc ngách biên cao Global Family Office (biên WM đạt tới 41,1%).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$9,33B (+5,0%) | Biên EBIT 33,0% | LN ròng \$2,39B | EPS \$13,18 | FCF/cp \$11,86
+- **FY2027E (Base):** Doanh thu \$9,75B (+4,5%) | Biên EBIT 33,0% | LN ròng \$2,49B | EPS \$13,57 | FCF/cp \$12,21
+- **FY2028E (Base):** Doanh thu \$10,14B (+4,0%) | Biên EBIT 33,0% | LN ròng \$2,59B | EPS \$13,90 | FCF/cp \$12,51
+- **FY2029E (Base):** Doanh thu \$10,49B (+3,5%) | Biên EBIT 33,0% | LN ròng \$2,68B | EPS \$14,17 | FCF/cp \$12,76
+- **FY2030E (Base):** Doanh thu \$10,81B (+3,1%) | Biên EBIT 33,0% | LN ròng \$2,77B | EPS \$14,39 | FCF/cp \$12,95
+- **Định giá Ngược 2030 tại \$168,08:** Cần giá 2030 đạt \$246,09 (P/E 12,0x, EPS \$20,58, LN \$3,95B vs Base \$2,77B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (2027E Base Normalized) (EBIT 33,0%):** Giá hợp lý \$179,91 (+5,4%) - Doanh thu 2027E đạt \$9,80B (+5,0% từ nền TTM); biên hoạt động chuẩn hóa về 33,0% khi NII dịu lại (thuế 22,5%, NOPAT \$2,51B); P/E mục tiêu 13,0x trên 181,1M CP (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Hạ Lãi suất Nhanh & Thu hẹp NIM (EBIT 29,0%):** Giá hợp lý \$135,52 (-20,6%) - Fed cắt lãi suất sâu kéo NII giảm mạnh, doanh thu lùi về \$9,10B (-2,5%); đòn bẩy chi phí công nghệ nén biên hoạt động về 29,0% (NOPAT \$2,05B); bội số nén về 12,0x.
 - **Tầng 3 - Thị trường Gấu (-20% AUC/A) + Hạ Lãi suất Khẩn cấp (EBIT 24,0%):** Giá hợp lý \$89,51 (-47,6%) - Cú sốc kép đánh vào cả phí AUC/A và NII: doanh thu giảm về \$8,30B (-11,0%); biên hoạt động co về 24,0% (NOPAT \$1,54B); bội số phòng thủ 10,5x.

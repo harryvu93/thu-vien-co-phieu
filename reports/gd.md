@@ -76,8 +76,14 @@ Quản trị doanh nghiệp thuộc hàng ổn định và nhất quán nhất t
 - **#5 Độ nhạy Giá Cổ phiếu trước Trần Định giá Ngành Quốc phòng (Định giá & Thị trường, P:3/5, I:3/5):** GD giao dịch ở Forward P/E 19,75x (gần vùng đỉnh 52w \$400), thấp hơn Lockheed Martin về tỷ suất cổ tức (1,71% vs LMT cao hơn). *Giám sát:* Tăng trưởng doanh thu +12,9% YoY và FCF TTM \$4,55B nhanh hơn mặt bằng chung giúp giữ tỷ lệ PEG hợp lý (~1,3x).
 - **#6 Gián đoạn Chuỗi cung ứng Điện tử & Đạn dược Quốc phòng (Chuỗi cung ứng, P:2/5, I:3/5):** Biên EBIT Combat Systems Q3 giảm nhẹ 110 bps xuống 13,8% và Technologies giảm 40 bps do dịch chuyển cơ cấu chương trình phát triển mới. *Giám sát:* Đa dạng hóa danh mục sản phẩm và kỷ luật kiểm soát vốn lưu động (tồn kho và phải thu Q3 đều giảm YoY).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$56,52B (+7,0%) | Biên EBIT 11,0% | LN ròng \$5,10B | EPS \$18,87 | FCF/cp \$16,98
+- **FY2027E (Base):** Doanh thu \$60,00B (+6,2%) | Biên EBIT 11,0% | LN ròng \$5,41B | EPS \$20,33 | FCF/cp \$18,30
+- **FY2028E (Base):** Doanh thu \$63,19B (+5,3%) | Biên EBIT 11,0% | LN ròng \$5,70B | EPS \$21,74 | FCF/cp \$19,57
+- **FY2029E (Base):** Doanh thu \$66,02B (+4,5%) | Biên EBIT 11,0% | LN ròng \$5,96B | EPS \$23,06 | FCF/cp \$20,76
+- **FY2030E (Base):** Doanh thu \$68,48B (+3,7%) | Biên EBIT 11,0% | LN ròng \$6,18B | EPS \$24,28 | FCF/cp \$21,86
+- **Định giá Ngược 2030 tại \$380,97:** Cần giá 2030 đạt \$557,78 (P/E 19,3x, EPS \$28,87, LN \$7,34B vs Base \$6,18B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog Conversion) (EBIT 11,0%):** Giá hợp lý \$418,89 (+11,8%) - Doanh thu FY27E tăng +7,5% lên \$60,76B nhờ Marine Systems (+15%+) và G700/G800; biên EBIT mở rộng lên 11,0% (thuế 18,0%, NOPAT \$5,48B); bội số EV/NOPAT 21,5x trừ \$4,64B nợ ròng trên 270,22M cp.
 - **Tầng 2 - Nghẽn Đóng tàu ngầm & Chậm Giao Gulfstream (EBIT 9,5%):** Giá hợp lý \$306,07 (-18,3%) - Thiếu hụt lao động đóng tàu và chi phí Ajax kéo biên EBIT hợp nhất lùi về 9,5% trên doanh thu \$57,50B (NOPAT \$4,48B); bội số nén về 19,5x trừ \$4,64B nợ ròng.
 - **Tầng 3 - Thắt Ngân sách Quốc phòng & Suy thoái Chuyên cơ (EBIT 8,5%):** Giá hợp lý \$217,55 (-41,9%) - Cắt giảm chi tiêu liên bang và hoãn giao Gulfstream kéo doanh thu về \$52,00B, biên EBIT 8,5% (NOPAT \$3,62B); bội số phòng thủ 17,5x trừ \$4,64B nợ ròng.

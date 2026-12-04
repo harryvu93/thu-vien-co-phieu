@@ -73,8 +73,14 @@ Quyền sở hữu nội bộ đạt mức cao 18,37%, giúp gắn kết lợi �
 - **#5 Pha loãng Cổ phần từ Trái phiếu Chuyển đổi \$4,2B & ATM Equity (Cổ đông & Quản trị, P:4/5, I:3/5):** Cấu trúc đa hạng Class B (10 phiếu/cp) trao 65%-70% quyền biểu quyết cho sáng lập, dễ chấp nhận pha loãng Class A để lấy vốn. *Giám sát:* Cổ đông chiến lược Nvidia (10,13%) tạo sự liên kết lợi ích phần cứng dài hạn.
 - **#6 Chậm trễ Điện lưới & Tiến độ Xây dựng >1,85 GW Công suất (Vận hành & Hạ tầng, P:3/5, I:4/5):** Bất kỳ sự chậm trễ nào trong đóng điện hoặc giao rack đều trì hoãn doanh thu trong khi lãi vay vẫn chạy hằng ngày. *Giám sát:* Đã đưa >1,7 GW điện vào hoạt động và dự phòng tổng 4,6 GW công suất đã ký hợp đồng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$9,89B (+42,0%) | Biên EBIT 12,0% | LN ròng \$937,6M | EPS \$2,01 | FCF/cp \$1,81
+- **FY2027E (Base):** Doanh thu \$13,27B (+34,2%) | Biên EBIT 12,0% | LN ròng \$1,26B | EPS \$2,66 | FCF/cp \$2,39
+- **FY2028E (Base):** Doanh thu \$16,78B (+26,4%) | Biên EBIT 12,0% | LN ròng \$1,59B | EPS \$3,31 | FCF/cp \$2,98
+- **FY2029E (Base):** Doanh thu \$19,90B (+18,6%) | Biên EBIT 12,0% | LN ròng \$1,89B | EPS \$3,87 | FCF/cp \$3,48
+- **FY2030E (Base):** Doanh thu \$22,20B (+11,6%) | Biên EBIT 12,0% | LN ròng \$2,10B | EPS \$4,26 | FCF/cp \$3,83
+- **Định giá Ngược 2030 tại \$47,93:** Cần giá 2030 đạt \$70,17 (P/E 16,6x, EPS \$4,24, LN \$2,10B vs Base \$2,10B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch -0%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Quy mô Run-Rate 2027E (EBIT 12,0%):** Giá hợp lý \$63,63 (+14,3%) - Doanh thu tiến tới exit-rate ARR \$20,5B; biên EBIT đạt 12,0% / EBITDA 50,0% (\$10,25B); EV/EBITDA 9,5x (EV \$97,38B) trừ nợ ròng \$61,99B trên 556,1M cp pha loãng.
 - **Tầng 2 - Nén Giá Thuê GPU & Lãi vay Cao (EBIT 6,5%):** Giá hợp lý \$22,53 (-59,5%) - Cạnh tranh ép doanh thu 2027E về \$18,0B, biên EBIT 6,5% / EBITDA 46,0% (\$8,28B); EV/EBITDA nén về 9,0x (EV \$74,52B) trừ nợ ròng \$61,99B.
 - **Tầng 3 - Sốc Tín dụng Tái cấp vốn (EBIT -2,0%):** Giá hợp lý \$0,00 (-100,0%) - Giãn tiến độ hợp đồng kéo doanh thu về \$14,0B, biên EBIT âm -2,0% / EBITDA 38,0% (\$5,32B); EV/EBITDA 8,0x (\$42,56B) thấp hơn nợ ròng \$61,99B.

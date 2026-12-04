@@ -75,8 +75,14 @@ Ban lãnh đạo First Solar duy trì tính ổn định lâu dài và cơ cấu
 - **#5 Áp lực Hiệu suất & Giá từ Công nghệ Silicon TOPCon/HJT (Công nghệ & Cạnh tranh, P:3/5, I:3/5):** Dư cung toàn cầu từ Trung Quốc kéo giá pin silicon quốc tế xuống vùng hòa vốn, bào mòn biên lợi nhuận của FSLR tại các thị trường ngoài Mỹ. *Giám sát:* Triển khai nâng cấp dòng Series 7 CuRe (từ Q1/2027) và dây chuyền thí điểm Perovskite (TR1) tại Ohio trong H1/2027.
 - **#6 Biến động Thị giá Beta 1,709 & Tỷ lệ Bán khống Cao (Thị trường, P:4/5, I:3/5):** Thị giá đã giảm -52,4% từ đỉnh 52 tuần (\$320,95) và tỷ lệ nắm giữ định chế >107% phản ánh lượng vị thế bán khống lớn phòng hộ tin tức chính trị. *Giám sát:* Kích hoạt mua lại cổ phiếu quỹ \$500M (\$150M ASR) tại vùng định giá 1,51x P/B để hấp thụ cung ngắn hạn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$5,01B (+6,0%) | Biên EBIT 24,0% | LN ròng \$986,0M | EPS \$9,17 | FCF/cp \$8,26
+- **FY2027E (Base):** Doanh thu \$5,27B (+5,2%) | Biên EBIT 24,0% | LN ròng \$1,04B | EPS \$9,80 | FCF/cp \$8,82
+- **FY2028E (Base):** Doanh thu \$5,50B (+4,4%) | Biên EBIT 24,0% | LN ròng \$1,08B | EPS \$10,38 | FCF/cp \$9,35
+- **FY2029E (Base):** Doanh thu \$5,70B (+3,6%) | Biên EBIT 24,0% | LN ròng \$1,12B | EPS \$10,92 | FCF/cp \$9,83
+- **FY2030E (Base):** Doanh thu \$5,86B (+2,9%) | Biên EBIT 24,0% | LN ròng \$1,15B | EPS \$11,41 | FCF/cp \$10,27
+- **Định giá Ngược 2030 tại \$149,96:** Cần giá 2030 đạt \$219,55 (P/E 10,1x, EPS \$21,69, LN \$2,19B vs Base \$1,15B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +90% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (45X Giữ nguyên nhưng Giảm dần Dài hạn) (EBIT 24,0%):** Giá hợp lý \$183,49 (+20,0%) - Doanh thu 2027 ở mức \$4,80 tỷ (theo guidance 2026 \$4,6B - \$4,9B), biên EBIT chuẩn hóa 24,0% (thay cho 37,7% TTM để chiết khấu rủi ro trợ cấp; NOPAT \$945M sau thuế 18%), EV/NOPAT 19,5x cộng Net Cash \$1,30B trên 107,48M cp.
 - **Tầng 2 - Sốc Sửa đổi / Rút ngắn 45X & Tồn kho Kéo dài (EBIT 16,0%):** Giá hợp lý \$110,94 (-27,5%) - Quốc hội Mỹ siết điều kiện 45X khiến doanh thu lùi về \$4,50 tỷ và biên EBIT chuẩn hóa hạ về 16,0% (NOPAT \$590M), bội số EV/NOPAT 18,0x cộng Net Cash \$1,30B.
 - **Tầng 3 - Bãi bỏ 45X Sớm & Chiến tranh Giá Tấm pin (EBIT 10,0%):** Giá hợp lý \$67,01 (-56,2%) - Mất phần lớn trợ cấp sản xuất Mỹ kèm dư cung làm doanh thu tụt về \$4,00 tỷ (-20,2% vs TTM), biên EBIT lùi về mặt bằng sản xuất thuần 10,0% (NOPAT \$328M), EV/NOPAT 18,0x cộng Net Cash \$1,30B.

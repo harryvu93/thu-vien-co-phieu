@@ -74,8 +74,14 @@ Hai biến số kiểm toán cốt lõi của sub-sector tại Mastercard gồm:
 - **#5 Biến động Tỷ giá USD & Suy giảm Du lịch Toàn cầu (Vĩ mô & Tiền tệ, P:3/5, I:3/5):** 71% doanh thu ngoài nước Mỹ khiến kết quả báo cáo USD dễ bị bào mòn khi đồng bạc xanh mạnh lên hoặc kinh tế EU/Á chậm lại. *Giám sát:* Đa dạng hóa địa lý rộng khắp và tăng trưởng mạnh các hành lang thanh toán nội khối mới nổi.
 - **#6 Cạnh tranh Dài hạn từ A2A (SEPA Instant/Pix) & Stablecoin (Công nghệ & Đột phá, P:3/5, I:3/5):** Thanh toán tài khoản tức thời chi phí thấp tại Châu Âu, Brazil, Ấn Độ lấy bớt dòng tiền thẻ ghi nợ và chuyển khoản. *Giám sát:* Mastercard Move và Agent Pay định vị Mastercard làm lớp kết nối đa đường ray giữa tài khoản ngân hàng, ví số và thẻ.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$36,29B (+12,0%) | Biên EBIT 60,5% | LN ròng \$18,00B | EPS \$20,82 | FCF/cp \$18,74
+- **FY2027E (Base):** Doanh thu \$39,99B (+10,2%) | Biên EBIT 59,5% | LN ròng \$19,51B | EPS \$22,91 | FCF/cp \$20,62
+- **FY2028E (Base):** Doanh thu \$43,35B (+8,4%) | Biên EBIT 58,5% | LN ròng \$20,80B | EPS \$24,79 | FCF/cp \$22,31
+- **FY2029E (Base):** Doanh thu \$46,21B (+6,6%) | Biên EBIT 57,5% | LN ròng \$21,79B | EPS \$26,37 | FCF/cp \$23,73
+- **FY2030E (Base):** Doanh thu \$48,51B (+5,0%) | Biên EBIT 56,5% | LN ròng \$22,48B | EPS \$27,61 | FCF/cp \$24,85
+- **Định giá Ngược 2030 tại \$673,25:** Cần giá 2030 đạt \$985,71 (P/E 26,2x, EPS \$37,59, LN \$30,60B vs Base \$22,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +36% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 60,5%):** Giá hợp lý \$695,60 (+4,7%) - Doanh thu 2027E tăng +12,0% lên \$40,64B nhờ VAS (+18%) và cross-border (+11%); biên EBIT giữ 60,5% (NOPAT \$20,16B); bội số EV/NOPAT 30,5x trừ nợ ròng \$13,47B trên 864,7M cp.
 - **Tầng 2 - Siết Phí UK PSR/EU & Giảm tốc Cross-Border (EBIT 56,0%):** Giá hợp lý \$478,85 (-27,9%) - Áp lực UK PSR/EU và rebates kéo tăng trưởng doanh thu chậm còn +4,7% (\$38,00B); biên EBIT giảm 450 bps về 56,0% (NOPAT \$17,45B); bội số nén về 24,5x.
 - **Tầng 3 - Suy thoái Toàn cầu & Nén Bội số Phòng thủ (EBIT 52,0%):** Giá hợp lý \$324,69 (-51,1%) - Suy giảm du lịch quốc tế và tiêu dùng kéo doanh thu về \$34,50B (-4,9% vs TTM); biên EBIT lùi về 52,0% (NOPAT \$14,71B); bội số nén về 20,0x.

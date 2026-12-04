@@ -75,8 +75,14 @@ Phân ngành Kho bán buôn hội viên (Membership Warehouse Club) vận hành 
 - **#5 Lạm phát Lương Nhân công & Chi phí Vận hành Kho (Vận hành & Nhân sự, P:3/5, I:3/5):** Biên EBIT chỉ 3,80% khiến lợi nhuận nhạy cảm nếu chi phí lương cho 355.000 nhân viên tăng nhanh hơn doanh thu trên mỗi kho. *Giám sát:* Năng suất lao động dẫn đầu ngành nhờ bán sỉ theo pallet ít thao tác xếp kệ và tỷ lệ nghỉ việc cực thấp.
 - **#6 Hạ nhiệt Tốc độ Mở rộng Quốc tế & Rủi ro Tỷ giá (Địa lý & Vĩ mô, P:2/5, I:3/5):** Canada (13,4%) và Other International (14,1%) đóng góp tới 34,5% EBIT tập đoàn; USD mạnh hoặc rào cản mặt bằng tại Châu Á/Châu Âu có thể làm chậm ROIC. *Giám sát:* Biên EBIT quốc tế cao (4,5%-5,2%) và lộ trình mở 33 kho mới FY27 chọn lọc kỹ lưỡng tại các đô thị mật độ cao.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$303,15B (+8,5%) | Biên EBIT 3,9% | LN ròng \$8,81B | EPS \$19,88 | FCF/cp \$17,89
+- **FY2027E (Base):** Doanh thu \$325,70B (+7,4%) | Biên EBIT 6,4% | LN ròng \$15,53B | EPS \$35,05 | FCF/cp \$31,54
+- **FY2028E (Base):** Doanh thu \$346,48B (+6,4%) | Biên EBIT 8,9% | LN ròng \$22,97B | EPS \$51,84 | FCF/cp \$46,66
+- **FY2029E (Base):** Doanh thu \$364,92B (+5,3%) | Biên EBIT 11,4% | LN ròng \$30,99B | EPS \$69,94 | FCF/cp \$62,95
+- **FY2030E (Base):** Doanh thu \$380,85B (+4,4%) | Biên EBIT 13,9% | LN ròng \$39,44B | EPS \$89,00 | FCF/cp \$80,10
+- **Định giá Ngược 2030 tại \$1.114,06:** Cần giá 2030 đạt \$1.631,10 (P/E 35,0x, EPS \$46,66, LN \$20,67B vs Base \$39,44B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 52% mức dự phóng Base Case (\$39,44B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E theo Target P/E 38x) (EBIT 3,9%):** Giá hợp lý \$844,62 (-23,2%) - Doanh thu FY27E tăng +8,5% lên \$328,92B, biên EBIT 3,9% (NOPAT \$9,56B); áp dụng bội số mục tiêu 38,0x (giảm từ 53x hiện tại) cộng tiền mặt ròng \$11,12B trên 443,13M cp.
 - **Tầng 2 - Sốc Thuế quan Non-Food & Comps Hạ nhiệt (EBIT 3,2%):** Giá hợp lý \$509,29 (-53,7%) - Lạm phát thực phẩm tắt dần và thuế quan ép doanh thu đi ngang \$300,00B, biên EBIT co về 3,2% (NOPAT \$7,15B); thị trường định giá lại về 30,0x cộng \$11,12B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng & Chi tiêu Non-Food Đóng băng (EBIT 2,6%):** Giá hợp lý \$324,08 (-70,5%) - Suy thoái kéo doanh thu lùi -6% về \$285,00B, biên EBIT nén về 2,6% (NOPAT \$5,52B) do cắt giảm giá mạnh giữ khách; bội số lùi về 24,0x cộng \$11,12B tiền mặt ròng.

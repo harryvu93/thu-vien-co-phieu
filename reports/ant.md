@@ -72,8 +72,14 @@ Anthropic hoạt động theo tư cách Public Benefit Corporation (PBC) với c
 - **#5 Vô hiệu hóa Quyền Cổ đông Class A (Class F 50,1% & LTBT) (Quản trị Công ty, P:5/5, I:3/5):** Cấu trúc PBC kết hợp Class F (50,1% quyền biểu quyết) và LTBT (quyền bầu đa số HĐQT) khiến cổ đông công chúng không thể tác động vào giá bán, an toàn hay phân bổ vốn. *Giám sát:* Đội ngũ sáng lập Dario & Daniela Amodei giữ lợi ích gắn kết trực tiếp qua 21,69% cổ phần kinh tế.
 - **#6 Rủi ro Chi phí SBC Khổng lồ & Pha loãng sau IPO (Kế toán & Pha loãng, P:4/5, I:3/5):** Các đợt trao quyền RSU/Class E trị giá hàng chục tỷ USD kích hoạt hậu IPO sẽ đè nặng lên biên GAAP EBIT (-11,61% TTM) và làm tăng số lượng cổ phiếu lưu hành thực tế. *Giám sát:* Hiệu suất doanh thu/nhân sự cực cao (\$6,66M TTM trên 5.300 nhân viên) giúp hấp thụ một phần chi phí nhân sự.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$35,28B (+42,0%) | Biên EBIT 22,0% | LN ròng \$6,21B | EPS \$0,465 | FCF/cp \$0,418
+- **FY2027E (Base):** Doanh thu \$47,38B (+34,3%) | Biên EBIT 22,0% | LN ròng \$8,34B | EPS \$0,615 | FCF/cp \$0,553
+- **FY2028E (Base):** Doanh thu \$59,98B (+26,6%) | Biên EBIT 22,0% | LN ròng \$10,56B | EPS \$0,767 | FCF/cp \$0,690
+- **FY2029E (Base):** Doanh thu \$71,32B (+18,9%) | Biên EBIT 22,0% | LN ròng \$12,55B | EPS \$0,898 | FCF/cp \$0,808
+- **FY2030E (Base):** Doanh thu \$79,86B (+12,0%) | Biên EBIT 22,0% | LN ròng \$14,06B | EPS \$0,991 | FCF/cp \$0,892
+- **Định giá Ngược 2030 tại \$119,17:** Cần giá 2030 đạt \$174,48 (P/E 29,4x, EPS \$5,93, LN \$84,08B vs Base \$14,06B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +498% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Lạc quan (5Y DCF Model) (EBIT 22,0%):** Giá hợp lý \$59,70 (-49,9%) - CAGR 5Y đạt 45% (DT 2031 ~\$226,1B), biên gộp phục hồi giúp biên EBIT đạt 22,0%, Exit P/E 32x, WACC 11,5% trên 13,37B CP quy đổi.
 - **Tầng 2 - Giảm tốc & Nén Biên Marketplace (-25% EBIT) (EBIT 16,5%):** Giá hợp lý \$20,43 (-82,9%) - Chiến tranh giá token kéo CAGR về 31,5%, phí cloud marketplace giữ biên EBIT ở 16,5%, Exit P/E nén về 24x, WACC 12,5%.
 - **Tầng 3 - Bão hòa AI & Áp lực Cam kết \$895B (-45% EBIT) (EBIT 12,1%):** Giá hợp lý \$7,46 (-93,7%) - CAGR hạ còn 20%, chi phí compute cố định và khấu hao kéo biên EBIT về 12,1%, Exit P/E về 19x, WACC 13,5%.

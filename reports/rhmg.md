@@ -77,8 +77,14 @@ Ban điều hành Rheinmetall AG do Chủ tịch Hội đồng Quản trị Đi�
 - **#5 Sự cố An toàn Nhà máy & Nút thắt Thuốc phóng (Murcia / Chuỗi cung ứng) (Vận hành & Chuỗi cung ứng, P:3/5, I:3/5):** Vụ nổ tại cơ sở Murcia (Tây Ban Nha) và thiếu hụt nguyên liệu hóa chất thuốc phóng làm chậm tiến độ giao hàng đạn pháo 155mm. *Giám sát:* Thâu tóm Hagedorn (nitrocellulose) và xây dựng các nhà máy phân tán tại Đức, Romania, Lithuania để giảm rủi ro đơn điểm.
 - **#6 Pha loãng Biên Lợi nhuận khi Tỷ trọng Lắp ráp Xe & Hải quân Tăng (Cơ cấu Biên lợi nhuận, P:3/5, I:3/5):** Weapon & Ammo đạt biên EBIT 23,4% nhưng Vehicle Systems chỉ ~12% và Naval Systems đang tái cấu trúc hậu hủy F126. *Giám sát:* Thoái xong Power Systems biên thấp (€2B dân sự) giúp biên EBIT hợp nhất giữ mặt bằng ~16,5% - 18,5%.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 12,25B EUR (+18,0%) | Biên EBIT 16,5% | LN ròng 1,46B EUR | EPS €31,18 | FCF/cp €28,06
+- **FY2027E (Base):** Doanh thu 14,08B EUR (+15,0%) | Biên EBIT 16,5% | LN ròng 1,67B EUR | EPS €36,39 | FCF/cp €32,75
+- **FY2028E (Base):** Doanh thu 15,76B EUR (+11,9%) | Biên EBIT 16,5% | LN ròng 1,87B EUR | EPS €41,35 | FCF/cp €37,22
+- **FY2029E (Base):** Doanh thu 17,16B EUR (+8,9%) | Biên EBIT 16,5% | LN ròng 2,04B EUR | EPS €45,71 | FCF/cp €41,14
+- **FY2030E (Base):** Doanh thu 18,22B EUR (+6,1%) | Biên EBIT 16,5% | LN ròng 2,16B EUR | EPS €49,26 | FCF/cp €44,33
+- **Định giá Ngược 2030 tại €797,40:** Cần giá 2030 đạt €1.167,47 (P/E 16,6x, EPS €70,50, LN 3,10B EUR vs Base 2,16B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Giải phóng Tồn kho €6,79B) (EBIT 16,5%):** Giá hợp lý 920,72 EUR (+20,3%) - Doanh thu FY27E tăng +18,0% lên €14,46B nhờ nghiệm thu đạn Unterlüß và chốt Arminius; biên EBIT 16,5% (thuế Đức 28,0%, NOPAT €1,72B); EV/NOPAT 26,7x trừ €2,90B nợ ròng trên 46,67M cp.
 - **Tầng 2 - Chậm Arminius & Nghiệm thu Đạn Kéo dài sang 2027 (EBIT 14,5%):** Giá hợp lý 599,10 EUR (-21,7%) - Ách tắc phê duyệt ngân sách Đức giữ doanh thu quanh €12,80B, biên EBIT lùi về 14,5% (NOPAT €1,34B); EV/NOPAT nén về 23,1x trừ €2,90B nợ ròng.
 - **Tầng 3 - Ngừng bắn Sớm Ukraine & Nén Bội số Quốc phòng Châu Âu (EBIT 12,0%):** Giá hợp lý 344,98 EUR (-54,9%) - Hạ nhiệt đơn hàng đạn khẩn cấp và cạnh tranh giá kéo doanh thu về €11,00B, biên EBIT 12,0% (NOPAT €0,95B); EV/NOPAT phòng thủ 20,0x trừ €2,90B nợ ròng.

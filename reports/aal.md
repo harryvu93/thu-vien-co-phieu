@@ -77,8 +77,14 @@ Ban lãnh đạo AAL đứng đầu là CEO Robert D. Isom Jr. (61 tuổi, thù 
 - **#5 Rủi ro Suy thoái Kinh tế Mỹ & Thắt chặt Chi tiêu Doanh nghiệp (Vĩ mô & Tín dụng, P:3/5, I:5/5):** Beta 1,447 và đòn bẩy nợ 4,52x vốn hóa khiến AAL chịu gọng kìm kép nếu GDP Mỹ hạ nhiệt làm giảm nhu cầu bay thương gia cùng lúc lãi suất tái tài trợ neo cao. *Giám sát:* Khai thác nguồn thu ít biến động hơn từ chương trình khách hàng thân thiết AAdvantage và tệp khách doanh nghiệp vừa và nhỏ (+46%).
 - **#6 Lạm phát Tiền lương Công đoàn & Trễ Giao tàu bay Boeing/Airbus (Vận hành & Nhân sự, P:3/5, I:3/5):** 141.100 nhân viên với các hợp đồng công đoàn cứng nhắc giữ áp lực tăng CASM-ex fuel (+3,0% YoY Q3), trong khi trễ giao máy bay làm tăng chi phí bảo dưỡng đội bay cũ. *Giám sát:* Duy trì CASM-ex fuel tốt nhất nhóm Legacy Mỹ (+2,5% đến +3,5% ở Q4) nhờ kiểm soát quy mô nhân sự và tối ưu hóa lịch bay.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$60,98B (+4,5%) | Biên EBIT 2,8% | LN ròng \$1,31B | EPS \$1,98 | FCF/cp \$1,79
+- **FY2027E (Base):** Doanh thu \$63,39B (+4,0%) | Biên EBIT 5,3% | LN ròng \$2,59B | EPS \$3,90 | FCF/cp \$3,51
+- **FY2028E (Base):** Doanh thu \$65,56B (+3,4%) | Biên EBIT 7,8% | LN ròng \$3,94B | EPS \$5,94 | FCF/cp \$5,35
+- **FY2029E (Base):** Doanh thu \$67,45B (+2,9%) | Biên EBIT 10,3% | LN ròng \$5,35B | EPS \$8,07 | FCF/cp \$7,27
+- **FY2030E (Base):** Doanh thu \$69,07B (+2,4%) | Biên EBIT 12,8% | LN ròng \$6,81B | EPS \$10,27 | FCF/cp \$9,25
+- **Định giá Ngược 2030 tại \$12,39:** Cần giá 2030 đạt \$18,14 (P/E 8,7x, EPS \$2,08, LN \$1,38B vs Base \$6,81B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 20% mức dự phóng Base Case (\$6,81B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 9,2x, EBIT 2,8%) (EBIT 2,8%):** Giá hợp lý \$12,44 (+0,1%) - Doanh thu giữ nền TTM \$60,98 tỷ, biên EBIT chuẩn hóa 2,8% (\$1,71 tỷ) cộng khấu hao ~\$2,28 tỷ cho EBITDA \$3,99 tỷ; định giá ở EV/EBITDA 9,2x (\$36,71 tỷ) trừ nợ ròng \$28,47 tỷ chia 662,62 triệu CP.
 - **Tầng 2 - Sốc Xăng bay \$4,70/gal Kéo dài (EV/EBITDA 10,5x, EBIT 1,4%) (EBIT 1,4%):** Giá hợp lý \$6,32 (-49,1%) - Tăng trưởng công suất 2027 giảm tốc (-3% doanh thu về \$59,15 tỷ), giá nhiên liệu cao nén biên EBIT 50% về 1,4% (\$0,83 tỷ EBIT, EBITDA \$3,11 tỷ); áp dụng bội số chu kỳ đáy EV/EBITDA 10,5x (\$32,66 tỷ) trừ nợ ròng \$28,47 tỷ.
 - **Tầng 3 - Suy thoái Nội địa Mỹ + Đòn bẩy Kẹt cứng (EBIT 0,5%) (EBIT 0,5%):** Giá hợp lý \$3,21 (-74,2%) - Suy thoái kéo doanh thu giảm -10% về \$54,88 tỷ, biên EBIT tụt về 0,5% (\$0,27 tỷ EBIT, EBITDA \$2,55 tỷ); EV bị nén về \$30,60 tỷ (12,0x EBITDA đáy) trừ nợ ròng \$28,47 tỷ phản ánh giá trị quyền chọn cổ phần mong manh.

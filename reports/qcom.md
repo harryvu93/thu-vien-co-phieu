@@ -76,8 +76,14 @@ Khác với chip máy chủ trung tâm dữ liệu nơi Nvidia độc chiếm ph
 - **#5 Tranh chấp Tiếp theo với Arm về Kiến trúc v10 (Hậu Phán quyết 10/2026) (Pháp lý & Sở hữu Trí tuệ, P:3/5, I:4/5):** Dù thắng về trách nhiệm vi phạm của Arm, tòa vẫn chưa ra phán quyết cuối về chế tài công bằng cho kiến trúc Arm v10 tương lai. *Giám sát:* Tự chủ thiết kế lõi CPU Oryon và mở rộng nghiên cứu đa kiến trúc bao gồm RISC-V cho một số vi điều khiển biên.
 - **#6 Rủi ro Thực thi Tham vọng Data Center (\$5B Target) vs Đối thủ Cứng cựa (Chiến lược Sản phẩm, P:3/5, I:3/5):** Qualcomm là người đến sau trong thị trường Data Center nơi Nvidia, Broadcom, AMD và Marvell đã nắm chặt khách hàng hyperscaler. *Giám sát:* Tập trung vào ngách AI inference tiết kiệm điện và giải pháp custom silicon hợp tác trực tiếp với hyperscaler.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$43,12B (+4,5%) | Biên EBIT 22,5% | LN ròng \$8,25B | EPS \$7,71 | FCF/cp \$6,94
+- **FY2027E (Base):** Doanh thu \$44,89B (+4,1%) | Biên EBIT 22,5% | LN ròng \$8,58B | EPS \$8,15 | FCF/cp \$7,33
+- **FY2028E (Base):** Doanh thu \$46,55B (+3,7%) | Biên EBIT 22,5% | LN ròng \$8,90B | EPS \$8,58 | FCF/cp \$7,72
+- **FY2029E (Base):** Doanh thu \$48,08B (+3,3%) | Biên EBIT 22,5% | LN ròng \$9,20B | EPS \$8,99 | FCF/cp \$8,09
+- **FY2030E (Base):** Doanh thu \$49,50B (+2,9%) | Biên EBIT 22,5% | LN ròng \$9,47B | EPS \$9,40 | FCF/cp \$8,46
+- **Định giá Ngược 2030 tại \$164,80:** Cần giá 2030 đạt \$241,28 (P/E 13,8x, EPS \$17,48, LN \$17,61B vs Base \$9,47B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +86% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hậu Apple Modem) (EBIT 22,5%):** Giá hợp lý \$167,22 (+0,8%) - Doanh thu FY27E đạt \$44,50B (Ô tô + IoT + Data Center bù đắp modem Apple); biên EBIT giữ ở 22,5% (sau gánh nặng R&D Data Center -300 bps), thuế 15,0%, EV/NOPAT 22,0x trừ nợ ròng \$8,31B trên 1.070,0M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Hụt Apple + Giảm giá Android) (EBIT 18,5%):** Giá hợp lý \$102,53 (-38,2%) - Apple rút modem nhanh hơn dự kiến và thị phần Android Trung Quốc mất cho MediaTek kéo doanh thu về \$39,50B; biên EBIT nén về 18,5%, bội số giảm về 19,0x NOPAT trừ nợ ròng \$8,31B.
 - **Tầng 3 - Suy thoái Tiêu dùng & Căng thẳng QTL/Trung Quốc (EBIT 15,5%):** Giá hợp lý \$61,19 (-63,1%) - Suy thoái smartphone toàn cầu + sức ép thuế quan Trung Quốc kéo doanh thu lùi về \$35,00B; biên EBIT co về 15,5%, bội số phòng thủ 16,0x NOPAT trừ nợ ròng \$8,31B.

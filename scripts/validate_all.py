@@ -81,11 +81,18 @@ def check_html(slug, path, errors):
             'id="hub-back-link"', 'id="market-price-bar"', 'id="sec-segments"',
             'id="sec-catalysts"', 'id="sec-risks"', 'id="sec-13f"',
             'id="sec-scenarios"', 'id="dcf-heatmap"', 'id="sec-legend-audit"',
-            'wrap-margins', 'wrap-peers', 'wrap-risks',
+            'wrap-sankey', 'wrap-future-val', 'wrap-margins', 'wrap-peers', 'wrap-risks',
         ]
     for marker in req_markers + ["CHATBOT_WIDGET_START"]:
         if marker not in txt:
             errors.append(f"SECTION_ERR({slug}): missing {marker}")
+    if slug in PROTECTED_SLUGS:
+        has_sankey = ("ribbonPath" in txt) or ("Sankey" in txt)
+        has_2030 = ("2030" in txt) and ("Định giá Ngược" in txt or "FY2030" in txt)
+        if not has_sankey:
+            errors.append(f"ORIG_SANKEY_ERR({slug}): missing Sankey module")
+        if not has_2030:
+            errors.append(f"ORIG_2030_ERR({slug}): missing 2030 Future Valuation module")
     if slug == "nvda" and "google doc" in txt.lower():
         errors.append("NVDA_GDOC_ERR: found 'Google Doc' in nvda/index.html")
     # Check static <svg> XML validity

@@ -75,8 +75,14 @@ Bước ngoặt chiến lược năm 2026 của ServiceNow là mở rộng từ 
 - **#5 Cạnh tranh hệ sinh thái từ Microsoft, Salesforce & Palantir (Cạnh tranh, P:3/5, I:3/5):** Microsoft Copilot/Azure, Salesforce Agentforce và Palantir AIP cạnh tranh trực diện ngân sách điều phối tác nhân AI cấp doanh nghiệp. *Giám sát:* Liên minh chặt chẽ với Accenture, Tech Mahindra, Cohesity và lợi thế dữ liệu ITSM/SecOps mặc định tại Fortune 500.
 - **#6 Siết chặt ngân sách CNTT doanh nghiệp & Khu vực Công (Public Sector) (Vĩ mô, P:3/5, I:3/5):** Chi tiêu chính phủ Mỹ và ngân sách IT doanh nghiệp nhạy cảm với chu kỳ cắt giảm chi tiêu công hoặc lãi suất thực neo cao. *Giám sát:* Tỷ lệ gia hạn thuê bao >97% và nhu cầu an ninh mạng/tự động hóa cắt giảm chi phí vận hành mang tính ưu tiên cao.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$15,43B (+18,0%) | Biên EBIT 15,5% | LN ròng \$1,96B | EPS \$1,89 | FCF/cp \$1,70
+- **FY2027E (Base):** Doanh thu \$17,74B (+15,0%) | Biên EBIT 15,5% | LN ròng \$2,26B | EPS \$2,21 | FCF/cp \$1,99
+- **FY2028E (Base):** Doanh thu \$19,87B (+12,0%) | Biên EBIT 15,5% | LN ròng \$2,53B | EPS \$2,51 | FCF/cp \$2,26
+- **FY2029E (Base):** Doanh thu \$21,66B (+9,0%) | Biên EBIT 15,5% | LN ròng \$2,75B | EPS \$2,78 | FCF/cp \$2,50
+- **FY2030E (Base):** Doanh thu \$23,03B (+6,3%) | Biên EBIT 15,5% | LN ròng \$2,93B | EPS \$3,00 | FCF/cp \$2,70
+- **Định giá Ngược 2030 tại \$87,74:** Cần giá 2030 đạt \$128,46 (P/E 22,1x, EPS \$5,82, LN \$5,68B vs Base \$2,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +94% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 15,5%):** Giá hợp lý \$111,85 (+27,6%) - Doanh thu FY27E tăng +18% lên \$18,21B, biên EBIT GAAP hồi phục về 15,5% (non-GAAP ~32,0%, FCF ~\$5,45B). Áp dụng EV/FCF 22,0x trừ \$3,81B nợ ròng trên 1.037,92M CP.
 - **Tầng 2 - Sốc Chi phí AI & Chậm cRPO (-25% EBIT) (EBIT 11,6%):** Giá hợp lý \$63,96 (-27,0%) - Tăng trưởng chững lại quanh nền TTM \$15,43B, biên EBIT GAAP nén 25% về 11,6% (FCF lùi về ~\$3,90B) do chi phí GPU và tích hợp M&A chậm, EV/FCF nén về 18,0x trừ \$3,81B nợ ròng.
 - **Tầng 3 - Suy thoái IT Doanh nghiệp & Xói mòn Seat (-45% EBIT) (EBIT 8,5%):** Giá hợp lý \$34,63 (-60,5%) - Doanh thu giảm -10% về \$13,89B, biên EBIT GAAP tụt 45% về 8,5% (FCF ~\$2,65B), EV/FCF phòng thủ 15,0x trừ \$3,81B nợ ròng.

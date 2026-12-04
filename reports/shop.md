@@ -75,8 +75,14 @@ Cơ cấu quản trị mang đậm dấu ấn nhà sáng lập Tobias Lütke (44
 - **#5 Rủi ro Tín dụng Shopify Capital & Tổn thất Gian lận Thanh toán (Tài chính / FinTech, P:3/5, I:3/5):** Khi mở rộng cho vay merchant (Shopify Capital) và thanh toán \$119B+/quý, suy thoái kinh tế sẽ làm tăng tỷ lệ vỡ nợ của nhóm nhà bán hàng SMB. *Giám sát:* Sử dụng dữ liệu dòng tiền thời gian thực của merchant để trích thu trả nợ tự động từ doanh số Shop Pay hàng ngày.
 - **#6 Rủi ro Quản trị Dual-Class & Biến động Lãi ròng Mark-to-Market (Quản trị / Kế toán, P:2/5, I:3/5):** Founder Share trao >=40% quyền biểu quyết cho CEO dù sở hữu kinh tế thấp; lợi nhuận GAAP giật cục theo định giá danh mục đầu tư (Affirm, Klaviyo, Global-e). *Giám sát:* Cổ đông đánh giá hiệu suất điều hành qua EBIT hoạt động (\$2,56B TTM) và FCF (\$2,56B 4Q) thay vì lợi nhuận ròng GAAP.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$14,17B (+24,0%) | Biên EBIT 19,0% | LN ròng \$2,21B | EPS \$1,83 | FCF/cp \$1,64
+- **FY2027E (Base):** Doanh thu \$16,99B (+19,9%) | Biên EBIT 19,0% | LN ròng \$2,65B | EPS \$2,22 | FCF/cp \$2,00
+- **FY2028E (Base):** Doanh thu \$19,67B (+15,8%) | Biên EBIT 19,0% | LN ròng \$3,07B | EPS \$2,61 | FCF/cp \$2,35
+- **FY2029E (Base):** Doanh thu \$21,98B (+11,7%) | Biên EBIT 19,0% | LN ròng \$3,42B | EPS \$2,96 | FCF/cp \$2,67
+- **FY2030E (Base):** Doanh thu \$23,74B (+8,0%) | Biên EBIT 19,0% | LN ròng \$3,70B | EPS \$3,25 | FCF/cp \$2,93
+- **Định giá Ngược 2030 tại \$141,49:** Cần giá 2030 đạt \$207,16 (P/E 35,0x, EPS \$5,92, LN \$6,73B vs Base \$3,70B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +82% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 19,0%):** Giá hợp lý \$157,94 (+11,7%) - Doanh thu FY27E tăng +24% lên \$17,57B, biên EBIT đạt 19,0%, thuế 18% (NOPAT \$2,74B; FCF ~\$3,15B). Bội số tiêu hóa về 68,0x NOPAT cộng \$4,54B tiền mặt ròng trên 1.208,46M CP.
 - **Tầng 2 - Sốc Hạ nhiệt GMV & Nén Bội số (-25% EBIT) (EBIT 14,3%):** Giá hợp lý \$61,45 (-56,5%) - Doanh thu chững lại quanh nền TTM \$14,17B do tiêu dùng yếu, biên EBIT lùi 25% về 14,3% (NOPAT \$1,66B). Bội số P/E nén mạnh từ 57,5x về 42,0x cộng \$4,54B tiền ròng.
 - **Tầng 3 - Suy thoái Bán lẻ & Nén Đa tầng (-45% EBIT) (EBIT 10,5%):** Giá hợp lý \$29,57 (-79,1%) - Suy thoái làm doanh thu giảm -15% về \$12,04B, biên EBIT giảm 45% về 10,5% (NOPAT \$1,04B) kèm dự phòng Shopify Capital; bội số về 30,0x cộng \$4,54B tiền ròng.

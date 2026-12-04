@@ -76,8 +76,14 @@ Cấu trúc quản trị của Dassault Systèmes tiêu biểu cho mô hình 'Ow
 - **#5 Khoản phải thu Q3/2026 Tăng Nhanh (+14,5% YoY) Hơn Doanh thu (+6,3%) (Kế toán & Thu tiền, P:3/5, I:3/5):** Khoản phải thu lên €1,77B phản ánh điều khoản thanh toán kéo dài hoặc dồn ký cuối quý, tiềm ẩn rủi ro giảm chất lượng thu tiền ngắn hạn. *Giám sát:* OCF YTD vẫn tăng +20% (chuyển hóa 111%) và lịch sử Q1 luôn thu hồi mạnh tiền gia hạn hợp đồng thường niên.
 - **#6 Rủi ro Tỷ giá EUR/USD & Quyền Biểu quyết Tập trung GIMD (>53%) (Vĩ mô & Quản trị, P:3/5, I:2/5):** Châu Mỹ chiếm ~39% doanh thu phần mềm khiến kết quả hợp nhất EUR nhạy với đồng USD yếu; cổ đông nhỏ lẻ ít tiếng nói trước GIMD. *Giám sát:* Định hướng dài hạn kiểu Owner-Operator của GIMD giúp tránh các quyết định cắt giảm R&D thiển cận và bảo vệ bảng cân đối.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 6,30B EUR (+7,0%) | Biên EBIT 24,5% | LN ròng 1,23B EUR | EPS €0,934 | FCF/cp €0,840
+- **FY2027E (Base):** Doanh thu 6,69B EUR (+6,2%) | Biên EBIT 24,5% | LN ròng 1,30B EUR | EPS €1,01 | FCF/cp €0,906
+- **FY2028E (Base):** Doanh thu 7,05B EUR (+5,4%) | Biên EBIT 24,5% | LN ròng 1,37B EUR | EPS €1,08 | FCF/cp €0,969
+- **FY2029E (Base):** Doanh thu 7,38B EUR (+4,6%) | Biên EBIT 24,5% | LN ròng 1,44B EUR | EPS €1,14 | FCF/cp €1,03
+- **FY2030E (Base):** Doanh thu 7,66B EUR (+3,9%) | Biên EBIT 24,5% | LN ròng 1,49B EUR | EPS €1,21 | FCF/cp €1,09
+- **Định giá Ngược 2030 tại €23,41:** Cần giá 2030 đạt €34,27 (P/E 19,3x, EPS €1,77, LN 2,19B EUR vs Base 1,49B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +47% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Tăng tốc lên ~€6,80B) (EBIT 25,0%):** Giá hợp lý €25,48 (+10,1%) - Doanh thu FY27E đạt €6,80 tỷ (hợp nhất ArisGlobal + tăng trưởng hữu cơ ~5%); biên EBIT GAAP chuẩn hóa 25,0% (thuế 20,5%, NOPAT €1,35B); EV/NOPAT 24,0x cộng €1,05B tiền ròng Q3 trên 1.314,25M cp.
 - **Tầng 2 - Sốc Ô tô Châu Âu & Trì trệ Medidata/ArisGlobal (EBIT 22,0%):** Giá hợp lý €18,41 (-20,5%) - Chi tiêu R&D công nghiệp đóng băng giữ doanh thu quanh €6,30 tỷ; chi phí tích hợp ArisGlobal và AI nén biên EBIT GAAP về 22,0% (NOPAT €1,10B); bội số lùi về 21,0x cộng €1,05B tiền ròng.
 - **Tầng 3 - Suy thoái SaaS Công nghiệp & Suy giảm Goodwill (EBIT 19,0%):** Giá hợp lý €12,80 (-44,7%) - Khách hàng cắt giảm số lượng seat thuê bao kéo doanh thu về €5,80 tỷ; đòn bẩy hoạt động ép biên EBIT GAAP xuống 19,0% (NOPAT €0,88B); bội số phòng thủ 18,0x cộng €1,05B tiền ròng.

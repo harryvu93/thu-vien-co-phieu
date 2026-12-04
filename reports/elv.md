@@ -74,8 +74,14 @@ Ngành Bảo hiểm Y tế Quản lý (Managed Care) tại Mỹ vận hành theo
 - **#5 Áp lực Pháp lý lên Carelon (Ghost Networks & PBM) (Quy định Dịch vụ, P:3/5, I:3/5):** Carelon Behavioral Health từng phải hòa giải kiện tụng mạng lưới dịch vụ tại bang và CarelonRx chịu giám sát minh bạch PBM. *Giám sát:* Xây dựng mô hình CarelonRx linh hoạt và đa dạng hóa sang Carelon Services cận lâm sàng/dữ liệu HealthOS.
 - **#6 Khóa Vốn Pháp định RBC tại Công ty con Bảo hiểm (Cấu trúc Vốn HoldCo, P:3/5, I:3/5):** Phần lớn trong \$37,85B tiền & ĐTNH bị khóa bảo chứng RBC bang, hạn chế tốc độ bơm tiền về HoldCo nếu lợi nhuận bảo hiểm giảm. *Giám sát:* Dòng tiền không bị điều tiết từ Carelon (\$900M operating gain Q3) tài trợ trực tiếp cho cổ tức (\$373M/quý) và buyback.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$201,83B (+5,0%) | Biên EBIT 4,5% | LN ròng \$7,04B | EPS \$32,58 | FCF/cp \$29,32
+- **FY2027E (Base):** Doanh thu \$210,91B (+4,5%) | Biên EBIT 6,9% | LN ròng \$11,24B | EPS \$52,01 | FCF/cp \$46,81
+- **FY2028E (Base):** Doanh thu \$219,35B (+4,0%) | Biên EBIT 9,2% | LN ròng \$15,72B | EPS \$72,78 | FCF/cp \$65,50
+- **FY2029E (Base):** Doanh thu \$227,03B (+3,5%) | Biên EBIT 11,6% | LN ròng \$20,45B | EPS \$94,67 | FCF/cp \$85,20
+- **FY2030E (Base):** Doanh thu \$233,95B (+3,1%) | Biên EBIT 14,0% | LN ròng \$25,38B | EPS \$117,48 | FCF/cp \$105,74
+- **Định giá Ngược 2030 tại \$389,52:** Cần giá 2030 đạt \$570,30 (P/E 13,3x, EPS \$42,75, LN \$9,24B vs Base \$25,38B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 36% mức dự phóng Base Case (\$25,38B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 4,5%):** Giá hợp lý \$443,26 (+15,0%) - Doanh thu FY27E tăng +5,0% lên \$211,92B nhờ tái định phí Medicaid và Carelon; biên EBIT hồi về 4,5% (NOPAT \$7,39B sau thuế 22,5%); EV/NOPAT 12,0x cộng tiền ròng \$7,09B trên 216,06M cp.
 - **Tầng 2 - Sốc Độ trễ Medicaid Kéo dài & Thất thu Star Ratings (EBIT 3,6%):** Giá hợp lý \$309,36 (-19,7%) - Rút bớt Medicaid kéo tăng trưởng doanh thu về +1,1% (\$204,0B) và lạm phát y tế + mất bonus CMS ghìm biên EBIT ở 3,6% (NOPAT \$5,69B); EV/NOPAT nén về 10,5x cộng tiền ròng \$7,09B.
 - **Tầng 3 - Bùng phát Bồi thường Ngoại trú & Bổ sung Dự phòng IBNR (EBIT 2,8%):** Giá hợp lý \$231,37 (-40,0%) - Cú sốc utilization toàn ngành làm BER vượt 92,5%, doanh thu thu hẹp về \$198,0B (-1,9%) và biên EBIT rớt về 2,8% (NOPAT \$4,29B); EV/NOPAT 10,0x cộng tiền ròng \$7,09B.

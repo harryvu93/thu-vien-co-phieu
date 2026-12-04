@@ -73,8 +73,14 @@ Trong phân ngành Phần mềm Doanh nghiệp & Hạ tầng Đám mây AI quy m
 - **#5 Nghĩa vụ Thuê tài chính Data Center phình to (\$133,9B Tổng nợ) (Bảng Cân đối Kế toán, P:3/5, I:3/5):** Tổng nợ cộng thuê tài chính đạt \$133,93B (nợ ròng \$69,42B) làm tăng chi phí tài chính cố định nếu lãi suất dài hạn neo cao. *Giám sát:* Xếp hạng tín dụng AAA cùng \$64,51B tiền mặt giúp giữ chi phí vay thấp nhất thị trường doanh nghiệp.
 - **#6 Cạnh tranh AI Cloud từ AWS, Google Cloud & Neoclouds (Cạnh tranh Ngành, P:3/5, I:3/5):** Google TPU, AWS Trainium và các Neocloud giá linh hoạt cạnh tranh trực tiếp hợp đồng huấn luyện/suy luận AI quy mô lớn. *Giám sát:* Khóa chặt doanh nghiệp qua hệ sinh thái M365, GitHub, bảo mật Entra ID và RPO \$677B.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$346,44B (+13,5%) | Biên EBIT 45,5% | LN ròng \$129,26B | EPS \$17,41 | FCF/cp \$15,66
+- **FY2027E (Base):** Doanh thu \$385,93B (+11,4%) | Biên EBIT 44,5% | LN ròng \$140,83B | EPS \$19,25 | FCF/cp \$17,33
+- **FY2028E (Base):** Doanh thu \$421,83B (+9,3%) | Biên EBIT 43,5% | LN ròng \$150,47B | EPS \$20,88 | FCF/cp \$18,79
+- **FY2029E (Base):** Doanh thu \$452,20B (+7,2%) | Biên EBIT 42,5% | LN ròng \$157,59B | EPS \$22,21 | FCF/cp \$19,98
+- **FY2030E (Base):** Doanh thu \$476,21B (+5,3%) | Biên EBIT 41,5% | LN ròng \$162,05B | EPS \$23,18 | FCF/cp \$20,86
+- **Định giá Ngược 2030 tại \$451,50:** Cần giá 2030 đạt \$661,04 (P/E 21,2x, EPS \$31,24, LN \$218,39B vs Base \$162,05B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 45,5%):** Giá hợp lý \$484,52 (+3,6%) - Doanh thu tăng +13,5% lên \$393,20B theo đà Azure +48%; biên EBIT bình thường hóa về 45,5% (sau khấu hao GPU tăng); áp dụng EV/NOPAT 25,0x trừ nợ ròng \$69,42B trên 7.426,2M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Khấu hao AI) (EBIT 39,5%):** Giá hợp lý \$313,41 (-33,0%) - Doanh thu hụt tăng trưởng về \$370,0B (+6,8%) do trễ hạ tầng điện; khấu hao cụm GPU kéo biên EBIT giảm 600 bps xuống 39,5%; bội số nén về 20,0x NOPAT trừ nợ ròng \$69,42B.
 - **Tầng 3 - Suy thoái Vĩ mô & Ngưng Cấp GPU (EBIT 34,0%):** Giá hợp lý \$194,88 (-58,3%) - Suy thoái doanh nghiệp kéo doanh thu lùi nhẹ về \$340,0B (-1,9% vs TTM), công suất AI dư thừa ép biên EBIT về 34,0%; bội số về vùng phòng thủ 16,0x trừ nợ ròng \$69,42B.

@@ -74,8 +74,14 @@ Cấu trúc quản trị chuyển giao thế hệ vững chắc với Chủ tị
 - **#5 Dự luật Tách rời PBM khỏi Nhà thuốc (Delinking) nhắm vào Accredo (Cấu trúc Ngành, P:2/5, I:5/5):** Nếu Quốc hội Mỹ thông qua luật cấm PBM sở hữu nhà thuốc chuyên khoa, động cơ lợi nhuận lớn nhất của Evernorth (\$1,1B/quý) sẽ bị đe dọa. *Giám sát:* Vận động hành lang nhấn mạnh vai trò quản lý lâm sàng/hậu cần lạnh của Accredo và đa dạng hóa Cigna Healthcare/International.
 - **#6 Suy giảm Lợi nhuận GAAP Ngắn hạn & Rủi ro M&A Quy mô lớn (Quản trị & Thị trường, P:3/5, I:3/5):** EBIT GAAP Q3 giảm -10,1% và LN ròng giảm -22,8% YoY; bất kỳ tin đồn tái khởi động M&A lớn (như Humana) đều dễ gây bán tháo. *Giám sát:* Tân CEO Brian Evanko ưu tiên tăng trưởng nội sinh (>=10% EPS năm 2027), giảm nợ và mua lại cổ phiếu ở 8x P/E.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$286,32B (+4,5%) | Biên EBIT 3,8% | LN ròng \$8,54B | EPS \$32,41 | FCF/cp \$29,17
+- **FY2027E (Base):** Doanh thu \$297,89B (+4,0%) | Biên EBIT 6,3% | LN ròng \$14,73B | EPS \$55,91 | FCF/cp \$50,32
+- **FY2028E (Base):** Doanh thu \$308,55B (+3,6%) | Biên EBIT 8,8% | LN ròng \$21,31B | EPS \$80,89 | FCF/cp \$72,80
+- **FY2029E (Base):** Doanh thu \$318,18B (+3,1%) | Biên EBIT 11,3% | LN ròng \$28,22B | EPS \$107,11 | FCF/cp \$96,40
+- **FY2030E (Base):** Doanh thu \$326,79B (+2,7%) | Biên EBIT 13,8% | LN ròng \$35,40B | EPS \$134,35 | FCF/cp \$120,91
+- **Định giá Ngược 2030 tại \$274,85:** Cần giá 2030 đạt \$402,41 (P/E 8,7x, EPS \$46,04, LN \$12,13B vs Base \$35,40B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 34% mức dự phóng Base Case (\$35,40B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 3,8%):** Giá hợp lý \$309,37 (+15,7%) - Doanh thu FY27E tăng +4,5% lên \$299,20B nhờ Accredo/biosimilars và Cigna Healthcare; biên EBIT giữ ổn định ở 3,8% (NOPAT \$8,93B sau thuế 21,5%); EV/NOPAT 11,8x trừ nợ ròng \$23,85B trên 263,50M cp.
 - **Tầng 2 - Sốc Cải cách PBM Nặng & Bồi thường Stop-Loss Leo thang (EBIT 2,9%):** Giá hợp lý \$211,69 (-20,8%) - Mất doanh số một số hợp đồng chuyển sang đối thủ mới kéo doanh thu về \$280,0B (-2,2%), áp lực chuyển đổi phí PBM + stop-loss nén biên EBIT về 2,9% (NOPAT \$6,37B); EV/NOPAT 12,5x trừ nợ ròng \$23,85B.
 - **Tầng 3 - Luật Delinking Tách Accredo & Suy giảm Biên Cấu trúc (EBIT 2,3%):** Giá hợp lý \$140,57 (-47,4%) - Luật liên bang ép tách rời PBM và cắt sâu biên lợi nhuận làm doanh thu co về \$250,0B (-12,7%) và biên EBIT rơi về 2,3% (NOPAT \$4,51B); EV/NOPAT 13,5x trừ nợ ròng \$23,85B.

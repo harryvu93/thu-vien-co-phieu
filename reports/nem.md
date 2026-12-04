@@ -79,8 +79,14 @@ Cơ cấu lãnh đạo Newmont vừa có bước chuyển giao êm thấm đầu
 - **#5 Rủi ro Thuế Tài nguyên & Chính sách tại Nước Sở tại (PNG, Ghana, Mexico) (Chính sách & Địa chính trị, P:2/5, I:4/5):** Chính phủ các nước đang phát triển có xu hướng tăng royalty khi giá vàng lập đỉnh lịch sử (từng có tiền lệ tranh chấp tại Peñasquito và điều chỉnh luật mỏ). *Giám sát:* Phần lớn lõi tài sản nằm tại Úc, Mỹ (NGM) và Canada (khu vực OECD an toàn nhất ngành khai khoáng).
 - **#6 Biến động Phụ phẩm Đồng/Bạc & Phân bổ Vốn M&A Hậu Thoái vốn (Phân bổ Vốn, P:2/5, I:3/5):** Nếu giá đồng và bạc giảm cùng lúc với vàng, mức giảm trừ vào By-product AISC bị thu hẹp; ngoài ra nhà đầu tư lo ngại chu kỳ M&A đắt đỏ quay lại khi tiền mặt dồi dào. *Giám sát:* Ban lãnh đạo ưu tiên buyback (giảm 10% CP từ 2024) và giữ tỷ suất cổ tức thận trọng 11,95% payout ratio.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$26,61B (+2,5%) | Biên EBIT 38,0% | LN ròng \$7,28B | EPS \$7,01 | FCF/cp \$6,31
+- **FY2027E (Base):** Doanh thu \$27,25B (+2,4%) | Biên EBIT 38,0% | LN ròng \$7,46B | EPS \$7,28 | FCF/cp \$6,55
+- **FY2028E (Base):** Doanh thu \$27,88B (+2,3%) | Biên EBIT 38,0% | LN ròng \$7,63B | EPS \$7,56 | FCF/cp \$6,81
+- **FY2029E (Base):** Doanh thu \$28,49B (+2,2%) | Biên EBIT 38,0% | LN ròng \$7,79B | EPS \$7,85 | FCF/cp \$7,06
+- **FY2030E (Base):** Doanh thu \$29,09B (+2,1%) | Biên EBIT 38,0% | LN ròng \$7,96B | EPS \$8,14 | FCF/cp \$7,32
+- **Định giá Ngược 2030 tại \$113,30:** Cần giá 2030 đạt \$165,88 (P/E 12,0x, EPS \$13,87, LN \$13,57B vs Base \$7,96B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (Phục hồi 2027E) (EBIT 42,0%):** Giá hợp lý \$118,23 (+6,2%) - Doanh thu 27,28 tỷ USD (+2,5% nhờ sản lượng 2027 nhích tăng); giá vàng ổn định giúp biên EBIT giữ ở 42,0% (thận trọng hơn 55,6% TTM; NOPAT 8,25 tỷ USD); EV/NOPAT 14,5x cộng +3,24 tỷ USD tiền mặt ròng trên 1.039,2M CP.
 - **Tầng 2 - Sốc Giá Vàng (-20%) & Lạm phát AISC (EBIT 34,0%):** Giá hợp lý \$79,44 (-28,6%) - Giá vàng điều chỉnh -20% kéo doanh thu về 24,00 tỷ USD; AISC neo quanh 1.650 USD/oz ép biên EBIT về 34,0% (NOPAT 5,88 tỷ USD); bội số EV/NOPAT 13,5x cộng +3,24 tỷ USD tiền mặt ròng.
 - **Tầng 3 - Suy thoái Vàng Sâu (-35%) & Gián đoạn Mỏ (EBIT 25,0%):** Giá hợp lý \$49,28 (-55,7%) - Lãi suất thực tăng sốc kéo vàng về vùng 2.600 - 2.800 USD/oz, doanh thu lùi về 20,50 tỷ USD và biên EBIT co về 25,0% (NOPAT 3,69 tỷ USD); bội số phòng thủ 13,0x cộng +3,24 tỷ USD tiền mặt ròng.

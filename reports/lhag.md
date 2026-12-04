@@ -78,8 +78,14 @@ Cấu trúc quản trị hai tầng kiểu Đức của Lufthansa được dẫn
 - **#5 Suy thoái Kinh tế Đức & Gián đoạn Không phận Trung Đông (Vĩ mô, P:3/5, I:4/5):** Kinh tế công nghiệp Đức suy yếu làm giảm nhu cầu bay công tác; bất ổn Israel buộc thuê máy bay cargo Poste Italiane cuối 11/2026. *Giám sát:* Đa dạng hóa địa lý sang Bắc Mỹ (liên doanh United) và châu Á (+13% lợi suất khi khách tránh trung chuyển vùng Vịnh).
 - **#6 Tâm lý Thị trường & Rủi ro Bẫy Giá trị (JPMorgan Hạ bậc 12/2026) (Định giá & Dòng tiền, P:3/5, I:3/5):** P/B 0,76x và Forward P/E 7,15x rẻ kéo dài nhiều năm nhưng không tái định giá vì ROE chỉ 7,69% và áp lực bán khống gia tăng. *Giám sát:* Lợi suất cổ tức 3,85% (€0,33/cp) và lực đỡ định giá tài sản từ Lufthansa Technik (€6,8B doanh thu 9M).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 42,14B EUR (+4,5%) | Biên EBIT 4,2% | LN ròng 1,33B EUR | EPS €1,10 | FCF/cp €0,994
+- **FY2027E (Base):** Doanh thu 43,83B EUR (+4,0%) | Biên EBIT 6,7% | LN ròng 2,19B EUR | EPS €1,79 | FCF/cp €1,61
+- **FY2028E (Base):** Doanh thu 45,36B EUR (+3,5%) | Biên EBIT 9,1% | LN ròng 3,10B EUR | EPS €2,50 | FCF/cp €2,25
+- **FY2029E (Base):** Doanh thu 46,72B EUR (+3,0%) | Biên EBIT 11,6% | LN ròng 4,05B EUR | EPS €3,22 | FCF/cp €2,90
+- **FY2030E (Base):** Doanh thu 47,91B EUR (+2,5%) | Biên EBIT 14,0% | LN ròng 5,03B EUR | EPS €3,94 | FCF/cp €3,55
+- **Định giá Ngược 2030 tại €8,90:** Cần giá 2030 đạt €13,03 (P/E 8,0x, EPS €1,63, LN 2,08B EUR vs Base 5,03B EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 41% mức dự phóng Base Case (5,03B EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Turnaround & Hợp nhất ITA 90%) (EBIT 4,3%):** Giá hợp lý €9,87 (+11,5%) - Doanh thu tăng +4,5% lên €44,04B; cải tổ hãng mẹ và đóng góp từ Technik/Cargo nâng biên EBIT lên 4,3% (thuế 25,0%, NOPAT €1.42B); bội số 12,5x EV/NOPAT trừ €5,89B nợ ròng trên 1.202,05M cp.
 - **Tầng 2 - Dầu Neo Cao (€9,3B+) & Đình công Tái diễn (EBIT 3,1%):** Giá hợp lý €6,92 (-21,8%) - Doanh thu giữ nền TTM €42,14B; hãng mẹ tiếp tục trễ tiến độ cắt giảm chi phí giữ biên EBIT ở 3,1% (NOPAT €0.98B); bội số EV/NOPAT 14,5x trừ €5,89B nợ ròng.
 - **Tầng 3 - Suy thoái Eurozone & Trục trặc Hợp nhất ITA Airways (EBIT 2,2%):** Giá hợp lý €4,08 (-53,9%) - Nhu cầu bay doanh nhân Đức giảm kéo doanh thu xuống €38,50B (-8,6%); biên EBIT nén về 2,2% (NOPAT €0.64B); bội số neo theo giá trị sàn Technik (17,0x EV/NOPAT = EV €10,8B) trừ €5,89B nợ ròng.

@@ -77,8 +77,14 @@ Bộ máy lãnh đạo cấp cao của L'Oréal có tính kế thừa nội bộ
 - **#5 Áp lực Sức mua phân khúc Luxe Mỹ & Tái cơ cấu Thương hiệu Phụ (Thị trường / Vận hành, P:3/5, I:3/5):** Động thái cắt giảm nhân sự tại Urban Decay, IT Cosmetics và Youth to the People đầu 12/2026 phơi bày sự phân hóa sức mua tại Bắc Mỹ (27% DT). *Giám sát:* Tái phân bổ nguồn lực sang các nhãn hàng tăng trưởng hai chữ số như CeraVe, Kérastase và YSL Beauté.
 - **#6 Rủi ro Thoái vốn Khối Lớn từ Cổ đông Chiến lược Nestlé (20,1%) (Cấu trúc Cổ đông, P:2/5, I:4/5):** Nếu Nestlé quyết định tiếp tục bán bớt cổ phần 20,1% (tương đương ~49 tỷ EUR) trên thị trường mở thay vì để L'Oréal mua lại hủy bỏ, cung cổ phiếu sẽ tăng mạnh. *Giám sát:* Các tiền lệ năm 2014 và 2021 cho thấy hai bên ưu tiên thỏa thuận mua lại trực tiếp (share buyback cancellation) nâng tính cô đặc EPS.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 45,35B EUR (+6,0%) | Biên EBIT 20,5% | LN ròng 6,97B EUR | EPS €13,07 | FCF/cp €11,77
+- **FY2027E (Base):** Doanh thu 47,80B EUR (+5,4%) | Biên EBIT 20,5% | LN ròng 7,35B EUR | EPS €13,99 | FCF/cp €12,59
+- **FY2028E (Base):** Doanh thu 50,09B EUR (+4,8%) | Biên EBIT 20,5% | LN ròng 7,70B EUR | EPS €14,88 | FCF/cp €13,40
+- **FY2029E (Base):** Doanh thu 52,20B EUR (+4,2%) | Biên EBIT 20,5% | LN ròng 8,03B EUR | EPS €15,75 | FCF/cp €14,17
+- **FY2030E (Base):** Doanh thu 54,11B EUR (+3,7%) | Biên EBIT 20,5% | LN ròng 8,32B EUR | EPS €16,57 | FCF/cp €14,91
+- **Định giá Ngược 2030 tại €465,70:** Cần giá 2030 đạt €681,83 (P/E 26,7x, EPS €25,56, LN 12,83B EUR vs Base 8,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +54% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa 2027E (Đà tăng tốc Q3/26) (EBIT 20,8%):** Giá hợp lý 461,37 EUR (+0,9%) - Doanh thu tăng +6,0% lên 48,07 tỷ EUR; biên EBIT giữ 20,8% (NOPAT 7.50 tỷ EUR); EV/NOPAT 34,5x trừ 12,66 tỷ EUR nợ ròng trên 533.31M CP.
 - **Tầng 2 - Sốc Bắc Á Đình trệ & Nén Bội số Chất lượng (-15% EBIT) (EBIT 18,0%):** Giá hợp lý 343,61 EUR (-24,8%) - Doanh thu đi ngang tại 45,35 tỷ EUR do Travel Retail chững lại; biên EBIT lùi về 18,0% (NOPAT 6.12 tỷ EUR); EV/NOPAT nén về 32,0x trừ 12,66 tỷ EUR nợ ròng.
 - **Tầng 3 - Suy thoái Xa xỉ Toàn cầu & Xả Tồn kho (-30% EBIT) (EBIT 14,5%):** Giá hợp lý 204,24 EUR (-55,3%) - Suy thoái kéo doanh thu về 43,00 tỷ EUR (-5,2%), khuyến mãi kéo biên EBIT về 14,5% (NOPAT 4.68 tỷ EUR); EV/NOPAT về 26,0x trừ 12,66 tỷ EUR nợ ròng.

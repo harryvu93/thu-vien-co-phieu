@@ -76,8 +76,14 @@ Boliden AB niêm yết một hạng cổ phiếu phổ thông tại Nasdaq Stock
 - **#5 Suy giảm Hàm lượng Quặng (Aitik) & Sự cố Địa kỹ thuật Mỏ Ngầm (Kỹ thuật Mỏ, P:3/5, I:4/5):** Boliden vừa phải hạ hướng dẫn hàm lượng quặng năm 2026 tại mỏ đồng chủ lực Aitik, trong khi Garpenberg từng gặp gián đoạn địa chấn đầu năm. *Giám sát:* Nâng công suất nghiền tại Aitik, kỷ lục sản lượng tại Kevitsa và đóng góp vượt trội từ Somincor/Zinkgruvan.
 - **#6 Biến động Giá Kim loại Cơ bản & Tỷ giá USD/SEK (Vĩ mô & Tiền tệ, P:3/5, I:4/5):** Doanh thu định giá theo USD (LME đồng, kẽm, vàng, bạc) còn chi phí bằng SEK/EUR/NOK; nếu kinh tế EU/Trung Quốc yếu kéo giá kẽm/đồng giảm và SEK mạnh lên, lợi nhuận sẽ bị ép kép. *Giám sát:* Tài sản tại các nước pháp quyền ổn định nhất châu Âu với nguồn điện thủy điện/hạt nhân sạch giá thấp.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 112,13B SEK (+4,5%) | Biên EBIT 11,5% | LN ròng 10,19B SEK | EPS 35,87 SEK | FCF/cp 32,29 SEK
+- **FY2027E (Base):** Doanh thu 116,66B SEK (+4,0%) | Biên EBIT 11,5% | LN ròng 10,60B SEK | EPS 37,89 SEK | FCF/cp 34,10 SEK
+- **FY2028E (Base):** Doanh thu 120,84B SEK (+3,6%) | Biên EBIT 11,5% | LN ròng 10,98B SEK | EPS 39,85 SEK | FCF/cp 35,86 SEK
+- **FY2029E (Base):** Doanh thu 124,61B SEK (+3,1%) | Biên EBIT 11,5% | LN ròng 11,32B SEK | EPS 41,72 SEK | FCF/cp 37,54 SEK
+- **FY2030E (Base):** Doanh thu 127,98B SEK (+2,7%) | Biên EBIT 11,5% | LN ròng 11,63B SEK | EPS 43,50 SEK | FCF/cp 39,15 SEK
+- **Định giá Ngược 2030 tại 500,40 SEK:** Cần giá 2030 đạt 732,64 SEK (P/E 11,5x, EPS 63,71 SEK, LN 17,03B SEK vs Base 11,63B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Hậu Odda & Somincor) (EBIT 12,5%):** Giá hợp lý 528,31 SEK (+5,0%) - Doanh thu tăng +4,5% lên 117,18 tỷ SEK; biên EBIT chuẩn hóa đạt 12,5% (thấp hơn đỉnh TTM 16,99% nhưng sát trung bình FY24 - FY25; NOPAT 11,57 tỷ SEK); EV/NOPAT 14,5x trừ nợ ròng 17,77 tỷ SEK trên 283,96M CP.
 - **Tầng 2 - Phí TC/RC Đáy Kéo dài & Độ trễ Tích hợp Nexa (EBIT 10,0%):** Giá hợp lý 379,77 SEK (-24,5%) - Giá kim loại hạ nhiệt kéo doanh thu về 106,00 tỷ SEK và TC/RC thấp ép biên EBIT về 10,0% (NOPAT 8,37 tỷ SEK); bội số 15,0x trừ nợ ròng 17,77 tỷ SEK (chưa tính thêm nợ/CP từ Nexa).
 - **Tầng 3 - Suy thoái Công nghiệp EU & Trích lập Tồn kho (EBIT 7,5%):** Giá hợp lý 186,97 SEK (-62,8%) - Cầu châu Âu/Trung Quốc suy giảm kéo doanh thu về 92,00 tỷ SEK (mức FY24 - FY25); trích lập PIR âm ép biên EBIT về 7,5% (NOPAT 5,45 tỷ SEK); bội số phòng thủ 13,0x trừ nợ ròng 17,77 tỷ SEK.

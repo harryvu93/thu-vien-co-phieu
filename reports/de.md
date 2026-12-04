@@ -76,8 +76,14 @@ Theo kỷ luật Section 9 Công nghiệp, nhà đầu tư cần đặc biệt l
 - **#5 Rủi ro Chấp nhận Thuê bao SaaS Precision Ag Chậm hơn Kỳ vọng (Công nghệ & SaaS, P:3/5, I:3/5):** Thị trường đang gán bội số gần giống SaaS cho DE; nếu nông dân không gia hạn gói phần mềm See & Spray/ExactShot hàng năm, bội số sẽ bị hạ. *Giám sát:* Chứng minh ROI thực tế rõ rệt (>50% tiết kiệm thuốc diệt cỏ) để tăng tỷ lệ gia hạn.
 - **#6 Trả đũa Thương mại Nhắm vào Xuất khẩu Nông sản Mỹ (Vĩ mô & Địa chính trị, P:3/5, I:4/5):** 60% doanh thu tại Mỹ & Canada; nếu các nước nhập khẩu đánh thuế trả đũa lên đậu nành/ngô Mỹ, thu nhập nông trại sẽ suy giảm ngay lập tức. *Giám sát:* Đa dạng hóa 40% doanh thu quốc tế tại Brazil, Châu Âu và mảng xây dựng hạ tầng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$47,70B (+5,5%) | Biên EBIT 18,5% | LN ròng \$6,88B | EPS \$25,53 | FCF/cp \$22,98
+- **FY2027E (Base):** Doanh thu \$50,07B (+5,0%) | Biên EBIT 18,5% | LN ròng \$7,22B | EPS \$27,20 | FCF/cp \$24,48
+- **FY2028E (Base):** Doanh thu \$52,28B (+4,4%) | Biên EBIT 18,5% | LN ròng \$7,54B | EPS \$28,84 | FCF/cp \$25,95
+- **FY2029E (Base):** Doanh thu \$54,31B (+3,9%) | Biên EBIT 18,5% | LN ròng \$7,84B | EPS \$30,41 | FCF/cp \$27,37
+- **FY2030E (Base):** Doanh thu \$56,15B (+3,4%) | Biên EBIT 18,5% | LN ròng \$8,10B | EPS \$31,92 | FCF/cp \$28,73
+- **Định giá Ngược 2030 tại \$676,11:** Cần giá 2030 đạt \$989,89 (P/E 19,3x, EPS \$51,24, LN \$13,00B vs Base \$8,10B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Phục hồi Vừa phải (FY2028E) (EBIT 18,5%):** Giá hợp lý \$602,48 (-9,3%) - Doanh thu FY28E tăng 5,5%/năm từ \$47,70B lên \$53,09B, biên EBIT hợp nhất 18,5%, thuế 22% -> NOPAT \$7,66B; nhân 28,5x EV/NOPAT trừ nợ ròng hợp nhất \$55,88B (gồm John Deere Financial) trên 269,63M cp.
 - **Tầng 2 - Nông nghiệp Đình trệ & Thuế quan Ép Biên (EBIT 15,5%):** Giá hợp lý \$287,77 (-56,7%) - PPA không phục hồi khiến doanh thu lùi về \$46,00B, thuế quan và cạnh tranh kéo biên EBIT về 15,5%, thuế 22% -> NOPAT \$5,56B; bội số nén về 24,0x EV/NOPAT trừ \$55,88B nợ ròng trên 269,63M cp.
 - **Tầng 3 - Suy thoái Nông nghiệp Sâu & Nợ xấu Captive Tăng (EBIT 12,0%):** Giá hợp lý \$70,47 (-89,4%) - Giá nông sản sụt sâu kéo doanh thu về \$40,00B, biên EBIT 12,0%, thuế 22% -> NOPAT \$3,74B; bội số đáy chu kỳ 20,0x EV/NOPAT trừ \$55,88B nợ ròng trên 269,63M cp.

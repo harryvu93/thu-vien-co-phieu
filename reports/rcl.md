@@ -75,8 +75,14 @@ Cơ cấu quản trị của RCL được đánh giá cao về chiều sâu chuy
 - **#5 Định giá Đỉnh Biên lợi nhuận Chu kỳ (EBIT 27,6% - 33,5%) & Beta 1,86 (Định giá / Thị trường, P:3/5, I:4/5):** Thị giá \$335,94 gần đỉnh 52 tuần (\$356,39) với Beta 1,86 khiến cổ phiếu rất dễ điều chỉnh 25%-35% khi thị trường chung rung lắc. *Giám sát:* Chương trình buyback \$2 tỷ tạo cầu đỡ kỹ thuật và mục tiêu EPS 2027 ~\$20 giúp tiêu hóa bội số về ~16x.
 - **#6 Rủi ro Thuế Hàng hải Quốc tế & Tích hợp Mảng Nghỉ dưỡng Đất liền Sandals (Pháp lý / M&A, P:2/5, I:4/5):** Thay đổi quy chế miễn thuế Điều 883/thuế tối thiểu toàn cầu hoặc hiệu quả vận hành thấp hơn kỳ vọng tại Sandals Resorts có thể kéo giảm ROIC. *Giám sát:* Cấu trúc liên doanh 50% chia sẻ rủi ro vận hành và tận dụng đội ngũ quản trị giàu kinh nghiệm tại Caribbean.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$19,14B (+8,5%) | Biên EBIT 28,0% | LN ròng \$5,14B | EPS \$19,24 | FCF/cp \$17,31
+- **FY2027E (Base):** Doanh thu \$20,55B (+7,4%) | Biên EBIT 28,0% | LN ròng \$5,52B | EPS \$20,35 | FCF/cp \$18,31
+- **FY2028E (Base):** Doanh thu \$21,83B (+6,2%) | Biên EBIT 28,0% | LN ròng \$5,87B | EPS \$21,29 | FCF/cp \$19,16
+- **FY2029E (Base):** Doanh thu \$22,94B (+5,1%) | Biên EBIT 28,0% | LN ròng \$6,17B | EPS \$22,04 | FCF/cp \$19,84
+- **FY2030E (Base):** Doanh thu \$23,87B (+4,1%) | Biên EBIT 28,0% | LN ròng \$6,42B | EPS \$22,60 | FCF/cp \$20,34
+- **Định giá Ngược 2030 tại \$335,07:** Cần giá 2030 đạt \$490,58 (P/E 16,1x, EPS \$30,47, LN \$8,65B vs Base \$6,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Lộ trình Perfecta 2027E (EBIT 28,0%):** Giá hợp lý \$344,45 (+2,5%) - Doanh thu tăng +8,5% lên \$20,77B; biên EBIT giữ 28,0% (thuế hàng hải 4%, NOPAT \$5.58B); EV/NOPAT 20,5x trừ \$22,32B nợ ròng trên 267.47M CP.
 - **Tầng 2 - Sốc Hạ nhiệt Net Yield & Nhiên liệu (-25% EBIT) (EBIT 21,0%):** Giá hợp lý \$226,72 (-32,5%) - Doanh thu chững lại tại \$19,14B; phải hạ giá vé giữ Load Factor kéo biên EBIT giảm 25% về 21,0% (NOPAT \$3.86B); EV/NOPAT 21,5x trừ \$22,32B nợ ròng.
 - **Tầng 3 - Suy thoái Sâu Du lịch Biển & Định phí Nợ (-45% EBIT) (EBIT 15,4%):** Giá hợp lý \$82,92 (-75,3%) - Suy thoái tiêu dùng đẩy doanh thu về \$17,20B (-10%), biên EBIT lùi về 15,4% (NOPAT \$2.54B); EV/NOPAT nén về 17,5x trừ \$22,32B nợ ròng.

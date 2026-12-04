@@ -73,8 +73,14 @@ Bộ máy lãnh đạo gồm Đồng sáng lập, Chủ tịch & CEO Jeremy D. A
 - **#5 Áp lực nguồn cung từ quỹ VC (IDG China 6,67%) & Bán nội bộ Form 4 (Cấu trúc Cổ đông, P:3/5, I:3/5):** Hai quỹ IDG China vẫn nắm 6,67% (15,83M CP) hậu lock-up, trong khi ban điều hành liên tục thực hiện quyền chọn bán theo 10b5-1 và thương vụ Tazapay phát hành thêm ~\$400M cổ phiếu. *Giám sát:* Lực mua ròng từ các định chế thụ động/tăng trưởng lớn (BlackRock +42,2%, Vanguard +50,0%) giúp hấp thụ dần nguồn cung.
 - **#6 Tương quan beta cao với biến động Bitcoin & Rủi ro An ninh mạng (Tâm lý Thị trường, P:4/5, I:3/5):** Phiên 03/12/2026 cho thấy CRCL giảm -9,47% theo đợt bán tháo Bitcoin và lo ngại mã hóa lượng tử dù tài sản bảo chứng là tiền mặt và T-Bill Mỹ. *Giám sát:* Duy trì \$1,70B tiền mặt doanh nghiệp đối ứng chỉ \$17,2M nợ vay giúp Circle không bao giờ bị ép huy động vốn ở vùng giá đáy.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$3,03B (+11,0%) | Biên EBIT 12,5% | LN ròng \$299,2M | EPS \$1,26 | FCF/cp \$1,13
+- **FY2027E (Base):** Doanh thu \$3,31B (+9,4%) | Biên EBIT 12,5% | LN ròng \$327,3M | EPS \$1,40 | FCF/cp \$1,26
+- **FY2028E (Base):** Doanh thu \$3,57B (+7,8%) | Biên EBIT 12,5% | LN ròng \$352,9M | EPS \$1,53 | FCF/cp \$1,38
+- **FY2029E (Base):** Doanh thu \$3,79B (+6,2%) | Biên EBIT 12,5% | LN ròng \$374,7M | EPS \$1,65 | FCF/cp \$1,49
+- **FY2030E (Base):** Doanh thu \$3,98B (+4,8%) | Biên EBIT 12,5% | LN ròng \$392,6M | EPS \$1,76 | FCF/cp \$1,58
+- **Định giá Ngược 2030 tại \$44,07:** Cần giá 2030 đạt \$64,52 (P/E 25,8x, EPS \$2,50, LN \$560,0M vs Base \$392,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base DCF) (EBIT 12,5%):** Giá hợp lý \$41,51 (-5,8%) - CAGR doanh thu 11% (Cung USDC đạt ~\$90B, lợi suất ~3,3%), biên EBIT bình thường hóa 12,5%, WACC 10,5%, P/E kết thúc 28x (net_cash_b=0 theo chuẩn Tài chính).
 - **Tầng 2 - Hạ Lãi suất & Chia sẻ Cao (-24% EBIT) (EBIT 9,5%):** Giá hợp lý \$21,17 (-52,0%) - Lãi suất dự trữ lùi về 2,75%, chi phí phân phối Coinbase/Binance nén biên EBIT về 9,5%, CAGR chậm còn 7,5%, bội số về 22x, WACC 11,5%.
 - **Tầng 3 - Mùa đông Crypto & Sốc Lãi suất (-44% EBIT) (EBIT 7,0%):** Giá hợp lý \$10,71 (-75,7%) - Mùa đông crypto kéo cung USDC giảm về \$60B-\$65B, lãi suất 2,25%, biên EBIT còn 7,0%, CAGR 4,5%, bội số phòng thủ 17x, WACC 12,5%.

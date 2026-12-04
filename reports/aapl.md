@@ -79,8 +79,14 @@ Cấu trúc quản trị bước vào kỷ nguyên hậu Tim Cook một cách ê
 - **#5 Rủi ro Thuế quan Mỹ - Trung & Cạnh tranh tại Đại Trung Hoa (Địa chính trị & Địa lý, P:3/5, I:4/5):** Greater China chiếm 17,2% doanh thu (\$82,38B) nhưng Q4 hụt kỳ vọng (\$17,54B), đồng thời chuỗi lắp ráp vẫn phụ thuộc lớn vào Châu Á. *Giám sát:* Đẩy nhanh mở rộng sản xuất iPhone tại Ấn Độ và thiết bị ngoại vi tại Việt Nam nhằm phân tán rủi ro thuế quan.
 - **#6 Rủi ro Chuyển giao Thế hệ Hậu Tim Cook & Đổi mới AI (Quản trị & Chiến lược, P:2/5, I:3/5):** Tân CEO John Ternus phải chứng minh sức hút của Apple Intelligence/HomeView trước đối thủ công nghệ AI thuần túy. *Giám sát:* Tim Cook tiếp tục giữ vai trò Chủ tịch điều hành và Apple tận dụng mô hình hợp tác Gemini thay vì đốt vốn CapEx.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$478,83B (+8,5%) | Biên EBIT 33,0% | LN ròng \$131,94B | EPS \$9,08 | FCF/cp \$8,17
+- **FY2027E (Base):** Doanh thu \$514,26B (+7,4%) | Biên EBIT 33,0% | LN ròng \$141,71B | EPS \$9,90 | FCF/cp \$8,91
+- **FY2028E (Base):** Doanh thu \$546,66B (+6,3%) | Biên EBIT 33,0% | LN ròng \$150,63B | EPS \$10,68 | FCF/cp \$9,62
+- **FY2029E (Base):** Doanh thu \$575,09B (+5,2%) | Biên EBIT 33,0% | LN ròng \$158,47B | EPS \$11,41 | FCF/cp \$10,27
+- **FY2030E (Base):** Doanh thu \$599,30B (+4,2%) | Biên EBIT 33,0% | LN ròng \$165,14B | EPS \$12,07 | FCF/cp \$10,86
+- **Định giá Ngược 2030 tại \$347,30:** Cần giá 2030 đạt \$508,48 (P/E 26,7x, EPS \$19,06, LN \$260,71B vs Base \$165,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +58% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 33,0%):** Giá hợp lý \$342,19 (-1,1%) - Doanh thu FY27E tăng +8,5% lên \$519,53B nhờ Dịch vụ +10% và iPhone ổn định; biên EBIT giữ nguyên 33,0% (NOPAT \$143,16B); bội số EV/NOPAT 35,0x trừ nợ ròng \$37,76B trên 14.532,2M cp.
 - **Tầng 2 - Sốc Thuế quan, Bộ nhớ & Tồn kho (EBIT 28,0%):** Giá hợp lý \$184,67 (-46,7%) - Doanh thu đi ngang \$485,0B (+1,3% vs FY26) do nhu cầu iPhone Duo chững và chiết khấu tồn kho; lạm phát DRAM + thuế quan kéo biên EBIT giảm 500 bps về 28,0% (NOPAT \$113,39B); bội số nén về 24,0x trừ nợ ròng \$37,76B.
 - **Tầng 3 - Suy thoái Vĩ mô & Cắt phí App Store (EBIT 24,0%):** Giá hợp lý \$107,86 (-68,8%) - Suy thoái tiêu dùng kết hợp phán quyết DOJ/DMA ép giảm phí Dịch vụ kéo doanh thu về \$445,0B (-7,1% vs FY26) và biên EBIT về 24,0% (NOPAT \$89,18B); bội số phòng thủ 18,0x trừ nợ ròng \$37,76B.

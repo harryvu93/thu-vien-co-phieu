@@ -76,8 +76,14 @@ Tuy vậy, mô hình kết nối tại một thị trường nội địa chỉ 
 - **#5 Sở hữu Chi phối của Nhà nước Phần Lan (55,68%) & Free-float Mỏng (Quản trị & Thanh khoản, P:3/5, I:3/5):** Chỉ 89,77 triệu CP trôi nổi và 14,25% sở hữu tổ chức khiến cổ phiếu tăng rất bốc khi có tin tốt nhưng dễ trượt dốc nhanh khi thanh khoản rút ra; ưu tiên chiến lược của Nhà nước là kết nối quốc gia. *Giám sát:* Quản trị tỷ trọng vị thế nhỏ và tránh sử dụng đòn bẩy margin khi giao dịch các mã thanh khoản thấp ở sàn Helsinki.
 - **#6 Biến động Mùa vụ Bắc Âu & Tranh chấp Công đoàn / Chi phí Môi trường EU (Vận hành & Pháp lý, P:3/5, I:3/5):** Q1/2026 từng lỗ EBIT -€30,3M và Q3/2025 từng mất ~€18M vì đình công; ngoài ra quy định nhiên liệu hàng không bền vững (SAF) tại EU làm tăng CASK dài hạn. *Giám sát:* Tăng tỷ trọng doanh thu Ancillary (+16,3% YoY) và điều tiết công suất linh hoạt vào các tháng mùa đông thấp điểm.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 3,44B EUR (+3,5%) | Biên EBIT 3,8% | LN ròng 104,6M EUR | EPS €0,511 | FCF/cp €0,459
+- **FY2027E (Base):** Doanh thu 3,55B EUR (+3,2%) | Biên EBIT 6,3% | LN ròng 178,9M EUR | EPS €0,873 | FCF/cp €0,786
+- **FY2028E (Base):** Doanh thu 3,65B EUR (+2,8%) | Biên EBIT 8,8% | LN ròng 256,9M EUR | EPS €1,25 | FCF/cp €1,13
+- **FY2029E (Base):** Doanh thu 3,74B EUR (+2,5%) | Biên EBIT 11,3% | LN ròng 338,0M EUR | EPS €1,65 | FCF/cp €1,49
+- **FY2030E (Base):** Doanh thu 3,82B EUR (+2,2%) | Biên EBIT 13,8% | LN ròng 421,8M EUR | EPS €2,06 | FCF/cp €1,85
+- **Định giá Ngược 2030 tại €5,54:** Cần giá 2030 đạt €8,12 (P/E 9,2x, EPS €0,882, LN 180,8M EUR vs Base 421,8M EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 43% mức dự phóng Base Case (421,8M EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 2,6x, EBIT 3,8%) (EBIT 3,8%):** Giá hợp lý 4,52 EUR (-19,3%) - Doanh thu giữ nền 3,44 tỷ EUR, biên EBIT bình thường hóa về 3,8% (130,7 triệu EUR) cộng khấu hao ~212,7 triệu EUR cho EBITDA 343,4 triệu EUR; áp dụng EV/EBITDA 2,6x hiện tại (EV 892,8M EUR) cộng tiền ròng +33 triệu EUR chia 204,85 triệu CP.
 - **Tầng 2 - Giá dầu Tăng khi Hedge 2027 Còn 34% (EV/EBITDA 2,4x, EBIT 2,4%) (EBIT 2,4%):** Giá hợp lý 3,56 EUR (-36,4%) - Doanh thu giảm -6% về 3,23 tỷ EUR khi cầu Cargo hạ nhiệt, chi phí nhiên liệu tăng kéo biên EBIT về 2,4% (77,5M EUR, EBITDA 290,2M EUR); EV/EBITDA 2,4x cộng tiền ròng +33M EUR chia 204,85M CP.
 - **Tầng 3 - Suy thoái Châu Âu + Đứt gãy Đường bay (EV/EBITDA 2,2x, EBIT 1,0%) (EBIT 1,0%):** Giá hợp lý 2,76 EUR (-50,7%) - Suy thoái kéo doanh thu giảm -15% về 2,92 tỷ EUR, biên EBIT co về 1,0% (29,2M EUR, EBITDA 241,9M EUR); EV/EBITDA 2,2x cộng tiền ròng +33M EUR chia 204,85M CP.

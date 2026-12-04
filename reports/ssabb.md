@@ -77,8 +77,14 @@ SSAB áp dụng cấu trúc hai hạng cổ phiếu tại Nasdaq Stockholm: ~295
 - **#5 Hạ nhiệt Thị trường Thép tấm Mỹ (SSAB Americas) (Địa lý & Cạnh tranh, P:3/5, I:3/5):** SSAB Americas (23,3% doanh thu) chịu nguồn cung EAF đối thủ mới tại Mỹ và chi phí phế liệu biến động, EBIT Q3 đã giảm từ 853M xuống 615M SEK. *Giám sát:* Lò điện EAF linh hoạt chi phí tại Montpelier (Iowa) & Mobile (Alabama) giúp bảo vệ biên lợi nhuận trước thuế quan Mỹ.
 - **#6 Bất cân xứng Biểu quyết Dual-Class & Chi phối Cổ đông Chiến lược (Quản trị Công ty, P:2/5, I:3/5):** Cổ phiếu Class B chỉ có 1/10 quyền biểu quyết so với Class A, trong khi cổ đông lớn Thụy Điển/nhà nước ưu tiên mục tiêu khử carbon dài hạn. *Giám sát:* Quyền lợi cổ tức ngang nhau giữa hai hạng cổ phiếu và sự giám sát của 190 định chế quốc tế nắm giữ 46,78% Class B.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 100,56B SEK (+3,5%) | Biên EBIT 8,5% | LN ròng 6,75B SEK | EPS 6,78 SEK | FCF/cp 6,10 SEK
+- **FY2027E (Base):** Doanh thu 103,78B SEK (+3,2%) | Biên EBIT 8,5% | LN ròng 6,97B SEK | EPS 6,89 SEK | FCF/cp 6,20 SEK
+- **FY2028E (Base):** Doanh thu 106,79B SEK (+2,9%) | Biên EBIT 8,5% | LN ròng 7,17B SEK | EPS 6,98 SEK | FCF/cp 6,29 SEK
+- **FY2029E (Base):** Doanh thu 109,56B SEK (+2,6%) | Biên EBIT 8,5% | LN ròng 7,36B SEK | EPS 7,06 SEK | FCF/cp 6,35 SEK
+- **FY2030E (Base):** Doanh thu 112,12B SEK (+2,3%) | Biên EBIT 8,5% | LN ròng 7,53B SEK | EPS 7,12 SEK | FCF/cp 6,41 SEK
+- **Định giá Ngược 2030 tại 95,74 SEK:** Cần giá 2030 đạt 140,17 SEK (P/E 11,5x, EPS 12,19 SEK, LN 12,89B SEK vs Base 7,53B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +71% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 8,5%):** Giá hợp lý 96,50 SEK (+1,6%) - Doanh thu tăng +3,5% lên 104,08 tỷ SEK nhờ Special Steels giữ vững và Oxelosund đi vào vận hành Q2/27; biên EBIT chuẩn hóa 8,5% (NOPAT 6,99 tỷ SEK); bội số 12,5x cộng +8,81 tỷ SEK tiền mặt ròng trên 996,62 triệu CP A+B.
 - **Tầng 2 - Sốc Chu kỳ Thép & Chậm Giải ngân Tồn kho (EBIT 6,5%):** Giá hợp lý 63,75 SEK (-32,9%) - Nhu cầu châu Âu suy yếu cùng giá thép tấm Mỹ hạ nhiệt kéo doanh thu về 95,0 tỷ SEK; biên EBIT nén còn 6,5% (NOPAT 4,88 tỷ SEK); bội số 12,0x cộng +5,00 tỷ SEK tiền mặt ròng (giảm do CapEx tiếp tục âm FCF).
 - **Tầng 3 - Suy thoái Sâu & Đội vốn Đại dự án Lulea (EBIT 4,5%):** Giá hợp lý 39,88 SEK (-58,0%) - Suy thoái công nghiệp đẩy doanh thu xuống 86,0 tỷ SEK, biên EBIT rớt về 4,5% (NOPAT 3,06 tỷ SEK), đồng thời CapEx Lulea đội vốn hút cạn toàn bộ Net Cash về 0 tỷ SEK (P/E đáy chu kỳ 13,0x hoặc ~0,55x P/B).

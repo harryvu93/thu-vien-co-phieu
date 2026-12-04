@@ -76,8 +76,14 @@ Khác biệt lớn nhất của XOM thể hiện rõ trong Q3/2026: khi giá d�
 - **#5 Rủi ro Thực thi CapEx \$28B - \$30B & Siêu dự án Guyana (Vận hành & Đầu tư, P:2/5, I:4/5):** Nâng CapEx 2027 lên \$28B - \$30B để triển khai FPSO Uaru/Whiptail, Longtail và Golden Pass LNG; chậm tiến độ hoặc đội vốn sẽ nén FCF. *Giám sát:* Lịch sử thực thi dự án Guyana vượt tiến độ (FPSO thứ 5 cuối 2026) và đòn bẩy nợ ròng/EBITDA chỉ 0,28x.
 - **#6 Rủi ro Đỉnh Chu kỳ Định giá P/B 2,49x (Peter Lynch Trap) (Định giá & Thị trường, P:4/5, I:3/5):** Giá \$162,30 đã tăng 39% trong năm qua; mua lại \$20B cổ phiếu ở vùng 2,5x giá trị sổ sách làm giảm hiệu suất hoàn vốn cận biên. *Giám sát:* Quỹ ETF XLE (+12,0% QoQ) và dòng tiền phòng thủ lạm phát đang hỗ trợ thanh khoản ở mức beta thấp 0,14.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$388,23B (+2,5%) | Biên EBIT 12,5% | LN ròng \$37,37B | EPS \$9,16 | FCF/cp \$8,24
+- **FY2027E (Base):** Doanh thu \$397,55B (+2,4%) | Biên EBIT 12,5% | LN ròng \$38,26B | EPS \$9,52 | FCF/cp \$8,57
+- **FY2028E (Base):** Doanh thu \$406,69B (+2,3%) | Biên EBIT 12,5% | LN ròng \$39,14B | EPS \$9,89 | FCF/cp \$8,90
+- **FY2029E (Base):** Doanh thu \$415,64B (+2,2%) | Biên EBIT 12,5% | LN ròng \$40,01B | EPS \$10,26 | FCF/cp \$9,24
+- **FY2030E (Base):** Doanh thu \$424,41B (+2,1%) | Biên EBIT 12,5% | LN ròng \$40,85B | EPS \$10,64 | FCF/cp \$9,57
+- **Định giá Ngược 2030 tại \$162,25:** Cần giá 2030 đạt \$237,54 (P/E 12,4x, EPS \$19,13, LN \$73,44B vs Base \$40,85B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +80% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$70-\$78/thùng) (EBIT 12,5%):** Giá hợp lý \$168,29 (+3,7%) - Doanh thu tăng +2,5% lên \$397,94B, biên EBIT chuẩn hóa 12,5% (NOPAT thuế 23% đạt \$38,30B); áp dụng bội số 18,5x EV/NOPAT trừ nợ ròng \$22,10B trên 4.079,22M cp.
 - **Tầng 2 - Sốc Dầu Brent \$60 & Hóa chất Trũng (EBIT 10,0%):** Giá hợp lý \$110,66 (-31,8%) - Doanh thu lùi -12% về \$341,64B (gần mức FY2025 \$323,9B), biên EBIT co về 10,0% (NOPAT \$26,31B); bội số 18,0x EV/NOPAT trừ nợ ròng \$22,10B.
 - **Tầng 3 - Suy thoái Toàn cầu (Brent \$48-\$52) (EBIT 7,5%):** Giá hợp lý \$65,59 (-59,6%) - Doanh thu giảm -24% về \$295,05B, biên EBIT bị nén về 7,5% (NOPAT \$17,04B); bội số phòng thủ chu kỳ 17,0x EV/NOPAT trừ nợ ròng \$22,10B.

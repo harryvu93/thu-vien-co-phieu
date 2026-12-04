@@ -76,8 +76,14 @@ Trong phân ngành Bán dẫn IDM (Integrated Device Manufacturer) kết hợp �
 - **#5 Can thiệp Chính trị, Kiện tụng CHIPS Act & Rủi ro Thương mại Trung Quốc (Pháp lý & Địa chính trị, P:3/5, I:4/5):** 24,0% doanh thu phụ thuộc Trung Quốc và tranh cãi pháp lý quanh 9,9% cổ phần Chính phủ Mỹ (*Paisner v. Intel*) làm tăng rủi ro quản trị. *Giám sát:* Cổ phần chính phủ là thụ động không quyền biểu quyết/ghế HĐQT; đa dạng hóa khách hàng tại Mỹ/EU.
 - **#6 Cạnh tranh Kiến trúc từ AMD (EPYC) & Hệ sinh thái ARM/GPU trong Data Center (Cạnh tranh Ngành, P:3/5, I:4/5):** Ngân sách CapEx đám mây ưu tiên GPU/ASIC AI (Nvidia, Broadcom) và CPU ARM tự thiết kế (Graviton, Cobalt) đe dọa thị phần x86 dài hạn. *Giám sát:* Đẩy nhanh tiến độ Xeon Clearwater Forest/Granite Rapids và tận dụng tình trạng thiếu hụt CPU máy chủ kéo dài tới 2027.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$59,89B (+6,0%) | Biên EBIT 14,0% | LN ròng \$7,13B | EPS \$1,34 | FCF/cp \$1,21
+- **FY2027E (Base):** Doanh thu \$63,06B (+5,3%) | Biên EBIT 14,0% | LN ròng \$7,50B | EPS \$1,43 | FCF/cp \$1,29
+- **FY2028E (Base):** Doanh thu \$65,97B (+4,6%) | Biên EBIT 14,0% | LN ròng \$7,85B | EPS \$1,52 | FCF/cp \$1,37
+- **FY2029E (Base):** Doanh thu \$68,54B (+3,9%) | Biên EBIT 14,0% | LN ròng \$8,16B | EPS \$1,61 | FCF/cp \$1,45
+- **FY2030E (Base):** Doanh thu \$70,78B (+3,3%) | Biên EBIT 14,0% | LN ròng \$8,42B | EPS \$1,68 | FCF/cp \$1,52
+- **Định giá Ngược 2030 tại \$58,19:** Cần giá 2030 đạt \$85,20 (P/E 20,2x, EPS \$4,21, LN \$21,06B vs Base \$8,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +150% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hồi phục FY28E (Foundry Thu hẹp Lỗ, DCAI Tiếp tục Bứt phá) (EBIT 18,0%):** Giá hợp lý \$63,37 (+1,2%) - Doanh thu tiến lên \$68,00B, biên EBIT hồi phục từ 10,3% TTM lên 18,0% nhờ Xeon và cắt lỗ Foundry, thuế 15% (NOPAT \$10,40B); áp dụng 32,0x NOPAT (phản ánh kỳ vọng tái cấu trúc gần Fwd P/E 35x) cộng tiền mặt ròng danh nghĩa \$3,87B trên 5.315M cp.
 - **Tầng 2 - Trì hoãn Hòa vốn Foundry (Biên EBIT Kẹt ở 12,0%) (EBIT 12,0%):** Giá hợp lý \$35,85 (-42,7%) - PC suy yếu kéo dài và Foundry chậm giành khách ngoài khiến doanh thu chững ở \$61,00B, biên EBIT đạt 12,0% (NOPAT \$6,22B); bội số nén về 30,0x cộng \$3,87B tiền ròng danh nghĩa.
 - **Tầng 3 - Sốc Vĩ mô & Suy giảm x86 (Biên EBIT Rơi về 6,0% / Sàn P/B) (EBIT 6,0%):** Giá hợp lý \$28,11 (-55,1%) - Cầu PC/Server suy thoái kéo doanh thu về \$54,00B, chi phí cố định fab kéo biên EBIT còn 6,0% (NOPAT \$2,75B, định giá dòng tiền chỉ \$13,68/cp); định giá theo sàn tài sản tái cấu trúc 1,3x P/B trên VCSH \$114,91B.

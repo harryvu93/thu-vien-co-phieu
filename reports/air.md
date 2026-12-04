@@ -76,8 +76,14 @@ Cấu trúc sở hữu và quản trị của Airbus SE mang tính đặc thù l
 - **#5 Trích lập Hợp đồng Giá cố định Defence & Space / Tái cấu trúc Vệ tinh (Thực thi Dự án, P:2/5, I:3/5):** Rủi ro phát sinh chi phí chuyển giao U.S. Space Systems cho Cerberus hoặc chậm trễ đàm phán liên doanh vệ tinh châu Âu Project Bromo. *Giám sát:* Đơn hàng quốc phòng tăng +70% lên €11,5B trong 9M/26 kéo Adj. EBIT mảng này phục hồi mạnh lên €672M.
 - **#6 Ma sát Chính trị từ Khối Cổ đông Nhà nước Châu Âu (25,70%) (Quản trị Doanh nghiệp, P:2/5, I:3/5):** Pháp, Đức, Tây Ban Nha có thể gây cản trở nếu Airbus muốn tinh giản mạnh lao động tại các cơ sở hoạt động kém hiệu quả. *Giám sát:* Hội đồng quản trị độc lập kết hợp cổ đông định chế (38,80%) thúc đẩy chương trình buyback €5 tỷ bảo vệ lợi ích cổ đông.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 76,63B EUR (+7,0%) | Biên EBIT 9,5% | LN ròng 5,46B EUR | EPS €6,92 | FCF/cp €6,23
+- **FY2027E (Base):** Doanh thu 81,35B EUR (+6,2%) | Biên EBIT 9,5% | LN ròng 5,80B EUR | EPS €7,34 | FCF/cp €6,61
+- **FY2028E (Base):** Doanh thu 85,68B EUR (+5,3%) | Biên EBIT 9,5% | LN ròng 6,10B EUR | EPS €7,74 | FCF/cp €6,96
+- **FY2029E (Base):** Doanh thu 89,52B EUR (+4,5%) | Biên EBIT 9,5% | LN ròng 6,38B EUR | EPS €8,08 | FCF/cp €7,27
+- **FY2030E (Base):** Doanh thu 92,85B EUR (+3,7%) | Biên EBIT 9,5% | LN ròng 6,62B EUR | EPS €8,38 | FCF/cp €7,54
+- **Định giá Ngược 2030 tại €202,35:** Cần giá 2030 đạt €296,26 (P/E 20,2x, EPS €14,64, LN 11,55B EUR vs Base 6,62B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +75% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Ramp Sản lượng) (EBIT 10,0%):** Giá hợp lý €214,85 (+5,9%) - Doanh thu FY27E đạt €83,14B (+8,5% nhờ đà giao hàng ~900+ máy bay và Defence tăng trưởng); biên EBIT chuẩn hóa 10,0% (thuế 25,0%, NOPAT €6,24B); bội số EV/NOPAT 27,5x trừ €1,93B nợ ròng theo chuẩn raw_yf trên 789,14M cp.
 - **Tầng 2 - Sốc Chuỗi cung ứng Động cơ & Spirit (EBIT 8,5%):** Giá hợp lý €161,38 (-20,4%) - Nút thắt P&W/CFM kéo dài sang 2027 kìm doanh thu ở mức €78,00B; chi phí tích hợp Spirit và tồn kho cao nén biên EBIT về 8,5% (NOPAT €4,97B); bội số lùi về 26,0x trừ €1,93B nợ ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Thuế quan (EBIT 6,5%):** Giá hợp lý €99,86 (-50,8%) - Hãng bay hoãn nhận tàu đẩy doanh thu về €69,00B (-10% vs TTM); đòn bẩy hoạt động ép biên EBIT xuống 6,5% (NOPAT €3,36B); bội số phòng thủ 24,0x trừ €1,93B nợ ròng.

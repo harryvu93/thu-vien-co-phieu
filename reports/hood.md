@@ -76,8 +76,14 @@ Cơ cấu quản trị nổi bật với sự kết hợp giữa nhà sáng lậ
 - **#5 Cạnh tranh khốc liệt từ Charles Schwab, Interactive Brokers & Coinbase (Cạnh tranh Ngành, P:3/5, I:3/5):** Khi tài sản khách hàng lớn dần (\$396B TPA), các đối thủ truyền thống tung gói công cụ chuyên sâu và ưu đãi chuyển tài khoản để cạnh tranh tệp khách hàng giàu có. *Giám sát:* Ra mắt Robinhood Agents AI, giao dịch 24/7, thẻ tín dụng Gold và IRA match để khóa chặt hệ sinh thái tài chính hộ gia đình.
 - **#6 Rủi ro M&A Quốc tế (WonderFi / Bitstamp) & Lỗ danh mục Ventures (Vận hành & Danh mục, P:2/5, I:3/5):** Q3/2026 ghi nhận \$67M lỗ chưa thực hiện từ quỹ Robinhood Ventures Fund I (RVI), trong khi tích hợp Bitstamp/WonderFi đòi hỏi chi phí tuân thủ đa quốc gia. *Giám sát:* Duy trì bộ máy cực gọn (~2.900 nhân sự), biên EBIT 45,65% và tiền mặt tự có \$5,83B trên báo cáo quý.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$5,08B (+21,0%) | Biên EBIT 45,0% | LN ròng \$1,83B | EPS \$2,30 | FCF/cp \$2,07
+- **FY2027E (Base):** Doanh thu \$5,96B (+17,4%) | Biên EBIT 45,0% | LN ròng \$2,15B | EPS \$2,67 | FCF/cp \$2,40
+- **FY2028E (Base):** Doanh thu \$6,79B (+13,8%) | Biên EBIT 45,0% | LN ròng \$2,44B | EPS \$2,99 | FCF/cp \$2,69
+- **FY2029E (Base):** Doanh thu \$7,48B (+10,2%) | Biên EBIT 45,0% | LN ròng \$2,69B | EPS \$3,25 | FCF/cp \$2,92
+- **FY2030E (Base):** Doanh thu \$8,00B (+7,0%) | Biên EBIT 45,0% | LN ròng \$2,88B | EPS \$3,42 | FCF/cp \$3,08
+- **Định giá Ngược 2030 tại \$70,19:** Cần giá 2030 đạt \$102,77 (P/E 23,9x, EPS \$4,30, LN \$3,62B vs Base \$2,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +26% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 45,0%):** Giá hợp lý \$59,26 (-15,6%) - Doanh thu TTM \$5,08B tăng trưởng 21,0%/năm nhờ Options, Gold & Prediction Markets; biên EBIT 45,0%, thuế 20%, P/E mục tiêu 26,0x, WACC 10,5% (net_cash_b=0,0 theo chuẩn Tài chính).
 - **Tầng 2 - Hạ Lãi suất & Hạ nhiệt Options/Event (-20% EBIT) (EBIT 36,0%):** Giá hợp lý \$30,53 (-56,5%) - Fed cắt giảm lãi suất kéo NII giảm sâu và quy định hạn chế Event Contracts; doanh thu nền \$4,80B (tăng trưởng 12,0%), biên EBIT về 36,0%, P/E 20,0x, WACC 11,5%.
 - **Tầng 3 - Thị trường Gấu Kép (Chứng khoán + Crypto, -38% EBIT) (EBIT 28,0%):** Giá hợp lý \$14,86 (-78,8%) - Thị trường chứng khoán và crypto suy giảm đồng thời khiến doanh thu co về \$4,30B (+4,0% CAGR), margin book thu hẹp, biên EBIT về 28,0%, P/E 15,0x, WACC 12,5%.

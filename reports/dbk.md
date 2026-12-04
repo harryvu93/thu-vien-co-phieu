@@ -78,8 +78,14 @@ Hội đồng điều hành (Management Board) do CEO Christian Sewing (55 tuổ
 - **#5 Rủi ro Tuân thủ Pháp lý, AML & Kiểm soát Nội bộ (Pháp lý & Danh tiếng, P:2/5, I:4/5):** Lịch sử từng chịu nhiều án phạt tuân thủ và sự cố IT Postbank năm 2024 làm bay gần một nửa lợi nhuận năm đó. *Giám sát:* Tăng cường bộ máy CRO (Marcus Chromik) và Chống tội phạm tài chính (Laura Padovani) trực thuộc Management Board với quy trình kiểm soát chặt chẽ.
 - **#6 Rủi ro Cạnh tranh Phí Quản lý Tài sản & Tài chính Số (Cạnh tranh Ngành, P:3/5, I:3/5):** DWS đối mặt cạnh tranh phí từ BlackRock iShares, Vanguard và Amundi, trong khi mảng bán lẻ Đức cạnh tranh với Sparkassen và neobank. *Giám sát:* Thương hiệu ETF Xtrackers giữ dòng vốn ròng kỷ lục €31B/quý và hệ sinh thái Global Hausbank giữ chân khách hàng doanh nghiệp xuất khẩu.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 30,68B EUR (+3,2%) | Biên EBIT 32,3% | LN ròng 7,13B EUR | EPS €3,85 | FCF/cp €3,46
+- **FY2027E (Base):** Doanh thu 31,59B EUR (+3,0%) | Biên EBIT 32,3% | LN ròng 7,35B EUR | EPS €3,90 | FCF/cp €3,51
+- **FY2028E (Base):** Doanh thu 32,45B EUR (+2,7%) | Biên EBIT 32,3% | LN ròng 7,55B EUR | EPS €3,95 | FCF/cp €3,56
+- **FY2029E (Base):** Doanh thu 33,25B EUR (+2,5%) | Biên EBIT 32,3% | LN ròng 7,73B EUR | EPS €3,99 | FCF/cp €3,59
+- **FY2030E (Base):** Doanh thu 34,00B EUR (+2,3%) | Biên EBIT 32,3% | LN ròng 7,91B EUR | EPS €4,02 | FCF/cp €3,62
+- **Định giá Ngược 2030 tại €30,07:** Cần giá 2030 đạt €44,03 (P/E 8,1x, EPS €5,44, LN 10,70B EUR vs Base 7,91B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 32,3%):** Giá hợp lý €34,95 (+14,0%) - Doanh thu FY27E tăng +3,2% lên €31,66B nhờ Corporate Bank và DWS/Wealth; biên EBIT giữ ở 32,3% (thuế 28%, NOPAT €7,36B); P/E mục tiêu 8,8x (~0,82x P/B), net_cash_b = €0.
 - **Tầng 2 - Sốc Tín dụng Mittelstand/CRE & Hạ nhiệt FICC (EBIT 26,5%):** Giá hợp lý €23,68 (-22,8%) - Kinh tế Đức tăng trưởng âm nhẹ kéo doanh thu lùi về €29,50B; tăng trích lập dự phòng tín dụng và FICC chậm lại kéo biên EBIT giảm về 26,5% (NOPAT €5,63B); P/E nén còn 7,8x.
 - **Tầng 3 - Suy thoái Eurozone Sâu & Sự cố Pháp lý Mới (EBIT 20,0%):** Giá hợp lý €16,90 (-44,9%) - Suy thoái kép kèm làn sóng nợ xấu CRE/doanh nghiệp kéo doanh thu về €27,20B và nén biên EBIT xuống 20,0% (NOPAT €3,92B); định giá lùi về vùng khủng hoảng niềm tin 8,0x (0,4x P/B).

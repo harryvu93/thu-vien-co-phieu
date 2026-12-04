@@ -73,8 +73,14 @@ Cơ cấu quản trị tại Nebius Group N.V. (đăng ký tại Hà Lan) phản
 - **#5 Định giá Cao (EV/Rev 17,65x TTM) & Độ nhạy Lãi suất/Khấu hao (Định giá Thị trường, P:3/5, I:4/5):** Thị giá đã chiết khấu kỳ vọng cao; nếu doanh thu 2027 chỉ đạt \$8-\$9B thay vì \$12-\$13B, bội số có thể nén mạnh về 6x - 8x. *Giám sát:* Đà mở rộng đối tác Snowflake và nhu cầu Token Factory (+17x QoQ) hỗ trợ tăng trưởng bền vững.
 - **#6 Gánh nặng Đốt tiền từ Xe tự hành Avride & Đa nhiệm Quản trị (Phân bổ Vốn, P:3/5, I:3/5):** Mảng Avride/TripleTen chỉ thu \$7M Q3 nhưng góp phần tạo lỗ Adj. EBITDA ~-\$52,4M ngoài mảng AI Cloud. *Giám sát:* Học theo mô hình phi hợp nhất Toloka (gọi vốn ngoài từ Q2/2025) để tìm đối tác chiến lược cho Avride.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$2,19B (+42,0%) | Biên EBIT 14,0% | LN ròng \$245,3M | EPS \$0,945 | FCF/cp \$0,850
+- **FY2027E (Base):** Doanh thu \$2,94B (+34,2%) | Biên EBIT 14,0% | LN ròng \$329,2M | EPS \$1,25 | FCF/cp \$1,12
+- **FY2028E (Base):** Doanh thu \$3,71B (+26,4%) | Biên EBIT 14,0% | LN ròng \$416,1M | EPS \$1,56 | FCF/cp \$1,40
+- **FY2029E (Base):** Doanh thu \$4,41B (+18,6%) | Biên EBIT 14,0% | LN ròng \$493,5M | EPS \$1,82 | FCF/cp \$1,64
+- **FY2030E (Base):** Doanh thu \$4,92B (+11,6%) | Biên EBIT 14,0% | LN ròng \$550,6M | EPS \$2,00 | FCF/cp \$1,80
+- **Định giá Ngược 2030 tại \$100,75:** Cần giá 2030 đạt \$147,52 (P/E 22,1x, EPS \$6,68, LN \$1,84B vs Base \$550,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +234% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Guidance) (EBIT 14,0%):** Giá hợp lý \$133,01 (+16,2%) - Doanh thu đạt cận dưới guidance \$12,0B; biên EBIT 14,0% / EBITDA 45,0% (\$5,40B); EV/EBITDA 8,0x (EV \$43,20B) trừ nợ ròng \$8,67B trên 259,6M cp.
 - **Tầng 2 - Trễ Công suất Điện & Nén Biên (EBIT 7,0%):** Giá hợp lý \$53,70 (-53,1%) - Trễ điện năng kéo doanh thu FY27E về \$8,50B; khấu hao GPU ép biên EBIT xuống 7,0% / EBITDA 38,0% (\$3,23B); EV/EBITDA nén về 7,0x (EV \$22,61B) trừ nợ ròng \$8,67B.
 - **Tầng 3 - Sốc Cầu AI & Pha loãng Chuyển đổi (EBIT -2,0%):** Giá hợp lý \$4,74 (-95,9%) - Suy thoái chi tiêu AI kéo doanh thu về \$5,50B, biên EBIT âm -2,0% / EBITDA 30,0% (\$1,65B); EV/EBITDA 6,0x (\$9,90B) trừ nợ ròng \$8,67B trên 259,6M cp.

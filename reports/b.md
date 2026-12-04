@@ -78,8 +78,14 @@ Barrick vừa trải qua đợt chuyển giao lãnh đạo cấp cao nhất kể
 - **#5 Hụt Tiền mặt Giữ lại & Chênh lệch FCF Hợp nhất vs Thuộc sở hữu (Dòng tiền, P:3/5, I:3/5):** Tiền mặt đã giảm từ 7,13 tỷ USD (Q1/26) xuống 5,59 tỷ USD (Q3/26) do CapEx quý 1,32 tỷ USD + buyback \$761M, trong khi FCF thuộc sở hữu Q3 chỉ đạt \$640M. *Giám sát:* Vẫn duy trì +909 triệu USD tiền mặt ròng (Current Ratio 2,73x) và điều chỉnh linh hoạt tốc độ buyback nếu dòng tiền thu hẹp.
 - **#6 Đảo chiều Chu kỳ Giá Vàng & Giá Đồng (Beta 1,20) (Vĩ mô & Hàng hóa, P:3/5, I:4/5):** Thị trường định giá B với Beta 1,20 (cao hơn gấp đôi 0,573 của NEM), nên cú rơi giá hàng hóa kết hợp tâm lý risk-off sẽ đánh mạnh vào thị giá. *Giám sát:* Định giá hiện tại đã chiết khấu sâu (Trailing P/E 9,53x, EV/EBITDA 5,03x) sau nhịp giảm -31,9% từ đỉnh.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$21,58B (+3,0%) | Biên EBIT 30,0% | LN ròng \$4,40B | EPS \$2,70 | FCF/cp \$2,43
+- **FY2027E (Base):** Doanh thu \$22,18B (+2,8%) | Biên EBIT 30,0% | LN ròng \$4,53B | EPS \$2,82 | FCF/cp \$2,54
+- **FY2028E (Base):** Doanh thu \$22,76B (+2,6%) | Biên EBIT 30,0% | LN ròng \$4,64B | EPS \$2,94 | FCF/cp \$2,64
+- **FY2029E (Base):** Doanh thu \$23,31B (+2,4%) | Biên EBIT 30,0% | LN ròng \$4,75B | EPS \$3,05 | FCF/cp \$2,75
+- **FY2030E (Base):** Doanh thu \$23,82B (+2,2%) | Biên EBIT 30,0% | LN ròng \$4,86B | EPS \$3,17 | FCF/cp \$2,85
+- **Định giá Ngược 2030 tại \$37,81:** Cần giá 2030 đạt \$55,36 (P/E 10,1x, EPS \$5,47, LN \$8,39B vs Base \$4,86B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa & Mở khóa IPO ABGC (EBIT 32,0%):** Giá hợp lý \$40,65 (+9,1%) - Doanh thu 22,23 tỷ USD (+3,0%), AISC hạ nhẹ về 1.700 USD/oz giúp biên EBIT thuộc CĐ mẹ điều chỉnh đạt 32,0% (thấp hơn 52,0% hợp nhất do phần chia NGM/PV; NOPAT 4,84 tỷ USD); EV/NOPAT 13,5x cộng +0,91 tỷ USD tiền ròng trên 1.628,6M CP.
 - **Tầng 2 - Giá Vàng Hạ nhiệt (-15%) & AISC Neo Cao >\$1.900/oz (EBIT 27,0%):** Giá hợp lý \$29,13 (-21,8%) - Vàng hạ nhiệt kéo doanh thu về 19,50 tỷ USD; AISC neo cao ép biên EBIT thuộc CĐ mẹ điều chỉnh về 27,0% (NOPAT 3,58 tỷ USD); bội số 13,0x cộng +0,91 tỷ USD tiền ròng.
 - **Tầng 3 - Sốc Vàng (-25%) + Tái Gián đoạn Mali/Reko Diq (EBIT 19,0%):** Giá hợp lý \$16,70 (-55,2%) - Doanh thu lùi về 16,96 tỷ USD (mức FY25), đòn bẩy AISC cao ép biên EBIT điều chỉnh về 19,0% (NOPAT 2,19 tỷ USD); bội số phòng thủ 12,0x cộng +0,91 tỷ USD tiền ròng.

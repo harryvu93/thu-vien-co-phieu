@@ -78,8 +78,14 @@ Quản trị doanh nghiệp tại COP nổi bật với khung phân bổ vốn m
 - **#5 Chuyển giao Lãnh đạo Mới & Thoái vốn Quỹ Chủ động (Quản trị & Dòng tiền, P:2/5, I:3/5):** Tân CEO Andrew O'Brien mới nhậm chức 09/2026; trong Q3/2026 Fidelity (-21,9%) và T. Rowe Price (-11,7%) đã chốt lời mạnh sau bán cổ phiếu của lãnh đạo hồi tháng 3. *Giám sát:* Ryan Lance vẫn giữ ghế Executive Chair, trong khi JPMorgan (+25,8%) và SCHD (+13,9%) mua ròng hấp thụ.
 - **#6 Rủi ro Pháp lý Môi trường tại Bắc Cực (Alaska) & Mỹ (Pháp lý & Chính sách, P:2/5, I:4/5):** Các vụ kiện môi trường nhằm vào dự án Willow hoặc siết cấp phép khí thải mê-tan tại Lower 48 có thể làm chậm tiến độ. *Giám sát:* Willow đã vượt qua các vòng phê duyệt liên bang chủ chốt và hoàn tất >75% khối lượng chế tạo module.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$68,97B (+3,5%) | Biên EBIT 23,0% | LN ròng \$11,90B | EPS \$10,06 | FCF/cp \$9,06
+- **FY2027E (Base):** Doanh thu \$71,18B (+3,2%) | Biên EBIT 23,0% | LN ròng \$12,28B | EPS \$10,54 | FCF/cp \$9,49
+- **FY2028E (Base):** Doanh thu \$73,24B (+2,9%) | Biên EBIT 23,0% | LN ròng \$12,63B | EPS \$11,01 | FCF/cp \$9,91
+- **FY2029E (Base):** Doanh thu \$75,15B (+2,6%) | Biên EBIT 23,0% | LN ròng \$12,96B | EPS \$11,47 | FCF/cp \$10,32
+- **FY2030E (Base):** Doanh thu \$76,90B (+2,3%) | Biên EBIT 23,0% | LN ròng \$13,26B | EPS \$11,92 | FCF/cp \$10,73
+- **Định giá Ngược 2030 tại \$137,55:** Cần giá 2030 đạt \$201,39 (P/E 11,5x, EPS \$17,51, LN \$19,49B vs Base \$13,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +47% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (WTI \$70-\$75/thùng) (EBIT 23,0%):** Giá hợp lý \$139,73 (+1,2%) - Doanh thu tăng +3,5% lên \$71,38B, biên EBIT chuẩn hóa 23,0% (NOPAT thuế 25% đạt \$12,31B); áp dụng bội số 14,5x EV/NOPAT trừ nợ ròng \$13,33B trên 1.182,34M cp.
 - **Tầng 2 - Sốc Dầu WTI \$58 - \$60/thùng (EBIT 18,0%):** Giá hợp lý \$96,13 (-30,4%) - Doanh thu giảm -12% về \$60,69B (gần mức FY2025 \$58,94B), biên EBIT co về 18,0% (NOPAT \$8,19B); bội số 15,5x EV/NOPAT trừ nợ ròng \$13,33B.
 - **Tầng 3 - Suy thoái Hàng hóa Sâu (WTI \$48-\$50) (EBIT 13,0%):** Giá hợp lý \$56,98 (-58,7%) - Doanh thu giảm -25% về \$51,73B, biên EBIT bị ép về 13,0% (NOPAT \$5,04B); bội số phòng thủ tài sản 16,0x EV/NOPAT trừ nợ ròng \$13,33B.

@@ -76,8 +76,14 @@ Cơ cấu lãnh đạo cấp cao do Chủ tịch kiêm CEO Albert Bourla (63 tu�
 - **#5 Sụt giảm Vắc-xin & Thuốc COVID Nhanh hơn Dự kiến (Thương mại & Vận hành, P:4/5, I:3/5):** Q3/2026 Comirnaty giảm -30% (\$808M), Paxlovid giảm -63% (\$449M), kéo mảng Primary Care giảm -9%. *Giám sát:* Quản trị tồn kho kỷ luật (giảm tồn kho về \$10,02B từ \$11,47B) và chuyển trọng tâm dự báo sang nền tảng ngoài-COVID.
 - **#6 Chất lượng Lợi nhuận GAAP Thấp & Ghi giảm Tài sản (Kế toán & Thị trường, P:3/5, I:3/5):** Lỗ GAAP Q4/25 (-\$1,65B) và Q2/26 (-\$0,25B) khiến ROE chỉ 4,47%, kéo dài tâm lý định giá chiết khấu bẫy giá trị. *Giám sát:* Chứng minh độ bền dòng tiền OCF/FCF thực tế qua nhiều quý liên tiếp vượt \$3,5B/quý.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$63,62B (-0,5%) | Biên EBIT 28,0% | LN ròng \$15,14B | EPS \$2,66 | FCF/cp \$2,39
+- **FY2027E (Base):** Doanh thu \$63,56B (-0,1%) | Biên EBIT 28,0% | LN ròng \$15,13B | EPS \$2,69 | FCF/cp \$2,42
+- **FY2028E (Base):** Doanh thu \$63,75B (+0,3%) | Biên EBIT 28,0% | LN ròng \$15,17B | EPS \$2,74 | FCF/cp \$2,47
+- **FY2029E (Base):** Doanh thu \$64,19B (+0,7%) | Biên EBIT 28,0% | LN ròng \$15,28B | EPS \$2,80 | FCF/cp \$2,52
+- **FY2030E (Base):** Doanh thu \$64,87B (+1,1%) | Biên EBIT 28,0% | LN ròng \$15,44B | EPS \$2,88 | FCF/cp \$2,59
+- **Định giá Ngược 2030 tại \$28,86:** Cần giá 2030 đạt \$42,25 (P/E 9,2x, EPS \$4,59, LN \$24,64B vs Base \$15,44B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 28,0%):** Giá hợp lý \$29,72 (+5,8%) - Doanh thu FY27E đi ngang nhẹ -0,5% (\$63,30B) khi Seagen/Vyndaqel bù đắp suy giảm COVID và đầu kỳ LOE; biên EBIT đạt 28,0% (NOPAT \$15,07B sau thuế 15%); EV/NOPAT 14,5x trừ nợ ròng \$49,13B trên 5.699,9M cp.
 - **Tầng 2 - Sốc LOE Ibrance/Xtandi & Cạnh tranh Eliquis EU (EBIT 24,5%):** Giá hợp lý \$21,96 (-21,8%) - Doanh thu trượt -6,0% về \$59,80B và biên EBIT lùi 350 bps về 24,5% (NOPAT \$12,45B) do mất doanh thu thuốc biên cao; EV/NOPAT giữ 14,0x trừ nợ ròng \$49,13B.
 - **Tầng 3 - Thất bại Phase III Béo phì & Cắt giảm Cổ tức (EBIT 21,0%):** Giá hợp lý \$15,72 (-44,0%) - Mất độc quyền diện rộng kèm thất bại lâm sàng kéo doanh thu về \$55,50B (-12,8%) và biên EBIT nén về 21,0% (NOPAT \$9,91B); EV/NOPAT 14,0x trừ nợ ròng \$49,13B.

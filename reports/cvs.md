@@ -75,8 +75,14 @@ Cấu trúc quản trị bước vào giai đoạn chuyển mình rõ nét: CEO 
 - **#5 Tăng Phải thu (+21,7% YoY) & Rủi ro Bảo lãnh Omnicare (Kế toán & Vốn lưu động, P:3/5, I:3/5):** Phải thu Q3/26 tăng lên \$19,60B (nhanh hơn tốc độ doanh thu +5,4%) và chi phí quý 3 ghi nhận nghĩa vụ bảo lãnh liên quan Omnicare. *Giám sát:* Hàng tồn kho bán lẻ giảm -3,8% YoY xuống \$18,24B giúp giải phóng phần nào vốn lưu động và OCF 9T vẫn đạt \$15,32B.
 - **#6 Suy giảm Biên Bán lẻ Truyền thống & Cạnh tranh Số (Amazon) (Cạnh tranh Ngành, P:3/5, I:3/5):** Doanh thu PCW giảm -2,0% YoY do áp lực bồi hoàn đơn thuốc thấp và cạnh tranh hàng tiêu dùng trực tuyến. *Giám sát:* Lợi nhuận PCW Q3 vẫn tăng +10,6% nhờ thuốc generic giá vốn thấp và gom +4% đơn thuốc từ đối thủ đóng cửa.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$418,16B (+4,8%) | Biên EBIT 3,8% | LN ròng \$12,00B | EPS \$9,38 | FCF/cp \$8,44
+- **FY2027E (Base):** Doanh thu \$436,06B (+4,3%) | Biên EBIT 6,3% | LN ròng \$20,74B | EPS \$16,21 | FCF/cp \$14,59
+- **FY2028E (Base):** Doanh thu \$452,45B (+3,8%) | Biên EBIT 8,8% | LN ròng \$30,06B | EPS \$23,49 | FCF/cp \$21,15
+- **FY2029E (Base):** Doanh thu \$467,11B (+3,2%) | Biên EBIT 11,3% | LN ròng \$39,85B | EPS \$31,15 | FCF/cp \$28,03
+- **FY2030E (Base):** Doanh thu \$480,06B (+2,8%) | Biên EBIT 13,8% | LN ròng \$50,02B | EPS \$39,09 | FCF/cp \$35,18
+- **Định giá Ngược 2030 tại \$86,29:** Cần giá 2030 đạt \$126,34 (P/E 10,6x, EPS \$11,94, LN \$15,28B vs Base \$50,02B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 31% mức dự phóng Base Case (\$50,02B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Tách đôi & Giảm nợ (FY27E) (EBIT 3,8%):** Giá hợp lý \$102,15 (+20,6%) - Doanh thu FY27E tăng +4,8% lên \$438,23B; Aetna tiếp tục tối ưu MBR giúp biên EBIT chuẩn hóa về 3,8% (NOPAT \$12,57B sau thuế 24,5%); EV/NOPAT 15,2x trừ nợ ròng \$60,41B trên 1.279,47M cp.
 - **Tầng 2 - Sốc Cải tổ PBM & Chững Biên Aetna (EBIT 2,9%):** Giá hợp lý \$64,19 (-24,2%) - Luật PBM siết phí Caremark và chi phí y tế Aetna tăng trở lại kéo doanh thu đi ngang \$420,00B, biên EBIT nén về 2,9% (NOPAT \$9,20B); bội số EV/NOPAT 15,5x trừ nợ ròng \$60,41B.
 - **Tầng 3 - Sốc Chia tách Đổ vỡ & Chi phí Nợ Cao (EBIT 2,3%):** Giá hợp lý \$39,65 (-53,2%) - Buộc thoái vốn bất lợi hoặc suy thoái bán lẻ đẩy doanh thu về \$400,00B, biên EBIT tụt còn 2,3% (NOPAT \$6,95B); bội số EV/NOPAT 16,0x trừ đòn bẩy nợ ròng \$60,41B.

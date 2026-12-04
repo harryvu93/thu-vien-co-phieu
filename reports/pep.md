@@ -76,8 +76,14 @@ Bộ máy lãnh đạo cấp cao của PepsiCo có kinh nghiệm ngành tiêu d�
 - **#5 Rủi ro thực thi kế hoạch tái cấu trúc cùng Elliott Management (Quản trị & Vận hành, P:2/5, I:3/5):** Cắt giảm 20% SKU, đóng dây chuyền và cắt nhân sự có thể gây gián đoạn cục bộ chuỗi cung ứng DSD hoặc xung đột mục tiêu ngắn hạn với nhà bán lẻ. *Giám sát:* Triển khai từng bước theo khu vực và dùng nguồn lực quốc tế (+8% hữu cơ) làm vùng đệm tài chính.
 - **#6 Biến động tỷ giá USD tại EMEA & Mỹ Latinh (Vĩ mô & Tiền tệ, P:3/5, I:3/5):** Quốc tế đóng góp ~44% doanh thu và ~45% lợi nhuận YTD; đồng USD mạnh lên sẽ bào mòn tăng trưởng EPS quy đổi. *Giám sát:* Phân tán doanh thu trên 200 quốc gia và chủ động điều chỉnh giá tại các thị trường lạm phát cao.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$98,24B (+4,0%) | Biên EBIT 16,0% | LN ròng \$12,57B | EPS \$9,23 | FCF/cp \$8,30
+- **FY2027E (Base):** Doanh thu \$101,87B (+3,7%) | Biên EBIT 16,0% | LN ròng \$13,04B | EPS \$9,71 | FCF/cp \$8,74
+- **FY2028E (Base):** Doanh thu \$105,34B (+3,4%) | Biên EBIT 16,0% | LN ròng \$13,48B | EPS \$10,20 | FCF/cp \$9,18
+- **FY2029E (Base):** Doanh thu \$108,60B (+3,1%) | Biên EBIT 16,0% | LN ròng \$13,90B | EPS \$10,67 | FCF/cp \$9,61
+- **FY2030E (Base):** Doanh thu \$111,68B (+2,8%) | Biên EBIT 16,0% | LN ròng \$14,29B | EPS \$11,14 | FCF/cp \$10,03
+- **Định giá Ngược 2030 tại \$139,49:** Cần giá 2030 đạt \$204,23 (P/E 15,2x, EPS \$13,45, LN \$17,26B vs Base \$14,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 16,5x) (EBIT 16,0%):** Giá hợp lý \$152,37 (+9,1%) - Doanh thu tăng +4,0% lên \$102,17 tỷ, biên EBIT duy trì 16,0%, thuế suất 20,0% (NOPAT \$13,08 tỷ); áp dụng P/E mục tiêu 16,5x và điều chỉnh 20% nợ ròng (-\$8,14 tỷ) trên 1.362,74 triệu CP.
 - **Tầng 2 - Chiến tranh Giá PFNA & Đầu vào Tăng (-25% EBIT) (EBIT 12,0%):** Giá hợp lý \$81,86 (-41,4%) - Phải chiết khấu sâu kéo doanh thu giảm -6% về \$92,35 tỷ, biên EBIT giảm 25% về 12,0% (NOPAT \$8,87 tỷ), P/E nén -18% về 13,5x, trừ điều chỉnh nợ ròng -\$8,14 tỷ.
 - **Tầng 3 - Suy thoái & Sốc Cấu trúc GLP-1 (-45% EBIT) (EBIT 8,8%):** Giá hợp lý \$43,64 (-68,7%) - Cầu suy giảm mạnh (-15% doanh thu về \$83,50 tỷ), biên EBIT giảm 45% về 8,8% (NOPAT \$5,88 tỷ), bội số P/E lùi về 11,5x (-30%), trừ điều chỉnh nợ ròng -\$8,14 tỷ.

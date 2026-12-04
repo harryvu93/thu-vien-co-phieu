@@ -76,8 +76,14 @@ Cơ cấu quản trị của Equinor mang đậm nét Bắc Âu: mức lương t
 - **#5 Suy giảm sản lượng tự nhiên tại các mỏ trưởng thành Biển Bắc (Trữ lượng & Vận hành, P:3/5, I:3/5):** Johan Sverdrup và Troll bước vào giai đoạn trung - hậu kỳ; mọi sự cố bảo dưỡng ngoài kế hoạch đều ảnh hưởng ngay đến tổng sản lượng 2,17 triệu boe/ngày. *Giám sát:* Thăm dò cận biên tích cực (Rav Beta), gia hạn giàn Deepsea Atlantic và bù đắp từ mỏ Bacalhau (Brazil) đạt đỉnh sản lượng.
 - **#6 Định giá bão hòa sau nhịp tăng +80% từ đáy 52 tuần (Định giá & Dòng tiền, P:3/5, I:3/5):** Thị giá \$40,16 đã chạm sát mục tiêu Phố Wall (\$41,16) và P/B 4,25x; các quỹ lớn như Goldman Sachs (-30%), Renaissance (-33%) đã chốt lời trong Q3/26. *Giám sát:* Hệ số Beta -0,658 giúp EQNR giữ giá trị phòng thủ tốt trong danh mục đa tài sản nếu cổ phiếu tăng trưởng giảm.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$120,57B (+1,5%) | Biên EBIT 28,0% | LN ròng \$20,26B | EPS \$8,57 | FCF/cp \$7,71
+- **FY2027E (Base):** Doanh thu \$122,38B (+1,5%) | Biên EBIT 28,0% | LN ròng \$20,56B | EPS \$8,83 | FCF/cp \$7,95
+- **FY2028E (Base):** Doanh thu \$124,21B (+1,5%) | Biên EBIT 28,0% | LN ròng \$20,87B | EPS \$9,10 | FCF/cp \$8,19
+- **FY2029E (Base):** Doanh thu \$126,08B (+1,5%) | Biên EBIT 28,0% | LN ròng \$21,18B | EPS \$9,38 | FCF/cp \$8,44
+- **FY2030E (Base):** Doanh thu \$127,97B (+1,5%) | Biên EBIT 28,0% | LN ròng \$21,50B | EPS \$9,66 | FCF/cp \$8,70
+- **Định giá Ngược 2030 tại \$39,60:** Cần giá 2030 đạt \$57,99 (P/E 8,3x, EPS \$7,00, LN \$15,58B vs Base \$21,50B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 72% mức dự phóng Base Case (\$21,50B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Khí TTF Bình thường hóa \$11 - \$14, Brent \$68) (EBIT 28,0%):** Giá hợp lý \$40,65 (+1,2%) - Doanh thu giữ nền \$120,57B, giá khí hạ nhiệt từ đỉnh Q3 kéo biên EBIT từ 32,1% về 28,0%, thuế hỗn hợp 68% -> NOPAT \$10,80B; EV/NOPAT 9,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.
 - **Tầng 2 - Làn sóng LNG 2027 - 2028 (Khí \$8/mmbtu, Brent \$60) (EBIT 22,0%):** Giá hợp lý \$25,37 (-36,8%) - Doanh thu lùi -10% về \$108,50B, biên EBIT nén về 22,0%, thuế 68% -> NOPAT \$7,64B; bội số thu hẹp về 8,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.
 - **Tầng 3 - Sốc Nhu cầu EU & Giảm giá trị Mảng PWR (-47% EBIT) (EBIT 17,0%):** Giá hợp lý \$14,82 (-63,1%) - Suy thoái công nghiệp đẩy doanh thu về \$95,00B, biên EBIT hạ về 17,0%, thuế 68% -> NOPAT \$5,17B; bội số phòng thủ 7,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.

@@ -75,8 +75,14 @@ Cơ cấu lãnh đạo đứng đầu bởi Đồng sáng lập/Chủ tịch/CEO
 - **#5 Cạnh tranh từ AI-native CRM và đối thủ linh hoạt (HubSpot, ServiceNow) (Cạnh tranh Ngành, P:3/5, I:3/5):** ServiceNow (+20,5% YoY) và các nền tảng AI-native lấn sân mạnh sang mảng dịch vụ khách hàng (CSM) và tự động hóa quy trình doanh nghiệp. *Giám sát:* Khóa chặt khách hàng nhờ chiều sâu dữ liệu lịch sử CRM và mạng lưới tích hợp Data 360 + Informatica.
 - **#6 Nhạy cảm chu kỳ tuyển dụng doanh nghiệp & Lãi suất dài hạn (Vĩ mô, P:3/5, I:3/5):** Ngân sách mở rộng phần mềm bán hàng phụ thuộc chu kỳ tăng trưởng doanh nghiệp, trong khi nợ \$42,4 tỷ khiến CRM nhạy hơn với chi phí tái cấp vốn. *Giám sát:* Hơn 95% doanh thu là Subscription & Support đa năm với tổng RPO lên tới \$65,3 tỷ (+10% YoY).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$43,94B (+9,5%) | Biên EBIT 22,5% | LN ròng \$8,11B | EPS \$9,85 | FCF/cp \$8,87
+- **FY2027E (Base):** Doanh thu \$47,53B (+8,2%) | Biên EBIT 22,5% | LN ròng \$8,77B | EPS \$10,82 | FCF/cp \$9,73
+- **FY2028E (Base):** Doanh thu \$50,77B (+6,8%) | Biên EBIT 22,5% | LN ròng \$9,37B | EPS \$11,73 | FCF/cp \$10,56
+- **FY2029E (Base):** Doanh thu \$53,55B (+5,5%) | Biên EBIT 22,5% | LN ròng \$9,88B | EPS \$12,56 | FCF/cp \$11,31
+- **FY2030E (Base):** Doanh thu \$55,84B (+4,3%) | Biên EBIT 22,5% | LN ròng \$10,30B | EPS \$13,30 | FCF/cp \$11,97
+- **Định giá Ngược 2030 tại \$187,51:** Cần giá 2030 đạt \$274,53 (P/E 13,8x, EPS \$19,89, LN \$15,41B vs Base \$10,30B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 22,5%):** Giá hợp lý \$214,13 (+19,6%) - DT đạt \$46,33B (trung vị guidance FY27), biên EBIT GAAP 22,5% (non-GAAP 34,3%, FCF chuẩn hóa ~\$14,8B). Áp dụng EV/FCF 14,0x trừ \$30,97B nợ ròng trên 823M CP.
 - **Tầng 2 - Sốc Chậm cRPO & Nén Biên (-25% EBIT) (EBIT 16,9%):** Giá hợp lý \$117,47 (-34,4%) - DT giảm -6% về \$43,55B do hết lực đẩy M&A, biên EBIT GAAP nén 25% về 16,9% (FCF lùi về ~\$11,1B), bội số EV/FCF nén về 11,5x trừ \$30,97B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Rủi ro Đòn bẩy (-45% EBIT) (EBIT 12,4%):** Giá hợp lý \$59,57 (-66,7%) - Cú sốc cầu (-15% DT về \$39,38B), biên EBIT GAAP lùi 45% về 12,4% (FCF về ~\$8,0B), bội số EV/FCF phòng thủ 10,0x trừ \$30,97B nợ ròng.

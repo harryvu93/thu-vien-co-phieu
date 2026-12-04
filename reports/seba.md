@@ -77,8 +77,14 @@ Tín hiệu quản trị nổi bật nhất cuối năm 2026 là cuộc chuyển
 - **#5 Chất lượng Tín dụng Doanh nghiệp Lớn & BĐS Thương mại (CRE) (Tín dụng, P:2/5, I:4/5):** Danh mục tập trung cao vào tập đoàn công nghiệp Bắc Âu, Đức và CRE; suy thoái sản xuất châu Âu hoặc thuế quan toàn cầu có thể làm tăng nợ xấu giai đoạn 2027. *Giám sát:* Tài trợ chọn lọc vào các tập đoàn hàng đầu hệ sinh thái Wallenberg và hạ tầng năng lượng/AI có dòng tiền tốt giúp giữ tổn thất tín dụng thấp.
 - **#6 Áp lực Nén Biên Lãi Ròng (NIM) khi Cạnh tranh Huy động Tăng (Biên lợi nhuận, P:3/5, I:3/5):** Doanh thu TTM đi ngang (-0,1% YoY) và lợi nhuận TTM -0,5% YoY khi biên lãi tiền gửi doanh nghiệp/bán lẻ chuẩn hóa so với đỉnh 2023-2024. *Giám sát:* Lãi suất Riksbank tăng lên 2,00% tháng 11/2026 hỗ trợ ổn định NII (10.881 MSEK Q3/26) tốt hơn kịch bản lãi suất thấp.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 74,52B SEK (+3,0%) | Biên EBIT 52,9% | LN ròng 31,14B SEK | EPS 16,22 SEK | FCF/cp 14,60 SEK
+- **FY2027E (Base):** Doanh thu 76,68B SEK (+2,9%) | Biên EBIT 51,9% | LN ròng 31,44B SEK | EPS 16,13 SEK | FCF/cp 14,52 SEK
+- **FY2028E (Base):** Doanh thu 78,83B SEK (+2,8%) | Biên EBIT 50,9% | LN ròng 31,70B SEK | EPS 16,03 SEK | FCF/cp 14,42 SEK
+- **FY2029E (Base):** Doanh thu 80,96B SEK (+2,7%) | Biên EBIT 49,9% | LN ròng 31,91B SEK | EPS 15,90 SEK | FCF/cp 14,31 SEK
+- **FY2030E (Base):** Doanh thu 83,07B SEK (+2,6%) | Biên EBIT 48,9% | LN ròng 32,09B SEK | EPS 15,75 SEK | FCF/cp 14,17 SEK
+- **Định giá Ngược 2030 tại 210,70 SEK:** Cần giá 2030 đạt 308,49 SEK (P/E 12,9x, EPS 23,95 SEK, LN 48,80B SEK vs Base 32,09B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +52% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case 2026-27) (EBIT 52,9%):** Giá hợp lý 227,10 SEK (+7,6%) - Doanh thu nền 74,52 tỷ SEK, biên EBIT chuẩn hóa 52,9%, thuế 21,0% (NOPAT 31,14 tỷ SEK), P/E mục tiêu 14,0x (Net Cash = 0,0) trên 1.919,86 triệu CP.
 - **Tầng 2 - Sốc FICC Trầm lắng & Nén NIM (-18% EBIT) (EBIT 43,4%):** Giá hợp lý 150,69 SEK (-28,6%) - Doanh thu giảm -4% về 71,54 tỷ SEK do IB/FICC nguội lạnh, trích lập tín dụng bình thường hóa làm biên EBIT giảm 18% về 43,4% (NOPAT 24,53 tỷ SEK), P/E nén về 11,8x.
 - **Tầng 3 - Suy thoái Công nghiệp Bắc Âu & Cú sốc Baltic (-32% EBIT) (EBIT 36,0%):** Giá hợp lý 95,13 SEK (-54,9%) - Khủng hoảng tín dụng doanh nghiệp/CRE hoặc căng thẳng Baltic làm doanh thu giảm -12% về 65,58 tỷ SEK, biên EBIT giảm 32% về 36,0% (NOPAT 18,65 tỷ SEK), P/E phòng thủ 9,8x.

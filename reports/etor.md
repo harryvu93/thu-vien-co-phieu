@@ -75,8 +75,14 @@ eToro do anh em nhà sáng lập Jonathan Alexander Assia (Chủ tịch & CEO, 4
 - **#5 Rủi ro Địa chính trị Trung Đông (Trụ sở Israel) (Địa chính trị, P:3/5, I:3/5):** Trụ sở chính tại Bnei Brak, Israel (1.520 nhân sự) thường khiến các quỹ toàn cầu áp dụng mức chiết khấu rủi ro quốc gia cao hơn đối thủ Mỹ/Anh. *Giám sát:* Hạ tầng vận hành, giấy phép và dòng tiền phân tán tại Anh (FCA), EU (CySEC), Úc (ASIC) và Mỹ (FINRA/SEC).
 - **#6 Rủi ro Tích hợp M&A (Zengo, Bit2C, TradeZero) & Chuẩn quảng bá CFD (Vận hành & Tuân thủ, P:2/5, I:3/5):** Tích hợp 3 thương vụ M&A trong 2026 - 2027 cùng quy định ngày càng chặt về quảng bá CFD/crypto tại EU (MiCA) và Anh (FCA) có thể làm tăng chi phí CAC. *Giám sát:* Nắm giữ \$881,3M tiền mặt so với chỉ \$33,0M nợ vay đảm bảo dư địa tài chính tuyệt đối.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$9,35B (+3,0%) | Biên EBIT 2,3% | LN ròng \$172,0M | EPS \$2,58 | FCF/cp \$2,32
+- **FY2027E (Base):** Doanh thu \$9,62B (+2,9%) | Biên EBIT 4,8% | LN ròng \$369,5M | EPS \$5,45 | FCF/cp \$4,90
+- **FY2028E (Base):** Doanh thu \$9,89B (+2,8%) | Biên EBIT 7,3% | LN ròng \$577,6M | EPS \$8,39 | FCF/cp \$7,55
+- **FY2029E (Base):** Doanh thu \$10,16B (+2,7%) | Biên EBIT 9,8% | LN ròng \$796,4M | EPS \$11,40 | FCF/cp \$10,26
+- **FY2030E (Base):** Doanh thu \$10,42B (+2,6%) | Biên EBIT 12,3% | LN ròng \$1,03B | EPS \$14,46 | FCF/cp \$13,02
+- **Định giá Ngược 2030 tại \$18,62:** Cần giá 2030 đạt \$27,26 (P/E 10,1x, EPS \$2,69, LN \$191,0M vs Base \$1,03B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 19% mức dự phóng Base Case (\$1,03B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 2,3%):** Giá hợp lý \$28,43 (+52,7%) - Doanh thu GAAP \$9,35B tăng trưởng +3,0%/năm, biên EBIT bình thường hóa 2,3% (~\$215M EBIT), thuế 20%, P/E 11,0x, WACC 11,0% (net_cash_b=0,0 theo chuẩn Tài chính).
 - **Tầng 2 - Kéo dài Trầm lắng Crypto & Hạ Lãi suất (-30% EBIT) (EBIT 1,6%):** Giá hợp lý \$15,06 (-19,1%) - Doanh thu GAAP lùi về \$8,50B (+1,5% CAGR), Net Contribution giảm do lãi suất hạ, biên EBIT về 1,6% (~\$136M EBIT), P/E 9,5x, WACC 12,0%.
 - **Tầng 3 - Đóng băng Giao dịch Bán lẻ Toàn cầu (-57% EBIT) (EBIT 1,0%):** Giá hợp lý \$6,95 (-62,7%) - Thị trường gấu đa tài sản làm doanh thu GAAP thu hẹp về \$7,50B (0% CAGR), biên EBIT nén về 1,0% (~\$75M EBIT, thấp hơn cả tốc độ Q3 hàng năm hóa), P/E 8,0x, WACC 13,0%.

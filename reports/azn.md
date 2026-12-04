@@ -79,8 +79,14 @@ Quản trị doanh nghiệp ổn định và giàu kinh nghiệm chuyên môn: C
 - **#5 Thất bại Thử nghiệm Lâm sàng Phase III & Cạnh tranh ADC/GLP-1 (R&D & Cạnh tranh, P:2/5, I:4/5):** Kỳ vọng vào đường ống thuốc \$20 tỷ và thuốc béo phì đường uống (CSPC) rất cao; cạnh tranh từ Merck, LLY, NVO ngày càng gắt. *Giám sát:* Đa dạng hóa với 12 Phase III tích cực trong năm 2026 và chia sẻ rủi ro phát triển cùng Daiichi Sankyo, CSPC.
 - **#6 Rủi ro Thuế quan Nhập khẩu Dược phẩm Mỹ & Tỷ giá (Vĩ mô & Chuỗi cung ứng, P:3/5, I:3/5):** Mỹ chiếm 42,2% doanh thu (\$19,8B 9M); chính sách thuế quan hoặc biến động GBP/EUR/CNY tác động trực tiếp đến biên EBIT. *Giám sát:* Đầu tư sản xuất nội địa tại Mỹ và cân bằng doanh thu toàn cầu (57,8% ngoài Mỹ).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$62,38B (+8,0%) | Biên EBIT 26,5% | LN ròng \$13,22B | EPS \$8,53 | FCF/cp \$7,67
+- **FY2027E (Base):** Doanh thu \$66,72B (+7,0%) | Biên EBIT 26,5% | LN ròng \$14,14B | EPS \$9,26 | FCF/cp \$8,33
+- **FY2028E (Base):** Doanh thu \$70,67B (+5,9%) | Biên EBIT 26,5% | LN ròng \$14,98B | EPS \$9,96 | FCF/cp \$8,96
+- **FY2029E (Base):** Doanh thu \$74,12B (+4,9%) | Biên EBIT 26,5% | LN ròng \$15,71B | EPS \$10,60 | FCF/cp \$9,54
+- **FY2030E (Base):** Doanh thu \$77,04B (+3,9%) | Biên EBIT 26,5% | LN ròng \$16,33B | EPS \$11,19 | FCF/cp \$10,07
+- **Định giá Ngược 2030 tại \$190,50:** Cần giá 2030 đạt \$278,91 (P/E 17,0x, EPS \$16,39, LN \$23,92B vs Base \$16,33B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 26,5%):** Giá hợp lý \$208,71 (+11,9%) - Doanh thu FY27E tăng +8,0% lên \$67,37B nhờ Ung thư học và Alexion; biên EBIT giữ ở 26,5% (NOPAT \$14,28B sau thuế 20%); bội số EV/NOPAT 24,5x trừ nợ ròng \$26,16B trên 1.550,92M cp.
 - **Tầng 2 - Sốc Farxiga LOE Nặng & Thuế quan / VBP Trung Quốc (EBIT 22,5%):** Giá hợp lý \$149,25 (-20,0%) - CVRM giảm sâu hơn dự kiến kèm thuế quan Mỹ kéo tăng trưởng doanh thu FY27E xuống còn +2,0% (\$63,63B) và biên EBIT lùi 400 bps về 22,5% (NOPAT \$11,45B); EV/NOPAT nén về 22,5x trừ nợ ròng \$26,16B.
 - **Tầng 3 - Thất bại Phase III Trọng điểm & Áp giá IRA Sâu (EBIT 19,0%):** Giá hợp lý \$96,79 (-48,1%) - Kết hợp suy giảm doanh thu -4,6% về \$59,50B do mất độc quyền nhanh + thất bại lâm sàng ADC/oral GLP-1, biên EBIT nén về 19,0% (NOPAT \$9,04B); EV/NOPAT phòng thủ 19,5x trừ nợ ròng \$26,16B.

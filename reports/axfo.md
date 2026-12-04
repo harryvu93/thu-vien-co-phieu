@@ -76,8 +76,14 @@ Cấu trúc quản trị Axfood minh bạch theo chuẩn Bắc Âu với một h
 - **#5 Rủi ro Duy trì Lãi Bền vững tại City Gross (-2,9% DT Q3/26) (M&A & Tích hợp, P:3/5, I:3/5):** Dù vừa có lãi +23M SEK nhờ cắt giảm chi phí và đóng cửa hàng kém hiệu quả, doanh số City Gross vẫn giảm -2,9% YoY và biên mới đạt 1,1%. *Giám sát:* Áp dụng hoàn toàn hệ thống mua hàng Dagab và công thức vận hành bán lẻ của Axfood.
 - **#6 Suy yếu Mảng Bán buôn Nhà hàng Snabbgross & Chi phí Nhiên liệu Dagab (Vĩ mô & Vận hành, P:3/5, I:2/5):** Biên EBIT Snabbgross lùi từ 6,3% về 5,1% do sức cầu ăn uống ngoài gia đình yếu, còn chi phí vận tải của Dagab nhạy với giá nhiên liệu. *Giám sát:* Hạ CapEx 2026 về 2,0 - 2,1 tỷ SEK và tối ưu tuyến giao nhận từ trung tâm Bålsta.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 90,34B SEK (+3,5%) | Biên EBIT 4,5% | LN ròng 3,21B SEK | EPS 14,88 SEK | FCF/cp 13,39 SEK
+- **FY2027E (Base):** Doanh thu 93,27B SEK (+3,2%) | Biên EBIT 6,9% | LN ròng 5,07B SEK | EPS 23,46 SEK | FCF/cp 21,12 SEK
+- **FY2028E (Base):** Doanh thu 96,05B SEK (+3,0%) | Biên EBIT 9,2% | LN ròng 7,02B SEK | EPS 32,51 SEK | FCF/cp 29,26 SEK
+- **FY2029E (Base):** Doanh thu 98,66B SEK (+2,7%) | Biên EBIT 11,6% | LN ròng 9,06B SEK | EPS 41,97 SEK | FCF/cp 37,77 SEK
+- **FY2030E (Base):** Doanh thu 101,11B SEK (+2,5%) | Biên EBIT 14,0% | LN ròng 11,18B SEK | EPS 51,80 SEK | FCF/cp 46,62 SEK
+- **Định giá Ngược 2030 tại 279,60 SEK:** Cần giá 2030 đạt 409,36 SEK (P/E 19,8x, EPS 20,70 SEK, LN 4,47B SEK vs Base 11,18B SEK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 40% mức dự phóng Base Case (11,18B SEK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E City Gross Hòa vốn) (EBIT 4,8%):** Giá hợp lý 278,85 SEK (+1,3%) - Doanh thu FY27E tăng +3,5% lên 93,50 tỷ SEK, City Gross có lãi và hiệu suất Bålsta nâng biên EBIT lên 4,8%, thuế 21,0% (NOPAT 3,546 tỷ SEK), P/E mục tiêu 21,5x trừ nợ ròng IFRS 16 (-16,03 tỷ SEK) trên 215,88M CP.
 - **Tầng 2 - Sốc Giảm phát Thực phẩm & Cạnh tranh Giá (-17% Biên EBIT) (EBIT 4,0%):** Giá hợp lý 179,78 SEK (-34,7%) - Giảm phát thực phẩm và chiến tranh giá với ICA/Lidl kéo doanh thu giảm nhẹ về 89,00 tỷ SEK, biên EBIT lùi về 4,0% (NOPAT 2,812 tỷ SEK), P/E nén về 19,5x trừ nợ ròng 16,03 tỷ SEK.
 - **Tầng 3 - Chiến tranh Giá Toàn diện & City Gross Tái lỗ (-29% Biên EBIT) (EBIT 3,4%):** Giá hợp lý 110,82 SEK (-59,8%) - Lidl mở rộng mạnh ép biên gộp xuống dưới 13,5%, City Gross quay lại lỗ kéo doanh thu về 85,00 tỷ SEK và biên EBIT xuống 3,4% (NOPAT 2,283 tỷ SEK), P/E phòng thủ 17,5x trừ nợ ròng 16,03 tỷ SEK.

@@ -76,8 +76,14 @@ Phân ngành Chip AI Tùy biến (Custom ASIC/XPU) và Mạng Trung tâm Dữ li
 - **#5 Khoản phải thu & Tồn kho Tăng Nhanh (+111% YoY) + Nợ \$59,4B (Bảng Cân đối & Dòng tiền, P:3/5, I:3/5):** Phải thu \$13,71 tỷ tăng nhanh hơn doanh thu (+85,5%) và tổng nợ \$59,42 tỷ vẫn đòi hỏi quản trị vốn lưu động chặt chẽ. *Giám sát:* Tiền mặt \$23,98 tỷ, Current Ratio 2,50x và OCF >\$14B/quý giúp trả nợ ròng cực nhanh.
 - **#6 Rủi ro Kế nhiệm CEO Hock Tan (73 tuổi) & Cạnh tranh Ethernet AI (Quản trị & Cạnh tranh, P:2/5, I:4/5):** Nvidia Spectrum-X cạnh tranh mạng Ethernet AI trong khi kế hoạch kế nhiệm ông Hock Tan chưa công bố người thay thế chính thức. *Giám sát:* Gói giữ chân Hock Tan đến FY2030 và bộ máy lãnh đạo bán dẫn kỳ cựu đứng đầu bởi Tiến sĩ Charlie Kawwas.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$89,10B (+24,0%) | Biên EBIT 49,0% | LN ròng \$37,55B | EPS \$7,87 | FCF/cp \$7,08
+- **FY2027E (Base):** Doanh thu \$106,78B (+19,8%) | Biên EBIT 48,0% | LN ròng \$44,08B | EPS \$9,37 | FCF/cp \$8,44
+- **FY2028E (Base):** Doanh thu \$123,52B (+15,7%) | Biên EBIT 47,0% | LN ròng \$49,93B | EPS \$10,78 | FCF/cp \$9,70
+- **FY2029E (Base):** Doanh thu \$137,75B (+11,5%) | Biên EBIT 46,0% | LN ròng \$54,49B | EPS \$11,95 | FCF/cp \$10,75
+- **FY2030E (Base):** Doanh thu \$148,46B (+7,8%) | Biên EBIT 45,0% | LN ròng \$57,45B | EPS \$12,79 | FCF/cp \$11,51
+- **Định giá Ngược 2030 tại \$313,35:** Cần giá 2030 đạt \$458,78 (P/E 22,1x, EPS \$20,78, LN \$93,37B vs Base \$57,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 51,0%):** Giá hợp lý \$365,61 (+6,7%) - Doanh thu FY27E đạt \$145,0B (bảo thủ hơn lộ trình \$115B AI + \$40B phần mềm/Non-AI) với biên EBIT 51,0% và thuế 14,0% (NOPAT \$63,60B); áp dụng 28,0x EV/NOPAT trừ nợ ròng \$35,44B trên 4.773,6M cp.
 - **Tầng 2 - Sốc Mất 1 Khách hàng XPU & Chậm VMware (EBIT 43,0%):** Giá hợp lý \$170,75 (-50,2%) - Mất một phần đơn hàng Google/OpenAI kéo doanh thu FY27E về \$115,0B và biên EBIT lùi 800 bps về 43,0% (NOPAT \$42,53B); bội số nén về 20,0x EV/NOPAT trừ nợ ròng \$35,44B.
 - **Tầng 3 - Đóng băng AI CapEx Toàn cầu (EBIT 35,0%):** Giá hợp lý \$77,70 (-77,3%) - Hyperscaler cắt giảm CapEx kéo doanh thu lùi về \$90,0B (ngang mức TTM hiện tại), biên EBIT nén về 35,0% (NOPAT \$27,09B); bội số phòng thủ 15,0x trừ nợ ròng \$35,44B.

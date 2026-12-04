@@ -75,8 +75,14 @@ Bộ máy quản trị cấp cao kết hợp kinh nghiệm điều hành toàn c
 - **#5 Biến động nguồn cung tài xế, giá nhiên liệu & Chu kỳ tiêu dùng (Vĩ mô & Chi phí, P:3/5, I:3/5):** Giá xăng dầu tăng cao làm giảm nguồn cung tài xế quốc tế (từng xảy ra trong Q3/2026), trong khi suy thoái kinh tế sẽ nén tần suất đặt món Delivery và di chuyển sân bay. *Giám sát:* Tối ưu hóa thuật toán định giá động (dynamic pricing) và ưu đãi tài xế chạy xe điện (EV) để giảm độ nhạy với giá xăng.
 - **#6 Xói mòn mô hình nhẹ tài sản do cam kết vốn \$10B vào AV (Phân bổ Vốn, P:2/5, I:4/5):** Nếu buộc phải tài trợ mua đội xe tự lái hoặc bảo lãnh doanh thu tối thiểu cho đối tác AV, CapEx có thể bật tăng mạnh từ mức 0,56% doanh thu hiện tại. *Giám sát:* Ưu tiên cấu trúc hợp tác chia sẻ doanh thu và huy động vốn đối tác tài chính/quỹ hạ tầng thay vì ôm toàn bộ tài sản cố định lên bảng CĐKT Uber.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$56,53B (+12,0%) | Biên EBIT 15,5% | LN ròng \$7,18B | EPS \$3,52 | FCF/cp \$3,17
+- **FY2027E (Base):** Doanh thu \$62,30B (+10,2%) | Biên EBIT 15,5% | LN ròng \$7,92B | EPS \$3,94 | FCF/cp \$3,54
+- **FY2028E (Base):** Doanh thu \$67,53B (+8,4%) | Biên EBIT 15,5% | LN ròng \$8,58B | EPS \$4,33 | FCF/cp \$3,90
+- **FY2029E (Base):** Doanh thu \$71,99B (+6,6%) | Biên EBIT 15,5% | LN ròng \$9,15B | EPS \$4,69 | FCF/cp \$4,22
+- **FY2030E (Base):** Doanh thu \$75,57B (+5,0%) | Biên EBIT 15,5% | LN ròng \$9,61B | EPS \$5,00 | FCF/cp \$4,50
+- **Định giá Ngược 2030 tại \$66,03:** Cần giá 2030 đạt \$96,67 (P/E 17,5x, EPS \$5,53, LN \$10,63B vs Base \$9,61B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +11%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E Quy mô & Đòn bẩy) (EBIT 15,5%):** Giá hợp lý \$69,78 (+7,3%) - Doanh thu tăng +10% lên \$62,18B (GB +18%), biên EBIT cải thiện lên 15,5% (tương đương mức Non-GAAP Q3/2026), thuế 18%, bội số P/E 19x trừ \$7,67B nợ ròng.
 - **Tầng 2 - Cạnh tranh AV & Nén Biên (-25% EBIT) (EBIT 10,1%):** Giá hợp lý \$27,50 (-57,7%) - Waymo/Tesla lấy thị phần tại các thành phố lớn khiến doanh thu giảm -6% về \$53,14B, Uber tăng trợ giá/chi phí AV kéo biên EBIT giảm 25% về 10,1% (từ mức 13,5%), P/E nén về 14,5x.
 - **Tầng 3 - Suy thoái Vĩ mô & Sốc Cấu trúc (-45% EBIT) (EBIT 7,4%):** Giá hợp lý \$13,38 (-79,4%) - Suy thoái tiêu dùng (-15% doanh thu về \$48,05B) cộng gánh nặng tích hợp Delivery Hero kéo biên EBIT giảm 45% về 7,4%, thị trường định giá phòng thủ 12,0x P/E trừ \$7,67B nợ ròng.

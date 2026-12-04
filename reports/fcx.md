@@ -74,8 +74,14 @@ Phân ngành Khai thác Đồng (Copper Mining) là huyết mạch vật lý c�
 - **#5 Phình to Tồn kho (8,43 tỷ USD) & Thanh khoản Nhanh Yếu (Quick Ratio 0,79x) (Vốn Lưu Động, P:3/5, I:3/5):** Hàng tồn kho tăng lên 8,43 tỷ USD (+12,5% vs FY25) khiến Quick Ratio tụt dưới 1,0x, dễ gây hụt dòng tiền ngắn hạn nếu lịch xuất hàng tinh luyện chậm. *Giám sát:* Current Ratio vẫn ở mức an toàn 2,02x cùng 4,34 tỷ USD tiền mặt, và ~60.000 oz vàng hoãn Q3 sẽ được ghi nhận vào Q4/2026.
 - **#6 Biến động Giá Cổ phiếu Mạnh (Beta 1,373) & Dòng vốn Quỹ Đầu cơ (Thị trường, P:4/5, I:3/5):** Cổ phiếu vừa sụt -32,8% từ đỉnh 80,24 USD xuống 53,92 USD kèm hoạt động rút vốn của một số quỹ đầu cơ trong Q3/2026. *Giám sát:* Sự hậu thuẫn ổn định từ 89,03% định chế dài hạn (BlackRock, Vanguard, Capital Research +10,86%, Fisher AM).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$26,44B (+5,5%) | Biên EBIT 19,5% | LN ròng \$3,61B | EPS \$2,52 | FCF/cp \$2,26
+- **FY2027E (Base):** Doanh thu \$27,74B (+4,9%) | Biên EBIT 19,5% | LN ròng \$3,79B | EPS \$2,68 | FCF/cp \$2,41
+- **FY2028E (Base):** Doanh thu \$28,93B (+4,3%) | Biên EBIT 19,5% | LN ròng \$3,95B | EPS \$2,84 | FCF/cp \$2,55
+- **FY2029E (Base):** Doanh thu \$30,00B (+3,7%) | Biên EBIT 19,5% | LN ròng \$4,09B | EPS \$2,99 | FCF/cp \$2,69
+- **FY2030E (Base):** Doanh thu \$30,95B (+3,2%) | Biên EBIT 19,5% | LN ròng \$4,22B | EPS \$3,13 | FCF/cp \$2,81
+- **Định giá Ngược 2030 tại \$54,17:** Cần giá 2030 đạt \$79,31 (P/E 13,3x, EPS \$5,95, LN \$8,03B vs Base \$4,22B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +90% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Phục hồi Grasberg 80% (2027E Run-Rate) (EBIT 22,5%):** Giá hợp lý \$57,33 (+6,3%) - Doanh thu hồi phục lên 29,50 tỷ USD; biên EBIT điều chỉnh thuộc CĐ công ty mẹ đạt 22,5% (tương đương ~31% hợp nhất trước phần chia PTFI; NOPAT mẹ 4,65 tỷ USD); EV/NOPAT 19,0x trừ nợ ròng 6,02 tỷ USD trên 1.434,9M CP.
 - **Tầng 2 - Chậm Phục hồi Grasberg & Giá Đồng về \$4,30/lb (EBIT 18,0%):** Giá hợp lý \$36,15 (-33,0%) - Công suất Grasberg bị ghìm dưới 75% khiến doanh thu đi ngang 25,50 tỷ USD và C1 neo cao ép biên EBIT điều chỉnh về 18,0% (NOPAT mẹ 3,21 tỷ USD); bội số 18,0x trừ nợ ròng 6,02 tỷ USD.
 - **Tầng 3 - Suy thoái Công nghiệp Toàn cầu (Đồng < \$3,60/lb) (EBIT 13,5%):** Giá hợp lý \$19,52 (-63,8%) - Cầu đồng suy yếu kéo doanh thu về 22,50 tỷ USD; đòn bẩy chi phí C1 ép biên EBIT điều chỉnh về 13,5% (NOPAT mẹ 2,13 tỷ USD); bội số phòng thủ 16,0x trừ nợ ròng 6,02 tỷ USD.

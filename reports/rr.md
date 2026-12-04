@@ -75,8 +75,14 @@ Sự lột xác của Rolls-Royce gắn liền với dấu ấn quản trị k�
 - **#5 Rủi ro Kỹ thuật Độ bền Động cơ Thân rộng (Trent XWB-97 / 1000) (Kỹ thuật & Chuỗi cung ứng, P:2/5, I:5/5):** Mài mòn cánh tuabin sớm tại môi trường cát bụi Trung Đông từng gây tốn kém hàng tỷ GBP sửa chữa và làm hỏng uy tín hãng bay. *Giám sát:* Đã xóa sạch tình trạng AoG trong năm 2026 và đầu tư mạnh vào cánh tuabin thế hệ mới Phase 1/Phase 2.
 - **#6 Biến động Tỷ giá GBP/USD & Thời gian Thương mại hóa Lâu dài của SMR (Tài chính & Công nghệ, P:3/5, I:3/5):** Doanh thu hàng không chủ yếu bằng USD trong khi chi phí/báo cáo bằng GBP; SMR dù có doanh thu GBE-N/CEZ vẫn cần nhiều năm mới đóng góp FCF lớn. *Giám sát:* Chính sách phòng ngừa tỷ giá (FX hedge book) nhiều năm và tách dần dòng vốn đối tác cho dự án SMR.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 23,16B GBP (+10,5%) | Biên EBIT 20,5% | LN ròng 3,70B GBP | EPS 45,38 GBp | FCF/cp 40,84 GBp
+- **FY2027E (Base):** Doanh thu 25,24B GBP (+9,0%) | Biên EBIT 20,5% | LN ròng 4,04B GBP | EPS 50,22 GBp | FCF/cp 45,20 GBp
+- **FY2028E (Base):** Doanh thu 27,14B GBP (+7,5%) | Biên EBIT 20,5% | LN ròng 4,34B GBP | EPS 54,81 GBp | FCF/cp 49,33 GBp
+- **FY2029E (Base):** Doanh thu 28,77B GBP (+6,0%) | Biên EBIT 20,5% | LN ròng 4,60B GBP | EPS 58,98 GBp | FCF/cp 53,08 GBp
+- **FY2030E (Base):** Doanh thu 30,10B GBP (+4,7%) | Biên EBIT 20,5% | LN ròng 4,81B GBP | EPS 62,66 GBp | FCF/cp 56,40 GBp
+- **Định giá Ngược 2030 tại 1.407,4 GBp:** Cần giá 2030 đạt 2.060,6 GBp (P/E 24,8x, EPS 82,95 GBp, LN 6,37B GBP vs Base 4,81B GBP). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +32% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E EFH >115% & Power Systems AI) (EBIT 20,5%):** Giá hợp lý 1.580,3 GBp (+10,9%) - Doanh thu FY27E tăng +10,5% lên £25,59B nhờ Power Systems (£8,6B backlog) và Civil Aerospace; biên EBIT giữ 20,5% (thuế 22,0%, NOPAT £4,09B); EV/NOPAT 31,0x cộng +£2,11B tiền mặt ròng trên 8.160,24M cp (x100 GBp).
 - **Tầng 2 - Hạ nhiệt EFH & Điều chỉnh Giả định LTSA / Power Systems (EBIT 17,5%):** Giá hợp lý 1.049,4 GBp (-26,3%) - Lưu lượng bay đường dài chững lại và hết phần thuận lợi LTSA catch-ups kéo doanh thu về £23,00B, biên EBIT lùi về 17,5% (NOPAT £3,14B); EV/NOPAT nén về 26,6x cộng +£2,11B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Sự cố Tuabin Mới (EBIT 14,0%):** Giá hợp lý 614,7 GBp (-56,9%) - Cú sốc du lịch đường dài kết hợp lỗi bảo dưỡng mới trên dòng Trent kéo doanh thu xuống £20,00B, biên EBIT 14,0% (NOPAT £2,18B); EV/NOPAT phòng thủ 22,0x cộng +£2,11B tiền mặt ròng.

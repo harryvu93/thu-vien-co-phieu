@@ -77,8 +77,14 @@ Cấu trúc quản trị hai tầng kiểu Đức (Vorstand và Aufsichtsrat) c�
 - **#5 Ách tắc Chuỗi cung ứng Thép kỹ thuật điện & Thiếu nhân lực (Chuỗi cung ứng & CapEx, P:3/5, I:3/5):** Tăng trưởng doanh thu guidance +14% - 16% FY27 đòi hỏi nâng công suất nhà máy liên tục (CapEx 1,97 tỷ EUR ở FY26) và đối mặt chi phí năng lượng/nhân công cao tại Đức. *Giám sát:* Đầu tư tự động hóa sản xuất máy biến áp/HVDC và tối ưu phân bổ nhà máy ngoài Đức.
 - **#6 Biến động Thị giá Beta 1,865 & Chiết khấu Sàn Châu Âu (Thị trường & Định giá, P:4/5, I:3/5):** ENR.DE vừa giảm -30,4% từ đỉnh 191,66 EUR và có thể tiếp tục chịu định giá chiết khấu so với GE Vernova do dòng vốn tổ chức ưu tiên thị trường Mỹ. *Giám sát:* Triển khai gói buyback mở rộng 9 tỷ EUR đến 2030 và cổ tức 2,30 EUR/cp tạo lực đỡ trực tiếp cho EPS và giá sàn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 44,24B EUR (+11,0%) | Biên EBIT 12,5% | LN ròng 4,09B EUR | EPS €4,81 | FCF/cp €4,33
+- **FY2027E (Base):** Doanh thu 48,35B EUR (+9,3%) | Biên EBIT 12,5% | LN ròng 4,47B EUR | EPS €5,34 | FCF/cp €4,80
+- **FY2028E (Base):** Doanh thu 52,03B EUR (+7,6%) | Biên EBIT 12,5% | LN ròng 4,81B EUR | EPS €5,83 | FCF/cp €5,25
+- **FY2029E (Base):** Doanh thu 55,10B EUR (+5,9%) | Biên EBIT 12,5% | LN ròng 5,10B EUR | EPS €6,27 | FCF/cp €5,64
+- **FY2030E (Base):** Doanh thu 57,51B EUR (+4,4%) | Biên EBIT 12,5% | LN ròng 5,32B EUR | EPS €6,64 | FCF/cp €5,98
+- **Định giá Ngược 2030 tại €129,74:** Cần giá 2030 đạt €189,95 (P/E 16,6x, EPS €11,47, LN 9,19B EUR vs Base 5,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Thận trọng) (EBIT 12,5%):** Giá hợp lý 161,69 EUR (+21,2%) - Doanh thu tăng +11,0% lên 49,11 tỷ EUR (thấp hơn guidance 14% - 16%), biên EBIT đạt 12,5% (NOPAT 4,54 tỷ EUR sau thuế 26%), định giá EV/NOPAT 28,5x cộng Net Cash 8,18 tỷ EUR trên 850,85 triệu cp.
 - **Tầng 2 - Sốc Thuế quan Mỹ & Chững Đơn hàng Khí (EBIT 9,5%):** Giá hợp lý 99,88 EUR (-25,1%) - Doanh thu chỉ tăng +2,8% lên 45,50 tỷ EUR; chi phí thuế quan và Gamesa chậm hòa vốn kéo biên EBIT về 9,5% (NOPAT 3,20 tỷ EUR), bội số EV/NOPAT nén về 24,0x cộng Net Cash 8,18 tỷ EUR.
 - **Tầng 3 - Suy thoái Lưới điện & Tái lỗ Siemens Gamesa (EBIT 6,5%):** Giá hợp lý 59,26 EUR (-55,6%) - Đầu tư hạ tầng châu Âu suy giảm kèm lỗ bảo hành mới tại Gamesa đẩy doanh thu lùi về 40,00 tỷ EUR (-9,6% vs FY26), biên EBIT co về 6,5% (NOPAT 1,92 tỷ EUR), EV/NOPAT 22,0x cộng Net Cash 8,18 tỷ EUR.

@@ -76,8 +76,14 @@ Cơ cấu quản trị xoay quanh CEO Elon Musk (54 tuổi, nắm quyền biểu
 - **#5 Áp lực CapEx AI (~\$20B/năm) & Pha loãng SBC (Dòng tiền & Vốn, P:3/5, I:3/5):** Đầu tư cụm GPU AI, dây chuyền Cybercab và Optimus có thể đẩy FCF về âm như Q2/26 (-\$1,10B) nếu tiêu thụ xe chậm lại. *Giám sát:* Đã hạ kế hoạch CapEx 2026 từ >\$25B về ~\$20B và nắm giữ \$45,45 tỷ tiền mặt cùng \$30 tỷ tín dụng dự phòng.
 - **#6 Rủi ro Thuế quan Chuỗi cung ứng Pin & Năng lượng (Địa chính trị & Thuế, P:3/5, I:3/5):** Thuế quan lên cell pin LFP và linh kiện nhập khẩu đã gây điều chỉnh hoàn tiền làm doanh thu Energy Q3 giảm -16% YoY. *Giám sát:* Mở rộng sản xuất cell pin và lắp ráp Megapack nội địa tại Mỹ (Lathrop và Houston).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$103,57B (+16,0%) | Biên EBIT 8,5% | LN ròng \$7,22B | EPS \$1,83 | FCF/cp \$1,64
+- **FY2027E (Base):** Doanh thu \$117,55B (+13,5%) | Biên EBIT 8,5% | LN ròng \$8,19B | EPS \$2,07 | FCF/cp \$1,87
+- **FY2028E (Base):** Doanh thu \$130,48B (+11,0%) | Biên EBIT 8,5% | LN ròng \$9,09B | EPS \$2,30 | FCF/cp \$2,07
+- **FY2029E (Base):** Doanh thu \$141,57B (+8,5%) | Biên EBIT 8,5% | LN ròng \$9,87B | EPS \$2,50 | FCF/cp \$2,25
+- **FY2030E (Base):** Doanh thu \$150,42B (+6,2%) | Biên EBIT 8,5% | LN ròng \$10,48B | EPS \$2,65 | FCF/cp \$2,39
+- **Định giá Ngược 2030 tại \$411,25:** Cần giá 2030 đạt \$602,11 (P/E 35,0x, EPS \$17,20, LN \$68,00B vs Base \$10,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +549% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở SOTP (Ô tô/Energy chuẩn hóa + Quyền chọn AI từng phần) (EBIT 8,5%):** Giá hợp lý \$387,60 (-9,3%) - Doanh thu 2030E đạt \$187,5B (CAGR ~16% 4 năm), biên EBIT lõi 8,5%, thuế 18% -> NOPAT \$13,07B nhân 45,0x = \$588,1B; cộng quyền chọn Robotaxi/Optimus \$915,0B và tiền ròng \$29,0B trên 3.952,76M cp.
 - **Tầng 2 - Trễ Robotaxi 24 tháng & Chiến tranh giá EV kéo dài (EBIT 6,0%):** Giá hợp lý \$178,08 (-58,3%) - Doanh thu chuẩn hóa đạt \$148,0B, biên EBIT nén về 6,0%, thuế 18% -> NOPAT \$7,28B nhân 35,0x = \$254,9B; quyền chọn AI chiết khấu còn \$420,0B cộng \$29,0B tiền ròng trên 3.952,76M cp.
 - **Tầng 3 - Sốc NHTSA đình chỉ FSD & Xóa toàn bộ phần bù AI (EBIT 3,5%):** Giá hợp lý \$75,74 (-82,3%) - Doanh thu đi ngang \$100,0B, biên EBIT 3,5% (bằng TTM), thuế 18% -> NOPAT \$2,87B nhân 28,0x = \$80,4B; cộng định giá riêng mảng Megapack \$190,0B và \$29,0B tiền ròng (0 quyền chọn Robotaxi).

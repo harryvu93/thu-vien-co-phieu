@@ -78,8 +78,14 @@ Cơ cấu lãnh đạo của Caterpillar thể hiện tính kế thừa nội b�
 - **#5 Chu kỳ Đầu tư AI Data Center Chững lại (Rủi ro Hủy/Hoãn Backlog) (Nhu cầu Ngành, P:2/5, I:5/5):** Động cơ lớn và Solar Turbines (chiếm phần lớn cú nhảy backlog \$78B) gắn chặt với tiến độ trung tâm dữ liệu AI. *Giám sát:* Công suất kín tới 2029 - 2030 và ứng dụng đa ngành sang dầu khí, khai khoáng, điện lực truyền thống.
 - **#6 Tồn kho Nội bộ Tăng \$22,21B (+22,5% vs cuối FY25) & FX APAC (Vốn lưu động & FX, P:3/5, I:3/5):** Tồn kho tăng nhanh hấp thụ vốn lưu động (kéo FCF yfinance TTM về \$3,97B), trong khi đồng Yên yếu ép doanh số Châu Á (-2% YoY). *Giám sát:* Theo dõi chặt tỷ lệ tồn kho/doanh thu qua Q4 và giữ Current Ratio lành mạnh 1,42x.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$77,77B (+6,5%) | Biên EBIT 18,5% | LN ròng \$11,37B | EPS \$24,84 | FCF/cp \$22,36
+- **FY2027E (Base):** Doanh thu \$82,20B (+5,7%) | Biên EBIT 18,5% | LN ròng \$12,01B | EPS \$26,65 | FCF/cp \$23,99
+- **FY2028E (Base):** Doanh thu \$86,23B (+4,9%) | Biên EBIT 18,5% | LN ròng \$12,60B | EPS \$28,39 | FCF/cp \$25,55
+- **FY2029E (Base):** Doanh thu \$89,77B (+4,1%) | Biên EBIT 18,5% | LN ròng \$13,12B | EPS \$30,00 | FCF/cp \$27,00
+- **FY2030E (Base):** Doanh thu \$92,80B (+3,4%) | Biên EBIT 18,5% | LN ròng \$13,56B | EPS \$31,49 | FCF/cp \$28,34
+- **Định giá Ngược 2030 tại \$590,27:** Cần giá 2030 đạt \$864,22 (P/E 17,9x, EPS \$48,17, LN \$20,75B vs Base \$13,56B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa 2027E (AI Power bù Xây dựng) (EBIT 18,5%):** Giá hợp lý \$564,92 (-5,8%) - Doanh thu 2027E tăng +6,5% lên \$82,83B, biên EBIT bình thường hóa 18,5% (loại trừ hoàn thuế một lần), thuế 21% -> NOPAT \$12,11B; nhân 24,5x EV/NOPAT trừ nợ ròng hợp nhất \$38,10B trên 457,59M cp.
 - **Tầng 2 - Đại lý Xả tồn kho & Nén Bội số Chu kỳ về 19,5x (EBIT 15,5%):** Giá hợp lý \$300,29 (-49,9%) - Xây dựng/khai khoáng suy yếu kéo doanh thu về \$73,50B, thuế quan và cạnh tranh ép biên EBIT về 15,5%, thuế 21% -> NOPAT \$9,00B; nhân 19,5x trừ nợ ròng \$38,10B trên 457,59M cp.
 - **Tầng 3 - Suy thoái Vĩ mô Kép & Chậm Đầu tư Data Center (EBIT 12,5%):** Giá hợp lý \$123,91 (-79,3%) - Suy thoái toàn cầu kéo doanh thu lùi về \$64,00B, biên EBIT về 12,5%, thuế 21% -> NOPAT \$6,32B; bội số đáy chu kỳ 15,0x trừ nợ ròng \$38,10B trên 457,59M cp.

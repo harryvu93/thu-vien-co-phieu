@@ -75,8 +75,14 @@ Cơ cấu quản trị đại chúng lâu đời, ổn định và minh bạch d
 - **#5 MedTech Tăng trưởng Chậm (+2,5%) & Áp lực VBP Trung Quốc (Vận hành & Địa lý, P:3/5, I:3/5):** Mảng Phẫu thuật giảm -1,0% do chính sách đấu thầu VBP tại Trung Quốc; tăng trưởng quốc tế toàn tập đoàn chỉ đạt +1,5%. *Giám sát:* Shockwave, điện sinh lý, ACUVUE và màn thương mại hóa robot bàn mổ OTTAVA tại Mỹ từ 11/2026.
 - **#6 Pha loãng EPS & Rủi ro Lâm sàng từ Thương vụ Mới (Ollin, Firefly) (Chiến lược & R&D, P:3/5, I:3/5):** Chi phí mua lại tài sản làm EPS FY26 giảm ~\$0,90/cp từ deal Ollin sau cú sụt lãi ròng Q3 còn \$210M. *Giám sát:* Chia sẻ rủi ro phát triển OLN324 với Blackstone Life Sciences (\$750M) và danh mục R&D đa dạng.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$99,33B (+5,8%) | Biên EBIT 26,6% | LN ròng \$21,80B | EPS \$9,05 | FCF/cp \$8,15
+- **FY2027E (Base):** Doanh thu \$104,44B (+5,1%) | Biên EBIT 26,6% | LN ròng \$22,92B | EPS \$9,67 | FCF/cp \$8,70
+- **FY2028E (Base):** Doanh thu \$109,11B (+4,5%) | Biên EBIT 26,6% | LN ròng \$23,95B | EPS \$10,25 | FCF/cp \$9,23
+- **FY2029E (Base):** Doanh thu \$113,28B (+3,8%) | Biên EBIT 26,6% | LN ròng \$24,86B | EPS \$10,81 | FCF/cp \$9,73
+- **FY2030E (Base):** Doanh thu \$116,94B (+3,2%) | Biên EBIT 26,6% | LN ròng \$25,66B | EPS \$11,32 | FCF/cp \$10,19
+- **Định giá Ngược 2030 tại \$270,75:** Cần giá 2030 đạt \$396,41 (P/E 20,2x, EPS \$19,59, LN \$44,38B vs Base \$25,66B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 26,6%):** Giá hợp lý \$261,67 (-1,0%) - Doanh thu FY27E tăng +5,8% lên \$105,10B nhờ Darzalex, Tremfya và MedTech; biên EBIT phục hồi về 26,6%, thuế 17,5% (NOPAT \$23,06B); bội số EV/NOPAT 28,5x trừ nợ ròng \$27,42B trên 2.407,31M cp.
 - **Tầng 2 - Nén Biên MedTech & Chi phí Tích hợp M&A (EBIT 24,0%):** Giá hợp lý \$198,35 (-25,0%) - Doanh thu đi ngang \$100,00B do Stelara giảm nhanh hơn và VBP Trung Quốc kéo MedTech; biên EBIT giảm 260 bps về 24,0% (NOPAT \$19,80B); bội số nén về 25,5x trừ nợ ròng \$27,42B.
 - **Tầng 3 - Đổ vỡ Dàn xếp 95% Talc & Suy thoái Chuỗi cung ứng (EBIT 21,0%):** Giá hợp lý \$137,44 (-48,0%) - Áp lực kiện tụng Talc kéo dài kết hợp biên gộp MedTech co hẹp đẩy doanh thu về \$94,00B và biên EBIT về 21,0% (NOPAT \$16,29B); bội số phòng thủ 22,0x trừ nợ ròng \$27,42B.

@@ -73,8 +73,14 @@ Ban điều hành Aker BP gồm 8 lãnh đạo chuyên môn sâu do CEO Karl Joh
 - **#5 Đòn bẩy nợ ròng \$7,07 tỷ & Lạm phát chi phí điện/NOK (Bảng CĐKT & Chi phí, P:3/5, I:3/5):** Nợ vay \$9,67 tỷ (D/E 79,3%) neo cao từ đáy CapEx, trong khi đồng NOK mạnh và giá điện Na Uy đẩy OpEx Q3 lên \$9,0/boe. *Giám sát:* FCF 9M/2026 đã quay lại dương +\$2,13 tỷ và điểm uốn CapEx 2027 sẽ giúp giảm nợ ròng nhanh chóng.
 - **#6 Rủi ro suy giảm sản lượng tự nhiên các mỏ cũ & tỷ giá USD/NOK (Địa chất & Tiền tệ, P:3/5, I:3/5):** Doanh thu và cổ tức công bố bằng USD nhưng cổ phiếu giao dịch bằng NOK; đồng NOK tăng giá làm giảm lợi suất cổ tức quy đổi sang NOK. *Giám sát:* Phòng hộ tự nhiên qua liên kết giá dầu USD và duy trì thăm dò cận biên quanh các trung tâm Alvheim/Skarv.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$13,17B (+3,5%) | Biên EBIT 68,8% | LN ròng \$5,44B | EPS 95,59 NOK | FCF/cp 86,03 NOK
+- **FY2027E (Base):** Doanh thu \$13,58B (+3,1%) | Biên EBIT 67,8% | LN ròng \$5,52B | EPS 98,60 NOK | FCF/cp 88,74 NOK
+- **FY2028E (Base):** Doanh thu \$13,94B (+2,7%) | Biên EBIT 66,8% | LN ròng \$5,59B | EPS 101,29 NOK | FCF/cp 91,16 NOK
+- **FY2029E (Base):** Doanh thu \$14,27B (+2,3%) | Biên EBIT 65,8% | LN ròng \$5,63B | EPS 103,62 NOK | FCF/cp 93,26 NOK
+- **FY2030E (Base):** Doanh thu \$14,54B (+1,9%) | Biên EBIT 64,8% | LN ròng \$5,65B | EPS 105,61 NOK | FCF/cp 95,05 NOK
+- **Định giá Ngược 2030 tại 316,60 NOK:** Cần giá 2030 đạt 463,53 NOK (P/E 9,7x, EPS 47,98 NOK, LN \$2,57B vs Base \$5,65B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 45% mức dự phóng Base Case (\$5,65B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$68 - \$75, Yggdrasil Đúng hạn) (EBIT 68,8%):** Giá hợp lý 343,17 NOK (+6,8%) - Doanh thu giữ nền \$13,17B, biên EBIT 68,8%, thuế NCS 78% -> NOPAT \$1,99B; nhân P/E mục tiêu 10,5x trừ 20% nợ ròng (-\$1,41B, phản ánh vòng quay giảm nợ hậu 2027) trên 631,91M cp.
 - **Tầng 2 - Giá dầu Điều chỉnh (\$58 - \$62) & BP Bán lô thứ 2 (EBIT 55,0%):** Giá hợp lý 217,68 NOK (-32,2%) - Doanh thu giảm -9% về \$12,00B, đòn bẩy hoạt động ép biên EBIT về 55,0%, thuế 78% -> NOPAT \$1,45B; bội số nén còn 9,5x trừ 20% nợ ròng (-\$1,41B) trên 631,91M cp.
 - **Tầng 3 - Sốc Giá dầu <\$50 & Trễ Tiến độ Yggdrasil (EBIT 42,0%):** Giá hợp lý 111,61 NOK (-65,3%) - Doanh thu lùi về \$10,50B, chi phí cố định kéo biên EBIT về 42,0%, thuế 78% -> NOPAT \$0,97B; bội số phòng thủ 8,0x trừ 20% nợ ròng (-\$1,41B) trên 631,91M cp.

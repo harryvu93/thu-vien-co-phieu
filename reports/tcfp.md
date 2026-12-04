@@ -76,8 +76,14 @@ Cơ cấu quản trị Thales S.A. được dẫn dắt ổn định bởi Chủ
 - **#5 Rủi ro Hủy/Điều chỉnh Hợp đồng Lớn (Tiền lệ F126 Đức) & M&A Lumibird (Thực thi Hợp đồng, P:2/5, I:4/5):** Việc Đức hủy chương trình khu trục F126 gây ra khoản trích lập bất thường H1/26; thương vụ mua 51,6% Lumibird (€440M EV) tiềm ẩn rủi ro tích hợp. *Giám sát:* Danh mục đơn hàng đa dạng (29 hợp đồng >€100M chỉ trong 9M/26, backlog €52,43B) giúp hấp thụ cú sốc đơn lẻ dễ dàng.
 - **#6 Chuẩn hóa Dòng tiền Ứng trước (Working Capital Unwind) (Tài chính & Dòng tiền, P:3/5, I:3/5):** FCF TTM €4,25B chứa lượng lớn tiền đặt cọc xuất khẩu; khi bước vào pha giao hàng 2027 - 2028, vốn lưu động sẽ đảo chiều nhẹ. *Giám sát:* Số dư tiền mặt €5,06 tỷ so với nợ €5,58 tỷ (nợ ròng chỉ €0,52 tỷ) tạo tấm đệm thanh khoản cực lớn.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 22,82B EUR (+7,0%) | Biên EBIT 12,0% | LN ròng 2,03B EUR | EPS €9,86 | FCF/cp €8,87
+- **FY2027E (Base):** Doanh thu 24,23B EUR (+6,2%) | Biên EBIT 12,0% | LN ròng 2,15B EUR | EPS €10,63 | FCF/cp €9,56
+- **FY2028E (Base):** Doanh thu 25,51B EUR (+5,3%) | Biên EBIT 12,0% | LN ròng 2,27B EUR | EPS €11,36 | FCF/cp €10,22
+- **FY2029E (Base):** Doanh thu 26,66B EUR (+4,5%) | Biên EBIT 12,0% | LN ròng 2,37B EUR | EPS €12,05 | FCF/cp €10,85
+- **FY2030E (Base):** Doanh thu 27,65B EUR (+3,7%) | Biên EBIT 12,0% | LN ròng 2,46B EUR | EPS €12,69 | FCF/cp €11,42
+- **Định giá Ngược 2030 tại €260,30:** Cần giá 2030 đạt €381,11 (P/E 19,8x, EPS €19,27, LN 3,73B EUR vs Base 2,46B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +52% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Tăng trưởng 7% & Biên Chuẩn hóa) (EBIT 12,2%):** Giá hợp lý €276,11 (+6,7%) - Doanh thu FY27E đạt €24,40 tỷ (+7% từ TTM); biên EBIT chuẩn hóa 12,2% (thuế 26%, NOPAT €2,20B); EV/NOPAT 26,0x trừ €0,52B nợ ròng trên 205,55M cp.
 - **Tầng 2 - Sốc Phụ thuế Pháp & Đình trệ Cyber/Space (EBIT 10,5%):** Giá hợp lý €198,73 (-23,2%) - Digital tiếp tục suy giảm và dự án Space bị trì hoãn giữ doanh thu ở €22,80 tỷ; biên EBIT nén về 10,5% và phụ thuế Pháp kéo thuế suất lên 28% (NOPAT €1,72B); EV/NOPAT 24,0x trừ €0,52B nợ ròng.
 - **Tầng 3 - Tháo chạy Crowded Longs & Đóng băng Ngân sách Châu Âu (EBIT 9,0%):** Giá hợp lý €136,50 (-47,2%) - Hạ nhiệt địa chính trị và cắt giảm chi tiêu công Pháp đẩy doanh thu về €21,00 tỷ; biên EBIT lùi về 9,0% ở thuế suất 28% (NOPAT €1,36B); EV/NOPAT 21,0x trừ €0,52B nợ ròng.

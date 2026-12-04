@@ -73,8 +73,14 @@ Cơ cấu quản trị điều hành ổn định với dàn lãnh đạo nòng 
 - **#5 Lạm phát Thực phẩm (Thịt bò) & Lương Tối thiểu (Vận hành & Chuỗi cung ứng, P:3/5, I:3/5):** Gây áp lực trực tiếp lên phân khúc tự vận hành (\$2,48B/quý) và sức khỏe hệ thống đối tác nhượng quyền tại Mỹ, California, Tây Âu. *Giám sát:* Mô hình thu phí top-line royalty giúp công ty mẹ cách ly 90% khỏi biến động chi phí nguyên liệu và nhân công trực tiếp.
 - **#6 Rủi ro Địa chính trị, Tẩy chay & Thị trường Trung Quốc / Pháp (Địa lý & Thương hiệu, P:3/5, I:3/5):** SSSG tại Pháp và Trung Quốc còn yếu trong Q3/2026, đồng thời căng thẳng Trung Đông/Ukraine tiếp tục ảnh hưởng tới một số thị trường IOM/IDL. *Giám sát:* Phân tán rủi ro tại hơn 100 quốc gia; Nhật Bản, Đức và Úc tăng trưởng tốt bù đắp kịp thời.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$27,78B (+4,5%) | Biên EBIT 46,0% | LN ròng \$10,16B | EPS \$14,39 | FCF/cp \$12,95
+- **FY2027E (Base):** Doanh thu \$28,94B (+4,2%) | Biên EBIT 45,0% | LN ròng \$10,35B | EPS \$14,89 | FCF/cp \$13,40
+- **FY2028E (Base):** Doanh thu \$30,04B (+3,8%) | Biên EBIT 44,0% | LN ròng \$10,51B | EPS \$15,35 | FCF/cp \$13,81
+- **FY2029E (Base):** Doanh thu \$31,09B (+3,5%) | Biên EBIT 43,0% | LN ròng \$10,63B | EPS \$15,76 | FCF/cp \$14,18
+- **FY2030E (Base):** Doanh thu \$32,07B (+3,2%) | Biên EBIT 42,0% | LN ròng \$10,71B | EPS \$16,12 | FCF/cp \$14,51
+- **Định giá Ngược 2030 tại \$285,87:** Cần giá 2030 đạt \$418,53 (P/E 20,7x, EPS \$20,22, LN \$13,43B vs Base \$10,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +25% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EBIT 46,0% & Target P/E 22,5x) (EBIT 46,0%):** Giá hợp lý \$262,85 (-5,9%) - Doanh thu tăng +4,5% lên \$29,03B, biên EBIT duy trì 46,0% (NOPAT \$10,62B); bội số 22,5x trừ nợ ròng \$53,35B trên 705,78M cp.
 - **Tầng 2 - Chiến tranh Giá QSR & Trợ giá Nhượng quyền (EBIT 43,0%):** Giá hợp lý \$174,73 (-37,5%) - Traffic suy yếu kéo doanh thu lùi về \$27,20B, trợ giá combo kéo biên EBIT về 43,0% (NOPAT \$9,30B); bội số nén về 19,0x trừ nợ ròng \$53,35B.
 - **Tầng 3 - Suy thoái Sâu & Tái cấp vốn Lãi suất Cao (EBIT 39,0%):** Giá hợp lý \$103,64 (-62,9%) - Suy thoái kéo doanh thu về \$25,50B, biên EBIT giảm về 39,0% (NOPAT \$7,91B) do giảm thu tiền thuê theo doanh số; bội số 16,0x trừ nợ ròng \$53,35B.

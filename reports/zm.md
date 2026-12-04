@@ -72,8 +72,14 @@ Nhà sáng lập Eric S. Yuan (55 tuổi, lương thưởng tiền mặt \$816.8
 - **#5 Biến động định giá khoản đầu tư Anthropic làm nhiễu EPS (Tài sản Tài chính, P:3/5, I:2/5):** Nếu định giá thị trường của cổ phần Anthropic (~\$3,8B - \$4,7B) điều chỉnh mạnh, lợi nhuận GAAP của Zoom sẽ ghi nhận lỗ phi tiền mặt lớn gây sốc tâm lý. *Giám sát:* Theo dõi và định giá độc lập dựa trên EBIT cốt lõi (\$1,25B) và FCF (\$1,80B) thay vì P/E GAAP.
 - **#6 Chu kỳ thắt chặt ngân sách phần mềm IT doanh nghiệp (Vĩ mô, P:3/5, I:3/5):** Doanh nghiệp cắt giảm nhân sự văn phòng làm giảm số lượng giấy phép (seats) gia hạn tại các hợp đồng lớn (Americas chiếm 72,1% doanh thu). *Giám sát:* Enterprise NRR đã phục hồi về 100% và giải pháp Zoom Phone/CX có chi phí tổng thể thấp giúp hút khách hàng thay thế hệ thống cũ.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$5,05B (+5,0%) | Biên EBIT 24,0% | LN ròng \$969,6M | EPS \$3,71 | FCF/cp \$3,34
+- **FY2027E (Base):** Doanh thu \$5,27B (+4,4%) | Biên EBIT 24,0% | LN ròng \$1,01B | EPS \$3,94 | FCF/cp \$3,54
+- **FY2028E (Base):** Doanh thu \$5,47B (+3,8%) | Biên EBIT 24,0% | LN ròng \$1,05B | EPS \$4,15 | FCF/cp \$3,73
+- **FY2029E (Base):** Doanh thu \$5,65B (+3,2%) | Biên EBIT 24,0% | LN ròng \$1,08B | EPS \$4,35 | FCF/cp \$3,91
+- **FY2030E (Base):** Doanh thu \$5,80B (+2,7%) | Biên EBIT 24,0% | LN ròng \$1,11B | EPS \$4,53 | FCF/cp \$4,08
+- **Định giá Ngược 2030 tại \$91,82:** Cần giá 2030 đạt \$134,43 (P/E 14,7x, EPS \$9,13, LN \$2,24B vs Base \$1,11B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +102% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E +5% & Tiền ròng \$7,24B) (EBIT 24,0%):** Giá hợp lý \$90,08 (-1,3%) - Doanh thu đạt \$5,30B (+5% trên nền \$5,05B), biên EBIT GAAP giữ 24,0%, thuế 20%, P/E cốt lõi 16,0x cộng \$7,24B tiền mặt ròng (chưa tính tài sản ẩn Anthropic).
 - **Tầng 2 - Tăng trưởng 0% & Ép Biên (-25% EBIT) (EBIT 18,0%):** Giá hợp lý \$61,78 (-32,3%) - Áp lực Microsoft Teams kéo doanh thu giảm -6% về \$4,75B, chi phí AI và giữ khách nén biên EBIT giảm 25% về 18,0%, bội số P/E nén về 13,0x + \$7,24B tiền ròng.
 - **Tầng 3 - Suy thoái Sâu Cắt Ghế SaaS (-45% EBIT) (EBIT 13,2%):** Giá hợp lý \$46,81 (-48,7%) - Suy thoái mạnh làm doanh thu giảm -15% về \$4,29B, biên EBIT bị nén 45% về 13,2%, thị trường định giá phòng thủ 11,0x P/E + \$7,24B tiền ròng.

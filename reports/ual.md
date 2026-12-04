@@ -77,8 +77,14 @@ Bộ máy điều hành của United Airlines gồm CEO J. Scott Kirby (58 tuổ
 - **#5 Suy thoái Đường bay Quốc tế (Atlantic 21,5% / Pacific 9,9%) & Địa chính trị (Vĩ mô & Toàn cầu, P:3/5, I:4/5):** Biên độ 52 tuần rộng (\$84,64 - \$138,77, Beta 1,366); đóng không phận hoặc giảm chi tiêu công tác toàn cầu sẽ đánh thẳng vào ghế Polaris. *Giám sát:* Đa dạng hóa mạnh sang Mỹ Latinh (+24,2% YoY) và khai thác dòng A321XLR chi phí thấp cho các tuyến xuyên Đại Tây Dương mỏng khách.
 - **#6 Rủi ro Bán ròng của Định chế lớn (Sở hữu Tổ chức 91,67%) (Dòng tiền thị trường, P:3/5, I:3/5):** Khi gần 92% cổ phần nằm trong tay các quỹ (1.417 định chế), các nhịp chốt lời hoặc cắt lỗ vĩ mô dễ tạo sụt giảm mạnh 25% - 35%. *Giám sát:* Định giá Forward P/E 8,97x đã chiết khấu đáng kể rủi ro và có lực đỡ từ các quỹ dài hạn (Primecap, Sanders, Capital World, Goldman Sachs).
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$65,55B (+6,5%) | Biên EBIT 7,0% | LN ròng \$3,53B | EPS \$10,87 | FCF/cp \$9,79
+- **FY2027E (Base):** Doanh thu \$69,25B (+5,6%) | Biên EBIT 7,0% | LN ròng \$3,73B | EPS \$11,32 | FCF/cp \$10,19
+- **FY2028E (Base):** Doanh thu \$72,56B (+4,8%) | Biên EBIT 7,0% | LN ròng \$3,91B | EPS \$11,68 | FCF/cp \$10,52
+- **FY2029E (Base):** Doanh thu \$75,40B (+3,9%) | Biên EBIT 7,0% | LN ròng \$4,06B | EPS \$11,96 | FCF/cp \$10,77
+- **FY2030E (Base):** Doanh thu \$77,77B (+3,1%) | Biên EBIT 7,0% | LN ròng \$4,19B | EPS \$12,16 | FCF/cp \$10,94
+- **Định giá Ngược 2030 tại \$108,67:** Cần giá 2030 đạt \$159,11 (P/E 9,7x, EPS \$16,47, LN \$5,68B vs Base \$4,19B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E CASM-ex Hạ nhiệt & Phục hồi FCF) (EBIT 7,5%):** Giá hợp lý \$125,68 (+15,8%) - Doanh thu tăng +6,5% lên \$69,81B; CASM-ex hạ về 2% - 3% giúp biên EBIT mở rộng lên 7,5% (thuế 23,0%, NOPAT \$4.03B); bội số 15,0x EV/NOPAT trừ \$19,64B nợ ròng trên 324,89M cp.
 - **Tầng 2 - Giá dầu Neo \$4,80/gal & Cạnh tranh Vé Nội địa (EBIT 5,8%):** Giá hợp lý \$70,20 (-35,3%) - Doanh thu giữ nền TTM \$65,55B; chi phí dầu không phòng hộ nén biên EBIT xuống 5,8% (NOPAT \$2.93B); bội số chiết khấu về 14,5x trừ \$19,64B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Sụt giảm Bay Quốc tế Thân rộng (EBIT 5,0%):** Giá hợp lý \$36,60 (-66,3%) - Cầu công tác xuyên Đại Tây Dương/Thái Bình Dương giảm kéo doanh thu về \$58,50B (-10,8%); biên EBIT rơi về 5,0% (NOPAT \$2.25B); bội số phòng thủ 14,0x trừ \$19,64B nợ ròng.

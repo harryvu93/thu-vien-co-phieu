@@ -73,8 +73,14 @@ Ngành Đất hiếm & Nam châm vĩnh cửu (NdPr / NdFeB) mang đặc thù c�
 - **#5 Pha loãng Tiềm tàng từ Cổ phiếu Ưu đãi DoD & SBC (~\$36M-\$42M/năm) (Cấu trúc Vốn, P:3/5, I:3/5):** Khoản đầu tư \$400M preferred stock và chứng quyền giá \$30,03 của DoD cùng mức SBC \$9M/quý ở SG&A tạo áp lực pha loãng dài hạn. *Giám sát:* Sự tham gia vốn của Chính phủ Mỹ mang lại bảo chứng quốc phòng vô giá và nâng xác suất thắng thầu dài hạn.
 - **#6 Rủi ro Tập trung Khách hàng Lớn (GM, DoD, Apple) & Chu kỳ Xe điện (Thương mại & Cầu, P:2/5, I:4/5):** Doanh thu Q3 chịu tác động một lần \$31,6M SEG+ và lộ trình tăng trưởng Magnetics phụ thuộc tốc độ sản xuất xe điện của GM. *Giám sát:* Đa dạng hóa đầu ra sang nam châm quốc phòng, hàng không vũ trụ và thiết bị điện tử tiêu dùng qua hợp đồng Apple \$500M.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu \$518,0M (+28,0%) | Biên EBIT 18,0% | LN ròng \$73,7M | EPS \$0,413 | FCF/cp \$0,372
+- **FY2027E (Base):** Doanh thu \$637,1M (+23,0%) | Biên EBIT 18,0% | LN ròng \$90,6M | EPS \$0,501 | FCF/cp \$0,451
+- **FY2028E (Base):** Doanh thu \$751,8M (+18,0%) | Biên EBIT 18,0% | LN ròng \$106,9M | EPS \$0,582 | FCF/cp \$0,524
+- **FY2029E (Base):** Doanh thu \$849,6M (+13,0%) | Biên EBIT 18,0% | LN ròng \$120,8M | EPS \$0,648 | FCF/cp \$0,583
+- **FY2030E (Base):** Doanh thu \$921,8M (+8,5%) | Biên EBIT 18,0% | LN ròng \$131,1M | EPS \$0,693 | FCF/cp \$0,623
+- **Định giá Ngược 2030 tại \$39,07:** Cần giá 2030 đạt \$57,20 (P/E 25,8x, EPS \$2,22, LN \$420,2M vs Base \$131,1M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +221% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Thương mại hóa Đầy đủ (FY28E Scale) (EBIT 20,0%):** Giá hợp lý \$48,52 (+17,6%) - Doanh thu mở rộng lên \$1,05 tỷ USD nhờ nam châm GM/Apple và tách chiết NdPr tối đa công suất; biên EBIT đạt 20,0% (NOPAT \$165,9M); EV/NOPAT 50,0x cho tài sản đất hiếm độc quyền Mỹ + \$0,354 tỷ tiền ròng TTM trên 178,27M CP.
 - **Tầng 2 - Chậm Ramp Fort Worth & Chi phí Luyện kim Cao (EBIT 14,0%):** Giá hợp lý \$25,41 (-38,4%) - Doanh thu chỉ đạt \$720 triệu USD do giao hàng nam châm chậm tiến độ và giá NdPr thị trường yếu; biên EBIT bị nén về 14,0% (NOPAT \$79,6M); bội số 55,0x + \$0,15 tỷ tiền mặt ròng (tiêu hao cho CapEx).
 - **Tầng 3 - Suy thoái Xe điện & Cạnh tranh Phá giá từ Trung Quốc (EBIT 5,0%):** Giá hợp lý \$16,41 (-60,2%) - Cầu ô tô/công nghiệp suy giảm kéo doanh thu đi ngang \$520M, biên EBIT chỉ đạt 5,0% (NOPAT \$20,5M) và FCF tiếp tục âm nặng; thị trường định giá theo sàn tài sản thay thế 1,5x giá trị sổ sách (\$1,95B VCSH).

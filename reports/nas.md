@@ -75,8 +75,14 @@ Khác với Ryanair bay thuần điểm - điểm chi phí siêu thấp khắp c
 - **#5 Cạnh tranh Giá vé Bắc Âu từ Ryanair & SAS (Hậu thuẫn Air France-KLM) (Cạnh tranh Ngành, P:3/5, I:4/5):** SAS sau tái cấu trúc dưới sự hậu thuẫn của Air France-KLM cùng mở rộng của Ryanair tại Đan Mạch - Thụy Điển tạo áp lực đè nén yield vé cơ bản (-1% YoY). *Giám sát:* Duy trì dẫn đầu nội địa Na Uy, đẩy doanh thu phụ trợ lên 224 NOK/khách (+8,2%) và tiết kiệm >1,25 tỷ NOK từ Program X.
 - **#6 Áp lực Cung ứng Toàn cầu & Chậm Bàn giao Boeing 737 MAX (Chuỗi cung ứng Đội bay, P:3/5, I:3/5):** Nếu Boeing giao chậm tàu bay trước cao điểm mùa hè 2027, NAS buộc phải thuê ướt (ACMI) giá đắt đỏ làm thu hẹp biên EBIT. *Giám sát:* Quản lý kế hoạch công suất thận trọng (+5% cho cả năm 2027) và đa dạng hóa đội bay nhờ tàu bay Sunclass (thuộc NLTG) và Widerøe.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 38,59B NOK (+4,5%) | Biên EBIT 5,8% | LN ròng 1,75B NOK | EPS 1,66 NOK | FCF/cp 1,50 NOK
+- **FY2027E (Base):** Doanh thu 40,15B NOK (+4,0%) | Biên EBIT 5,8% | LN ròng 1,82B NOK | EPS 1,73 NOK | FCF/cp 1,56 NOK
+- **FY2028E (Base):** Doanh thu 41,59B NOK (+3,6%) | Biên EBIT 5,8% | LN ròng 1,88B NOK | EPS 1,79 NOK | FCF/cp 1,61 NOK
+- **FY2029E (Base):** Doanh thu 42,88B NOK (+3,1%) | Biên EBIT 5,8% | LN ròng 1,94B NOK | EPS 1,85 NOK | FCF/cp 1,66 NOK
+- **FY2030E (Base):** Doanh thu 44,04B NOK (+2,7%) | Biên EBIT 5,8% | LN ròng 1,99B NOK | EPS 1,90 NOK | FCF/cp 1,71 NOK
+- **Định giá Ngược 2030 tại 13,49 NOK:** Cần giá 2030 đạt 19,75 NOK (P/E 8,7x, EPS 2,26 NOK, LN 2,37B NOK vs Base 1,99B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 5,4x, EBIT 5,8%) (EBIT 5,8%):** Giá hợp lý 14,38 NOK (+8,2%) - Doanh thu nền 38,59 tỷ NOK, biên EBIT chuẩn hóa 5,8% (2,24 tỷ NOK) cộng khấu hao ~1,68 tỷ NOK cho EBITDA 3,92 tỷ NOK; áp dụng EV/EBITDA 5,4x (21,17 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.
 - **Tầng 2 - Nén Biên Mùa hè & Pha loãng Chưa bù đắp (EV/EBITDA 5,4x, EBIT 4,0%) (EBIT 4,0%):** Giá hợp lý 10,32 NOK (-22,3%) - Doanh thu giảm -6% về 36,27 tỷ NOK, áp lực giá vé & xăng bay (hedge 30%) kéo biên EBIT về 4,0% (1,45 tỷ NOK EBIT, EBITDA 3,13 tỷ NOK); EV/EBITDA 5,4x (16,90 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.
 - **Tầng 3 - Suy thoái Bắc Âu + Trắc trở Tích hợp NLTG (EV/EBITDA 5,2x, EBIT 2,5%) (EBIT 2,5%):** Giá hợp lý 6,60 NOK (-50,3%) - Suy thoái kéo doanh thu giảm -15% về 32,80 tỷ NOK, biên EBIT tụt về 2,5% (0,82 tỷ NOK EBIT, EBITDA 2,50 tỷ NOK); EV/EBITDA 5,2x (13,00 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.

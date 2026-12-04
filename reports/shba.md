@@ -78,8 +78,14 @@ Cơ cấu quản trị của Handelsbanken mang bản sắc dài hạn đặc tr
 - **#5 Biến động Thị trường Vốn ảnh hưởng Thu nhập Phí AUM (Thị trường / Chu kỳ, P:3/5, I:3/5):** Thu nhập phí ròng kỷ lục 3,33 tỷ SEK (+12% YoY) gắn chặt với mức định giá tài sản AUM kỷ lục ở Thụy Điển, Na Uy và Hà Lan. *Giám sát:* Dòng tiền tiết kiệm hưu trí định kỳ tại Thụy Điển có tính ổn định cao và mô hình thu phí quản lý quỹ dàn trải trên nhiều lớp tài sản.
 - **#6 Thay đổi Quy định Vốn Châu Âu (Basel IV) & Rủi ro Tỷ giá GBP/NOK (Pháp lý / Tiền tệ, P:2/5, I:3/5):** Hoạt động đa tiền tệ (SEK, GBP, NOK, EUR) chịu rủi ro quy đổi báo cáo khi SEK biến động và các điều chỉnh trọng số rủi ro RWA dài hạn. *Giám sát:* Phê duyệt mô hình PD mới trong Q3-Q4/2026 giúp giảm ~3 tỷ SEK yêu cầu vốn ròng và đệm CET1 17,0% dư +250 bps so với SREP.
 
-## 8. Định giá 3 Kịch bản, Stress Test 3 Lớp & Weighted EV
+## 8. Định giá Tương lai 2026-2030, Stress Test 3 Lớp & Weighted EV
 
+- **FY2026E (Base):** Doanh thu 54,90B SEK (+0,5%) | Biên EBIT 52,8% | LN ròng 22,90B SEK | EPS 11,77 SEK | FCF/cp 10,60 SEK
+- **FY2027E (Base):** Doanh thu 55,34B SEK (+0,8%) | Biên EBIT 51,8% | LN ròng 22,65B SEK | EPS 11,47 SEK | FCF/cp 10,33 SEK
+- **FY2028E (Base):** Doanh thu 55,95B SEK (+1,1%) | Biên EBIT 50,8% | LN ròng 22,45B SEK | EPS 11,21 SEK | FCF/cp 10,09 SEK
+- **FY2029E (Base):** Doanh thu 56,73B SEK (+1,4%) | Biên EBIT 49,8% | LN ròng 22,32B SEK | EPS 10,98 SEK | FCF/cp 9,88 SEK
+- **FY2030E (Base):** Doanh thu 57,68B SEK (+1,7%) | Biên EBIT 48,8% | LN ròng 22,24B SEK | EPS 10,77 SEK | FCF/cp 9,70 SEK
+- **Định giá Ngược 2030 tại 160,60 SEK:** Cần giá 2030 đạt 235,13 SEK (P/E 12,0x, EPS 19,66 SEK, LN 40,58B SEK vs Base 22,24B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +82% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case 2026-27) (EBIT 52,8%):** Giá hợp lý 153,07 SEK (-4,0%) - Doanh thu giữ nền TTM 54,90 tỷ SEK, biên EBIT chuẩn hóa 52,8%, thuế 21,0% (NOPAT 22,90 tỷ SEK), P/E mục tiêu 13,0x (Net Cash ngân hàng = 0,0) trên 1.944,8 triệu CP.
 - **Tầng 2 - Sốc Cạnh tranh NIM & Dự phòng CRE nhẹ (-15% EBIT) (EBIT 44,9%):** Giá hợp lý 110,49 SEK (-30,7%) - Doanh thu giảm -4% về 52,70 tỷ SEK, trích lập dự phòng CRE tăng nhẹ về ~15 bps làm biên EBIT giảm 15% về 44,9% (NOPAT 18,69 tỷ SEK), P/E nén về 11,5x.
 - **Tầng 3 - Suy thoái BĐS Thương mại Bắc Âu & Anh (-30% EBIT) (EBIT 37,0%):** Giá hợp lý 74,18 SEK (-53,5%) - Khủng hoảng tái cấp vốn văn phòng làm doanh thu giảm -10% về 49,41 tỷ SEK, dự phòng nợ xấu tăng mạnh ép biên EBIT giảm 30% về 37,0% (NOPAT 14,43 tỷ SEK), P/E phòng thủ 10,0x.
