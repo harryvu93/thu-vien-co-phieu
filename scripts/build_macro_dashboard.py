@@ -20,16 +20,86 @@ SCENARIOS = [
         "short": "Fed Tăng Lãi suất",
         "title": "Fed Tăng Lãi suất / Neo Cao ('Higher for Longer')",
         "badge": "Lãi suất & Tín dụng",
-        "summary": "Lãi suất điều hành neo cao hoặc tăng thêm 50-100 bps đẩy WACC tăng, nén bội số P/E cổ phiếu tăng trưởng chưa có dòng tiền và tăng chi phí lãi vay nhóm đòn bẩy cao; đồng thời mở rộng biên lãi ròng (NIM) ngân hàng, lợi suất danh mục dự trữ (float/USDC) và thưởng cho doanh nghiệp tiền mặt ròng khổng lồ.",
-        "dalio_lens": "Trong máy kinh tế Ray Dalio, thắt chặt tiền tệ chuyển thu nhập từ con nợ/tài sản kỳ hạn dài sang chủ nợ tiền mặt và ngân hàng nắm CASA giá rẻ.",
+        "summary": "Lãi suất điều hành neo cao hoặc tăng thêm 50-100 bps đẩy WACC tăng, nén bội số P/E cổ phiếu tăng trưởng chưa có dòng tiền và tăng chi phí lãi vay nhóm đòn bẩy cao; đồng thời mở rộng biên lãi ròng (NIM) ở các ngân hàng Mỹ giàu CASA chi phí thấp, lợi suất danh mục dự trữ (float/USDC) và thưởng cho doanh nghiệp tiền mặt ròng khổng lồ.",
+        "dalio_lens": "Trong máy kinh tế Ray Dalio, thắt chặt tiền tệ chuyển thu nhập từ con nợ/tài sản kỳ hạn dài sang chủ nợ tiền mặt và ngân hàng nắm CASA giá rẻ - NHƯNG chỉ tới ngưỡng trước khi đường cong đảo ngược hoặc nợ xấu bùng phát.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh chính sách & đường cong lợi suất: Fed nâng lãi ngắn hạn (SOFR/Fed Funds) nhưng lợi suất trái phiếu dài hạn 10Y quyết định chi phí chiết khấu WACC và áp lực lỗ sổ sách (HTM/AFS) trên danh mục trái phiếu ngân hàng.",
+                "2. Kênh bảng cân đối & deposit beta: Tài sản cho vay thả nổi định giá lại nhanh, nhưng khách hàng tổ chức và cá nhân chuyển dần tiền gửi không lãi suất sang MMF/tiền gửi kỳ hạn (deposit beta tăng), ăn mòn dần lợi thế NIM nếu lãi neo cao quá lâu.",
+                "3. Kênh P&L & định giá bội số: Ngân hàng giàu CASA Mỹ và nhà phát hành float/stablecoin hưởng lợi trực tiếp trước; ngược lại doanh nghiệp đòn bẩy cao (hàng không, BNPL, CapEx nặng) và cổ phiếu kỳ hạn dài (high-P/E, lỗ ròng) bị nén định giá.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Ngân hàng Mỹ (US: JPM, BAC, WFC, C, NTRS)",
+                    "verdict": "Phân hóa mạnh: Tốt cho JPM/NTRS, 2 mặt với BAC/WFC, Trung tính với C",
+                    "detail": "Ngân hàng Mỹ hưởng lợi NIM nhờ tài sản cho vay định giá theo SOFR/Prime trong khi CASA chi phí thấp (JPM $655B CASA, NTRS lưu ký tổ chức). Tuy nhiên: (a) chỉ có lợi khi đường cong lợi suất dốc bình thường và nợ xấu chưa vỡ; (b) BAC vướng danh mục trái phiếu dài hạn HTM/AFS khổng lồ chịu lỗ sổ sách khi lợi suất tăng; (c) WFC chịu áp lực deposit beta và CRE văn phòng; (d) C cân bằng 2 chiều vì lợi thế Services/TTS bị triệt tiêu bởi nợ xấu thẻ tín dụng (NCO) và IB trầm lắng.",
+                },
+                {
+                    "region": "Ngân hàng Châu Âu & Bắc Âu (EU/Nordic: DBKGn, NDASE, SEBa, SHBa, SWEDa, DANSKE)",
+                    "verdict": "KHÔNG hưởng lợi trực tiếp từ Fed - chịu áp lực thả nổi & CRE",
+                    "detail": "Fed KHÔNG quyết định lãi suất cho vay EUR/SEK/DKK (thuộc quyền ECB, Riksbank, Danmarks Nationalbank). Truyền dẫn chỉ gián tiếp: (1) chênh lệch lãi USD giữ EUR/SEK yếu, buộc ECB/Riksbank chậm hạ lãi hơn; (2) chi phí huy động bán buôn USD (USD funding/FX swap) đắt hơn với DBKGn/SEBa/NDASE; (3) khác với Mỹ (vay mua nhà khóa lãi cố định 30 năm), Thụy Điển/Bắc Âu (SHBa, SWEDa) dùng vay thế chấp & BĐS thương mại (CRE) kỳ hạn ngắn 3 tháng - 3 năm thả nổi, nên lãi neo cao nhanh chóng biến lợi NIM thành rủi ro nợ xấu CRE. Riêng DANSKE có mô hình Realkredit pass-through nên ít nhạy NIM trực tiếp.",
+                },
+                {
+                    "region": "Phi tài chính & Fintech (Tiền mặt ròng vs. Đòn bẩy nợ)",
+                    "verdict": "Thưởng cho Tiền mặt/Float (CRCL, OSCR, NVDA) - Phạt Nợ/BNPL (KLAR, AAL, AMZN)",
+                    "detail": "Doanh nghiệp nắm tiền mặt ròng lớn (NVDA, GOOG) hoặc thu lãi trên float/dự trữ (CRCL $74B USDC, OSCR, UNH) có thêm lá chắn thu nhập tài chính. Ngược lại, doanh nghiệp vay nợ cao/FCF âm do CapEx hoặc chu kỳ (AAL $37,2B nợ, AMZN CapEx ~$220B, MTRS, KLAR) chịu kép cả chi phí lãi vay lẫn WACC chiết khấu tăng.",
+                },
+            ],
+            "counter_thesis": [
+                "Bẫy 'Ngân hàng luôn thắng khi Fed tăng lãi': Nếu tăng lãi gây đường cong đảo ngược kéo dài, ngân hàng phải trả lãi tiền gửi cao hơn lợi suất tài sản cũ hoặc kẹt lỗ HTM như SVB/BAC 2023.",
+                "Đánh đồng cấu trúc vay Mỹ với Bắc Âu: Hộ gia đình Mỹ khóa lãi cố định 30 năm nên ít nhạy ngay với Fed, còn doanh nghiệp CRE và hộ gia đình Thụy Điển (SHBa/SWEDa) gánh lãi thả nổi chịu sốc dòng tiền cực nhanh.",
+                "Bỏ qua độ trễ nợ xấu (Credit Lag): NIM mở rộng thấy ngay trong quý hiện tại, nhưng trích lập dự phòng thẻ tín dụng/CRE đến sau 4-6 quý và có thể xóa sạch phần NII tăng thêm.",
+            ],
+            "watch_indicators": [
+                "Chênh lệch đường cong lợi suất US 10Y-2Y & tiền gửi không kỳ hạn (CASA / Deposit Beta)",
+                "Lỗ chưa thực hiện HTM/AFS (AOCI) tại BAC, WFC, JPM",
+                "Chênh lệch lãi suất Fed - ECB - Riksbank & chi phí FX Swap EUR/USD",
+                "Tỷ lệ nợ quá hạn thẻ tín dụng (NCO) tại Mỹ và hệ số ICR/NPL nhóm CRE Thụy Điển (SHBa, SWEDa)",
+            ],
+        },
     },
     {
         "id": "fed_cut",
         "short": "Fed Hạ Lãi suất",
         "title": "Fed Hạ Lãi suất & Nới lỏng Tín dụng",
         "badge": "Nới lỏng Tiền tệ",
-        "summary": "Chu kỳ cắt giảm lãi suất hạ chi phí vốn (WACC), kích hoạt tái cấp vốn nợ rẻ, phục hồi cầu mua nhà/ô tô trả góp, du lịch và đẩy giá vàng/kim loại quý; ngược lại bào mòn trực tiếp thu nhập lãi dự trữ của sàn giao dịch/môi giới giữ tiền mặt và biên NIM ngân hàng Bắc Âu/Mỹ.",
-        "dalio_lens": "Hạ lãi suất kích thích đòn bẩy tín dụng mới, kéo dòng tiền rời khỏi tài sản tiền mặt sang cổ phiếu tăng trưởng dài hạn và hàng hóa thực.",
+        "summary": "Chu kỳ cắt giảm lãi suất hạ chi phí vốn (WACC), kích hoạt tái cấp vốn nợ rẻ, phục hồi cầu mua nhà/ô tô trả góp, du lịch và đẩy giá vàng/kim loại quý; ngược lại bào mòn trực tiếp thu nhập lãi dự trữ của sàn/môi giới giữ tiền mặt (CRCL, NTRS) và nén NIM ngân hàng - nhưng hiệu quả thực tế phụ thuộc rất lớn vào việc Fed hạ lãi vì 'Hạ cánh mềm' hay 'Suy thoái khẩn cấp'.",
+        "dalio_lens": "Hạ lãi suất kích thích đòn bẩy tín dụng mới, kéo dòng tiền rời khỏi tài sản tiền mặt sang cổ phiếu tăng trưởng dài hạn và hàng hóa thực - nhưng nếu hạ lãi vì kinh tế gãy, hiệu ứng sụt tín dụng thắng hiệu ứng WACC.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh WACC & tái cấp vốn: Lãi suất ngắn hạn giảm hạ chi phí vay mới và giảm chiết khấu dòng tiền tương lai cho cổ phiếu tăng trưởng (AI, phần mềm, điện mặt trời) và doanh nghiệp đòn bẩy nợ.",
+                "2. Kênh bảng cân đối ngân hàng & tín dụng: Asset yield thả nổi giảm ngay trong khi tiền gửi kỳ hạn cần vài quý mới hạ lãi theo, ép NIM ngắn hạn; nhưng đồng thời giải tỏa lỗ sổ sách trái phiếu (HTM) và kích hoạt tái cấp vốn nhà ở/IB/M&A.",
+                "3. Kênh sức mua & tài sản cứng: Lãi suất thế chấp và vay mua ô tô giảm kích cầu HD, TSLA, SOFI, KLAR; lãi suất thực giảm làm giảm chi phí cơ hội nắm giữ vàng (LUG, NEM, B).",
+            ],
+            "regional_split": [
+                {
+                    "region": "Ngân hàng & Fintech Mỹ (JPM, NTRS, BAC, C vs. SOFI, KLAR)",
+                    "verdict": "NTRS/JPM/CRCL bị nén NII - BAC/C cân bằng hơn - SOFI/KLAR hưởng lợi rõ",
+                    "detail": "JPM và đặc biệt NTRS cùng CRCL mất trực tiếp thu nhập lãi từ tiền gửi thanh khoản/dự trữ USDC. BAC lại cân bằng (0) vì phần NII giảm được bù bởi việc xóa bớt lỗ sổ sách HTM và phục hồi cho vay; C hưởng lợi (+1) từ phục hồi IB/M&A và giảm áp lực nợ xấu thẻ. Fintech cho vay (SOFI, KLAR) giảm chi phí vốn huy động và mở khóa tái cấp vốn vay sinh viên/thế chấp.",
+                },
+                {
+                    "region": "Ngân hàng Châu Âu & Bắc Âu (SHBa, SWEDa, SEBa, NDASE, DBKGn, DANSKE)",
+                    "verdict": "NIM thả nổi co hẹp nhanh nhưng nhẹ gánh CRE Thụy Điển",
+                    "detail": "Khi Riksbank và ECB cắt lãi đồng pha hoặc theo sau Fed, các ngân hàng Bắc Âu (SHBa, SWEDa) bị co NIM rất nhanh vì tài sản cho vay kỳ hạn ngắn định giá lại tức thì. Đổi lại, khách hàng CRE và hộ gia đình vay thả nổi Thụy Điển được giải cứu chi phí trả nợ, giảm mạnh xác suất vỡ nợ hệ thống.",
+                },
+                {
+                    "region": "Vàng, Hàng hóa & Bán lẻ/Nhà ở (LUG, NEM, HD, TSLA)",
+                    "verdict": "Hưởng lợi kép trong kịch bản Hạ cánh mềm",
+                    "detail": "Hạ lãi suất thực đẩy giá vàng và đồng (LUG, NEM, LUMI, FCX), trong khi lãi suất thế chấp Mỹ hạ nhiệt mở khóa nhu cầu sửa chữa/mua nhà dồn nén nhiều năm (HD, NUE).",
+                },
+            ],
+            "counter_thesis": [
+                "Phân biệt 'Maintenance Cut' vs 'Recession Cut': Trong lịch sử, nếu Fed hạ lãi khẩn cấp do thất nghiệp tăng vọt, cổ phiếu chu kỳ, ngân hàng và bán lẻ vẫn giảm mạnh bất chấp WACC thấp.",
+                "Ngân hàng không phải khối đồng nhất khi lãi giảm: BAC bớt kẹt lỗ trái phiếu và IB của C/JPM hồi phục có thể bù đáng kể phần NIM thu hẹp.",
+                "Lạm phát quay lại sau hạ lãi: Nếu lợi suất 10Y bật tăng ngược dù Fed cắt lãi ngắn hạn (bear steepening), cổ phiếu tăng trưởng P/E cao và HD sẽ không hưởng lợi như kỳ vọng.",
+            ],
+            "watch_indicators": [
+                "Lợi suất trái phiếu Mỹ 10Y & lãi suất thế chấp cố định 30 năm (mục tiêu dưới 6%)",
+                "Hoạt động phát hành cổ phiếu/M&A toàn cầu (IB Fee Pool)",
+                "Tốc độ tăng trưởng danh mục cho vay tái cấp vốn tại SOFI, KLAR",
+                "Độ dốc chênh lệch NIM và hướng dẫn NII cả năm của JPM, BAC, SEBa, SHBa",
+            ],
+        },
     },
     {
         "id": "trade_war_tariffs",
@@ -38,6 +108,41 @@ SCENARIOS = [
         "badge": "Thương mại & Chuỗi cung ứng",
         "summary": "Áp thuế nhập khẩu 25%-60% và siết kiểm soát công nghệ bán dẫn/AI gây sốc giá vốn, đứt gãy chuỗi cung ứng Á-Âu-Mỹ; đồng thời tạo hàng rào bảo hộ khổng lồ cho sản xuất nội địa Mỹ (thép EAF, năng lượng mặt trời 45X, đất hiếm, antimon chiến lược).",
         "dalio_lens": "Chiến tranh thương mại biến hiệu quả toàn cầu hóa thành chủ quyền chuỗi cung ứng nội địa: biên lợi nhuận dịch chuyển từ nhà nhập khẩu sang nhà sản xuất bảo hộ.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh thuế nhập khẩu trực tiếp (COGS shock): Hàng hóa/linh kiện nhập khẩu từ Trung Quốc, ĐNÁ và Châu Âu chịu thuế quan ngay tại cảng Mỹ, ép biên gộp nếu doanh nghiệp không đủ quyền định giá chuyển cho người mua.",
+                "2. Kênh kiểm soát xuất khẩu & trả đũa: Mỹ siết chip AI/thiết bị WFE sang Trung Quốc (NVDA, AMAT, LRCX, AVGO, SKHY); ngược lại Trung Quốc đáp trả bằng hạn chế khoáng sản chiến lược (đất hiếm, antimon) và đơn hàng nội địa.",
+                "3. Kênh bảo hộ nội địa Mỹ: Các nhà sản xuất hoàn toàn nằm trong hàng rào bảo hộ Mỹ (FSLR, NUE, MP, UAMY) tăng mạnh giá bán nội địa và thị phần thay thế hàng nhập khẩu.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Doanh nghiệp Nội địa & Bảo hộ Mỹ (FSLR, NUE, MP, UAMY vs. AAPL, LULU, AMZN)",
+                    "verdict": "Phân cực cực đại: Thắng tuyệt đối ở nguyên liệu/nội địa - Thiệt nặng ở lắp ráp/bán lẻ Á",
+                    "detail": "FSLR, NUE, MP, UAMY được bảo hộ trực diện bởi thuế chống bán phá giá/232 và hợp đồng chính phủ Mỹ. Ngược lại AAPL, LULU, ANF và các hãng xe Mỹ phụ thuộc linh kiện (GM, F) bị đội giá vốn hoặc đối mặt trả đũa thị phần tại Trung Quốc.",
+                },
+                {
+                    "region": "Châu Âu & Bắc Âu (AIR, VOLVb, ABB, SAND, ATCOb, Banks)",
+                    "verdict": "Chịu thuế gián tiếp ở xuất khẩu xe/máy - Miễn nhiễm ở Ngân hàng & Quốc phòng nội khối",
+                    "detail": "Các hãng công nghiệp xuất khẩu sang Mỹ (VOLVb, AIR, một phần ABB) đối mặt thuế đối ứng và rào cản nội địa hóa; riêng khối ngân hàng Bắc Âu (SHBa, SEBa, NDASE) và bán lẻ nội địa (AXFO, APOTEA) gần như miễn nhiễm trực tiếp nhưng chịu ảnh hưởng nếu tăng trưởng xuất khẩu Đức/Thụy Điển chậm lại.",
+                },
+                {
+                    "region": "Châu Á & Chuỗi Bán dẫn (TSM, SKHY, NVDA, AVGO, LRCX, AMAT)",
+                    "verdict": "Áp lực kép: Siết khách hàng Trung Quốc & Chi phí Fab Mỹ",
+                    "detail": "TSM và SKHY vừa gánh rủi ro giấy phép xuất khẩu công nghệ cao vừa chịu pha loãng biên khi phải xây nhà máy đắt đỏ tại Arizona/Mỹ (chi phí cao hơn Đài Loan/Hàn Quốc).",
+                },
+            ],
+            "counter_thesis": [
+                "Doanh nghiệp đầu ngành có sức mua áp đảo (COST, WMT) không bị thiệt đồng đều: họ đàm phán chia sẻ chi phí với nhà cung cấp và hút khách nhờ nhãn hàng riêng giá rẻ.",
+                "Áp thuế quan làm USD mạnh lên và lạm phát hàng hóa tái bùng phát, có thể kéo Fed phải giữ lãi suất cao lâu hơn, gây hiệu ứng domino thứ cấp lên cổ phiếu tăng trưởng.",
+                "Miễn trừ hoặc đàm phán song phương đột ngột (hoàn thuế IEEPA) có thể khiến nhóm cổ phiếu bảo hộ mất phần bù định giá rất nhanh.",
+            ],
+            "watch_indicators": [
+                "Biểu thuế Section 232/301, phán quyết IEEPA và danh sách kiểm soát thực thể BIS/Commerce",
+                "Tỷ trọng doanh thu Greater China của NVDA, AAPL, LRCX, AMAT, TSLA",
+                "Giá thép HRC Mỹ, giá pin CadTel ($/W) và giá giao ngay đất hiếm NdPr / Antimon",
+                "Biên lợi nhuận gộp thực tế và cảnh báo chuỗi cung ứng trong báo cáo quý bán lẻ/ô tô",
+            ],
+        },
     },
     {
         "id": "us_elections_policy",
@@ -46,6 +151,36 @@ SCENARIOS = [
         "badge": "Chính sách & Pháp lý Mỹ",
         "summary": "Thay đổi thế cân bằng Quốc hội và chính quyền Mỹ tác động trực diện tới gia hạn trợ cấp ACA, khung thanh toán Medicare Advantage, đàm phán giá thuốc IRA, các vụ kiện chống độc quyền DOJ/FTC, khung pháp lý Stablecoin GENIUS Act và ngân sách quốc phòng/năng lượng.",
         "dalio_lens": "Khi xung đột chính trị phân cực gia tăng, rủi ro pháp lý, thuế doanh nghiệp và điều tiết độc quyền trở thành biến số định giá ngang hàng với chu kỳ kinh tế.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh ngân sách & trợ cấp công: Quốc hội nắm quyền gia hạn hay cắt trợ cấp ACA 2027 (OSCR, CNC), ưu đãi năng lượng sạch IRA/45X (FSLR, GEV Wind), ngân sách quốc phòng và đầu tư lưới điện/hạ tầng.",
+                "2. Kênh cơ quan hành pháp & giám sát (CMS, DOJ, FTC, SEC): Chính quyền điều chỉnh đơn giá Medicare Advantage V28 (UNH, HUM, ELV), danh sách ép giá thuốc IRA (LLY, NVO, ABBV, PFE), chống độc quyền Big Tech (GOOG, AAPL, AMZN, META) và nới lỏng vốn ngân hàng (Basel III Endgame) hay cấp phép Crypto (CRCL, COIN).",
+                "3. Kênh thuế TNDN & chính sách đối ngoại: Thuế doanh nghiệp Mỹ (21% vs 28%) ảnh hưởng trực tiếp EPS các mã thu nhập nội địa cao, trong khi áp lực chia sẻ gánh nặng NATO ép Châu Âu tự chủ vũ khí.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Y tế, Ngân hàng & Big Tech Mỹ",
+                    "verdict": "Rủi ro cao ở Bảo hiểm ACA/Medicare & Big Tech - Thuận lợi ở Ngân hàng G-SIB & Fintech Crypto",
+                    "detail": "OSCR, CNC, HUM đối diện biến động nhị phân theo chính sách Quốc hội về ACA và Medicare Advantage; GOOG, AAPL đối mặt kiện DOJ. Ngược lại JPM, WFC, BAC hưởng lợi nếu nới quy chuẩn vốn/M&A và CRCL/COIN/HOOD bứt phá dưới hành lang pháp lý tài sản số.",
+                },
+                {
+                    "region": "Châu Âu & Bắc Âu (Quốc phòng vs. Dược phẩm xuất Mỹ)",
+                    "verdict": "Tách đôi rõ rệt: Vũ khí EU tăng tốc - Dược EU (NVO, AZN) chịu sức ép giá thuốc Mỹ",
+                    "detail": "Áp lực từ Washington về tự chủ quốc phòng đẩy đơn hàng dài hạn cho SAAB, RHMG, KOG, LDOF, HAGG, TCFP. Trong khi đó NVO và AZN có >45%-55% doanh thu từ Mỹ nên vẫn nhạy trực tiếp với cơ chế ép giá thuốc IRA và thuế quan dược phẩm Mỹ.",
+                },
+            ],
+            "counter_thesis": [
+                "Quốc hội chia rẽ (Gridlock) thường được thị trường chứng khoán ưa thích vì khóa chặt các dự luật tăng thuế hay cải cách cực đoan bất ngờ.",
+                "Rủi ro phân tách Big Tech của DOJ thường kéo dài nhiều năm qua các cấp kháng cáo, và đôi khi giá trị tổng các mảnh (SOTP) của GOOG/AMZN còn cao hơn khi hợp nhất.",
+                "Các bang Đỏ vẫn hưởng phần lớn việc làm nhà máy từ đạo luật IRA/CHIPS nên việc bãi bỏ hoàn toàn 45X/CHIPS khó đạt đồng thuận lưỡng viện.",
+            ],
+            "watch_indicators": [
+                "Dự luật gia hạn trợ cấp phí bảo hiểm ACA (ePTC) trước kỳ chốt 2027",
+                "Thông báo tỷ lệ thanh toán CMS Advance/Final Notice cho Medicare Advantage & danh mục thuốc IRA",
+                "Phán quyết khắc phục độc quyền DOJ (GOOG Search/AdTech, AAPL) và lộ trình Basel III Endgame",
+                "Hướng dẫn thực thi GENIUS Act (Stablecoin) và dự luật cấu trúc thị trường tài sản số",
+            ],
+        },
     },
     {
         "id": "inflation_oil_shock",
@@ -54,6 +189,36 @@ SCENARIOS = [
         "badge": "Lạm phát & Hàng hóa",
         "summary": "Giá dầu thô, khí đốt và cước vận tải vọt lên khiến chi phí nhiên liệu và đầu vào ăn mòn biên lợi nhuận hãng hàng không, ô tô, bán lẻ truyền thống; nhưng giúp các hãng dầu khí thượng nguồn, mỏ vàng/đồng, mạng thanh toán thu phí % danh nghĩa (Visa/Mastercard) và bán lẻ quy mô giữ giá bứt phá.",
         "dalio_lens": "Lạm phát hàng hóa làm suy giảm sức mua tiền pháp định, ưu ái tài sản cứng (năng lượng, kim loại) và doanh nghiệp có quyền chuyển giá tức thời.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh chi phí đầu vào & nhiên liệu trực diện: Dầu thô >$100-$130/bbl và nhiên liệu bay (jet fuel) lập tức bóp nghẹt biên lợi nhuận hãng hàng không (AAL, DAL, UAL, NAS) và cước logistics toàn cầu.",
+                "2. Kênh chuyển giá & thu phí danh nghĩa: Doanh nghiệp thượng nguồn dầu khí/kim loại (XOM, CVX, EQNR, SHELI, NEM, LUG) ghi nhận đòn bẩy FCF cực lớn; mạng thanh toán V/MA/AXP hưởng phí % trên tổng giá trị hóa đơn tăng danh nghĩa.",
+                "3. Kênh hiệu ứng thứ cấp lên lãi suất: Cú sốc dầu kéo lạm phát CPI toàn phần tăng trở lại, trói tay Fed/ECB không thể hạ lãi suất, gián tiếp trừng phạt nhóm P/E cao và nợ lớn.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Mỹ vs. Châu Âu/Bắc Âu (Năng lượng & Hàng không)",
+                    "verdict": "Na Uy/Năng lượng Bắc Mỹ thắng lớn - Hàng không ít phòng hộ thiệt nặng nhất",
+                    "detail": "EQNR, AKRBP, SHELI tại Châu Âu và XOM, CVX, COP, CNQ tại Bắc Mỹ hưởng lợi trực tiếp từ giá dầu/khí đốt cao (đặc biệt EQNR với khí đốt ống Châu Âu). Trong ngành hàng không, RYAAY phòng hộ ~80% nhiên liệu ở giá thấp nên chịu đòn nhẹ hơn và chiếm thị phần từ các hãng Mỹ ít hedge như AAL.",
+                },
+                {
+                    "region": "Bán lẻ & Tiêu dùng (Quyền định giá vs. Co bóp chi tiêu)",
+                    "verdict": "Kho sỉ/Siêu thị (COST, WMT, AXFO) vượt trội thời trang/du lịch (LULU, RCL)",
+                    "detail": "Người tiêu dùng thắt chặt chi tiêu không thiết yếu (du thuyền RCL, thời trang LULU/ANF) và đổ dồn về đại siêu thị giá trị COST, WMT (Mỹ) và AXFO (Thụy Điển) nhờ tỷ trọng thực phẩm thiết yếu cao và khả năng giữ giá.",
+                },
+            ],
+            "counter_thesis": [
+                "Giá dầu vọt quá cao ($120-$140+/bbl) sẽ tự kích hoạt 'phá hủy cầu' (demand destruction) và suy thoái kinh tế, kéo giá dầu và cổ phiếu năng lượng sụp đổ theo sau.",
+                "Thuế lợi nhuận bất thường (Windfall Profit Tax) tại Anh/EU (ảnh hưởng SHELI, EQNR, AKRBP) có thể cắt bớt phần siêu lợi nhuận của thượng nguồn.",
+                "Phòng hộ nhiên liệu (fuel hedging) tạo sự phân hóa lớn trong ngắn hạn: hãng đã khóa giá dầu thấp như RYAAY thậm chí tăng thị phần tương đối trong 2-3 quý đầu cú sốc.",
+            ],
+            "watch_indicators": [
+                "Giá dầu Brent/WTI, giá khí đốt TTF Châu Âu và crack spread lọc dầu/jet fuel",
+                "Tỷ lệ phòng hộ nhiên liệu (fuel hedge ratio) hàng quý của RYAAY, DAL, UAL, AAL",
+                "Kỳ vọng lạm phát 5Y5Y & CPI lõi Mỹ/Eurozone quyết định phản ứng của Fed/ECB",
+                "Same-store sales (SSSG) mảng tạp hóa của COST, WMT, AXFO so với nhóm tùy ý (RCL, ANF)",
+            ],
+        },
     },
     {
         "id": "geopolitics_nato",
@@ -62,6 +227,36 @@ SCENARIOS = [
         "badge": "Quốc phòng & An ninh",
         "summary": "Xung đột kéo dài tại Đông Âu/Trung Đông và áp lực tăng ngân sách quốc phòng châu Âu-Mỹ bơm backlog kỷ lục nhiều năm cho nhà thầu vũ khí, radar, tên lửa, khí đốt Na Uy và khoáng sản chiến lược; nhưng đe dọa rủi ro đóng không phận, eo biển Đài Loan và chuỗi sản xuất bán dẫn.",
         "dalio_lens": "Trật tự thế giới chuyển từ hợp tác đa phương sang cạnh tranh chiến lược: chi tiêu quốc phòng trở thành khoản chi bắt buộc phi chu kỳ của các quốc gia.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh ngân sách quốc phòng đa năm: Các thành viên NATO nâng chi tiêu lên 2,5%-3,5% GDP tạo đơn hàng kéo dài 5-10 năm cho đạn dược, phòng không, chiến hạm, cảm biến và AI chiến trường.",
+                "2. Kênh đứt gãy chuỗi cung ứng & tuyến vận tải: Nguy cơ leo thang tại eo biển Đài Loan, Biển Đỏ hoặc Đông Âu trực tiếp đe dọa công suất đúc chip tiên tiến (TSM) và đóng cửa đường bay quốc tế.",
+                "3. Kênh an ninh năng lượng & tài nguyên: Châu Âu duy trì nhu cầu khí đốt ngoài Nga (EQNR) và phương Tây phải mua đất hiếm, antimon ngoài Trung Quốc bất kể giá vốn (MP, UAMY).",
+            ],
+            "regional_split": [
+                {
+                    "region": "Châu Âu/Bắc Âu (RHMG, SAAB, KOG, LDOF, TCFP, HAGG, RR) vs. Quốc phòng Mỹ (LMT, RTX, GD)",
+                    "verdict": "Châu Âu tốc độ tăng backlog bùng nổ nhất - Mỹ giữ lợi thế quy mô công nghệ lõi",
+                    "detail": "Do xuất phát điểm thiếu hụt kho đạn dược và thiết bị từ mức chi <1,5% GDP trước đây, tốc độ tăng trưởng đơn hàng của RHMG, SAAB, KOG, LDOF, HAGG đang vượt trội nhóm nhà thầu truyền thống Mỹ (LMT, GD, RTX) vốn vẫn giữ quy mô tuyệt đối khổng lồ và xuất khẩu FMS.",
+                },
+                {
+                    "region": "Châu Á & Chuỗi Bán dẫn (TSM, SKHY, NVDA, AVGO, AAPL)",
+                    "verdict": "Rủi ro tập trung địa lý cao nhất toàn thị trường",
+                    "detail": "Phần lớn chip AI tiên tiến N3/N2 và đóng gói CoWoS toàn cầu phụ thuộc vào Đài Loan (TSM) và chuỗi bộ nhớ Hàn Quốc (SKHY), khiến mọi căng thẳng Đông Á ngay lập tức tạo mức chiết khấu rủi ro lên nhóm bán dẫn.",
+                },
+            ],
+            "counter_thesis": [
+                "Thỏa thuận ngừng bắn đột ngột tại Đông Âu hoặc Trung Đông có thể gây chốt lời mạnh ở nhóm cổ phiếu quốc phòng đang giao dịch ở bội số lịch sử cao (như RHMG, SAAB, KOG) dù chu kỳ bù đắp kho đạn vẫn kéo dài nhiều năm.",
+                "Nút thắt năng lực sản xuất (thiếu thuốc nổ, nhân lực kỹ sư, linh kiện động cơ) khiến thời gian chuyển hóa backlog khổng lồ thành doanh thu và tiền mặt chậm hơn kỳ vọng.",
+                "Ngân sách công phình to làm tăng thâm hụt tài khóa các nước EU/Mỹ, kéo lợi suất trái phiếu chính phủ tăng và giới hạn dư địa mở rộng P/E.",
+            ],
+            "watch_indicators": [
+                "Tỷ lệ Book-to-Bill & tổng Order Backlog hàng quý của RHMG, SAAB, LMT, RTX, KOG",
+                "Mục tiêu chi tiêu quốc phòng % GDP trong ngân sách thực tế của Đức, Thụy Điển, Ba Lan và Mỹ",
+                "Tiến độ mở rộng nhà máy ngoài Đài Loan của TSM (Arizona, Kumamoto, Dresden)",
+                "Giá khí đốt TTF Châu Âu và lưu lượng vận tải hàng hải qua Biển Đỏ/eo biển Hormuz",
+            ],
+        },
     },
     {
         "id": "ai_capex_slowdown",
@@ -70,6 +265,36 @@ SCENARIOS = [
         "badge": "Phản đề Chu kỳ AI",
         "summary": "Kịch bản đảo ngược kiểu Charlie Munger: nếu các gã khổng lồ đám mây tạm dừng tốc độ đốt CapEx hàng trăm tỷ USD để đợi ROI phần mềm, nhóm GPU/HBM/thiết bị bán dẫn/tuabin điện trung tâm dữ liệu/Neocloud sẽ nén bội số mạnh; trong khi các công ty phần mềm hưởng chi phí suy luận rẻ và nhóm cổ phiếu phòng thủ thu hút dòng tiền quay lại.",
         "dalio_lens": "Mọi chu kỳ đầu tư hạ tầng lớn đều có pha tiêu hóa công suất: người bán xẻng chịu đòn bẩy hoạt động hai chiều khi đơn hàng chậm lại.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh cắt giảm/giãn tiến độ đơn hàng phần cứng: Chỉ cần tăng trưởng CapEx của 4 Hyperscalers (MSFT, GOOG, AMZN, META) giảm tốc từ +40%/năm về 0%-5%, đòn bẩy hoạt động khiến doanh thu/lợi nhuận nhóm GPU, HBM, thiết bị WFE và Neocloud đảo chiều mạnh.",
+                "2. Kênh hạ tầng điện & làm mát Data Center: Nhóm hưởng lợi thứ cấp từ nút thắt điện và giải nhiệt AI (GEV, ENR1n, ABB, MTRS, ATCOb) đối mặt nguy cơ hủy hoặc lùi tiến độ đặt chỗ (reservations).",
+                "3. Kênh xoay vòng dòng tiền & giảm chi phí suy luận: Hyperscalers bảo toàn được dòng tiền tự do (FCF), phần mềm ứng dụng có biên gộp tốt hơn nhờ giá token/suy luận rẻ, và dòng tiền tổ chức luân chuyển về Y tế, Bán lẻ, Tài chính phòng thủ.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Bán dẫn & Neocloud Mỹ/Châu Á (NVDA, AVGO, MU, SKHY, TSM, CRWV, NBIS)",
+                    "verdict": "Chịu lực nén định giá và rủi ro chu kỳ nặng nhất",
+                    "detail": "Nhóm thuần phần cứng/bộ nhớ HBM (NVDA, MU, SKHY, AVGO, LRCX, AMAT) và Neocloud vay nợ đòn bẩy để mua GPU (CRWV, NBIS) nhạy cảm trực diện nhất nếu ROI AI chậm hóa đơn.",
+                },
+                {
+                    "region": "Điện khí hóa Châu Âu (ENR1n, ABB, MTRS, ATCOb) vs. Hyperscalers Mỹ (AMZN, GOOG, MSFT)",
+                    "verdict": "Hạ tầng điện EU/Thụy Điển chịu lùi đơn hàng - Big Tech Mỹ giảm áp lực đốt FCF",
+                    "detail": "Các công ty công nghiệp Bắc Âu/Châu Âu đã được định giá lại (re-rate) nhờ câu chuyện Data Center (MTRS, ABB, ENR1n) chịu rủi ro co P/E; ngược lại chính các chủ đầu tư Mỹ (như AMZN đang FCF âm vì CapEx ~$220B) có thể được giải tỏa áp lực khấu hao.",
+                },
+            ],
+            "counter_thesis": [
+                "Cạnh tranh AI mang tính 'tù nhân tiến thoái lưỡng nan' (Prisoner's Dilemma): không Big Tech nào dám đơn phương ngừng đầu tư vì sợ thua cuộc đua nền tảng thế hệ mới.",
+                "Khác với bọt đường cáp quang 2000 dùng nợ rác, phần lớn CapEx AI hiện tại được tài trợ từ dòng tiền tự do khổng lồ của MSFT, GOOG, META, AMZN.",
+                "Hạ tầng lưới điện tại Châu Âu và Mỹ vẫn đang thiếu hụt cấu trúc tích lũy nhiều thập kỷ (GEV, ENR1n, ABB) do xe điện, tái công nghiệp và thay thế lưới cũ, không chỉ phụ thuộc riêng AI.",
+            ],
+            "watch_indicators": [
+                "Kế hoạch CapEx quý & năm của bộ tứ MSFT, GOOG, AMZN, META và tỷ lệ CapEx/Doanh thu",
+                "Độ dốc tồn kho & giá hợp đồng HBM3E/HBM4 tại SKHY và MU",
+                "Tốc độ tăng trưởng doanh thu Cloud AI & phần mềm trả phí (ARR Copilot/Vertex/Bedrock/Claude) so với chi phí GPU",
+                "Tỷ lệ sử dụng công suất & chi phí lãi vay của nhóm Neocloud (CRWV, NBIS, ORCL)",
+            ],
+        },
     },
     {
         "id": "credit_recession",
@@ -78,6 +303,36 @@ SCENARIOS = [
         "badge": "Suy thoái Vĩ mô",
         "summary": "Khi thất nghiệp tăng và tỷ lệ nợ xấu (NPL/charge-off) leo thang, ngân hàng cho vay dưới chuẩn, fintech BNPL, hàng không, du thuyền, thời trang và các công ty lỗ ròng gánh nợ cao sẽ bị ép bán/nén định giá nặng nề; ngược lại y tế thiết yếu, bán lẻ giá rẻ, vàng và quốc phòng phòng thủ vượt trội.",
         "dalio_lens": "Trong pha suy giảm tín dụng, bảng cân đối ít nợ, tiền mặt ròng dương và nhu cầu thiết yếu là lá chắn sống còn của Morgan Housel và Benjamin Graham.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh chất lượng tài sản & xóa nợ: Thất nghiệp tăng đẩy tỷ lệ quá hạn thẻ tín dụng, vay tín chấp, BNPL và BĐS thương mại (CRE) lên cao, buộc ngân hàng/fintech tăng trích lập dự phòng (provision).",
+                "2. Kênh siết thanh khoản & tái cấp vốn: Chênh lệch trái phiếu lợi suất cao (High Yield Credit Spread) nới rộng khiến các công ty nợ lớn, dòng tiền âm hoặc xếp hạng dưới chuẩn đầu tư gặp khó khi đảo nợ.",
+                "3. Kênh dịch chuyển tiêu dùng (Trade-down): Hộ gia đình cắt giảm du lịch, du thuyền, thời trang cao cấp, dồn chi tiêu vào thực phẩm giá trị, y tế bắt buộc và giữ tài sản trú ẩn.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Tài chính Mỹ (JPM, NTRS vs. C, BAC, WFC, KLAR, SOFI)",
+                    "verdict": "Phân hóa theo tệp khách hàng: Pháo đài vốn/Lưu ký vượt trội - Tín dụng tiêu dùng/BNPL chịu đòn",
+                    "detail": "JPM (vốn dày, gom thị phần khủng hoảng) và NTRS (phí lưu ký ít rủi ro tín dụng) đứng vững tốt hơn nhiều so với fintech vay tiêu dùng/BNPL (KLAR, SOFI) hay ngân hàng phơi nhiễm cao thẻ tín dụng phổ thông (C).",
+                },
+                {
+                    "region": "Ngân hàng & Tiêu dùng Châu Âu/Bắc Âu (SHBa, SWEDa, AXFO, APOTEA, RCL/LULU)",
+                    "verdict": "CRE Bắc Âu nhạy suy thoái công nghiệp - Bán lẻ thiết yếu & Quốc phòng EU đứng vững",
+                    "detail": "Tại Bắc Âu, suy thoái làm tăng rủi ro BĐS thương mại (SHBa) và công nghiệp xuất khẩu (VOLVb, SAND, SSABb), trong khi AXFO, APOTEA, LUG và khối quốc phòng (SAAB, RHMG, KOG) trở thành hầm trú ẩn dòng tiền.",
+                },
+            ],
+            "counter_thesis": [
+                "Chính phủ và NHTW hiện đại phản ứng kích thích tài khóa + tiền tệ rất nhanh khi suy thoái xảy ra, khiến đáy cổ phiếu chu kỳ thường tạo trước khi số liệu GDP/thất nghiệp tạo đáy.",
+                "Những cổ phiếu phòng thủ chất lượng cao (COST, UNH, LLY, WMT) có thể đã giao dịch ở bội số quá đắt trước suy thoái, dẫn tới dư địa tăng hạn chế dù lợi nhuận ổn định.",
+                "Ngân hàng đầu bảng như JPM thường dùng suy thoái để mua lại tài sản giá rẻ hoặc hút tiền gửi chạy trốn từ ngân hàng nhỏ, tạo nền tăng trưởng cho chu kỳ tiếp theo.",
+            ],
+            "watch_indicators": [
+                "Chênh lệch tín dụng US High Yield OAS & tiêu chuẩn cho vay của các ngân hàng (SLOOS)",
+                "Tỷ lệ thất nghiệp Mỹ/EU, số đơn xin trợ cấp thất nghiệp hàng tuần và tỷ lệ NCO thẻ tín dụng",
+                "Trích lập dự phòng rủi ro tín dụng (Provision for Credit Losses) của JPM, C, BAC, KLAR, SHBa",
+                "Đơn đặt hàng mới PMI sản xuất và lưu lượng giao nhận hàng hóa toàn cầu",
+            ],
+        },
     },
     {
         "id": "usd_surge",
@@ -86,6 +341,36 @@ SCENARIOS = [
         "badge": "Tiền tệ & Tỷ giá FX",
         "summary": "Đồng USD tăng 8%-12% so với EUR/SEK/NOK/GBP/TWD/KRW bào mòn tăng trưởng báo cáo của các tập đoàn đa quốc gia Mỹ thu >45% doanh thu nước ngoài; nhưng lại mở rộng biên lợi nhuận quy đổi cho nhà xuất khẩu Bắc Âu/Châu Âu/Đài Loan/Hàn Quốc bán hàng bằng USD (dầu khí Na Uy, mỏ vàng, bán dẫn TSMC/SK hynix, công nghiệp Thụy Điển).",
         "dalio_lens": "Tỷ giá là van cân bằng giữa các nền kinh tế: đồng nội tệ yếu hỗ trợ nhà xuất khẩu thu USD trong khi siết biên độ quy đổi của đế chế đa quốc gia Mỹ.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh quy đổi báo cáo (Translation FX): Doanh thu ngoài nước Mỹ của tập đoàn Mỹ khi quy đổi về USD bị bốc hơi phần trăm tương ứng mức tăng của chỉ số DXY (AAPL, GOOG, MSFT, META, KO, PEP, PM/OREP quy đổi ngược).",
+                "2. Kênh lợi thế chi phí nội tệ - doanh thu USD (Transaction Margin): Nhà xuất khẩu định giá bán bằng USD (dầu Brent, vàng, chip, máy móc công nghiệp) trong khi trả lương/thuế/điện bằng SEK, NOK, DKK, EUR, TWD, KRW hưởng mở rộng biên lợi nhuận ròng.",
+                "3. Kênh nợ USD toàn cầu & ngân hàng: Đồng USD mạnh thắt chặt thanh khoản USD ngoài nước Mỹ, tăng chi phí FX swap cho ngân hàng Châu Âu vay USD nhưng lại giảm áp lực chi phí của doanh nghiệp Mỹ mua hàng nhập khẩu nếu không vướng thuế quan.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Đa quốc gia Mỹ vs. Nội địa Mỹ (AAPL, GOOG, MSFT vs. WMT, OSCR, NUE, WFC)",
+                    "verdict": "Đa quốc gia Mỹ gặp gió ngược FX - Doanh nghiệp thuần nội địa Mỹ miễn nhiễm",
+                    "detail": "Tập đoàn Mỹ có >50% doanh thu quốc tế (AAPL, GOOG, KO, V, MA) chịu lực cản 2%-5% tăng trưởng doanh thu báo cáo; ngược lại doanh nghiệp thuần nội địa Mỹ (OSCR, UNH, WFC, NUE, FSLR) giữ nguyên dòng tiền USD.",
+                },
+                {
+                    "region": "Châu Âu, Bắc Âu & Châu Á xuất khẩu (TSM, SKHY, LUG, SAND, SAAB, NVO, EQNR)",
+                    "verdict": "Người thắng lớn từ tỷ giá USD mạnh (khi chưa tính thuế quan trả đũa)",
+                    "detail": "TSM (TWD), SKHY (KRW), NVO (DKK), EQNR (NOK), SAAB/SAND/LUG (SEK) bán sản phẩm bằng USD nhưng hạch toán chi phí/lợi nhuận bằng nội tệ yếu, tạo cú hích biên gộp và cổ tức rất rõ cho nhà đầu tư.",
+                },
+            ],
+            "counter_thesis": [
+                "Hợp đồng phòng hộ tỷ giá (FX hedging) làm chậm hiệu ứng thực tế 2-4 quý và có thể tạo lỗ định giá lại phái sinh trên báo cáo tài chính ngắn hạn (ví dụ SAAB hoặc hàng không EU mua máy bay/nhiên liệu bằng USD).",
+                "DXY tăng quá nóng thường kích thích NHTW Châu Á/Châu Âu can thiệp bán trái phiếu Mỹ hoặc thắt chặt tiền tệ phòng vệ, gây biến động thị trường tài sản rủi ro toàn cầu.",
+                "Các hãng hàng không Châu Âu (RYAAY, LHAG, NAS) dù thu vé bằng EUR/SEK nhưng phải trả tiền thuê máy bay, phụ tùng và nhiên liệu định giá bằng USD nên thực chất chịu THIỆT khi USD tăng mạnh.",
+            ],
+            "watch_indicators": [
+                "Chỉ số DXY và cặp tỷ giá EUR/USD, USD/SEK, USD/NOK, USD/TWD, USD/KRW",
+                "Tác động quy đổi tỷ giá (FX headwind/tailwind bps) trong phần hướng dẫn quý của AAPL, GOOG, NVO, TSM",
+                "Chi phí cơ sở tiền tệ chéo (Cross-currency basis swap EUR/USD) ảnh hưởng ngân hàng Châu Âu",
+                "Chi phí nhiên liệu & thuê tàu bay USD của các hãng hàng không ngoài Mỹ (RYAAY, LHAG, NAS)",
+            ],
+        },
     },
     {
         "id": "crypto_policy",
@@ -94,8 +379,51 @@ SCENARIOS = [
         "badge": "Tài sản số & Fintech",
         "summary": "Khung pháp lý minh bạch (GENIUS Act, MiCA) kết hợp thanh khoản thị trường crypto hưng phấn bùng nổ khối lượng giao dịch, lưu hành USDC và lợi nhuận môi giới số; ngược lại mùa đông crypto hay siết quy định sẽ nén mạnh doanh thu phí giao dịch của sàn và thợ đào/hạ tầng blockchain.",
         "dalio_lens": "Tài sản số vận động như tài sản beta thanh khoản cao kết hợp xu hướng thay thế thanh toán xuyên biên giới truyền thống.",
+        "analysis": {
+            "transmission": [
+                "1. Kênh khung pháp lý định chế: GENIUS Act (Mỹ) và MiCA (Châu Âu) cho phép ngân hàng/doanh nghiệp thanh toán tích hợp stablecoin (USDC) hợp pháp và mở đường cho sản phẩm lưu ký/phái sinh tổ chức.",
+                "2. Kênh thanh khoản & vòng quay giao dịch (Volume Beta): Thị trường crypto tăng thu hút dòng tiền bán lẻ lẫn ETF tổ chức, nhân gấp đôi khối lượng giao dịch phí cao trên sàn (COIN, HOOD, ETOR) và nhu cầu lưu hành USDC (CRCL).",
+                "3. Kênh cạnh tranh với hệ thống ngân hàng & thanh toán truyền thống: Nếu stablecoin thanh toán B2B/xuyên biên giới tăng tốc mạnh, biên phí ngoại hối/chuyển tiền truyền thống của ngân hàng và mạng thẻ có thể chịu áp lực dài hạn nếu không kịp tích hợp.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Fintech & Hạ tầng Crypto Mỹ (CRCL, COIN, HOOD, ETOR, SOFI)",
+                    "verdict": "Độ nhạy trực diện +2 đến +3 theo chu kỳ thanh khoản & hành lang SEC/Quốc hội",
+                    "detail": "CRCL hưởng lợi cấu trúc khi USDC thành chuẩn stablecoin được liên bang bảo chứng (dù vẫn phụ thuộc lãi suất Fed cho phần Reserve Income), trong khi COIN và HOOD có beta cao nhất theo volume spot/derivatives và staking.",
+                },
+                {
+                    "region": "Châu Âu & Thanh toán Toàn cầu (MiCA, V, MA, KLAR, DBKGn)",
+                    "verdict": "Tác động chọn lọc: MiCA mở chuẩn EURC - V/MA tích hợp để phòng thủ",
+                    "detail": "Tại Châu Âu, khung MiCA chuẩn hóa phát hành stablecoin (tạo dư địa EURC cho CRCL và dịch vụ lưu ký tổ chức tại một số ngân hàng EU), trong khi Visa/Mastercard tích cực làm lớp thanh toán bù trừ stablecoin để giữ vị thế mạng lưới.",
+                },
+            ],
+            "counter_thesis": [
+                "Mâu thuẫn tự nhiên giữa 2 động lực của CRCL: bùng nổ chu kỳ crypto tăng lượng lưu hành USDC, NHƯNG nếu Fed phải hạ lãi suất để bơm thanh khoản cho crypto thì biên thu nhập lãi trên dự trữ USDC lại bị ăn mòn.",
+                "Nén phí giao dịch (Fee Compression): Khi ETF Bitcoin/Ether giao ngay và các sàn cạnh tranh phí về gần 0, doanh thu bán lẻ của COIN/HOOD/ETOR rất dễ sụt giảm trong mùa đông crypto.",
+                "Nếu các ngân hàng G-SIB Mỹ (JPM Coin/tiền gửi token hóa) được cấp phép phát hành deposit token rộng rãi, lợi thế độc quyền hạ tầng thanh toán của stablecoin độc lập có thể bị thu hẹp.",
+            ],
+            "watch_indicators": [
+                "Vốn hóa lưu hành USDC & chi phí chia sẻ doanh thu phân phối (ARC/Coinbase share) của CRCL",
+                "Khối lượng giao dịch giao ngay/phái sinh bán lẻ & tỷ lệ phí ròng (Take Rate) tại COIN, HOOD, ETOR",
+                "Tiến độ thực thi GENIUS Act (Mỹ), MiCA (EU) và quy định lưu ký ngân hàng (SAB 121/thay thế)",
+                "Thanh khoản M2 toàn cầu và dòng vốn vào/ra các quỹ Spot Crypto ETF hàng tuần",
+            ],
+        },
     },
 ]
+
+ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b"}
+EU_SLUGS = {"nvo", "azn", "ryaay", "eqnr", "sheli"}
+
+
+def infer_region(st):
+    slug = st["slug"]
+    cur = st.get("currency") or "USD"
+    if slug in ASIA_INTL_SLUGS:
+        return "Châu Á & Quốc tế"
+    if cur in ("EUR", "SEK", "NOK", "DKK", "GBP", "GBp", "CHF") or slug in EU_SLUGS:
+        return "Châu Âu & Bắc Âu"
+    return "Mỹ (US)"
 
 # Explicit company-specific overrides: slug -> {scenario_id: (score, reason)}
 COMPANY_OVERRIDES = {
@@ -135,10 +463,77 @@ COMPANY_OVERRIDES = {
         "credit_recession": (2, "Dịch vụ y tế và bảo hiểm thiết yếu ít co giãn theo chu kỳ suy thoái kinh tế."),
     },
     "jpm": {
-        "fed_hike": (2, "Lợi thế $655B CASA chi phí thấp mở rộng thu nhập lãi ròng (NII) khi đường cong lãi suất neo cao mà tín dụng chưa vỡ."),
-        "fed_cut": (-1, "Hạ lãi suất bào mòn NIM dần dù hỗ trợ hoạt động ngân hàng đầu tư (IB) và phát hành vốn cổ phần."),
-        "us_elections_policy": (2, "Nới lỏng khung vốn Basel III Endgame và hoạt động M&A dưới Quốc hội thân thiện giúp CIB bứt phá."),
-        "credit_recession": (-1, "Phải trích lập dự phòng nợ xấu thẻ tín dụng/CRE tăng, dù pháo đài vốn 2,89x P/TBV giúp gom thị phần."),
+        "fed_hike": (2, "CASA ~$655B giá rẻ và bảng cân đối pháo đài mở rộng NII trực tiếp khi lãi suất USD neo cao với đường cong dốc bình thường.", "Phản tác dụng nếu đường cong lợi suất đảo ngược kéo dài (deposit beta tăng mạnh) hoặc kinh tế gãy đẩy nợ xấu thẻ tín dụng/CRE tăng vọt."),
+        "fed_cut": (-1, "Hạ lãi suất bào mòn dần biên NIM trên nguồn tiền gửi giá rẻ của JPM.", "Hỗ trợ bù đắp qua phục hồi phí ngân hàng đầu tư (IB/M&A), phát hành vốn và giảm trích lập rủi ro tín dụng nếu là hạ cánh mềm."),
+        "us_elections_policy": (2, "Nới lỏng khung vốn Basel III Endgame và hoạt động M&A dưới Quốc hội thân thiện giúp CIB bứt phá.", "Nếu Quốc hội thúc đẩy áp trần lãi suất thẻ tín dụng hoặc siết quy định phí ngân hàng bán lẻ, biên mảng tiêu dùng sẽ thu hẹp."),
+        "credit_recession": (-1, "Phải trích lập dự phòng nợ xấu thẻ tín dụng/CRE tăng khi tỷ lệ thất nghiệp đi lên.", "Pháo đài vốn 2,89x P/TBV và thanh khoản lớn giúp JPM hút tiền gửi chạy trốn từ ngân hàng nhỏ và thâu tóm thị phần."),
+    },
+    "ntrs": {
+        "fed_hike": (2, "Ngân hàng lưu ký tổ chức tại Mỹ hưởng trực tiếp lợi suất ngắn hạn trên lượng tiền gửi thanh khoản lớn với rủi ro tín dụng rất thấp.", "Khách hàng định chế có thể rút tiền gửi không lãi suất chuyển sang quỹ thị trường tiền tệ (MMF) nếu chênh lệch lãi quá rộng."),
+        "fed_cut": (-2, "Nhạy cảm lớn với hạ lãi ngắn hạn USD vì thu nhập lãi ròng (NII) phụ thuộc cao vào spread tiền gửi thanh khoản tổ chức.", "Thị trường cổ phiếu và trái phiếu tăng giá theo lãi giảm giúp giá trị tài sản lưu ký/quản lý (AUC/AUM) và thu phí dịch vụ hồi phục."),
+        "credit_recession": (0, "Mô hình lưu ký tổ chức ít rủi ro vỡ nợ cho vay truyền thống so với ngân hàng bán lẻ/CRE.", "Thị trường chứng khoán giảm sâu trong suy thoái kéo AUM/AUC đi xuống và khách hàng tổ chức giảm hoạt động giao dịch FX."),
+    },
+    "wfc": {
+        "fed_hike": (1, "Cơ sở tiền gửi bán lẻ nội địa Mỹ lớn giúp cải thiện NII khi tài sản cho vay định giá lại theo lãi suất cao.", "Áp lực cạnh tranh lãi huy động (deposit beta) và phơi nhiễm bất động sản thương mại văn phòng Mỹ (Office CRE) giới hạn mức hưởng lợi ròng."),
+        "fed_cut": (-1, "Hạ lãi suất gây áp lực nén dần NIM trên tệp tiền gửi bán lẻ Mỹ.", "Sau khi dỡ bỏ trần tài sản Fed, lãi giảm kích thích mạnh vay thế chấp mua nhà, cho vay thương mại và mở rộng mảng CIB."),
+        "credit_recession": (-2, "Ngân hàng bán lẻ và cho vay thương mại Mỹ chịu trích lập dự phòng nợ xấu thẻ, ô tô và Office CRE tăng trong suy thoái.", "Thụ hưởng phần nào từ việc đã xóa trần tài sản $1,95T để đa dạng hóa sang nguồn thu phí."),
+    },
+    "bac": {
+        "fed_hike": (1, "Mạng lưới tiền gửi bán lẻ Mỹ quy mô lớn hỗ trợ NII dài hạn khi danh mục trái phiếu lãi thấp cũ đáo hạn dần.", "Hai mặt rõ nét: nắm danh mục trái phiếu dài hạn HTM/AFS khổng lồ nên mỗi đợt lợi suất tăng sốc đều làm phình lỗ sổ sách chưa thực hiện (AOCI/HTM) và hạn chế linh hoạt vốn."),
+        "fed_cut": (0, "Tác động 2 chiều cân bằng: NII chịu áp lực nén khi Fed hạ lãi suất nhưng lợi suất giảm giúp xóa bớt hàng chục tỷ USD lỗ sổ sách trên danh mục trái phiếu dài hạn HTM.", "Nếu Fed cắt lãi vì suy thoái kinh tế thay vì hạ cánh mềm, tăng trưởng tín dụng chậm lại và nợ xấu tiêu dùng sẽ xóa sạch lợi ích từ trái phiếu."),
+        "credit_recession": (-2, "Nhạy cảm với suy thoái tiêu dùng Mỹ (cho vay thẻ, ô tô) và tăng trưởng tín dụng thương mại chậm lại.", "Bảng cân đối tiền gửi lớn và mảng quản lý gia sản Merrill giúp giữ doanh thu phí nền."),
+    },
+    "c": {
+        "fed_hike": (0, "Mảng Services/TTS quản lý thanh khoản USD toàn cầu hưởng lợi lãi suất cao, nhưng bị trung hòa bởi rủi ro tín dụng bán lẻ.", "Mảng thẻ tín dụng Mỹ (US Personal Banking) đối mặt tỷ lệ xóa nợ (NCO) tăng cao và hoạt động tư vấn IB/M&A chững lại."),
+        "fed_cut": (1, "Hạ lãi suất giúp giảm áp lực nợ xấu thẻ tín dụng Mỹ (NCO) và kích hoạt lại thương vụ IB/phát hành nợ cho mảng Banking.", "Thu nhập lãi thuần mảng quản lý tiền mặt Services/TTS sẽ giảm nhẹ khi lãi suất USD hạ nhiệt."),
+        "trade_war_tariffs": (-1, "Mạng lưới thanh toán thương mại xuyên biên giới TTS tại >90 quốc gia chịu rủi ro nếu khối lượng giao thương Á-Mỹ-Âu suy giảm.", "Biến động FX và tái cấu trúc chuỗi cung ứng đồng thời tạo nhu cầu phòng hộ ngoại hối cho khách hàng tập đoàn đa quốc gia."),
+        "credit_recession": (-2, "Danh mục thẻ tín dụng bán lẻ tại Mỹ có độ nhạy cao hơn nhóm G-SIB ngang hàng khi thất nghiệp tăng.", "Tiến độ tái cấu trúc cắt chi phí và thu hẹp thị trường tiêu dùng quốc tế giúp giảm bớt độ phức tạp rủi ro."),
+    },
+    "dbk": {
+        "fed_hike": (1, "Ngân hàng Đức không hưởng trực tiếp lãi cho vay EUR từ Fed, nhưng biến động lãi suất/FX thúc đẩy doanh thu giao dịch FIC và chênh lệch USD giữ sàn lãi ECB.", "Chi phí huy động bán buôn USD tăng, hoạt động M&A/phát hành trầm lắng và danh mục CRE tại Mỹ chịu áp lực trích lập."),
+        "fed_cut": (0, "Độ nhạy lãi thuần (NII) chủ yếu phụ thuộc vào lộ trình của ECB tại Khu vực đồng Euro hơn là Fed; hạ lãi toàn cầu hỗ trợ phục hồi Origination & Advisory và DWS.", "Nếu ECB cắt lãi nhanh theo đà giảm tăng trưởng Đức, biên NIM mảng Corporate/Private Bank sẽ thu hẹp."),
+        "geopolitics_nato": (1, "Hưởng lợi gián tiếp từ làn sóng tái vũ trang và nhu cầu tài trợ hạ tầng công nghiệp/quốc phòng của Đức.", "Kinh tế Đức nhạy cảm cao với đứt gãy thương mại toàn cầu và giá khí đốt công nghiệp."),
+        "credit_recession": (-2, "Suy thoái công nghiệp Châu Âu và phơi nhiễm CRE Mỹ làm tăng mạnh trích lập dự phòng rủi ro tín dụng (LLP).", "Mảng FICC có thể hưởng lợi từ biến động lãi suất/FX nhưng không đủ bù rủi ro suy giảm chất lượng tài sản."),
+    },
+    "seba": {
+        "fed_hike": (1, "Tác động gián tiếp: lãi USD cao gây áp lực giữ lãi Riksbank neo cao lâu hơn và hỗ trợ mảng giao dịch ngoại hối/lãi suất doanh nghiệp Bắc Âu.", "Fed không điều hành lãi SEK; chi phí tài trợ vốn USD tăng và rủi ro tái cấp vốn doanh nghiệp/CRE Bắc Âu gia tăng."),
+        "fed_cut": (-1, "Lãi suất toàn cầu giảm kéo Riksbank/ECB cắt lãi nhanh hơn, nén biên NIM trên tiền gửi doanh nghiệp lớn của SEB.", "Kích hoạt lại mạnh mẽ mảng ngân hàng đầu tư (M&A/ECM) và giảm áp lực nợ xấu BĐS thương mại Bắc Âu."),
+        "credit_recession": (-1, "Doanh nghiệp công nghiệp xuất khẩu Bắc Âu và bất động sản thương mại giảm nhu cầu vay vốn và nhích nợ xấu.", "Bảng cân đối vốn CET1 dày và tệp khách hàng doanh nghiệp hạng đầu Bắc Âu giữ ROE ổn định tương đối."),
+    },
+    "ndase": {
+        "fed_hike": (1, "Hưởng gián tiếp nếu ECB và Riksbank trì hoãn hạ lãi suất để chống lạm phát nhập khẩu từ đồng USD mạnh, giữ sàn NIM toàn Bắc Âu.", "Không hưởng lợi trực tiếp từ Fed như ngân hàng Mỹ; mặt bằng lãi cao kéo dài làm nguội nhu cầu vay mua nhà tại 4 nước Bắc Âu."),
+        "fed_cut": (-1, "Chu kỳ cắt lãi tại ECB và Riksbank làm hạ dần NIM ở cả 4 thị trường Bắc Âu (Phần Lan, Thụy Điển, Đan Mạch, Na Uy).", "Hạ chi phí lãi vay kích thích giao dịch bất động sản dân cư, quản lý tài sản Wealth và giữ chất lượng tài sản tốt."),
+        "credit_recession": (-1, "Đa dạng hóa 4 nền kinh tế Bắc Âu giúp phân tán rủi ro nhưng vẫn chịu chậm tăng trưởng tín dụng khi suy thoái.", "Mô hình ngân hàng đa năng chi phí thấp và tỷ lệ bao phủ dự phòng tốt hỗ trợ cổ tức tiền mặt."),
+    },
+    "shba": {
+        "fed_hike": (0, "Tác động 2 chiều: lãi suất cao hỗ trợ NIM ngắn hạn tại Thụy Điển/Anh nhưng Fed không trực tiếp quyết định lãi suất SEK.", "Phơi nhiễm cao nhất nhóm vào BĐS thương mại (CRE) Thụy Điển và vay thế chấp kỳ hạn ngắn/thả nổi; lãi neo cao kéo dài dễ biến lợi NIM thành rủi ro nợ xấu CRE."),
+        "fed_cut": (0, "Lãi suất giảm (nếu Riksbank cắt theo) giải tỏa áp lực vỡ nợ cho danh mục BĐS thương mại Thụy Điển và hộ gia đình vay thả nổi.", "Biên NIM vay thế chấp thả nổi bị nén rất nhanh ngay sau mỗi đợt hạ lãi suất điều hành."),
+        "credit_recession": (-1, "Suy thoái công nghiệp Bắc Âu đe dọa tỷ lệ lấp đầy văn phòng và khả năng trả nợ của các công ty CRE Thụy Điển.", "Kỷ luật thẩm định tín dụng phân quyền tại chi nhánh giúp tỷ lệ nợ xấu lịch sử của Handelsbanken thuộc nhóm thấp nhất Châu Âu."),
+    },
+    "sweda": {
+        "fed_hike": (0, "Hoạt động chủ yếu bằng SEK/EUR (Thụy Điển & Baltic), chịu chi phối của Riksbank/ECB chứ không hưởng lợi trực tiếp từ lãi suất Fed.", "Khách hàng Thụy Điển vay thế chấp lãi thả nổi/kỳ hạn ngắn chịu sốc dòng tiền rất nhanh nếu lãi suất nội địa buộc neo cao theo Fed."),
+        "fed_cut": (0, "Riksbank/ECB hạ lãi suất giúp khách hàng vay mua nhà tại Thụy Điển và vùng Baltic giảm áp lực chi trả.", "Là ngân hàng bán lẻ/tiết kiệm thuần, Swedbank có độ nhạy nén NIM mạnh khi lãi suất điều hành đi xuống."),
+        "geopolitics_nato": (-1, "Phơi nhiễm thị trường vùng Baltic (Estonia, Latvia, Lithuania) tạo mức chiết khấu rủi ro địa chính trị Đông Âu.", "Vùng Baltic đang hưởng lợi đầu tư an ninh NATO và dòng vốn tái cơ cấu hạ tầng Châu Âu."),
+    },
+    "danske": {
+        "fed_hike": (0, "Vận hành theo lãi suất Danmarks Nationalbank (neo tỷ giá EUR) và mô hình thế chấp trái phiếu bảo đảm Realkredit (chuyển tiếp lãi suất) nên ít nhạy NIM trực tiếp với Fed.", "Lãi suất toàn cầu tăng cao làm giảm khối lượng vay mua nhà mới và tăng áp lực trả nợ doanh nghiệp Bắc Âu."),
+        "fed_cut": (0, "Lãi suất EUR/DKK giảm kích thích hoạt động chuyển đổi vay thế chấp Realkredit (remortgaging) mang lại thu nhập phí và giữ nợ xấu thấp.", "Lợi suất tiền gửi thanh khoản của bộ phận Large Corporates & Institutions giảm nhẹ."),
+        "credit_recession": (-1, "Suy thoái Châu Âu làm chậm nhu cầu tín dụng doanh nghiệp tại Đan Mạch và Bắc Âu.", "Mô hình trái phiếu bảo đảm Realkredit khớp kỳ hạn và đệm vốn sau xử lý án Estonia giúp ổn định cổ tức."),
+    },
+    "v": {
+        "fed_hike": (0, "Mạng lưới thu phí trên chi tiêu danh nghĩa, ít nắm rủi ro tín dụng nên không chịu gánh nặng dự phòng nợ xấu như ngân hàng.", "Lãi suất neo cao quá lâu làm chững tăng trưởng chi tiêu tùy ý của hộ gia đình sử dụng thẻ tín dụng."),
+        "inflation_oil_shock": (2, "Thu phí % trên tổng giá trị thanh toán danh nghĩa giúp doanh thu tự động trượt theo lạm phát giá hàng hóa và nhiên liệu.", "Nếu lạm phát kéo tụt sức mua thực quá sâu dẫn tới suy thoái, số lượng giao dịch xuyên biên giới biên cao có thể chậm lại."),
+        "us_elections_policy": (-1, "Rủi ro dự luật cạnh tranh phí quẹt thẻ (Credit Card Competition Act) và giám sát độc quyền thẻ ghi nợ từ Quốc hội/DOJ.", "Khả năng dự luật thông qua hoàn toàn bị hạn chế nếu Quốc hội chia rẽ và các ngân hàng phản đối mạnh."),
+    },
+    "ma": {
+        "fed_hike": (0, "Tương tự Visa, mô hình mạng thanh toán mở ít rủi ro bảng cân đối trực tiếp với lãi suất.", "Lãi cao kìm hãm dòng tiền tiêu dùng xuyên biên giới nếu đồng USD tăng giá cùng lúc."),
+        "inflation_oil_shock": (2, "Hưởng lợi tự nhiên từ mặt bằng giá giao dịch danh nghĩa tăng trên toàn cầu.", "Áp lực điều tiết phí interchange tại Châu Âu và Mỹ là rủi ro thường trực."),
+        "us_elections_policy": (-1, "Chịu giám sát chính sách về phí thanh toán thẻ (CCCA) tại Mỹ và điều tiết thanh toán tại Châu Âu.", "Mảng dịch vụ giá trị gia tăng (an ninh mạng, dữ liệu) chiếm tỷ trọng tăng dần, giảm phụ thuộc thuần vào phí thẻ."),
+    },
+    "axp": {
+        "fed_hike": (-1, "Khác V/MA, Amex giữ rủi ro tín dụng khép kín trên bảng cân đối nên chi phí vốn huy động và dự phòng thẻ tăng nhẹ.", "Tệp khách hàng thu nhập cao giúp tỷ lệ nợ xấu của AXP vẫn thấp hơn nhiều so với bình quân ngành thẻ Mỹ."),
+        "inflation_oil_shock": (2, "Khối lượng chi tiêu doanh nghiệp/du lịch danh nghĩa tăng đẩy doanh thu phí chiết khấu thương nhân.", "Chi phí phần thưởng thẻ (rewards) và tài trợ điểm du lịch có thể nhích lên."),
+        "credit_recession": (-1, "Chi tiêu giải trí/công tác doanh nghiệp của khách hàng Platinum giảm trong suy thoái và dự phòng tín dụng tăng.", "Tỷ lệ khách hàng hạng sang giữ dòng phí hội viên định kỳ (annual card fees) ổn định rất cao."),
     },
     "saab": {
         "geopolitics_nato": (3, "Hưởng lợi trực tiếp hàng đầu từ tái vũ trang Bắc Âu/NATO với backlog kỷ lục 364,2 tỷ SEK."),
@@ -388,11 +783,50 @@ def clamp_score(v):
     return max(-3, min(3, int(round(v))))
 
 
+def default_caveat_for(st, sc_id, s_val):
+    cat = st.get("category") or ""
+    reg = infer_region(st)
+    if sc_id == "fed_hike":
+        if s_val > 0:
+            return "Lợi thế sẽ đảo chiều nếu đường cong lợi suất đảo ngược kéo dài (deposit beta tăng) hoặc lãi neo cao gây suy thoái và nén bội số P/E."
+        if s_val < 0:
+            return "Nếu doanh nghiệp giữ tiền mặt dồi dào hoặc khóa lãi suất nợ cố định dài hạn, áp lực tài chính ngắn hạn sẽ nhẹ hơn dự báo."
+        return f"Dù cân bằng ban đầu ở {reg}, biến động chi phí vốn và dòng tiền ngành {cat} có thể đảo chiều nếu lãi thực giữ cao nhiều quý."
+    if sc_id == "fed_cut":
+        if s_val > 0:
+            return "Lợi ích WACC giảm chỉ phát huy trong kịch bản Hạ cánh mềm; nếu Fed cắt lãi vì suy thoái sâu, sụt giảm nhu cầu sẽ lấn át."
+        if s_val < 0:
+            return "Hoạt động phát hành vốn, giao dịch thị trường hoặc chất lượng tín dụng thường cải thiện, giúp bù đắp một phần biên lãi giảm."
+        return "Tác động 2 chiều giữa biên lãi ròng thu hẹp và phục hồi khối lượng tín dụng/định giá tài sản sẽ quyết định hướng đi cổ phiếu."
+    if sc_id == "trade_war_tariffs":
+        if s_val > 0:
+            return "Rủi ro bị miễn trừ thuế song phương bất ngờ hoặc đối tác nước ngoài trả đũa trực tiếp vào hàng xuất khẩu/nhân hiệu Mỹ."
+        return "Doanh nghiệp đầu ngành có sức mua áp đảo hoặc chuỗi cung ứng đa quốc gia linh hoạt có thể chuyển dịch nguồn cung để giảm sốc biên."
+    if sc_id == "us_elections_policy":
+        return "Quốc hội Mỹ chia rẽ (Gridlock) hoặc quá trình tố tụng/lập pháp kéo dài nhiều năm thường làm dịu các kịch bản chính sách cực đoan."
+    if sc_id == "inflation_oil_shock":
+        if s_val > 0:
+            return "Nếu giá dầu/hàng hóa vượt ngưỡng phá hủy cầu (> $120-$140/bbl) hoặc chịu thuế lợi nhuận bất thường, đà tăng sẽ đảo chiều nhanh."
+        return "Doanh nghiệp có hợp đồng phòng hộ nguyên liệu/nhiên liệu dài hạn hoặc quyền chuyển giá mạnh sẽ chống chịu tốt hơn bình quân ngành."
+    if sc_id == "geopolitics_nato":
+        return "Thỏa thuận ngừng bắn bất ngờ có thể gây chốt lời ngắn hạn ở nhóm hưởng lợi, trong khi nút thắt chuỗi cung ứng làm chậm tốc độ ghi nhận doanh thu."
+    if sc_id == "ai_capex_slowdown":
+        return "Cạnh tranh AI mang tính bắt buộc khiến Hyperscalers khó cắt CapEx đồng loạt, và chi phí suy luận rẻ kích thích phần mềm ứng dụng tăng tốc."
+    if sc_id == "credit_recession":
+        return "Các biện pháp nới lỏng tài khóa và tiền tệ phản chu kỳ của NHTW có thể giúp cổ phiếu chu kỳ tạo đáy sớm hơn số liệu kinh tế thực."
+    if sc_id == "usd_surge":
+        return "Hợp đồng phòng hộ tỷ giá (FX hedging) làm chậm hiệu ứng thực tế 2-4 quý và có thể phát sinh lỗ/lãi định giá lại phái sinh ngắn hạn."
+    if sc_id == "crypto_policy":
+        return "Biến động thanh khoản M2 toàn cầu và cạnh tranh nén phí giao dịch (fee compression) thường chi phối mạnh không kém khung pháp lý."
+    return "Cần theo dõi số liệu biên lợi nhuận và dòng tiền thực tế hàng quý để kiểm chứng mức độ truyền dẫn."
+
+
 def default_score_and_reason(st, sc_id, raw, res, orig_m):
     slug = st["slug"]
     cat = st.get("category") or ""
     sub = (st.get("sub_sector") or "").lower()
     cur = st.get("currency") or "USD"
+    reg = infer_region(st)
     lynch = (st.get("lynch_type") or "").lower()
     pe_f = st.get("pe_fwd") or (orig_m.get("target_pe") if orig_m else None)
     ebit_m = st.get("ebit_margin")
@@ -404,8 +838,8 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
     net_cash_pos = cash > debt * 1.1
     high_debt = debt > cash * 2.5 and debt > 1e9
     loss_making = (ebit_m is not None and ebit_m < 0.03)
-    is_us = cur == "USD" and not slug in ("tsm", "skhy", "ryaay", "eqnr", "b", "cnq", "grab", "nvo", "azn")
-    is_eu = cur in ("EUR", "SEK", "NOK", "DKK", "GBp", "GBP", "CHF")
+    is_us = (reg == "Mỹ (US)")
+    is_eu = (reg == "Châu Âu & Bắc Âu")
     is_gold = slug in ("nem", "b", "lug", "msa")
     is_copper_steel = slug in ("fcx", "lumi", "bol", "nue", "ssabb", "mp", "uamy")
     is_insurer = slug in ("oscr", "unh", "elv", "ci", "hum", "cnc", "cvs")
@@ -416,139 +850,143 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 1. fed_hike
     if sc_id == "fed_hike":
-        if is_bank:
-            return 2, f"Ngân hàng hưởng lợi từ đường cong lãi suất neo cao giúp duy trì NIM và lợi suất tiền gửi CASA."
+        if is_bank and is_us:
+            return 2, "Ngân hàng Mỹ hưởng lợi trực tiếp khi cho vay thả nổi định giá lại theo SOFR/Prime trên nền tiền gửi CASA chi phí thấp.", "Rủi ro đảo chiều nếu đường cong lợi suất đảo ngược kéo dài (deposit beta tăng), lỗ sổ sách trái phiếu HTM phình to hoặc nợ xấu thẻ/CRE bùng phát."
+        if is_bank and is_eu:
+            return 0, "Ngân hàng Châu Âu/Bắc Âu vận hành theo lãi suất ECB/Riksbank/DKK nên KHÔNG hưởng lợi trực tiếp từ Fed tăng lãi.", "Truyền dẫn gián tiếp làm đắt chi phí funding USD và khiến khách hàng vay thế chấp/CRE thả nổi Bắc Âu chịu áp lực trả nợ."
         if is_fintech_rate:
-            return 1, f"Thu nhập lãi từ tiền mặt khách hàng/dự trữ tăng lên, dù khối lượng giao dịch mạo hiểm có thể hạ nhiệt."
+            return 1, "Thu nhập lãi từ tiền mặt khách hàng/dự trữ tăng lên, dù khối lượng giao dịch tài sản rủi ro có thể hạ nhiệt.", "Rủi ro khách hàng rút tiền nhàn rỗi chuyển sang MMF/trái phiếu Kho bạc làm co hẹp tài sản sinh lãi."
         if is_insurer:
-            return 1, f"Danh mục đầu tư float bảo hiểm hưởng lợi lợi suất trái phiếu ngắn hạn cao hơn."
+            return 1, "Danh mục đầu tư float bảo hiểm hưởng lợi lợi suất trái phiếu ngắn hạn cao hơn.", "Chi phí y tế lạm phát dai dẳng hoặc giảm định giá danh mục trái phiếu dài hạn có thể bù trừ phần thu nhập tài chính."
         if is_fintech_credit:
-            return -2, f"Chi phí vốn huy động tăng và áp lực nợ xấu người tiêu dùng bào mòn biên lợi nhuận."
+            return -2, "Chi phí vốn huy động tăng và áp lực nợ xấu người tiêu dùng bào mòn biên lợi nhuận.", "Nếu tỷ lệ thất nghiệp vẫn thấp và tăng trưởng thu nhập bù kịp, chất lượng danh mục cho vay có thể giữ tốt hơn dự kiến."
         if cat == "Hàng không" or high_debt:
-            return -2, f"Chi phí lãi vay tăng trên đòn bẩy nợ lớn và áp lực chiết khấu dòng tiền tương lai."
+            return -2, "Chi phí lãi vay tăng trên đòn bẩy nợ lớn và áp lực chiết khấu dòng tiền tương lai.", "Doanh nghiệp đã khóa lãi nợ dài hạn cố định với kỳ hạn đáo hạn xa chịu tác động chậm hơn."
         if loss_making or (pe_f and pe_f > 32) or cat in ("Phần mềm & Nền tảng", "Công nghệ & AI"):
             if net_cash_pos and (ebit_m or 0) > 0.25:
-                return 0, f"Đệm tiền mặt ròng và biên lợi nhuận cao cân bằng áp lực chiết khấu WACC khi lãi suất neo cao."
-            return -2, f"WACC tăng nén mạnh bội số định giá cổ phiếu tăng trưởng/kỳ hạn dài hoặc chưa tạo FCF dồi dào."
+                return 0, "Đệm tiền mặt ròng và biên lợi nhuận cao cân bằng áp lực chiết khấu WACC khi lãi suất neo cao.", "Mức định giá P/E cao vẫn nhạy cảm nếu tăng trưởng lợi nhuận chậm lại trong môi trường chi phí vốn đắt đỏ."
+            return -2, "WACC tăng nén mạnh bội số định giá cổ phiếu tăng trưởng/kỳ hạn dài hoặc chưa tạo FCF dồi dào.", "Tốc độ tăng trưởng doanh thu/ARR vượt kỳ vọng vẫn có thể bảo vệ định giá bất chấp WACC cao."
         if net_cash_pos:
-            return 1, f"Bảng cân đối tiền mặt ròng dương giúp thu lãi tiền gửi thay vì chịu gánh nặng chi phí vay."
-        return 0, f"Tác động trung tính: chi phí vốn tăng nhẹ được cân bằng bởi sức mạnh dòng tiền lõi."
+            return 1, "Bảng cân đối tiền mặt ròng dương giúp thu lãi tiền gửi thay vì chịu gánh nặng chi phí vay.", "Tác động tích cực từ tiền mặt thường nhỏ hơn tác động cầu suy giảm nếu kinh tế chậm lại vì lãi cao."
+        return 0, "Tác động trung tính: chi phí vốn tăng nhẹ được cân bằng bởi sức mạnh dòng tiền lõi.", "Cần theo dõi chi phí đảo nợ trong 12-24 tháng tới nếu mặt bằng lãi cao kéo dài."
 
     # 2. fed_cut
     if sc_id == "fed_cut":
-        if is_bank:
-            return -1, f"Lãi suất điều hành giảm gây áp lực thu hẹp dần biên lãi ròng (NIM), bù đắp một phần nhờ nhu cầu tín dụng."
+        if is_bank and is_us:
+            return -1, "Lãi suất điều hành Mỹ giảm gây áp lực thu hẹp dần biên lãi ròng (NIM) của ngân hàng truyền thống.", "Hạ lãi trong kịch bản Hạ cánh mềm giải tỏa lỗ sổ sách trái phiếu HTM, kích hoạt IB/M&A và giảm nợ xấu."
+        if is_bank and is_eu:
+            return 0, "Fed hạ lãi không quyết định trực tiếp lãi ECB/Riksbank, dù tạo dư địa cho NHTW Châu Âu nới lỏng theo.", "Nếu Bắc Âu hạ lãi, NIM thả nổi bị nén nhanh nhưng rủi ro vỡ nợ bất động sản thương mại (CRE) được giải tỏa rõ rệt."
         if is_fintech_rate:
-            return -1, f"Giảm thu nhập lãi tiền mặt ký quỹ, dù thanh khoản thị trường chứng khoán/crypto thường sôi động hơn."
+            return -1, "Giảm thu nhập lãi tiền mặt ký quỹ/dự trữ, dù thanh khoản thị trường chứng khoán/crypto thường sôi động hơn.", "Khối lượng giao dịch và dòng tiền ký quỹ tăng mạnh có thể bù đắp hoàn toàn phần NII bị mất."
         if is_fintech_credit or slug in ("hd", "tsla", "gm", "f"):
-            return 2, f"Giảm chi phí vốn vay tiêu dùng, thẻ, mua nhà/ô tô và hỗ trợ chất lượng tín dụng."
+            return 2, "Giảm chi phí vốn vay tiêu dùng, thẻ, mua nhà/ô tô và hỗ trợ chất lượng tín dụng.", "Chỉ tích cực trọn vẹn nếu hạ lãi do lạm phát hạ nhiệt (hạ cánh mềm), không phải vì suy thoái mất việc làm."
         if is_gold:
-            return 2, f"Lãi suất thực giảm làm giảm chi phí cơ hội nắm giữ vàng, thường đẩy giá vàng bứt phá."
+            return 2, "Lãi suất thực giảm làm giảm chi phí cơ hội nắm giữ vàng, thường đẩy giá vàng bứt phá.", "Nếu Fed cắt lãi kèm tăng trưởng mạnh khiến lợi suất 10Y bật tăng lại, đà tăng giá vàng có thể giằng co."
         if cat in ("Công nghệ & AI", "Phần mềm & Nền tảng", "Bán dẫn & Phần cứng") or high_debt:
-            return 2, f"Hạ lãi suất chiết khấu WACC giúp nới rộng bội số P/E mục tiêu và giảm áp lực chi phí nợ."
+            return 2, "Hạ lãi suất chiết khấu WACC giúp nới rộng bội số P/E mục tiêu và giảm áp lực chi phí nợ.", "Độ nhạy WACC giảm hiệu quả nếu lợi suất trái phiếu 10Y không giảm tương ứng hoặc kinh tế suy thoái."
         if cat == "Hàng không" or cat == "Tiêu dùng & Bán lẻ":
-            return 1, f"Kích thích chi tiêu tiêu dùng, du lịch và hạ chi phí tái cấp vốn đội bay/cửa hàng."
-        return 1, f"Mặt bằng chi phí vốn nới lỏng hỗ trợ mở rộng định giá tương đối của tài sản cổ phiếu."
+            return 1, "Kích thích chi tiêu tiêu dùng, du lịch và hạ chi phí tái cấp vốn đội bay/cửa hàng.", "Nếu nguyên nhân hạ lãi là cầu tiêu dùng suy yếu đột ngột, doanh số sẽ chậm lại trước khi lãi thấp phát huy tác dụng."
+        return 1, "Mặt bằng chi phí vốn nới lỏng hỗ trợ mở rộng định giá tương đối của tài sản cổ phiếu.", "Cần phân biệt giữa nới lỏng phòng ngừa và nới lỏng khẩn cấp khi chu kỳ lợi nhuận đảo chiều."
 
     # 3. trade_war_tariffs
     if sc_id == "trade_war_tariffs":
         if slug in ("fslr", "nue", "mp", "uamy"):
-            return 3, f"Hưởng lợi trực diện hàng rào thuế quan bảo hộ sản xuất nội địa Mỹ và chuỗi cung ứng đồng minh."
+            return 3, "Hưởng lợi trực diện hàng rào thuế quan bảo hộ sản xuất nội địa Mỹ và chuỗi cung ứng đồng minh.", "Rủi ro đàm phán miễn trừ thuế đột ngột hoặc đối tác trả đũa vào các mảng xuất khẩu khác."
         if cat == "Bán dẫn & Phần cứng":
-            return -2, f"Phơi nhiễm nặng với kiểm soát xuất khẩu sang Trung Quốc và thuế quan lên chuỗi cung ứng bán dẫn Á-Mỹ."
+            return -2, "Phơi nhiễm nặng với kiểm soát xuất khẩu sang Trung Quốc và thuế quan lên chuỗi cung ứng bán dẫn Á-Mỹ.", "Cầu AI nội địa Mỹ/phương Tây và trợ cấp chuyển dịch chuỗi cung ứng vẫn có thể bù đắp một phần công suất."
         if cat in ("Công nghiệp & Ô tô",) and slug in ("gm", "f", "volvb", "ba", "air", "tsla"):
-            return -2, f"Thuế nhập khẩu linh kiện/xe và nguy cơ trả đũa thương mại làm tăng giá vốn và gián đoạn chuỗi cung ứng."
+            return -2, "Thuế nhập khẩu linh kiện/xe và nguy cơ trả đũa thương mại làm tăng giá vốn và gián đoạn chuỗi cung ứng.", "Năng lực sản xuất sẵn có bên trong thị trường Mỹ hoặc Châu Âu giúp giảm bớt tác động hơn đối thủ thuần nhập khẩu."
         if cat == "Tiêu dùng & Bán lẻ" and slug in ("lulu", "anf", "clasb", "aapl"):
-            return -2, f"Chuỗi gia công châu Á chịu trực tiếp thuế nhập khẩu IEEPA/301 làm ép biên gộp nếu khó tăng giá bán."
+            return -2, "Chuỗi gia công châu Á chịu trực tiếp thuế nhập khẩu IEEPA/301 làm ép biên gộp nếu khó tăng giá bán.", "Các thương hiệu mạnh có thể chuyển dần nhà máy sang Việt Nam/Ấn Độ/Mexico và thương lượng chia sẻ giá với nhà cung cấp."
         if cat == "Quốc phòng & An ninh":
-            return 1, f"Căng thẳng chiến lược thúc đẩy nội địa hóa chuỗi cung ứng quốc phòng, ít phụ thuộc thị trường Trung Quốc."
+            return 1, "Căng thẳng chiến lược thúc đẩy nội địa hóa chuỗi cung ứng quốc phòng, ít phụ thuộc thị trường Trung Quốc.", "Chi phí linh kiện điện tử hoặc kim loại hiếm đặc chủng toàn cầu vẫn có nguy cơ đội giá và kéo dài thời gian giao hàng."
         if is_insurer or is_bank:
-            return 1, f"Hoạt động dịch vụ tài chính/y tế nội địa gần như miễn nhiễm trực tiếp trước thuế quan hàng hóa."
-        return 0, f"Tác động gián tiếp không đáng kể so với nhóm sản xuất xuất nhập khẩu xuyên biên giới."
+            return 1, "Hoạt động dịch vụ tài chính/y tế nội địa gần như miễn nhiễm trực tiếp trước thuế quan hàng hóa.", "Tác động gián tiếp xảy ra nếu thuế quan đẩy lạm phát quay lại hoặc kéo tăng trưởng tín dụng khách hàng doanh nghiệp chậm lại."
+        return 0, "Tác động gián tiếp không đáng kể so với nhóm sản xuất xuất nhập khẩu xuyên biên giới.", "Thuế quan quy mô lớn vẫn có thể gây lạm phát chi phí đầu vào gián tiếp trên toàn nền kinh tế."
 
     # 4. us_elections_policy
     if sc_id == "us_elections_policy":
         if is_insurer:
-            return -2, f"Nhạy cảm trực diện với quyết định của Quốc hội Mỹ về trợ cấp ACA, định mức Medicare Advantage và quy định PBM."
+            return -2, "Nhạy cảm trực diện với quyết định của Quốc hội Mỹ về trợ cấp ACA, định mức Medicare Advantage và quy định PBM.", "Quốc hội chia rẽ thường trì hoãn cải tổ triệt để, hoặc chính sách tăng hỗ trợ bảo hiểm giúp biên lợi nhuận phục hồi."
         if is_pharma:
-            return -2, f"Chịu rủi ro đàm phán giá thuốc Medicare (IRA) và sức ép giảm chi phí y tế công từ Quốc hội Mỹ."
+            return -2, "Chịu rủi ro đàm phán giá thuốc Medicare (IRA) và sức ép giảm chi phí y tế công từ Quốc hội Mỹ.", "Thuốc sinh học đột phá mới (GLP-1, ung thư đích) vẫn giữ được quyền định giá trong giai đoạn bảo hộ sáng chế."
         if slug in ("v", "ma", "axp", "goog", "meta", "amzn", "aapl", "bkng"):
-            return -1, f"Chịu giám sát chống độc quyền DOJ/FTC hoặc dự luật phí quẹt thẻ (Credit Card Competition Act)."
+            return -1, "Chịu giám sát chống độc quyền DOJ/FTC hoặc dự luật phí quẹt thẻ (Credit Card Competition Act).", "Thủ tục kiện tụng và kháng cáo kéo dài nhiều năm, hạn chế tác động ngắn hạn lên dòng tiền cốt lõi."
         if slug in ("xom", "cvx", "cop", "lmt", "rtx", "gd", "pltr", "crcl", "coin", "hood"):
-            return 2, f"Hưởng lợi nếu chính sách Mỹ ưu tiên cấp phép dầu khí, ngân sách quốc phòng và khung pháp lý crypto/stablecoin."
+            return 2, "Hưởng lợi nếu chính sách Mỹ ưu tiên cấp phép dầu khí, ngân sách quốc phòng và khung pháp lý crypto/stablecoin.", "Biến động kết quả bầu cử giữa kỳ hoặc áp lực thâm hụt ngân sách liên bang có thể làm chệch tiến độ thực thi."
         if is_eu and cat in ("Quốc phòng & An ninh",):
-            return 2, f"Áp lực chia sẻ gánh nặng NATO từ Mỹ buộc Châu Âu đẩy nhanh tự chủ và tăng chi ngân sách quốc phòng."
-        return 0, f"Phơi nhiễm chính sách Quốc hội Mỹ ở mức vừa phải, phụ thuộc chủ yếu vào thuế TNDN chung."
+            return 2, "Áp lực chia sẻ gánh nặng NATO từ Mỹ buộc Châu Âu đẩy nhanh tự chủ và tăng chi ngân sách quốc phòng.", "Rủi ro đàm phán hòa bình sớm hoặc rào cản mua sắm nội khối EU làm chậm thanh toán hợp đồng."
+        return 0, "Phơi nhiễm chính sách Quốc hội Mỹ ở mức vừa phải, phụ thuộc chủ yếu vào thuế TNDN chung.", "Thay đổi thuế suất doanh nghiệp (21% vs 28%) hoặc chính sách khấu hao CapEx vẫn tạo biến động EPS toàn thị trường."
 
     # 5. inflation_oil_shock
     if sc_id == "inflation_oil_shock":
         if cat == "Năng lượng & Dầu khí":
-            return 3, f"Hưởng lợi trực tiếp và mạnh nhất: giá dầu/khí leo thang khuếch đại FCF thượng nguồn và cổ tức/buyback."
+            return 3, "Hưởng lợi trực tiếp và mạnh nhất: giá dầu/khí leo thang khuếch đại FCF thượng nguồn và cổ tức/buyback.", "Rủi ro giá dầu quá nóng dẫn đến phá hủy cầu (suy thoái) hoặc thuế lợi nhuận bất thường tại Anh/EU."
         if is_gold or slug in ("fcx", "lumi", "bol", "nue", "ssabb", "cat", "de"):
-            return 2, f"Tài sản cứng và hàng hóa công nghiệp tăng giá giúp bù đắp chi phí năng lượng, giữ biên gộp tốt."
+            return 2, "Tài sản cứng và hàng hóa công nghiệp tăng giá giúp bù đắp chi phí năng lượng, giữ biên gộp tốt.", "Giá diesel/điện tăng mạnh vẫn đẩy chi phí khai thác (AISC) lên cao nếu giá kim loại chững lại."
         if slug in ("v", "ma", "axp"):
-            return 2, f"Mô hình thu % trên giá trị thanh toán danh nghĩa hưởng lợi tự nhiên khi mặt bằng giá hàng hóa/nhiên liệu tăng."
+            return 2, "Mô hình thu % trên giá trị thanh toán danh nghĩa hưởng lợi tự nhiên khi mặt bằng giá hàng hóa/nhiên liệu tăng.", "Lạm phát kéo dài quá mức sẽ ăn mòn chi tiêu giải trí và du lịch xuyên biên giới của người tiêu dùng."
         if slug in ("cost", "wmt", "axfo", "ko", "pep", "apotea"):
-            return 1, f"Sức mạnh quy mô và danh mục hàng thiết yếu cho phép chuyển chi phí đầu vào và thu hút khách tiết kiệm."
+            return 1, "Sức mạnh quy mô và danh mục hàng thiết yếu cho phép chuyển chi phí đầu vào và thu hút khách tiết kiệm.", "Khách hàng dịch chuyển sang hàng nhãn riêng biên thấp hơn hoặc cắt giảm nhóm hàng gia dụng tùy ý."
         if cat == "Hàng không":
-            return -3, f"Nhiên liệu hàng không là cấu phần chi phí lớn nhất; cú sốc giá dầu $100+ nhanh chóng thổi bay lợi nhuận."
+            return -3, "Nhiên liệu hàng không là cấu phần chi phí lớn nhất; cú sốc giá dầu $100+ nhanh chóng thổi bay lợi nhuận.", "Các hãng phòng hộ nhiên liệu tốt (như RYAAY) hoặc sở hữu nhà máy lọc dầu chịu đòn nhẹ hơn và giành thị phần."
         if cat in ("Tiêu dùng & Bán lẻ", "Công nghiệp & Ô tô"):
-            return -1, f"Lạm phát bào mòn sức mua hộ gia đình và đẩy chi phí logistics, nguyên liệu đầu vào tăng cao."
-        return 0, f"Chi phí tiền lương/vận hành nhích tăng nhưng không bị sốc nhiên liệu trực diện."
+            return -1, "Lạm phát bào mòn sức mua hộ gia đình và đẩy chi phí logistics, nguyên liệu đầu vào tăng cao.", "Doanh nghiệp sở hữu thương hiệu định vị cao hoặc hợp đồng chuyển chi phí (pass-through) bảo vệ tốt biên lợi nhuận."
+        return 0, "Chi phí tiền lương/vận hành nhích tăng nhưng không bị sốc nhiên liệu trực diện.", "Tác động gián tiếp thông qua lãi suất Fed phải neo cao lâu hơn để kiềm chế lạm phát."
 
     # 6. geopolitics_nato
     if sc_id == "geopolitics_nato":
         if cat == "Quốc phòng & An ninh":
-            return 3, f"Hưởng lợi cấu trúc nhiều năm từ chu kỳ tái vũ trang NATO (2%-3,5% GDP), lấp đầy order backlog kỷ lục."
+            return 3, "Hưởng lợi cấu trúc nhiều năm từ chu kỳ tái vũ trang NATO (2%-3,5% GDP), lấp đầy order backlog kỷ lục.", "Nút thắt chuỗi cung ứng thuốc nổ/động cơ hoặc thỏa thuận ngừng bắn đột ngột có thể kích hoạt nhịp chốt lời bội số cao."
         if slug in ("ba", "gd", "ge", "air", "pltr", "spcx"):
-            return 2, f"Đơn hàng quốc phòng, tên lửa, vệ tinh và phần mềm chiến trường AI tăng tốc cùng ngân sách an ninh."
+            return 2, "Đơn hàng quốc phòng, tên lửa, vệ tinh và phần mềm chiến trường AI tăng tốc cùng ngân sách an ninh.", "Mảng hàng không dân dụng (như BA, AIR, GE) có thể chậm lại gián tiếp nếu xung đột lan rộng làm giảm lưu lượng bay quốc tế."
         if cat == "Năng lượng & Dầu khí" or is_gold or slug in ("mp", "uamy"):
-            return 2, f"Căng thẳng địa chính trị nâng giá bảo chứng năng lượng ngoài Nga, vàng trú ẩn và khoáng sản chiến lược."
+            return 2, "Căng thẳng địa chính trị nâng giá bảo chứng năng lượng ngoài Nga, vàng trú ẩn và khoáng sản chiến lược.", "Can thiệp chính trị xả kho dự trữ dầu chiến lược (SPR) hoặc hạ nhiệt xung đột nhanh sẽ thu hẹp phần bù địa chính trị."
         if cat == "Hàng không" or slug in ("bkng", "abnb", "rcl"):
-            return -2, f"Nguy cơ đóng cửa không phận, phụ phí bảo hiểm chiến tranh và tâm lý e ngại du lịch quốc tế."
+            return -2, "Nguy cơ đóng cửa không phận, phụ phí bảo hiểm chiến tranh và tâm lý e ngại du lịch quốc tế.", "Nhu cầu du lịch nội địa tại Mỹ và Châu Âu thường dịch chuyển thay thế tuyến đường bay rủi ro cao."
         if cat == "Bán dẫn & Phần cứng":
-            return -2, f"Chuỗi cung ứng phụ thuộc lớn vào công suất đúc chip và đóng gói tại Đài Loan/Hàn Quốc."
-        return 0, f"Tác động trực tiếp thấp trừ khi xung đột lan rộng thành suy thoái thương mại toàn cầu."
+            return -2, "Chuỗi cung ứng phụ thuộc lớn vào công suất đúc chip và đóng gói tại Đài Loan/Hàn Quốc.", "Khách hàng phương Tây đẩy mạnh dự trữ tồn kho an toàn và thúc đẩy nội địa hóa nhà máy sản xuất tại Mỹ/EU."
+        return 0, "Tác động trực tiếp thấp trừ khi xung đột lan rộng thành suy thoái thương mại toàn cầu.", "Cần theo dõi rủi ro đứt gãy tuyến vận tải biển qua Biển Đỏ/eo biển Hormuz làm tăng chi phí bảo hiểm và cước tàu."
 
     # 7. ai_capex_slowdown
     if sc_id == "ai_capex_slowdown":
         if slug in ("nvda", "tsm", "skhy", "mu", "avgo", "amd", "lrcx", "amat", "mrvl", "dell", "crwv", "nbis", "orcl"):
-            return -3, f"Rủi ro trực diện nhất nếu Hyperscalers tạm dừng tốc độ tăng CapEx AI để tiêu hóa công suất phần cứng."
+            return -3, "Rủi ro trực diện nhất nếu Hyperscalers tạm dừng tốc độ tăng CapEx AI để tiêu hóa công suất phần cứng.", "Rào cản cạnh tranh sống còn (Prisoner's Dilemma) khiến các Big Tech rất khó dừng đột ngột đầu tư hạ tầng AI thế hệ kế tiếp."
         if slug in ("msft", "meta", "goog", "amzn", "gev", "enr1n", "abb", "mtrs", "spcx", "ant", "pltr", "atcob"):
-            return -2, f"Đơn hàng hạ tầng điện/làm mát/cloud AI giảm tốc hoặc áp lực khấu hao tài sản GPU cao khiến định giá nén lại."
+            return -2, "Đơn hàng hạ tầng điện/làm mát/cloud AI giảm tốc hoặc áp lực khấu hao tài sản GPU cao khiến định giá nén lại.", "Hyperscalers được giải tỏa gánh nặng đốt FCF còn nhóm lưới điện (GEV, ENR1n, ABB) vẫn còn backlog thiếu hụt điện cấu trúc nhiều năm."
         if cat in ("Y tế & Dược phẩm", "Tiêu dùng & Bán lẻ", "Năng lượng & Dầu khí") or slug in ("shba", "nem", "lug"):
-            return 1, f"Dòng tiền tổ chức có xu hướng xoay vòng sang nhóm phòng thủ tạo tiền mặt ổn định khi cơn sốt CapEx AI hạ nhiệt."
-        return 0, f"Ít phụ thuộc vào chu kỳ đầu tư máy chủ trung tâm dữ liệu AI."
+            return 1, "Dòng tiền tổ chức có xu hướng xoay vòng sang nhóm phòng thủ tạo tiền mặt ổn định khi cơn sốt CapEx AI hạ nhiệt.", "Nếu AI hạ nhiệt kéo thị trường chứng khoán chung điều chỉnh mạnh, nhóm phòng thủ ít khi tăng mạnh về giá tuyệt đối mà chủ yếu vượt trội tương đối."
+        return 0, "Ít phụ thuộc vào chu kỳ đầu tư máy chủ trung tâm dữ liệu AI.", "Làn sóng phần mềm và doanh nghiệp ứng dụng AI thậm chí hưởng lợi từ giá thành suy luận/token giảm sâu."
 
     # 8. credit_recession
     if sc_id == "credit_recession":
         if is_pharma or is_insurer or cat == "Quốc phòng & An ninh" or is_gold:
-            return 2, f"Nhu cầu thiết yếu hoặc hợp đồng chính phủ giúp doanh thu và dòng tiền đứng vững xuyên suy thoái."
+            return 2, "Nhu cầu thiết yếu hoặc hợp đồng chính phủ giúp doanh thu và dòng tiền đứng vững xuyên suy thoái.", "Bội số định giá cổ phiếu phòng thủ có thể bị chốt lời nếu nhà đầu tư bắt đáy cổ phiếu chu kỳ ngay khi có gói kích thích."
         if slug in ("cost", "wmt", "axfo", "ko", "pep", "mcd", "apotea"):
-            return 2, f"Hàng thiết yếu và bán lẻ giá trị hưởng lợi xu hướng thắt chặt chi tiêu (trade-down) của người tiêu dùng."
+            return 2, "Hàng thiết yếu và bán lẻ giá trị hưởng lợi xu hướng thắt chặt chi tiêu (trade-down) của người tiêu dùng.", "Người tiêu dùng có thể chuyển dịch sang mặt hàng cơ bản biên gộp mỏng hơn và đòi hỏi khuyến mãi nhiều hơn."
         if cat == "Hàng không" or is_fintech_credit or slug in ("c", "bac", "wfc", "dbk", "rcl", "anf", "lulu", "f", "gm", "ba", "crwv", "ssabb", "fcx"):
-            return -2, f"Nhu cầu chu kỳ giảm mạnh kết hợp nợ vay cao hoặc gia tăng trích lập dự phòng rủi ro tín dụng."
+            return -2, "Nhu cầu chu kỳ giảm mạnh kết hợp nợ vay cao hoặc gia tăng trích lập dự phòng rủi ro tín dụng.", "Phản ứng hạ lãi và bơm thanh khoản của NHTW thường giúp các cổ phiếu chu kỳ có bảng cân đối khỏe tạo đáy sớm trước GDP."
         if is_bank:
-            return -1, f"Suy thoái kéo tăng nợ xấu (NPL) và chững tăng trưởng tín dụng, dù đệm vốn CET1 dày giúp chống đỡ."
-        return -1, f"Tăng trưởng doanh thu chậm lại do ngân sách doanh nghiệp và người tiêu dùng thắt chặt."
+            return -1, "Suy thoái kéo tăng nợ xấu (NPL) và chững tăng trưởng tín dụng, dù đệm vốn CET1 dày giúp chống đỡ.", "Các ngân hàng dẫn đầu (JPM, NDASE) thường hút tiền gửi an toàn và gom thị phần khi đối thủ nhỏ suy yếu."
+        return -1, "Tăng trưởng doanh thu chậm lại do ngân sách doanh nghiệp và người tiêu dùng thắt chặt.", "Doanh nghiệp nắm tiền mặt ròng lớn và hợp đồng SaaS/bảo trì định kỳ sẽ giữ dòng tiền ổn định hơn ngành."
 
     # 9. usd_surge
     if sc_id == "usd_surge":
-        if is_eu or slug in ("tsm", "skhy", "cnq", "grab"):
-            return 2, f"Doanh thu hoặc định giá sản phẩm gắn chặt USD trong khi phần lớn chi phí/niêm yết bằng nội tệ ngoài Mỹ giúp biên quy đổi mở rộng."
+        if is_eu or reg == "Châu Á & Quốc tế":
+            return 2, "Doanh thu hoặc định giá sản phẩm gắn chặt USD trong khi phần lớn chi phí/niêm yết bằng nội tệ ngoài Mỹ giúp biên quy đổi mở rộng.", "Hợp đồng phòng hộ tỷ giá (FX hedge) hoặc chi phí đầu vào USD (như nhiên liệu/máy bay của hàng không EU) có thể đảo ngược tác động."
         if is_us and cat in ("Công nghệ & AI", "Phần mềm & Nền tảng", "Bán dẫn & Phần cứng", "Tiêu dùng & Bán lẻ", "Y tế & Dược phẩm"):
-            return -1, f"Tỷ trọng doanh thu quốc tế đáng kể chịu lực cản quy đổi tỷ giá (FX headwind) khi báo cáo bằng USD."
-        return 0, f"Cơ cấu doanh thu và chi phí cân bằng tương đối theo đồng tiền báo cáo chính."
+            return -1, "Tỷ trọng doanh thu quốc tế đáng kể chịu lực cản quy đổi tỷ giá (FX headwind) khi báo cáo bằng USD.", "Chênh lệch tỷ giá thường được phản ánh theo doanh thu tính bằng ngoại tệ (constant currency) nên ít làm thay đổi định giá nội tại dài hạn."
+        return 0, "Cơ cấu doanh thu và chi phí cân bằng tương đối theo đồng tiền báo cáo chính.", "Biến động tỷ giá quá nhanh vẫn có thể gây thắt chặt thanh khoản toàn cầu trong ngắn hạn."
 
     # 10. crypto_policy
     if sc_id == "crypto_policy":
         if slug in ("crcl", "coin", "hood", "etor"):
-            return 3, f"Tác động trực tiếp hàng đầu từ khung pháp lý Stablecoin/Crypto (GENIUS Act/MiCA) và thanh khoản thị trường tài sản số."
+            return 3, "Tác động trực tiếp hàng đầu từ khung pháp lý Stablecoin/Crypto (GENIUS Act/MiCA) và thanh khoản thị trường tài sản số.", "Nén phí giao dịch cạnh tranh và rủi ro lãi suất Fed giảm đồng thời (với CRCL) có thể thu hẹp biên lợi nhuận ròng."
         if slug in ("sofi", "v", "ma", "klar", "nvda", "tsla", "amd", "grab"):
-            return 1, f"Hưởng lợi gián tiếp từ tích hợp thanh toán stablecoin xuyên biên giới hoặc nhu cầu hạ tầng phần cứng/hệ sinh thái."
-        return 0, f"Hoạt động kinh doanh cốt lõi không phụ thuộc trực tiếp vào chính sách tài sản số."
+            return 1, "Hưởng lợi gián tiếp từ tích hợp thanh toán stablecoin xuyên biên giới hoặc nhu cầu hạ tầng phần cứng/hệ sinh thái.", "Đóng góp từ mảng crypto chỉ chiếm tỷ trọng nhỏ hoặc mang tính thử nghiệm trong tổng cơ cấu lợi nhuận."
+        return 0, "Hoạt động kinh doanh cốt lõi không phụ thuộc trực tiếp vào chính sách tài sản số.", "Xu hướng thanh toán blockchain/tokenization mới chỉ tác động dài hạn tới hạ tầng tài chính."
 
-    return 0, "Tác động cân bằng hoặc không trọng yếu."
+    return 0, "Tác động cân bằng hoặc không trọng yếu.", "Cần theo dõi thêm sự thay đổi trong hướng dẫn biên lợi nhuận của ban điều hành."
 
 
 def main():
@@ -565,12 +1003,16 @@ def main():
         ov = COMPANY_OVERRIDES.get(slug, {})
         for sc_id in scenario_ids:
             if sc_id in ov:
-                s_val, r_txt = ov[sc_id]
+                tup = ov[sc_id]
+                s_val = tup[0]
+                r_txt = tup[1]
+                c_txt = tup[2] if len(tup) > 2 else default_caveat_for(st, sc_id, s_val)
             else:
-                s_val, r_txt = default_score_and_reason(st, sc_id, raw, res, om)
+                s_val, r_txt, c_txt = default_score_and_reason(st, sc_id, raw, res, om)
             scores[sc_id] = {
                 "score": clamp_score(s_val),
                 "reason": r_txt.replace("\u2014", "-").replace("\u2013", "-"),
+                "caveat": c_txt.replace("\u2014", "-").replace("\u2013", "-"),
             }
         items.append({
             "slug": slug,
@@ -578,6 +1020,7 @@ def main():
             "name": st["name"],
             "category": st["category"],
             "sub_sector": st.get("sub_sector") or st["category"],
+            "region": infer_region(st),
             "lynch_type": st.get("lynch_type") or "",
             "currency": st.get("currency") or "USD",
             "price": st.get("price"),
@@ -734,9 +1177,31 @@ def main():
     .sc-btn.active {{ background: var(--primary-soft); border-color: var(--primary); outline: 1px solid var(--primary); }}
     .sc-btn.active strong {{ color: var(--primary); }}
 
-    .callout {{ border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 9px; padding: 14px 16px; margin-bottom: 16px; }}
+    .callout {{ border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 9px; padding: 14px 16px; margin-bottom: 14px; }}
     .callout h3 {{ margin: 0 0 6px; font-size: 16.5px; }}
     .callout p {{ margin: 0 0 6px; font-size: 13.5px; }}
+
+    #sc-deep-analysis {{ display: flex; flex-direction: column; gap: 12px; margin-bottom: 16px; }}
+    .deep-grid {{ display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }}
+    @media (max-width: 920px) {{ .deep-grid {{ grid-template-columns: 1fr; }} }}
+    .deep-card {{ background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 13px 15px; }}
+    .deep-card h4 {{ margin: 0 0 8px; font-size: 13.5px; color: var(--primary); text-transform: uppercase; letter-spacing: 0.02em; }}
+    .deep-card ul {{ margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 6px; font-size: 12.8px; }}
+    .region-grid {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 10px; }}
+    .reg-card {{ background: var(--bg-card); border: 1px solid var(--border-strong); border-top: 3px solid var(--primary); border-radius: 9px; padding: 11px 13px; }}
+    .reg-card strong {{ display: block; font-size: 13px; margin-bottom: 4px; }}
+    .reg-verdict {{ display: inline-block; font-size: 11.2px; font-weight: 700; color: var(--warning); background: var(--warning-soft); padding: 2px 7px; border-radius: 5px; margin-bottom: 6px; }}
+    .reg-card p {{ margin: 0; font-size: 12.4px; color: var(--muted); line-height: 1.48; }}
+    .counter-box {{ background: var(--warning-soft); border: 1px solid var(--border-strong); border-left: 4px solid var(--warning); border-radius: 10px; padding: 13px 15px; }}
+    .counter-box h4 {{ margin: 0 0 7px; font-size: 13.5px; color: var(--warning); }}
+    .counter-box ul {{ margin: 0; padding-left: 18px; display: flex; flex-direction: column; gap: 5px; font-size: 12.8px; }}
+    .watch-tags {{ display: flex; flex-wrap: wrap; gap: 6px; }}
+    .watch-tag {{ font-size: 11.8px; padding: 5px 9px; border-radius: 7px; background: var(--bg-card); border: 1px solid var(--border-strong); color: var(--fg); }}
+    .reg-badge {{ display: inline-block; padding: 1px 6px; border-radius: 4px; font-size: 10.5px; font-weight: 700; background: var(--bg-subtle); border: 1px solid var(--border-strong); color: var(--muted); margin-left: 4px; vertical-align: middle; }}
+    .caveat-line {{ margin-top: 4px; padding-top: 4px; border-top: 1px dashed var(--border-strong); font-size: 11.8px; color: var(--muted); }}
+    .caveat-line strong {{ color: var(--warning); }}
+    details.neutral-box {{ margin-top: 16px; border: 1px solid var(--border-strong); border-radius: 10px; background: var(--bg-subtle); padding: 10px 14px; }}
+    details.neutral-box summary {{ cursor: pointer; font-weight: 700; font-size: 13.5px; color: var(--fg); }}
 
     .svg-box {{ border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; background: var(--bg-subtle); margin-bottom: 18px; }}
     .svg-head {{ display: flex; justify-content: space-between; align-items: center; gap: 10px; flex-wrap: wrap; margin-bottom: 10px; }}
@@ -846,11 +1311,18 @@ def main():
       <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px;align-items:center;">
         <input id="filter-text" class="search-inp" type="search" placeholder="Tìm cổ phiếu trong bảng..." style="min-width:220px;flex:1;" />
         <select id="filter-sector" class="sel-inp">{sector_opt_html}</select>
+        <select id="filter-region" class="sel-inp">
+          <option value="all">Tất cả Khu vực (135 mã)</option>
+          <option value="Mỹ (US)">Mỹ (US)</option>
+          <option value="Châu Âu &amp; Bắc Âu">Châu Âu &amp; Bắc Âu</option>
+          <option value="Châu Á &amp; Quốc tế">Châu Á &amp; Quốc tế</option>
+        </select>
       </div>
 
       <div class="tab-pane active" id="tab-single">
         <div class="sc-grid" id="sc-buttons">{sc_buttons_html}</div>
         <div class="callout" id="sc-summary-box"></div>
+        <div id="sc-deep-analysis"></div>
         <div class="svg-box">
           <div class="svg-head">
             <strong style="font-size:14px;" id="sec-chart-title">Mức độ Tác động Trung bình theo 11 Nhóm Ngành (-3 -&gt; +3)</strong>
@@ -863,7 +1335,7 @@ def main():
             <h3 style="margin:0 0 8px;color:var(--success);">Nhóm Hưởng lợi (+3 đến +1) · <span id="cnt-win">0</span> mã</h3>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>Mã &amp; Ngành</th><th>Tác động</th><th>8HT / EV</th><th>Cơ chế Truyền dẫn Vĩ mô</th></tr></thead>
+                <thead><tr><th>Mã &amp; Khu vực</th><th>Tác động</th><th>8HT / EV</th><th>Cơ chế Truyền dẫn &amp; Mặt trái</th></tr></thead>
                 <tbody id="tbl-winners"></tbody>
               </table>
             </div>
@@ -872,12 +1344,21 @@ def main():
             <h3 style="margin:0 0 8px;color:var(--error);">Nhóm Chịu bất lợi (-3 đến -1) · <span id="cnt-lose">0</span> mã</h3>
             <div class="table-wrap">
               <table>
-                <thead><tr><th>Mã &amp; Ngành</th><th>Tác động</th><th>8HT / EV</th><th>Cơ chế Chịu Rủi ro</th></tr></thead>
+                <thead><tr><th>Mã &amp; Khu vực</th><th>Tác động</th><th>8HT / EV</th><th>Cơ chế Rủi ro &amp; Điểm giảm nhẹ</th></tr></thead>
                 <tbody id="tbl-losers"></tbody>
               </table>
             </div>
           </div>
         </div>
+        <details class="neutral-box" id="neutral-section">
+          <summary>Nhóm Tác động 2 Chiều / Trung tính (0 điểm) · <span id="cnt-neutral">0</span> mã (Bấm để xem phân tích 2 mặt)</summary>
+          <div class="table-wrap" style="margin-top:10px;background:var(--bg-card);">
+            <table>
+              <thead><tr><th>Mã &amp; Khu vực</th><th>Tác động</th><th>8HT / EV</th><th>Lực kéo 2 Chiều &amp; Điều kiện Đảo chiều</th></tr></thead>
+              <tbody id="tbl-neutral"></tbody>
+            </table>
+          </div>
+        </details>
       </div>
 
       <div class="tab-pane" id="tab-multi">
@@ -958,13 +1439,22 @@ def main():
         return '<span class="imp-pill ' + cls + '">' + lbl + '</span>';
       }}
 
+      function shortReg(r) {{
+        if (!r) return "";
+        if (r.indexOf("Châu Âu") !== -1) return "EU/Bắc Âu";
+        if (r.indexOf("Châu Á") !== -1) return "Châu Á/QT";
+        return "Mỹ";
+      }}
+
       function getFilteredStocks() {{
         var q = (document.getElementById("filter-text").value || "").trim().toLowerCase();
         var sec = document.getElementById("filter-sector").value;
+        var reg = document.getElementById("filter-region").value;
         return M.stocks.filter(function (s) {{
           if (onlyPortfolio && picked.length && picked.indexOf(s.slug) === -1) return false;
           if (sec !== "all" && s.category !== sec) return false;
-          if (q && (s.symbol + " " + s.name + " " + s.sub_sector + " " + s.category).toLowerCase().indexOf(q) === -1) return false;
+          if (reg !== "all" && s.region !== reg) return false;
+          if (q && (s.symbol + " " + s.name + " " + s.sub_sector + " " + s.category + " " + (s.region || "")).toLowerCase().indexOf(q) === -1) return false;
           return true;
         }});
       }}
@@ -1057,9 +1547,31 @@ def main():
           '<p>' + esc(scObj.summary) + '</p>' +
           '<p style="margin:0;color:var(--muted);"><strong>Lăng kính Ray Dalio:</strong> ' + esc(scObj.dalio_lens) + '</p>';
 
+        var an = scObj.analysis || {{}};
+        var regCards = (an.regional_split || []).map(function (rg) {{
+          return '<div class="reg-card"><strong>' + esc(rg.region) + '</strong>' +
+            '<span class="reg-verdict">' + esc(rg.verdict) + '</span>' +
+            '<p>' + esc(rg.detail) + '</p></div>';
+        }}).join("");
+        var transList = (an.transmission || []).map(function (t) {{ return '<li>' + esc(t) + '</li>'; }}).join("");
+        var counterList = (an.counter_thesis || []).map(function (c) {{ return '<li>' + esc(c) + '</li>'; }}).join("");
+        var watchHtml = (an.watch_indicators || []).map(function (w) {{ return '<span class="watch-tag">' + esc(w) + '</span>'; }}).join("");
+        document.getElementById("sc-deep-analysis").innerHTML =
+          '<div class="deep-card"><h4>Phân hóa Khu vực &amp; Cấu trúc Doanh nghiệp (US vs. EU/Bắc Âu vs. Toàn cầu)</h4><div class="region-grid">' + regCards + '</div></div>' +
+          '<div class="deep-grid">' +
+            '<div class="deep-card"><h4>Chuỗi Truyền dẫn Kinh tế 3 Bước</h4><ul>' + transList + '</ul></div>' +
+            '<div class="counter-box"><h4>Mặt trái &amp; Bẫy Tư duy Phiến diện (Phản đề Charlie Munger)</h4><ul>' + counterList + '</ul></div>' +
+          '</div>' +
+          '<div class="deep-card"><h4>Chỉ báo Thực địa Cần Theo dõi</h4><div class="watch-tags">' + watchHtml + '</div></div>';
+
         var rows = getFilteredStocks();
-        // Compute sector averages across all 135 (or filtered if portfolio active)
-        var baseSet = (onlyPortfolio && picked.length) ? M.stocks.filter(function (s) {{ return picked.indexOf(s.slug) !== -1; }}) : M.stocks;
+        // Compute sector averages across filtered region/portfolio (or all 135)
+        var regSel = document.getElementById("filter-region").value;
+        var baseSet = M.stocks.filter(function (s) {{
+          if (onlyPortfolio && picked.length && picked.indexOf(s.slug) === -1) return false;
+          if (regSel !== "all" && s.region !== regSel) return false;
+          return true;
+        }});
         var secMap = {{}};
         baseSet.forEach(function (s) {{
           if (!secMap[s.category]) secMap[s.category] = {{ sum: 0, n: 0 }};
@@ -1090,23 +1602,34 @@ def main():
         var loses = rows.filter(function (s) {{ return s.scores[scObj.id].score < 0; }}).sort(function (a, b) {{
           return (a.scores[scObj.id].score - b.scores[scObj.id].score) || ((a.score_avg || 0) - (b.score_avg || 0));
         }});
+        var neuts = rows.filter(function (s) {{ return s.scores[scObj.id].score === 0; }}).sort(function (a, b) {{
+          return (b.score_avg || 0) - (a.score_avg || 0);
+        }});
         document.getElementById("cnt-win").textContent = wins.length;
         document.getElementById("cnt-lose").textContent = loses.length;
+        document.getElementById("cnt-neutral").textContent = neuts.length;
 
         function buildRows(list) {{
           if (!list.length) return '<tr><td colspan="4" style="color:var(--muted);">Không có mã nào trong bộ lọc hiện tại.</td></tr>';
           return list.map(function (s) {{
             var entry = s.scores[scObj.id];
             var evS = s.ev_upside != null ? ((s.ev_upside >= 0 ? "+" : "") + fmtN(s.ev_upside, 1) + "%") : "N/A";
+            var cav = entry.caveat ? '<div class="caveat-line"><strong>Mặt trái / Lưu ý:</strong> ' + esc(entry.caveat) + '</div>' : '';
             return '<tr>' +
-              '<td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a><br/><span style="font-size:11px;color:var(--muted);">' + esc(s.name + ' · ' + s.category) + '</span></td>' +
+              '<td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a><span class="reg-badge">' + esc(shortReg(s.region)) + '</span><br/><span style="font-size:11px;color:var(--muted);">' + esc(s.name + ' · ' + s.category) + '</span></td>' +
               '<td>' + impPill(entry.score) + '</td>' +
               '<td><strong>' + (s.score_avg != null ? fmtN(s.score_avg, 1) : "N/A") + '/10</strong><br/><span style="font-size:11px;color:var(--muted);">EV: ' + evS + '</span></td>' +
-              '<td>' + esc(entry.reason) + '</td></tr>';
+              '<td>' + esc(entry.reason) + cav + '</td></tr>';
           }}).join("");
         }}
         document.getElementById("tbl-winners").innerHTML = buildRows(wins);
         document.getElementById("tbl-losers").innerHTML = buildRows(loses);
+        document.getElementById("tbl-neutral").innerHTML = buildRows(neuts);
+
+        var hasActiveFilter = (document.getElementById("filter-sector").value !== "all") ||
+          (regSel !== "all") || Boolean((document.getElementById("filter-text").value || "").trim()) ||
+          (onlyPortfolio && picked.length > 0);
+        document.getElementById("neutral-section").open = hasActiveFilter && neuts.length > 0;
       }}
 
       // Tab 2: Multi-Shock Combiner
@@ -1148,8 +1671,8 @@ def main():
             var w = comboWeights[id] / 100;
             var v = s.scores[id].score * w;
             rawSum += v;
-            if (!topPos || v > topPos.v) topPos = {{ id: id, v: v, s: s.scores[id].score, r: s.scores[id].reason }};
-            if (!topNeg || v < topNeg.v) topNeg = {{ id: id, v: v, s: s.scores[id].score, r: s.scores[id].reason }};
+            if (!topPos || v > topPos.v) topPos = {{ id: id, v: v, s: s.scores[id].score, r: s.scores[id].reason, c: s.scores[id].caveat }};
+            if (!topNeg || v < topNeg.v) topNeg = {{ id: id, v: v, s: s.scores[id].score, r: s.scores[id].reason, c: s.scores[id].caveat }};
           }});
           var norm = (rawSum / (totalW / 100));
           var driver = Math.abs((topNeg && topNeg.v) || 0) > Math.abs((topPos && topPos.v) || 0) ? topNeg : topPos;
@@ -1177,10 +1700,10 @@ def main():
           var s = r.st;
           var cCls = r.combined >= 0.4 ? "imp-p2" : (r.combined <= -0.4 ? "imp-n2" : "imp-0");
           var evS = s.ev_upside != null ? ((s.ev_upside >= 0 ? "+" : "") + fmtN(s.ev_upside, 1) + "%") : "N/A";
-          return '<tr><td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a><br/><span style="font-size:11px;color:var(--muted);">' + esc(s.name) + '</span></td>' +
+          return '<tr><td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a><span class="reg-badge">' + esc(shortReg(s.region)) + '</span><br/><span style="font-size:11px;color:var(--muted);">' + esc(s.name) + '</span></td>' +
             '<td>' + esc(s.category) + '</td><td>' + (s.score_avg != null ? fmtN(s.score_avg, 1) : "N/A") + '/10 · EV ' + evS + '</td>' +
             '<td><span class="imp-pill ' + cCls + '">' + (r.combined >= 0 ? "+" : "") + fmtN(r.combined, 2) + '</span></td>' +
-            '<td>' + (r.driver ? esc(r.driver.r) : "-") + '</td></tr>';
+            '<td>' + (r.driver ? (esc(r.driver.r) + (r.driver.c ? '<div class="caveat-line"><strong>Lưu ý:</strong> ' + esc(r.driver.c) + '</div>' : '')) : "-") + '</td></tr>';
         }}).join("");
       }}
 
@@ -1195,7 +1718,7 @@ def main():
             var v = ent.score;
             var bg = v >= 2 ? "rgba(16,185,129,0.28)" : (v === 1 ? "rgba(56,189,248,0.16)" : (v === 0 ? "transparent" : (v === -1 ? "rgba(245,158,11,0.18)" : "rgba(239,68,68,0.28)")));
             var fg = v >= 2 ? "var(--success)" : (v === 1 ? "var(--primary)" : (v === 0 ? "var(--muted)" : (v === -1 ? "var(--warning)" : "var(--error)")));
-            return '<td class="heat-cell interactive-node" data-tip="' + esc(s.symbol + ' · ' + sc.short + ': ' + ent.reason) + '" style="background:' + bg + ';color:' + fg + ';">' + (v > 0 ? "+" + v : v) + '</td>';
+            return '<td class="heat-cell interactive-node" data-tip="' + esc(s.symbol + ' (' + shortReg(s.region) + ') · ' + sc.short + ': ' + ent.reason + (ent.caveat ? ' | Lưu ý: ' + ent.caveat : '')) + '" style="background:' + bg + ';color:' + fg + ';">' + (v > 0 ? "+" + v : v) + '</td>';
           }}).join("");
           return '<tr><td><a href="../' + esc(s.slug) + '/index.html"><strong>' + esc(s.symbol) + '</strong></a></td>' + cells + '</tr>';
         }}).join("");
@@ -1253,6 +1776,7 @@ def main():
       document.getElementById("pick-search").addEventListener("input", renderChipPicker);
       document.getElementById("filter-text").addEventListener("input", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
       document.getElementById("filter-sector").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
+      document.getElementById("filter-region").addEventListener("change", function () {{ renderSingleScenario(); renderMultiShock(); renderHeatmap(); bindTips(); }});
       document.querySelectorAll("#sc-buttons .sc-btn").forEach(function (b) {{
         b.addEventListener("click", function () {{
           activeSc = b.getAttribute("data-sc");

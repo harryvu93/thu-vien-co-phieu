@@ -120,10 +120,27 @@ def main():
         mm = json.loads(mm_path.read_text(encoding="utf-8"))
         if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != 135:
             errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])}")
+        for sc in mm.get("scenarios") or []:
+            an = sc.get("analysis") or {}
+            if (
+                len(an.get("transmission") or []) < 3
+                or len(an.get("regional_split") or []) < 2
+                or len(an.get("counter_thesis") or []) < 3
+                or len(an.get("watch_indicators") or []) < 3
+            ):
+                errors.append(f"MACRO_ANALYSIS_ERR({sc.get('id')})")
         for ms in mm.get("stocks") or []:
+            if not ms.get("region"):
+                errors.append(f"MACRO_REGION_ERR({ms.get('slug')})")
             for sc in mm.get("scenarios") or []:
                 ent = (ms.get("scores") or {}).get(sc["id"])
-                if not ent or not isinstance(ent.get("score"), int) or not (-3 <= ent["score"] <= 3) or not ent.get("reason"):
+                if (
+                    not ent
+                    or not isinstance(ent.get("score"), int)
+                    or not (-3 <= ent["score"] <= 3)
+                    or not ent.get("reason")
+                    or not ent.get("caveat")
+                ):
                     errors.append(f"MACRO_SCORE_ERR({ms.get('slug')}:{sc['id']})")
                     break
 
@@ -133,7 +150,7 @@ def main():
     else:
         mtxt = macro_html_p.read_text(encoding="utf-8")
         check_dashes("macro/index.html", mtxt, errors)
-        for req_m in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-sector-impact', 'wrap-portfolio-stress', 'tvcp_my_portfolio']:
+        for req_m in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-sector-impact', 'wrap-portfolio-stress', 'tvcp_my_portfolio', 'sc-deep-analysis', 'filter-region', 'tbl-neutral']:
             if req_m not in mtxt:
                 errors.append(f"MACRO_HTML_ERR: missing {req_m}")
         for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
