@@ -18,6 +18,8 @@ Phân ngành Bộ nhớ bán dẫn (DRAM, HBM và NAND Flash) vận hành dướ
 
 Đặc biệt với HBM4 (thế hệ thứ 7), lớp đế logic (base die) trở nên quá phức tạp đối với quy trình bộ nhớ thông thường, buộc SK hynix phải liên minh chiến lược với TSMC để gia công base die trên nút logic tiên tiến. Cơ chế hợp đồng dài hạn (LTA) khóa công suất đến 2027 - 2029 đang làm thay đổi phần nào tính hàng hóa (commoditization) của HBM. Dẫu vậy, ba biến số sinh tử quyết định lợi nhuận dài hạn của nhà đầu tư mã ADR SKHY vẫn là: (1) khoảng cách tỷ lệ yield HBM4 so với Samsung và Micron, (2) kỷ luật đầu tư CapEx khổng lồ cho fab M15X, Yongin và Indiana trước nguy cơ đảo chiều cung-cầu sau 2027, và (3) mức phí chênh lệch giá +38% của chứng chỉ ADR trên NASDAQ so với cổ phiếu gốc 000660.KS tại Seoul.
 
+Cập nhật 04/12/2026 từ bức tranh chu kỳ bộ nhớ: Trong Q3/2026, thị phần DRAM của SK hynix bứt phá từ 24,9% lên 28,7% (doanh thu tăng +32% QoQ so với +12% QoQ của Micron) nhờ chiến lược định giá linh hoạt không khóa trần (uncollared pricing), hưởng lợi tối đa khi giá spot DDR5 leo thang nhưng cũng nhạy cảm hơn nếu chu kỳ đảo chiều. Lộ trình mở rộng công suất hướng tới ~1 triệu wafer/tháng (Yongin Fab 1 từ Q1/2027, mở rộng M17 cuối 2028 và Yongin Fab 2 tháng 06/2029) đặt cạnh Samsung P5 (Q2/2027) và CXMT mở rộng từ 350k lên 420k wafer/tháng. Đáng chú ý, ý định thư Stargate với OpenAI (~900.000 wafer DRAM/tháng, tương đương ~40% sản lượng DRAM toàn cầu, tập trung tại Samsung và SK hynix) mang rủi ro hai mặt sau tín hiệu WSJ 03/12/2026 (OpenAI dự kiến doanh thu 2026-2027 đi ngang ~\$50B và thu hẹp vòng gọi vốn về ~\$20B): nếu Stargate cắt giảm quy mô, công suất dự kiến có thể dội ngược ra thị trường tự do.
+
 ## 2. Bóc tách Mảng Kinh doanh & Địa lý
 
 - **DRAM & HBM (HBM3E, HBM4, Server DDR5) (75,0%):** ~78,5T KRW (Q3/26 ước tính ~75% DT) | YoY: +40%+ QoQ | Biên: Biên gộp & EBIT siêu cao (Lõi tạo biên EBIT 79,7% Q3) - Server DDR5 tăng >40% QoQ, ASP DRAM tăng high-20% QoQ; bắt đầu xuất xưởng hàng loạt HBM4 trong Q3 và dự kiến vượt HBM3E ngay Q4/2026.
@@ -119,7 +121,7 @@ Cơ cấu quản trị kỹ trị gắn bó lâu năm dưới sự điều hành
 
 - Hàng tồn kho vượt ngưỡng 35 - 40 nghìn tỷ KRW (gấp đôi mức 19,36T KRW Q3/26) trong khi doanh thu quý đi ngang hoặc sụt giảm, báo hiệu chu kỳ dư cung DRAM/HBM.
 - Nvidia chuyển phần lớn tỷ trọng đơn hàng HBM4/HBM4E sang Samsung Electronics hoặc Micron do sự cố yield tại fab M15X hoặc chênh lệch giá.
-- Biên lợi nhuận hoạt động quý rơi xuống dưới 45% (từ mức 79,7% Q3/26) hoặc giá bán trung bình ASP DRAM đảo chiều giảm theo quý.
+- Biên lợi nhuận hoạt động quý rơi xuống dưới 45% (từ mức 79,7% Q3/26) hoặc giá bán trung bình ASP DRAM đảo chiều giảm theo quý. Hoặc OpenAI thu hẹp/hủy ý định thư Stargate (~900k wafer DRAM/tháng), đẩy công suất dư thừa ngược lại thị trường giao ngay.
 - Chênh lệch giá giữa ADR SKHY trên NASDAQ và cổ phiếu 000660.KS trên KRX thu hẹp đột ngột do phát hành thêm ADS, hoặc Mỹ thu hồi miễn trừ thiết bị cho các fab tại Vô Tích/Đại Liên.
 
 ### Câu hỏi Điều tra Thực địa (Scuttlebutt)

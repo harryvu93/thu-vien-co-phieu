@@ -18,6 +18,8 @@ Phân ngành Đúc bán dẫn thuần túy (Pure-Play Foundry) và Đóng gói T
 
 Hai biến số quyết định cục diện lợi nhuận của sub-sector trong 3 năm tới là: (1) nút thắt đóng gói CoWoS (5x, 9x, 14x multi-reticle cho GPU thế hệ mới như Blackwell và Rubin) nơi TSMC đang nâng công suất từ >130.000 wafer/tháng lên 260.000 wafer/tháng vào 2028 với biên tăng giá 10% - 20%; và (2) bài toán cân bằng giữa quyền định giá wafer (+3% đến +6%) với mức pha loãng biên gộp dự kiến 3% - 4% khi các fab chi phí cao tại Arizona (Mỹ), Kumamoto (Nhật) và Dresden (Đức) đồng loạt đi vào khấu hao.
 
+Cập nhật 04/12/2026 từ chuỗi cung ứng HBM4E: Ngoài đúc logic tiên tiến và đóng gói CoWoS, bắt đầu từ thế hệ bộ nhớ HBM4E (dự kiến thương mại hóa năm 2027), các nhà sản xuất bộ nhớ hàng đầu (bao gồm SK hynix và Micron) phải thuê TSMC gia công lớp đế logic tùy biến (base die) dưới chồng DRAM cho GPU AI thế hệ mới. Xu hướng chuyển giá trị từ các hãng bộ nhớ sang TSMC tạo thêm một động lực biên lợi nhuận cấu trúc dài hạn mới.
+
 ## 2. Bóc tách Mảng Kinh doanh & Địa lý
 
 - **HPC / AI Accelerators & Data Center CPUs (68,0%):** 1.016,1 tỷ TWD (Q3/26 ước tính từ 68%) | YoY: +22,0% QoQ | Biên: Biên gộp cao nhất tập đoàn (>66%, N3/N2/CoWoS) - Trụ cột tăng trưởng số 1 nhờ GPU Nvidia, AMD và Custom ASIC từ Broadcom/hyperscaler; công suất CoWoS tiếp tục thiếu hụt.

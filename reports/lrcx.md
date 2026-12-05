@@ -18,6 +18,8 @@ Phân ngành Thiết bị Sản xuất Wafer Bán dẫn (WFE) vận hành theo h
 
 Lam Research nắm vị thế gần như độc quyền nhóm trong khắc tỷ lệ khung hình cực cao (High-Aspect-Ratio Etch) cho 3D NAND và khắc dẫn điện/điện môi tinh vi (Akara, Flex, Vantex), đồng thời mở rộng thị phần lắng đọng kim loại hóa Molybdenum (ALTUS) và ALD (Striker). Tuy nhiên, đặc thù WFE luôn có độ trễ chu kỳ: khi doanh thu tăng +54,4% và Trung Quốc nhảy lên 35% doanh thu trong Q1 FY27, nhà đầu tư bắt buộc phải tách biệt tăng trưởng cấu trúc dài hạn khỏi giai đoạn dồn đơn hàng hoặc mua phòng ngừa trước lệnh cấm xuất khẩu. Doanh thu dịch vụ nâng cấp, phụ tùng thay thế và thiết bị 200mm (CSBG) đóng vai trò van giảm xóc quan trọng vì khách hàng không thể ngừng bảo trì hệ thống đang chạy, nhưng mảng Systems vẫn chiếm ~70% doanh thu và quyết định độ dốc của biên lợi nhuận.
 
+Cập nhật 04/12/2026 về làn sóng CapEx bộ nhớ 4 hãng (2027-2029): Nhu cầu thiết bị etch và deposition của Lam Research được hậu thuẫn bởi kế hoạch mở rộng đồng loạt của Micron (CapEx >\$50B tại Tongluo Q3/27, Idaho, Hiroshima), SK hynix (hướng 1 triệu wpm tại Yongin Q1/27 và M17 cuối 2028), Samsung P5 (Q2/27) và CXMT Thượng Hải (mở rộng lên 420k wpm), kết hợp hệ số ngốn wafer gấp 3x của HBM và chuyển dịch node 1-gamma/1-delta EUV. Tuy nhiên, rủi ro OpenAI cắt giảm dự án Stargate (~900k wpm DRAM) có thể khiến các hãng bộ nhớ giãn tiến độ giao máy WFE vào nửa sau 2028.
+
 ## 2. Bóc tách Mảng Kinh doanh & Địa lý
 
 - **Systems - Foundry, Logic & Chuyên dụng (Akara, Striker, SABRE) (37,6%):** ~\$3,09 tỷ (Q1 FY27, ~54% Systems) | YoY: +35% đến +45% YoY (ước tính) | Biên: Hợp nhất (Chưa tách EBIT riêng từng mảng) - Thúc đẩy bởi đầu tư nút tiên tiến GAA 2nm, công nghệ cấp nguồn mặt sau và đóng gói tiên tiến cho AI tại Đài Loan, Mỹ và Trung Quốc.
@@ -120,7 +122,7 @@ Lam Research nắm vị thế gần như độc quyền nhóm trong khắc tỷ 
 - Biên lợi nhuận gộp hợp nhất rơi xuống dưới 48,0% trong 2 quý liên tiếp do mất quyền định giá hoặc áp lực cạnh tranh từ Tokyo Electron.
 - Doanh thu mảng dịch vụ CSBG sụt giảm YoY trong khi tỷ lệ vận hành fab toàn cầu vẫn ổn định, cảnh báo mất thị phần bảo trì hoặc tác động cấm vận nặng.
 - Doanh thu Q2-Q3 FY27 hụt dưới \$7,0 tỷ/quý do cú rơi doanh thu Trung Quốc không được bù đắp bởi bộ nhớ và logic ngoài Trung Quốc.
-- Hàng tồn kho tăng vượt +30% YoY (\$5,9B+) trong khi doanh thu đi ngang hoặc giảm, báo hiệu dư thừa công cụ WFE trong chuỗi cung ứng.
+- Hàng tồn kho tăng vượt +30% YoY (\$5,9B+) trong khi doanh thu đi ngang hoặc giảm, báo hiệu dư thừa công cụ WFE trong chuỗi cung ứng. Hoặc làn sóng CapEx fab bộ nhớ 2027-2028 bị giãn tiến độ đồng loạt nếu dự án Stargate của OpenAI cắt giảm công suất.
 
 ### Câu hỏi Điều tra Thực địa (Scuttlebutt)
 
