@@ -627,6 +627,12 @@ def render_html(payload):
     .svg-head {{
       display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;
     }}
+    .rrg-live-bar {{
+      margin-bottom: 8px; padding: 7px 11px; border-radius: 8px; font-size: 12px;
+      background: var(--bg-subtle); border: 1px solid var(--border); color: var(--fg);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px;
+      min-height: 34px;
+    }}
     .chip-grid {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }}
     .tk-chip {{
       padding: 4px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; font-family: var(--font-mono);
@@ -751,15 +757,22 @@ def render_html(payload):
     <section class="card">
       <div class="controls">
         <div class="seg-group">
-          <button class="seg-btn active" data-mkt="us" type="button">US Sectors vs. SPY (18 ETF)</button>
-          <button class="seg-btn" data-mkt="nordic" type="button">Nordic Leaders vs. ^OMX (15 Mã)</button>
+          <button class="seg-btn active" data-mkt="us" type="button">US Sectors vs. SPY</button>
+          <button class="seg-btn" data-mkt="nordic" type="button">Nordic Leaders vs. ^OMX</button>
+          <select id="sel-preset" class="sel" title="Nhóm hiển thị giúp biểu đồ thoáng rõ">
+            <option value="sectors11" selected>11 Ngành S&amp;P Gốc (Gọn nhất)</option>
+            <option value="thematic">7 ETF Chủ đề &amp; Vàng</option>
+            <option value="actionable">Chỉ Leading &amp; Improving</option>
+            <option value="all">Tất cả ETF / Mã</option>
+          </select>
         </div>
         <div class="seg-group">
           <label style="font-size:12px;color:var(--muted);font-weight:700;">Đuôi lịch sử:</label>
           <select id="sel-trail" class="sel">
-            <option value="4">4 tuần</option>
+            <option value="0">Chỉ mũi tên hướng (Siêu gọn)</option>
+            <option value="4" selected>4 tuần (Khuyên dùng)</option>
             <option value="6">6 tuần</option>
-            <option value="8" selected>8 tuần</option>
+            <option value="8">8 tuần</option>
             <option value="12">12 tuần</option>
           </select>
           <label style="font-size:12px;color:var(--muted);font-weight:700;">Lọc góc:</label>
@@ -770,7 +783,7 @@ def render_html(payload):
             <option value="Weakening">Weakening (Suy yếu)</option>
             <option value="Lagging">Lagging (Tụt hậu)</option>
           </select>
-          <button id="btn-reset-hl" class="btn" type="button">Hiện tất cả đuôi</button>
+          <button id="btn-reset-hl" class="btn" type="button">Bỏ ghim / Đặt lại</button>
         </div>
       </div>
 
@@ -779,13 +792,17 @@ def render_html(payload):
           <div class="svg-box">
             <div class="svg-head">
               <div>
-                <strong id="rrg-chart-title" style="font-size:14.5px;">Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - Nhóm Ngành Mỹ (vs. SPY)</strong>
-                <div style="font-size:12px;color:var(--muted);">Quỹ đạo xoay theo chiều kim đồng hồ quanh tâm (100, 100): Lagging -&gt; Improving -&gt; Leading -&gt; Weakening. Di chuột vào điểm đầu để xem chi tiết.</div>
+                <strong id="rrg-chart-title" style="font-size:14.5px;">Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - 11 Ngành S&amp;P Mỹ (vs. SPY)</strong>
+                <div style="font-size:12px;color:var(--muted);">Di chuột lên nhãn hoặc chip bên dưới để cô lập 1 đường duy nhất. Nhấp để ghim cố định.</div>
               </div>
               <div class="actions">
                 <button class="btn" onclick="exportSVG('svg-rrg','sector-rotation-rrg.svg')" type="button">Tải SVG</button>
                 <button class="btn btn-primary" onclick="exportPNG('svg-rrg','sector-rotation-rrg.png')" type="button">Tải PNG (2× HD)</button>
               </div>
+            </div>
+            <div class="rrg-live-bar" id="rrg-live-bar">
+              <span>Di chuột vào bất kỳ mã nào trên đồ thị hoặc bảng để soi quỹ đạo riêng biệt.</span>
+              <span class="mono" style="color:var(--muted);">Auto-Zoom · Chống đè nhãn 2D</span>
             </div>
             <div id="wrap-rrg"></div>
           </div>
@@ -893,9 +910,11 @@ def render_html(payload):
 
       var state = {{
         market: "us",
-        trailLen: 8,
+        preset: "sectors11",
+        trailLen: 4,
         quadFilter: "all",
         focusedTicker: null,
+        hoveredTicker: null,
         sortKey: "rs_ratio",
         sortAsc: false,
         search: ""
@@ -907,6 +926,12 @@ def render_html(payload):
         Weakening: "#f59e0b",
         Lagging: "#ef4444"
       }};
+      var LINE_PALETTE = [
+        "#38bdf8", "#10b981", "#f59e0b", "#f472b6", "#a78bfa", "#fb7185",
+        "#2dd4bf", "#facc15", "#60a5fa", "#4ade80", "#fb923c", "#e879f9"
+      ];
+      var US_SECTORS_11 = {{"XLK":1,"XLF":1,"XLE":1,"XLI":1,"XLV":1,"XLP":1,"XLY":1,"XLB":1,"XLU":1,"XLRE":1,"XLC":1}};
+      var US_THEMATIC = {{"SMH":1,"CIBR":1,"IGV":1,"ITA":1,"COPX":1,"GDX":1,"GLD":1}};
 
       function getTheme() {{
         var dark = document.documentElement.classList.contains("dark");
@@ -944,22 +969,142 @@ def render_html(payload):
         return state.market === "us" ? RRG.us : RRG.nordic;
       }}
 
+      function visibleRows() {{
+        var rows = currentRows();
+        return rows.filter(function (r) {{
+          if (state.quadFilter !== "all" && r.quadrant !== state.quadFilter) return false;
+          if (state.preset === "actionable" && r.quadrant !== "Leading" && r.quadrant !== "Improving") return false;
+          if (state.market === "us") {{
+            if (state.preset === "sectors11" && !US_SECTORS_11[r.ticker]) return false;
+            if (state.preset === "thematic" && !US_THEMATIC[r.ticker]) return false;
+          }}
+          return true;
+        }});
+      }}
+
+      function tickerColor(r, idx) {{
+        return LINE_PALETTE[idx % LINE_PALETTE.length];
+      }}
+
+      function smoothQuadPath(coords) {{
+        if (!coords || coords.length < 2) return "";
+        if (coords.length === 2) {{
+          return "M" + coords[0][0].toFixed(1) + " " + coords[0][1].toFixed(1)
+            + " L" + coords[1][0].toFixed(1) + " " + coords[1][1].toFixed(1);
+        }}
+        var d = "M" + coords[0][0].toFixed(1) + " " + coords[0][1].toFixed(1);
+        for (var i = 1; i < coords.length - 1; i++) {{
+          var mx = (coords[i][0] + coords[i + 1][0]) / 2.0;
+          var my = (coords[i][1] + coords[i + 1][1]) / 2.0;
+          d += " Q" + coords[i][0].toFixed(1) + " " + coords[i][1].toFixed(1) + " " + mx.toFixed(1) + " " + my.toFixed(1);
+        }}
+        var last = coords[coords.length - 1];
+        d += " L" + last[0].toFixed(1) + " " + last[1].toFixed(1);
+        return d;
+      }}
+
+      function resolveLabelCollisions(boxes, minX, maxX, minY, maxY) {{
+        var n = boxes.length;
+        for (var iter = 0; iter < 65; iter++) {{
+          for (var i = 0; i < n; i++) {{
+            var a = boxes[i];
+            // Soft spring back toward ideal anchor
+            a.x += (a.ax - a.x) * 0.04;
+            a.y += (a.ay - a.y) * 0.04;
+            for (var j = i + 1; j < n; j++) {{
+              var b = boxes[j];
+              var acx = a.x + a.w / 2, acy = a.y + a.h / 2;
+              var bcx = b.x + b.w / 2, bcy = b.y + b.h / 2;
+              var ox = (a.w + b.w) / 2 + 6 - Math.abs(acx - bcx);
+              var oy = (a.h + b.h) / 2 + 5 - Math.abs(acy - bcy);
+              if (ox > 0 && oy > 0) {{
+                if (ox < oy) {{
+                  var dx = (acx >= bcx ? 1 : -1) * (ox * 0.55);
+                  a.x += dx; b.x -= dx;
+                }} else {{
+                  var dy = (acy >= bcy ? 1 : -1) * (oy * 0.55);
+                  a.y += dy; b.y -= dy;
+                }}
+              }}
+            }}
+            // Push away from head circles of any other point
+            for (var k = 0; k < n; k++) {{
+              var hc = boxes[k];
+              var lcx = a.x + a.w / 2, lcy = a.y + a.h / 2;
+              var oxh = (a.w / 2 + 9) - Math.abs(lcx - hc.hx);
+              var oyh = (a.h / 2 + 9) - Math.abs(lcy - hc.hy);
+              if (oxh > 0 && oyh > 0) {{
+                if (oyh <= oxh) {{
+                  a.y += (lcy >= hc.hy ? 1 : -1) * Math.min(4, oyh * 0.7);
+                }} else {{
+                  a.x += (lcx >= hc.hx ? 1 : -1) * Math.min(4, oxh * 0.7);
+                }}
+              }}
+            }}
+            a.x = Math.max(minX, Math.min(maxX - a.w, a.x));
+            a.y = Math.max(minY, Math.min(maxY - a.h, a.y));
+          }}
+        }}
+      }}
+
+      function updateLiveBanner(tk) {{
+        var bar = document.getElementById("rrg-live-bar");
+        if (!bar) return;
+        if (!tk) {{
+          var cnt = visibleRows().length;
+          bar.innerHTML = '<span>Đang hiển thị <strong>' + cnt + ' mã</strong> (cô lập 1 mã khi di chuột hoặc nhấp để ghim).</span><span class="mono" style="color:var(--muted);">Auto-Zoom · Chống đè nhãn</span>';
+          return;
+        }}
+        var r = currentRows().find(function (x) {{ return x.ticker === tk; }});
+        if (!r) return;
+        bar.innerHTML = '<span><strong style="color:' + Q_COL[r.quadrant] + ';">' + esc(r.ticker) + '</strong> - ' + esc(r.name) + ' · <span class="q-pill q-' + r.quadrant + '">' + esc(r.quadrant) + '</span> (' + esc(r.signal) + ')</span>'
+          + '<span class="mono">Giá: ' + fmtNum(r.price, 2) + ' ' + esc(r.currency) + ' | 4W: <strong class="' + ((r.ret_4w || 0) >= 0 ? 'pos' : 'neg') + '">' + fmtSigned(r.ret_4w) + '</strong> | R:' + r.rs_ratio + ' M:' + r.rs_momentum + '</span>';
+      }}
+
+      function applySpotlight(hoverTk) {{
+        var activeTk = hoverTk || state.focusedTicker;
+        updateLiveBanner(activeTk);
+        document.querySelectorAll("#svg-rrg .rrg-series").forEach(function (g) {{
+          var tk = g.getAttribute("data-tk");
+          if (!activeTk) {{
+            g.setAttribute("opacity", "1");
+          }} else if (tk === activeTk) {{
+            g.setAttribute("opacity", "1");
+            if (g.parentNode) g.parentNode.appendChild(g);
+          }} else {{
+            g.setAttribute("opacity", "0.10");
+          }}
+        }});
+        document.querySelectorAll("#ticker-chips .tk-chip").forEach(function (c) {{
+          var tk = c.getAttribute("data-tk");
+          c.style.opacity = (!activeTk || tk === activeTk) ? "1" : "0.35";
+        }});
+      }}
+
       function renderRRG() {{
         var T = getTheme();
         var rows = currentRows();
-        var filtered = rows.filter(function (r) {{
-          if (state.quadFilter !== "all" && r.quadrant !== state.quadFilter) return false;
-          return true;
-        }});
+        var filtered = visibleRows();
+        var selPreset = document.getElementById("sel-preset");
+        if (selPreset) {{
+          selPreset.querySelector('option[value="sectors11"]').style.display = (state.market === "us") ? "" : "none";
+          selPreset.querySelector('option[value="thematic"]').style.display = (state.market === "us") ? "" : "none";
+        }}
 
-        document.getElementById("rrg-chart-title").textContent = state.market === "us"
-          ? "Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - 18 ETF Mỹ (vs. SPY)"
-          : "Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - 15 Đầu ngành Bắc Âu (vs. ^OMX)";
+        var titleText = state.market === "nordic"
+          ? "Biểu đồ Luân chuyển RRG - Cổ phiếu Đầu ngành Bắc Âu (vs. ^OMX)"
+          : (state.preset === "sectors11"
+            ? "Biểu đồ Luân chuyển RRG - 11 Ngành S&P Gốc (vs. SPY)"
+            : (state.preset === "thematic"
+              ? "Biểu đồ Luân chuyển RRG - 7 ETF Chủ đề & Vàng (vs. SPY)"
+              : "Biểu đồ Luân chuyển RRG - Toàn bộ ETF Mỹ (vs. SPY)"));
+        document.getElementById("rrg-chart-title").textContent = titleText;
 
-        // Compute symmetric bounds around 100
-        var minR = 96.5, maxR = 103.5, minM = 96.5, maxM = 103.5;
+        // Tight asymmetric auto-zoom around visible trails + center (100, 100)
+        var minR = 99.1, maxR = 100.9, minM = 99.1, maxM = 100.9;
+        var spanLook = Math.max(2, state.trailLen);
         filtered.forEach(function (r) {{
-          var pts = (r.trail || []).slice(-state.trailLen);
+          var pts = (r.trail || []).slice(-spanLook);
           pts.forEach(function (pt) {{
             if (pt.rs_ratio < minR) minR = pt.rs_ratio;
             if (pt.rs_ratio > maxR) maxR = pt.rs_ratio;
@@ -967,13 +1112,16 @@ def render_html(payload):
             if (pt.rs_momentum > maxM) maxM = pt.rs_momentum;
           }});
         }});
-        var spanR = Math.max(3.5, Math.max(100 - minR, maxR - 100) + 0.8);
-        var spanM = Math.max(3.5, Math.max(100 - minM, maxM - 100) + 0.8);
-        var xMin = 100 - spanR, xMax = 100 + spanR;
-        var yMin = 100 - spanM, yMax = 100 + spanM;
+        var padR = 0.48, padM = 0.48;
+        var xMin = Math.min(98.8, minR - padR);
+        var xMax = Math.max(101.2, maxR + padR);
+        var yMin = Math.min(98.8, minM - padM);
+        var yMax = Math.max(101.2, maxM + padM);
+        if (xMax - xMin < 3.4) {{ var mx = (xMax + xMin) / 2; xMin = mx - 1.7; xMax = mx + 1.7; }}
+        if (yMax - yMin < 3.4) {{ var my = (yMax + yMin) / 2; yMin = my - 1.7; yMax = my + 1.7; }}
 
-        var W = 820, H = 560;
-        var ml = 56, mr = 24, mt = 26, mb = 44;
+        var W = 880, H = 590;
+        var ml = 54, mr = 22, mt = 24, mb = 42;
         var pw = W - ml - mr, ph = H - mt - mb;
         function sx(v) {{ return ml + ((v - xMin) / (xMax - xMin)) * pw; }}
         function sy(v) {{ return mt + ph - ((v - yMin) / (yMax - yMin)) * ph; }}
@@ -981,69 +1129,150 @@ def render_html(payload):
 
         var out = [];
         out.push('<svg id="svg-rrg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block;font-family:var(--font-sans);">');
-        out.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" rx="10" fill="' + T.bg + '"/>');
+        out.push('<rect id="rrg-bg-rect" x="0" y="0" width="' + W + '" height="' + H + '" rx="10" fill="' + T.bg + '"/>');
         // 4 quadrant fills
         out.push('<rect x="' + ml + '" y="' + mt + '" width="' + (cx100 - ml) + '" height="' + (cy100 - mt) + '" fill="' + T.qImp + '"/>');
         out.push('<rect x="' + cx100 + '" y="' + mt + '" width="' + (ml + pw - cx100) + '" height="' + (cy100 - mt) + '" fill="' + T.qLead + '"/>');
         out.push('<rect x="' + ml + '" y="' + cy100 + '" width="' + (cx100 - ml) + '" height="' + (mt + ph - cy100) + '" fill="' + T.qLag + '"/>');
         out.push('<rect x="' + cx100 + '" y="' + cy100 + '" width="' + (ml + pw - cx100) + '" height="' + (mt + ph - cy100) + '" fill="' + T.qWeak + '"/>');
 
-        // Grid ticks every 1 or 2 units
-        var step = (spanR > 7 || spanM > 7) ? 2 : 1;
-        for (var gx = Math.ceil(xMin); gx <= Math.floor(xMax); gx += step) {{
-          var xp = sx(gx);
-          out.push('<line x1="' + xp + '" y1="' + mt + '" x2="' + xp + '" y2="' + (mt + ph) + '" stroke="' + (gx === 100 ? T.axis : T.grid) + '" stroke-width="' + (gx === 100 ? 1.8 : 0.8) + '"' + (gx === 100 ? '' : ' stroke-dasharray="3,3"') + '/>');
-          out.push('<text x="' + xp + '" y="' + (mt + ph + 18) + '" text-anchor="middle" fill="' + T.muted + '" font-size="10.5">' + gx + '</text>');
+        // Crisp 0.5 or 1.0 grid ticks
+        var stepX = (xMax - xMin <= 6.2) ? 0.5 : 1.0;
+        var stepY = (yMax - yMin <= 6.2) ? 0.5 : 1.0;
+        var gxStart = Math.ceil(xMin / stepX) * stepX;
+        for (var gx = gxStart; gx <= xMax + 1e-6; gx += stepX) {{
+          var gxR = Math.round(gx * 10) / 10;
+          var xp = sx(gxR);
+          var isAxis = Math.abs(gxR - 100) < 1e-6;
+          out.push('<line x1="' + xp.toFixed(1) + '" y1="' + mt + '" x2="' + xp.toFixed(1) + '" y2="' + (mt + ph) + '" stroke="' + (isAxis ? T.axis : T.grid) + '" stroke-width="' + (isAxis ? 1.8 : 0.8) + '"' + (isAxis ? '' : ' stroke-dasharray="3,3"') + '/>');
+          out.push('<text x="' + xp.toFixed(1) + '" y="' + (mt + ph + 17) + '" text-anchor="middle" fill="' + (isAxis ? T.fg : T.muted) + '" font-size="' + (isAxis ? '11.5' : '10.5') + '" font-weight="' + (isAxis ? '800' : '600') + '">' + String(gxR).replace(".", ",") + '</text>');
         }}
-        for (var gy = Math.ceil(yMin); gy <= Math.floor(yMax); gy += step) {{
-          var yp = sy(gy);
-          out.push('<line x1="' + ml + '" y1="' + yp + '" x2="' + (ml + pw) + '" y2="' + yp + '" stroke="' + (gy === 100 ? T.axis : T.grid) + '" stroke-width="' + (gy === 100 ? 1.8 : 0.8) + '"' + (gy === 100 ? '' : ' stroke-dasharray="3,3"') + '/>');
-          out.push('<text x="' + (ml - 8) + '" y="' + (yp + 3.5) + '" text-anchor="end" fill="' + T.muted + '" font-size="10.5">' + gy + '</text>');
+        var gyStart = Math.ceil(yMin / stepY) * stepY;
+        for (var gy = gyStart; gy <= yMax + 1e-6; gy += stepY) {{
+          var gyR = Math.round(gy * 10) / 10;
+          var yp = sy(gyR);
+          var isAxisY = Math.abs(gyR - 100) < 1e-6;
+          out.push('<line x1="' + ml + '" y1="' + yp.toFixed(1) + '" x2="' + (ml + pw) + '" y2="' + yp.toFixed(1) + '" stroke="' + (isAxisY ? T.axis : T.grid) + '" stroke-width="' + (isAxisY ? 1.8 : 0.8) + '"' + (isAxisY ? '' : ' stroke-dasharray="3,3"') + '/>');
+          out.push('<text x="' + (ml - 8) + '" y="' + (yp + 3.5).toFixed(1) + '" text-anchor="end" fill="' + (isAxisY ? T.fg : T.muted) + '" font-size="' + (isAxisY ? '11.5' : '10.5') + '" font-weight="' + (isAxisY ? '800' : '600') + '">' + String(gyR).replace(".", ",") + '</text>');
         }}
 
+        // Center (100,100) crosshair dot
+        out.push('<circle cx="' + cx100.toFixed(1) + '" cy="' + cy100.toFixed(1) + '" r="3.5" fill="' + T.axis + '"/>');
+
         // Quadrant titles
-        out.push('<text x="' + (ml + 12) + '" y="' + (mt + 20) + '" fill="' + Q_COL.Improving + '" font-size="12" font-weight="800">IMPROVING (Cải thiện · Thăm dò)</text>');
-        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + 20) + '" text-anchor="end" fill="' + Q_COL.Leading + '" font-size="12" font-weight="800">LEADING (Dẫn dắt · Giữ chủ lực)</text>');
-        out.push('<text x="' + (ml + 12) + '" y="' + (mt + ph - 12) + '" fill="' + Q_COL.Lagging + '" font-size="12" font-weight="800">LAGGING (Tụt hậu · Đứng ngoài)</text>');
-        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + ph - 12) + '" text-anchor="end" fill="' + Q_COL.Weakening + '" font-size="12" font-weight="800">WEAKENING (Suy yếu · Hạ 1/2)</text>');
+        out.push('<text x="' + (ml + 12) + '" y="' + (mt + 19) + '" fill="' + Q_COL.Improving + '" font-size="11.5" font-weight="800">IMPROVING (Cải thiện · Thăm dò)</text>');
+        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + 19) + '" text-anchor="end" fill="' + Q_COL.Leading + '" font-size="11.5" font-weight="800">LEADING (Dẫn dắt · Giữ chủ lực)</text>');
+        out.push('<text x="' + (ml + 12) + '" y="' + (mt + ph - 10) + '" fill="' + Q_COL.Lagging + '" font-size="11.5" font-weight="800">LAGGING (Tụt hậu · Đứng ngoài)</text>');
+        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + ph - 10) + '" text-anchor="end" fill="' + Q_COL.Weakening + '" font-size="11.5" font-weight="800">WEAKENING (Suy yếu · Hạ 1/2)</text>');
 
         // Axis titles
         out.push('<text x="' + (ml + pw / 2) + '" y="' + (H - 8) + '" text-anchor="middle" fill="' + T.muted + '" font-size="11.5" font-weight="700">JdK RS-Ratio (Sức mạnh Tương đối chuẩn hóa quanh 100)</text>');
-        out.push('<text x="16" y="' + (mt + ph / 2) + '" text-anchor="middle" transform="rotate(-90 16 ' + (mt + ph / 2) + ')" fill="' + T.muted + '" font-size="11.5" font-weight="700">JdK RS-Momentum (Động lượng quanh 100)</text>');
+        out.push('<text x="15" y="' + (mt + ph / 2) + '" text-anchor="middle" transform="rotate(-90 15 ' + (mt + ph / 2) + ')" fill="' + T.muted + '" font-size="11.5" font-weight="700">JdK RS-Momentum (Động lượng quanh 100)</text>');
 
-        // Trails & Heads
-        filtered.forEach(function (r) {{
-          var col = Q_COL[r.quadrant] || "#38bdf8";
-          var isDim = state.focusedTicker && state.focusedTicker !== r.ticker;
-          var op = isDim ? 0.16 : 0.92;
-          var pts = (r.trail || []).slice(-state.trailLen);
-          if (pts.length >= 2) {{
-            var dPath = pts.map(function (p, idx) {{
-              return (idx === 0 ? "M" : "L") + sx(p.rs_ratio).toFixed(1) + " " + sy(p.rs_momentum).toFixed(1);
-            }}).join(" ");
-            out.push('<path d="' + dPath + '" fill="none" stroke="' + col + '" stroke-width="' + (state.focusedTicker === r.ticker ? 3.0 : 1.9) + '" stroke-opacity="' + op + '" stroke-linecap="round" stroke-linejoin="round"/>');
-            pts.slice(0, -1).forEach(function (p, idx) {{
-              out.push('<circle cx="' + sx(p.rs_ratio).toFixed(1) + '" cy="' + sy(p.rs_momentum).toFixed(1) + '" r="2.6" fill="' + col + '" fill-opacity="' + (op * (0.35 + 0.55 * (idx / pts.length))).toFixed(2) + '"/>');
-            }});
-          }}
+        // Precompute non-overlapping label pill boxes
+        var boxes = filtered.map(function (r, idx) {{
           var hx = sx(r.rs_ratio), hy = sy(r.rs_momentum);
-          var tip = r.ticker + " - " + r.name + " | Giá: " + r.price + " " + r.currency + " | 4W: " + fmtSigned(r.ret_4w) + " (Alpha: " + fmtSigned(r.alpha_4w) + ") | RS-Ratio: " + r.rs_ratio + " | RS-Mom: " + r.rs_momentum + " | Góc: " + r.quadrant + " (" + r.signal + ")";
-          out.push('<g class="interactive-node" data-tk="' + esc(r.ticker) + '" data-tip="' + esc(tip) + '" opacity="' + op + '">');
-          out.push('<circle cx="' + hx.toFixed(1) + '" cy="' + hy.toFixed(1) + '" r="' + (state.focusedTicker === r.ticker ? 8.5 : 6.2) + '" fill="' + col + '" stroke="' + T.bg + '" stroke-width="2"/>');
-          out.push('<text x="' + (hx + 9).toFixed(1) + '" y="' + (hy + 4).toFixed(1) + '" fill="' + T.fg + '" font-size="11" font-weight="800">' + esc(r.ticker) + '</text>');
+          var w = Math.max(46, r.ticker.length * 7.8 + 24);
+          var h = 21;
+          var vx = hx - cx100, vy = hy - cy100;
+          var dist = Math.hypot(vx, vy) || 1;
+          var ux = vx / dist, uy = vy / dist;
+          var ax = hx + ux * 16 - w / 2;
+          var ay = hy + uy * 16 - h / 2;
+          return {{
+            idx: idx, r: r, col: tickerColor(r, idx), qcol: Q_COL[r.quadrant] || "#38bdf8",
+            hx: hx, hy: hy, ax: ax, ay: ay, x: ax, y: ay, w: w, h: h
+          }};
+        }});
+        resolveLabelCollisions(boxes, ml + 8, ml + pw - 8, mt + 26, mt + ph - 24);
+
+        // Render each series as a spotlightable <g class="rrg-series">
+        boxes.forEach(function (b) {{
+          var r = b.r;
+          var lineCol = b.col;
+          var qCol = b.qcol;
+          var hx = b.hx, hy = b.hy;
+          var activeTk = state.hoveredTicker || state.focusedTicker;
+          var isSpot = activeTk === r.ticker;
+          var gOp = !activeTk ? 1 : (isSpot ? 1 : 0.10);
+          var baseTrailOp = isSpot ? 0.96 : 0.44;
+          var tip = r.ticker + " - " + r.name + " | Giá: " + r.price + " " + r.currency + " | 4W: " + fmtSigned(r.ret_4w) + " (Alpha: " + fmtSigned(r.alpha_4w) + ") | R:" + r.rs_ratio + " M:" + r.rs_momentum + " | " + r.quadrant + " (" + r.signal + ")";
+
+          out.push('<g class="rrg-series interactive-node" data-tk="' + esc(r.ticker) + '" data-tip="' + esc(tip) + '" opacity="' + gOp + '">');
+
+          if (state.trailLen === 0) {{
+            // Vector-only directional arrow from T-2 to head
+            var pts0 = r.trail || [];
+            if (pts0.length >= 2) {{
+              var prev0 = pts0[Math.max(0, pts0.length - 3)];
+              var px0 = sx(prev0.rs_ratio), py0 = sy(prev0.rs_momentum);
+              var adx = hx - px0, ady = hy - py0;
+              var adist = Math.hypot(adx, ady);
+              if (adist > 3) {{
+                var tailLen = Math.min(34, Math.max(18, adist));
+                var tx = hx - (adx / adist) * tailLen;
+                var ty = hy - (ady / adist) * tailLen;
+                var ang = Math.atan2(ady, adx);
+                var ah1x = hx - 8 * Math.cos(ang - 0.45), ah1y = hy - 8 * Math.sin(ang - 0.45);
+                var ah2x = hx - 8 * Math.cos(ang + 0.45), ah2y = hy - 8 * Math.sin(ang + 0.45);
+                out.push('<line x1="' + tx.toFixed(1) + '" y1="' + ty.toFixed(1) + '" x2="' + hx.toFixed(1) + '" y2="' + hy.toFixed(1) + '" stroke="' + lineCol + '" stroke-width="2.2" stroke-opacity="0.75" stroke-linecap="round"/>');
+                out.push('<polygon points="' + hx.toFixed(1) + ',' + hy.toFixed(1) + ' ' + ah1x.toFixed(1) + ',' + ah1y.toFixed(1) + ' ' + ah2x.toFixed(1) + ',' + ah2y.toFixed(1) + '" fill="' + lineCol + '" fill-opacity="0.9"/>');
+              }}
+            }}
+          }} else {{
+            var pts = (r.trail || []).slice(-state.trailLen);
+            if (pts.length >= 2) {{
+              var coords = pts.map(function (p) {{ return [sx(p.rs_ratio), sy(p.rs_momentum)]; }});
+              var dPath = smoothQuadPath(coords);
+              out.push('<path d="' + dPath + '" fill="none" stroke="' + lineCol + '" stroke-width="' + (isSpot ? 3.2 : 2.0) + '" stroke-opacity="' + baseTrailOp + '" stroke-linecap="round" stroke-linejoin="round"/>');
+              // Tail start marker & subtle intermediate dots
+              out.push('<circle cx="' + coords[0][0].toFixed(1) + '" cy="' + coords[0][1].toFixed(1) + '" r="2.8" fill="none" stroke="' + lineCol + '" stroke-width="1.5" stroke-opacity="' + baseTrailOp + '"/>');
+              coords.slice(1, -1).forEach(function (c, ci) {{
+                out.push('<circle cx="' + c[0].toFixed(1) + '" cy="' + c[1].toFixed(1) + '" r="2.0" fill="' + lineCol + '" fill-opacity="' + Math.min(0.9, baseTrailOp + 0.1 * (ci / coords.length)).toFixed(2) + '"/>');
+              }});
+              // Directional arrowhead near head
+              var prevC = coords[coords.length - 2];
+              var adx2 = hx - prevC[0], ady2 = hy - prevC[1];
+              if (Math.hypot(adx2, ady2) > 4) {{
+                var ang2 = Math.atan2(ady2, adx2);
+                var p1x = hx - 10 * Math.cos(ang2 - 0.42), p1y = hy - 10 * Math.sin(ang2 - 0.42);
+                var p2x = hx - 10 * Math.cos(ang2 + 0.42), p2y = hy - 10 * Math.sin(ang2 + 0.42);
+                out.push('<polygon points="' + hx.toFixed(1) + ',' + hy.toFixed(1) + ' ' + p1x.toFixed(1) + ',' + p1y.toFixed(1) + ' ' + p2x.toFixed(1) + ',' + p2y.toFixed(1) + '" fill="' + lineCol + '" fill-opacity="' + Math.min(1, baseTrailOp + 0.3) + '"/>');
+              }}
+            }}
+          }}
+
+          // Head point (quadrant fill + crisp ring)
+          out.push('<circle cx="' + hx.toFixed(1) + '" cy="' + hy.toFixed(1) + '" r="' + (isSpot ? 7.2 : 5.5) + '" fill="' + qCol + '" stroke="' + T.bg + '" stroke-width="2"/>');
+
+          // Leader line if pill was pushed away from head
+          var pcx = b.x + b.w / 2, pcy = b.y + b.h / 2;
+          var ldx = pcx - hx, ldy = pcy - hy;
+          var ldist = Math.hypot(ldx, ldy);
+          if (ldist > 18) {{
+            var nx = Math.max(b.x, Math.min(b.x + b.w, hx));
+            var ny = Math.max(b.y, Math.min(b.y + b.h, hy));
+            out.push('<line x1="' + hx.toFixed(1) + '" y1="' + hy.toFixed(1) + '" x2="' + nx.toFixed(1) + '" y2="' + ny.toFixed(1) + '" stroke="' + lineCol + '" stroke-width="1.1" stroke-opacity="0.7" stroke-dasharray="2.5,2.5"/>');
+          }}
+
+          // High-contrast non-overlapping Pill Label + Quadrant Dot
+          out.push('<rect x="' + b.x.toFixed(1) + '" y="' + b.y.toFixed(1) + '" width="' + b.w.toFixed(1) + '" height="' + b.h + '" rx="5" fill="' + T.bg + '" fill-opacity="0.93" stroke="' + lineCol + '" stroke-width="' + (isSpot ? 2.0 : 1.3) + '"/>');
+          out.push('<circle cx="' + (b.x + 8.5).toFixed(1) + '" cy="' + (b.y + b.h / 2).toFixed(1) + '" r="3.4" fill="' + qCol + '"/>');
+          out.push('<text x="' + (b.x + 15.5).toFixed(1) + '" y="' + (b.y + 14.3).toFixed(1) + '" fill="' + T.fg + '" font-size="11" font-weight="800">' + esc(r.ticker) + '</text>');
           out.push('</g>');
         }});
         out.push('</svg>');
         document.getElementById("wrap-rrg").innerHTML = out.join("");
 
-        // Chips
-        var chipHtml = rows.map(function (r) {{
+        // Chips aligned with active preset filter + distinct color border
+        var chipHtml = filtered.map(function (r, idx) {{
           var act = state.focusedTicker === r.ticker ? " active" : "";
-          return '<button type="button" class="tk-chip' + act + '" data-tk="' + esc(r.ticker) + '" style="border-left:4px solid ' + Q_COL[r.quadrant] + '">' + esc(r.ticker) + ' <span style="opacity:0.75">' + r.rs_ratio + '</span></button>';
+          var c = tickerColor(r, idx);
+          return '<button type="button" class="tk-chip' + act + '" data-tk="' + esc(r.ticker) + '" style="border-left:4px solid ' + c + '"><span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:' + Q_COL[r.quadrant] + ';margin-right:4px;"></span>' + esc(r.ticker) + ' <span style="opacity:0.75">' + r.rs_ratio + '</span></button>';
         }}).join("");
         document.getElementById("ticker-chips").innerHTML = chipHtml;
 
-        // Side quadrant summary cards
+        // Side quadrant summary cards (always show full market quadrant breakdown)
         var qOrder = ["Leading", "Improving", "Weakening", "Lagging"];
         var qDesc = {{
           Leading: "Dẫn dắt · Giữ chủ lực",
@@ -1059,26 +1288,50 @@ def render_html(payload):
           return '<div class="quad-summary" style="border-left:3px solid ' + Q_COL[q] + '"><h4><span>' + qDesc[q] + '</span><span class="q-pill q-' + q + '">' + items.length + '</span></h4><div class="mini-list">' + pills + '</div></div>';
         }}).join("");
 
+        updateLiveBanner(state.focusedTicker);
         bindSVGInteractions();
       }}
 
       function bindSVGInteractions() {{
         var tipEl = document.getElementById("tooltip");
+        var bgRect = document.getElementById("rrg-bg-rect");
+        if (bgRect) {{
+          bgRect.addEventListener("click", function () {{
+            if (state.focusedTicker) {{
+              state.focusedTicker = null;
+              renderRRG();
+            }}
+          }});
+        }}
         document.querySelectorAll(".interactive-node").forEach(function (el) {{
+          el.addEventListener("mouseenter", function () {{
+            var tk = el.getAttribute("data-tk");
+            applySpotlight(tk);
+          }});
           el.addEventListener("mousemove", function (ev) {{
             tipEl.style.display = "block";
             tipEl.textContent = el.getAttribute("data-tip") || "";
             tipEl.style.left = Math.min(window.innerWidth - 360, ev.clientX + 14) + "px";
             tipEl.style.top = Math.min(window.innerHeight - 120, ev.clientY + 14) + "px";
           }});
-          el.addEventListener("mouseleave", function () {{ tipEl.style.display = "none"; }});
-          el.addEventListener("click", function () {{
+          el.addEventListener("mouseleave", function () {{
+            tipEl.style.display = "none";
+            applySpotlight(null);
+          }});
+          el.addEventListener("click", function (ev) {{
+            ev.stopPropagation();
             var tk = el.getAttribute("data-tk");
             state.focusedTicker = (state.focusedTicker === tk) ? null : tk;
             renderRRG();
           }});
         }});
         document.querySelectorAll("#ticker-chips .tk-chip, #quad-side-cards .mini-item").forEach(function (el) {{
+          el.addEventListener("mouseenter", function () {{
+            applySpotlight(el.getAttribute("data-tk"));
+          }});
+          el.addEventListener("mouseleave", function () {{
+            applySpotlight(null);
+          }});
           el.addEventListener("click", function () {{
             var tk = el.getAttribute("data-tk");
             state.focusedTicker = (state.focusedTicker === tk) ? null : tk;
@@ -1211,13 +1464,26 @@ def render_html(payload):
           b.classList.add("active");
           state.market = b.getAttribute("data-mkt");
           state.focusedTicker = null;
+          if (state.market === "nordic" && (state.preset === "sectors11" || state.preset === "thematic")) {{
+            state.preset = "all";
+            document.getElementById("sel-preset").value = "all";
+          }} else if (state.market === "us" && state.preset === "all") {{
+            state.preset = "sectors11";
+            document.getElementById("sel-preset").value = "sectors11";
+          }}
           renderRRG();
           renderAllocator();
           renderTable();
         }});
       }});
+      document.getElementById("sel-preset").addEventListener("change", function (e) {{
+        state.preset = e.target.value || "sectors11";
+        state.focusedTicker = null;
+        renderRRG();
+      }});
       document.getElementById("sel-trail").addEventListener("change", function (e) {{
-        state.trailLen = parseInt(e.target.value, 10) || 8;
+        var tv = parseInt(e.target.value, 10);
+        state.trailLen = isNaN(tv) ? 4 : tv;
         renderRRG();
       }});
       document.getElementById("sel-quad").addEventListener("change", function (e) {{
@@ -1227,6 +1493,7 @@ def render_html(payload):
       }});
       document.getElementById("btn-reset-hl").addEventListener("click", function () {{
         state.focusedTicker = null;
+        state.hoveredTicker = null;
         state.quadFilter = "all";
         document.getElementById("sel-quad").value = "all";
         renderRRG();
@@ -1262,8 +1529,8 @@ def render_html(payload):
         var svg = document.getElementById(svgId);
         if (!svg) return;
         var vb = svg.viewBox.baseVal;
-        var w = (vb && vb.width ? vb.width : 820) * 2;
-        var h = (vb && vb.height ? vb.height : 560) * 2;
+        var w = (vb && vb.width ? vb.width : 880) * 2;
+        var h = (vb && vb.height ? vb.height : 590) * 2;
         var xml = new XMLSerializer().serializeToString(svg);
         var img = new Image();
         img.onload = function () {{
