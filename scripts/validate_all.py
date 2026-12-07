@@ -194,6 +194,25 @@ def main():
             if bad in rhtxt.lower():
                 errors.append(f"RRG_CDN_ERR: found {bad}")
 
+    # Check Rates & M2 JSON & HTML
+    rates_json_p = ROOT / "data" / "rates_m2_dataset.json"
+    if rates_json_p.exists():
+        rt = rates_json_p.read_text(encoding="utf-8")
+        check_dashes("data/rates_m2_dataset.json", rt, errors)
+        rj2 = json.loads(rt)
+        if len(rj2.get("series") or []) < 27 or not rj2.get("central_banks"):
+            errors.append("RATES_JSON_ERR: incomplete series or central_banks")
+    rates_html_p = ROOT / "rates" / "index.html"
+    if rates_html_p.exists():
+        rhtxt2 = rates_html_p.read_text(encoding="utf-8")
+        check_dashes("rates/index.html", rhtxt2, errors)
+        for req_k in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'corr-matrix-wrap', 'btn-method-level', 'btn-rate-real']:
+            if req_k not in rhtxt2:
+                errors.append(f"RATES_HTML_ERR: missing {req_k}")
+        for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
+            if bad in rhtxt2.lower():
+                errors.append(f"RATES_CDN_ERR: found {bad}")
+
     # Check all completed pages (13 originals + research slugs)
     slugs = sorted(set(PROTECTED_SLUGS) | {p.stem for p in RES_DIR.glob("*.json") if (ROOT / p.stem / "index.html").exists()})
     for slug in slugs:

@@ -360,6 +360,8 @@ def main():
     .btn-macro:hover { opacity:0.92; text-decoration:none; }
     .btn-rot { background:linear-gradient(135deg,#7c3aed,#0ea5e9); color:#ffffff !important; border:none; font-weight:700; text-decoration:none; }
     .btn-rot:hover { opacity:0.92; text-decoration:none; }
+    .btn-rates { background:linear-gradient(135deg,#d97706,#eab308); color:#0b1120 !important; border:none; font-weight:800; text-decoration:none; }
+    .btn-rates:hover { opacity:0.92; text-decoration:none; }
     .macro-strip {
       background:var(--bg-card); border:1px solid var(--border); border-radius:14px;
       padding:14px 18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
@@ -402,6 +404,7 @@ def main():
       <div class="top-actions">
         <a class="btn btn-macro" href="./macro/index.html">Dashboard Vĩ mô &amp; Danh mục</a>
         <a class="btn btn-rot" href="./rotation/index.html">Sector Rotation (RRG)</a>
+        <a class="btn btn-rates" href="./rates/index.html">Lãi suất &amp; M2 vs Vàng</a>
         <span class="chip" id="hdr-count">{done_cnt} / {total_cnt} Công ty Niêm yết ({fmt_vi(pct_done, 1)}%)</span>
         <button class="btn" id="theme-toggle" type="button">Đổi Sáng / Tối</button>
       </div>
@@ -437,6 +440,7 @@ def main():
         <a class="macro-pill" href="./macro/index.html#credit_recession">Suy thoái &amp; Tín dụng</a>
         <a class="macro-pill" style="background:rgba(56,189,248,0.16);color:var(--primary,#38bdf8);border-color:var(--primary,#38bdf8);" href="./macro/index.html#portfolio-section">Kiểm tra Danh mục Tôi -&gt;</a>
         <a class="macro-pill" style="background:rgba(124,58,237,0.16);color:#a78bfa;border-color:#7c3aed;" href="./rotation/index.html">Sector Rotation RRG (US &amp; Nordic) -&gt;</a>
+        <a class="macro-pill" style="background:rgba(234,179,8,0.16);color:#eab308;border-color:#eab308;" href="./rates/index.html">Lãi suất NHTW &amp; M2 vs Vàng -&gt;</a>
       </div>
     </section>
 

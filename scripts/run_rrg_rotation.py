@@ -707,6 +707,7 @@ def render_html(payload):
       <div class="actions">
         <a id="hub-back-link" class="btn" href="../index.html">&lt;- Thư viện Cổ phiếu</a>
         <a class="btn" href="../macro/index.html">Dashboard Vĩ mô</a>
+        <a class="btn" href="../rates/index.html">Lãi suất &amp; M2</a>
         <a class="btn" href="../data/latest_rrg_scan.csv" download="latest_rrg_scan.csv">Tải CSV Tuần</a>
         <button class="btn" id="btn-theme" type="button">Đổi Sáng / Tối</button>
       </div>
