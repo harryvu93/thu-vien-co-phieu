@@ -1,0 +1,43 @@
+name: Weekly Sector Rotation & RRG Scanner
+
+on:
+  schedule:
+    # Chạy lúc 22:30 UTC mỗi tối thứ Sáu (sau khi sàn Mỹ đóng cửa)
+    - cron: '30 22 * * 5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-rrg-scan:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements-rrg.txt
+
+      - name: Run RRG Scanner & Regenerate Dashboard
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GOOGLE_SHEET_ID: ${{ secrets.GOOGLE_SHEET_ID }}
+        run: |
+          python scripts/run_rrg_rotation.py
+          python scripts/validate_all.py
+
+      - name: Commit and push updated RRG data & dashboard
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add data/rrg_latest.json data/latest_rrg_scan.csv rotation/index.html
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore(rotation): weekly RRG scan update" && git push)

@@ -1,0 +1,1348 @@
+import csv
+import html
+import json
+import math
+import os
+from datetime import datetime, timezone
+from pathlib import Path
+from zoneinfo import ZoneInfo
+
+import numpy as np
+import pandas as pd
+import requests
+import yfinance as yf
+
+ROOT = Path(__file__).resolve().parent.parent
+DATA_DIR = ROOT / "data"
+ROT_DIR = ROOT / "rotation"
+ROT_DIR.mkdir(parents=True, exist_ok=True)
+CHAT_INDEX_PATH = DATA_DIR / "chat_index.json"
+OUT_JSON = DATA_DIR / "rrg_latest.json"
+OUT_CSV = DATA_DIR / "latest_rrg_scan.csv"
+OUT_HTML = ROT_DIR / "index.html"
+
+CET_TZ = ZoneInfo("Europe/Berlin")
+
+US_UNIVERSE = [
+    {"ticker": "XLK", "name": "Technology Select Sector", "group": "Sector", "lib_cats": ["Công nghệ & AI"], "defensive": False},
+    {"ticker": "XLF", "name": "Financial Select Sector", "group": "Sector", "lib_cats": ["Tài chính & Ngân hàng"], "defensive": False},
+    {"ticker": "XLE", "name": "Energy Select Sector", "group": "Sector", "lib_cats": ["Năng lượng & Dầu khí"], "defensive": False},
+    {"ticker": "XLI", "name": "Industrial Select Sector", "group": "Sector", "lib_cats": ["Công nghiệp & Ô tô", "Hàng không"], "defensive": False},
+    {"ticker": "XLV", "name": "Health Care Select Sector", "group": "Sector", "lib_cats": ["Y tế & Dược phẩm"], "defensive": True},
+    {"ticker": "XLP", "name": "Consumer Staples Sector", "group": "Sector", "lib_cats": ["Tiêu dùng & Bán lẻ"], "defensive": True},
+    {"ticker": "XLY", "name": "Consumer Discretionary", "group": "Sector", "lib_cats": ["Tiêu dùng & Bán lẻ"], "defensive": False},
+    {"ticker": "XLB", "name": "Materials Select Sector", "group": "Sector", "lib_cats": ["Khai khoáng & Kim loại"], "defensive": False},
+    {"ticker": "XLU", "name": "Utilities Select Sector", "group": "Sector", "lib_cats": [], "defensive": True},
+    {"ticker": "XLRE", "name": "Real Estate Select Sector", "group": "Sector", "lib_cats": [], "defensive": False},
+    {"ticker": "XLC", "name": "Communication Services", "group": "Sector", "lib_cats": ["Công nghệ & AI"], "defensive": False},
+    {"ticker": "SMH", "name": "VanEck Semiconductor ETF", "group": "Thematic", "lib_cats": ["Bán dẫn & Phần cứng"], "defensive": False},
+    {"ticker": "CIBR", "name": "First Trust Cybersecurity ETF", "group": "Thematic", "lib_cats": ["An ninh mạng"], "defensive": False},
+    {"ticker": "IGV", "name": "iShares Tech-Software ETF", "group": "Thematic", "lib_cats": ["Phần mềm & Nền tảng"], "defensive": False},
+    {"ticker": "ITA", "name": "iShares U.S. Aerospace & Defense", "group": "Thematic", "lib_cats": ["Quốc phòng & An ninh"], "defensive": False},
+    {"ticker": "COPX", "name": "Global X Copper Miners ETF", "group": "Thematic", "lib_cats": ["Khai khoáng & Kim loại"], "defensive": False},
+    {"ticker": "GDX", "name": "VanEck Gold Miners ETF", "group": "Thematic", "lib_cats": ["Khai khoáng & Kim loại"], "defensive": False},
+    {"ticker": "GLD", "name": "SPDR Gold Shares", "group": "Hedge", "lib_cats": ["Khai khoáng & Kim loại"], "defensive": True},
+]
+
+NORDIC_UNIVERSE = [
+    {"ticker": "VOLV-B.ST", "name": "Volvo AB (Class B)", "group": "Industrials", "slug": "volvb", "currency": "SEK", "defensive": False},
+    {"ticker": "ATCO-A.ST", "name": "Atlas Copco AB", "group": "Industrials", "slug": "atcob", "currency": "SEK", "defensive": False},
+    {"ticker": "SAND.ST", "name": "Sandvik AB", "group": "Industrials", "slug": "sand", "currency": "SEK", "defensive": False},
+    {"ticker": "ABB.ST", "name": "ABB Ltd (Stockholm)", "group": "Industrials", "slug": "abb", "currency": "SEK", "defensive": False},
+    {"ticker": "SAAB-B.ST", "name": "Saab AB", "group": "Defense", "slug": "saab", "currency": "SEK", "defensive": False},
+    {"ticker": "SEB-A.ST", "name": "SEB Bank", "group": "Banks", "slug": "seba", "currency": "SEK", "defensive": False},
+    {"ticker": "SHB-A.ST", "name": "Handelsbanken", "group": "Banks", "slug": "shba", "currency": "SEK", "defensive": True},
+    {"ticker": "SWED-A.ST", "name": "Swedbank AB", "group": "Banks", "slug": "sweda", "currency": "SEK", "defensive": False},
+    {"ticker": "NDA-SE.ST", "name": "Nordea Bank Abp", "group": "Banks", "slug": "ndase", "currency": "SEK", "defensive": False},
+    {"ticker": "NOVO-B.CO", "name": "Novo Nordisk B", "group": "Pharma", "slug": "nvo", "currency": "DKK", "defensive": True},
+    {"ticker": "BOL.ST", "name": "Boliden AB", "group": "Metals", "slug": "bol", "currency": "SEK", "defensive": False},
+    {"ticker": "LUG.ST", "name": "Lundin Gold Inc.", "group": "Gold", "slug": "lug", "currency": "SEK", "defensive": True},
+    {"ticker": "EVO.ST", "name": "Evolution AB", "group": "Gaming", "slug": "evos", "currency": "SEK", "defensive": False},
+    {"ticker": "EQNR.OL", "name": "Equinor ASA", "group": "Energy", "slug": "eqnr", "currency": "NOK", "defensive": True},
+    {"ticker": "ERIC-B.ST", "name": "Telefonaktiebolaget LM Ericsson", "group": "Telecom", "slug": None, "currency": "SEK", "defensive": False},
+]
+
+
+def sanitize(obj):
+    if isinstance(obj, str):
+        return obj.replace("\u2014", "-").replace("\u2013", "-").replace("\xa0", " ")
+    if isinstance(obj, list):
+        return [sanitize(x) for x in obj]
+    if isinstance(obj, dict):
+        return {k: sanitize(v) for k, v in obj.items()}
+    return obj
+
+
+def classify_quadrant(ratio: float, mom: float):
+    if ratio >= 100.0 and mom >= 100.0:
+        return "Leading", "Giữ chủ lực / Gia tăng tại hỗ trợ"
+    if ratio < 100.0 and mom >= 100.0:
+        return "Improving", "Watchlist / Giải ngân thăm dò 10%-15%"
+    if ratio >= 100.0 and mom < 100.0:
+        return "Weakening", "Ngừng mua mới / Hạ 1/2 tỷ trọng"
+    return "Lagging", "Đứng ngoài 100% / Chờ tạo đáy RS"
+
+
+def compute_smoothed_jdk_rrg(asset_close: pd.Series, bench_close: pd.Series, window: int = 10, smooth: int = 3):
+    aligned = pd.concat([asset_close, bench_close], axis=1, keys=["a", "b"]).dropna()
+    if len(aligned) < 40:
+        return None
+    a = aligned["a"].astype(float)
+    b = aligned["b"].astype(float)
+
+    rs_raw = 100.0 * (a / b)
+    rs_smooth = rs_raw.ewm(span=window, adjust=False).mean()
+    rs_mean = rs_smooth.rolling(window=window, min_periods=window).mean()
+    rs_std = rs_smooth.rolling(window=window, min_periods=window).std(ddof=0).clip(lower=1e-6)
+    rs_ratio_raw = 100.0 + ((rs_smooth - rs_mean) / rs_std)
+    rs_ratio = rs_ratio_raw.ewm(span=smooth, adjust=False).mean()
+
+    roc = rs_ratio.pct_change(periods=1) * 100.0
+    roc_mean = roc.rolling(window=window, min_periods=window).mean()
+    roc_std = roc.rolling(window=window, min_periods=window).std(ddof=0).clip(lower=1e-6)
+    rs_mom_raw = 100.0 + ((roc - roc_mean) / roc_std)
+    rs_momentum = rs_mom_raw.ewm(span=smooth, adjust=False).mean()
+
+    df_out = pd.DataFrame({
+        "price": a,
+        "bench": b,
+        "rs_ratio": rs_ratio,
+        "rs_momentum": rs_momentum,
+    }).dropna()
+    return df_out
+
+
+def pct_ret(series: pd.Series, bars: int):
+    if len(series) <= bars:
+        return None
+    p_now = float(series.iloc[-1])
+    p_prev = float(series.iloc[-1 - bars])
+    if p_prev == 0:
+        return None
+    return round(((p_now / p_prev) - 1.0) * 100.0, 2)
+
+
+def compute_weekly_atr_pct(high_s: pd.Series, low_s: pd.Series, close_s: pd.Series, period: int = 14):
+    df = pd.concat([high_s, low_s, close_s], axis=1, keys=["h", "l", "c"]).dropna()
+    if len(df) < period + 2:
+        # Fallback to stdev of weekly abs returns * 1.4
+        rets = close_s.pct_change().abs().dropna()
+        if len(rets) < 10:
+            return 3.0
+        return round(float(rets.tail(14).mean()) * 140.0, 2)
+    prev_c = df["c"].shift(1)
+    tr = pd.concat([
+        df["h"] - df["l"],
+        (df["h"] - prev_c).abs(),
+        (df["l"] - prev_c).abs(),
+    ], axis=1).max(axis=1)
+    atr = float(tr.rolling(window=period).mean().iloc[-1])
+    last_c = float(df["c"].iloc[-1])
+    if last_c <= 0 or math.isnan(atr):
+        return 3.0
+    return round((atr / last_c) * 100.0, 2)
+
+
+def analyze_universe(items, benchmark_ticker, market_label, close_df, high_df, low_df, scan_date_iso):
+    bench = close_df[benchmark_ticker].dropna()
+    rows = []
+    for meta in items:
+        t = meta["ticker"]
+        if t not in close_df.columns:
+            continue
+        s = close_df[t].dropna()
+        rrg_df = compute_smoothed_jdk_rrg(s, bench, window=10, smooth=3)
+        if rrg_df is None or len(rrg_df) < 15:
+            continue
+
+        price_s = rrg_df["price"]
+        bench_s = rrg_df["bench"]
+        price = float(price_s.iloc[-1])
+        ema20 = float(price_s.ewm(span=20, adjust=False).mean().iloc[-1])
+        sma50 = float(price_s.rolling(50).mean().iloc[-1]) if len(price_s) >= 50 else float(price_s.mean())
+        ratio_now = round(float(rrg_df["rs_ratio"].iloc[-1]), 2)
+        mom_now = round(float(rrg_df["rs_momentum"].iloc[-1]), 2)
+
+        quad_now, action = classify_quadrant(ratio_now, mom_now)
+        idx_2w = max(0, len(rrg_df) - 3)
+        quad_2w, _ = classify_quadrant(float(rrg_df["rs_ratio"].iloc[idx_2w]), float(rrg_df["rs_momentum"].iloc[idx_2w]))
+        if quad_2w != quad_now:
+            signal = f"{quad_2w} -> {quad_now}"
+        else:
+            signal = f"Giữ {quad_now}"
+
+        dr = float(rrg_df["rs_ratio"].iloc[-1] - rrg_df["rs_ratio"].iloc[-2])
+        dm = float(rrg_df["rs_momentum"].iloc[-1] - rrg_df["rs_momentum"].iloc[-2])
+        heading_deg = round(math.degrees(math.atan2(dm, dr)), 1)
+        velocity = round(math.hypot(dm, dr), 2)
+
+        r1w = pct_ret(price_s, 1)
+        r4w = pct_ret(price_s, 4)
+        r12w = pct_ret(price_s, 12)
+        r52w = pct_ret(price_s, 52) if len(price_s) > 52 else pct_ret(price_s, len(price_s) - 1)
+        b4w = pct_ret(bench_s, 4) or 0.0
+        b12w = pct_ret(bench_s, 12) or 0.0
+        alpha_4w = round((r4w or 0.0) - b4w, 2)
+        alpha_12w = round((r12w or 0.0) - b12w, 2)
+
+        h_s = high_df[t] if (high_df is not None and t in high_df.columns) else price_s
+        l_s = low_df[t] if (low_df is not None and t in low_df.columns) else price_s
+        atr_pct = compute_weekly_atr_pct(h_s, l_s, price_s, period=14)
+
+        trail = []
+        tail_df = rrg_df.tail(12)
+        for dt_idx, r in tail_df.iterrows():
+            trail.append({
+                "date": dt_idx.strftime("%Y-%m-%d"),
+                "rs_ratio": round(float(r["rs_ratio"]), 2),
+                "rs_momentum": round(float(r["rs_momentum"]), 2),
+                "price": round(float(r["price"]), 2),
+            })
+
+        cur = meta.get("currency", "USD")
+        rows.append({
+            "scan_date": scan_date_iso,
+            "market": market_label,
+            "ticker": t,
+            "name": meta["name"],
+            "group": meta.get("group", "Sector"),
+            "benchmark": benchmark_ticker,
+            "currency": cur,
+            "defensive": bool(meta.get("defensive", False)),
+            "slug": meta.get("slug"),
+            "lib_cats": meta.get("lib_cats", []),
+            "price": round(price, 2),
+            "ema20": round(ema20, 2),
+            "sma50": round(sma50, 2),
+            "above_ema20": bool(price > ema20),
+            "above_sma50": bool(price > sma50),
+            "dist_ema20_pct": round(((price / ema20) - 1.0) * 100.0, 2),
+            "dist_sma50_pct": round(((price / sma50) - 1.0) * 100.0, 2),
+            "ret_1w": r1w,
+            "ret_4w": r4w,
+            "ret_12w": r12w,
+            "ret_52w": r52w,
+            "alpha_4w": alpha_4w,
+            "alpha_12w": alpha_12w,
+            "rs_ratio": ratio_now,
+            "rs_momentum": mom_now,
+            "quadrant": quad_now,
+            "signal": signal,
+            "heading_deg": heading_deg,
+            "velocity": velocity,
+            "atr14_pct": atr_pct,
+            "stop_5pct": round(price * 0.95, 2),
+            "stop_75pct": round(price * 0.925, 2),
+            "stop_atr15": round(price * max(0.75, 1.0 - (atr_pct * 1.5 / 100.0)), 2),
+            "action": action,
+            "trail": trail,
+        })
+
+    # Benchmark summary
+    bench_ema20 = float(bench.ewm(span=20, adjust=False).mean().iloc[-1])
+    bench_sma50 = float(bench.rolling(50).mean().iloc[-1])
+    bench_meta = {
+        "ticker": benchmark_ticker,
+        "price": round(float(bench.iloc[-1]), 2),
+        "ema20": round(bench_ema20, 2),
+        "sma50": round(bench_sma50, 2),
+        "above_ema20": bool(float(bench.iloc[-1]) > bench_ema20),
+        "above_sma50": bool(float(bench.iloc[-1]) > bench_sma50),
+        "ret_1w": pct_ret(bench, 1),
+        "ret_4w": pct_ret(bench, 4),
+        "ret_12w": pct_ret(bench, 12),
+        "ret_52w": pct_ret(bench, 52) if len(bench) > 52 else None,
+    }
+    return rows, bench_meta
+
+
+def load_tier2_library_leaders(us_rows, nordic_rows):
+    if not CHAT_INDEX_PATH.exists():
+        return {}
+    ci = json.loads(CHAT_INDEX_PATH.read_text(encoding="utf-8"))
+    stocks = ci.get("stocks", [])
+    by_slug = {s["slug"]: s for s in stocks}
+
+    def score_stock(s):
+        sc = float(s.get("score_avg") or 6.0)
+        ev_up = max(-25.0, min(60.0, float(s.get("ev_upside") or 0.0)))
+        rev_g = max(-20.0, min(50.0, float(s.get("rev_growth") or 0.0) * 100.0)) if s.get("rev_growth") is not None else 8.0
+        fcf_bonus = 4.0 if (s.get("fcf") or 0) > 0 else (-4.0 if (s.get("fcf") is not None and s.get("fcf") < 0) else 0.0)
+        return sc * 10.0 + ev_up * 0.25 + rev_g * 0.15 + fcf_bonus
+
+    # Enrich Nordic rows with library audit data
+    for nr in nordic_rows:
+        sl = nr.get("slug")
+        if sl and sl in by_slug:
+            st = by_slug[sl]
+            nr["lib_score"] = st.get("score_avg")
+            nr["lib_ev_upside"] = st.get("ev_upside")
+            nr["lib_ev"] = st.get("ev")
+            nr["lib_lynch"] = st.get("lynch_type")
+            nr["lib_flags"] = st.get("audit_flags", [])
+
+    # Map US ETFs -> Top 4 audited stocks per ETF
+    tier2_map = {}
+    us_non_etf = [s for s in stocks if s.get("currency") == "USD"]
+    for ur in us_rows:
+        cats = ur.get("lib_cats") or []
+        if not cats:
+            tier2_map[ur["ticker"]] = []
+            continue
+        candidates = [s for s in us_non_etf if s.get("category") in cats]
+        # Special exclusions to avoid duplicate SMH/CIBR in XLK/XLC if pure hardware vs broad tech
+        if ur["ticker"] == "XLC":
+            candidates = [s for s in candidates if s["slug"] in ("goog", "meta", "zm")]
+        elif ur["ticker"] == "XLK":
+            candidates = [s for s in candidates if s["slug"] in ("aapl", "msft", "orcl", "pltr", "dell")]
+        elif ur["ticker"] == "XLI":
+            candidates = [s for s in candidates if s["category"] in ("Công nghiệp & Ô tô", "Hàng không")]
+        elif ur["ticker"] == "GDX":
+            candidates = [s for s in stocks if s["slug"] in ("nem", "b", "lug", "msa")]
+        elif ur["ticker"] == "COPX":
+            candidates = [s for s in stocks if s["slug"] in ("fcx", "lumi", "bol")]
+
+        candidates.sort(key=score_stock, reverse=True)
+        top_list = []
+        for s in candidates[:4]:
+            px = float(s.get("price") or 0.0)
+            top_list.append({
+                "symbol": s["symbol"],
+                "slug": s["slug"],
+                "name": s["name"],
+                "category": s["category"],
+                "currency": s.get("currency", "USD"),
+                "price": round(px, 2),
+                "score_avg": s.get("score_avg"),
+                "ev_upside": s.get("ev_upside"),
+                "ev_price": s.get("ev"),
+                "lynch_type": s.get("lynch_type"),
+                "pe_fwd": s.get("pe_fwd"),
+                "stop_75pct": round(px * 0.925, 2) if px else None,
+                "audit_flags": s.get("audit_flags", []),
+            })
+        tier2_map[ur["ticker"]] = top_list
+    return tier2_map
+
+
+def detect_market_regime(us_rows, spy_meta):
+    leading = [r for r in us_rows if r["quadrant"] == "Leading"]
+    improving = [r for r in us_rows if r["quadrant"] == "Improving"]
+    leading_off = [r for r in leading if not r["defensive"]]
+    leading_def = [r for r in leading if r["defensive"]]
+
+    def_only_leading = (len(leading) > 0 and len(leading_off) == 0)
+    spy_up_sma50 = spy_meta["above_sma50"]
+    spy_up_ema20 = spy_meta["above_ema20"]
+
+    if (not spy_up_sma50) or def_only_leading:
+        mode = "DEFENSIVE"
+        label = "PHÒNG THỦ (Defensive Circuit Breaker)"
+        t1, t2, t3 = 20, 10, 70
+        reason = (
+            "Kích hoạt quy tắc phòng thủ theo STRATEGY_SPEC: "
+            + ("chỉ nhóm phòng thủ (XLP/XLU/XLV/GLD) dẫn dắt góc Leading. " if def_only_leading else "")
+            + ("SPY đang nằm dưới SMA50 tuần. " if not spy_up_sma50 else "")
+            + "Ưu tiên nâng tỷ trọng Tiền mặt/SGOV/Vàng lên 70% để bảo toàn vốn."
+        )
+    elif len(leading_off) >= 3 and spy_up_ema20 and spy_up_sma50:
+        mode = "RISK_ON"
+        label = "TẤN CÔNG CÓ KỶ LUẬT (Risk-On Expansion)"
+        t1, t2, t3 = 55, 30, 15
+        reason = (
+            f"SPY giữ vững trên cả EMA20 (${spy_meta['ema20']}) và SMA50 (${spy_meta['sma50']}); "
+            f"có {len(leading_off)} ngành tấn công tại góc Leading ({', '.join(r['ticker'] for r in leading_off[:5])}). "
+            "Phù hợp giải ngân chủ lực Tầng 1 ETF & Tầng 2 Cổ phiếu dẫn dắt có nền tảng 8HT."
+        )
+    else:
+        mode = "SELECTIVE"
+        label = "CHỌN LỌC PHÂN HÓA (Selective Rotation)"
+        t1, t2, t3 = 45, 20, 35
+        reason = (
+            f"Thị trường phân hóa ({len(leading)} Leading / {len(improving)} Improving; SPY {'>' if spy_up_sma50 else '<'} SMA50). "
+            "Tập trung chọn lọc các ETF có cấu trúc giá trên EMA20 và nâng đệm tiền mặt SGOV/GLD lên 35%."
+        )
+
+    return {
+        "mode": mode,
+        "label": label,
+        "tier_weights": {"tier1_pct": t1, "tier2_pct": t2, "tier3_pct": t3},
+        "defensive_alert": mode == "DEFENSIVE",
+        "leading_count": len(leading),
+        "leading_offensive_count": len(leading_off),
+        "leading_defensive_count": len(leading_def),
+        "improving_count": len(improving),
+        "reason": reason,
+    }
+
+
+def write_csv(all_rows):
+    fieldnames = [
+        "Scan_Date", "Market", "Ticker", "Name", "Benchmark", "Price", "Currency",
+        "Ret_1W_Pct", "Ret_4W_Pct", "Ret_12W_Pct", "Ret_52W_Pct", "Alpha_4W_Pct",
+        "Above_EMA20", "Above_SMA50", "RS_Ratio", "RS_Momentum", "Quadrant",
+        "Signal", "Stop_Loss_5Pct", "Action",
+    ]
+    with OUT_CSV.open("w", encoding="utf-8-sig", newline="") as f:
+        w = csv.DictWriter(f, fieldnames=fieldnames)
+        w.writeheader()
+        for r in all_rows:
+            w.writerow({
+                "Scan_Date": r["scan_date"],
+                "Market": r["market"],
+                "Ticker": r["ticker"],
+                "Name": r["name"],
+                "Benchmark": r["benchmark"],
+                "Price": r["price"],
+                "Currency": r["currency"],
+                "Ret_1W_Pct": r["ret_1w"],
+                "Ret_4W_Pct": r["ret_4w"],
+                "Ret_12W_Pct": r["ret_12w"],
+                "Ret_52W_Pct": r["ret_52w"],
+                "Alpha_4W_Pct": r["alpha_4w"],
+                "Above_EMA20": r["above_ema20"],
+                "Above_SMA50": r["above_sma50"],
+                "RS_Ratio": r["rs_ratio"],
+                "RS_Momentum": r["rs_momentum"],
+                "Quadrant": r["quadrant"],
+                "Signal": r["signal"],
+                "Stop_Loss_5Pct": r["stop_5pct"],
+                "Action": r["action"],
+            })
+
+
+def send_discord_summary(payload):
+    webhook_url = os.getenv("DISCORD_WEBHOOK_URL", "").strip()
+    if not webhook_url:
+        return "skipped (DISCORD_WEBHOOK_URL not set)"
+
+    reg = payload["regime"]
+    us = payload["us"]
+    nd = payload["nordic"]
+
+    def fmt_sub(rows, quad, limit=6):
+        sub = [r for r in rows if r["quadrant"] == quad]
+        sub.sort(key=lambda x: x["rs_ratio"] + x["rs_momentum"], reverse=True)
+        if not sub:
+            return "- Khong co"
+        return "\n".join(
+            f"- **{r['ticker']}** ({r['market']}): {r['price']} {r['currency']} | R:{r['rs_ratio']} M:{r['rs_momentum']} | 4W:{r['ret_4w']:+.1f}% | SL:{r['stop_5pct']}"
+            for r in sub[:limit]
+        )
+
+    all_rows = us + nd
+    content = (
+        f"📊 **WEEKLY SECTOR ROTATION & RRG SCAN ({payload['scan_date_cet']})**\n"
+        f"**Regime:** {reg['label']} | **Allocation:** T1 {reg['tier_weights']['tier1_pct']}% / T2 {reg['tier_weights']['tier2_pct']}% / T3 {reg['tier_weights']['tier3_pct']}%\n"
+        f"**SPY:** ${payload['benchmarks']['SPY']['price']} ({payload['benchmarks']['SPY']['ret_4w']:+.1f}% 4W) | **^OMX:** {payload['benchmarks']['^OMX']['price']} ({payload['benchmarks']['^OMX']['ret_4w']:+.1f}% 4W)\n\n"
+        f"🟢 **LEADING (US & Nordic):**\n{fmt_sub(all_rows, 'Leading', 8)}\n\n"
+        f"🔵 **IMPROVING (Watchlist/Tham do):**\n{fmt_sub(all_rows, 'Improving', 6)}\n\n"
+        f"🟡 **WEAKENING (Ha ty trong):**\n{fmt_sub(all_rows, 'Weakening', 5)}\n\n"
+        f"🔗 Dashboard: https://harryvu93.github.io/thu-vien-co-phieu/rotation/index.html"
+    )
+    resp = requests.post(webhook_url, json={"content": content[:1950]}, timeout=15)
+    return f"HTTP {resp.status_code}"
+
+
+def sync_google_sheets(payload):
+    sa_json = os.getenv("GOOGLE_SERVICE_ACCOUNT_JSON", "").strip()
+    sheet_id = os.getenv("GOOGLE_SHEET_ID", "").strip()
+    if not sa_json or not sheet_id:
+        return "skipped (GOOGLE_SERVICE_ACCOUNT_JSON or GOOGLE_SHEET_ID not set)"
+    try:
+        import gspread
+        from google.oauth2.service_account import Credentials
+
+        creds_dict = json.loads(sa_json)
+        scopes = ["https://www.googleapis.com/auth/spreadsheets", "https://www.googleapis.com/auth/drive"]
+        creds = Credentials.from_service_account_info(creds_dict, scopes=scopes)
+        gc = gspread.authorize(creds)
+        sh = gc.open_by_key(sheet_id)
+        try:
+            ws = sh.worksheet("sector_rotation")
+        except Exception:
+            ws = sh.add_worksheet(title="sector_rotation", rows=60, cols=18)
+
+        headers = [
+            "Scan_Date", "Market", "Ticker", "Name", "Benchmark", "Price", "Currency",
+            "Ret_1W%", "Ret_4W%", "Ret_12W%", "Alpha_4W%", "Above_EMA20", "Above_SMA50",
+            "RS_Ratio", "RS_Momentum", "Quadrant", "Signal", "Stop_5%",
+        ]
+        table = [headers]
+        for r in payload["us"] + payload["nordic"]:
+            table.append([
+                r["scan_date"], r["market"], r["ticker"], r["name"], r["benchmark"],
+                r["price"], r["currency"], r["ret_1w"], r["ret_4w"], r["ret_12w"], r["alpha_4w"],
+                r["above_ema20"], r["above_sma50"], r["rs_ratio"], r["rs_momentum"],
+                r["quadrant"], r["signal"], r["stop_5pct"],
+            ])
+        ws.clear()
+        ws.update("A1", table)
+        return f"updated {len(table)-1} rows"
+    except Exception as e:
+        return f"error: {e}"
+
+
+def render_html(payload):
+    payload_str = json.dumps(payload, ensure_ascii=False).replace("</", "<\\/")
+    reg = payload["regime"]
+    reg_cls = "pos" if reg["mode"] == "RISK_ON" else ("neg" if reg["mode"] == "DEFENSIVE" else "warn")
+    spy = payload["benchmarks"]["SPY"]
+    omx = payload["benchmarks"]["^OMX"]
+    sgov = payload["cash_benchmark"]
+
+    all_rows = payload["us"] + payload["nordic"]
+    n_lead = sum(1 for r in all_rows if r["quadrant"] == "Leading")
+    n_imp = sum(1 for r in all_rows if r["quadrant"] == "Improving")
+    n_weak = sum(1 for r in all_rows if r["quadrant"] == "Weakening")
+    n_lag = sum(1 for r in all_rows if r["quadrant"] == "Lagging")
+    breakouts = [r for r in all_rows if "-> Leading" in r["signal"] or "-> Improving" in r["signal"]]
+
+    html_doc = f"""<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sector Rotation &amp; RRG Scanner (US 18 ETFs + Nordic 15 Leaders · 145 Mã)</title>
+  <style>
+    :root {{
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: rgba(2, 132, 199, 0.14);
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.14);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.14);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.14);
+      --c4: #7c3aed;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+      --font-sans: "Inter", "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }}
+    html.dark {{
+      color-scheme: dark;
+      --bg-page: #0b1120;
+      --bg-card: #111827;
+      --bg-subtle: #1e293b;
+      --border: #1f2937;
+      --border-strong: #334155;
+      --fg: #f1f5f9;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.16);
+      --success: #34d399;
+      --success-soft: rgba(52, 211, 153, 0.16);
+      --warning: #fbbf24;
+      --warning-soft: rgba(251, 191, 36, 0.16);
+      --error: #f87171;
+      --error-soft: rgba(248, 113, 113, 0.16);
+      --c4: #c4b5fd;
+      --shadow: 0 2px 10px rgba(0, 0, 0, 0.38);
+    }}
+    * {{ box-sizing: border-box; }}
+    body {{
+      margin: 0; font-family: var(--font-sans); background: var(--bg-page);
+      color: var(--fg); line-height: 1.55; -webkit-font-smoothing: antialiased;
+    }}
+    .topbar {{
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }}
+    .topbar-inner {{
+      max-width: 1360px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }}
+    .brand {{ display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }}
+    .badge {{
+      padding: 4px 10px; border-radius: 999px; font-size: 11px; font-weight: 800;
+      background: linear-gradient(135deg, #0ea5e9, #10b981); color: #ffffff; letter-spacing: 0.04em;
+    }}
+    .brand-title {{ font-weight: 800; font-size: 15px; }}
+    .actions {{ display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }}
+    .btn {{
+      padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-subtle); color: var(--fg); font-size: 12.5px; font-weight: 700;
+      cursor: pointer; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;
+    }}
+    .btn:hover {{ border-color: var(--primary); color: var(--primary); }}
+    .btn-primary {{ background: var(--primary); color: #0b1120; border-color: var(--primary); }}
+    .btn-primary:hover {{ opacity: 0.92; color: #0b1120; }}
+    .wrap {{ max-width: 1360px; margin: 0 auto; padding: 20px; display: flex; flex-direction: column; gap: 18px; }}
+    .card {{
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 18px 20px; box-shadow: var(--shadow);
+    }}
+    .hero h1 {{ margin: 0 0 8px; font-size: 24px; line-height: 1.25; }}
+    .hero p {{ margin: 0; color: var(--muted); font-size: 14px; }}
+    .regime-banner {{
+      margin-top: 14px; padding: 14px 16px; border-radius: 12px;
+      border-left: 4px solid var(--primary); background: var(--bg-subtle);
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }}
+    .regime-banner.pos {{ border-left-color: var(--success); background: var(--success-soft); }}
+    .regime-banner.warn {{ border-left-color: var(--warning); background: var(--warning-soft); }}
+    .regime-banner.neg {{ border-left-color: var(--error); background: var(--error-soft); }}
+    .kpi-grid {{
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin-top: 14px;
+    }}
+    .kpi-box {{
+      background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px;
+    }}
+    .kpi-k {{ font-size: 11.5px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; font-weight: 700; }}
+    .kpi-v {{ font-size: 18px; font-weight: 800; font-family: var(--font-mono); margin-top: 3px; }}
+    .kpi-s {{ font-size: 12px; color: var(--muted); margin-top: 2px; }}
+    .pos {{ color: var(--success); }}
+    .neg {{ color: var(--error); }}
+    .warn {{ color: var(--warning); }}
+    .info {{ color: var(--primary); }}
+    .controls {{
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+      margin-bottom: 12px;
+    }}
+    .seg-group {{ display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }}
+    .seg-btn {{
+      padding: 7px 12px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-subtle); color: var(--fg); font-size: 12.5px; font-weight: 700; cursor: pointer;
+    }}
+    .seg-btn.active {{ background: var(--primary); color: #0b1120; border-color: var(--primary); }}
+    .sel, .inp {{
+      padding: 7px 10px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-subtle); color: var(--fg); font-size: 12.5px; font-weight: 600;
+    }}
+    .rrg-layout {{
+      display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(290px, 1fr); gap: 16px; align-items: start;
+    }}
+    @media (max-width: 980px) {{ .rrg-layout {{ grid-template-columns: 1fr; }} }}
+    .svg-box {{
+      background: var(--bg-page); border: 1px solid var(--border); border-radius: 12px; padding: 12px;
+    }}
+    .svg-head {{
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 8px;
+    }}
+    .chip-grid {{ display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }}
+    .tk-chip {{
+      padding: 4px 8px; border-radius: 6px; font-size: 11.5px; font-weight: 700; font-family: var(--font-mono);
+      border: 1px solid var(--border-strong); background: var(--bg-subtle); color: var(--fg); cursor: pointer;
+    }}
+    .tk-chip.active {{ border-color: var(--primary); box-shadow: 0 0 0 1px var(--primary); }}
+    .q-pill {{
+      display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 800;
+    }}
+    .q-Leading {{ background: var(--success-soft); color: var(--success); }}
+    .q-Improving {{ background: var(--primary-soft); color: var(--primary); }}
+    .q-Weakening {{ background: var(--warning-soft); color: var(--warning); }}
+    .q-Lagging {{ background: var(--error-soft); color: var(--error); }}
+    .side-cards {{ display: flex; flex-direction: column; gap: 10px; }}
+    .quad-summary {{
+      background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 10px 12px;
+    }}
+    .quad-summary h4 {{ margin: 0 0 6px; font-size: 13px; display: flex; justify-content: space-between; align-items: center; }}
+    .mini-list {{ display: flex; flex-wrap: wrap; gap: 5px; }}
+    .mini-item {{
+      font-size: 11.5px; font-family: var(--font-mono); padding: 3px 7px; border-radius: 6px;
+      background: var(--bg-card); border: 1px solid var(--border); color: var(--fg); cursor: pointer;
+    }}
+    .mini-item:hover {{ border-color: var(--primary); color: var(--primary); }}
+    .alloc-grid {{
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 12px;
+    }}
+    .tier-card {{
+      background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; padding: 14px;
+    }}
+    .tier-card h3 {{ margin: 0 0 6px; font-size: 15px; display: flex; justify-content: space-between; align-items: center; }}
+    .tier-row {{
+      padding: 8px 0; border-top: 1px dashed var(--border-strong); font-size: 12.5px;
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 8px;
+    }}
+    .tier-row a {{ color: var(--primary); font-weight: 700; text-decoration: none; }}
+    .tier-row a:hover {{ text-decoration: underline; }}
+    .table-wrap {{ overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; }}
+    table {{ width: 100%; border-collapse: collapse; font-size: 12.5px; }}
+    th, td {{ padding: 9px 10px; text-align: left; border-bottom: 1px solid var(--border); white-space: nowrap; }}
+    th {{
+      background: var(--bg-subtle); font-weight: 800; color: var(--muted); font-size: 11.5px;
+      text-transform: uppercase; cursor: pointer; user-select: none;
+    }}
+    th:hover {{ color: var(--primary); }}
+    tr:hover td {{ background: var(--bg-subtle); }}
+    .mono {{ font-family: var(--font-mono); }}
+    .spec-grid {{
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 12px; margin-top: 10px;
+    }}
+    .spec-card {{
+      background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; font-size: 13px;
+    }}
+    .spec-card h4 {{ margin: 0 0 6px; font-size: 13.5px; }}
+    #tooltip {{
+      position: fixed; z-index: 99; pointer-events: none; display: none; max-width: 340px;
+      background: #0f172a; color: #f8fafc; border: 1px solid #334155; border-radius: 10px;
+      padding: 10px 12px; font-size: 12px; box-shadow: 0 8px 24px rgba(0,0,0,0.45);
+    }}
+    .interactive-node {{ cursor: pointer; }}
+  </style>
+  <link rel="stylesheet" href="../assets/chatbot.css" />
+</head>
+<body>
+  <div id="tooltip"></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">SECTOR ROTATION · JdK RRG</span>
+        <span class="brand-title">Hệ thống Luân chuyển Dòng tiền Ngành (Mỹ SPY &amp; Bắc Âu ^OMX)</span>
+      </div>
+      <div class="actions">
+        <a id="hub-back-link" class="btn" href="../index.html">&lt;- Thư viện Cổ phiếu</a>
+        <a class="btn" href="../macro/index.html">Dashboard Vĩ mô</a>
+        <a class="btn" href="../data/latest_rrg_scan.csv" download="latest_rrg_scan.csv">Tải CSV Tuần</a>
+        <button class="btn" id="btn-theme" type="button">Đổi Sáng / Tối</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="card hero">
+      <h1>Radar Luân Chuyển Ngành (Smoothed JdK RRG) &amp; Phân Bổ Vốn 3 Tầng</h1>
+      <p>
+        Quét sức mạnh tương đối chuẩn hóa (<strong>RS-Ratio</strong> &amp; <strong>RS-Momentum</strong> trên dữ liệu tuần 2 năm có làm mượt EMA nhằm loại nhiễu đảo chiều 1 phiên), kết hợp bộ lọc xu hướng <strong>EMA20 / SMA50</strong>, cảnh báo đổi góc phần tư và cầu nối trực tiếp sang <strong>Top Cổ phiếu Đầu ngành (Tầng 2)</strong> đã kiểm toán 8 Huyền thoại trong Thư viện 145 mã. Cập nhật: <strong>{html.escape(payload['scan_date_cet'])}</strong>.
+      </p>
+
+      <div class="regime-banner {reg_cls}">
+        <div>
+          <strong style="font-size:15px;">Trạng thái Thị trường (Auto Regime): {html.escape(reg['label'])}</strong>
+          <div style="font-size:13px;margin-top:3px;">{html.escape(reg['reason'])}</div>
+        </div>
+        <div class="mono" style="font-size:13px;font-weight:800;">
+          Phân bổ chuẩn: T1 {reg['tier_weights']['tier1_pct']}% · T2 {reg['tier_weights']['tier2_pct']}% · T3 {reg['tier_weights']['tier3_pct']}%
+        </div>
+      </div>
+
+      <div class="kpi-grid">
+        <div class="kpi-box">
+          <div class="kpi-k">Benchmark Mỹ (SPY)</div>
+          <div class="kpi-v">${spy['price']:.2f}</div>
+          <div class="kpi-s">4W: <span class="{'pos' if (spy['ret_4w'] or 0) >= 0 else 'neg'}">{spy['ret_4w']:+.2f}%</span> · EMA20 {'Trên' if spy['above_ema20'] else 'Dưới'} · SMA50 {'Trên' if spy['above_sma50'] else 'Dưới'}</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-k">Benchmark Bắc Âu (^OMX)</div>
+          <div class="kpi-v">{omx['price']:.2f}</div>
+          <div class="kpi-s">4W: <span class="{'pos' if (omx['ret_4w'] or 0) >= 0 else 'neg'}">{omx['ret_4w']:+.2f}%</span> · EMA20 {'Trên' if omx['above_ema20'] else 'Dưới'} · SMA50 {'Trên' if omx['above_sma50'] else 'Dưới'}</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-k">Phân bổ 4 Góc RRG ({len(all_rows)} mã)</div>
+          <div class="kpi-v"><span class="pos">{n_lead}L</span> / <span class="info">{n_imp}I</span> / <span class="warn">{n_weak}W</span> / <span class="neg">{n_lag}Lag</span></div>
+          <div class="kpi-s">Breakout 2T qua: {len(breakouts)} mã chuyển sang Leading/Improving</div>
+        </div>
+        <div class="kpi-box">
+          <div class="kpi-k">Trú ẩn T-Bills (SGOV) &amp; Vàng (GLD)</div>
+          <div class="kpi-v">${sgov['price']:.2f} / ${next((r['price'] for r in payload['us'] if r['ticker'] == 'GLD'), 0):.2f}</div>
+          <div class="kpi-s">Tầng 3 Tiền mặt + Vàng chống sốc khi Defensive kích hoạt</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <div class="controls">
+        <div class="seg-group">
+          <button class="seg-btn active" data-mkt="us" type="button">US Sectors vs. SPY (18 ETF)</button>
+          <button class="seg-btn" data-mkt="nordic" type="button">Nordic Leaders vs. ^OMX (15 Mã)</button>
+        </div>
+        <div class="seg-group">
+          <label style="font-size:12px;color:var(--muted);font-weight:700;">Đuôi lịch sử:</label>
+          <select id="sel-trail" class="sel">
+            <option value="4">4 tuần</option>
+            <option value="6">6 tuần</option>
+            <option value="8" selected>8 tuần</option>
+            <option value="12">12 tuần</option>
+          </select>
+          <label style="font-size:12px;color:var(--muted);font-weight:700;">Lọc góc:</label>
+          <select id="sel-quad" class="sel">
+            <option value="all">Tất cả 4 Góc</option>
+            <option value="Leading">Leading (Dẫn dắt)</option>
+            <option value="Improving">Improving (Cải thiện)</option>
+            <option value="Weakening">Weakening (Suy yếu)</option>
+            <option value="Lagging">Lagging (Tụt hậu)</option>
+          </select>
+          <button id="btn-reset-hl" class="btn" type="button">Hiện tất cả đuôi</button>
+        </div>
+      </div>
+
+      <div class="rrg-layout">
+        <div>
+          <div class="svg-box">
+            <div class="svg-head">
+              <div>
+                <strong id="rrg-chart-title" style="font-size:14.5px;">Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - Nhóm Ngành Mỹ (vs. SPY)</strong>
+                <div style="font-size:12px;color:var(--muted);">Quỹ đạo xoay theo chiều kim đồng hồ quanh tâm (100, 100): Lagging -&gt; Improving -&gt; Leading -&gt; Weakening. Di chuột vào điểm đầu để xem chi tiết.</div>
+              </div>
+              <div class="actions">
+                <button class="btn" onclick="exportSVG('svg-rrg','sector-rotation-rrg.svg')" type="button">Tải SVG</button>
+                <button class="btn btn-primary" onclick="exportPNG('svg-rrg','sector-rotation-rrg.png')" type="button">Tải PNG (2× HD)</button>
+              </div>
+            </div>
+            <div id="wrap-rrg"></div>
+          </div>
+          <div class="chip-grid" id="ticker-chips"></div>
+        </div>
+
+        <div class="side-cards" id="quad-side-cards"></div>
+      </div>
+    </section>
+
+    <section class="card" id="sec-allocator">
+      <div class="controls" style="margin-bottom:8px;">
+        <div>
+          <h2 style="margin:0;font-size:19px;">Bộ Mô Phỏng Phân Bổ Vốn 3 Tầng &amp; Chọn Cổ Phiếu Đầu Ngành (8 Huyền Thoại)</h2>
+          <div style="font-size:13px;color:var(--muted);">Tự động nối ETF Leading/Improving (Tầng 1) sang Top Cổ phiếu Đã Kiểm toán trong Thư viện 145 mã (Tầng 2) và Đệm SGOV/GLD (Tầng 3) kèm ngưỡng Stop-Loss cứng.</div>
+        </div>
+        <div class="seg-group">
+          <label style="font-size:12px;font-weight:700;">NAV:</label>
+          <input id="alloc-nav-input" class="inp mono" type="number" min="1000" step="1000" value="100000" style="width:120px;" />
+          <select id="alloc-cur" class="sel">
+            <option value="USD" selected>USD</option>
+            <option value="SEK">SEK (Nordic)</option>
+          </select>
+          <select id="alloc-mode" class="sel">
+            <option value="auto" selected>Tự động theo Regime</option>
+            <option value="conservative">Thận trọng (25/15/60)</option>
+            <option value="balanced">Cân bằng (50/25/25)</option>
+            <option value="aggressive">Tấn công (55/30/15)</option>
+          </select>
+        </div>
+      </div>
+      <div class="alloc-grid" id="alloc-cards"></div>
+    </section>
+
+    <section class="card">
+      <div class="controls" style="margin-bottom:10px;">
+        <div>
+          <h2 style="margin:0;font-size:19px;">Bảng Xếp Hạng Sức Mạnh Tương Đối, Xu Hướng &amp; Ngưỡng Cắt Lỗ</h2>
+          <div style="font-size:12.5px;color:var(--muted);">Nhấp vào tiêu đề cột để sắp xếp. Stop T1 (-5,0% cho ETF), Stop ATR (1,5× ATR 14 tuần).</div>
+        </div>
+        <input id="tbl-search" class="inp" type="search" placeholder="Tìm mã hoặc tên ngành..." style="min-width:220px;" />
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th data-sort="ticker">Mã</th>
+              <th data-sort="name">Ngành / Doanh nghiệp</th>
+              <th data-sort="price">Giá</th>
+              <th data-sort="ret_1w">1W %</th>
+              <th data-sort="ret_4w">4W %</th>
+              <th data-sort="ret_12w">12W %</th>
+              <th data-sort="alpha_4w">Alpha 4W</th>
+              <th data-sort="rs_ratio">RS-Ratio</th>
+              <th data-sort="rs_momentum">RS-Mom</th>
+              <th data-sort="above_ema20">EMA20 / SMA50</th>
+              <th data-sort="stop_5pct">Stop -5% / ATR</th>
+              <th data-sort="quadrant">Góc RRG &amp; Tín hiệu</th>
+              <th>Hành động</th>
+            </tr>
+          </thead>
+          <tbody id="rrg-table-body"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2 style="margin:0 0 6px;font-size:18px;">Quy Chuẩn Phương Pháp &amp; Kỷ Luật Vận Hành (Nâng Cấp Từ STRATEGY_SPEC)</h2>
+      <div class="spec-grid">
+        <div class="spec-card">
+          <h4>1. JdK Smoothed RRG (2 Năm Dữ Liệu Tuần)</h4>
+          Khác với phiên bản 1 năm thô dễ nhiễu 1 phiên và thiếu SMA50, hệ thống mới tải 2 năm nến tuần (104-105 tuần), làm mượt RS qua EMA10 trước khi chuẩn hóa Z-score quanh trục 100 và tính động lượng ROC có làm mượt EMA3.
+        </div>
+        <div class="spec-card">
+          <h4>2. Quy Tắc 4 Góc Phần Tư</h4>
+          <strong>Leading (&gt;=100, &gt;=100):</strong> Giữ chủ lực &amp; gia tăng.<br />
+          <strong>Improving (&lt;100, &gt;=100):</strong> Giải ngân thăm dò 10%-15%.<br />
+          <strong>Weakening (&gt;=100, &lt;100):</strong> Ngừng mua mới / Hạ 1/2 tỷ trọng.<br />
+          <strong>Lagging (&lt;100, &lt;100):</strong> Đứng ngoài 100%.
+        </div>
+        <div class="spec-card">
+          <h4>3. Cầu Nối Tầng 2 Về Thư Viện 145 Mã</h4>
+          Thay vì chọn cổ phiếu cảm tính, từng ETF dẫn dắt tự động gợi ý tối đa 4 mã dẫn đầu cùng ngành dựa trên Điểm 8 Huyền thoại, EV Upside (%) và FCF thực, kèm link mở thẳng báo cáo kiểm toán chi tiết.
+        </div>
+        <div class="spec-card">
+          <h4>4. Tự Động Hóa &amp; Cầu Dao Phòng Thủ</h4>
+          Nếu chỉ nhóm phòng thủ (<code>XLP</code>, <code>XLU</code>, <code>XLV</code>, <code>GLD</code>) ở góc Leading hoặc <code>SPY &lt; SMA50</code>, hệ thống tự kích hoạt chế độ Phòng thủ (nâng Tiền mặt/<code>SGOV</code>/Vàng lên 70%). Lịch quét tự động chạy mỗi tối Thứ Sáu 22:30 UTC qua GitHub Actions.
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script id="rrg-payload-json" type="application/json">{payload_str}</script>
+  <script>
+    (function () {{
+      var RRG = JSON.parse(document.getElementById("rrg-payload-json").textContent);
+      try {{
+        if (localStorage.getItem("tvcp_theme") === "light") document.documentElement.classList.remove("dark");
+      }} catch (e) {{}}
+      document.getElementById("btn-theme").addEventListener("click", function () {{
+        var isDark = document.documentElement.classList.toggle("dark");
+        try {{ localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); }} catch (e) {{}}
+        renderRRG();
+      }});
+
+      var state = {{
+        market: "us",
+        trailLen: 8,
+        quadFilter: "all",
+        focusedTicker: null,
+        sortKey: "rs_ratio",
+        sortAsc: false,
+        search: ""
+      }};
+
+      var Q_COL = {{
+        Leading: "#10b981",
+        Improving: "#38bdf8",
+        Weakening: "#f59e0b",
+        Lagging: "#ef4444"
+      }};
+
+      function getTheme() {{
+        var dark = document.documentElement.classList.contains("dark");
+        return dark ? {{
+          bg: "#0b1120", bgSubtle: "#111827", fg: "#f1f5f9", muted: "#94a3b8",
+          grid: "#1e293b", axis: "#475569",
+          qLead: "rgba(16,185,129,0.09)", qImp: "rgba(56,189,248,0.09)",
+          qWeak: "rgba(245,158,11,0.09)", qLag: "rgba(239,68,68,0.09)"
+        }} : {{
+          bg: "#ffffff", bgSubtle: "#f8fafc", fg: "#0f172a", muted: "#475569",
+          grid: "#e2e8f0", axis: "#94a3b8",
+          qLead: "rgba(5,150,105,0.08)", qImp: "rgba(2,132,199,0.08)",
+          qWeak: "rgba(180,83,9,0.08)", qLag: "rgba(220,38,38,0.08)"
+        }};
+      }}
+
+      function esc(s) {{
+        return String(s == null ? "" : s)
+          .replace(/&/g, "&amp;").replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }}
+
+      function fmtNum(n, dec) {{
+        if (n == null || isNaN(n)) return "N/A";
+        return Number(n).toLocaleString("vi-VN", {{ minimumFractionDigits: dec, maximumFractionDigits: dec }});
+      }}
+
+      function fmtSigned(n) {{
+        if (n == null || isNaN(n)) return "N/A";
+        var v = Number(n);
+        return (v > 0 ? "+" : "") + fmtNum(v, 2) + "%";
+      }}
+
+      function currentRows() {{
+        return state.market === "us" ? RRG.us : RRG.nordic;
+      }}
+
+      function renderRRG() {{
+        var T = getTheme();
+        var rows = currentRows();
+        var filtered = rows.filter(function (r) {{
+          if (state.quadFilter !== "all" && r.quadrant !== state.quadFilter) return false;
+          return true;
+        }});
+
+        document.getElementById("rrg-chart-title").textContent = state.market === "us"
+          ? "Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - 18 ETF Mỹ (vs. SPY)"
+          : "Biểu đồ Luân chuyển Sức mạnh Tương đối RRG - 15 Đầu ngành Bắc Âu (vs. ^OMX)";
+
+        // Compute symmetric bounds around 100
+        var minR = 96.5, maxR = 103.5, minM = 96.5, maxM = 103.5;
+        filtered.forEach(function (r) {{
+          var pts = (r.trail || []).slice(-state.trailLen);
+          pts.forEach(function (pt) {{
+            if (pt.rs_ratio < minR) minR = pt.rs_ratio;
+            if (pt.rs_ratio > maxR) maxR = pt.rs_ratio;
+            if (pt.rs_momentum < minM) minM = pt.rs_momentum;
+            if (pt.rs_momentum > maxM) maxM = pt.rs_momentum;
+          }});
+        }});
+        var spanR = Math.max(3.5, Math.max(100 - minR, maxR - 100) + 0.8);
+        var spanM = Math.max(3.5, Math.max(100 - minM, maxM - 100) + 0.8);
+        var xMin = 100 - spanR, xMax = 100 + spanR;
+        var yMin = 100 - spanM, yMax = 100 + spanM;
+
+        var W = 820, H = 560;
+        var ml = 56, mr = 24, mt = 26, mb = 44;
+        var pw = W - ml - mr, ph = H - mt - mb;
+        function sx(v) {{ return ml + ((v - xMin) / (xMax - xMin)) * pw; }}
+        function sy(v) {{ return mt + ph - ((v - yMin) / (yMax - yMin)) * ph; }}
+        var cx100 = sx(100), cy100 = sy(100);
+
+        var out = [];
+        out.push('<svg id="svg-rrg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' + W + ' ' + H + '" style="width:100%;height:auto;display:block;font-family:var(--font-sans);">');
+        out.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" rx="10" fill="' + T.bg + '"/>');
+        // 4 quadrant fills
+        out.push('<rect x="' + ml + '" y="' + mt + '" width="' + (cx100 - ml) + '" height="' + (cy100 - mt) + '" fill="' + T.qImp + '"/>');
+        out.push('<rect x="' + cx100 + '" y="' + mt + '" width="' + (ml + pw - cx100) + '" height="' + (cy100 - mt) + '" fill="' + T.qLead + '"/>');
+        out.push('<rect x="' + ml + '" y="' + cy100 + '" width="' + (cx100 - ml) + '" height="' + (mt + ph - cy100) + '" fill="' + T.qLag + '"/>');
+        out.push('<rect x="' + cx100 + '" y="' + cy100 + '" width="' + (ml + pw - cx100) + '" height="' + (mt + ph - cy100) + '" fill="' + T.qWeak + '"/>');
+
+        // Grid ticks every 1 or 2 units
+        var step = (spanR > 7 || spanM > 7) ? 2 : 1;
+        for (var gx = Math.ceil(xMin); gx <= Math.floor(xMax); gx += step) {{
+          var xp = sx(gx);
+          out.push('<line x1="' + xp + '" y1="' + mt + '" x2="' + xp + '" y2="' + (mt + ph) + '" stroke="' + (gx === 100 ? T.axis : T.grid) + '" stroke-width="' + (gx === 100 ? 1.8 : 0.8) + '"' + (gx === 100 ? '' : ' stroke-dasharray="3,3"') + '/>');
+          out.push('<text x="' + xp + '" y="' + (mt + ph + 18) + '" text-anchor="middle" fill="' + T.muted + '" font-size="10.5">' + gx + '</text>');
+        }}
+        for (var gy = Math.ceil(yMin); gy <= Math.floor(yMax); gy += step) {{
+          var yp = sy(gy);
+          out.push('<line x1="' + ml + '" y1="' + yp + '" x2="' + (ml + pw) + '" y2="' + yp + '" stroke="' + (gy === 100 ? T.axis : T.grid) + '" stroke-width="' + (gy === 100 ? 1.8 : 0.8) + '"' + (gy === 100 ? '' : ' stroke-dasharray="3,3"') + '/>');
+          out.push('<text x="' + (ml - 8) + '" y="' + (yp + 3.5) + '" text-anchor="end" fill="' + T.muted + '" font-size="10.5">' + gy + '</text>');
+        }}
+
+        // Quadrant titles
+        out.push('<text x="' + (ml + 12) + '" y="' + (mt + 20) + '" fill="' + Q_COL.Improving + '" font-size="12" font-weight="800">IMPROVING (Cải thiện · Thăm dò)</text>');
+        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + 20) + '" text-anchor="end" fill="' + Q_COL.Leading + '" font-size="12" font-weight="800">LEADING (Dẫn dắt · Giữ chủ lực)</text>');
+        out.push('<text x="' + (ml + 12) + '" y="' + (mt + ph - 12) + '" fill="' + Q_COL.Lagging + '" font-size="12" font-weight="800">LAGGING (Tụt hậu · Đứng ngoài)</text>');
+        out.push('<text x="' + (ml + pw - 12) + '" y="' + (mt + ph - 12) + '" text-anchor="end" fill="' + Q_COL.Weakening + '" font-size="12" font-weight="800">WEAKENING (Suy yếu · Hạ 1/2)</text>');
+
+        // Axis titles
+        out.push('<text x="' + (ml + pw / 2) + '" y="' + (H - 8) + '" text-anchor="middle" fill="' + T.muted + '" font-size="11.5" font-weight="700">JdK RS-Ratio (Sức mạnh Tương đối chuẩn hóa quanh 100)</text>');
+        out.push('<text x="16" y="' + (mt + ph / 2) + '" text-anchor="middle" transform="rotate(-90 16 ' + (mt + ph / 2) + ')" fill="' + T.muted + '" font-size="11.5" font-weight="700">JdK RS-Momentum (Động lượng quanh 100)</text>');
+
+        // Trails & Heads
+        filtered.forEach(function (r) {{
+          var col = Q_COL[r.quadrant] || "#38bdf8";
+          var isDim = state.focusedTicker && state.focusedTicker !== r.ticker;
+          var op = isDim ? 0.16 : 0.92;
+          var pts = (r.trail || []).slice(-state.trailLen);
+          if (pts.length >= 2) {{
+            var dPath = pts.map(function (p, idx) {{
+              return (idx === 0 ? "M" : "L") + sx(p.rs_ratio).toFixed(1) + " " + sy(p.rs_momentum).toFixed(1);
+            }}).join(" ");
+            out.push('<path d="' + dPath + '" fill="none" stroke="' + col + '" stroke-width="' + (state.focusedTicker === r.ticker ? 3.0 : 1.9) + '" stroke-opacity="' + op + '" stroke-linecap="round" stroke-linejoin="round"/>');
+            pts.slice(0, -1).forEach(function (p, idx) {{
+              out.push('<circle cx="' + sx(p.rs_ratio).toFixed(1) + '" cy="' + sy(p.rs_momentum).toFixed(1) + '" r="2.6" fill="' + col + '" fill-opacity="' + (op * (0.35 + 0.55 * (idx / pts.length))).toFixed(2) + '"/>');
+            }});
+          }}
+          var hx = sx(r.rs_ratio), hy = sy(r.rs_momentum);
+          var tip = r.ticker + " - " + r.name + " | Giá: " + r.price + " " + r.currency + " | 4W: " + fmtSigned(r.ret_4w) + " (Alpha: " + fmtSigned(r.alpha_4w) + ") | RS-Ratio: " + r.rs_ratio + " | RS-Mom: " + r.rs_momentum + " | Góc: " + r.quadrant + " (" + r.signal + ")";
+          out.push('<g class="interactive-node" data-tk="' + esc(r.ticker) + '" data-tip="' + esc(tip) + '" opacity="' + op + '">');
+          out.push('<circle cx="' + hx.toFixed(1) + '" cy="' + hy.toFixed(1) + '" r="' + (state.focusedTicker === r.ticker ? 8.5 : 6.2) + '" fill="' + col + '" stroke="' + T.bg + '" stroke-width="2"/>');
+          out.push('<text x="' + (hx + 9).toFixed(1) + '" y="' + (hy + 4).toFixed(1) + '" fill="' + T.fg + '" font-size="11" font-weight="800">' + esc(r.ticker) + '</text>');
+          out.push('</g>');
+        }});
+        out.push('</svg>');
+        document.getElementById("wrap-rrg").innerHTML = out.join("");
+
+        // Chips
+        var chipHtml = rows.map(function (r) {{
+          var act = state.focusedTicker === r.ticker ? " active" : "";
+          return '<button type="button" class="tk-chip' + act + '" data-tk="' + esc(r.ticker) + '" style="border-left:4px solid ' + Q_COL[r.quadrant] + '">' + esc(r.ticker) + ' <span style="opacity:0.75">' + r.rs_ratio + '</span></button>';
+        }}).join("");
+        document.getElementById("ticker-chips").innerHTML = chipHtml;
+
+        // Side quadrant summary cards
+        var qOrder = ["Leading", "Improving", "Weakening", "Lagging"];
+        var qDesc = {{
+          Leading: "Dẫn dắt · Giữ chủ lực",
+          Improving: "Cải thiện · Thăm dò",
+          Weakening: "Suy yếu · Hạ 1/2",
+          Lagging: "Tụt hậu · Đứng ngoài"
+        }};
+        document.getElementById("quad-side-cards").innerHTML = qOrder.map(function (q) {{
+          var items = rows.filter(function (x) {{ return x.quadrant === q; }}).sort(function (a, b) {{ return (b.rs_ratio + b.rs_momentum) - (a.rs_ratio + a.rs_momentum); }});
+          var pills = items.length ? items.map(function (x) {{
+            return '<span class="mini-item" data-tk="' + esc(x.ticker) + '">' + esc(x.ticker) + ' (' + (x.ret_4w >= 0 ? "+" : "") + fmtNum(x.ret_4w, 1) + '%)</span>';
+          }}).join("") : '<span style="font-size:12px;color:var(--muted);">Không có mã nào</span>';
+          return '<div class="quad-summary" style="border-left:3px solid ' + Q_COL[q] + '"><h4><span>' + qDesc[q] + '</span><span class="q-pill q-' + q + '">' + items.length + '</span></h4><div class="mini-list">' + pills + '</div></div>';
+        }}).join("");
+
+        bindSVGInteractions();
+      }}
+
+      function bindSVGInteractions() {{
+        var tipEl = document.getElementById("tooltip");
+        document.querySelectorAll(".interactive-node").forEach(function (el) {{
+          el.addEventListener("mousemove", function (ev) {{
+            tipEl.style.display = "block";
+            tipEl.textContent = el.getAttribute("data-tip") || "";
+            tipEl.style.left = Math.min(window.innerWidth - 360, ev.clientX + 14) + "px";
+            tipEl.style.top = Math.min(window.innerHeight - 120, ev.clientY + 14) + "px";
+          }});
+          el.addEventListener("mouseleave", function () {{ tipEl.style.display = "none"; }});
+          el.addEventListener("click", function () {{
+            var tk = el.getAttribute("data-tk");
+            state.focusedTicker = (state.focusedTicker === tk) ? null : tk;
+            renderRRG();
+          }});
+        }});
+        document.querySelectorAll("#ticker-chips .tk-chip, #quad-side-cards .mini-item").forEach(function (el) {{
+          el.addEventListener("click", function () {{
+            var tk = el.getAttribute("data-tk");
+            state.focusedTicker = (state.focusedTicker === tk) ? null : tk;
+            renderRRG();
+          }});
+        }});
+      }}
+
+      function renderAllocator() {{
+        var nav = Math.max(1000, parseFloat(document.getElementById("alloc-nav-input").value) || 100000);
+        var cur = document.getElementById("alloc-cur").value || "USD";
+        var mode = document.getElementById("alloc-mode").value || "auto";
+
+        var w = RRG.regime.tier_weights;
+        var t1Pct = w.tier1_pct, t2Pct = w.tier2_pct, t3Pct = w.tier3_pct;
+        if (mode === "conservative") {{ t1Pct = 25; t2Pct = 15; t3Pct = 60; }}
+        else if (mode === "balanced") {{ t1Pct = 50; t2Pct = 25; t3Pct = 25; }}
+        else if (mode === "aggressive") {{ t1Pct = 55; t2Pct = 30; t3Pct = 15; }}
+
+        var rows = currentRows();
+        var candidatesT1 = rows.filter(function (r) {{ return (r.quadrant === "Leading" || r.quadrant === "Improving") && r.ticker !== "GLD"; }});
+        candidatesT1.sort(function (a, b) {{
+          var qa = a.quadrant === "Leading" ? 1 : 0;
+          var qb = b.quadrant === "Leading" ? 1 : 0;
+          if (qa !== qb) return qb - qa;
+          return (b.rs_ratio + b.rs_momentum) - (a.rs_ratio + a.rs_momentum);
+        }});
+        var topT1 = candidatesT1.slice(0, 4);
+
+        var t1Money = nav * (t1Pct / 100.0);
+        var t2Money = nav * (t2Pct / 100.0);
+        var t3Money = nav * (t3Pct / 100.0);
+
+        // Tier 1 HTML
+        var t1Html = topT1.length ? topT1.map(function (r) {{
+          var slotMoney = t1Money / topT1.length;
+          var linkHtml = r.slug ? ' <a href="../' + esc(r.slug) + '/index.html">(BCTC)</a>' : "";
+          return '<div class="tier-row"><div><strong>' + esc(r.ticker) + '</strong>' + linkHtml + ' <span class="q-pill q-' + r.quadrant + '">' + r.quadrant + '</span><div style="color:var(--muted);font-size:11.5px;">' + esc(r.name) + ' · SL -5%: ' + r.stop_5pct + ' ' + r.currency + '</div></div><div class="mono" style="text-align:right;"><strong>' + fmtNum(slotMoney, 0) + ' ' + esc(cur) + '</strong><div style="font-size:11px;color:var(--muted);">' + fmtNum(t1Pct / topT1.length, 1) + '% NAV</div></div></div>';
+        }}).join("") : '<div style="font-size:12.5px;color:var(--muted);padding-top:8px;">Không có ETF/Mã Leading hoặc Improving tấn công; khuyến nghị giữ tiền mặt ở Tầng 3.</div>';
+
+        // Tier 2 Leaders HTML
+        var t2Items = [];
+        if (state.market === "us") {{
+          var seenSym = {{}};
+          topT1.forEach(function (etf) {{
+            var picks = RRG.tier2_leaders[etf.ticker] || [];
+            picks.slice(0, 2).forEach(function (st) {{
+              if (!seenSym[st.symbol] && t2Items.length < 4) {{
+                seenSym[st.symbol] = true;
+                t2Items.push({{ stock: st, parent: etf.ticker }});
+              }}
+            }});
+          }});
+        }} else {{
+          topT1.forEach(function (nr) {{
+            if (nr.slug && t2Items.length < 4) {{
+              t2Items.push({{
+                stock: {{
+                  symbol: nr.ticker, slug: nr.slug, name: nr.name,
+                  score_avg: nr.lib_score || "N/A", ev_upside: nr.lib_ev_upside || 0,
+                  price: nr.price, currency: nr.currency, stop_75pct: nr.stop_75pct
+                }},
+                parent: "^OMX"
+              }});
+            }}
+          }});
+        }}
+
+        var t2Html = t2Items.length ? t2Items.map(function (it) {{
+          var st = it.stock;
+          var slotMoney = t2Money / t2Items.length;
+          return '<div class="tier-row"><div><a href="../' + esc(st.slug) + '/index.html">' + esc(st.symbol) + '</a> <span style="font-size:11px;color:var(--muted);">(' + esc(it.parent) + ')</span><div style="font-size:11.5px;color:var(--muted);">8HT: <strong>' + esc(st.score_avg) + '/10</strong> · EV: ' + fmtSigned(st.ev_upside) + ' · SL -7,5%: ' + st.stop_75pct + ' ' + st.currency + '</div></div><div class="mono" style="text-align:right;"><strong>' + fmtNum(slotMoney, 0) + ' ' + esc(cur) + '</strong><div style="font-size:11px;color:var(--muted);">' + fmtNum(t2Pct / t2Items.length, 1) + '% NAV</div></div></div>';
+        }}).join("") : '<div style="font-size:12.5px;color:var(--muted);padding-top:8px;">Chưa có mã Tầng 2 phù hợp trong nhóm dẫn dắt hiện tại.</div>';
+
+        // Tier 3 Cash/Gold HTML
+        var gldRow = RRG.us.find(function (x) {{ return x.ticker === "GLD"; }});
+        var gldShare = (gldRow && gldRow.quadrant === "Leading") ? 0.35 : 0.20;
+        var sgovMoney = t3Money * (1 - gldShare);
+        var gldMoney = t3Money * gldShare;
+        var t3Html = '<div class="tier-row"><div><strong>SGOV</strong> (T-Bills Tiền mặt Mỹ)<div style="font-size:11.5px;color:var(--muted);">Thanh khoản chờ giải ngân / Đệm phòng thủ</div></div><div class="mono" style="text-align:right;"><strong>' + fmtNum(sgovMoney, 0) + ' ' + esc(cur) + '</strong><div style="font-size:11px;color:var(--muted);">' + fmtNum(t3Pct * (1 - gldShare), 1) + '% NAV</div></div></div>'
+          + '<div class="tier-row"><div><strong>GLD</strong> (Vàng phòng hộ)<div style="font-size:11.5px;color:var(--muted);">Góc hiện tại: ' + (gldRow ? gldRow.quadrant : "N/A") + ' · Stop -5%: ' + (gldRow ? gldRow.stop_5pct : "N/A") + ' USD</div></div><div class="mono" style="text-align:right;"><strong>' + fmtNum(gldMoney, 0) + ' ' + esc(cur) + '</strong><div style="font-size:11px;color:var(--muted);">' + fmtNum(t3Pct * gldShare, 1) + '% NAV</div></div></div>';
+
+        document.getElementById("alloc-cards").innerHTML =
+          '<div class="tier-card" style="border-top:3px solid #10b981;"><h3><span>Tầng 1: Core Sector ETFs</span><span class="pos mono">' + t1Pct + '% (' + fmtNum(t1Money, 0) + ' ' + esc(cur) + ')</span></h3>' + t1Html + '</div>'
+          + '<div class="tier-card" style="border-top:3px solid #38bdf8;"><h3><span>Tầng 2: Cổ phiếu Dẫn dắt 8HT</span><span class="info mono">' + t2Pct + '% (' + fmtNum(t2Money, 0) + ' ' + esc(cur) + ')</span></h3>' + t2Html + '</div>'
+          + '<div class="tier-card" style="border-top:3px solid #f59e0b;"><h3><span>Tầng 3: Tiền mặt &amp; Vàng</span><span class="warn mono">' + t3Pct + '% (' + fmtNum(t3Money, 0) + ' ' + esc(cur) + ')</span></h3>' + t3Html + '</div>';
+      }}
+
+      function renderTable() {{
+        var q = state.search.trim().toLowerCase();
+        var rows = currentRows().filter(function (r) {{
+          if (state.quadFilter !== "all" && r.quadrant !== state.quadFilter) return false;
+          if (q && (r.ticker + " " + r.name + " " + r.quadrant + " " + r.signal).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        }});
+        rows.sort(function (a, b) {{
+          var k = state.sortKey;
+          var va = a[k], vb = b[k];
+          if (typeof va === "string") return state.sortAsc ? va.localeCompare(vb) : vb.localeCompare(va);
+          va = (va == null ? -9999 : Number(va));
+          vb = (vb == null ? -9999 : Number(vb));
+          return state.sortAsc ? (va - vb) : (vb - va);
+        }});
+
+        document.getElementById("rrg-table-body").innerHTML = rows.map(function (r) {{
+          var tkHtml = r.slug ? '<a href="../' + esc(r.slug) + '/index.html" style="color:var(--primary);font-weight:800;text-decoration:none;">' + esc(r.ticker) + '</a>' : '<strong>' + esc(r.ticker) + '</strong>';
+          var trendHtml = '<span class="' + (r.above_ema20 ? "pos" : "neg") + '">' + (r.above_ema20 ? "Trên" : "Dưới") + ' E20</span> / <span class="' + (r.above_sma50 ? "pos" : "neg") + '">' + (r.above_sma50 ? "Trên" : "Dưới") + ' S50</span>';
+          return '<tr>'
+            + '<td class="mono">' + tkHtml + '</td>'
+            + '<td>' + esc(r.name) + '</td>'
+            + '<td class="mono">' + fmtNum(r.price, 2) + ' ' + esc(r.currency) + '</td>'
+            + '<td class="mono ' + ((r.ret_1w || 0) >= 0 ? "pos" : "neg") + '">' + fmtSigned(r.ret_1w) + '</td>'
+            + '<td class="mono ' + ((r.ret_4w || 0) >= 0 ? "pos" : "neg") + '">' + fmtSigned(r.ret_4w) + '</td>'
+            + '<td class="mono ' + ((r.ret_12w || 0) >= 0 ? "pos" : "neg") + '">' + fmtSigned(r.ret_12w) + '</td>'
+            + '<td class="mono ' + ((r.alpha_4w || 0) >= 0 ? "pos" : "neg") + '">' + fmtSigned(r.alpha_4w) + '</td>'
+            + '<td class="mono"><strong>' + fmtNum(r.rs_ratio, 2) + '</strong></td>'
+            + '<td class="mono"><strong>' + fmtNum(r.rs_momentum, 2) + '</strong></td>'
+            + '<td style="font-size:12px;">' + trendHtml + '</td>'
+            + '<td class="mono" style="font-size:12px;">' + fmtNum(r.stop_5pct, 2) + ' / ' + fmtNum(r.stop_atr15, 2) + '</td>'
+            + '<td><span class="q-pill q-' + r.quadrant + '">' + esc(r.quadrant) + '</span> <span style="font-size:11.5px;color:var(--muted);">' + esc(r.signal) + '</span></td>'
+            + '<td style="font-size:12px;">' + esc(r.action) + '</td>'
+            + '</tr>';
+        }}).join("");
+      }}
+
+      // Controls bindings
+      document.querySelectorAll(".seg-btn[data-mkt]").forEach(function (b) {{
+        b.addEventListener("click", function () {{
+          document.querySelectorAll(".seg-btn[data-mkt]").forEach(function (x) {{ x.classList.remove("active"); }});
+          b.classList.add("active");
+          state.market = b.getAttribute("data-mkt");
+          state.focusedTicker = null;
+          renderRRG();
+          renderAllocator();
+          renderTable();
+        }});
+      }});
+      document.getElementById("sel-trail").addEventListener("change", function (e) {{
+        state.trailLen = parseInt(e.target.value, 10) || 8;
+        renderRRG();
+      }});
+      document.getElementById("sel-quad").addEventListener("change", function (e) {{
+        state.quadFilter = e.target.value || "all";
+        renderRRG();
+        renderTable();
+      }});
+      document.getElementById("btn-reset-hl").addEventListener("click", function () {{
+        state.focusedTicker = null;
+        state.quadFilter = "all";
+        document.getElementById("sel-quad").value = "all";
+        renderRRG();
+        renderTable();
+      }});
+      document.getElementById("alloc-nav-input").addEventListener("input", renderAllocator);
+      document.getElementById("alloc-cur").addEventListener("change", renderAllocator);
+      document.getElementById("alloc-mode").addEventListener("change", renderAllocator);
+      document.getElementById("tbl-search").addEventListener("input", function (e) {{
+        state.search = e.target.value || "";
+        renderTable();
+      }});
+      document.querySelectorAll("th[data-sort]").forEach(function (th) {{
+        th.addEventListener("click", function () {{
+          var k = th.getAttribute("data-sort");
+          if (state.sortKey === k) state.sortAsc = !state.sortAsc;
+          else {{ state.sortKey = k; state.sortAsc = false; }}
+          renderTable();
+        }});
+      }});
+
+      window.exportSVG = function (svgId, filename) {{
+        var svg = document.getElementById(svgId);
+        if (!svg) return;
+        var xml = new XMLSerializer().serializeToString(svg);
+        var blob = new Blob([xml], {{ type: "image/svg+xml;charset=utf-8" }});
+        var a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = filename;
+        a.click();
+      }};
+      window.exportPNG = function (svgId, filename) {{
+        var svg = document.getElementById(svgId);
+        if (!svg) return;
+        var vb = svg.viewBox.baseVal;
+        var w = (vb && vb.width ? vb.width : 820) * 2;
+        var h = (vb && vb.height ? vb.height : 560) * 2;
+        var xml = new XMLSerializer().serializeToString(svg);
+        var img = new Image();
+        img.onload = function () {{
+          var canvas = document.createElement("canvas");
+          canvas.width = w; canvas.height = h;
+          var ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, w, h);
+          var a = document.createElement("a");
+          a.href = canvas.toDataURL("image/png");
+          a.download = filename;
+          a.click();
+        }};
+        img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(xml);
+      }};
+
+      renderRRG();
+      renderAllocator();
+      renderTable();
+    }})();
+  </script>
+  <!-- CHATBOT_WIDGET_START -->
+  <div id="tvcp-chat-root" data-root=".."></div>
+  <script src="../assets/chatbot.js"></script>
+  <!-- CHATBOT_WIDGET_END -->
+</body>
+</html>
+"""
+    html_clean = sanitize(html_doc)
+    OUT_HTML.write_text(html_clean, encoding="utf-8")
+
+
+def main():
+    all_yf_tickers = sorted({
+        *(x["ticker"] for x in US_UNIVERSE),
+        *(x["ticker"] for x in NORDIC_UNIVERSE),
+        "SPY", "^OMX", "SGOV",
+    })
+    raw_df = yf.download(all_yf_tickers, period="2y", interval="1wk", progress=False, auto_adjust=True)
+    close_df = raw_df["Close"]
+    high_df = raw_df["High"] if "High" in raw_df else None
+    low_df = raw_df["Low"] if "Low" in raw_df else None
+
+    now_cet = datetime.now(CET_TZ)
+    scan_date_iso = now_cet.strftime("%Y-%m-%d")
+    scan_date_cet = now_cet.strftime("%d/%m/%Y %H:%M CET")
+
+    us_rows, spy_meta = analyze_universe(US_UNIVERSE, "SPY", "US", close_df, high_df, low_df, scan_date_iso)
+    nordic_rows, omx_meta = analyze_universe(NORDIC_UNIVERSE, "^OMX", "Nordic", close_df, high_df, low_df, scan_date_iso)
+
+    sgov_s = close_df["SGOV"].dropna()
+    cash_bench = {
+        "ticker": "SGOV",
+        "price": round(float(sgov_s.iloc[-1]), 2),
+        "ret_12w": pct_ret(sgov_s, 12),
+    }
+
+    tier2_map = load_tier2_library_leaders(us_rows, nordic_rows)
+    regime = detect_market_regime(us_rows, spy_meta)
+
+    payload = sanitize({
+        "scan_date_iso": scan_date_iso,
+        "scan_date_cet": scan_date_cet,
+        "generated_utc": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "benchmarks": {"SPY": spy_meta, "^OMX": omx_meta},
+        "cash_benchmark": cash_bench,
+        "regime": regime,
+        "us": us_rows,
+        "nordic": nordic_rows,
+        "tier2_leaders": tier2_map,
+    })
+
+    OUT_JSON.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    write_csv(us_rows + nordic_rows)
+    render_html(payload)
+
+    disc_res = send_discord_summary(payload)
+    gs_res = sync_google_sheets(payload)
+    print(f"RRG_BUILT us={len(us_rows)} nordic={len(nordic_rows)} regime={regime['mode']} discord='{disc_res}' gsheets='{gs_res}'")
+
+
+if __name__ == "__main__":
+    main()

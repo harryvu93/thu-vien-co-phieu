@@ -175,6 +175,25 @@ def main():
             if bad in hub_txt.lower():
                 errors.append(f"HUB_CDN_ERR: found {bad}")
 
+    # Check RRG Rotation JSON & HTML
+    rrg_json_p = ROOT / "data" / "rrg_latest.json"
+    if rrg_json_p.exists():
+        rtxt = rrg_json_p.read_text(encoding="utf-8")
+        check_dashes("data/rrg_latest.json", rtxt, errors)
+        rj = json.loads(rtxt)
+        if not rj.get("us") or not rj.get("nordic") or not rj.get("regime"):
+            errors.append("RRG_JSON_ERR: missing us/nordic/regime")
+    rrg_html_p = ROOT / "rotation" / "index.html"
+    if rrg_html_p.exists():
+        rhtxt = rrg_html_p.read_text(encoding="utf-8")
+        check_dashes("rotation/index.html", rhtxt, errors)
+        for req_r in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-rrg', 'rrg-table-body', 'alloc-nav-input']:
+            if req_r not in rhtxt:
+                errors.append(f"RRG_HTML_ERR: missing {req_r}")
+        for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
+            if bad in rhtxt.lower():
+                errors.append(f"RRG_CDN_ERR: found {bad}")
+
     # Check all completed pages (13 originals + research slugs)
     slugs = sorted(set(PROTECTED_SLUGS) | {p.stem for p in RES_DIR.glob("*.json") if (ROOT / p.stem / "index.html").exists()})
     for slug in slugs:

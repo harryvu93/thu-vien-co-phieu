@@ -1466,6 +1466,7 @@ def main():
       </div>
       <div class="actions">
         <a class="btn" href="../index.html">&lt;- Thư viện Cổ phiếu</a>
+        <a class="btn" href="../rotation/index.html">Sector Rotation (RRG)</a>
         <button class="btn" id="btn-theme" type="button">Đổi Sáng / Tối</button>
       </div>
     </div>
