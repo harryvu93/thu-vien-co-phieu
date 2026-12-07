@@ -115,11 +115,12 @@ def main():
             check_dashes(jf.relative_to(ROOT), jf.read_text(encoding="utf-8"), errors)
 
     # Check Macro Matrix JSON & macro/index.html
+    expected_stocks = json.loads(PROGRESS_PATH.read_text(encoding="utf-8")).get("total_unique_public", 145)
     mm_path = ROOT / "data" / "macro_matrix.json"
     if mm_path.exists():
         mm = json.loads(mm_path.read_text(encoding="utf-8"))
-        if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != 135:
-            errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])}")
+        if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != expected_stocks:
+            errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])} expected={expected_stocks}")
         inds = mm.get("indicators") or []
         if len(inds) != 8:
             errors.append(f"MACRO_INDICATORS_ERR: count={len(inds)}")

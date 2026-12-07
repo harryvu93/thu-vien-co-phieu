@@ -412,7 +412,7 @@ SCENARIOS = [
     },
 ]
 
-ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b"}
+ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b", "chkp"}
 EU_SLUGS = {"nvo", "azn", "ryaay", "eqnr", "sheli"}
 
 INDICATORS = [
@@ -1002,9 +1002,16 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
     is_bank = (cat == "Tài chính & Ngân hàng") and slug not in ("v", "ma", "crcl", "coin", "hood", "sofi", "etor", "klar", "avanz")
     is_fintech_rate = slug in ("crcl", "coin", "hood", "etor", "avanz")
     is_fintech_credit = slug in ("klar", "sofi", "axp")
+    is_cyber = (cat == "An ninh mạng")
 
     # 1. fed_hike
     if sc_id == "fed_hike":
+        if is_cyber:
+            if slug in ("chkp", "ftnt", "panw"):
+                return -1, "Doanh thu phần mềm bảo mật định kỳ và đệm tiền mặt lớn giúp chống chịu, nhưng mặt bằng WACC cao kìm hãm bội số ngành.", "Các hợp đồng đa năm kèm nền tảng dòng tiền tự do FCF 30%+ giúp bảo vệ giá trị hơn mặt bằng chung nhóm SaaS."
+            if slug == "akam":
+                return 0, "Định giá thấp hơn mặt bằng SaaS tăng trưởng cao giúp AKAM cân bằng giữa lãi suất neo cao và nợ chuyển đổi.", "Chi phí CapEx hạ tầng điện toán đám mây Linode và tăng trưởng chậm của mảng CDN truyền thống cần theo dõi sát."
+            return -2, "Định giá tăng trưởng cao (CRWD, NET, ZS, S, OKTA) hoặc đòn bẩy nợ lớn hậu M&A (GEN) chịu áp lực nén bội số khi WACC tăng.", "Chi tiêu an ninh mạng mang tính bắt buộc giúp giữ tốc độ tăng ARR/cRPO, bù đắp một phần tác động chiết khấu lãi suất."
         if is_bank and is_us:
             return 2, "Ngân hàng Mỹ hưởng lợi trực tiếp khi cho vay thả nổi định giá lại theo SOFR/Prime trên nền tiền gửi CASA chi phí thấp.", "Rủi ro đảo chiều nếu đường cong lợi suất đảo ngược kéo dài (deposit beta tăng), lỗ sổ sách trái phiếu HTM phình to hoặc nợ xấu thẻ/CRE bùng phát."
         if is_bank and is_eu:
@@ -1027,6 +1034,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 2. fed_cut
     if sc_id == "fed_cut":
+        if is_cyber:
+            if slug in ("panw", "crwd", "net", "zs", "s", "okta", "gen"):
+                return 2, "Chiết khấu WACC hạ nhiệt hỗ trợ nới rộng bội số EV/Sales cho nhóm SaaS an ninh mạng tăng trưởng cao và giảm chi phí lãi vay của GEN.", "Nếu Fed cắt lãi do suy thoái sâu khiến doanh nghiệp trì hoãn mở rộng ghế (seat), tăng trưởng billings ngắn hạn có thể chậm nhịp."
+            return 1, "Mặt bằng lãi suất giảm hỗ trợ định giá tương đối cho nhóm an ninh mạng tạo tiền mặt (FTNT, CHKP) và hạ chi phí tái cấp vốn AKAM.", "Nhóm định giá giá trị ít nhạy với độ co giãn WACC hơn các mã cloud thuần tăng trưởng >25%/năm."
         if is_bank and is_us:
             return -1, "Lãi suất điều hành Mỹ giảm gây áp lực thu hẹp dần biên lãi ròng (NIM) của ngân hàng truyền thống.", "Hạ lãi trong kịch bản Hạ cánh mềm giải tỏa lỗ sổ sách trái phiếu HTM, kích hoạt IB/M&A và giảm nợ xấu."
         if is_bank and is_eu:
@@ -1045,6 +1056,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 3. trade_war_tariffs
     if sc_id == "trade_war_tariffs":
+        if is_cyber:
+            if slug in ("ftnt", "panw"):
+                return 0, "Doanh thu thuê bao SaaS miễn nhiễm thuế quan hàng hóa và căng thẳng địa chính trị thúc đẩy phòng thủ mạng, bù đắp rủi ro thuế nhập khẩu phần cứng firewall.", "Nếu chuỗi cung ứng thiết bị mạng tại Đài Loan/Đông Nam Á chịu thuế đối ứng nặng, biên gộp mảng Product phần cứng có thể co nhẹ."
+            return 1, "Phần mềm an ninh mạng đám mây gần như miễn nhiễm thuế quan vật lý, đồng thời xung đột thương mại làm gia tăng các cuộc tấn công mạng bảo hộ/gián điệp.", "Khách hàng đa quốc gia thắt chặt CapEx nếu thương chiến kéo dài vẫn có thể kéo dài chu kỳ duyệt hợp đồng mới."
         if slug in ("fslr", "nue", "mp", "uamy"):
             return 3, "Hưởng lợi trực diện hàng rào thuế quan bảo hộ sản xuất nội địa Mỹ và chuỗi cung ứng đồng minh.", "Rủi ro đàm phán miễn trừ thuế đột ngột hoặc đối tác trả đũa vào các mảng xuất khẩu khác."
         if cat == "Bán dẫn & Phần cứng":
@@ -1061,6 +1076,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 4. us_elections_policy
     if sc_id == "us_elections_policy":
+        if is_cyber:
+            if slug == "gen":
+                return 0, "Bảo mật người tiêu dùng (Norton/Avast/MoneyLion) ít phụ thuộc trực tiếp vào ngân sách an ninh liên bang Mỹ.", "Quy định bảo vệ dữ liệu và quản lý fintech tiêu dùng tại Mỹ/EU có thể tác động tới mảng dịch vụ tài chính bổ sung."
+            return 1, "Bất kể đảng nào kiểm soát Quốc hội, quy định bảo mật liên bang (CISA, FedRAMP, Zero Trust, báo cáo sự cố SEC) tiếp tục hỗ trợ cầu doanh nghiệp/chính phủ.", "Rủi ro đóng cửa chính phủ (shutdown) hoặc tái phân bổ ngân sách DOGE có thể làm chậm tiến độ giải ngân hợp đồng liên bang ngắn hạn."
         if is_insurer:
             return -2, "Nhạy cảm trực diện với quyết định của Quốc hội Mỹ về trợ cấp ACA, định mức Medicare Advantage và quy định PBM.", "Quốc hội chia rẽ thường trì hoãn cải tổ triệt để, hoặc chính sách tăng hỗ trợ bảo hiểm giúp biên lợi nhuận phục hồi."
         if is_pharma:
@@ -1091,6 +1110,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 6. geopolitics_nato
     if sc_id == "geopolitics_nato":
+        if is_cyber:
+            if slug == "gen":
+                return 1, "Lo ngại an toàn số cá nhân gia tăng nhẹ trong bất ổn địa chính trị, hỗ trợ giữ chân thuê bao bảo mật tiêu dùng.", "Không hưởng lợi trực tiếp từ ngân sách an ninh quốc gia/NATO như nhóm bảo mật hạ tầng doanh nghiệp."
+            return 2, "Chiến tranh mạng cấp nhà nước (state-sponsored) và yêu cầu bảo vệ hạ tầng trọng yếu NATO (NIS2/DORA) thúc đẩy ngân sách an ninh mạng cấp tốc.", "Một phần dự án nâng cấp hạ tầng mạng quy mô lớn của chính phủ có chu kỳ đấu thầu kéo dài nhiều quý."
         if cat == "Quốc phòng & An ninh":
             return 3, "Hưởng lợi cấu trúc nhiều năm từ chu kỳ tái vũ trang NATO (2%-3,5% GDP), lấp đầy order backlog kỷ lục.", "Nút thắt chuỗi cung ứng thuốc nổ/động cơ hoặc thỏa thuận ngừng bắn đột ngột có thể kích hoạt nhịp chốt lời bội số cao."
         if slug in ("ba", "gd", "ge", "air", "pltr", "spcx"):
@@ -1105,6 +1128,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 7. ai_capex_slowdown
     if sc_id == "ai_capex_slowdown":
+        if is_cyber:
+            if slug == "net":
+                return -1, "Kỳ vọng mở rộng công suất suy luận biên (Workers AI / Quantum Leap) khiến NET nhạy hơn phần còn lại của nhóm an ninh mạng nếu CapEx AI chững.", "Nhu cầu Zero Trust và ứng dụng CDN/WAF cốt lõi vẫn tạo dòng tiền tăng trưởng >25% độc lập với chi tiêu GPU trung tâm dữ liệu."
+            return 0, "An ninh mạng là khoản chi bắt buộc vận hành (không phụ thuộc chu kỳ CapEx phần cứng AI), thậm chí hưởng lợi khi doanh nghiệp dùng AI tấn công và buộc phòng thủ tương ứng.", "Nếu chững CapEx AI kéo tâm lý nhóm công nghệ/SaaS điều chỉnh chung, bội số nhóm tăng trưởng cao vẫn chịu áp lực ngắn hạn."
         if slug in ("nvda", "tsm", "skhy", "mu", "avgo", "amd", "lrcx", "amat", "mrvl", "dell", "crwv", "nbis", "orcl"):
             return -3, "Rủi ro trực diện nhất nếu Hyperscalers tạm dừng tốc độ tăng CapEx AI để tiêu hóa công suất phần cứng.", "Rào cản cạnh tranh sống còn (Prisoner's Dilemma) khiến các Big Tech rất khó dừng đột ngột đầu tư hạ tầng AI thế hệ kế tiếp."
         if slug in ("msft", "meta", "goog", "amzn", "gev", "enr1n", "abb", "mtrs", "spcx", "ant", "pltr", "atcob"):
@@ -1115,6 +1142,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 8. credit_recession
     if sc_id == "credit_recession":
+        if is_cyber:
+            if slug in ("panw", "crwd", "ftnt", "chkp", "gen"):
+                return 1, "Ngân sách bảo mật lõi nằm trong nhóm chi phí CNTT cuối cùng bị cắt giảm; các hãng nền tảng đầu ngành hút đơn hàng hợp nhất từ đối thủ nhỏ.", "Tốc độ mở rộng hợp đồng mới (upsell) vẫn chậm lại khi khách hàng đóng băng tuyển dụng hoặc siết chi phí gia tăng."
+            return -1, "Doanh nghiệp siết chi phí IT làm kéo dài chu kỳ chốt đơn mới (Okta, Zscaler, SentinelOne) hoặc ảnh hưởng phân khúc doanh nghiệp vừa/gắn với lưu lượng.", "Tỷ lệ giữ chân gộp cao (>95%) và hợp đồng định kỳ nhiều năm giúp giảm thiểu sụt giảm doanh thu đột ngột."
         if is_pharma or is_insurer or cat == "Quốc phòng & An ninh" or is_gold:
             return 2, "Nhu cầu thiết yếu hoặc hợp đồng chính phủ giúp doanh thu và dòng tiền đứng vững xuyên suy thoái.", "Bội số định giá cổ phiếu phòng thủ có thể bị chốt lời nếu nhà đầu tư bắt đáy cổ phiếu chu kỳ ngay khi có gói kích thích."
         if slug in ("cost", "wmt", "axfo", "ko", "pep", "mcd", "apotea"):
@@ -1127,6 +1158,8 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 9. usd_surge
     if sc_id == "usd_surge":
+        if is_cyber:
+            return -1, "Các hãng an ninh mạng Mỹ có tỷ trọng doanh thu EMEA/APAC đáng kể (40%-58%) chịu lực cản quy đổi tỷ giá khi USD tăng mạnh.", "Phần lớn hợp đồng định giá bằng USD hoặc báo cáo bổ sung theo tỷ giá cố định (constant currency), hạn chế tác động lên FCF dài hạn."
         if is_eu or reg == "Châu Á & Quốc tế":
             return 2, "Doanh thu hoặc định giá sản phẩm gắn chặt USD trong khi phần lớn chi phí/niêm yết bằng nội tệ ngoài Mỹ giúp biên quy đổi mở rộng.", "Hợp đồng phòng hộ tỷ giá (FX hedge) hoặc chi phí đầu vào USD (như nhiên liệu/máy bay của hàng không EU) có thể đảo ngược tác động."
         if is_us and cat in ("Công nghệ & AI", "Phần mềm & Nền tảng", "Bán dẫn & Phần cứng", "Tiêu dùng & Bán lẻ", "Y tế & Dược phẩm"):
@@ -1201,7 +1234,9 @@ def main():
         for i, s in enumerate(SCENARIOS)
     )
     sector_options = sorted({x["category"] for x in items})
-    sector_opt_html = '<option value="all">Tất cả 11 Ngành (135 mã)</option>' + "".join(
+    total_sectors = len(sector_options)
+    total_cnt = len(items)
+    sector_opt_html = f'<option value="all">Tất cả {total_sectors} Ngành ({total_cnt} mã)</option>' + "".join(
         f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in sector_options
     )
 
@@ -1210,7 +1245,7 @@ def main():
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Dashboard Tác động Vĩ mô &amp; Chính sách lên Danh mục Cổ phiếu (10 Kịch bản × 135 Mã)</title>
+  <title>Dashboard Tác động Vĩ mô &amp; Chính sách lên Danh mục Cổ phiếu (10 Kịch bản × {total_cnt} Mã)</title>
   <style>
     :root {{
       --bg-page: #f8fafc;
@@ -1426,7 +1461,7 @@ def main():
   <header class="topbar">
     <div class="topbar-inner">
       <div class="brand">
-        <span class="badge">RAY DALIO ALL-WEATHER · 135 MÃ</span>
+        <span class="badge">RAY DALIO ALL-WEATHER · {total_cnt} MÃ</span>
         <span class="brand-title">Dashboard Tác động Vĩ mô &amp; Chính sách lên Danh mục Đầu tư</span>
       </div>
       <div class="actions">
@@ -1440,7 +1475,7 @@ def main():
     <section class="card hero">
       <h1>Mô phỏng Ảnh hưởng Vĩ mô, Thuế quan, Bầu cử &amp; Chính sách (Có lợi vs. Có hại)</h1>
       <p>
-        Đánh giá trực diện mức độ hưởng lợi (<strong>+1 đến +3</strong>) hay chịu tổn thương (<strong>-1 đến -3</strong>) của toàn bộ <strong>135 cổ phiếu</strong> (và riêng <strong>Danh mục bạn đang nắm giữ</strong>) trước các cú sốc lãi suất Fed, chiến tranh thương mại, thuế quan IEEPA/232, bầu cử Quốc hội Mỹ, lạm phát giá dầu, tái vũ trang NATO, chững CapEx AI, suy thoái tín dụng, tỷ giá USD và chính sách Crypto.
+        Đánh giá trực diện mức độ hưởng lợi (<strong>+1 đến +3</strong>) hay chịu tổn thương (<strong>-1 đến -3</strong>) của toàn bộ <strong>{total_cnt} cổ phiếu</strong> (và riêng <strong>Danh mục bạn đang nắm giữ</strong>) trước các cú sốc lãi suất Fed, chiến tranh thương mại, thuế quan IEEPA/232, bầu cử Quốc hội Mỹ, lạm phát giá dầu, tái vũ trang NATO, chững CapEx AI, suy thoái tín dụng, tỷ giá USD và chính sách Crypto.
       </p>
     </section>
 
@@ -1451,7 +1486,7 @@ def main():
           <div style="font-size:12.5px;color:var(--muted);">Chọn các mã bạn nắm giữ (tự động lưu trên trình duyệt) để stress-test riêng danh mục của bạn và tìm mã phòng vệ bổ sung.</div>
         </div>
         <div class="actions">
-          <button class="btn btn-primary" id="btn-scope-toggle" type="button">Đang xem: Toàn bộ 135 mã</button>
+          <button class="btn btn-primary" id="btn-scope-toggle" type="button">Đang xem: Toàn bộ {total_cnt} mã</button>
         </div>
       </div>
 
@@ -1491,7 +1526,7 @@ def main():
         <input id="filter-text" class="search-inp" type="search" placeholder="Tìm cổ phiếu trong bảng..." style="min-width:220px;flex:1;" />
         <select id="filter-sector" class="sel-inp">{sector_opt_html}</select>
         <select id="filter-region" class="sel-inp">
-          <option value="all">Tất cả Khu vực (135 mã)</option>
+          <option value="all">Tất cả Khu vực ({total_cnt} mã)</option>
           <option value="Mỹ (US)">Mỹ (US)</option>
           <option value="Châu Âu &amp; Bắc Âu">Châu Âu &amp; Bắc Âu</option>
           <option value="Châu Á &amp; Quốc tế">Châu Á &amp; Quốc tế</option>
@@ -1504,7 +1539,7 @@ def main():
         <div id="sc-deep-analysis"></div>
         <div class="svg-box">
           <div class="svg-head">
-            <strong style="font-size:14px;" id="sec-chart-title">Mức độ Tác động Trung bình theo 11 Nhóm Ngành (-3 -&gt; +3)</strong>
+            <strong style="font-size:14px;" id="sec-chart-title">Mức độ Tác động Trung bình theo {total_sectors} Nhóm Ngành (-3 -&gt; +3)</strong>
             <button class="btn" onclick="exportSVG('svg-sector-impact','macro-sector-impact.svg')" type="button">Tải SVG</button>
           </div>
           <div id="wrap-sector-impact"></div>
@@ -1706,7 +1741,7 @@ def main():
           scopeBtn.textContent = "Đang lọc: Danh mục (" + picked.length + " mã)";
         }} else {{
           onlyPortfolio = false;
-          scopeBtn.textContent = "Đang xem: Toàn bộ 135 mã";
+          scopeBtn.textContent = "Đang xem: Toàn bộ " + M.stocks.length + " mã";
         }}
         box.querySelectorAll(".tk-chip").forEach(function (btn) {{
           btn.addEventListener("click", function () {{

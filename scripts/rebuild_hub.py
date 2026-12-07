@@ -308,7 +308,7 @@ def main():
     fetched_cet = prices.get("fetchedAtCET") or datetime.now(CET_TZ).strftime("%d/%m/%Y %H:%M CET")
 
     # Build sector dropdown options
-    sec_options = ['<option value="all">Tất cả 11 Ngành (' + str(done_cnt) + ' mã)</option>']
+    sec_options = [f'<option value="all">Tất cả {len(progress["sectors"])} Ngành ({done_cnt} mã)</option>']
     for s in progress["sectors"]:
         sec_options.append(f'<option value="{esc(s["category"])}">{esc(s["category"])} ({s["done"]}/{s["total"]})</option>')
 
@@ -419,7 +419,7 @@ def main():
 
     <section class="macro-strip" id="macro-quick-strip">
       <div>
-        <strong style="font-size:14.5px;">Dashboard Tác động Vĩ mô &amp; Stress-Test Danh mục (Ray Dalio · 135 Mã)</strong>
+        <strong style="font-size:14.5px;">Dashboard Tác động Vĩ mô &amp; Stress-Test Danh mục (Ray Dalio · {total_cnt} Mã)</strong>
         <div style="font-size:12.5px;color:var(--muted);">Chọn nhanh cú sốc vĩ mô để xem nhóm Cổ phiếu Hưởng lợi vs. Tổn thương, hoặc kiểm tra riêng các mã bạn đang nắm giữ:</div>
       </div>
       <div class="macro-pills">
@@ -439,7 +439,7 @@ def main():
     <section class="wl-section" id="watchlist-tracker">
       <h2>Tiến độ Danh mục Theo dõi Watchlist ({done_cnt} / {total_cnt} Doanh nghiệp Niêm yết)</h2>
       <p style="color:var(--muted);font-size:14px;margin:4px 0 12px;">
-        Bao phủ 11 nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp{unlisted_note}).
+        Bao phủ {len(progress['sectors'])} nhóm ngành ({progress['raw_listed_tickers']} mã niêm yết gốc sau khử trùng {progress['dual_listing_pairs']} cặp niêm yết kép = {total_cnt} doanh nghiệp{unlisted_note}).
       </p>
       <div class="wl-grid">
         {''.join(wl_cards)}

@@ -406,6 +406,7 @@
     if (/top|xep hang|cao nhat|thap nhat|loc|tim ma|ev\s*[><=]|score\s*[><=]|diem\s*[><=]|pe\s*[><=]|ev am|fcf am|diem thap/.test(qn)) {
       var filtered = stocks.slice();
       var secRules = [
+        [/an ninh mang|bao mat|cyber|security/, "An ninh mạng"],
         [/ban dan|chip|semicon/, "Bán dẫn & Phần cứng"],
         [/cong nghe|ai\b/, "Công nghệ & AI"],
         [/phan mem|saas|cloud/, "Phần mềm & Nền tảng"],
@@ -513,13 +514,13 @@
     }
 
     return [
-      "### Huong dan Chatbot Kiem toan 135 Co phieu",
+      "### Huong dan Chatbot Kiem toan 145 Co phieu",
       "Ban co the hoi ngay (khong can API key) cac lenh sau:",
-      "- **Kiem tra 1 ma:** `check NVDA`, `kiem tra SKHY`, `phan bien ANT`, `8 huyen thoai TSLA`, `13f OSCR`, `scuttlebutt LLY`",
-      "- **So sanh nhieu ma:** `so sanh NVDA AVGO TSM` hoac `so sanh DAL vs RYAAY vs AAL`",
-      "- **Quet loi toan he thong:** `quet loi 135 ma` (kiem tra toan kich ban, lech ty gia, dual-class, EV am, FCF am)",
-      "- **Loc & Xep hang:** `top 10 ev`, `top 10 8ht`, `top graham ban dan`, `ev > 20 ngan hang`, `ev am`, `fcf am`",
-      "- **Tong quan:** `tong quan 11 nganh`",
+      "- **Kiem tra 1 ma:** `check NVDA`, `kiem tra SKHY`, `check CRWD`, `8 huyen thoai PANW`, `13f FTNT`, `scuttlebutt ZS`",
+      "- **So sanh nhieu ma:** `so sanh NVDA AVGO TSM` hoac `so sanh PANW vs CRWD vs FTNT`",
+      "- **Quet loi toan he thong:** `quet loi 145 ma` (kiem tra toan kich ban, lech ty gia, dual-class, EV am, FCF am)",
+      "- **Loc & Xep hang:** `top 10 ev`, `top 10 8ht`, `top graham an ninh mang`, `ev > 20 ngan hang`, `ev am`, `fcf am`",
+      "- **Tong quan:** `tong quan 12 nganh`",
       "- **Gemini AI (tuy chon):** bam nut **⚙️** phia tren de dan Gemini API key cua rieng ban va hoi tu do sau theo tung BCTC."
     ].join("\n");
   }
@@ -535,7 +536,7 @@
         lines.push(JSON.stringify(st));
       });
     } else {
-      lines.push("\n--- TOM TAT 135 MA TRONG THU VIEN ---");
+      lines.push("\n--- TOM TAT 145 MA TRONG THU VIEN ---");
       (state.stocks || []).forEach(function (s) {
         lines.push([s.symbol, s.category, s.currency, s.price, "EV:" + s.ev + "(" + s.ev_upside + "%)", "8HT:" + s.score_avg, "Gr:" + s.legends.graham.score, "Bf:" + s.legends.buffett.score, "Flags:" + s.audit_flags.join(";")].join(" | "));
       });
@@ -583,7 +584,7 @@
           return [s.symbol, s.category, s.currency, s.price, "EV:" + s.ev + "(" + s.ev_upside + "%)", "8HT:" + s.score_avg, "Flags:" + s.audit_flags.join(",")].join("|");
         }).join("\n");
       }
-      var sys = "Ban la Chuyen gia Kiem toan Co phieu chuyen sau cua Thu vien Co phieu (135 doanh nghiep). Tra loi bang tieng Viet ro rang, sach se, dung dinh dang Markdown, TUYET DOI KHONG dung dau em-dash hay en-dash (chi dung dau gach noi -). Chi su dung so lieu trong DU LIEU CUNG CAP ben duoi; neu phat hien mau thuan ty gia, dual-class, EV/EBITDA meo hoac gia dinh qua lac quan thi chi ro thang than theo tinh than Graham, Buffett va Munger.";
+      var sys = "Ban la Chuyen gia Kiem toan Co phieu chuyen sau cua Thu vien Co phieu (145 doanh nghiep). Tra loi bang tieng Viet ro rang, sach se, dung dinh dang Markdown, TUYET DOI KHONG dung dau em-dash hay en-dash (chi dung dau gach noi -). Chi su dung so lieu trong DU LIEU CUNG CAP ben duoi; neu phat hien mau thuan ty gia, dual-class, EV/EBITDA meo hoac gia dinh qua lac quan thi chi ro thang than theo tinh than Graham, Buffett va Munger.";
       var body = {
         model: model || DEFAULT_MODEL,
         system_instruction: sys,
@@ -627,9 +628,9 @@
         '<button class="tvcp-chip" data-q="phan bien Munger ma nay">Phan bien Munger</button>' +
         '<button class="tvcp-chip" data-q="8 huyen thoai ma nay">8 Huyen thoai</button>' +
         '<button class="tvcp-chip" data-q="13F ma nay">13F &amp; Quỹ</button>' +
-        '<button class="tvcp-chip" data-q="quet loi 135 ma">Quet loi 135 ma</button>'
-      : '<button class="tvcp-chip" data-q="quet loi 135 ma">Quet loi 135 ma</button>' +
-        '<button class="tvcp-chip" data-q="tong quan 11 nganh">Tong quan 11 nganh</button>' +
+        '<button class="tvcp-chip" data-q="quet loi 145 ma">Quet loi 145 ma</button>'
+      : '<button class="tvcp-chip" data-q="quet loi 145 ma">Quet loi 145 ma</button>' +
+        '<button class="tvcp-chip" data-q="tong quan 12 nganh">Tong quan 12 nganh</button>' +
         '<button class="tvcp-chip" data-q="top 10 ev">Top 10 EV</button>' +
         '<button class="tvcp-chip" data-q="top 10 8ht">Top 10 8HT</button>' +
         '<button class="tvcp-chip" data-q="kiem tra SKHY">Check SKHY</button>' +
@@ -639,8 +640,8 @@
       '<div id="tvcp-chat-panel">' +
         '<div class="tvcp-head">' +
           '<div class="tvcp-head-left">' +
-            '<span class="tvcp-title">Chatbot Kiem toan 135 Ma</span>' +
-            '<span id="tvcp-mode-badge" class="tvcp-mode-pill' + (savedKey ? ' ai' : '') + '">' + (savedKey ? 'Gemini AI' : 'Offline 135 ma') + '</span>' +
+            '<span class="tvcp-title">Chatbot Kiem toan 145 Ma</span>' +
+            '<span id="tvcp-mode-badge" class="tvcp-mode-pill' + (savedKey ? ' ai' : '') + '">' + (savedKey ? 'Gemini AI' : 'Offline 145 ma') + '</span>' +
           '</div>' +
           '<div class="tvcp-head-btns">' +
             '<button class="tvcp-icon-btn" id="tvcp-copy-btn" title="Copy du lieu de dan sang ChatGPT/Claude/NotebookLM" type="button">Copy Prompt</button>' +
@@ -667,11 +668,11 @@
         '<div class="tvcp-chips" id="tvcp-chips">' + chipsHtml + '</div>' +
         '<div class="tvcp-msgs" id="tvcp-msgs"></div>' +
         '<div class="tvcp-foot">' +
-          '<textarea id="tvcp-chat-input" rows="1" placeholder="VD: quet loi 135 ma, check SKHY, so sanh NVDA AVGO TSM..."></textarea>' +
+          '<textarea id="tvcp-chat-input" rows="1" placeholder="VD: quet loi 145 ma, check CRWD, so sanh NVDA AVGO TSM..."></textarea>' +
           '<button id="tvcp-chat-send" type="button">Gui</button>' +
         '</div>' +
       '</div>' +
-      '<button id="tvcp-chat-fab" type="button">Hoi AI / Kiem tra 135 ma</button>';
+      '<button id="tvcp-chat-fab" type="button">Hoi AI / Kiem tra 145 ma</button>';
 
     document.body.appendChild(root);
 
@@ -715,7 +716,7 @@
         badge.textContent = "Gemini AI";
         badge.className = "tvcp-mode-pill ai";
       } else {
-        badge.textContent = "Offline 135 ma";
+        badge.textContent = "Offline 145 ma";
         badge.className = "tvcp-mode-pill";
       }
     }
@@ -760,7 +761,7 @@
         ensureData().then(function () {
           var intro = ACTIVE_SLUG && state.bySlug[ACTIVE_SLUG]
             ? "Dang mo boi canh ma **" + state.bySlug[ACTIVE_SLUG].symbol + "** (" + fmtMoney(state.bySlug[ACTIVE_SLUG].price, state.bySlug[ACTIVE_SLUG].currency) + " | EV **" + fmtSignedPct(state.bySlug[ACTIVE_SLUG].ev_upside, 1) + "** | 8HT `" + fmtVi(state.bySlug[ACTIVE_SLUG].score_avg, 1) + "/10`). Bam chip goi y phia tren hoac hoi truc tiep!"
-            : "San sang kiem toan **135 doanh nghiep** (che do Offline tuc thi + ho tro Gemini AI tuy chon trong **Cai dat AI**). Thu ngay: `quet loi 135 ma`, `check SKHY`, hoac `so sanh NVDA AVGO TSM`.";
+            : "San sang kiem toan **145 doanh nghiep** (che do Offline tuc thi + ho tro Gemini AI tuy chon trong **Cai dat AI**). Thu ngay: `quet loi 145 ma`, `check CRWD`, hoac `so sanh PANW CRWD FTNT`.";
           appendMsg("bot", intro);
         });
       }
@@ -789,7 +790,7 @@
       } catch (e) {}
       refreshBadge();
       settings.classList.remove("open");
-      appendMsg("bot", k ? ("Da bat **Gemini AI** (`" + m + "`). Moi cau hoi se tu dong bom du lieu BCTC/8HT that tu thu vien.") : "Da chuyen ve che do **Offline 135 ma**.");
+      appendMsg("bot", k ? ("Da bat **Gemini AI** (`" + m + "`). Moi cau hoi se tu dong bom du lieu BCTC/8HT that tu thu vien.") : "Da chuyen ve che do **Offline 145 ma**.");
     });
 
     document.getElementById("tvcp-clear-key").addEventListener("click", function () {
@@ -797,7 +798,7 @@
       try { localStorage.removeItem(KEY_STORE); } catch (e) {}
       refreshBadge();
       settings.classList.remove("open");
-      appendMsg("bot", "Da xoa API key va chuyen ve che do **Offline 135 ma**.");
+      appendMsg("bot", "Da xoa API key va chuyen ve che do **Offline 145 ma**.");
     });
 
     document.getElementById("tvcp-copy-btn").addEventListener("click", function () {

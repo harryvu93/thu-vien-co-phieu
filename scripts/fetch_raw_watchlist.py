@@ -43,6 +43,8 @@ SLUG_MAP = {
     "ABNB": "abnb", "BKNG": "bkng", "HD": "hd",
     "FIA1S": "fia1s", "LHAG": "lhag", "UAL": "ual", "RYAAY": "ryaay", "NAS": "nas", "DAL": "dal", "AAL": "aal",
     "SPCX": "spcx", "FIG": "fig", "ANT": "ant", "KLAR": "klar",
+    "PANW": "panw", "CRWD": "crwd", "FTNT": "ftnt", "NET": "net", "ZS": "zs",
+    "OKTA": "okta", "CHKP": "chkp", "GEN": "gen", "S": "s", "AKAM": "akam",
 }
 
 
