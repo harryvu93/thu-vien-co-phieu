@@ -419,7 +419,7 @@ def main():
       </p>
       <div class="price-sync-bar">
         <span><span class="status-dot live"></span><strong>Cập nhật giá thị trường:</strong> <span id="sync-time">{esc(fetched_cet)}</span> · <span id="sync-count">{done_cnt} mã đang hiển thị</span></span>
-        <span>Nguồn: Yahoo Finance (v8/finance/chart) · Tự động đồng bộ khi truy cập</span>
+        <span style="display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap"><span>Nguồn: Yahoo Finance (v8/finance/chart)</span><span class="chip" id="auto-sync-badge">Tự làm mới: 15:00</span><button class="btn" id="btn-manual-refresh" type="button" style="padding:4px 10px;font-size:12px">Làm mới</button></span>
       </div>
     </section>
 
@@ -600,15 +600,76 @@ def main():
         }});
       }}
 
+      var lastFetchedEpoch = 0;
+      var origHydrate = hydratePrices;
+      hydratePrices = function (data) {{
+        origHydrate(data);
+        if (data && data.fetchedAtEpoch) {{
+          lastFetchedEpoch = Number(data.fetchedAtEpoch) || lastFetchedEpoch;
+        }}
+      }};
+
       try {{
         var snap = JSON.parse(document.getElementById("price-snapshot-data").textContent || "{{}}");
         hydratePrices(snap);
       }} catch (e) {{}}
-      if (window.location.protocol === "http:" || window.location.protocol === "https:") {{
+
+      var syncBadge = document.getElementById("auto-sync-badge");
+      var manualBtn = document.getElementById("btn-manual-refresh");
+      var isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+      var remainSec = 900;
+
+      function fmtCountdown(sec) {{
+        var s = Math.max(0, Math.floor(sec));
+        var m = Math.floor(s / 60);
+        var r = s % 60;
+        return (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
+      }}
+
+      function fetchLivePrices(isManual) {{
+        if (!isHttp) {{
+          if (isManual) window.location.reload();
+          return;
+        }}
+        if (manualBtn && isManual) {{
+          manualBtn.disabled = true;
+          manualBtn.textContent = "Đang tải...";
+        }}
         fetch("./data/prices.json?t=" + Date.now(), {{ cache: "no-store" }})
           .then(function (r) {{ return r.ok ? r.json() : null; }})
-          .then(function (d) {{ if (d) hydratePrices(d); }})
-          .catch(function () {{}});
+          .then(function (d) {{
+            if (d) {{
+              hydratePrices(d);
+            }}
+            remainSec = 900;
+            if (syncBadge) syncBadge.textContent = "Tự làm mới: " + fmtCountdown(remainSec);
+          }})
+          .catch(function () {{}})
+          .finally(function () {{
+            if (manualBtn && isManual) {{
+              manualBtn.disabled = false;
+              manualBtn.textContent = "Làm mới";
+            }}
+          }});
+      }}
+
+      if (isHttp) {{
+        fetchLivePrices(false);
+        setInterval(function () {{
+          remainSec -= 1;
+          if (remainSec <= 0) {{
+            remainSec = 900;
+            fetchLivePrices(false);
+          }} else if (syncBadge) {{
+            syncBadge.textContent = "Tự làm mới: " + fmtCountdown(remainSec);
+          }}
+        }}, 1000);
+      }} else if (syncBadge) {{
+        syncBadge.textContent = "Local File";
+      }}
+
+      if (manualBtn) {{
+        manualBtn.addEventListener("click", function () {{ fetchLivePrices(true); }});
       }}
     }})();
   </script>

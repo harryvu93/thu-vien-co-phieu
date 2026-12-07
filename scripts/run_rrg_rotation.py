@@ -190,7 +190,7 @@ def analyze_universe(items, benchmark_ticker, market_label, close_df, high_df, l
         atr_pct = compute_weekly_atr_pct(h_s, l_s, price_s, period=14)
 
         trail = []
-        tail_df = rrg_df.tail(12)
+        tail_df = rrg_df.tail(26)
         for dt_idx, r in tail_df.iterrows():
             trail.append({
                 "date": dt_idx.strftime("%Y-%m-%d"),
@@ -709,6 +709,8 @@ def render_html(payload):
         <a class="btn" href="../macro/index.html">Dashboard Vĩ mô</a>
         <a class="btn" href="../rates/index.html">Lãi suất &amp; M2</a>
         <a class="btn" href="../data/latest_rrg_scan.csv" download="latest_rrg_scan.csv">Tải CSV Tuần</a>
+        <span class="badge" id="auto-sync-badge" style="font-size:11px;font-weight:700">Cập nhật tuần: T7 08:00 CET</span>
+        <button class="btn" id="btn-manual-refresh" type="button">Làm mới</button>
         <button class="btn" id="btn-theme" type="button">Đổi Sáng / Tối</button>
       </div>
     </div>
@@ -785,6 +787,20 @@ def render_html(payload):
             <option value="Lagging">Lagging (Tụt hậu)</option>
           </select>
           <button id="btn-reset-hl" class="btn" type="button">Bỏ ghim / Đặt lại</button>
+        </div>
+      </div>
+
+      <div class="controls" style="margin-top:-4px;padding-top:8px;border-top:1px dashed var(--border);">
+        <div class="seg-group" style="flex:1;min-width:260px;">
+          <label for="rng-week" style="font-size:12px;color:var(--muted);font-weight:700;white-space:nowrap;">Chỉnh mốc tuần:</label>
+          <input id="rng-week" type="range" min="0" max="25" value="25" style="flex:1;min-width:140px;accent-color:var(--primary);cursor:pointer;" />
+          <span id="lbl-week-date" class="badge mono" style="font-size:11.5px;white-space:nowrap;">Mới nhất</span>
+        </div>
+        <div class="seg-group">
+          <button id="btn-week-prev" class="btn" type="button">&lt; Tuần trước</button>
+          <button id="btn-week-next" class="btn" type="button">Tuần sau &gt;</button>
+          <button id="btn-week-play" class="btn" type="button">Phát xoay</button>
+          <button id="btn-week-latest" class="btn" type="button">Mới nhất</button>
         </div>
       </div>
 
@@ -918,7 +934,9 @@ def render_html(payload):
         hoveredTicker: null,
         sortKey: "rs_ratio",
         sortAsc: false,
-        search: ""
+        search: "",
+        weekBack: 0,
+        playTimer: null
       }};
 
       var Q_COL = {{
@@ -966,8 +984,78 @@ def render_html(payload):
         return (v > 0 ? "+" : "") + fmtNum(v, 2) + "%";
       }}
 
+      function classifyQuadJS(r, m) {{
+        if (r >= 100 && m >= 100) return {{ q: "Leading", action: "Giữ / Mua đầu ngành" }};
+        if (r >= 100 && m < 100) return {{ q: "Weakening", action: "Hạ 1/2 / Chốt lời dần" }};
+        if (r < 100 && m < 100) return {{ q: "Lagging", action: "Đứng ngoài / Phòng thủ" }};
+        return {{ q: "Improving", action: "Thăm dò / Gom dần" }};
+      }}
+
+      function getWeekDates() {{
+        var base = state.market === "us" ? RRG.us : RRG.nordic;
+        var longest = [];
+        base.forEach(function (r) {{
+          if (r.trail && r.trail.length > longest.length) longest = r.trail;
+        }});
+        return longest.map(function (pt) {{ return pt.date; }});
+      }}
+
+      function syncWeekControls() {{
+        var dates = getWeekDates();
+        var maxIdx = Math.max(0, dates.length - 1);
+        if (state.weekBack > maxIdx) state.weekBack = maxIdx;
+        if (state.weekBack < 0) state.weekBack = 0;
+        var curIdx = Math.max(0, maxIdx - state.weekBack);
+        var rng = document.getElementById("rng-week");
+        var lbl = document.getElementById("lbl-week-date");
+        var btnPrev = document.getElementById("btn-week-prev");
+        var btnNext = document.getElementById("btn-week-next");
+        var btnLat = document.getElementById("btn-week-latest");
+        if (rng) {{
+          rng.min = "0";
+          rng.max = String(maxIdx);
+          rng.value = String(curIdx);
+        }}
+        if (lbl) {{
+          var dtStr = dates[curIdx] || RRG.scan_date_iso || "";
+          lbl.textContent = "Tuần: " + dtStr + (state.weekBack === 0 ? " (Mới nhất)" : " (-" + state.weekBack + " tuần)");
+        }}
+        if (btnPrev) btnPrev.disabled = (state.weekBack >= maxIdx);
+        if (btnNext) btnNext.disabled = (state.weekBack <= 0);
+        if (btnLat) btnLat.disabled = (state.weekBack <= 0);
+      }}
+
       function currentRows() {{
-        return state.market === "us" ? RRG.us : RRG.nordic;
+        var base = state.market === "us" ? RRG.us : RRG.nordic;
+        if (!state.weekBack) return base;
+        return base.map(function (r) {{
+          var tr = r.trail || [];
+          if (tr.length <= 1) return r;
+          var endIdx = Math.max(1, tr.length - state.weekBack);
+          var sub = tr.slice(0, endIdx);
+          var lastPt = sub[sub.length - 1];
+          var prevPt = sub[Math.max(0, sub.length - 3)];
+          var nowCl = classifyQuadJS(lastPt.rs_ratio, lastPt.rs_momentum);
+          var prevCl = classifyQuadJS(prevPt.rs_ratio, prevPt.rs_momentum);
+          var sig = prevCl.q !== nowCl.q ? (prevCl.q + " -> " + nowCl.q) : ("Giữ " + nowCl.q);
+          var pNow = lastPt.price;
+          var p1 = sub.length >= 2 ? sub[sub.length - 2].price : null;
+          var p4 = sub.length >= 5 ? sub[sub.length - 5].price : null;
+          var r1w = (p1 && pNow) ? Math.round(((pNow / p1) - 1) * 10000) / 100 : r.ret_1w;
+          var r4w = (p4 && pNow) ? Math.round(((pNow / p4) - 1) * 10000) / 100 : r.ret_4w;
+          var out = {{}};
+          Object.keys(r).forEach(function (k) {{ out[k] = r[k]; }});
+          out.rs_ratio = lastPt.rs_ratio;
+          out.rs_momentum = lastPt.rs_momentum;
+          out.price = lastPt.price;
+          out.quadrant = nowCl.q;
+          out.action = nowCl.action;
+          out.signal = sig;
+          out.ret_1w = r1w;
+          out.ret_4w = r4w;
+          out.trail = sub;
+          return out;
+        }});
       }}
 
       function visibleRows() {{
@@ -1458,13 +1546,33 @@ def render_html(payload):
         }}).join("");
       }}
 
+      function stopWeekPlay() {{
+        if (state.playTimer) {{
+          clearInterval(state.playTimer);
+          state.playTimer = null;
+        }}
+        var pb = document.getElementById("btn-week-play");
+        if (pb) pb.textContent = "Phát xoay";
+      }}
+
+      function applyWeekBack(wb) {{
+        var maxIdx = Math.max(0, getWeekDates().length - 1);
+        state.weekBack = Math.max(0, Math.min(maxIdx, wb));
+        syncWeekControls();
+        renderRRG();
+        renderAllocator();
+        renderTable();
+      }}
+
       // Controls bindings
       document.querySelectorAll(".seg-btn[data-mkt]").forEach(function (b) {{
         b.addEventListener("click", function () {{
+          stopWeekPlay();
           document.querySelectorAll(".seg-btn[data-mkt]").forEach(function (x) {{ x.classList.remove("active"); }});
           b.classList.add("active");
           state.market = b.getAttribute("data-mkt");
           state.focusedTicker = null;
+          state.weekBack = 0;
           if (state.market === "nordic" && (state.preset === "sectors11" || state.preset === "thematic")) {{
             state.preset = "all";
             document.getElementById("sel-preset").value = "all";
@@ -1472,6 +1580,7 @@ def render_html(payload):
             state.preset = "sectors11";
             document.getElementById("sel-preset").value = "sectors11";
           }}
+          syncWeekControls();
           renderRRG();
           renderAllocator();
           renderTable();
@@ -1493,12 +1602,55 @@ def render_html(payload):
         renderTable();
       }});
       document.getElementById("btn-reset-hl").addEventListener("click", function () {{
+        stopWeekPlay();
         state.focusedTicker = null;
         state.hoveredTicker = null;
         state.quadFilter = "all";
+        state.weekBack = 0;
         document.getElementById("sel-quad").value = "all";
+        syncWeekControls();
         renderRRG();
+        renderAllocator();
         renderTable();
+      }});
+      document.getElementById("rng-week").addEventListener("input", function (e) {{
+        stopWeekPlay();
+        var maxIdx = Math.max(0, getWeekDates().length - 1);
+        var val = parseInt(e.target.value, 10);
+        applyWeekBack(isNaN(val) ? 0 : (maxIdx - val));
+      }});
+      document.getElementById("btn-week-prev").addEventListener("click", function () {{
+        stopWeekPlay();
+        applyWeekBack(state.weekBack + 1);
+      }});
+      document.getElementById("btn-week-next").addEventListener("click", function () {{
+        stopWeekPlay();
+        applyWeekBack(state.weekBack - 1);
+      }});
+      document.getElementById("btn-week-latest").addEventListener("click", function () {{
+        stopWeekPlay();
+        applyWeekBack(0);
+      }});
+      document.getElementById("btn-week-play").addEventListener("click", function () {{
+        if (state.playTimer) {{
+          stopWeekPlay();
+          return;
+        }}
+        var dates = getWeekDates();
+        var maxIdx = Math.max(0, dates.length - 1);
+        if (maxIdx <= 0) return;
+        if (state.weekBack === 0) {{
+          applyWeekBack(Math.min(12, maxIdx));
+        }}
+        var pb = document.getElementById("btn-week-play");
+        if (pb) pb.textContent = "Tạm dừng";
+        state.playTimer = setInterval(function () {{
+          if (state.weekBack <= 0) {{
+            stopWeekPlay();
+            return;
+          }}
+          applyWeekBack(state.weekBack - 1);
+        }}, 650);
       }});
       document.getElementById("alloc-nav-input").addEventListener("input", renderAllocator);
       document.getElementById("alloc-cur").addEventListener("change", renderAllocator);
@@ -1547,9 +1699,53 @@ def render_html(payload):
         img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(xml);
       }};
 
+      syncWeekControls();
       renderRRG();
       renderAllocator();
       renderTable();
+
+      (function initWeeklySync() {{
+        var badge = document.getElementById("auto-sync-badge");
+        var btn = document.getElementById("btn-manual-refresh");
+        var isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+        var lastStamp = (RRG && (RRG.generated_utc || RRG.scan_date_cet)) || "";
+
+        function reloadFresh() {{
+          var u = new URL(window.location.href);
+          u.searchParams.set("t", String(Date.now()));
+          window.location.replace(u.toString());
+        }}
+
+        if (!isHttp && badge) {{
+          badge.textContent = "Cập nhật tuần (Local)";
+        }} else if (badge) {{
+          badge.textContent = "Cập nhật tuần: T7 08:00 CET";
+        }}
+
+        if (btn) {{
+          btn.addEventListener("click", function () {{
+            if (!isHttp) {{
+              window.location.reload();
+              return;
+            }}
+            btn.disabled = true;
+            btn.textContent = "Đang tải...";
+            fetch("../data/rrg_latest.json?t=" + Date.now(), {{ cache: "no-store" }})
+              .then(function (r) {{ return r.ok ? r.json() : null; }})
+              .then(function (d) {{
+                var remoteStamp = d ? (d.generated_utc || d.scan_date_cet || "") : "";
+                if (remoteStamp && lastStamp && remoteStamp !== lastStamp) {{
+                  reloadFresh();
+                  return;
+                }}
+                reloadFresh();
+              }})
+              .catch(function () {{
+                reloadFresh();
+              }});
+          }});
+        }}
+      }})();
     }})();
   </script>
   <!-- CHATBOT_WIDGET_START -->
@@ -1581,11 +1777,18 @@ def main():
     us_rows, spy_meta = analyze_universe(US_UNIVERSE, "SPY", "US", close_df, high_df, low_df, scan_date_iso)
     nordic_rows, omx_meta = analyze_universe(NORDIC_UNIVERSE, "^OMX", "Nordic", close_df, high_df, low_df, scan_date_iso)
 
-    sgov_s = close_df["SGOV"].dropna()
+    sgov_s = close_df["SGOV"].dropna() if "SGOV" in close_df.columns else pd.Series(dtype=float)
+    if sgov_s.empty:
+        try:
+            sgov_hist = yf.Ticker("SGOV").history(period="2y", interval="1wk", auto_adjust=True)
+            if not sgov_hist.empty and "Close" in sgov_hist:
+                sgov_s = sgov_hist["Close"].dropna()
+        except Exception:
+            pass
     cash_bench = {
         "ticker": "SGOV",
-        "price": round(float(sgov_s.iloc[-1]), 2),
-        "ret_12w": pct_ret(sgov_s, 12),
+        "price": round(float(sgov_s.iloc[-1]), 2) if not sgov_s.empty else 100.40,
+        "ret_12w": pct_ret(sgov_s, 12) if len(sgov_s) > 12 else 0.0,
     }
 
     tier2_map = load_tier2_library_leaders(us_rows, nordic_rows)

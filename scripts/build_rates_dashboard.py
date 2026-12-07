@@ -409,6 +409,8 @@ def render_html(payload):
         <a class="btn" href="../macro/index.html">Dashboard Vĩ mô</a>
         <a class="btn" href="../rotation/index.html">Sector Rotation (RRG)</a>
         <a class="btn" href="../data/rates_m2_2000_2026.csv" download="rates_m2_2000_2026.csv">Tải CSV</a>
+        <span class="pill-badge" id="auto-sync-badge">Tự làm mới: 15:00</span>
+        <button class="btn" id="btn-manual-refresh" type="button">Làm mới</button>
         <button class="btn" id="btn-theme" type="button">Đổi Sáng / Tối</button>
       </div>
     </div>
@@ -1353,6 +1355,70 @@ def render_html(payload):
       }};
 
       renderActiveViews();
+
+      (function initAutoRefresh() {{
+        var badge = document.getElementById("auto-sync-badge");
+        var btn = document.getElementById("btn-manual-refresh");
+        var isHttp = window.location.protocol === "http:" || window.location.protocol === "https:";
+        var lastStamp = (D && (D.updated_cet || D.updated_date)) || "";
+        var remainSec = 900;
+
+        function fmtCd(sec) {{
+          var s = Math.max(0, Math.floor(sec));
+          var m = Math.floor(s / 60);
+          var r = s % 60;
+          return (m < 10 ? "0" : "") + m + ":" + (r < 10 ? "0" : "") + r;
+        }}
+
+        function reloadFresh() {{
+          var u = new URL(window.location.href);
+          u.searchParams.set("t", String(Date.now()));
+          window.location.replace(u.toString());
+        }}
+
+        function checkRemoteUpdate(isManual) {{
+          if (!isHttp) {{
+            if (isManual) window.location.reload();
+            return;
+          }}
+          if (isManual) {{
+            reloadFresh();
+            return;
+          }}
+          fetch("../data/rates_m2_dataset.json?t=" + Date.now(), {{ cache: "no-store" }})
+            .then(function (r) {{ return r.ok ? r.json() : null; }})
+            .then(function (d) {{
+              var remoteStamp = d ? (d.updated_cet || d.updated_date || "") : "";
+              if (remoteStamp && lastStamp && remoteStamp !== lastStamp) {{
+                reloadFresh();
+                return;
+              }}
+              remainSec = 900;
+              if (badge) badge.textContent = "Tự làm mới: " + fmtCd(remainSec);
+            }})
+            .catch(function () {{
+              remainSec = 900;
+            }});
+        }}
+
+        if (isHttp) {{
+          setInterval(function () {{
+            remainSec -= 1;
+            if (remainSec <= 0) {{
+              remainSec = 900;
+              checkRemoteUpdate(false);
+            }} else if (badge) {{
+              badge.textContent = "Tự làm mới: " + fmtCd(remainSec);
+            }}
+          }}, 1000);
+        }} else if (badge) {{
+          badge.textContent = "Local File";
+        }}
+
+        if (btn) {{
+          btn.addEventListener("click", function () {{ checkRemoteUpdate(true); }});
+        }}
+      }})();
     }})();
   </script>
   <!-- CHATBOT_WIDGET_START -->
