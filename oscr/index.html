@@ -685,13 +685,13 @@
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
-      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">08/12/2026 21:59 CET</span></div>
-      <div class="mpb-sub" id="mpb-session">15:59 EST · Đóng cửa NYSE</div>
+      <div class="mpb-v"><span class="mpb-dot" id="mpb-dot"></span><span id="mpb-time-cet">08/12/2026 22:00 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">16:00 EST · Đóng cửa NYSE</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
       <div class="mpb-v" id="mpb-52w">$10,69 - $38,50</div>
-      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 08/12/2026 22:02 CET · Yahoo Finance (v8/finance/chart)</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 08/12/2026 22:17 CET · Yahoo Finance (v8/finance/chart)</div>
     </div>
     <div class="mpb-cell">
       <div class="mpb-k">Mốc giá nền lập BCTC</div>
@@ -1965,7 +1965,7 @@
 
     /* DIAGRAM 1: SANKEY Q3/2026 + PMPM UNIT ECONOMICS */
     function renderD1(T) {
-      const W = 1080, H = 500;
+      const W = 1080, H = 535;
       let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">OSCAR HEALTH Q3/2026 - DÒNG CHẢY DOANH THU ($5,14B) &amp; KINH TẾ ĐƠN VỊ (PMPM)</text>`;
       out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">2.691.885 hội viên (+27% YoY | ~8,08M member-months) · Combined Ratio 98,0% (-800 bps) · Adj. EBITDA +$206,9M</text>`;
 
@@ -2009,7 +2009,7 @@
         yDst += hDst + 14;
       });
 
-      const by = 418;
+      const by = 454;
       const boxes = [
         { t: "KINH TẾ ĐƠN VỊ PMPM (Q3/26)", v: "$636 → $102 GP → $22 EBIT", s: "Biên gộp y tế $102/người/tháng trừ $89 SG&A", col: T.c1 },
         { t: "ADJUSTED EBITDA Q3/26", v: "+$206,9M", s: "Đảo chiều +$308,4M so với Q3/2025 (-$101,5M)", col: T.c6 },
@@ -2898,7 +2898,7 @@
 <!-- MARKET_PRICE_JS_START -->
 <script>
 (function () {
-  var fallback = {"key": "oscr", "fetchedAtCET": "08/12/2026 22:02 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "oscr", "ticker": "OSCR", "symbol": "OSCR", "exchange": "NYSE", "currency": "USD", "price": 25.12, "prevClose": 24.54, "changeAbs": 0.58, "changePct": 2.36, "quoteEpoch": 1796763596, "quoteTimeCET": "08/12/2026 21:59 CET", "quoteTimeLocal": "08/12/2026 15:59 EST", "quoteHourLocal": "15:59 EST", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 10.69, "week52High": 38.5, "basePrice": 27.2, "baseDate": "01/12/2026", "baseLabel": "01/12", "vsBasePct": -7.65}, "googl": null, "abbn": null};
+  var fallback = {"key": "oscr", "fetchedAtCET": "08/12/2026 22:17 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "oscr", "ticker": "OSCR", "symbol": "OSCR", "exchange": "NYSE", "currency": "USD", "price": 25.12, "prevClose": 24.54, "changeAbs": 0.58, "changePct": 2.36, "quoteEpoch": 1796763602, "quoteTimeCET": "08/12/2026 22:00 CET", "quoteTimeLocal": "08/12/2026 16:00 EST", "quoteHourLocal": "16:00 EST", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 10.69, "week52High": 38.5, "basePrice": 27.2, "baseDate": "01/12/2026", "baseLabel": "01/12", "vsBasePct": -7.65}, "googl": null, "abbn": null};
   function fmtVi(num, dec) {
     return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
@@ -2970,6 +2970,11 @@
 
 <style>@media print{#hub-back-link{display:none!important;}}</style>
 <a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+<!-- SANKEY_8Q_START -->
+<link rel="stylesheet" href="../assets/sankey_8q.css?v=1" />
+<script type="application/json" id="sankey-8q-data">{"slug": "oscr", "symbol": "OSCR", "finCur": "USD", "source": "stockanalysis", "updatedCET": "08/12/2026 22:14 CET", "quarterCount": 8, "ttm": {"label": "TTM (4Q)", "date": "2026-09-30", "mode": "bank", "segSource": "quarterly", "revB": 17.4719, "gpB": null, "cogsB": null, "opexB": 16.535, "ebitB": 0.937, "niB": 0.8555, "taxOtherB": 0.0815, "fcfB": 4.1417, "eps": 2.407, "gmPct": null, "omPct": 5.4, "nmPct": 4.9, "fcfPct": 23.7, "revYoyPct": 54.8, "revQoqPct": null, "ebitYoyPct": 545.5, "niYoyPct": 450.5, "gmYoyBps": null, "omYoyBps": 726, "nmYoyBps": 706, "segments": [{"name": "Net Premium", "valB": 17.1588, "pct": "98,2%", "yoy": ""}, {"name": "Investment Income", "valB": 0.286, "pct": "1,6%", "yoy": ""}, {"name": "Services and Other", "valB": 0.0271, "pct": "0,2%", "yoy": ""}]}, "quarters": [{"label": "Q3 2026", "date": "2026-09-30", "mode": "bank", "segSource": "quarterly", "revB": 5.1393, "gpB": null, "cogsB": null, "opexB": 4.9613, "ebitB": 0.178, "niB": 0.1673, "taxOtherB": 0.0107, "fcfB": -1.2119, "eps": 0.49, "gmPct": null, "omPct": 3.5, "nmPct": 3.3, "fcfPct": -23.6, "revYoyPct": 72.1, "revQoqPct": 5.3, "ebitYoyPct": 237.7, "niYoyPct": 221.7, "gmYoyBps": null, "omYoyBps": 783, "nmYoyBps": 790, "segments": [{"name": "Net Premium", "valB": 5.042, "pct": "98,1%", "yoy": "+72,4%"}, {"name": "Investment Income", "valB": 0.091, "pct": "1,8%", "yoy": "+71,0%"}, {"name": "Services and Other", "valB": 0.0063, "pct": "0,1%", "yoy": "-28,5%"}]}, {"label": "Q2 2026", "date": "2026-06-30", "mode": "bank", "segSource": "quarterly", "revB": 4.8802, "gpB": null, "cogsB": null, "opexB": 4.4916, "ebitB": 0.3886, "niB": 0.3618, "taxOtherB": 0.0268, "fcfB": 2.0806, "eps": 1.096, "gmPct": null, "omPct": 8.0, "nmPct": 7.4, "fcfPct": 42.6, "revYoyPct": 70.4, "revQoqPct": 5.0, "ebitYoyPct": 268.6, "niYoyPct": 258.4, "gmYoyBps": null, "omYoyBps": 1605, "nmYoyBps": 1537, "segments": [{"name": "Net Premium", "valB": 4.7893, "pct": "98,1%", "yoy": "+70,8%"}, {"name": "Investment Income", "valB": 0.0848, "pct": "1,7%", "yoy": "+57,0%"}, {"name": "Services and Other", "valB": 0.0061, "pct": "0,1%", "yoy": "-6,2%"}]}, {"label": "Q1 2026", "date": "2026-03-31", "mode": "bank", "segSource": "quarterly", "revB": 4.6472, "gpB": null, "cogsB": null, "opexB": 3.9431, "ebitB": 0.7041, "niB": 0.679, "taxOtherB": 0.0251, "fcfB": 2.6102, "eps": 2.07, "gmPct": null, "omPct": 15.2, "nmPct": 14.6, "fcfPct": 56.2, "revYoyPct": 52.6, "revQoqPct": 65.7, "ebitYoyPct": 137.0, "niYoyPct": 146.7, "gmYoyBps": null, "omYoyBps": 545, "nmYoyBps": 556, "segments": [{"name": "Net Premium", "valB": 4.5809, "pct": "98,6%", "yoy": "+52,9%"}, {"name": "Investment Income", "valB": 0.0606, "pct": "1,3%", "yoy": "+31,4%"}, {"name": "Services and Other", "valB": 0.0057, "pct": "0,1%", "yoy": "+32,1%"}]}, {"label": "Q4 2025", "date": "2025-12-31", "mode": "bank", "segSource": "quarterly", "revB": 2.8052, "gpB": null, "cogsB": null, "opexB": 3.139, "ebitB": -0.3337, "niB": -0.3526, "taxOtherB": 0.0189, "fcfB": 0.6628, "eps": -1.25, "gmPct": null, "omPct": -11.9, "nmPct": -12.6, "fcfPct": 23.6, "revYoyPct": 17.3, "revQoqPct": -6.1, "ebitYoyPct": -125.9, "niYoyPct": -129.6, "gmYoyBps": null, "omYoyBps": -573, "nmYoyBps": -618, "segments": [{"name": "Net Premium", "valB": 2.7467, "pct": "97,9%", "yoy": "+17,1%"}, {"name": "Investment Income", "valB": 0.0496, "pct": "1,8%", "yoy": "+16,9%"}, {"name": "Services and Other", "valB": 0.009, "pct": "0,3%", "yoy": "+86,3%"}]}, {"label": "Q3 2025", "date": "2025-09-30", "mode": "bank", "segSource": "quarterly", "revB": 2.986, "gpB": null, "cogsB": null, "opexB": 3.1152, "ebitB": -0.1293, "niB": -0.1374, "taxOtherB": 0.0082, "fcfB": -0.9737, "eps": -0.53, "gmPct": null, "omPct": -4.3, "nmPct": -4.6, "fcfPct": -32.6, "revYoyPct": 23.2, "revQoqPct": 4.3, "ebitYoyPct": -167.2, "niYoyPct": -151.8, "gmYoyBps": null, "omYoyBps": -230, "nmYoyBps": -235, "segments": [{"name": "Net Premium", "valB": 2.924, "pct": "97,9%", "yoy": "+23,5%"}, {"name": "Investment Income", "valB": 0.0532, "pct": "1,8%", "yoy": "+5,7%"}, {"name": "Services and Other", "valB": 0.0088, "pct": "0,3%", "yoy": "+79,6%"}]}, {"label": "Q2 2025", "date": "2025-06-30", "mode": "bank", "segSource": "quarterly", "revB": 2.8639, "gpB": null, "cogsB": null, "opexB": 3.0944, "ebitB": -0.2305, "niB": -0.2284, "taxOtherB": -0.0021, "fcfB": 0.4998, "eps": -0.894, "gmPct": null, "omPct": -8.0, "nmPct": -8.0, "fcfPct": 17.5, "revYoyPct": 29.0, "revQoqPct": -6.0, "ebitYoyPct": -439.9, "niYoyPct": -506.3, "gmYoyBps": null, "omYoyBps": -1106, "nmYoyBps": -1053, "segments": [{"name": "Net Premium", "valB": 2.8034, "pct": "97,9%", "yoy": "+29,5%"}, {"name": "Investment Income", "valB": 0.054, "pct": "1,9%", "yoy": "+8,0%"}, {"name": "Services and Other", "valB": 0.0065, "pct": "0,2%", "yoy": "+24,2%"}]}, {"label": "Q1 2025", "date": "2025-03-31", "mode": "bank", "segSource": "quarterly", "revB": 3.0463, "gpB": null, "cogsB": null, "opexB": 2.7491, "ebitB": 0.2971, "niB": 0.2753, "taxOtherB": 0.0219, "fcfB": 0.8695, "eps": 0.918, "gmPct": null, "omPct": 9.8, "nmPct": 9.0, "fcfPct": 28.5, "revYoyPct": 42.2, "revQoqPct": 27.3, "ebitYoyPct": 60.1, "niYoyPct": 55.2, "gmYoyBps": null, "omYoyBps": 114, "nmYoyBps": 72, "segments": [{"name": "Net Premium", "valB": 2.9958, "pct": "98,3%", "yoy": "+43,1%"}, {"name": "Investment Income", "valB": 0.0461, "pct": "1,5%", "yoy": "+7,3%"}, {"name": "Services and Other", "valB": 0.0043, "pct": "0,1%", "yoy": "-23,1%"}]}, {"label": "Q4 2024", "date": "2024-12-31", "mode": "bank", "segSource": "quarterly", "revB": 2.3924, "gpB": null, "cogsB": null, "opexB": 2.5402, "ebitB": -0.1477, "niB": -0.1535, "taxOtherB": 0.0058, "fcfB": 0.34, "eps": -0.684, "gmPct": null, "omPct": -6.2, "nmPct": -6.4, "fcfPct": 14.2, "revYoyPct": 67.1, "revQoqPct": -1.3, "ebitYoyPct": -1.5, "niYoyPct": -2.3, "gmYoyBps": null, "omYoyBps": 396, "nmYoyBps": 408, "segments": [{"name": "Net Premium", "valB": 2.3452, "pct": "98,0%", "yoy": "+68,7%"}, {"name": "Investment Income", "valB": 0.0424, "pct": "1,8%", "yoy": "+19,4%"}, {"name": "Services and Other", "valB": 0.0048, "pct": "0,2%", "yoy": "-15,9%"}]}]}</script>
+<script src="../assets/sankey_8q.js?v=1" data-slug="oscr" defer></script>
+<!-- SANKEY_8Q_END -->
 <!-- CHATBOT_WIDGET_START -->
 <link rel="stylesheet" href="../assets/chatbot.css?v=1" />
 <script src="../assets/chatbot.js?v=1" data-root=".." data-slug="oscr" defer></script>

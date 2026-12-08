@@ -2488,12 +2488,26 @@ def render_one(slug, live_prices=None, peer_catalog=None):
 
 <style>@media print{{#hub-back-link{{display:none!important;}}}}</style>
 <a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
-<!-- CHATBOT_WIDGET_START -->
+__SANKEY_8Q_BLOCK__<!-- CHATBOT_WIDGET_START -->
 <link rel="stylesheet" href="../assets/chatbot.css?v=1" />
 <script src="../assets/chatbot.js?v=1" data-root=".." data-slug="{esc(slug)}" defer></script>
 <!-- CHATBOT_WIDGET_END -->
 </body>
 </html>"""
+
+    s8q_path = ROOT / "data" / "sankey_8q" / f"{slug}.json"
+    if s8q_path.exists():
+        s8q_payload = s8q_path.read_text(encoding="utf-8").replace("</", "<\\/")
+        s8q_block = (
+            "<!-- SANKEY_8Q_START -->\n"
+            '<link rel="stylesheet" href="../assets/sankey_8q.css?v=1" />\n'
+            f'<script type="application/json" id="sankey-8q-data">{s8q_payload}</script>\n'
+            f'<script src="../assets/sankey_8q.js?v=1" data-slug="{esc(slug)}" defer></script>\n'
+            "<!-- SANKEY_8Q_END -->\n"
+        )
+    else:
+        s8q_block = ""
+    html_doc = html_doc.replace("__SANKEY_8Q_BLOCK__", s8q_block)
 
     out_dir = ROOT / slug
     out_dir.mkdir(parents=True, exist_ok=True)
