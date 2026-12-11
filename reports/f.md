@@ -1,6 +1,6 @@
 # Ford Motor Co. (F) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$11,74 (04/12/2026 17:01 CET) | **Vốn hóa:** \$44,58B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe thương mại (Ford Pro), Xe động cơ đốt trong/Hybrid (Ford Blue), EV (Model e) & Ford Credit | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$11,67 (11/12/2026 22:03 CET) | **Vốn hóa:** \$44,58B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe thương mại (Ford Pro), Xe động cơ đốt trong/Hybrid (Ford Blue), EV (Model e) & Ford Credit | **Lynch:** Turnaround
 
 *Mảng xe thương mại Ford Pro (Q3 EBIT \$1,7 tỷ, guidance FY26 ~\$7 tỷ) là viên ngọc quý tài trợ cho tỷ suất cổ tức 5,23%, nhưng cổ phiếu đã trượt sát đáy 52 tuần (\$11,17) do cú sốc triệu hồi 704.152 xe Escape/Bronco Sport ngày 03/12/2026, khoản lỗ Model e ~\$4 tỷ/năm, FCF TTM âm -\$6,19 tỷ và khối nợ hợp nhất \$165,4 tỷ.*
 
@@ -84,14 +84,14 @@ Theo kỷ luật Section 9, nhà đầu tư theo dõi Ford bắt buộc phải k
 - **FY2028E (Base):** Doanh thu \$193,76B (+1,8%) | Biên EBIT 9,1% | LN ròng \$14,46B | EPS \$3,58 | FCF/cp \$3,22
 - **FY2029E (Base):** Doanh thu \$197,25B (+1,8%) | Biên EBIT 11,6% | LN ròng \$18,68B | EPS \$4,55 | FCF/cp \$4,10
 - **FY2030E (Base):** Doanh thu \$200,80B (+1,8%) | Biên EBIT 14,0% | LN ròng \$23,05B | EPS \$5,54 | FCF/cp \$4,98
-- **Định giá Ngược 2030 tại \$11,74:** Cần giá 2030 đạt \$17,19 (P/E 8,0x, EPS \$2,15, LN \$8,95B vs Base \$23,05B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 39% mức dự phóng Base Case (\$23,05B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$11,67:** Cần giá 2030 đạt \$17,09 (P/E 8,0x, EPS \$2,14, LN \$8,89B vs Base \$23,05B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 39% mức dự phóng Base Case (\$23,05B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Phục hồi (Ford Pro giữ nhịp & Giảm lỗ EV) (EBIT 4,2%):** Giá hợp lý \$13,04 (+16,8%) - Doanh thu tăng +1,8% lên \$190,34 tỷ, biên EBIT hồi phục về 4,2% (NOPAT \$6,56B sau thuế 18%), bội số P/E trên NOPAT 7,8x (tách biệt nợ tự thanh khoản của Ford Credit) trên 3.922,37M cp.
 - **Tầng 2 - Sốc Chi phí Triệu hồi Kéo dài & Biên Model e Chậm cải thiện (EBIT 2,8%):** Giá hợp lý \$8,52 (-23,7%) - Doanh thu giảm -2,7% về \$182,00 tỷ; trích lập bảo hành mới và giảm giá xe giữ biên EBIT ở 2,8% (NOPAT \$4,18B), bội số P/E trên NOPAT 8,0x.
 - **Tầng 3 - Suy thoái Kinh tế Mỹ, Tín dụng Ford Credit & Cắt Cổ tức (EBIT 1,8%):** Giá hợp lý \$5,59 (-50,0%) - Doanh số Ford Pro và Ford Blue sụt giảm đẩy doanh thu về \$165,00 tỷ (-11,7% vs TTM), biên EBIT co về 1,8% (NOPAT \$2,44B) kèm nợ xấu Ford Credit tăng; bội số P/E trên NOPAT 9,0x.
-- **Bear Case (30%):** \$8,50 (-27,6%) - Chi phí bảo hành từ các đợt triệu hồi mới (như 700K Bronco/Escape) tiếp tục kéo lùi biên lợi nhuận, thua lỗ EV Model e kéo dài sang quá trình ra mắt dòng xe \$28K và kinh tế Mỹ hạ nhiệt khiến Ford buộc phải cắt giảm cổ tức để bảo vệ bảng cân đối.
-- **Base Case (50%):** \$13,00 (+10,7%) - Mảng xe thương mại Ford Pro giữ vững phong độ bù đắp thua lỗ Model e thu hẹp dần; vấn đề triệu hồi được kiểm soát phần nào giúp biên EBIT hồi phục về ~4,0% và duy trì cổ tức 5,2%. Thị trường định giá lại Ford lên ~7,0x Forward P/E, tiệm cận vùng \$13 - \$14.
-- **Bull Case (20%):** \$16,50 (+40,5%) - Tái cấu trúc chất lượng thành công giúp tiết kiệm 1,5 - 2,0 tỷ USD chi phí bảo hành mỗi năm, nền tảng EV giá hợp lý cắt giảm một nửa thua lỗ Model e và Ford Pro mở rộng định giá, kéo cổ phiếu trở lại gần đỉnh 52 tuần (\$17,78).
-- **Weighted EV:** \$12,35 (+5,2%) | **R:R:** 0,39x
+- **Bear Case (30%):** \$8,50 (-27,2%) - Chi phí bảo hành từ các đợt triệu hồi mới (như 700K Bronco/Escape) tiếp tục kéo lùi biên lợi nhuận, thua lỗ EV Model e kéo dài sang quá trình ra mắt dòng xe \$28K và kinh tế Mỹ hạ nhiệt khiến Ford buộc phải cắt giảm cổ tức để bảo vệ bảng cân đối.
+- **Base Case (50%):** \$13,00 (+11,4%) - Mảng xe thương mại Ford Pro giữ vững phong độ bù đắp thua lỗ Model e thu hẹp dần; vấn đề triệu hồi được kiểm soát phần nào giúp biên EBIT hồi phục về ~4,0% và duy trì cổ tức 5,2%. Thị trường định giá lại Ford lên ~7,0x Forward P/E, tiệm cận vùng \$13 - \$14.
+- **Bull Case (20%):** \$16,50 (+41,4%) - Tái cấu trúc chất lượng thành công giúp tiết kiệm 1,5 - 2,0 tỷ USD chi phí bảo hành mỗi năm, nền tảng EV giá hợp lý cắt giảm một nửa thua lỗ Model e và Ford Pro mở rộng định giá, kéo cổ phiếu trở lại gần đỉnh 52 tuần (\$17,78).
+- **Weighted EV:** \$12,35 (+5,8%) | **R:R:** 0,42x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,2/10) & Phản đề Munger
 

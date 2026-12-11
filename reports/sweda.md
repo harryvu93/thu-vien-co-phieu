@@ -1,6 +1,6 @@
 # Swedbank AB (SWEDa) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 410,00 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 461,17B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Bán lẻ & Tiết kiệm Thụy Điển - Baltic (Swedish Retail, Mortgage & Baltic Banking) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 402,40 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 461,17B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Bán lẻ & Tiết kiệm Thụy Điển - Baltic (Swedish Retail, Mortgage & Baltic Banking) | **Lynch:** Stalwart
 
 *Cỗ máy bán lẻ Thụy Điển - Baltic đạt RoE Q3/2026 tới 15,6% (C/I 41%, CET1 17,2%) và khép lại án điều tra AML từ DOJ Mỹ (01/2026) không bị phạt, trả cổ tức kỷ lục 29,80 SEK/CP năm 2026, nhưng thị giá 410,40 SEK (P/B 2,14x, Forward P/E 16,13x) sát đỉnh 52W không còn biên an toàn.*
 
@@ -84,14 +84,14 @@ Ban điều hành giàu kinh nghiệm do Chủ tịch kiêm CEO Jens Henriksson 
 - **FY2028E (Base):** Doanh thu 72,71B SEK (+1,7%) | Biên EBIT 53,0% | LN ròng 30,06B SEK | EPS 25,97 SEK | FCF/cp 23,37 SEK
 - **FY2029E (Base):** Doanh thu 74,02B SEK (+1,8%) | Biên EBIT 52,0% | LN ròng 30,02B SEK | EPS 25,55 SEK | FCF/cp 23,00 SEK
 - **FY2030E (Base):** Doanh thu 75,42B SEK (+1,9%) | Biên EBIT 51,0% | LN ròng 30,00B SEK | EPS 25,16 SEK | FCF/cp 22,64 SEK
-- **Định giá Ngược 2030 tại 410,00 SEK:** Cần giá 2030 đạt 600,28 SEK (P/E 13,8x, EPS 43,50 SEK, LN 51,88B SEK vs Base 30,00B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 402,40 SEK:** Cần giá 2030 đạt 589,15 SEK (P/E 13,8x, EPS 42,69 SEK, LN 50,92B SEK vs Base 30,00B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 55,0%):** Giá hợp lý 409,05 SEK (-0,3%) - Doanh thu FY27E tăng nhẹ +1,5% lên 71,43B SEK; biên EBIT giữ ổn định 55,0% (thuế 22%, NOPAT 30,64B SEK); P/E mục tiêu 15,0x trên 1.123,7M CP, net_cash_b = 0.
 - **Tầng 2 - Hết Hoàn nhập Dự phòng & Nén NIM (EBIT 48,0%):** Giá hợp lý 326,10 SEK (-20,5%) - Lãi suất Riksbank giảm sâu làm doanh thu lùi -4,1% về 67,50B SEK; chi phí tín dụng quay lại mức chuẩn 15 bps kéo biên EBIT về 48,0% (NOPAT 25,27B SEK); P/E nén nhẹ về 14,5x.
 - **Tầng 3 - Sốc BĐS Thương mại (CRE) & Căng thẳng Baltic (EBIT 40,0%):** Giá hợp lý 253,65 SEK (-38,2%) - Suy thoái khu vực Bắc Âu - Baltic đẩy doanh thu về 63,00B SEK (-10,5%) và trích lập dự phòng CRE tăng mạnh ép biên EBIT còn 40,0% (NOPAT 19,66B SEK); bội số 14,5x.
-- **Bear Case (25%):** 325,00 SEK (-20,7%) - Riksbank và ECB cắt giảm lãi suất sâu hơn dự kiến làm NIM thu hẹp nhanh; khi không còn các khoản hoàn nhập dự phòng một lần như Q3/2026, nợ xấu mảng BĐS thương mại (CRE) hoặc Baltic tăng buộc trích lập dự phòng trở lại. P/B nén từ 2,14x về ~1,65x (~12,5x EPS chuẩn hóa).
-- **Base Case (50%):** 425,00 SEK (+3,7%) - Kinh tế Thụy Điển và Baltic phục hồi chậm giúp tăng trưởng tín dụng thế chấp đạt +2% - +3%; thu nhập phí quản lý tài sản và thẻ bù đắp phần nào áp lực NIM, giữ ROE quanh 13,5% - 14,0%. Cổ phiếu dao động quanh 2,0x - 2,1x P/B (~15,5x - 16,0x Forward EPS), sát mục tiêu đồng thuận Phố Wall (417,63 SEK).
-- **Bull Case (25%):** 485,00 SEK (+18,3%) - Thị trường nhà ở Thụy Điển sôi động trở lại mạnh mẽ, kinh tế Baltic tăng tốc đẩy tăng trưởng tín dụng và phí dịch vụ, trong khi nợ xấu tiếp tục gần bằng không. Bộ đệm CET1 dồi dào mở đường cho cổ tức đặc biệt hoặc mua lại cổ phiếu quỹ, đưa định giá lên ~18,0x Forward EPS (~2,4x P/B).
-- **Weighted EV:** 415,00 SEK (+1,2%) | **R:R:** 0,18x
+- **Bear Case (25%):** 325,00 SEK (-19,2%) - Riksbank và ECB cắt giảm lãi suất sâu hơn dự kiến làm NIM thu hẹp nhanh; khi không còn các khoản hoàn nhập dự phòng một lần như Q3/2026, nợ xấu mảng BĐS thương mại (CRE) hoặc Baltic tăng buộc trích lập dự phòng trở lại. P/B nén từ 2,14x về ~1,65x (~12,5x EPS chuẩn hóa).
+- **Base Case (50%):** 425,00 SEK (+5,6%) - Kinh tế Thụy Điển và Baltic phục hồi chậm giúp tăng trưởng tín dụng thế chấp đạt +2% - +3%; thu nhập phí quản lý tài sản và thẻ bù đắp phần nào áp lực NIM, giữ ROE quanh 13,5% - 14,0%. Cổ phiếu dao động quanh 2,0x - 2,1x P/B (~15,5x - 16,0x Forward EPS), sát mục tiêu đồng thuận Phố Wall (417,63 SEK).
+- **Bull Case (25%):** 485,00 SEK (+20,5%) - Thị trường nhà ở Thụy Điển sôi động trở lại mạnh mẽ, kinh tế Baltic tăng tốc đẩy tăng trưởng tín dụng và phí dịch vụ, trong khi nợ xấu tiếp tục gần bằng không. Bộ đệm CET1 dồi dào mở đường cho cổ tức đặc biệt hoặc mua lại cổ phiếu quỹ, đưa định giá lên ~18,0x Forward EPS (~2,4x P/B).
+- **Weighted EV:** 415,00 SEK (+3,1%) | **R:R:** 0,29x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

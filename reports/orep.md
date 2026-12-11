@@ -1,6 +1,6 @@
 # L'Oréal S.A. (OREP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €465,70 (04/12/2026 16:46 CET) | **Vốn hóa:** 243,83B EUR | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Mỹ phẩm Cao cấp, Dược mỹ phẩm & Chăm sóc Cá nhân Toàn cầu (Global Beauty, Luxe & Dermatological Cosmetics) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** €461,25 (11/12/2026 17:35 CET) | **Vốn hóa:** 243,83B EUR | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Mỹ phẩm Cao cấp, Dược mỹ phẩm & Chăm sóc Cá nhân Toàn cầu (Global Beauty, Luxe & Dermatological Cosmetics) | **Lynch:** Stalwart
 
 *Gã khổng lồ mỹ phẩm số 1 thế giới sở hữu biên gộp 74,38% và động cơ tăng trưởng Dược mỹ phẩm vượt trội đang giao dịch tại 457,20 EUR (sát đỉnh 52 tuần 463,15 EUR, P/E 38,8x); định giá cao cấp hiện tại đã phản ánh phần lớn kỳ vọng AI Beauty Tech trong khi tăng trưởng doanh thu TTM chỉ đạt 5,8% do lực cản từ Bắc Á và bán lẻ du lịch Trung Quốc.*
 
@@ -84,14 +84,14 @@ Bộ máy lãnh đạo cấp cao của L'Oréal có tính kế thừa nội bộ
 - **FY2028E (Base):** Doanh thu 50,09B EUR (+4,8%) | Biên EBIT 20,5% | LN ròng 7,70B EUR | EPS €14,88 | FCF/cp €13,40
 - **FY2029E (Base):** Doanh thu 52,20B EUR (+4,2%) | Biên EBIT 20,5% | LN ròng 8,03B EUR | EPS €15,75 | FCF/cp €14,17
 - **FY2030E (Base):** Doanh thu 54,11B EUR (+3,7%) | Biên EBIT 20,5% | LN ròng 8,32B EUR | EPS €16,57 | FCF/cp €14,91
-- **Định giá Ngược 2030 tại €465,70:** Cần giá 2030 đạt €681,83 (P/E 26,7x, EPS €25,56, LN 12,83B EUR vs Base 8,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +54% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €461,25:** Cần giá 2030 đạt €675,32 (P/E 26,7x, EPS €25,31, LN 12,71B EUR vs Base 8,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa 2027E (Đà tăng tốc Q3/26) (EBIT 20,8%):** Giá hợp lý 461,37 EUR (+0,9%) - Doanh thu tăng +6,0% lên 48,07 tỷ EUR; biên EBIT giữ 20,8% (NOPAT 7.50 tỷ EUR); EV/NOPAT 34,5x trừ 12,66 tỷ EUR nợ ròng trên 533.31M CP.
 - **Tầng 2 - Sốc Bắc Á Đình trệ & Nén Bội số Chất lượng (-15% EBIT) (EBIT 18,0%):** Giá hợp lý 343,61 EUR (-24,8%) - Doanh thu đi ngang tại 45,35 tỷ EUR do Travel Retail chững lại; biên EBIT lùi về 18,0% (NOPAT 6.12 tỷ EUR); EV/NOPAT nén về 32,0x trừ 12,66 tỷ EUR nợ ròng.
 - **Tầng 3 - Suy thoái Xa xỉ Toàn cầu & Xả Tồn kho (-30% EBIT) (EBIT 14,5%):** Giá hợp lý 204,24 EUR (-55,3%) - Suy thoái kéo doanh thu về 43,00 tỷ EUR (-5,2%), khuyến mãi kéo biên EBIT về 14,5% (NOPAT 4.68 tỷ EUR); EV/NOPAT về 26,0x trừ 12,66 tỷ EUR nợ ròng.
-- **Bear Case (25%):** €375,00 (-19,5%) - Tiêu dùng xa xỉ và kênh Travel Retail tại Bắc Á/Trung Quốc tiếp tục suy yếu kéo tăng trưởng doanh thu về mức 3% - 4%/năm, mảng Luxe tại Mỹ chịu áp lực cắt giảm chi phí, trong khi hàng tồn kho tăng nhanh buộc tăng khuyến mãi nhẹ. Bội số thị trường bị nén từ 29,9x về ~24x Forward P/E (gần mục tiêu thấp 360 EUR của Phố Wall).
-- **Base Case (50%):** €475,00 (+2,0%) - Mảng Dermatological Beauty và thị trường SAPMENA/châu Âu tiếp tục duy trì tăng trưởng doanh thu hợp nhất ở mức 5,5% - 6,5%/năm, biên EBIT giữ vững quanh 20,5% và dòng tiền tự do phục hồi về 7 tỷ EUR giúp giảm dần nợ ròng. Cổ phiếu giao dịch quanh 29x - 30x Forward P/E, nhích nhẹ trên mục tiêu trung vị 462,50 EUR của giới phân tích.
-- **Bull Case (25%):** €535,00 (+14,9%) - Kênh Travel Retail và thị trường Trung Quốc phục hồi rõ nét giúp tăng trưởng doanh thu bứt phá lên 8% - 9%/năm, kết hợp sáng kiến AI Beauty Tech tối ưu hóa chi phí marketing và nâng biên EBIT vượt 21,5%, thúc đẩy thị trường tái định giá vượt đỉnh mục tiêu 520 EUR của các ngân hàng đầu tư.
-- **Weighted EV:** €465,00 (-0,2%) | **R:R:** 0,10x
+- **Bear Case (25%):** €375,00 (-18,7%) - Tiêu dùng xa xỉ và kênh Travel Retail tại Bắc Á/Trung Quốc tiếp tục suy yếu kéo tăng trưởng doanh thu về mức 3% - 4%/năm, mảng Luxe tại Mỹ chịu áp lực cắt giảm chi phí, trong khi hàng tồn kho tăng nhanh buộc tăng khuyến mãi nhẹ. Bội số thị trường bị nén từ 29,9x về ~24x Forward P/E (gần mục tiêu thấp 360 EUR của Phố Wall).
+- **Base Case (50%):** €475,00 (+3,0%) - Mảng Dermatological Beauty và thị trường SAPMENA/châu Âu tiếp tục duy trì tăng trưởng doanh thu hợp nhất ở mức 5,5% - 6,5%/năm, biên EBIT giữ vững quanh 20,5% và dòng tiền tự do phục hồi về 7 tỷ EUR giúp giảm dần nợ ròng. Cổ phiếu giao dịch quanh 29x - 30x Forward P/E, nhích nhẹ trên mục tiêu trung vị 462,50 EUR của giới phân tích.
+- **Bull Case (25%):** €535,00 (+16,0%) - Kênh Travel Retail và thị trường Trung Quốc phục hồi rõ nét giúp tăng trưởng doanh thu bứt phá lên 8% - 9%/năm, kết hợp sáng kiến AI Beauty Tech tối ưu hóa chi phí marketing và nâng biên EBIT vượt 21,5%, thúc đẩy thị trường tái định giá vượt đỉnh mục tiêu 520 EUR của các ngân hàng đầu tư.
+- **Weighted EV:** €465,00 (+0,8%) | **R:R:** 0,16x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,9/10) & Phản đề Munger
 

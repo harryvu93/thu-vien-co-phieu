@@ -1,6 +1,6 @@
 # Norwegian Air Shuttle (NAS) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 13,49 NOK (04/12/2026 16:27 CET) | **Vốn hóa:** 13,96B NOK | **Ngành:** Hàng không | **Sub-sector:** Hàng không Giá rẻ Bắc Âu & Vận tải Khu vực PSO (Nordic Low-Cost Carrier & Regional PSO) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** 14,20 NOK (11/12/2026 16:25 CET) | **Vốn hóa:** 13,96B NOK | **Ngành:** Hàng không | **Sub-sector:** Hàng không Giá rẻ Bắc Âu & Vận tải Khu vực PSO (Nordic Low-Cost Carrier & Regional PSO) | **Lynch:** Cyclical
 
 *Hãng hàng không giá rẻ hàng đầu Bắc Âu giao dịch tại 13,29 NOK (Forward P/E 9,20x, cổ tức 6,12%) sau Q3/2026 bùng nổ EBIT 2.728 triệu NOK (biên 21,4%), tất toán xong trái phiếu Retained Claims Bonds và công bố thương vụ mua Nordic Leisure Travel Group (~7,94 tỷ SEK, phát hành thêm 300 triệu CP), đối diện 3/4 quý mùa đông thua lỗ.*
 
@@ -82,14 +82,14 @@ Khác với Ryanair bay thuần điểm - điểm chi phí siêu thấp khắp c
 - **FY2028E (Base):** Doanh thu 41,59B NOK (+3,6%) | Biên EBIT 5,8% | LN ròng 1,88B NOK | EPS 1,79 NOK | FCF/cp 1,61 NOK
 - **FY2029E (Base):** Doanh thu 42,88B NOK (+3,1%) | Biên EBIT 5,8% | LN ròng 1,94B NOK | EPS 1,85 NOK | FCF/cp 1,66 NOK
 - **FY2030E (Base):** Doanh thu 44,04B NOK (+2,7%) | Biên EBIT 5,8% | LN ròng 1,99B NOK | EPS 1,90 NOK | FCF/cp 1,71 NOK
-- **Định giá Ngược 2030 tại 13,49 NOK:** Cần giá 2030 đạt 19,75 NOK (P/E 8,7x, EPS 2,26 NOK, LN 2,37B NOK vs Base 1,99B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 14,20 NOK:** Cần giá 2030 đạt 20,79 NOK (P/E 8,7x, EPS 2,38 NOK, LN 2,50B NOK vs Base 1,99B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +25% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 5,4x, EBIT 5,8%) (EBIT 5,8%):** Giá hợp lý 14,38 NOK (+8,2%) - Doanh thu nền 38,59 tỷ NOK, biên EBIT chuẩn hóa 5,8% (2,24 tỷ NOK) cộng khấu hao ~1,68 tỷ NOK cho EBITDA 3,92 tỷ NOK; áp dụng EV/EBITDA 5,4x (21,17 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.
 - **Tầng 2 - Nén Biên Mùa hè & Pha loãng Chưa bù đắp (EV/EBITDA 5,4x, EBIT 4,0%) (EBIT 4,0%):** Giá hợp lý 10,32 NOK (-22,3%) - Doanh thu giảm -6% về 36,27 tỷ NOK, áp lực giá vé & xăng bay (hedge 30%) kéo biên EBIT về 4,0% (1,45 tỷ NOK EBIT, EBITDA 3,13 tỷ NOK); EV/EBITDA 5,4x (16,90 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.
 - **Tầng 3 - Suy thoái Bắc Âu + Trắc trở Tích hợp NLTG (EV/EBITDA 5,2x, EBIT 2,5%) (EBIT 2,5%):** Giá hợp lý 6,60 NOK (-50,3%) - Suy thoái kéo doanh thu giảm -15% về 32,80 tỷ NOK, biên EBIT tụt về 2,5% (0,82 tỷ NOK EBIT, EBITDA 2,50 tỷ NOK); EV/EBITDA 5,2x (13,00 tỷ NOK) trừ nợ ròng 6,06 tỷ NOK chia 1.050,73 triệu CP.
-- **Bear Case (25%):** 10,20 NOK (-24,4%) - Mùa hè năm tới cạnh tranh giá vé gay gắt tại Bắc Âu hoặc tiến độ giao máy bay Boeing bị trễ buộc NAS thuê ướt chi phí cao, trong khi đồng NOK yếu kéo chi phí nhiên liệu và thuê tàu bay tăng. Biên EBIT tụt xuống dưới 3,5%, công ty buộc cắt giảm cổ tức từ mức payout 96,39% và giá lùi về dưới vùng đáy 52 tuần / mục tiêu thấp 11,00 NOK.
-- **Base Case (50%):** 14,30 NOK (+6,0%) - Hợp nhất Widerøe phát huy ổn định mạng bay PSO, giúp doanh thu tăng ~4,5%/năm và biên EBIT chuẩn hóa quanh vùng 5,5% - 6,0% (cân bằng giữa mức 8,83% của FY25 và 4,32% TTM). Cổ phiếu giao dịch quanh 9,5x - 10,0x lợi nhuận dự phóng, tiệm cận mục tiêu trung bình 14,25 NOK (trung vị 14,50 NOK) của 6 chuyên gia.
-- **Bull Case (25%):** 17,80 NOK (+31,9%) - Giá nhiên liệu hàng không hạ nhiệt song song với đồng NOK mạnh lên, cộng hưởng tối đa hóa mạng lưới nối chuyến Norwegian - Widerøe giúp biên EBIT bật trở lại trên 8,0% như năm 2025 và dòng tiền tự do tăng mạnh để giảm nợ ròng, đưa giá tiệm cận đỉnh 52 tuần 18,08 NOK và mục tiêu cao nhất 17,50 NOK.
-- **Weighted EV:** 14,15 NOK (+4,9%) | **R:R:** 0,25x
+- **Bear Case (25%):** 10,20 NOK (-28,2%) - Mùa hè năm tới cạnh tranh giá vé gay gắt tại Bắc Âu hoặc tiến độ giao máy bay Boeing bị trễ buộc NAS thuê ướt chi phí cao, trong khi đồng NOK yếu kéo chi phí nhiên liệu và thuê tàu bay tăng. Biên EBIT tụt xuống dưới 3,5%, công ty buộc cắt giảm cổ tức từ mức payout 96,39% và giá lùi về dưới vùng đáy 52 tuần / mục tiêu thấp 11,00 NOK.
+- **Base Case (50%):** 14,30 NOK (+0,7%) - Hợp nhất Widerøe phát huy ổn định mạng bay PSO, giúp doanh thu tăng ~4,5%/năm và biên EBIT chuẩn hóa quanh vùng 5,5% - 6,0% (cân bằng giữa mức 8,83% của FY25 và 4,32% TTM). Cổ phiếu giao dịch quanh 9,5x - 10,0x lợi nhuận dự phóng, tiệm cận mục tiêu trung bình 14,25 NOK (trung vị 14,50 NOK) của 6 chuyên gia.
+- **Bull Case (25%):** 17,80 NOK (+25,4%) - Giá nhiên liệu hàng không hạ nhiệt song song với đồng NOK mạnh lên, cộng hưởng tối đa hóa mạng lưới nối chuyến Norwegian - Widerøe giúp biên EBIT bật trở lại trên 8,0% như năm 2025 và dòng tiền tự do tăng mạnh để giảm nợ ròng, đưa giá tiệm cận đỉnh 52 tuần 18,08 NOK và mục tiêu cao nhất 17,50 NOK.
+- **Weighted EV:** 14,15 NOK (-0,4%) | **R:R:** 0,03x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,4/10) & Phản đề Munger
 

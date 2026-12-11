@@ -1,6 +1,6 @@
 # Intel Corporation (INTC) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$58,19 (04/12/2026 17:01 CET) | **Vốn hóa:** \$332,77B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** IDM Bán dẫn (CPU Client/Server x86) & Tái cấu trúc Gia công Đúc Chip (Foundry Turnaround) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$54,65 (11/12/2026 22:00 CET) | **Vốn hóa:** \$332,77B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** IDM Bán dẫn (CPU Client/Server x86) & Tái cấu trúc Gia công Đúc Chip (Foundry Turnaround) | **Lynch:** Turnaround
 
 *Canh bạc tái cấu trúc IDM dưới thời CEO Lip-Bu Tan: Q3/2026 phục hồi nhờ DCAI tăng gần +80% YoY lên \$7,3B và bộ đệm tiền mặt \$54B (sau huy động vốn \$22,6B), nhưng Foundry vẫn lỗ -\$1,85B/quý, Q4 guidance hụt kỳ vọng và 35x Forward P/E là rất đắt.*
 
@@ -83,14 +83,14 @@ Trong phân ngành Bán dẫn IDM (Integrated Device Manufacturer) kết hợp �
 - **FY2028E (Base):** Doanh thu \$65,97B (+4,6%) | Biên EBIT 14,0% | LN ròng \$7,85B | EPS \$1,52 | FCF/cp \$1,37
 - **FY2029E (Base):** Doanh thu \$68,54B (+3,9%) | Biên EBIT 14,0% | LN ròng \$8,16B | EPS \$1,61 | FCF/cp \$1,45
 - **FY2030E (Base):** Doanh thu \$70,78B (+3,3%) | Biên EBIT 14,0% | LN ròng \$8,42B | EPS \$1,68 | FCF/cp \$1,52
-- **Định giá Ngược 2030 tại \$58,19:** Cần giá 2030 đạt \$85,20 (P/E 20,2x, EPS \$4,21, LN \$21,06B vs Base \$8,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +150% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$54,65:** Cần giá 2030 đạt \$80,01 (P/E 20,2x, EPS \$3,95, LN \$19,78B vs Base \$8,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +135% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hồi phục FY28E (Foundry Thu hẹp Lỗ, DCAI Tiếp tục Bứt phá) (EBIT 18,0%):** Giá hợp lý \$63,37 (+1,2%) - Doanh thu tiến lên \$68,00B, biên EBIT hồi phục từ 10,3% TTM lên 18,0% nhờ Xeon và cắt lỗ Foundry, thuế 15% (NOPAT \$10,40B); áp dụng 32,0x NOPAT (phản ánh kỳ vọng tái cấu trúc gần Fwd P/E 35x) cộng tiền mặt ròng danh nghĩa \$3,87B trên 5.315M cp.
 - **Tầng 2 - Trì hoãn Hòa vốn Foundry (Biên EBIT Kẹt ở 12,0%) (EBIT 12,0%):** Giá hợp lý \$35,85 (-42,7%) - PC suy yếu kéo dài và Foundry chậm giành khách ngoài khiến doanh thu chững ở \$61,00B, biên EBIT đạt 12,0% (NOPAT \$6,22B); bội số nén về 30,0x cộng \$3,87B tiền ròng danh nghĩa.
 - **Tầng 3 - Sốc Vĩ mô & Suy giảm x86 (Biên EBIT Rơi về 6,0% / Sàn P/B) (EBIT 6,0%):** Giá hợp lý \$28,11 (-55,1%) - Cầu PC/Server suy thoái kéo doanh thu về \$54,00B, chi phí cố định fab kéo biên EBIT còn 6,0% (NOPAT \$2,75B, định giá dòng tiền chỉ \$13,68/cp); định giá theo sàn tài sản tái cấu trúc 1,3x P/B trên VCSH \$114,91B.
-- **Bear Case (35%):** \$40,00 (-31,3%) - Khách hàng fabless lớn trì hoãn đặt đơn hàng khối lượng lớn trên 18A-P/14A; biên gộp kẹt dưới 38%-40% do suy yếu PC và khấu hao fab tăng; CapEx mở rộng khiến FCF quay lại mức âm sâu.
-- **Base Case (45%):** \$68,00 (+16,9%) - Lip-Bu Tan giữ vững đà phục hồi DCAI và hoàn tất tinh gọn opex; doanh thu tăng trưởng bình quân ~6%/năm, biên EBIT bình thường hóa dần lên 14%-18% khi lỗ Foundry thu hẹp và CapEx được kiểm soát nhờ CHIPS Act.
-- **Bull Case (20%):** \$95,00 (+63,2%) - Intel Foundry giành được nhiều hợp đồng đúc wafer quy mô lớn cho 18A-P/14A từ các hyperscaler/hãng AI Mỹ, kết hợp sự bùng nổ doanh thu Xeon/AI server giúp biên gộp vượt 48%-50% và FCF vượt \$10B/năm.
-- **Weighted EV:** \$63,60 (+9,3%) | **R:R:** 0,54x
+- **Bear Case (35%):** \$40,00 (-26,8%) - Khách hàng fabless lớn trì hoãn đặt đơn hàng khối lượng lớn trên 18A-P/14A; biên gộp kẹt dưới 38%-40% do suy yếu PC và khấu hao fab tăng; CapEx mở rộng khiến FCF quay lại mức âm sâu.
+- **Base Case (45%):** \$68,00 (+24,4%) - Lip-Bu Tan giữ vững đà phục hồi DCAI và hoàn tất tinh gọn opex; doanh thu tăng trưởng bình quân ~6%/năm, biên EBIT bình thường hóa dần lên 14%-18% khi lỗ Foundry thu hẹp và CapEx được kiểm soát nhờ CHIPS Act.
+- **Bull Case (20%):** \$95,00 (+73,8%) - Intel Foundry giành được nhiều hợp đồng đúc wafer quy mô lớn cho 18A-P/14A từ các hyperscaler/hãng AI Mỹ, kết hợp sự bùng nổ doanh thu Xeon/AI server giúp biên gộp vượt 48%-50% và FCF vượt \$10B/năm.
+- **Weighted EV:** \$63,60 (+16,4%) | **R:R:** 0,91x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,0/10) & Phản đề Munger
 

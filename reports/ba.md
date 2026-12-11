@@ -1,6 +1,6 @@
 # Boeing Co. (BA) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$173,59 (04/12/2026 17:01 CET) | **Vốn hóa:** \$136,46B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hàng không thương mại (Duopoly), Quốc phòng & Dịch vụ Hàng không | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$159,87 (11/12/2026 22:00 CET) | **Vốn hóa:** \$136,46B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hàng không thương mại (Duopoly), Quốc phòng & Dịch vụ Hàng không | **Lynch:** Turnaround
 
 *Lợi thế độc quyền nhóm đôi toàn cầu cùng lượng tồn kho 90,95 tỷ USD mang lại kỳ vọng hồi phục, nhưng nợ vay 48,46 tỷ USD, lịch sử âm vốn chủ sở hữu kéo dài, trần sản lượng 737 MAX của FAA và Forward P/E 83,2x khiến biên an toàn rất mỏng.*
 
@@ -83,14 +83,14 @@ Cơ cấu lãnh đạo đã được tái thiết sau khủng hoảng dưới s�
 - **FY2028E (Base):** Doanh thu \$106,64B (+5,5%) | Biên EBIT 6,5% | LN ròng \$5,48B | EPS \$6,91 | FCF/cp \$6,22
 - **FY2029E (Base):** Doanh thu \$111,44B (+4,5%) | Biên EBIT 6,5% | LN ròng \$5,72B | EPS \$7,22 | FCF/cp \$6,50
 - **FY2030E (Base):** Doanh thu \$115,45B (+3,6%) | Biên EBIT 6,5% | LN ròng \$5,93B | EPS \$7,48 | FCF/cp \$6,73
-- **Định giá Ngược 2030 tại \$173,59:** Cần giá 2030 đạt \$254,15 (P/E 20,2x, EPS \$12,56, LN \$9,95B vs Base \$5,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +68% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$159,87:** Cần giá 2030 đạt \$234,07 (P/E 20,2x, EPS \$11,56, LN \$9,16B vs Base \$5,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +55% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Tái cấu trúc (FY27E-28E Recovery) (EBIT 6,5%):** Giá hợp lý \$182,66 (+6,1%) - Doanh thu đạt \$105,00B (737 lên 47->52/tháng, 787 lên 10/tháng, BDS/BGS tăng); biên EBIT hồi phục về 6,5% (thuế 21,0%, NOPAT \$5,39B); bội số 32,0x chuyển tiếp trừ \$27,79B nợ ròng trên 792,45M cp.
 - **Tầng 2 - Chậm Nâng Sản lượng & Chi phí Spirit Kéo dài (EBIT 5,0%):** Giá hợp lý \$132,41 (-23,1%) - Nút thắt xưởng cánh và ghế 787 kìm doanh thu ở \$96,00B; chi phí Spirit và BDS ép biên EBIT chỉ đạt 5,0% (NOPAT \$3,79B); bội số 35,0x trừ \$27,79B nợ ròng.
 - **Tầng 3 - Sốc Dừng Dây chuyền / Suy thoái & Trích lập BDS (EBIT 2,5%):** Giá hợp lý \$66,83 (-61,2%) - Sự cố chất lượng hoặc đình công kéo doanh thu về \$85,00B (-10% vs TTM), biên EBIT nén về 2,5% (NOPAT \$1,68B); định giá theo sàn tài sản EV/Sales 0,95x (\$80,75B) trừ \$27,79B nợ ròng trên 792,45M cp.
-- **Bear Case (30%):** \$125,00 (-28,0%) - FAA giữ nguyên hoặc siết trần sản lượng 737 MAX do phát sinh lỗi chất lượng mới; tích hợp Spirit AeroSystems và các hợp đồng quốc phòng giá cố định tiếp tục phát sinh lỗ; FCF quay lại âm buộc công ty tăng nợ hoặc phát hành thêm cổ phần pha loãng.
-- **Base Case (45%):** \$190,00 (+9,5%) - CEO Kelly Ortberg ổn định dần dây chuyền sản xuất, bàn giao 737 MAX và 787 cải thiện theo lộ trình FAA; biên EBIT phục hồi dần về vùng 4,5% - 6,5% trong 24 tháng tới và FCF đạt 4 - 6 tỷ USD/năm để bắt đầu giảm nợ.
-- **Bull Case (25%):** \$245,00 (+41,1%) - FAA cho phép nâng mạnh công suất 737 MAX, chứng nhận thành công MAX 7/10 và 777X đúng hạn; giải phóng tồn kho 90,95 tỷ USD tạo cú hích FCF > 10 tỷ USD/năm giúp trả nợ thần tốc, cổ phiếu hội tụ về vùng mục tiêu Phố Wall (\$233 - \$245).
-- **Weighted EV:** \$184,25 (+6,1%) | **R:R:** 0,34x
+- **Bear Case (30%):** \$125,00 (-21,8%) - FAA giữ nguyên hoặc siết trần sản lượng 737 MAX do phát sinh lỗi chất lượng mới; tích hợp Spirit AeroSystems và các hợp đồng quốc phòng giá cố định tiếp tục phát sinh lỗ; FCF quay lại âm buộc công ty tăng nợ hoặc phát hành thêm cổ phần pha loãng.
+- **Base Case (45%):** \$190,00 (+18,8%) - CEO Kelly Ortberg ổn định dần dây chuyền sản xuất, bàn giao 737 MAX và 787 cải thiện theo lộ trình FAA; biên EBIT phục hồi dần về vùng 4,5% - 6,5% trong 24 tháng tới và FCF đạt 4 - 6 tỷ USD/năm để bắt đầu giảm nợ.
+- **Bull Case (25%):** \$245,00 (+53,2%) - FAA cho phép nâng mạnh công suất 737 MAX, chứng nhận thành công MAX 7/10 và 777X đúng hạn; giải phóng tồn kho 90,95 tỷ USD tạo cú hích FCF > 10 tỷ USD/năm giúp trả nợ thần tốc, cổ phiếu hội tụ về vùng mục tiêu Phố Wall (\$233 - \$245).
+- **Weighted EV:** \$184,25 (+15,2%) | **R:R:** 0,86x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (4,8/10) & Phản đề Munger
 

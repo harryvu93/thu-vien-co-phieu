@@ -1,6 +1,6 @@
 # Nebius Group (NBIS) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$100,75 (04/12/2026 17:01 CET) | **Vốn hóa:** \$33,54B | **Ngành:** Công nghệ & AI | **Sub-sector:** Neocloud Quốc tế (Mỹ/Châu Âu) & Hệ sinh thái AI/Tự lái (Avride) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$84,29 (11/12/2026 22:00 CET) | **Vốn hóa:** \$33,54B | **Ngành:** Công nghệ & AI | **Sub-sector:** Neocloud Quốc tế (Mỹ/Châu Âu) & Hệ sinh thái AI/Tự lái (Avride) | **Lynch:** Fast Grower
 
 *Tăng trưởng doanh thu +571,3% YoY lên 2,19 tỷ USD TTM cùng tấm đệm tiền mặt 7,43 tỷ USD (Current Ratio 5,31x) giúp Nebius phòng thủ tốt hơn đối thủ, nhưng CapEx 7,30 tỷ USD trong Q3/2026 và EV/Doanh thu 17,65x đặt ra bài toán đốt tiền và thực thi gay gắt ở giá \$114,50.*
 
@@ -50,7 +50,7 @@ Trong phân ngành Neocloud quốc tế, Nebius đại diện cho nhánh 'Neoclo
 - *Peer CRWV:* Fwd P/E -30,9x | Biên EBIT -0,5% | ROE -63,9% | 8HT 4,4/10
 - *Peer ORCL:* Fwd P/E 9,8x | Biên EBIT 34,3% | ROE 41,2% | 8HT 6,1/10
 - *Peer MSFT:* Fwd P/E 19,3x | Biên EBIT 47,1% | ROE 34,2% | 8HT 7,6/10
-- *Peer META:* Fwd P/E 17,8x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
+- *Peer META:* Fwd P/E 19,3x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
 
 ## 6. Ban Lãnh đạo, SEC Form 4 & Sở hữu Tổ chức Form 13F Q3/2026
 
@@ -80,14 +80,14 @@ Cơ cấu quản trị tại Nebius Group N.V. (đăng ký tại Hà Lan) phản
 - **FY2028E (Base):** Doanh thu \$3,71B (+26,4%) | Biên EBIT 14,0% | LN ròng \$416,1M | EPS \$1,56 | FCF/cp \$1,40
 - **FY2029E (Base):** Doanh thu \$4,41B (+18,6%) | Biên EBIT 14,0% | LN ròng \$493,5M | EPS \$1,82 | FCF/cp \$1,64
 - **FY2030E (Base):** Doanh thu \$4,92B (+11,6%) | Biên EBIT 14,0% | LN ròng \$550,6M | EPS \$2,00 | FCF/cp \$1,80
-- **Định giá Ngược 2030 tại \$100,75:** Cần giá 2030 đạt \$147,52 (P/E 22,1x, EPS \$6,68, LN \$1,84B vs Base \$550,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +234% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$84,29:** Cần giá 2030 đạt \$123,41 (P/E 22,1x, EPS \$5,59, LN \$1,54B vs Base \$550,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +180% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Guidance) (EBIT 14,0%):** Giá hợp lý \$133,01 (+16,2%) - Doanh thu đạt cận dưới guidance \$12,0B; biên EBIT 14,0% / EBITDA 45,0% (\$5,40B); EV/EBITDA 8,0x (EV \$43,20B) trừ nợ ròng \$8,67B trên 259,6M cp.
 - **Tầng 2 - Trễ Công suất Điện & Nén Biên (EBIT 7,0%):** Giá hợp lý \$53,70 (-53,1%) - Trễ điện năng kéo doanh thu FY27E về \$8,50B; khấu hao GPU ép biên EBIT xuống 7,0% / EBITDA 38,0% (\$3,23B); EV/EBITDA nén về 7,0x (EV \$22,61B) trừ nợ ròng \$8,67B.
 - **Tầng 3 - Sốc Cầu AI & Pha loãng Chuyển đổi (EBIT -2,0%):** Giá hợp lý \$4,74 (-95,9%) - Suy thoái chi tiêu AI kéo doanh thu về \$5,50B, biên EBIT âm -2,0% / EBITDA 30,0% (\$1,65B); EV/EBITDA 6,0x (\$9,90B) trừ nợ ròng \$8,67B trên 259,6M cp.
-- **Bear Case (25%):** \$68,00 (-32,5%) - Tốc độ chuyển hóa hợp đồng doanh nghiệp chậm lại, khoản phải thu \$4,04 tỷ thu hồi kéo dài trong khi CapEx \$7 tỷ+/quý bào mòn quỹ tiền mặt \$7,43 tỷ, buộc Nebius phát hành trái phiếu chuyển đổi hoặc cổ phiếu mới gây pha loãng; EV/Doanh thu nén từ 17,6x về 7,5x.
-- **Base Case (50%):** \$138,00 (+37,0%) - Đà mở rộng đối tác doanh nghiệp (Snowflake và khách hàng Mỹ/EU) đưa doanh thu tiến tới vùng \$4,5 - \$5,5 tỷ/năm; biên EBIT mở rộng từ +5,14% (Q3/2026) lên 12% - 14% và thanh khoản 5,31x giúp tiếp cận vốn nợ hợp lý, duy trì định giá ~10x EV/Doanh thu dự phóng.
-- **Bull Case (25%):** \$195,00 (+93,5%) - Cụm hạ tầng AI tại Mỹ và Châu Âu lấp đầy công suất nhanh hơn dự báo, doanh thu vượt \$6 tỷ với biên EBIT tiệm cận 18% - 20%, đồng thời Avride gọi vốn/định giá độc lập mở khóa giá trị tài sản ẩn, đưa cổ phiếu hướng về vùng mục tiêu Phố Wall (\$226,62 TB).
-- **Weighted EV:** \$134,75 (+33,7%) | **R:R:** 1,14x
+- **Bear Case (25%):** \$68,00 (-19,3%) - Tốc độ chuyển hóa hợp đồng doanh nghiệp chậm lại, khoản phải thu \$4,04 tỷ thu hồi kéo dài trong khi CapEx \$7 tỷ+/quý bào mòn quỹ tiền mặt \$7,43 tỷ, buộc Nebius phát hành trái phiếu chuyển đổi hoặc cổ phiếu mới gây pha loãng; EV/Doanh thu nén từ 17,6x về 7,5x.
+- **Base Case (50%):** \$138,00 (+63,7%) - Đà mở rộng đối tác doanh nghiệp (Snowflake và khách hàng Mỹ/EU) đưa doanh thu tiến tới vùng \$4,5 - \$5,5 tỷ/năm; biên EBIT mở rộng từ +5,14% (Q3/2026) lên 12% - 14% và thanh khoản 5,31x giúp tiếp cận vốn nợ hợp lý, duy trì định giá ~10x EV/Doanh thu dự phóng.
+- **Bull Case (25%):** \$195,00 (+131,3%) - Cụm hạ tầng AI tại Mỹ và Châu Âu lấp đầy công suất nhanh hơn dự báo, doanh thu vượt \$6 tỷ với biên EBIT tiệm cận 18% - 20%, đồng thời Avride gọi vốn/định giá độc lập mở khóa giá trị tài sản ẩn, đưa cổ phiếu hướng về vùng mục tiêu Phố Wall (\$226,62 TB).
+- **Weighted EV:** \$134,75 (+59,9%) | **R:R:** 3,30x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,4/10) & Phản đề Munger
 

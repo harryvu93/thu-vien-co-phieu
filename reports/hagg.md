@@ -1,6 +1,6 @@
 # Hensoldt AG (HAGG) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €91,30 (04/12/2026 16:46 CET) | **Vốn hóa:** 10,60B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Cảm biến Quốc phòng, Radar Phòng không TRML-4D & Quang điện tử Thuần túy Đức (Pure-Play Defense Sensors & Optronics) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** €94,18 (11/12/2026 17:35 CET) | **Vốn hóa:** 10,60B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Cảm biến Quốc phòng, Radar Phòng không TRML-4D & Quang điện tử Thuần túy Đức (Pure-Play Defense Sensors & Optronics) | **Lynch:** Fast Grower
 
 *Chuyên gia radar phòng không TRML-4D và quang điện tử Đức dưới cặp cổ đông chiến lược KfW (25,1%) - Leonardo (~22,8%) công bố 9M/2026 bứt phá với backlog kỷ lục 10,37 tỷ EUR (Book-to-Bill 1,9x), nâng dự báo doanh thu 2026 lên ~2,80 tỷ EUR và mục tiêu 10 tỷ EUR vào 2035; tuy nhiên thị giá 91,80 EUR (35,96x Forward P/E, 26,72x EV/EBITDA) đã chạm sát mục tiêu TB 93,50 EUR, không còn biên an toàn.*
 
@@ -81,14 +81,14 @@ Ban điều hành Hensoldt AG gồm CEO kiêm Chủ tịch Hội đồng điều
 - **FY2028E (Base):** Doanh thu 3,41B EUR (+9,6%) | Biên EBIT 12,5% | LN ròng 302,3M EUR | EPS €2,70 | FCF/cp €2,43
 - **FY2029E (Base):** Doanh thu 3,66B EUR (+7,4%) | Biên EBIT 12,5% | LN ròng 324,7M EUR | EPS €2,94 | FCF/cp €2,65
 - **FY2030E (Base):** Doanh thu 3,86B EUR (+5,4%) | Biên EBIT 12,5% | LN ròng 342,3M EUR | EPS €3,15 | FCF/cp €2,83
-- **Định giá Ngược 2030 tại €91,30:** Cần giá 2030 đạt €133,67 (P/E 25,8x, EPS €5,19, LN 564,2M EUR vs Base 342,3M EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +65% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €94,18:** Cần giá 2030 đạt €137,89 (P/E 25,8x, EPS €5,35, LN 582,0M EUR vs Base 342,3M EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Mở rộng Công suất (2027E - 2028E Scale) (EBIT 12,5%):** Giá hợp lý €91,42 (-0,4%) - Doanh thu đạt €3,50B (hướng tới mục tiêu €6B năm 2030); biên EBIT mở rộng lên 12,5% (thuế Đức 29,0%, NOPAT €0,311B); EV/NOPAT 37,5x trừ €1,09B nợ ròng theo raw_yf trên 115,50M CP.
 - **Tầng 2 - Sốc Chuỗi Cung ứng & Tắc nghẽn Tồn kho (EBIT 11,0%):** Giá hợp lý €64,81 (-29,4%) - Linh kiện GaN/sản xuất radar chậm khiến doanh thu dừng ở €3,05B; chi phí vận hành giữ biên EBIT ở 11,0% (NOPAT €0,238B); bội số lùi về 36,0x trừ €1,09B nợ ròng.
 - **Tầng 3 - Trì hoãn Ngân sách Đức & Nén Bội số Ngành (EBIT 9,5%):** Giá hợp lý €40,89 (-55,5%) - Doanh thu đi ngang nền TTM €2,78B; biên EBIT nén về 9,5% (NOPAT €0,188B); bội số phòng thủ 31,0x trừ €1,09B nợ ròng.
-- **Bear Case (25%):** €66,00 (-27,7%) - Tắc nghẽn chuỗi cung ứng linh kiện hoặc chậm trễ mở rộng dây chuyền TRML-4D khiến tồn kho 1,16 tỷ EUR chậm giải phóng và dòng tiền FCF Q4 gây thất vọng; đồng thời tâm lý thị trường hạ nhiệt nhóm quốc phòng kéo bội số Forward P/E từ 36x nén về 24x (gần đáy 52 tuần 63,18 EUR và mục tiêu thấp 70,00 EUR).
-- **Base Case (50%):** €91,50 (+0,2%) - Hensoldt duy trì tăng trưởng doanh thu 14% - 15%/năm và mở rộng biên EBIT lên 12,0% - 12,5% khi công suất nhà máy mới đi vào vận hành ổn định, nhưng phần lớn tăng trưởng tốt đã được phản ánh đầy đủ vào mức Forward P/E 36x và giá mục tiêu trung bình 93,50 EUR. Cổ phiếu dao động tích lũy để 'tiêu hóa' định giá cao và giảm nợ.
-- **Bull Case (25%):** €109,00 (+19,4%) - Sáng kiến phòng không châu Âu (ESSI) và gói nâng cấp Bundeswehr tăng tốc ký mới hàng loạt hợp đồng TRML-4D và Eurofighter ECRS Mk1, đẩy backlog vượt xa 12 tỷ EUR và khẳng định lộ trình hướng tới 10 tỷ EUR doanh thu năm 2035; biên EBITDA điều chỉnh vượt 19% giúp thị trường chấp nhận định giá vượt mục tiêu cao 105,00 EUR.
-- **Weighted EV:** €89,50 (-2,0%) | **R:R:** 0,01x
+- **Bear Case (25%):** €66,00 (-29,9%) - Tắc nghẽn chuỗi cung ứng linh kiện hoặc chậm trễ mở rộng dây chuyền TRML-4D khiến tồn kho 1,16 tỷ EUR chậm giải phóng và dòng tiền FCF Q4 gây thất vọng; đồng thời tâm lý thị trường hạ nhiệt nhóm quốc phòng kéo bội số Forward P/E từ 36x nén về 24x (gần đáy 52 tuần 63,18 EUR và mục tiêu thấp 70,00 EUR).
+- **Base Case (50%):** €91,50 (-2,8%) - Hensoldt duy trì tăng trưởng doanh thu 14% - 15%/năm và mở rộng biên EBIT lên 12,0% - 12,5% khi công suất nhà máy mới đi vào vận hành ổn định, nhưng phần lớn tăng trưởng tốt đã được phản ánh đầy đủ vào mức Forward P/E 36x và giá mục tiêu trung bình 93,50 EUR. Cổ phiếu dao động tích lũy để 'tiêu hóa' định giá cao và giảm nợ.
+- **Bull Case (25%):** €109,00 (+15,7%) - Sáng kiến phòng không châu Âu (ESSI) và gói nâng cấp Bundeswehr tăng tốc ký mới hàng loạt hợp đồng TRML-4D và Eurofighter ECRS Mk1, đẩy backlog vượt xa 12 tỷ EUR và khẳng định lộ trình hướng tới 10 tỷ EUR doanh thu năm 2035; biên EBITDA điều chỉnh vượt 19% giúp thị trường chấp nhận định giá vượt mục tiêu cao 105,00 EUR.
+- **Weighted EV:** €89,50 (-5,0%) | **R:R:** 0,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,7/10) & Phản đề Munger
 

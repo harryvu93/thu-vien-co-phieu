@@ -1,6 +1,6 @@
 # Lockheed Martin (LMT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$623,85 (04/12/2026 17:01 CET) | **Vốn hóa:** \$143,25B | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Nhà thầu quốc phòng chủ lực (Prime Contractor) - Tiêm kích F-35, Tên lửa chính xác & Không gian | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$610,34 (11/12/2026 22:00 CET) | **Vốn hóa:** \$143,25B | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Nhà thầu quốc phòng chủ lực (Prime Contractor) - Tiêm kích F-35, Tên lửa chính xác & Không gian | **Lynch:** Stalwart
 
 *Nhà thầu quốc phòng số 1 thế giới với backlog kỷ lục \$292,0 tỷ (+27% QoQ), thỏa thuận khung F-35 10 năm và bước nhảy vọt +23,4% ở mảng tên lửa MFC, nhưng biên lợi nhuận vẫn chịu giám sát từ hợp đồng giá cố định, áp lực DOGE/NDAA và nghĩa vụ thuế/quỹ hưu trí năm 2027.*
 
@@ -84,14 +84,14 @@ Cơ cấu lãnh đạo của LMT có kinh nghiệm tác chiến và vận hành 
 - **FY2028E (Base):** Doanh thu \$87,73B (+4,9%) | Biên EBIT 11,3% | LN ròng \$8,28B | EPS \$36,93 | FCF/cp \$33,24
 - **FY2029E (Base):** Doanh thu \$91,32B (+4,1%) | Biên EBIT 11,3% | LN ròng \$8,62B | EPS \$39,03 | FCF/cp \$35,13
 - **FY2030E (Base):** Doanh thu \$94,41B (+3,4%) | Biên EBIT 11,3% | LN ròng \$8,91B | EPS \$40,97 | FCF/cp \$36,87
-- **Định giá Ngược 2030 tại \$623,85:** Cần giá 2030 đạt \$913,38 (P/E 17,9x, EPS \$50,91, LN \$11,07B vs Base \$8,91B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +24% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$610,34:** Cần giá 2030 đạt \$893,60 (P/E 17,9x, EPS \$49,81, LN \$10,83B vs Base \$8,91B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +22% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog \$292B Conversion) (EBIT 11,3%):** Giá hợp lý \$666,67 (+7,5%) - Doanh thu FY27E tăng +6,5% lên \$84,26B nhờ MFC (+15%+) và nhịp giao F-35 Lots 21-30; biên EBIT giữ 11,3% (thuế 16,5%, NOPAT \$7,95B); EV/NOPAT 21,2x trừ \$14,54B nợ ròng trên 231,0M cp.
 - **Tầng 2 - Áp lực Fixed-Price & Điều chỉnh DOGE / Thuế 2027 (EBIT 10,0%):** Giá hợp lý \$495,06 (-20,2%) - Chậm nghiệm thu F-35 Block 4 hoặc sức ép ngân sách DOGE giữ doanh thu đi ngang \$79,12B, biên EBIT lùi về 10,0% (NOPAT \$6,61B); bội số nén về 19,5x trừ \$14,54B nợ ròng.
 - **Tầng 3 - Cắt giảm Lô F-35 & Trích lập Lỗ Chương trình Mật Mới (EBIT 8,8%):** Giá hợp lý \$346,15 (-44,2%) - Quốc hội cắt giảm sản lượng F-35 kết hợp trích lập lỗ mới tại Skunk Works kéo doanh thu xuống \$73,50B, biên EBIT 8,8% (NOPAT \$5,40B); bội số phòng thủ 17,5x trừ \$14,54B nợ ròng.
-- **Bear Case (25%):** \$500,00 (-19,9%) - Chính quyền Mỹ / DOGE cắt giảm số lượng mua F-35 hàng năm hoặc chuyển mạnh ngân sách sang drone tự hành; đồng thời phát sinh khoản lỗ mới từ hợp đồng phát triển giá cố định khiến biên EBIT rơi về dưới 10% và Forward P/E nén về 15x (sát đáy mục tiêu Phố Wall \$498).
-- **Base Case (50%):** \$665,00 (+6,6%) - Doanh thu tăng trưởng ổn định 6,5%/năm nhờ sản lượng tên lửa MFC (PAC-3, HIMARS, JASSM) và xuất khẩu F-35 FMS bù đắp sự thận trọng của ngân sách nội địa Mỹ; biên EBIT ổn định ở 11,3%, buyback và cổ tức 2,4% hỗ trợ bội số 19,5x (sát đồng thuận Phố Wall \$660,86).
-- **Bull Case (25%):** \$760,00 (+21,8%) - Giải tỏa hoàn toàn backlog F-35 TR-3 kết hợp siêu chu kỳ tái trang bị tên lửa tầm xa và phòng không NATO đẩy biên EBIT vượt 12,2%, FCF đạt 8,5 - 9,0 tỷ USD và thị trường tái định giá lên 22,5x Forward P/E.
-- **Weighted EV:** \$647,50 (+3,8%) | **R:R:** 0,33x
+- **Bear Case (25%):** \$500,00 (-18,1%) - Chính quyền Mỹ / DOGE cắt giảm số lượng mua F-35 hàng năm hoặc chuyển mạnh ngân sách sang drone tự hành; đồng thời phát sinh khoản lỗ mới từ hợp đồng phát triển giá cố định khiến biên EBIT rơi về dưới 10% và Forward P/E nén về 15x (sát đáy mục tiêu Phố Wall \$498).
+- **Base Case (50%):** \$665,00 (+9,0%) - Doanh thu tăng trưởng ổn định 6,5%/năm nhờ sản lượng tên lửa MFC (PAC-3, HIMARS, JASSM) và xuất khẩu F-35 FMS bù đắp sự thận trọng của ngân sách nội địa Mỹ; biên EBIT ổn định ở 11,3%, buyback và cổ tức 2,4% hỗ trợ bội số 19,5x (sát đồng thuận Phố Wall \$660,86).
+- **Bull Case (25%):** \$760,00 (+24,5%) - Giải tỏa hoàn toàn backlog F-35 TR-3 kết hợp siêu chu kỳ tái trang bị tên lửa tầm xa và phòng không NATO đẩy biên EBIT vượt 12,2%, FCF đạt 8,5 - 9,0 tỷ USD và thị trường tái định giá lên 22,5x Forward P/E.
+- **Weighted EV:** \$647,50 (+6,1%) | **R:R:** 0,50x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

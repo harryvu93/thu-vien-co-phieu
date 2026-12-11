@@ -1,6 +1,6 @@
 # Exxon Mobil Corp. (XOM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$162,25 (04/12/2026 17:01 CET) | **Vốn hóa:** \$662,04B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí tích hợp (Integrated Oil & Gas), Lọc hóa dầu & Chuyển dịch Carbon thấp | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$152,54 (11/12/2026 22:02 CET) | **Vốn hóa:** \$662,04B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí tích hợp (Integrated Oil & Gas), Lọc hóa dầu & Chuyển dịch Carbon thấp | **Lynch:** Cyclical
 
 *Siêu trụ cột dầu khí tích hợp với tài sản Permian và Guyana có điểm hòa vốn dưới \$35/thùng cùng chuỗi lọc hóa dầu quy mô nhất thế giới, nhưng cổ phiếu ở vùng \$162,30 đã tăng mạnh theo đỉnh lợi nhuận chu kỳ dầu 2026 khiến dư địa biên an toàn thu hẹp.*
 
@@ -83,14 +83,14 @@ Khác biệt lớn nhất của XOM thể hiện rõ trong Q3/2026: khi giá d�
 - **FY2028E (Base):** Doanh thu \$406,69B (+2,3%) | Biên EBIT 12,5% | LN ròng \$39,14B | EPS \$9,89 | FCF/cp \$8,90
 - **FY2029E (Base):** Doanh thu \$415,64B (+2,2%) | Biên EBIT 12,5% | LN ròng \$40,01B | EPS \$10,26 | FCF/cp \$9,24
 - **FY2030E (Base):** Doanh thu \$424,41B (+2,1%) | Biên EBIT 12,5% | LN ròng \$40,85B | EPS \$10,64 | FCF/cp \$9,57
-- **Định giá Ngược 2030 tại \$162,25:** Cần giá 2030 đạt \$237,54 (P/E 12,4x, EPS \$19,13, LN \$73,44B vs Base \$40,85B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +80% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$152,54:** Cần giá 2030 đạt \$223,33 (P/E 12,4x, EPS \$17,98, LN \$69,05B vs Base \$40,85B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +69% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$70-\$78/thùng) (EBIT 12,5%):** Giá hợp lý \$168,29 (+3,7%) - Doanh thu tăng +2,5% lên \$397,94B, biên EBIT chuẩn hóa 12,5% (NOPAT thuế 23% đạt \$38,30B); áp dụng bội số 18,5x EV/NOPAT trừ nợ ròng \$22,10B trên 4.079,22M cp.
 - **Tầng 2 - Sốc Dầu Brent \$60 & Hóa chất Trũng (EBIT 10,0%):** Giá hợp lý \$110,66 (-31,8%) - Doanh thu lùi -12% về \$341,64B (gần mức FY2025 \$323,9B), biên EBIT co về 10,0% (NOPAT \$26,31B); bội số 18,0x EV/NOPAT trừ nợ ròng \$22,10B.
 - **Tầng 3 - Suy thoái Toàn cầu (Brent \$48-\$52) (EBIT 7,5%):** Giá hợp lý \$65,59 (-59,6%) - Doanh thu giảm -24% về \$295,05B, biên EBIT bị nén về 7,5% (NOPAT \$17,04B); bội số phòng thủ chu kỳ 17,0x EV/NOPAT trừ nợ ròng \$22,10B.
-- **Bear Case (25%):** \$122,00 (-24,8%) - Giá dầu Brent/WTI lùi về vùng \$55 - \$60/thùng khi căng thẳng địa chính trị hạ nhiệt và nguồn cung ngoài OPEC tăng nhanh; biên hóa dầu tiếp tục yếu khiến lợi nhuận ròng lùi về mức ~26 - 29 tỷ USD (tương đương năm 2025) và P/B co về ~1,9x.
-- **Base Case (50%):** \$172,00 (+6,0%) - Giá dầu dao động bình quân \$70 - \$78/thùng; sản lượng Permian và Guyana tiếp tục bù đắp sự ảm đạm của mảng Hóa chất, duy trì biên EBIT trung bình chu kỳ ~12,5% và P/E mục tiêu 13,5x - 14,0x (thấp hơn nhẹ so với mục tiêu TB \$184,41 của Phố Wall để trừ hao rủi ro chu kỳ).
-- **Bull Case (25%):** \$205,00 (+26,4%) - Giá dầu Brent neo trên \$85/thùng kéo dài do gián đoạn nguồn cung Trung Đông kết hợp crack spread diesel mở rộng mạnh và mảng Hóa chất thoát đáy; FCF năm đạt trên 45 tỷ USD đẩy cổ phiếu vượt đỉnh 52 tuần (\$188,50) tiến sát vùng mục tiêu cao \$213.
-- **Weighted EV:** \$167,75 (+3,4%) | **R:R:** 0,24x
+- **Bear Case (25%):** \$122,00 (-20,0%) - Giá dầu Brent/WTI lùi về vùng \$55 - \$60/thùng khi căng thẳng địa chính trị hạ nhiệt và nguồn cung ngoài OPEC tăng nhanh; biên hóa dầu tiếp tục yếu khiến lợi nhuận ròng lùi về mức ~26 - 29 tỷ USD (tương đương năm 2025) và P/B co về ~1,9x.
+- **Base Case (50%):** \$172,00 (+12,8%) - Giá dầu dao động bình quân \$70 - \$78/thùng; sản lượng Permian và Guyana tiếp tục bù đắp sự ảm đạm của mảng Hóa chất, duy trì biên EBIT trung bình chu kỳ ~12,5% và P/E mục tiêu 13,5x - 14,0x (thấp hơn nhẹ so với mục tiêu TB \$184,41 của Phố Wall để trừ hao rủi ro chu kỳ).
+- **Bull Case (25%):** \$205,00 (+34,4%) - Giá dầu Brent neo trên \$85/thùng kéo dài do gián đoạn nguồn cung Trung Đông kết hợp crack spread diesel mở rộng mạnh và mảng Hóa chất thoát đáy; FCF năm đạt trên 45 tỷ USD đẩy cổ phiếu vượt đỉnh 52 tuần (\$188,50) tiến sát vùng mục tiêu cao \$213.
+- **Weighted EV:** \$167,75 (+10,0%) | **R:R:** 0,64x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

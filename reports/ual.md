@@ -1,6 +1,6 @@
 # United Airlines Holdings (UAL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$108,67 (04/12/2026 17:01 CET) | **Vốn hóa:** \$35,27B | **Ngành:** Hàng không | **Sub-sector:** Hàng không Truyền thống Mỹ (US Legacy Network Carrier - Trans-Atlantic & Trans-Pacific Widebody Hubs) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$113,19 (11/12/2026 22:00 CET) | **Vốn hóa:** \$35,27B | **Ngành:** Hàng không | **Sub-sector:** Hàng không Truyền thống Mỹ (US Legacy Network Carrier - Trans-Atlantic & Trans-Pacific Widebody Hubs) | **Lynch:** Cyclical
 
 *Hãng bay quốc tế thân rộng số 1 nước Mỹ lập kỷ lục doanh thu Q3/2026 (\$17,88B, TRASM +15,9% YoY) và ROE 22,31% tại Forward P/E 8,97x, nhưng chi phí dầu tăng \$1,8B và đỉnh CapEx \$7,04B khiến FCF TTM nén về -\$0,58B trên nền nợ ròng \$19,64B.*
 
@@ -84,14 +84,14 @@ Bộ máy điều hành của United Airlines gồm CEO J. Scott Kirby (58 tuổ
 - **FY2028E (Base):** Doanh thu \$72,56B (+4,8%) | Biên EBIT 7,0% | LN ròng \$3,91B | EPS \$11,68 | FCF/cp \$10,52
 - **FY2029E (Base):** Doanh thu \$75,40B (+3,9%) | Biên EBIT 7,0% | LN ròng \$4,06B | EPS \$11,96 | FCF/cp \$10,77
 - **FY2030E (Base):** Doanh thu \$77,77B (+3,1%) | Biên EBIT 7,0% | LN ròng \$4,19B | EPS \$12,16 | FCF/cp \$10,94
-- **Định giá Ngược 2030 tại \$108,67:** Cần giá 2030 đạt \$159,11 (P/E 9,7x, EPS \$16,47, LN \$5,68B vs Base \$4,19B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$113,19:** Cần giá 2030 đạt \$165,72 (P/E 9,7x, EPS \$17,16, LN \$5,92B vs Base \$4,19B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +41% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E CASM-ex Hạ nhiệt & Phục hồi FCF) (EBIT 7,5%):** Giá hợp lý \$125,68 (+15,8%) - Doanh thu tăng +6,5% lên \$69,81B; CASM-ex hạ về 2% - 3% giúp biên EBIT mở rộng lên 7,5% (thuế 23,0%, NOPAT \$4.03B); bội số 15,0x EV/NOPAT trừ \$19,64B nợ ròng trên 324,89M cp.
 - **Tầng 2 - Giá dầu Neo \$4,80/gal & Cạnh tranh Vé Nội địa (EBIT 5,8%):** Giá hợp lý \$70,20 (-35,3%) - Doanh thu giữ nền TTM \$65,55B; chi phí dầu không phòng hộ nén biên EBIT xuống 5,8% (NOPAT \$2.93B); bội số chiết khấu về 14,5x trừ \$19,64B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Sụt giảm Bay Quốc tế Thân rộng (EBIT 5,0%):** Giá hợp lý \$36,60 (-66,3%) - Cầu công tác xuyên Đại Tây Dương/Thái Bình Dương giảm kéo doanh thu về \$58,50B (-10,8%); biên EBIT rơi về 5,0% (NOPAT \$2.25B); bội số phòng thủ 14,0x trừ \$19,64B nợ ròng.
-- **Bear Case (25%):** \$82,00 (-24,5%) - Giá nhiên liệu bay tăng mạnh kết hợp kinh tế Mỹ giảm tốc làm RASM suy yếu trong khi CASM ex-fuel (lương công đoàn, phí sân bay) tiếp tục tăng; CapEx đội bay duy trì trên 7 tỷ USD khiến FCF âm sâu và trì hoãn lộ trình giảm nợ, ép bội số lùi về ~7,0x lợi nhuận thu hẹp.
-- **Base Case (50%):** \$128,00 (+17,8%) - Nhu cầu bay quốc tế thân rộng và khoang hạng sang duy trì ổn định, doanh thu tăng ~6,5%/năm với biên EBIT chuẩn hóa 7,0% nhờ hiệu ứng nâng cỡ đội bay United Next và dòng tiền MileagePlus bền vững. CapEx đạt đỉnh và bắt đầu hạ nhiệt giúp FCF phục hồi về 2,0 - 3,0 tỷ USD/năm, tái định giá quanh 10,5x lợi nhuận dự phóng.
-- **Bull Case (25%):** \$162,00 (+49,1%) - Giá dầu hạ nhiệt đồng thời kỷ luật công suất ngành tại Mỹ được giữ chặt giúp biên EBIT mở rộng trở lại vùng 8,5% - 9,5%; chu kỳ cao điểm CapEx qua đỉnh đẩy FCF vọt lên trên 4,0 tỷ USD/năm để giảm mạnh nợ vay và mua lại cổ phiếu quỹ, đưa cổ phiếu tiến sát mục tiêu trung bình của Phố Wall (151,5 USD - 165 USD).
-- **Weighted EV:** \$125,00 (+15,0%) | **R:R:** 0,72x
+- **Bear Case (25%):** \$82,00 (-27,6%) - Giá nhiên liệu bay tăng mạnh kết hợp kinh tế Mỹ giảm tốc làm RASM suy yếu trong khi CASM ex-fuel (lương công đoàn, phí sân bay) tiếp tục tăng; CapEx đội bay duy trì trên 7 tỷ USD khiến FCF âm sâu và trì hoãn lộ trình giảm nợ, ép bội số lùi về ~7,0x lợi nhuận thu hẹp.
+- **Base Case (50%):** \$128,00 (+13,1%) - Nhu cầu bay quốc tế thân rộng và khoang hạng sang duy trì ổn định, doanh thu tăng ~6,5%/năm với biên EBIT chuẩn hóa 7,0% nhờ hiệu ứng nâng cỡ đội bay United Next và dòng tiền MileagePlus bền vững. CapEx đạt đỉnh và bắt đầu hạ nhiệt giúp FCF phục hồi về 2,0 - 3,0 tỷ USD/năm, tái định giá quanh 10,5x lợi nhuận dự phóng.
+- **Bull Case (25%):** \$162,00 (+43,1%) - Giá dầu hạ nhiệt đồng thời kỷ luật công suất ngành tại Mỹ được giữ chặt giúp biên EBIT mở rộng trở lại vùng 8,5% - 9,5%; chu kỳ cao điểm CapEx qua đỉnh đẩy FCF vọt lên trên 4,0 tỷ USD/năm để giảm mạnh nợ vay và mua lại cổ phiếu quỹ, đưa cổ phiếu tiến sát mục tiêu trung bình của Phố Wall (151,5 USD - 165 USD).
+- **Weighted EV:** \$125,00 (+10,4%) | **R:R:** 0,47x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,2/10) & Phản đề Munger
 

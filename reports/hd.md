@@ -1,6 +1,6 @@
 # The Home Depot (HD) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$362,48 (04/12/2026 17:01 CET) | **Vốn hóa:** \$353,06B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ cải tạo nhà cửa & Phân phối vật liệu nhà thầu chuyên nghiệp (Home Improvement & Pro Distribution) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$346,02 (11/12/2026 22:00 CET) | **Vốn hóa:** \$353,06B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ cải tạo nhà cửa & Phân phối vật liệu nhà thầu chuyên nghiệp (Home Improvement & Pro Distribution) | **Lynch:** Cyclical
 
 *Mở rộng mạnh hệ sinh thái nhà thầu Pro qua SRS Distribution (\$5B/quý) và GMS đưa doanh thu Q3 2026 lên \$43,40 tỷ (+4,9% YoY, comps +2,2%), tân CEO Richard McPhail ưu tiên dùng \$11,58 tỷ FCF trả nợ (\$61,97 tỷ) và duy trì cổ tức 2,62% trong lúc chờ lãi suất thế chấp rã đông.*
 
@@ -80,14 +80,14 @@ Lãnh đạo cấp cao đều là những nhân sự dày dạn kinh nghiệm tr
 - **FY2028E (Base):** Doanh thu \$185,90B (+4,0%) | Biên EBIT 12,4% | LN ròng \$17,40B | EPS \$17,98 | FCF/cp \$16,18
 - **FY2029E (Base):** Doanh thu \$192,60B (+3,6%) | Biên EBIT 12,4% | LN ròng \$18,03B | EPS \$18,91 | FCF/cp \$17,02
 - **FY2030E (Base):** Doanh thu \$198,84B (+3,2%) | Biên EBIT 12,4% | LN ròng \$18,62B | EPS \$19,82 | FCF/cp \$17,84
-- **Định giá Ngược 2030 tại \$362,48:** Cần giá 2030 đạt \$530,71 (P/E 21,2x, EPS \$25,08, LN \$23,56B vs Base \$18,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +27% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$346,02:** Cần giá 2030 đạt \$506,61 (P/E 21,2x, EPS \$23,94, LN \$22,49B vs Base \$18,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Theo Guidance Biên EBIT 12,4% & P/E 23x) (EBIT 12,4%):** Giá hợp lý \$327,08 (-7,6%) - Doanh thu tăng +4,8% lên \$179,44B, biên EBIT đạt 12,4% (NOPAT \$16,80B) khớp guidance FY26; bội số 23,0x trừ nợ ròng \$60,00B trên 997,85M cp.
 - **Tầng 2 - Lãi suất Thế chấp >7% Kéo dài & Nén Biên B2B (EBIT 10,8%):** Giá hợp lý \$196,05 (-44,6%) - Thanh khoản nhà cũ tiếp tục đóng băng đẩy doanh thu về \$165,00B, biên EBIT nén về 10,8% (NOPAT \$13,45B); bội số lùi về 19,0x trừ nợ ròng \$60,00B.
 - **Tầng 3 - Suy thoái Xây dựng & Nợ xấu Tín dụng Nhà thầu Pro (EBIT 9,2%):** Giá hợp lý \$109,16 (-69,1%) - Suy thoái kéo doanh thu về \$152,00B (-11%), trích lập dự phòng phải thu B2B ép biên EBIT về 9,2% (NOPAT \$10,56B); bội số phòng thủ 16,0x trừ nợ ròng \$60,00B.
-- **Bear Case (25%):** \$295,00 (-18,6%) - Lãi suất thế chấp Mỹ tiếp tục neo cao trên 6,5%-7,0% kéo dài tình trạng đóng băng giao dịch nhà cũ; áp lực thuế quan và cạnh tranh từ Lowe's ép biên EBIT lùi về 10,8%-11,0%; cổ phiếu bị định giá lại về 19x-20x P/E (gần đáy 52 tuần \$277,15).
-- **Base Case (50%):** \$380,00 (+4,8%) - Doanh thu tăng trưởng 4,5%-5,0%/năm nhờ hệ sinh thái Pro (SRS/GMS) bù đắp nhu cầu DIY đi ngang; HD dùng FCF ~\$12 tỷ/năm trả nợ đều đặn về dưới 2x EBITDA, giữ biên EBIT phục hồi dần về 12,4% và giao dịch ở ~23x-24x P/E (khớp vùng mục tiêu \$375,34 - \$385,00 của Phố Wall).
-- **Bull Case (25%):** \$425,00 (+17,2%) - Lãi suất thế chấp hạ nhiệt rõ rệt kích hoạt làn sóng cải tạo nhà ở bị dồn nén nhiều năm (pent-up remodeling demand) và mở khóa bán chéo Pro; đòn bẩy hoạt động kéo biên EBIT trở lại >13,5%, nâng định giá lên 25x+ P/E (vượt đỉnh dự báo Phố Wall \$417).
-- **Weighted EV:** \$370,00 (+2,1%) | **R:R:** 0,26x
+- **Bear Case (25%):** \$295,00 (-14,7%) - Lãi suất thế chấp Mỹ tiếp tục neo cao trên 6,5%-7,0% kéo dài tình trạng đóng băng giao dịch nhà cũ; áp lực thuế quan và cạnh tranh từ Lowe's ép biên EBIT lùi về 10,8%-11,0%; cổ phiếu bị định giá lại về 19x-20x P/E (gần đáy 52 tuần \$277,15).
+- **Base Case (50%):** \$380,00 (+9,8%) - Doanh thu tăng trưởng 4,5%-5,0%/năm nhờ hệ sinh thái Pro (SRS/GMS) bù đắp nhu cầu DIY đi ngang; HD dùng FCF ~\$12 tỷ/năm trả nợ đều đặn về dưới 2x EBITDA, giữ biên EBIT phục hồi dần về 12,4% và giao dịch ở ~23x-24x P/E (khớp vùng mục tiêu \$375,34 - \$385,00 của Phố Wall).
+- **Bull Case (25%):** \$425,00 (+22,8%) - Lãi suất thế chấp hạ nhiệt rõ rệt kích hoạt làn sóng cải tạo nhà ở bị dồn nén nhiều năm (pent-up remodeling demand) và mở khóa bán chéo Pro; đòn bẩy hoạt động kéo biên EBIT trở lại >13,5%, nâng định giá lên 25x+ P/E (vượt đỉnh dự báo Phố Wall \$417).
+- **Weighted EV:** \$370,00 (+6,9%) | **R:R:** 0,67x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

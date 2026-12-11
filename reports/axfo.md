@@ -1,6 +1,6 @@
 # Axfood AB (AXFO) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 279,60 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 59,45B SEK | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ Thực phẩm Chiết khấu & Bán buôn Tạp hóa Bắc Âu (Grocery Retail & Wholesale) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 281,40 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 59,45B SEK | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ Thực phẩm Chiết khấu & Bán buôn Tạp hóa Bắc Âu (Grocery Retail & Wholesale) | **Lynch:** Stalwart
 
 *Tập đoàn bán lẻ thực phẩm hàng đầu Thụy Điển do gia đình Axel Johnson nắm 51,04% ghi nhận cột mốc chiến lược tại Q3/2026 (doanh thu 22,71 tỷ SEK +1,9% YoY, biên EBIT 4,94%): chuỗi đại siêu thị City Gross chính thức xoay chuyển có lãi +23 triệu SEK sớm hơn kế hoạch dưới sự điều hành của CEO Simone Margulies, song hành cùng hiệu suất kỷ lục tại kho Bålsta của Dagab; tuy nhiên, SSSG tại Willys hạ nhiệt về +0,3% vì giảm phát thực phẩm và thị giá 275,40 SEK (P/E 25,36x) đang cao hơn đồng thuận Phố Wall (263,13 SEK).*
 
@@ -83,14 +83,14 @@ Cấu trúc quản trị Axfood minh bạch theo chuẩn Bắc Âu với một h
 - **FY2028E (Base):** Doanh thu 96,05B SEK (+3,0%) | Biên EBIT 9,2% | LN ròng 7,02B SEK | EPS 32,51 SEK | FCF/cp 29,26 SEK
 - **FY2029E (Base):** Doanh thu 98,66B SEK (+2,7%) | Biên EBIT 11,6% | LN ròng 9,06B SEK | EPS 41,97 SEK | FCF/cp 37,77 SEK
 - **FY2030E (Base):** Doanh thu 101,11B SEK (+2,5%) | Biên EBIT 14,0% | LN ròng 11,18B SEK | EPS 51,80 SEK | FCF/cp 46,62 SEK
-- **Định giá Ngược 2030 tại 279,60 SEK:** Cần giá 2030 đạt 409,36 SEK (P/E 19,8x, EPS 20,70 SEK, LN 4,47B SEK vs Base 11,18B SEK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 40% mức dự phóng Base Case (11,18B SEK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại 281,40 SEK:** Cần giá 2030 đạt 412,00 SEK (P/E 19,8x, EPS 20,83 SEK, LN 4,50B SEK vs Base 11,18B SEK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 40% mức dự phóng Base Case (11,18B SEK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E City Gross Hòa vốn) (EBIT 4,8%):** Giá hợp lý 278,85 SEK (+1,3%) - Doanh thu FY27E tăng +3,5% lên 93,50 tỷ SEK, City Gross có lãi và hiệu suất Bålsta nâng biên EBIT lên 4,8%, thuế 21,0% (NOPAT 3,546 tỷ SEK), P/E mục tiêu 21,5x trừ nợ ròng IFRS 16 (-16,03 tỷ SEK) trên 215,88M CP.
 - **Tầng 2 - Sốc Giảm phát Thực phẩm & Cạnh tranh Giá (-17% Biên EBIT) (EBIT 4,0%):** Giá hợp lý 179,78 SEK (-34,7%) - Giảm phát thực phẩm và chiến tranh giá với ICA/Lidl kéo doanh thu giảm nhẹ về 89,00 tỷ SEK, biên EBIT lùi về 4,0% (NOPAT 2,812 tỷ SEK), P/E nén về 19,5x trừ nợ ròng 16,03 tỷ SEK.
 - **Tầng 3 - Chiến tranh Giá Toàn diện & City Gross Tái lỗ (-29% Biên EBIT) (EBIT 3,4%):** Giá hợp lý 110,82 SEK (-59,8%) - Lidl mở rộng mạnh ép biên gộp xuống dưới 13,5%, City Gross quay lại lỗ kéo doanh thu về 85,00 tỷ SEK và biên EBIT xuống 3,4% (NOPAT 2,283 tỷ SEK), P/E phòng thủ 17,5x trừ nợ ròng 16,03 tỷ SEK.
-- **Bear Case (25%):** 220,00 SEK (-21,3%) - Giảm phát thực phẩm kéo dài khiến SSSG tại Willys tụt xuống dưới 1%, City Gross tiếp tục thua lỗ kéo biên EBIT hợp nhất xuống 3,7% và cuộc chiến giá với ICA/Lidl gia tăng; thị trường chiết khấu P/E về 18x.
-- **Base Case (50%):** 285,00 SEK (+1,9%) - Doanh thu tăng trưởng vừa phải 3,5%/năm nhờ Willys giữ vững thị phần và sản lượng phục hồi; hiệu suất kho Bålsta của Dagab bù đắp dần chi phí City Gross đưa biên EBIT về 4,4% - 4,5%, cổ phiếu giao dịch tại 21,5x - 22x Forward P/E.
-- **Bull Case (25%):** 325,00 SEK (+16,2%) - City Gross xoay chuyển có lãi sớm hơn dự kiến kết hợp đòn bẩy tự động hóa Dagab và tỷ trọng nhãn hàng riêng tăng mạnh đẩy biên EBIT lên 4,8% - 5,0%; thị trường tái định giá lên 24x - 25x P/E.
-- **Weighted EV:** 278,75 SEK (-0,3%) | **R:R:** 0,09x
+- **Bear Case (25%):** 220,00 SEK (-21,8%) - Giảm phát thực phẩm kéo dài khiến SSSG tại Willys tụt xuống dưới 1%, City Gross tiếp tục thua lỗ kéo biên EBIT hợp nhất xuống 3,7% và cuộc chiến giá với ICA/Lidl gia tăng; thị trường chiết khấu P/E về 18x.
+- **Base Case (50%):** 285,00 SEK (+1,3%) - Doanh thu tăng trưởng vừa phải 3,5%/năm nhờ Willys giữ vững thị phần và sản lượng phục hồi; hiệu suất kho Bålsta của Dagab bù đắp dần chi phí City Gross đưa biên EBIT về 4,4% - 4,5%, cổ phiếu giao dịch tại 21,5x - 22x Forward P/E.
+- **Bull Case (25%):** 325,00 SEK (+15,5%) - City Gross xoay chuyển có lãi sớm hơn dự kiến kết hợp đòn bẩy tự động hóa Dagab và tỷ trọng nhãn hàng riêng tăng mạnh đẩy biên EBIT lên 4,8% - 5,0%; thị trường tái định giá lên 24x - 25x P/E.
+- **Weighted EV:** 278,75 SEK (-0,9%) | **R:R:** 0,06x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

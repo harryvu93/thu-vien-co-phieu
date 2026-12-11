@@ -1,6 +1,6 @@
 # MP Materials Corp. (MP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$39,07 (04/12/2026 17:01 CET) | **Vốn hóa:** \$7,36B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Đất hiếm & Nam châm vĩnh cửu (NdPr / NdFeB) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$35,23 (11/12/2026 22:00 CET) | **Vốn hóa:** \$7,36B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Đất hiếm & Nam châm vĩnh cửu (NdPr / NdFeB) | **Lynch:** Turnaround
 
 *Tài sản đất hiếm chiến lược duy nhất tích hợp từ mỏ Mountain Pass đến nam châm NdFeB tại Tây Bán Cầu, doanh thu Q3/2026 vọt +176% YoY lên \$147,7M (+ \$8,1M thu nhập sàn giá PPA của Lầu Năm Góc) và hoàn tất kiểm định nam châm thương mại cho GM, nhưng vẫn lỗ GAAP -\$20,7M và đốt -\$410,4M FCF TTM khi giải ngân >\$413M CapEx.*
 
@@ -80,14 +80,14 @@ Ngành Đất hiếm & Nam châm vĩnh cửu (NdPr / NdFeB) mang đặc thù c�
 - **FY2028E (Base):** Doanh thu \$751,8M (+18,0%) | Biên EBIT 18,0% | LN ròng \$106,9M | EPS \$0,582 | FCF/cp \$0,524
 - **FY2029E (Base):** Doanh thu \$849,6M (+13,0%) | Biên EBIT 18,0% | LN ròng \$120,8M | EPS \$0,648 | FCF/cp \$0,583
 - **FY2030E (Base):** Doanh thu \$921,8M (+8,5%) | Biên EBIT 18,0% | LN ròng \$131,1M | EPS \$0,693 | FCF/cp \$0,623
-- **Định giá Ngược 2030 tại \$39,07:** Cần giá 2030 đạt \$57,20 (P/E 25,8x, EPS \$2,22, LN \$420,2M vs Base \$131,1M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +221% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$35,23:** Cần giá 2030 đạt \$51,58 (P/E 25,8x, EPS \$2,00, LN \$378,9M vs Base \$131,1M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +189% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Thương mại hóa Đầy đủ (FY28E Scale) (EBIT 20,0%):** Giá hợp lý \$48,52 (+17,6%) - Doanh thu mở rộng lên \$1,05 tỷ USD nhờ nam châm GM/Apple và tách chiết NdPr tối đa công suất; biên EBIT đạt 20,0% (NOPAT \$165,9M); EV/NOPAT 50,0x cho tài sản đất hiếm độc quyền Mỹ + \$0,354 tỷ tiền ròng TTM trên 178,27M CP.
 - **Tầng 2 - Chậm Ramp Fort Worth & Chi phí Luyện kim Cao (EBIT 14,0%):** Giá hợp lý \$25,41 (-38,4%) - Doanh thu chỉ đạt \$720 triệu USD do giao hàng nam châm chậm tiến độ và giá NdPr thị trường yếu; biên EBIT bị nén về 14,0% (NOPAT \$79,6M); bội số 55,0x + \$0,15 tỷ tiền mặt ròng (tiêu hao cho CapEx).
 - **Tầng 3 - Suy thoái Xe điện & Cạnh tranh Phá giá từ Trung Quốc (EBIT 5,0%):** Giá hợp lý \$16,41 (-60,2%) - Cầu ô tô/công nghiệp suy giảm kéo doanh thu đi ngang \$520M, biên EBIT chỉ đạt 5,0% (NOPAT \$20,5M) và FCF tiếp tục âm nặng; thị trường định giá theo sàn tài sản thay thế 1,5x giá trị sổ sách (\$1,95B VCSH).
-- **Bear Case (30%):** \$26,00 (-33,5%) - Trung Quốc nới hạn ngạch xuất khẩu hoặc giữ giá NdPr ở mức thấp kéo dài; nhà máy nam châm Fort Worth chậm đạt công suất thương mại và FCF tiếp tục âm nặng sang 2027, làm dấy lên lo ngại phát hành thêm cổ phần.
-- **Base Case (50%):** \$52,00 (+33,1%) - Doanh thu mở rộng lên vùng 700-850 triệu USD/năm nhờ tách chiết NdPr vận hành ổn định và các dây chuyền nam châm bắt đầu đóng góp lợi nhuận; biên EBITDA phục hồi lên 24%-28% và FCF tiến gần điểm hòa vốn.
-- **Bull Case (20%):** \$75,00 (+92,0%) - Nguồn cung đất hiếm từ Myanmar/Trung Quốc thắt chặt đẩy giá NdPr tăng mạnh, đồng thời MP mở rộng nhanh hợp đồng bao tiêu quốc phòng có sàn giá bảo vệ từ Lầu Năm Góc, đưa doanh thu vượt 1 tỷ USD và EBITDA vượt 300 triệu USD.
-- **Weighted EV:** \$48,80 (+24,9%) | **R:R:** 0,99x
+- **Bear Case (30%):** \$26,00 (-26,2%) - Trung Quốc nới hạn ngạch xuất khẩu hoặc giữ giá NdPr ở mức thấp kéo dài; nhà máy nam châm Fort Worth chậm đạt công suất thương mại và FCF tiếp tục âm nặng sang 2027, làm dấy lên lo ngại phát hành thêm cổ phần.
+- **Base Case (50%):** \$52,00 (+47,6%) - Doanh thu mở rộng lên vùng 700-850 triệu USD/năm nhờ tách chiết NdPr vận hành ổn định và các dây chuyền nam châm bắt đầu đóng góp lợi nhuận; biên EBITDA phục hồi lên 24%-28% và FCF tiến gần điểm hòa vốn.
+- **Bull Case (20%):** \$75,00 (+112,9%) - Nguồn cung đất hiếm từ Myanmar/Trung Quốc thắt chặt đẩy giá NdPr tăng mạnh, đồng thời MP mở rộng nhanh hợp đồng bao tiêu quốc phòng có sàn giá bảo vệ từ Lầu Năm Góc, đưa doanh thu vượt 1 tỷ USD và EBITDA vượt 300 triệu USD.
+- **Weighted EV:** \$48,80 (+38,5%) | **R:R:** 1,82x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,2/10) & Phản đề Munger
 

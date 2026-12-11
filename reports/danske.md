@@ -1,6 +1,6 @@
 # Danske Bank A/S (DANSKE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 368,00 DKK (04/12/2026 16:59 CET) | **Vốn hóa:** 297,18B DKK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Đa năng Bắc Âu & Tín dụng Thế chấp Trái phiếu Bảo đảm (Nordic Universal Bank & Realkredit Covered Bond Mortgage) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 361,80 DKK (11/12/2026 16:59 CET) | **Vốn hóa:** 297,18B DKK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Đa năng Bắc Âu & Tín dụng Thế chấp Trái phiếu Bảo đảm (Nordic Universal Bank & Realkredit Covered Bond Mortgage) | **Lynch:** Stalwart
 
 *Ngân hàng số một Đan Mạch vừa báo cáo quý Q3/2026 lợi nhuận ròng kỷ lục lịch sử 6,39 tỷ DKK (ROE 15,1%, C/I 43,9%, CET1 17,2%) và nâng dự báo lãi cả năm lên 24 - 25 tỷ DKK cùng chương trình mua lại cổ phiếu quỹ 4,5 tỷ DKK; tuy nhiên, thị giá 370,70 DKK (1,74x P/B) đang neo sát đỉnh 52 tuần 383,70 DKK, khiến dư địa tái định giá bội số thu hẹp.*
 
@@ -83,14 +83,14 @@ Ban điều hành gồm 8 thành viên giàu kinh nghiệm với CEO Carsten Ras
 - **FY2028E (Base):** Doanh thu 62,72B DKK (+3,0%) | Biên EBIT 53,6% | LN ròng 25,21B DKK | EPS 30,53 DKK | FCF/cp 27,47 DKK
 - **FY2029E (Base):** Doanh thu 64,42B DKK (+2,7%) | Biên EBIT 52,6% | LN ròng 25,41B DKK | EPS 30,32 DKK | FCF/cp 27,29 DKK
 - **FY2030E (Base):** Doanh thu 66,02B DKK (+2,5%) | Biên EBIT 51,6% | LN ròng 25,55B DKK | EPS 30,03 DKK | FCF/cp 27,03 DKK
-- **Định giá Ngược 2030 tại 368,00 DKK:** Cần giá 2030 đạt 538,79 DKK (P/E 11,1x, EPS 48,40 DKK, LN 41,18B DKK vs Base 25,55B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +61% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 361,80 DKK:** Cần giá 2030 đạt 529,71 DKK (P/E 11,1x, EPS 47,58 DKK, LN 40,49B DKK vs Base 25,55B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +58% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case 2026-27) (EBIT 55,6%):** Giá hợp lý 371,28 DKK (+0,2%) - Doanh thu nền 58,99 tỷ DKK, biên EBIT chuẩn hóa 55,6%, thuế 25,0% (NOPAT 24,60 tỷ DKK), P/E mục tiêu 12,1x (Net Cash = 0,0) trên 801,68 triệu CP.
 - **Tầng 2 - Sốc Nén NIM ECB & Dự phòng Bình thường hóa (-18% EBIT) (EBIT 45,6%):** Giá hợp lý 243,82 DKK (-34,2%) - Doanh thu giảm -5% về 56,04 tỷ DKK do lãi suất giảm, dự phòng quay lại mức bình thường làm biên EBIT giảm 18% về 45,6% (NOPAT 19,17 tỷ DKK), P/E nén về 10,2x.
 - **Tầng 3 - Suy thoái Bắc Âu & Áp lực Nhà ở (-32% EBIT) (EBIT 37,8%):** Giá hợp lý 156,08 DKK (-57,9%) - Kinh tế Bắc Âu suy thoái làm doanh thu giảm -12% về 51,91 tỷ DKK, nợ xấu thế chấp/SME tăng mạnh ép biên EBIT giảm 32% về 37,8% (NOPAT 14,72 tỷ DKK), P/E phòng thủ 8,5x.
-- **Bear Case (25%):** 295,00 DKK (-19,8%) - ECB và Danmarks Nationalbank hạ lãi suất nhanh làm NII thu hẹp mạnh hơn kỳ vọng trong khi chi phí tín dụng quay lại mức bình thường hoặc phát sinh rủi ro pháp lý bất lợi từ các tranh chấp tại Na Uy. ROE lùi về vùng 11,5% - 12,0%, ép hệ số P/B từ 1,74x xuống ~1,38x (~9,2x Forward EPS), quay về vùng đáy 52 tuần.
-- **Base Case (50%):** 405,00 DKK (+10,1%) - Chiến lược Forward '28 giữ ROE ổn định quanh 13,5% - 14,5%, tăng trưởng thu nhập phí (quản lý gia sản và LC&I) bù đắp phần NII hạ nhiệt, chất lượng thế chấp Realkredit giữ nợ xấu cực thấp. Cổ phiếu giao dịch quanh 1,90x P/B (~12,1x Forward EPS), kết hợp cổ tức 4,54%.
-- **Bull Case (25%):** 455,00 DKK (+23,6%) - Thị trường nhà ở và doanh nghiệp Bắc Âu sôi động trở lại đẩy tăng trưởng tín dụng và phí giao dịch vượt kỳ vọng, đưa ROE vượt 15,0%. Dòng vốn tìm kiếm cổ tức an toàn châu Âu định giá lại DANSKE lên ~2,14x P/B (~13,6x Forward EPS), sát đỉnh mục tiêu 465 DKK của Phố Wall.
-- **Weighted EV:** 390,00 DKK (+6,0%) | **R:R:** 0,51x
+- **Bear Case (25%):** 295,00 DKK (-18,5%) - ECB và Danmarks Nationalbank hạ lãi suất nhanh làm NII thu hẹp mạnh hơn kỳ vọng trong khi chi phí tín dụng quay lại mức bình thường hoặc phát sinh rủi ro pháp lý bất lợi từ các tranh chấp tại Na Uy. ROE lùi về vùng 11,5% - 12,0%, ép hệ số P/B từ 1,74x xuống ~1,38x (~9,2x Forward EPS), quay về vùng đáy 52 tuần.
+- **Base Case (50%):** 405,00 DKK (+11,9%) - Chiến lược Forward '28 giữ ROE ổn định quanh 13,5% - 14,5%, tăng trưởng thu nhập phí (quản lý gia sản và LC&I) bù đắp phần NII hạ nhiệt, chất lượng thế chấp Realkredit giữ nợ xấu cực thấp. Cổ phiếu giao dịch quanh 1,90x P/B (~12,1x Forward EPS), kết hợp cổ tức 4,54%.
+- **Bull Case (25%):** 455,00 DKK (+25,8%) - Thị trường nhà ở và doanh nghiệp Bắc Âu sôi động trở lại đẩy tăng trưởng tín dụng và phí giao dịch vượt kỳ vọng, đưa ROE vượt 15,0%. Dòng vốn tìm kiếm cổ tức an toàn châu Âu định giá lại DANSKE lên ~2,14x P/B (~13,6x Forward EPS), sát đỉnh mục tiêu 465 DKK của Phố Wall.
+- **Weighted EV:** 390,00 DKK (+7,8%) | **R:R:** 0,65x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,7/10) & Phản đề Munger
 

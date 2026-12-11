@@ -1,6 +1,6 @@
 # Palo Alto Networks (PANW) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$466,61 (04/12/2026 17:01 CET) | **Vốn hóa:** \$383,09B | **Ngành:** An ninh mạng | **Sub-sector:** Nền tảng An ninh mạng Hợp nhất (Network, Cloud, SecOps & Identity Security) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$439,82 (11/12/2026 22:00 CET) | **Vốn hóa:** \$383,09B | **Ngành:** An ninh mạng | **Sub-sector:** Nền tảng An ninh mạng Hợp nhất (Network, Cloud, SecOps & Identity Security) | **Lynch:** Fast Grower
 
 *Siêu nền tảng an ninh mạng vốn hóa \$383,09 tỷ tăng tốc doanh thu Q1 FY27 +39,2% YoY lên \$3,445 tỷ với NGS ARR \$9,73 tỷ (+66% YoY) và RPO \$21,0 tỷ, nhưng cổ phiếu tại \$466,61 (Forward P/E 94,8x; EV/Rev 30,7x) đang vượt 12% so với mục tiêu trung bình Phố Wall (\$416,48) ngay khi thâu tóm Applied Compute \$4,5 tỷ.*
 
@@ -81,14 +81,14 @@ HĐQT và Ban điều hành do Chủ tịch kiêm CEO Nikesh Arora (57 tuổi, t
 - **FY2028E (Base):** Doanh thu \$17,29B (+15,8%) | Biên EBIT 16,0% | LN ròng \$2,27B | EPS \$2,85 | FCF/cp \$2,56
 - **FY2029E (Base):** Doanh thu \$19,31B (+11,7%) | Biên EBIT 16,0% | LN ròng \$2,53B | EPS \$3,23 | FCF/cp \$2,91
 - **FY2030E (Base):** Doanh thu \$20,86B (+8,0%) | Biên EBIT 16,0% | LN ròng \$2,74B | EPS \$3,54 | FCF/cp \$3,19
-- **Định giá Ngược 2030 tại \$466,61:** Cần giá 2030 đạt \$683,16 (P/E 32,2x, EPS \$21,22, LN \$16,40B vs Base \$2,74B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +499% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$439,82:** Cần giá 2030 đạt \$643,94 (P/E 32,2x, EPS \$20,00, LN \$15,46B vs Base \$2,74B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +465% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Chuẩn hóa Theo Guidance FY27E (EBIT 12,5%):** Giá hợp lý \$434,43 (-6,9%) - Doanh thu FY27 đạt \$14,55B (theo hướng dẫn), biên GAAP EBIT cải thiện về 12,5% (Non-GAAP 31,0%, FCF ~\$5,24B tức biên 36%). Áp dụng EV/FCF 68,0x cộng \$0,34B tiền mặt ròng trên 821,0M CP.
 - **Tầng 2 - Độ trễ Tích hợp M&A & Co bội số (-36% GAAP EBIT) (EBIT 8,0%):** Giá hợp lý \$305,26 (-34,6%) - Doanh thu chững ở nền TTM \$12,45B, biên GAAP EBIT đạt 8,0% do chi phí tích hợp CyberArk/Applied Compute kéo dài (FCF ~\$3,85B), thị trường nén EV/FCF về 65,0x cộng \$0,34B tiền mặt ròng.
 - **Tầng 3 - Đóng băng Ngân sách IT & Tái định giá Toàn ngành (EBIT 5,0%):** Giá hợp lý \$208,11 (-55,4%) - Doanh thu điều chỉnh nhẹ về \$11,80B, biên GAAP EBIT về 5,0% (FCF ~\$3,10B), thị trường nén bội số tăng trưởng về EV/FCF phòng thủ 55,0x cộng \$0,34B tiền mặt ròng.
-- **Bear Case (25%):** \$310,00 (-33,6%) - Tăng trưởng hữu cơ hậu CyberArk chậm lại dưới 18%, tích hợp Applied Compute và Chronosphere kéo dài khiến biên GAAP EBIT duy trì dưới 6% và chi phí SBC tiếp tục >18% doanh thu; bội số định giá bị nén từ 30,7x EV/Rev về 19x - 20x.
-- **Base Case (50%):** \$435,00 (-6,8%) - PANW hoàn thành mục tiêu doanh thu FY27 ~\$14,55 tỷ (+26,7% YoY), NGS ARR tiến sát \$12 tỷ nhờ XSIAM và Idira, FCF giữ biên ~36% (~\$5,2B), nhưng giá cổ phiếu đi ngang/điều chỉnh nhẹ để tiêu hóa mức tăng +139% và hội tụ về vùng mục tiêu Phố Wall (\$416 - \$425).
-- **Bull Case (25%):** \$530,00 (+13,6%) - Làn sóng nâng cấp an ninh mạng hậu lượng tử và bảo mật AI tác nhân (Prisma AIRS + Applied Compute) tạo chu kỳ chi tiêu mới, đẩy doanh thu FY27 vượt \$14,8 tỷ, NGS ARR vượt \$12,5 tỷ và giữ vững bội số siêu nền tảng >28x EV/Sales.
-- **Weighted EV:** \$427,50 (-8,4%) | **R:R:** 0,25x
+- **Bear Case (25%):** \$310,00 (-29,5%) - Tăng trưởng hữu cơ hậu CyberArk chậm lại dưới 18%, tích hợp Applied Compute và Chronosphere kéo dài khiến biên GAAP EBIT duy trì dưới 6% và chi phí SBC tiếp tục >18% doanh thu; bội số định giá bị nén từ 30,7x EV/Rev về 19x - 20x.
+- **Base Case (50%):** \$435,00 (-1,1%) - PANW hoàn thành mục tiêu doanh thu FY27 ~\$14,55 tỷ (+26,7% YoY), NGS ARR tiến sát \$12 tỷ nhờ XSIAM và Idira, FCF giữ biên ~36% (~\$5,2B), nhưng giá cổ phiếu đi ngang/điều chỉnh nhẹ để tiêu hóa mức tăng +139% và hội tụ về vùng mục tiêu Phố Wall (\$416 - \$425).
+- **Bull Case (25%):** \$530,00 (+20,5%) - Làn sóng nâng cấp an ninh mạng hậu lượng tử và bảo mật AI tác nhân (Prisma AIRS + Applied Compute) tạo chu kỳ chi tiêu mới, đẩy doanh thu FY27 vượt \$14,8 tỷ, NGS ARR vượt \$12,5 tỷ và giữ vững bội số siêu nền tảng >28x EV/Sales.
+- **Weighted EV:** \$427,50 (-2,8%) | **R:R:** 0,09x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

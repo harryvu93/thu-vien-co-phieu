@@ -1,6 +1,6 @@
 # SentinelOne Inc. (S) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$31,89 (04/12/2026 17:01 CET) | **Vốn hóa:** \$11,06B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Điểm cuối Tự trị AI, XDR & Dữ liệu SIEM (AI-Native Endpoint & Data Security) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$31,07 (11/12/2026 22:00 CET) | **Vốn hóa:** \$11,06B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Điểm cuối Tự trị AI, XDR & Dữ liệu SIEM (AI-Native Endpoint & Data Security) | **Lynch:** Fast Grower
 
 *Nền tảng XDR & AI SIEM tăng trưởng doanh thu Q3 FY27 +22% YoY lên \$314,7M (ARR \$1,28 tỷ) vừa bứt phá +19,98% lên \$31,89 nhờ biên Non-GAAP EBIT đạt kỷ lục 14,4%, phát hành \$1,44 tỷ trái phiếu chuyển đổi 0% kèm gói buyback \$300M, song GAAP vẫn lỗ -\$40,8M do chi phí SBC ngốn 22,7% doanh thu.*
 
@@ -80,14 +80,14 @@ Lãnh đạo bởi đồng sáng lập kiêm Chủ tịch & CEO Tomer Weingarten
 - **FY2028E (Base):** Doanh thu \$1,58B (+15,2%) | Biên EBIT 20,0% | LN ròng \$258,8M | EPS \$0,769 | FCF/cp \$0,692
 - **FY2029E (Base):** Doanh thu \$1,76B (+11,3%) | Biên EBIT 20,0% | LN ròng \$288,0M | EPS \$0,869 | FCF/cp \$0,782
 - **FY2030E (Base):** Doanh thu \$1,89B (+7,8%) | Biên EBIT 20,0% | LN ròng \$310,4M | EPS \$0,951 | FCF/cp \$0,856
-- **Định giá Ngược 2030 tại \$31,89:** Cần giá 2030 đạt \$46,69 (P/E 35,0x, EPS \$1,33, LN \$435,6M vs Base \$310,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +40% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$31,07:** Cần giá 2030 đạt \$45,49 (P/E 35,0x, EPS \$1,30, LN \$424,4M vs Base \$310,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +37% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY28E) (EBIT 18,0% (Non-GAAP)):** Giá hợp lý \$34,96 (+9,6%) - Doanh thu FY28E tăng +21% lên \$1,40B (ARR ~\$1,55B), biên EBIT Non-GAAP mở rộng lên 18,0% (FCF ~\$320M). Áp dụng EV/Sales 8,5x cộng \$0,23B tiền mặt ròng trên 346,92M CP.
 - **Tầng 2 - Tăng trưởng ARR Chậm lại về 14% (-25% Biên kỳ vọng) (EBIT 12,0% (Non-GAAP)):** Giá hợp lý \$23,32 (-26,9%) - Cạnh tranh từ CrowdStrike/Microsoft kéo tăng trưởng doanh thu về +14% (\$1,31B), biên EBIT Non-GAAP chững ở 12,0% (GAAP vẫn lỗ do SBC), EV/Sales nén về 6,0x cộng \$0,23B tiền mặt ròng.
 - **Tầng 3 - Chiến tranh Giá Endpoint & Suy thoái SaaS (-45% Biên kỳ vọng) (EBIT 6,0% (Non-GAAP)):** Giá hợp lý \$14,96 (-53,1%) - Tăng trưởng rơi về +8% (\$1,24B), biên Non-GAAP lùi về 6,0%, thị trường định giá lại về EV/Sales 4,0x (tương đương vùng đáy giữa năm 2026) cộng \$0,23B tiền mặt ròng.
-- **Bear Case (25%):** \$21,00 (-34,1%) - Áp lực cạnh tranh từ CrowdStrike và Microsoft khiến Net New ARR hạ nhiệt và tăng trưởng doanh thu chậm về +14%; SBC tiếp tục giữ trên 20% làm chậm lộ trình hòa vốn GAAP, kéo EV/Sales nén về 5,5x.
-- **Base Case (50%):** \$34,00 (+6,6%) - SentinelOne giữ tăng trưởng ARR quanh +20%/năm hướng tới \$1,55 tỷ trong FY28, mở rộng biên EBIT Non-GAAP lên 17% - 18% và dùng gói buyback \$300M giữ pha loãng ròng dưới 2%; cổ phiếu giao dịch ổn định quanh ~8,5x - 9,0x EV/Sales.
-- **Bull Case (25%):** \$44,00 (+38,0%) - Bộ ba Purple AI + Singularity AI SIEM (Observo) + Prompt Security tạo làn sóng thay thế SIEM cũ, tái tăng tốc tăng trưởng ARR lên >24% và đưa SentinelOne chạm điểm hòa vốn GAAP trong FY28; thị trường tái định giá lên 11,5x EV/Sales.
-- **Weighted EV:** \$33,25 (+4,3%) | **R:R:** 0,19x
+- **Bear Case (25%):** \$21,00 (-32,4%) - Áp lực cạnh tranh từ CrowdStrike và Microsoft khiến Net New ARR hạ nhiệt và tăng trưởng doanh thu chậm về +14%; SBC tiếp tục giữ trên 20% làm chậm lộ trình hòa vốn GAAP, kéo EV/Sales nén về 5,5x.
+- **Base Case (50%):** \$34,00 (+9,4%) - SentinelOne giữ tăng trưởng ARR quanh +20%/năm hướng tới \$1,55 tỷ trong FY28, mở rộng biên EBIT Non-GAAP lên 17% - 18% và dùng gói buyback \$300M giữ pha loãng ròng dưới 2%; cổ phiếu giao dịch ổn định quanh ~8,5x - 9,0x EV/Sales.
+- **Bull Case (25%):** \$44,00 (+41,6%) - Bộ ba Purple AI + Singularity AI SIEM (Observo) + Prompt Security tạo làn sóng thay thế SIEM cũ, tái tăng tốc tăng trưởng ARR lên >24% và đưa SentinelOne chạm điểm hòa vốn GAAP trong FY28; thị trường tái định giá lên 11,5x EV/Sales.
+- **Weighted EV:** \$33,25 (+7,0%) | **R:R:** 0,29x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

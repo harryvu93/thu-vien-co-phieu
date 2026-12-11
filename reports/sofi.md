@@ -1,6 +1,6 @@
 # SoFi Technologies (SOFI) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$13,04 (04/12/2026 17:01 CET) | **Vốn hóa:** \$17,51B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Số & Nền tảng Fintech Tiêu dùng / Hạ tầng Ngân hàng Lõi (Neobank & BaaS) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$12,74 (11/12/2026 22:00 CET) | **Vốn hóa:** \$17,51B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Số & Nền tảng Fintech Tiêu dùng / Hạ tầng Ngân hàng Lõi (Neobank & BaaS) | **Lynch:** Fast Grower
 
 *Tăng trưởng thần tốc +44% YoY lên kỷ lục \$1,39 tỷ trong Q3/2026 với 17,1 triệu thành viên, tiền gửi vọt lên \$51,3 tỷ và NCO vay cá nhân giảm về 3,4%, nhưng P/B 1,55x ở \$13,05 - \$13,49 phản ánh sự thận trọng trước kế toán giá trị hợp lý và cú giảm -24% của mảng Tech Platform.*
 
@@ -79,14 +79,14 @@ Phân ngành Ngân hàng Số & Nền tảng Fintech Tiêu dùng (Neobank & BaaS
 - **FY2028E (Base):** Doanh thu \$6,50B (+15,6%) | Biên EBIT 21,0% | LN ròng \$1,08B | EPS \$0,806 | FCF/cp \$0,725
 - **FY2029E (Base):** Doanh thu \$7,24B (+11,4%) | Biên EBIT 21,0% | LN ròng \$1,20B | EPS \$0,885 | FCF/cp \$0,796
 - **FY2030E (Base):** Doanh thu \$7,79B (+7,6%) | Biên EBIT 21,0% | LN ròng \$1,29B | EPS \$0,938 | FCF/cp \$0,844
-- **Định giá Ngược 2030 tại \$13,04:** Cần giá 2030 đạt \$19,10 (P/E 16,6x, EPS \$1,15, LN \$1,59B vs Base \$1,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +23% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$12,74:** Cần giá 2030 đạt \$18,65 (P/E 16,6x, EPS \$1,13, LN \$1,55B vs Base \$1,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +20% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 21,0%):** Giá hợp lý \$13,92 (+6,7%) - Doanh thu TTM \$4,69B tăng trưởng 24,0%/năm (hướng tới mục tiêu \$6,4B FY27), biên EBIT 21,0%, thuế 21%, P/E 18,0x, WACC 10,5% (net_cash_b=0,0 theo chuẩn Ngân hàng).
 - **Tầng 2 - Tín dụng Bình thường hóa & Tech Platform Chậm (-24% EBIT) (EBIT 16,0%):** Giá hợp lý \$6,85 (-47,5%) - NCO tăng lên 4,5% khiến định giá khoản vay giảm và giải ngân chậm lại: doanh thu nền \$4,50B (tăng trưởng 14,0%), biên EBIT về 16,0%, P/E 15,0x, WACC 11,5%.
 - **Tầng 3 - Suy thoái Lao động Mỹ & Đóng băng Bán buôn Khoản vay (-48% EBIT) (EBIT 11,0%):** Giá hợp lý \$3,06 (-76,6%) - Thất nghiệp tăng vọt đẩy NCO vượt 5,5% gây lỗ điều chỉnh fair-value lớn: doanh thu về \$4,10B (+6,0% CAGR), biên EBIT lùi về 11,0%, P/E 12,0x, WACC 12,5%.
-- **Bear Case (25%):** \$9,50 (-27,2%) - Kinh tế Mỹ suy yếu khiến tỷ lệ xóa nợ vay tín chấp (NCO) vượt 4,5% - 5,0%, buộc SoFi trích lập giảm giá trị hợp lý danh mục vay và thu hẹp giải ngân mới; tăng trưởng Tech Platform đi ngang khiến thị trường định giá lại cổ phiếu về vùng 1,0x - 1,1x P/B.
-- **Base Case (50%):** \$17,50 (+34,2%) - Doanh thu tăng trưởng bình quân 22% - 25%/năm từ nền \$4,69 tỷ nhờ mở rộng thành viên, tái cấp vốn vay sinh viên và phí dịch vụ; NCO được kiểm soát ổn định và biên EBIT nhích dần lên 21%, đưa cổ phiếu về vùng Forward P/E ~18x - 19x (P/B ~2,0x).
-- **Bull Case (25%):** \$24,00 (+84,0%) - Lãi suất hạ nhịp nhàng kích hoạt làn sóng tái cấp vốn vay sinh viên và vay mua nhà, Galileo/Technisys thắng các hợp đồng ngân hàng lớn giúp tỷ trọng doanh thu phi tín dụng vượt kỳ vọng, tái định giá cổ phiếu tiến gần vùng mục tiêu trung vị/trung bình Phố Wall (\$19,40 - \$20,51) và cao hơn.
-- **Weighted EV:** \$17,12 (+31,2%) | **R:R:** 1,26x
+- **Bear Case (25%):** \$9,50 (-25,4%) - Kinh tế Mỹ suy yếu khiến tỷ lệ xóa nợ vay tín chấp (NCO) vượt 4,5% - 5,0%, buộc SoFi trích lập giảm giá trị hợp lý danh mục vay và thu hẹp giải ngân mới; tăng trưởng Tech Platform đi ngang khiến thị trường định giá lại cổ phiếu về vùng 1,0x - 1,1x P/B.
+- **Base Case (50%):** \$17,50 (+37,4%) - Doanh thu tăng trưởng bình quân 22% - 25%/năm từ nền \$4,69 tỷ nhờ mở rộng thành viên, tái cấp vốn vay sinh viên và phí dịch vụ; NCO được kiểm soát ổn định và biên EBIT nhích dần lên 21%, đưa cổ phiếu về vùng Forward P/E ~18x - 19x (P/B ~2,0x).
+- **Bull Case (25%):** \$24,00 (+88,4%) - Lãi suất hạ nhịp nhàng kích hoạt làn sóng tái cấp vốn vay sinh viên và vay mua nhà, Galileo/Technisys thắng các hợp đồng ngân hàng lớn giúp tỷ trọng doanh thu phi tín dụng vượt kỳ vọng, tái định giá cổ phiếu tiến gần vùng mục tiêu trung vị/trung bình Phố Wall (\$19,40 - \$20,51) và cao hơn.
+- **Weighted EV:** \$17,12 (+34,4%) | **R:R:** 1,47x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

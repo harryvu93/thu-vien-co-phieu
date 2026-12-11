@@ -1,6 +1,6 @@
 # CoreWeave (CRWV) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$47,93 (04/12/2026 17:01 CET) | **Vốn hóa:** \$30,96B | **Ngành:** Công nghệ & AI | **Sub-sector:** Neocloud & Hạ tầng Đám mây GPU AI Chuyên dụng | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$40,75 (11/12/2026 22:00 CET) | **Vốn hóa:** \$30,96B | **Ngành:** Công nghệ & AI | **Sub-sector:** Neocloud & Hạ tầng Đám mây GPU AI Chuyên dụng | **Lynch:** Fast Grower
 
 *Doanh thu TTM vọt lên 9,89 tỷ USD (+168,2% YoY) nhờ cơn khát hạ tầng GPU AI, nhưng gánh nợ 66,22 tỷ USD (D/E 1.645%), FCF âm -19,65 tỷ USD và áp lực khấu hao GPU tạo ra bài toán đòn bẩy cực hạn ở mức giá \$55,66.*
 
@@ -50,7 +50,7 @@ Phân ngành Neocloud (hạ tầng đám mây GPU AI chuyên dụng) thực ch�
 - *Peer NBIS:* Fwd P/E -37,6x | Biên EBIT -18,7% | ROE 1,5% | 8HT 5,4/10
 - *Peer ORCL:* Fwd P/E 9,8x | Biên EBIT 34,3% | ROE 41,2% | 8HT 6,1/10
 - *Peer MSFT:* Fwd P/E 19,3x | Biên EBIT 47,1% | ROE 34,2% | 8HT 7,6/10
-- *Peer META:* Fwd P/E 17,8x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
+- *Peer META:* Fwd P/E 19,3x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
 
 ## 6. Ban Lãnh đạo, SEC Form 4 & Sở hữu Tổ chức Form 13F Q3/2026
 
@@ -80,14 +80,14 @@ Quyền sở hữu nội bộ đạt mức cao 18,37%, giúp gắn kết lợi �
 - **FY2028E (Base):** Doanh thu \$16,78B (+26,4%) | Biên EBIT 12,0% | LN ròng \$1,59B | EPS \$3,31 | FCF/cp \$2,98
 - **FY2029E (Base):** Doanh thu \$19,90B (+18,6%) | Biên EBIT 12,0% | LN ròng \$1,89B | EPS \$3,87 | FCF/cp \$3,48
 - **FY2030E (Base):** Doanh thu \$22,20B (+11,6%) | Biên EBIT 12,0% | LN ròng \$2,10B | EPS \$4,26 | FCF/cp \$3,83
-- **Định giá Ngược 2030 tại \$47,93:** Cần giá 2030 đạt \$70,17 (P/E 16,6x, EPS \$4,24, LN \$2,10B vs Base \$2,10B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch -0%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$40,75:** Cần giá 2030 đạt \$59,66 (P/E 16,6x, EPS \$3,60, LN \$1,78B vs Base \$2,10B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 85% mức dự phóng Base Case (\$2,10B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Quy mô Run-Rate 2027E (EBIT 12,0%):** Giá hợp lý \$63,63 (+14,3%) - Doanh thu tiến tới exit-rate ARR \$20,5B; biên EBIT đạt 12,0% / EBITDA 50,0% (\$10,25B); EV/EBITDA 9,5x (EV \$97,38B) trừ nợ ròng \$61,99B trên 556,1M cp pha loãng.
 - **Tầng 2 - Nén Giá Thuê GPU & Lãi vay Cao (EBIT 6,5%):** Giá hợp lý \$22,53 (-59,5%) - Cạnh tranh ép doanh thu 2027E về \$18,0B, biên EBIT 6,5% / EBITDA 46,0% (\$8,28B); EV/EBITDA nén về 9,0x (EV \$74,52B) trừ nợ ròng \$61,99B.
 - **Tầng 3 - Sốc Tín dụng Tái cấp vốn (EBIT -2,0%):** Giá hợp lý \$0,00 (-100,0%) - Giãn tiến độ hợp đồng kéo doanh thu về \$14,0B, biên EBIT âm -2,0% / EBITDA 38,0% (\$5,32B); EV/EBITDA 8,0x (\$42,56B) thấp hơn nợ ròng \$61,99B.
-- **Bear Case (30%):** \$28,00 (-41,6%) - Chi tiêu AI của các hyperscaler giảm tốc từ cuối 2027 hoặc giá thuê GPU thế hệ cũ (Hopper) rơi mạnh hơn lịch trình khấu hao, khiến biên EBIT quay lại mức âm trong khi chi phí tái tài trợ khối nợ 66,2 tỷ USD tăng vọt, buộc phát hành cổ phiếu pha loãng.
-- **Base Case (45%):** \$68,00 (+41,9%) - Doanh thu tiếp tục mở rộng từ \$9,89 tỷ TTM lên ~\$18 - \$22 tỷ nhờ backlog hợp đồng Meta/Microsoft đã ký; biên EBIT cải thiện dần từ 5,65% (Q3/2026) lên 11% - 13% và thị trường nợ tư nhân tiếp tục giải ngân bình thường, giữ EV/EBITDA quanh 12x - 13x trên EBITDA chuẩn hóa.
-- **Bull Case (25%):** \$105,00 (+119,1%) - Cầu suy luận và huấn luyện AI vượt xa nguồn cung điện/hạ tầng giúp giữ giá thuê GPU cao suốt 4 - 5 năm; phần mềm Weights & Biases nâng cao tỷ suất lợi nhuận và cường độ CapEx/Doanh thu bắt đầu hạ nhiệt, đưa cổ phiếu tiệm cận mức trung vị Phố Wall (\$115).
-- **Weighted EV:** \$65,25 (+36,1%) | **R:R:** 1,01x
+- **Bear Case (30%):** \$28,00 (-31,3%) - Chi tiêu AI của các hyperscaler giảm tốc từ cuối 2027 hoặc giá thuê GPU thế hệ cũ (Hopper) rơi mạnh hơn lịch trình khấu hao, khiến biên EBIT quay lại mức âm trong khi chi phí tái tài trợ khối nợ 66,2 tỷ USD tăng vọt, buộc phát hành cổ phiếu pha loãng.
+- **Base Case (45%):** \$68,00 (+66,9%) - Doanh thu tiếp tục mở rộng từ \$9,89 tỷ TTM lên ~\$18 - \$22 tỷ nhờ backlog hợp đồng Meta/Microsoft đã ký; biên EBIT cải thiện dần từ 5,65% (Q3/2026) lên 11% - 13% và thị trường nợ tư nhân tiếp tục giải ngân bình thường, giữ EV/EBITDA quanh 12x - 13x trên EBITDA chuẩn hóa.
+- **Bull Case (25%):** \$105,00 (+157,7%) - Cầu suy luận và huấn luyện AI vượt xa nguồn cung điện/hạ tầng giúp giữ giá thuê GPU cao suốt 4 - 5 năm; phần mềm Weights & Biases nâng cao tỷ suất lợi nhuận và cường độ CapEx/Doanh thu bắt đầu hạ nhiệt, đưa cổ phiếu tiệm cận mức trung vị Phố Wall (\$115).
+- **Weighted EV:** \$65,25 (+60,1%) | **R:R:** 2,14x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (4,4/10) & Phản đề Munger
 

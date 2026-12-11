@@ -1,6 +1,6 @@
 # Delta Air Lines (DAL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$84,02 (04/12/2026 17:01 CET) | **Vốn hóa:** \$55,20B | **Ngành:** Hàng không | **Sub-sector:** Hàng không truyền thống mạng lưới trục (Legacy Full-Service Carrier) & Hệ sinh thái khách hàng thân thiết Mỹ | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$85,58 (11/12/2026 22:00 CET) | **Vốn hóa:** \$55,20B | **Ngành:** Hàng không | **Sub-sector:** Hàng không truyền thống mạng lưới trục (Legacy Full-Service Carrier) & Hệ sinh thái khách hàng thân thiết Mỹ | **Lynch:** Cyclical
 
 *Hãng bay truyền thống dẫn đầu nước Mỹ nhờ khoang hạng sang (\$6,82B/quý) và hệ sinh thái Amex SkyMiles (>9 tỷ USD/năm), nhưng cú sốc nhiên liệu 6 tỷ USD và CASM-ex tăng +7,3% trong Q3/2026 khiến biên EBIT bị nén về 7,29% TTM tại thị giá 83,90 USD.*
 
@@ -86,14 +86,14 @@ Bộ máy lãnh đạo Delta là tiêu chuẩn vàng về tính kế thừa và 
 - **FY2028E (Base):** Doanh thu \$77,38B (+3,6%) | Biên EBIT 8,2% | LN ròng \$4,89B | EPS \$7,43 | FCF/cp \$6,68
 - **FY2029E (Base):** Doanh thu \$79,79B (+3,1%) | Biên EBIT 8,2% | LN ròng \$5,04B | EPS \$7,66 | FCF/cp \$6,89
 - **FY2030E (Base):** Doanh thu \$81,95B (+2,7%) | Biên EBIT 8,2% | LN ròng \$5,17B | EPS \$7,86 | FCF/cp \$7,08
-- **Định giá Ngược 2030 tại \$84,02:** Cần giá 2030 đạt \$123,01 (P/E 10,6x, EPS \$11,63, LN \$7,65B vs Base \$5,17B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +48% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$85,58:** Cần giá 2030 đạt \$125,30 (P/E 10,6x, EPS \$11,84, LN \$7,79B vs Base \$5,17B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +51% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hạ nhiệt CASM-ex & Giảm nợ) (EBIT 8,5%):** Giá hợp lý \$94,88 (+13,1%) - Doanh thu tăng +4,5% lên \$75,03B; CASM-ex hạ về tăng thấp 1 chữ số giúp biên EBIT hồi phục về 8,5% (thuế 23,0%, NOPAT \$4.91B); bội số 16,0x EV/NOPAT trừ \$16,15B nợ ròng trên 657,91M cp.
 - **Tầng 2 - Giá dầu Neo cao & Cạnh tranh Vé Nội địa (EBIT 6,8%):** Giá hợp lý \$61,17 (-27,1%) - Doanh thu giữ nền TTM \$71,80B; giá jet fuel cao kéo dài ép biên EBIT xuống 6,8% (NOPAT \$3.76B); bội số EV/NOPAT nén về 15,0x trừ \$16,15B nợ ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng Mỹ & Giảm Tốc Thẻ Amex (EBIT 5,2%):** Giá hợp lý \$32,81 (-60,9%) - Cầu hạng thương gia và chi tiêu Amex giảm kéo doanh thu về \$65,00B (-9,5% vs TTM); biên EBIT rơi về 5,2% (NOPAT \$2.6B); bội số phòng thủ 14,5x trừ \$16,15B nợ ròng.
-- **Bear Case (25%):** \$58,00 (-31,0%) - Chi tiêu khoang hạng sang và doanh nhân Mỹ hạ nhiệt, biên EBIT tiếp tục bị nén về 5,5-6,0% do chi phí nhân công và nhiên liệu, thị trường định giá lại về vùng 8,5x EPS suy giảm kèm áp lực nợ ròng 16,15 tỷ USD.
-- **Base Case (55%):** \$92,00 (+9,5%) - Doanh thu tăng trưởng 4,5%/năm, biên EBIT phục hồi nhẹ lên 8,2% nhờ kiểm soát chi phí vận hành và nguồn thu Amex SkyMiles ổn định, FCF ~2,5-3,0 tỷ USD/năm tiếp tục giảm nợ, giao dịch quanh 11,5x EPS dự phóng.
-- **Bull Case (20%):** \$114,00 (+35,7%) - Cầu bay quốc tế và doanh nghiệp bùng nổ, biên EBIT trở lại vùng 10%+, FCF vượt 4,0 tỷ USD/năm đưa bảng cân đối đạt chuẩn tín nhiệm đầu tư vững chắc và tái định giá lên 13,5x EPS.
-- **Weighted EV:** \$87,90 (+4,6%) | **R:R:** 0,31x
+- **Bear Case (25%):** \$58,00 (-32,2%) - Chi tiêu khoang hạng sang và doanh nhân Mỹ hạ nhiệt, biên EBIT tiếp tục bị nén về 5,5-6,0% do chi phí nhân công và nhiên liệu, thị trường định giá lại về vùng 8,5x EPS suy giảm kèm áp lực nợ ròng 16,15 tỷ USD.
+- **Base Case (55%):** \$92,00 (+7,5%) - Doanh thu tăng trưởng 4,5%/năm, biên EBIT phục hồi nhẹ lên 8,2% nhờ kiểm soát chi phí vận hành và nguồn thu Amex SkyMiles ổn định, FCF ~2,5-3,0 tỷ USD/năm tiếp tục giảm nợ, giao dịch quanh 11,5x EPS dự phóng.
+- **Bull Case (20%):** \$114,00 (+33,2%) - Cầu bay quốc tế và doanh nghiệp bùng nổ, biên EBIT trở lại vùng 10%+, FCF vượt 4,0 tỷ USD/năm đưa bảng cân đối đạt chuẩn tín nhiệm đầu tư vững chắc và tái định giá lên 13,5x EPS.
+- **Weighted EV:** \$87,90 (+2,7%) | **R:R:** 0,23x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,0/10) & Phản đề Munger
 

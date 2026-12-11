@@ -1,6 +1,6 @@
 # General Dynamics (GD) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$380,97 (04/12/2026 17:01 CET) | **Vốn hóa:** \$101,24B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Quốc phòng Hải quân (Tàu ngầm hạt nhân), Thiết giáp & Chuyên cơ thương gia (Gulfstream) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$372,24 (11/12/2026 22:00 CET) | **Vốn hóa:** \$101,24B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Quốc phòng Hải quân (Tàu ngầm hạt nhân), Thiết giáp & Chuyên cơ thương gia (Gulfstream) | **Lynch:** Stalwart
 
 *Sự kết hợp hiếm có giữa thế độc tôn tàu ngầm hạt nhân Hải quân Mỹ và chu kỳ bàn giao Gulfstream G700/G800 giúp FCF TTM đạt 4,55 tỷ USD với Beta chỉ 0,30, nhưng trì hoãn đóng tàu và dự án Ajax đang kìm hãm biên lợi nhuận ngắn hạn.*
 
@@ -83,14 +83,14 @@ Quản trị doanh nghiệp thuộc hàng ổn định và nhất quán nhất t
 - **FY2028E (Base):** Doanh thu \$63,19B (+5,3%) | Biên EBIT 11,0% | LN ròng \$5,70B | EPS \$21,74 | FCF/cp \$19,57
 - **FY2029E (Base):** Doanh thu \$66,02B (+4,5%) | Biên EBIT 11,0% | LN ròng \$5,96B | EPS \$23,06 | FCF/cp \$20,76
 - **FY2030E (Base):** Doanh thu \$68,48B (+3,7%) | Biên EBIT 11,0% | LN ròng \$6,18B | EPS \$24,28 | FCF/cp \$21,86
-- **Định giá Ngược 2030 tại \$380,97:** Cần giá 2030 đạt \$557,78 (P/E 19,3x, EPS \$28,87, LN \$7,34B vs Base \$6,18B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$372,24:** Cần giá 2030 đạt \$545,00 (P/E 19,3x, EPS \$28,21, LN \$7,18B vs Base \$6,18B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog Conversion) (EBIT 11,0%):** Giá hợp lý \$418,89 (+11,8%) - Doanh thu FY27E tăng +7,5% lên \$60,76B nhờ Marine Systems (+15%+) và G700/G800; biên EBIT mở rộng lên 11,0% (thuế 18,0%, NOPAT \$5,48B); bội số EV/NOPAT 21,5x trừ \$4,64B nợ ròng trên 270,22M cp.
 - **Tầng 2 - Nghẽn Đóng tàu ngầm & Chậm Giao Gulfstream (EBIT 9,5%):** Giá hợp lý \$306,07 (-18,3%) - Thiếu hụt lao động đóng tàu và chi phí Ajax kéo biên EBIT hợp nhất lùi về 9,5% trên doanh thu \$57,50B (NOPAT \$4,48B); bội số nén về 19,5x trừ \$4,64B nợ ròng.
 - **Tầng 3 - Thắt Ngân sách Quốc phòng & Suy thoái Chuyên cơ (EBIT 8,5%):** Giá hợp lý \$217,55 (-41,9%) - Cắt giảm chi tiêu liên bang và hoãn giao Gulfstream kéo doanh thu về \$52,00B, biên EBIT 8,5% (NOPAT \$3,62B); bội số phòng thủ 17,5x trừ \$4,64B nợ ròng.
-- **Bear Case (25%):** \$315,00 (-17,3%) - Tình trạng thiếu hụt nhân công và trễ tiến độ tại xưởng đóng tàu ngầm Marine Systems kéo dài gây phạt hợp đồng hoặc ép biên lợi nhuận; dự án thiết giáp Ajax phát sinh chi phí xử lý lỗi mới; kinh tế chững lại làm chậm đơn hàng Gulfstream; P/E nén về 16,5x.
-- **Base Case (50%):** \$420,00 (+10,2%) - Bàn giao Gulfstream G700/G800 diễn ra suôn sẻ giúp biên EBIT mở rộng dần về vùng 11,0%; tiến độ đóng tàu ngầm Marine Systems ổn định dần; FCF đạt 4,8 - 5,3 tỷ USD/năm tiếp tục giảm nợ và tăng cổ tức; P/E duy trì ~21x (khớp sát đồng thuận Phố Wall \$418 - \$425).
-- **Bull Case (25%):** \$475,00 (+24,7%) - Ngân sách đóng tàu ngầm Hải quân Mỹ và mua sắm xe chiến đấu NATO tăng tốc vượt kỳ vọng, đồng thời G700/G800 tạo cú hích biên lợi nhuận mảng Aerospace vượt mốc 16% - 17%, đưa tăng trưởng EPS vượt 15%/năm và định giá re-rate về ~23x P/E.
-- **Weighted EV:** \$407,50 (+7,0%) | **R:R:** 0,59x
+- **Bear Case (25%):** \$315,00 (-15,4%) - Tình trạng thiếu hụt nhân công và trễ tiến độ tại xưởng đóng tàu ngầm Marine Systems kéo dài gây phạt hợp đồng hoặc ép biên lợi nhuận; dự án thiết giáp Ajax phát sinh chi phí xử lý lỗi mới; kinh tế chững lại làm chậm đơn hàng Gulfstream; P/E nén về 16,5x.
+- **Base Case (50%):** \$420,00 (+12,8%) - Bàn giao Gulfstream G700/G800 diễn ra suôn sẻ giúp biên EBIT mở rộng dần về vùng 11,0%; tiến độ đóng tàu ngầm Marine Systems ổn định dần; FCF đạt 4,8 - 5,3 tỷ USD/năm tiếp tục giảm nợ và tăng cổ tức; P/E duy trì ~21x (khớp sát đồng thuận Phố Wall \$418 - \$425).
+- **Bull Case (25%):** \$475,00 (+27,6%) - Ngân sách đóng tàu ngầm Hải quân Mỹ và mua sắm xe chiến đấu NATO tăng tốc vượt kỳ vọng, đồng thời G700/G800 tạo cú hích biên lợi nhuận mảng Aerospace vượt mốc 16% - 17%, đưa tăng trưởng EPS vượt 15%/năm và định giá re-rate về ~23x P/E.
+- **Weighted EV:** \$407,50 (+9,5%) | **R:R:** 0,83x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

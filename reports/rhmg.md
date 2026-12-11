@@ -1,6 +1,6 @@
 # Rheinmetall AG (RHMG) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €797,40 (04/12/2026 16:46 CET) | **Vốn hóa:** 35,72B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Quốc phòng Lục quân, Đạn pháo 155mm & Hệ thống Xe thiết giáp NATO (European Land Defense & Ammunition Prime) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** €811,00 (11/12/2026 17:38 CET) | **Vốn hóa:** 35,72B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Quốc phòng Lục quân, Đạn pháo 155mm & Hệ thống Xe thiết giáp NATO (European Land Defense & Ammunition Prime) | **Lynch:** Fast Grower
 
 *Nhà vô địch đạn pháo 155mm và xe bọc thép châu Âu vừa trở thành tập đoàn quốc phòng thuần túy (bán Power Systems €350M) với backlog kỷ lục €78,0 tỷ (+38% DT 9M), nhưng cổ phiếu đã chiết khấu -61,1% từ đỉnh về 765,40 EUR (Fwd P/E 16,44x) sau cú sốc cắt mục tiêu 2030 (hủy khinh hạm F126, lùi hợp đồng Arminius) và tồn kho phình lên €6,79 tỷ.*
 
@@ -84,14 +84,14 @@ Ban điều hành Rheinmetall AG do Chủ tịch Hội đồng Quản trị Đi�
 - **FY2028E (Base):** Doanh thu 15,76B EUR (+11,9%) | Biên EBIT 16,5% | LN ròng 1,87B EUR | EPS €41,35 | FCF/cp €37,22
 - **FY2029E (Base):** Doanh thu 17,16B EUR (+8,9%) | Biên EBIT 16,5% | LN ròng 2,04B EUR | EPS €45,71 | FCF/cp €41,14
 - **FY2030E (Base):** Doanh thu 18,22B EUR (+6,1%) | Biên EBIT 16,5% | LN ròng 2,16B EUR | EPS €49,26 | FCF/cp €44,33
-- **Định giá Ngược 2030 tại €797,40:** Cần giá 2030 đạt €1.167,47 (P/E 16,6x, EPS €70,50, LN 3,10B EUR vs Base 2,16B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €811,00:** Cần giá 2030 đạt €1.187,39 (P/E 16,6x, EPS €71,70, LN 3,15B EUR vs Base 2,16B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Giải phóng Tồn kho €6,79B) (EBIT 16,5%):** Giá hợp lý 920,72 EUR (+20,3%) - Doanh thu FY27E tăng +18,0% lên €14,46B nhờ nghiệm thu đạn Unterlüß và chốt Arminius; biên EBIT 16,5% (thuế Đức 28,0%, NOPAT €1,72B); EV/NOPAT 26,7x trừ €2,90B nợ ròng trên 46,67M cp.
 - **Tầng 2 - Chậm Arminius & Nghiệm thu Đạn Kéo dài sang 2027 (EBIT 14,5%):** Giá hợp lý 599,10 EUR (-21,7%) - Ách tắc phê duyệt ngân sách Đức giữ doanh thu quanh €12,80B, biên EBIT lùi về 14,5% (NOPAT €1,34B); EV/NOPAT nén về 23,1x trừ €2,90B nợ ròng.
 - **Tầng 3 - Ngừng bắn Sớm Ukraine & Nén Bội số Quốc phòng Châu Âu (EBIT 12,0%):** Giá hợp lý 344,98 EUR (-54,9%) - Hạ nhiệt đơn hàng đạn khẩn cấp và cạnh tranh giá kéo doanh thu về €11,00B, biên EBIT 12,0% (NOPAT €0,95B); EV/NOPAT phòng thủ 20,0x trừ €2,90B nợ ròng.
-- **Bear Case (25%):** €600,00 (-24,8%) - Các nút thắt chuỗi cung ứng và chậm phê duyệt ngân sách kéo dài sang 2027 khiến doanh thu chỉ tăng ~10% - 12%/năm, biên EBIT thu hẹp về 14,5% và tồn kho 6,79 tỷ EUR chậm chuyển hóa thành tiền mặt trong Q4/2026. Thị trường tiếp tục nén bội số về ~13x Forward P/E tương đương mặt bằng quốc phòng cũ.
-- **Base Case (50%):** €920,00 (+15,4%) - Rheinmetall hoàn tất nhịp bàn giao cao điểm Q4/2026 để kéo nợ ròng giảm trở lại, duy trì CAGR doanh thu 17% - 19%/năm giai đoạn 2027 - 2029 nhờ hợp đồng đạn 155mm và xe chiến đấu bộ binh đã ký, giữ biên EBIT 16,5% - 17,0%. Cổ phiếu phục hồi dần về vùng định giá hợp lý ~19,5x lợi nhuận dự phóng (vẫn thấp hơn mức trung bình 1.158,55 EUR của giới phân tích).
-- **Bull Case (25%):** €1.180,00 (+48,0%) - Các quốc gia NATO châu Âu đẩy nhanh hợp đồng đa năm ở ngưỡng 2,5% - 3%+ GDP để lấp đầy kho dự trữ, các nhà máy đạn 155mm mới đạt hiệu suất tối đa giúp tăng trưởng doanh thu giữ trên 22%/năm và biên EBIT mở rộng lên 18,0%+. Niềm tin Phố Wall phục hồi đưa giá trở lại mức mục tiêu trung bình ~1.159 - 1.200 EUR.
-- **Weighted EV:** €905,00 (+13,5%) | **R:R:** 0,62x
+- **Bear Case (25%):** €600,00 (-26,0%) - Các nút thắt chuỗi cung ứng và chậm phê duyệt ngân sách kéo dài sang 2027 khiến doanh thu chỉ tăng ~10% - 12%/năm, biên EBIT thu hẹp về 14,5% và tồn kho 6,79 tỷ EUR chậm chuyển hóa thành tiền mặt trong Q4/2026. Thị trường tiếp tục nén bội số về ~13x Forward P/E tương đương mặt bằng quốc phòng cũ.
+- **Base Case (50%):** €920,00 (+13,4%) - Rheinmetall hoàn tất nhịp bàn giao cao điểm Q4/2026 để kéo nợ ròng giảm trở lại, duy trì CAGR doanh thu 17% - 19%/năm giai đoạn 2027 - 2029 nhờ hợp đồng đạn 155mm và xe chiến đấu bộ binh đã ký, giữ biên EBIT 16,5% - 17,0%. Cổ phiếu phục hồi dần về vùng định giá hợp lý ~19,5x lợi nhuận dự phóng (vẫn thấp hơn mức trung bình 1.158,55 EUR của giới phân tích).
+- **Bull Case (25%):** €1.180,00 (+45,5%) - Các quốc gia NATO châu Âu đẩy nhanh hợp đồng đa năm ở ngưỡng 2,5% - 3%+ GDP để lấp đầy kho dự trữ, các nhà máy đạn 155mm mới đạt hiệu suất tối đa giúp tăng trưởng doanh thu giữ trên 22%/năm và biên EBIT mở rộng lên 18,0%+. Niềm tin Phố Wall phục hồi đưa giá trở lại mức mục tiêu trung bình ~1.159 - 1.200 EUR.
+- **Weighted EV:** €905,00 (+11,6%) | **R:R:** 0,52x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

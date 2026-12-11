@@ -1,6 +1,6 @@
 # Zscaler Inc. (ZS) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$296,94 (04/12/2026 17:01 CET) | **Vốn hóa:** \$48,74B | **Ngành:** An ninh mạng | **Sub-sector:** Zero Trust Exchange (SSE/SASE), Bảo mật Đám mây & Hợp nhất M&A CrowdStrike | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$257,98 (11/12/2026 22:00 CET) | **Vốn hóa:** \$48,74B | **Ngành:** An ninh mạng | **Sub-sector:** Zero Trust Exchange (SSE/SASE), Bảo mật Đám mây & Hợp nhất M&A CrowdStrike | **Lynch:** Fast Grower
 
 *Tiên phong Zero Trust vừa báo cáo Q1 FY27 đạt \$949,3 triệu (+20% YoY), ARR \$3,882 tỷ (+21%) và RPO \$7,29 tỷ (+23%), đồng thời ký thỏa thuận sáp nhập vào CrowdStrike giá ~\$43,9 tỷ toàn cổ phiếu (1,135 CP CRWD/ZS = \$303,40 quy đổi), biến cổ phiếu tại \$296,94 thành vị thế chênh lệch M&A (+2,2%).*
 
@@ -81,14 +81,14 @@ Nhà sáng lập, Chủ tịch kiêm CEO Jagtar Singh (Jay) Chaudhry (66 tuổi,
 - **FY2028E (Base):** Doanh thu \$4,64B (+13,3%) | Biên EBIT 12,0% | LN ròng \$456,4M | EPS \$2,87 | FCF/cp \$2,58
 - **FY2029E (Base):** Doanh thu \$5,10B (+9,9%) | Biên EBIT 12,0% | LN ròng \$501,6M | EPS \$3,20 | FCF/cp \$2,88
 - **FY2030E (Base):** Doanh thu \$5,45B (+6,9%) | Biên EBIT 12,0% | LN ròng \$536,2M | EPS \$3,47 | FCF/cp \$3,12
-- **Định giá Ngược 2030 tại \$296,94:** Cần giá 2030 đạt \$434,75 (P/E 29,4x, EPS \$14,77, LN \$2,28B vs Base \$536,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +325% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$257,98:** Cần giá 2030 đạt \$377,71 (P/E 29,4x, EPS \$12,83, LN \$1,98B vs Base \$536,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +270% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Định giá Parity Theo CRWD Base (\$260) (EBIT 24,3% (Non-GAAP)):** Giá hợp lý \$295,10 (-0,6%) - Thương vụ sáp nhập đi đúng tiến độ H2 FY28; CRWD giao dịch ở kịch bản cơ sở \$260,00 -> Parity 1,135x đạt \$295,10 (trong khi vận hành độc lập Q1 FY27 đạt ARR \$3,88B, FCF \$1,08B).
 - **Tầng 2 - Thương vụ Bị Chặn / Tái Định giá Độc lập (EBIT -2,9% (GAAP)):** Giá hợp lý \$215,54 (-27,4%) - DOJ/EC bác bỏ sáp nhập; ZS giao dịch trở lại như cổ phiếu SaaS độc lập tăng trưởng ~20% ở EV/Revenue 9,5x trên doanh thu TTM \$3,51B cộng \$2,03B tiền mặt ròng trên 164,13M CP.
 - **Tầng 3 - Đổ vỡ Deal + Bán tháo Nhóm Cyber Toàn thị trường (EBIT -6,0% (GAAP)):** Giá hợp lý \$162,06 (-45,4%) - Deal gãy giữa môi trường thắt chặt ngân sách IT khiến tăng trưởng ARR giảm dưới 15%, EV/Revenue nén về 7,0x trên \$3,51B cộng \$2,03B tiền mặt ròng.
-- **Bear Case (25%):** \$210,00 (-29,3%) - DOJ hoặc EC ngăn chặn thương vụ sáp nhập CrowdStrike - Zscaler hoặc cổ phiếu CRWD giảm sâu về \$185 (kéo parity 1,135x về \$210); ZS quay lại giao dịch độc lập ở mức ~9x EV/Sales do hệ quả rút guidance và xáo trộn nhân sự bán hàng.
-- **Base Case (50%):** \$298,00 (+0,4%) - Thương vụ sáp nhập tiến triển ổn định hướng tới H2 FY28 và CRWD dao động quanh kịch bản cơ sở \$260 (parity 1,135x = \$295,10), giữ giá ZS giao dịch quanh vùng hiện tại \$295 - \$300 với chiết khấu merger-arb nhẹ, khớp với trần mục tiêu của Baird (\$285).
-- **Bull Case (25%):** \$365,00 (+22,9%) - Thương vụ sáp nhập nhận được tín hiệu thông qua suôn sẻ và cổ phiếu CRWD bứt phá lên vùng \$325 - \$335 nhờ hợp lực \$10B+ ARR, kéo giá trị hoán đổi 1,135x của ZS lên \$365 - \$380 (vượt mục tiêu đỉnh \$340 Phố Wall).
-- **Weighted EV:** \$292,75 (-1,4%) | **R:R:** 0,01x
+- **Bear Case (25%):** \$210,00 (-18,6%) - DOJ hoặc EC ngăn chặn thương vụ sáp nhập CrowdStrike - Zscaler hoặc cổ phiếu CRWD giảm sâu về \$185 (kéo parity 1,135x về \$210); ZS quay lại giao dịch độc lập ở mức ~9x EV/Sales do hệ quả rút guidance và xáo trộn nhân sự bán hàng.
+- **Base Case (50%):** \$298,00 (+15,5%) - Thương vụ sáp nhập tiến triển ổn định hướng tới H2 FY28 và CRWD dao động quanh kịch bản cơ sở \$260 (parity 1,135x = \$295,10), giữ giá ZS giao dịch quanh vùng hiện tại \$295 - \$300 với chiết khấu merger-arb nhẹ, khớp với trần mục tiêu của Baird (\$285).
+- **Bull Case (25%):** \$365,00 (+41,5%) - Thương vụ sáp nhập nhận được tín hiệu thông qua suôn sẻ và cổ phiếu CRWD bứt phá lên vùng \$325 - \$335 nhờ hợp lực \$10B+ ARR, kéo giá trị hoán đổi 1,135x của ZS lên \$365 - \$380 (vượt mục tiêu đỉnh \$340 Phố Wall).
+- **Weighted EV:** \$292,75 (+13,5%) | **R:R:** 0,83x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

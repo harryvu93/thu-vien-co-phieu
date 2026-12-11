@@ -1,6 +1,6 @@
 # Booking Holdings (BKNG) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$152,62 (04/12/2026 17:01 CET) | **Vốn hóa:** \$110,13B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nền tảng Du lịch Trực tuyến (OTA) Toàn cầu, Khách sạn, Lưu trú Thay thế & Hệ sinh thái Connected Trip | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$155,47 (11/12/2026 22:00 CET) | **Vốn hóa:** \$110,13B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nền tảng Du lịch Trực tuyến (OTA) Toàn cầu, Khách sạn, Lưu trú Thay thế & Hệ sinh thái Connected Trip | **Lynch:** Stalwart
 
 *Cỗ máy tạo \$9,56 tỷ OCF với CapEx chỉ 1,15% doanh thu và 75% bookings qua mô hình Merchant đang giao dịch ở đáy Forward P/E 12,1x hậu chia tách 25:1 do cú sốc trích lập \$1,0 tỷ vụ FTC tại Priceline, dự báo Q4 thận trọng (đêm phòng +1% - +3%) và nỗi lo Google AI Travel trung gian hóa phễu tìm kiếm.*
 
@@ -80,14 +80,14 @@ Booking Holdings được dẫn dắt bởi Chủ tịch & CEO Glenn D. Fogel (6
 - **FY2028E (Base):** Doanh thu \$32,02B (+6,1%) | Biên EBIT 34,5% | LN ròng \$8,95B | EPS \$12,40 | FCF/cp \$11,16
 - **FY2029E (Base):** Doanh thu \$33,59B (+4,9%) | Biên EBIT 34,5% | LN ròng \$9,39B | EPS \$13,21 | FCF/cp \$11,89
 - **FY2030E (Base):** Doanh thu \$34,88B (+3,8%) | Biên EBIT 34,5% | LN ròng \$9,75B | EPS \$13,92 | FCF/cp \$12,53
-- **Định giá Ngược 2030 tại \$152,62:** Cần giá 2030 đạt \$223,45 (P/E 13,8x, EPS \$16,19, LN \$11,34B vs Base \$9,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$155,47:** Cần giá 2030 đạt \$227,62 (P/E 13,8x, EPS \$16,49, LN \$11,55B vs Base \$9,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +18% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 15,0x) (EBIT 34,5%):** Giá hợp lý \$165,33 (+11,6%) - Doanh thu bình thường hóa tăng +8,5% từ nền TTM lên \$30,52 tỷ, biên EBIT sạch 34,5%, thuế 19,0% (NOPAT \$8,53 tỷ); áp dụng P/E mục tiêu 15,0x trừ \$4,99 tỷ nợ ròng trên 743,70 triệu CP hậu chia tách 25:1.
 - **Tầng 2 - Cạnh tranh AI & Nén Biên (-25% EBIT) (EBIT 25,9%):** Giá hợp lý \$85,03 (-42,6%) - Mất lưu lượng miễn phí buộc tăng chi Google/AI marketing: doanh thu giảm -6% về \$26,44 tỷ, biên EBIT giảm 25% về 25,9% (NOPAT \$5,55 tỷ), P/E nén -18% về 12,3x trừ \$4,99 tỷ nợ ròng.
 - **Tầng 3 - Suy thoái Du lịch Toàn cầu (-45% EBIT) (EBIT 19,0%):** Giá hợp lý \$45,25 (-69,4%) - Suy thoái kéo cầu du lịch giảm (-15% doanh thu về \$23,91 tỷ), biên EBIT giảm 45% về 19,0% (NOPAT \$3,68 tỷ), P/E về 10,5x (-30%) trừ \$4,99 tỷ nợ ròng.
-- **Bear Case (25%):** \$125,00 (-18,1%) - Tác nhân AI du lịch từ Google/OpenAI làm sụt giảm lưu lượng tự nhiên, buộc Booking tăng chi phí marketing hiệu suất và kéo biên EBIT điều chỉnh lùi về 29%; vụ kiện FTC với Priceline phát sinh thêm án phạt bổ sung; kinh tế châu Âu suy yếu đẩy tăng trưởng đêm phòng xuống dưới +3% và P/E nén về 10,5x.
-- **Base Case (50%):** \$192,00 (+25,8%) - Vụ việc FTC khép lại trong phạm vi dự phòng \$1 tỷ; doanh thu điều chỉnh tăng +8,5%/năm nhờ Connected Trip, châu Á (Agoda) và lưu trú thay thế; biên EBIT bình thường hóa quanh 34,5%; mua lại cổ phiếu quỹ tiếp tục thu hẹp 5%/năm số cổ phần giúp P/E phục hồi khiêm tốn lên 15,0x (vẫn thấp hơn trung vị \$213 của Phố Wall).
-- **Bull Case (25%):** \$235,00 (+54,0%) - Tỷ lệ đặt phòng trực tiếp qua ứng dụng và hạng thành viên Genius vượt trội giúp Booking biến công cụ AI thành kênh đối tác mới thay vì bị thay thế; Connected Trip tăng tốc đưa doanh thu tăng >+11%/năm với biên EBIT vượt 36% và thị trường tái định giá lên 18,0x.
-- **Weighted EV:** \$186,00 (+21,9%) | **R:R:** 1,43x
+- **Bear Case (25%):** \$125,00 (-19,6%) - Tác nhân AI du lịch từ Google/OpenAI làm sụt giảm lưu lượng tự nhiên, buộc Booking tăng chi phí marketing hiệu suất và kéo biên EBIT điều chỉnh lùi về 29%; vụ kiện FTC với Priceline phát sinh thêm án phạt bổ sung; kinh tế châu Âu suy yếu đẩy tăng trưởng đêm phòng xuống dưới +3% và P/E nén về 10,5x.
+- **Base Case (50%):** \$192,00 (+23,5%) - Vụ việc FTC khép lại trong phạm vi dự phòng \$1 tỷ; doanh thu điều chỉnh tăng +8,5%/năm nhờ Connected Trip, châu Á (Agoda) và lưu trú thay thế; biên EBIT bình thường hóa quanh 34,5%; mua lại cổ phiếu quỹ tiếp tục thu hẹp 5%/năm số cổ phần giúp P/E phục hồi khiêm tốn lên 15,0x (vẫn thấp hơn trung vị \$213 của Phố Wall).
+- **Bull Case (25%):** \$235,00 (+51,2%) - Tỷ lệ đặt phòng trực tiếp qua ứng dụng và hạng thành viên Genius vượt trội giúp Booking biến công cụ AI thành kênh đối tác mới thay vì bị thay thế; Connected Trip tăng tốc đưa doanh thu tăng >+11%/năm với biên EBIT vượt 36% và thị trường tái định giá lên 18,0x.
+- **Weighted EV:** \$186,00 (+19,6%) | **R:R:** 1,20x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

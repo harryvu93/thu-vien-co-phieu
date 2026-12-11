@@ -1,6 +1,6 @@
 # Leonardo S.p.A. (LDOF) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €55,67 (04/12/2026 16:46 CET) | **Vốn hóa:** 31,94B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Quốc phòng Điện tử, Trực thăng, Phòng thủ Lục quân & Hàng không Vũ trụ Châu Âu (European Defense Prime & Electronics) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** €56,86 (11/12/2026 17:37 CET) | **Vốn hóa:** 31,94B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Quốc phòng Điện tử, Trực thăng, Phòng thủ Lục quân & Hàng không Vũ trụ Châu Âu (European Defense Prime & Electronics) | **Lynch:** Stalwart
 
 *Nhà vô địch quốc phòng Ý dưới sự bảo trợ 30,2% của Bộ Kinh tế & Tài chính Ý (MEF) đang giao dịch tại €55,37 (Forward P/E 19,09x, EV/EBITDA 13,00x) sau KQKD 9M/2026 bùng nổ với đơn hàng tồn đọng kỷ lục €60,4 tỷ (+28% YoY), thương vụ thâu tóm €1,6 tỷ Iveco Defence Vehicles (IDV) và lần đầu tiên dòng tiền FOCF hữu cơ 9 tháng chuyển dương (+€22M).*
 
@@ -85,14 +85,14 @@ Cấu trúc quản trị của Leonardo S.p.A. đứng đầu bởi GM & CEO Lor
 - **FY2028E (Base):** Doanh thu 24,42B EUR (+6,2%) | Biên EBIT 11,0% | LN ròng 1,99B EUR | EPS €3,55 | FCF/cp €3,20
 - **FY2029E (Base):** Doanh thu 25,66B EUR (+5,1%) | Biên EBIT 11,0% | LN ròng 2,09B EUR | EPS €3,79 | FCF/cp €3,41
 - **FY2030E (Base):** Doanh thu 26,70B EUR (+4,1%) | Biên EBIT 11,0% | LN ròng 2,17B EUR | EPS €4,00 | FCF/cp €3,60
-- **Định giá Ngược 2030 tại €55,67:** Cần giá 2030 đạt €81,51 (P/E 17,9x, EPS €4,54, LN 2,47B EUR vs Base 2,17B EUR). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +14%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại €56,86:** Cần giá 2030 đạt €83,25 (P/E 17,9x, EPS €4,64, LN 2,52B EUR vs Base 2,17B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hợp nhất IDV & Giảm lỗ 787) (EBIT 11,0%):** Giá hợp lý €63,01 (+13,8%) - Doanh thu FY27E đạt €23,80 tỷ (+7,7% từ guidance FY26 €22,1B); biên EBIT đạt 11,0% (thuế 26%, NOPAT €1,94B); bội số EV/NOPAT 20,5x trừ €3,37B nợ ròng trên 576,8M cp.
 - **Tầng 2 - Sốc Chuỗi cung ứng & Trì hoãn Aerostructures/FX (EBIT 9,0%):** Giá hợp lý €42,34 (-23,5%) - USD suy yếu và tắc nghẽn linh kiện kìm doanh thu ở €21,40 tỷ; lỗ Aerostructures thu hẹp chậm và chi phí tích hợp IDV ép biên EBIT xuống 9,0% (NOPAT €1,43B); bội số nén về 19,5x trừ €3,37B nợ ròng.
 - **Tầng 3 - Giãn Tiến độ Ngân sách NATO & Nén Bội số Toàn ngành (EBIT 7,5%):** Giá hợp lý €26,99 (-51,3%) - Hạ nhiệt địa chính trị làm chậm giải ngân đơn hàng mới đưa doanh thu về €19,50 tỷ; đòn bẩy hoạt động kéo biên EBIT về 7,5% (NOPAT €1,08B); bội số phòng thủ 17,5x trừ €3,37B nợ ròng.
-- **Bear Case (25%):** €44,50 (-20,1%) - Đàm phán hạ nhiệt xung đột Đông Âu khiến dòng tiền chốt lời mạnh nhóm quốc phòng châu Âu, đồng thời tích hợp IDV gặp ma sát hoặc đàm phán liên doanh Aerostructures đổ vỡ khiến biên EBIT hợp nhất lùi về dưới 9,0%. Forward P/E nén về 15,5x, kéo giá kiểm định lại đáy 52 tuần (€44,25).
-- **Base Case (50%):** €64,00 (+15,0%) - Leonardo chuyển hóa đều đặn backlog €60,4 tỷ với tăng trưởng doanh thu 8,5%/năm sau khi hợp nhất trọn năm IDV; biên EBIT tiến lên 11,0% nhờ Electronics/Aircraft và Aerostructures giảm lỗ đều đặn. Cổ phiếu giữ bội số ~19,5x - 20,0x lợi nhuận dự phóng, tiệm cận mục tiêu €66,75 của Phố Wall.
-- **Bull Case (25%):** €75,50 (+35,6%) - Chi tiêu quốc phòng NATO tăng tốc vượt 2,5% - 3,0% GDP giúp đơn hàng GCAP, IDV, phòng không và DRS bùng nổ, đồng thời Leonardo chốt thành công liên doanh 50-50 Aerostructures và Project Bromo giúp biên EBIT vọt lên 12,0%+ và EV/EBITDA mở rộng lên 15,5x (sát mục tiêu cao €77,00).
-- **Weighted EV:** €62,00 (+11,4%) | **R:R:** 0,75x
+- **Bear Case (25%):** €44,50 (-21,7%) - Đàm phán hạ nhiệt xung đột Đông Âu khiến dòng tiền chốt lời mạnh nhóm quốc phòng châu Âu, đồng thời tích hợp IDV gặp ma sát hoặc đàm phán liên doanh Aerostructures đổ vỡ khiến biên EBIT hợp nhất lùi về dưới 9,0%. Forward P/E nén về 15,5x, kéo giá kiểm định lại đáy 52 tuần (€44,25).
+- **Base Case (50%):** €64,00 (+12,6%) - Leonardo chuyển hóa đều đặn backlog €60,4 tỷ với tăng trưởng doanh thu 8,5%/năm sau khi hợp nhất trọn năm IDV; biên EBIT tiến lên 11,0% nhờ Electronics/Aircraft và Aerostructures giảm lỗ đều đặn. Cổ phiếu giữ bội số ~19,5x - 20,0x lợi nhuận dự phóng, tiệm cận mục tiêu €66,75 của Phố Wall.
+- **Bull Case (25%):** €75,50 (+32,8%) - Chi tiêu quốc phòng NATO tăng tốc vượt 2,5% - 3,0% GDP giúp đơn hàng GCAP, IDV, phòng không và DRS bùng nổ, đồng thời Leonardo chốt thành công liên doanh 50-50 Aerostructures và Project Bromo giúp biên EBIT vọt lên 12,0%+ và EV/EBITDA mở rộng lên 15,5x (sát mục tiêu cao €77,00).
+- **Weighted EV:** €62,00 (+9,0%) | **R:R:** 0,58x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

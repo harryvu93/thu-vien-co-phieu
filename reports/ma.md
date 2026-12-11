@@ -1,6 +1,6 @@
 # Mastercard Inc. (MA) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$673,25 (04/12/2026 17:01 CET) | **Vốn hóa:** \$578,60B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thanh toán Toàn cầu & Dịch vụ Giá trị Gia tăng (Open-Loop Payment Network) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$661,33 (11/12/2026 22:00 CET) | **Vốn hóa:** \$578,60B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thanh toán Toàn cầu & Dịch vụ Giá trị Gia tăng (Open-Loop Payment Network) | **Lynch:** Stalwart
 
 *Cỗ máy thanh toán tăng trưởng doanh thu 14,0% với tỷ trọng xuyên biên giới và Dịch vụ Giá trị Gia tăng vượt trội, nhưng Forward P/E 28,6x sau nhịp tăng 39,5% trong 6 tháng khiến biên an toàn bị nén chặt.*
 
@@ -81,14 +81,14 @@ Hai biến số kiểm toán cốt lõi của sub-sector tại Mastercard gồm:
 - **FY2028E (Base):** Doanh thu \$43,35B (+8,4%) | Biên EBIT 58,5% | LN ròng \$20,80B | EPS \$24,79 | FCF/cp \$22,31
 - **FY2029E (Base):** Doanh thu \$46,21B (+6,6%) | Biên EBIT 57,5% | LN ròng \$21,79B | EPS \$26,37 | FCF/cp \$23,73
 - **FY2030E (Base):** Doanh thu \$48,51B (+5,0%) | Biên EBIT 56,5% | LN ròng \$22,48B | EPS \$27,61 | FCF/cp \$24,85
-- **Định giá Ngược 2030 tại \$673,25:** Cần giá 2030 đạt \$985,71 (P/E 26,2x, EPS \$37,59, LN \$30,60B vs Base \$22,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +36% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$661,33:** Cần giá 2030 đạt \$968,25 (P/E 26,2x, EPS \$36,93, LN \$30,06B vs Base \$22,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +34% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 60,5%):** Giá hợp lý \$695,60 (+4,7%) - Doanh thu 2027E tăng +12,0% lên \$40,64B nhờ VAS (+18%) và cross-border (+11%); biên EBIT giữ 60,5% (NOPAT \$20,16B); bội số EV/NOPAT 30,5x trừ nợ ròng \$13,47B trên 864,7M cp.
 - **Tầng 2 - Siết Phí UK PSR/EU & Giảm tốc Cross-Border (EBIT 56,0%):** Giá hợp lý \$478,85 (-27,9%) - Áp lực UK PSR/EU và rebates kéo tăng trưởng doanh thu chậm còn +4,7% (\$38,00B); biên EBIT giảm 450 bps về 56,0% (NOPAT \$17,45B); bội số nén về 24,5x.
 - **Tầng 3 - Suy thoái Toàn cầu & Nén Bội số Phòng thủ (EBIT 52,0%):** Giá hợp lý \$324,69 (-51,1%) - Suy giảm du lịch quốc tế và tiêu dùng kéo doanh thu về \$34,50B (-4,9% vs TTM); biên EBIT lùi về 52,0% (NOPAT \$14,71B); bội số nén về 20,0x.
-- **Bear Case (25%):** \$535,00 (-20,5%) - Tăng trưởng du lịch xuyên biên giới và tiêu dùng Châu Âu hạ nhiệt kéo doanh thu xuống mức 7% - 8%/năm, trong khi cơ quan quản lý Anh/EU siết phí scheme fees và client incentives tăng cao; Forward P/E nén từ 28,6x về 22x - 23x.
-- **Base Case (50%):** \$720,00 (+6,9%) - Doanh thu duy trì tốc độ kép 12,0%/năm nhờ động lực song hành từ cross-border và mảng Dịch vụ Giá trị Gia tăng (VAS/Mastercard Move); biên EBIT giữ quanh 60,5% và cổ phiếu giao dịch ổn định ở ~28x Forward P/E (sát đồng thuận Phố Wall \$727,41).
-- **Bull Case (25%):** \$800,00 (+18,8%) - Mảng Dịch vụ Bảo mật AI, B2B Virtual Card và Mastercard Move bùng nổ giúp doanh thu tăng tốc >14,5%/năm, biên EBIT mở rộng lên trên 62,5% nhờ đòn bẩy phần mềm; thị trường trả mức 30x - 31x Forward P/E (khớp mục tiêu cao nhất của Phố Wall).
-- **Weighted EV:** \$693,75 (+3,0%) | **R:R:** 0,34x
+- **Bear Case (25%):** \$535,00 (-19,1%) - Tăng trưởng du lịch xuyên biên giới và tiêu dùng Châu Âu hạ nhiệt kéo doanh thu xuống mức 7% - 8%/năm, trong khi cơ quan quản lý Anh/EU siết phí scheme fees và client incentives tăng cao; Forward P/E nén từ 28,6x về 22x - 23x.
+- **Base Case (50%):** \$720,00 (+8,9%) - Doanh thu duy trì tốc độ kép 12,0%/năm nhờ động lực song hành từ cross-border và mảng Dịch vụ Giá trị Gia tăng (VAS/Mastercard Move); biên EBIT giữ quanh 60,5% và cổ phiếu giao dịch ổn định ở ~28x Forward P/E (sát đồng thuận Phố Wall \$727,41).
+- **Bull Case (25%):** \$800,00 (+21,0%) - Mảng Dịch vụ Bảo mật AI, B2B Virtual Card và Mastercard Move bùng nổ giúp doanh thu tăng tốc >14,5%/năm, biên EBIT mở rộng lên trên 62,5% nhờ đòn bẩy phần mềm; thị trường trả mức 30x - 31x Forward P/E (khớp mục tiêu cao nhất của Phố Wall).
+- **Weighted EV:** \$693,75 (+4,9%) | **R:R:** 0,46x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

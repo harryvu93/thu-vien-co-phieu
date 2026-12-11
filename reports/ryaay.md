@@ -1,6 +1,6 @@
 # Ryanair Holdings (ADR) (RYAAY) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$56,31 (04/12/2026 17:00 CET) | **Vốn hóa:** \$28,98B | **Ngành:** Hàng không | **Sub-sector:** Hàng không giá rẻ tối giản (Ultra-Low-Cost Carrier - ULCC) châu Âu | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$59,54 (11/12/2026 22:00 CET) | **Vốn hóa:** \$28,98B | **Ngành:** Hàng không | **Sub-sector:** Hàng không giá rẻ tối giản (Ultra-Low-Cost Carrier - ULCC) châu Âu | **Lynch:** Stalwart
 
 *Hãng bay chi phí siêu thấp (ULCC) thống trị châu Âu với đội bay 620 chiếc không vướng nợ và tiền mặt ròng +1,98 tỷ EUR, giao dịch tại 55,95 USD/ADR (Forward P/E 13,22x) khi thị trường lo ngại cú tăng gấp đôi giá dầu giao ngay chưa phòng hộ và tiến độ giao Boeing 737 MAX-10.*
 
@@ -84,14 +84,14 @@ Ban điều hành dày dạn bậc nhất ngành hàng không gồm Group CEO Mi
 - **FY2028E (Base):** Doanh thu 17,41B EUR (+4,6%) | Biên EBIT 13,0% | LN ròng 1,98B EUR | EPS \$3,92 | FCF/cp \$3,52
 - **FY2029E (Base):** Doanh thu 18,09B EUR (+3,9%) | Biên EBIT 13,0% | LN ròng 2,06B EUR | EPS \$4,01 | FCF/cp \$3,61
 - **FY2030E (Base):** Doanh thu 18,68B EUR (+3,3%) | Biên EBIT 13,0% | LN ròng 2,13B EUR | EPS \$4,08 | FCF/cp \$3,67
-- **Định giá Ngược 2030 tại \$56,31:** Cần giá 2030 đạt \$82,44 (P/E 13,8x, EPS \$5,97, LN 3,11B EUR vs Base 2,13B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$59,54:** Cần giá 2030 đạt \$87,17 (P/E 13,8x, EPS \$6,32, LN 3,29B EUR vs Base 2,13B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +55% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E-FY28E Ổn định & Nhận MAX-10) (EBIT 13,0%):** Giá hợp lý \$62,28 (+11,3%) - Doanh thu mở rộng +6,0% lên €16,76B nhờ nhận 16 chiếc MAX-10 đầu năm 2027; biên EBIT 13,0% (thuế 12,5%, NOPAT €1.91B); bội số 15,0x EV/NOPAT cộng €1,98B tiền mặt ròng trên 517,92M ADR (FX 1,055 USD/EUR).
 - **Tầng 2 - Sốc Nhiên liệu Đáo hạn Hedge & Nén Giá vé (EBIT 10,0%):** Giá hợp lý \$43,48 (-22,3%) - Doanh thu đi ngang €15,81B khi tăng trưởng khách chậm lại; giá jet fuel neo cao kéo biên EBIT về 10,0% (NOPAT €1.38B); bội số chiết khấu về 14,0x cộng €1,98B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Châu Âu + Đóng băng Giao Boeing MAX-10 (EBIT 7,5%):** Giá hợp lý \$28,60 (-48,9%) - Cầu du lịch châu Âu suy giảm kéo doanh thu xuống €14,70B (-7,0% vs TTM); biên EBIT nén về 7,5% (NOPAT €0.96B); bội số phòng thủ 12,5x cộng €1,98B tiền mặt ròng.
-- **Bear Case (25%):** \$45,00 (-20,1%) - Boeing tiếp tục trễ bàn giao sang mùa hè 2027 khiến sản lượng khách đi ngang, giá dầu tăng mạnh sau khi các hợp đồng hedge cũ đáo hạn kéo biên EBIT xuống 9,5%, P/E bị nén về 11,5x.
-- **Base Case (50%):** \$66,00 (+17,2%) - Doanh thu tăng trưởng 6%/năm khi nguồn cung tàu bay dần ổn định, biên EBIT giữ quanh 13,0%, dòng tiền tự do phục hồi hỗ trợ trả cổ tức và mua cổ phiếu quỹ, P/E mục tiêu đạt 15,0x.
-- **Bull Case (25%):** \$78,00 (+38,5%) - Boeing đẩy nhanh tiến độ bàn giao, trung tâm MRO Seville đi vào vận hành tối ưu chi phí giúp biên EBIT vươn lại vùng 15%, định giá tái lập mức 16,5x P/E tương đương vùng đỉnh lịch sử.
-- **Weighted EV:** \$63,75 (+13,2%) | **R:R:** 0,86x
+- **Bear Case (25%):** \$45,00 (-24,4%) - Boeing tiếp tục trễ bàn giao sang mùa hè 2027 khiến sản lượng khách đi ngang, giá dầu tăng mạnh sau khi các hợp đồng hedge cũ đáo hạn kéo biên EBIT xuống 9,5%, P/E bị nén về 11,5x.
+- **Base Case (50%):** \$66,00 (+10,8%) - Doanh thu tăng trưởng 6%/năm khi nguồn cung tàu bay dần ổn định, biên EBIT giữ quanh 13,0%, dòng tiền tự do phục hồi hỗ trợ trả cổ tức và mua cổ phiếu quỹ, P/E mục tiêu đạt 15,0x.
+- **Bull Case (25%):** \$78,00 (+31,0%) - Boeing đẩy nhanh tiến độ bàn giao, trung tâm MRO Seville đi vào vận hành tối ưu chi phí giúp biên EBIT vươn lại vùng 15%, định giá tái lập mức 16,5x P/E tương đương vùng đỉnh lịch sử.
+- **Weighted EV:** \$63,75 (+7,1%) | **R:R:** 0,44x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,9/10) & Phản đề Munger
 

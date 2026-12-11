@@ -1,6 +1,6 @@
 # Taiwan Semiconductor ADR (TSM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$356,71 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,95T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Đúc bán dẫn tiên tiến & Đóng gói CoWoS (Pure-Play Foundry) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$330,97 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,95T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Đúc bán dẫn tiên tiến & Đóng gói CoWoS (Pure-Play Foundry) | **Lynch:** Stalwart
 
 *Trạm thu phí độc quyền của kỷ nguyên AI với nút N2 đạt 8% ngay quý đầu thương mại hóa, HPC chiếm 68% doanh thu và biên gộp 66,4%; cú giảm 23% về \$375,15 (16,0x Fwd P/E) mở ra biên an toàn hiếm có bất chấp rủi ro địa chính trị.*
 
@@ -88,14 +88,14 @@ Văn hóa quản trị kỹ trị mẫu mực kế thừa từ nhà sáng lập 
 - **FY2028E (Base):** Doanh thu 6,61T TWD (+13,9%) | Biên EBIT 54,0% | LN ròng 3,04T TWD | EPS \$18,58 | FCF/cp \$16,72
 - **FY2029E (Base):** Doanh thu 7,30T TWD (+10,3%) | Biên EBIT 53,0% | LN ròng 3,29T TWD | EPS \$20,42 | FCF/cp \$18,38
 - **FY2030E (Base):** Doanh thu 7,81T TWD (+7,1%) | Biên EBIT 52,0% | LN ròng 3,45T TWD | EPS \$21,79 | FCF/cp \$19,61
-- **Định giá Ngược 2030 tại \$356,71:** Cần giá 2030 đạt \$522,26 (P/E 22,1x, EPS \$23,65, LN 3,75T TWD vs Base 3,45T TWD). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +9%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$330,97:** Cần giá 2030 đạt \$484,57 (P/E 22,1x, EPS \$21,95, LN 3,48T TWD vs Base 3,45T TWD). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +1%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 56,0%):** Giá hợp lý \$423,42 (+12,9%) - Doanh thu 2027E tăng +21% lên 5.983,2B TWD nhờ N2 và CoWoS; biên EBIT 56,0%, thuế 15,0% (NOPAT 2.848,0B TWD); 24,0x EV/NOPAT cộng tiền ròng 2.947,2B TWD quy đổi tỷ giá 0,0308 trên 5.186,5M ADR.
 - **Tầng 2 - Pha loãng Fab Ngoại & Thuế quan Mỹ (EBIT 48,0%):** Giá hợp lý \$242,23 (-35,4%) - Tăng trưởng chậm lại còn 5.300,0B TWD (+7,2% vs TTM); chi phí Arizona + thuế quan kéo biên EBIT giảm 800 bps về 48,0% (NOPAT 2.162,4B TWD); bội số nén về 17,5x cộng tiền ròng 2.947,2B TWD.
 - **Tầng 3 - Sốc Địa chính trị & Hạ nhiệt AI (EBIT 40,0%):** Giá hợp lý \$137,44 (-63,4%) - Cú sốc căng thẳng thương mại/cầu kéo doanh thu lùi về 4.400,0B TWD (-11% vs TTM) và biên EBIT về 40,0% (NOPAT 1.496,0B TWD); bội số chiết khấu địa chính trị 13,5x cộng tiền ròng 2.947,2B TWD.
-- **Bear Case (25%):** \$295,00 (-17,3%) - Căng thẳng eo biển Đài Loan hoặc áp lực thuế quan bán dẫn Mỹ khiến phần bù rủi ro tăng vọt (WACC >12%), đồng thời chi phí khấu hao các fab Mỹ/Nhật/Đức và AI CapEx hạ nhiệt kéo biên gộp từ 66% về 55%, nén P/E về 13-14x.
-- **Base Case (50%):** \$475,00 (+33,2%) - Công suất N3, lộ trình thương mại hóa N2 và CoWoS duy trì lấp đầy >95%; biên EBIT giữ vững ~55-57% nhờ quyền định giá wafer bù đắp phần pha loãng từ fab nước ngoài, đưa cổ phiếu trở lại vùng ~20x EPS 2027-2028.
-- **Bull Case (25%):** \$590,00 (+65,4%) - Nhu cầu AI silicon (GPU + hyperscaler ASICs) kéo dài tình trạng khan hiếm công suất CoWoS và N2/A16 đến hết năm 2028; chiết khấu địa chính trị thu hẹp giúp TSMC tiệm cận mục tiêu trung bình của phố Wall (\$590).
-- **Weighted EV:** \$458,75 (+28,6%) | **R:R:** 1,92x
+- **Bear Case (25%):** \$295,00 (-10,9%) - Căng thẳng eo biển Đài Loan hoặc áp lực thuế quan bán dẫn Mỹ khiến phần bù rủi ro tăng vọt (WACC >12%), đồng thời chi phí khấu hao các fab Mỹ/Nhật/Đức và AI CapEx hạ nhiệt kéo biên gộp từ 66% về 55%, nén P/E về 13-14x.
+- **Base Case (50%):** \$475,00 (+43,5%) - Công suất N3, lộ trình thương mại hóa N2 và CoWoS duy trì lấp đầy >95%; biên EBIT giữ vững ~55-57% nhờ quyền định giá wafer bù đắp phần pha loãng từ fab nước ngoài, đưa cổ phiếu trở lại vùng ~20x EPS 2027-2028.
+- **Bull Case (25%):** \$590,00 (+78,3%) - Nhu cầu AI silicon (GPU + hyperscaler ASICs) kéo dài tình trạng khan hiếm công suất CoWoS và N2/A16 đến hết năm 2028; chiết khấu địa chính trị thu hẹp giúp TSMC tiệm cận mục tiêu trung bình của phố Wall (\$590).
+- **Weighted EV:** \$458,75 (+38,6%) | **R:R:** 4,00x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (8,0/10) & Phản đề Munger
 

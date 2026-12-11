@@ -1,6 +1,6 @@
 # Grab Holdings (GRAB) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$2,80 (04/12/2026 17:01 CET) | **Vốn hóa:** \$11,50B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Siêu ứng dụng Đông Nam Á (Di chuyển, Giao nhận & Tài chính số) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$2,79 (11/12/2026 22:00 CET) | **Vốn hóa:** \$11,50B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Siêu ứng dụng Đông Nam Á (Di chuyển, Giao nhận & Tài chính số) | **Lynch:** Turnaround
 
 *Cột mốc lịch sử Q3/2026: cả 3 mảng Deliveries, Mobility và Financial Services lần đầu tiên cùng có lãi Adj. EBITDA (\$237M, +73% YoY), doanh thu +27,4% YoY ở mức giá sát đáy 52 tuần (\$2,85) với đệm tiền ròng \$3,83 tỷ, nhưng OCF GAAP bị hút mạnh vào mở rộng dư nợ ngân hàng số \$2,7 tỷ.*
 
@@ -82,14 +82,14 @@ Phân ngành Siêu ứng dụng Đông Nam Á (SEA Super-app) kết hợp Di chu
 - **FY2028E (Base):** Doanh thu \$4,99B (+10,8%) | Biên EBIT 12,5% | LN ròng \$498,8M | EPS \$0,130 | FCF/cp \$0,117
 - **FY2029E (Base):** Doanh thu \$5,40B (+8,2%) | Biên EBIT 12,5% | LN ròng \$539,7M | EPS \$0,143 | FCF/cp \$0,129
 - **FY2030E (Base):** Doanh thu \$5,71B (+5,9%) | Biên EBIT 12,5% | LN ròng \$571,4M | EPS \$0,154 | FCF/cp \$0,139
-- **Định giá Ngược 2030 tại \$2,80:** Cần giá 2030 đạt \$4,10 (P/E 20,2x, EPS \$0,203, LN \$751,6M vs Base \$571,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +32% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$2,79:** Cần giá 2030 đạt \$4,08 (P/E 20,2x, EPS \$0,202, LN \$748,9M vs Base \$571,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +31% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E Quy mô & Tiền ròng \$3,83B) (EBIT 12,5%):** Giá hợp lý \$3,54 (+24,4%) - Doanh thu đạt \$4,61B (+16% YoY trên nền \$3,97B TTM), biên EBIT ổn định 12,5%, thuế 20%, P/E 22x cộng \$3,83B tiền mặt ròng (chưa chiết khấu sâu tín dụng).
 - **Tầng 2 - Nén Biên Trợ giá & Trích lập (-25% EBIT) (EBIT 9,4%):** Giá hợp lý \$2,25 (-20,9%) - Tăng trưởng chậm về \$3,73B (-6%), áp lực khuyến mãi + trích lập dự phòng Superbank/GrabFin kéo biên EBIT giảm 25% về 9,4%, P/E nén về 18,0x + \$3,83B tiền ròng.
 - **Tầng 3 - Sốc Tín dụng ĐNA & Cạnh tranh (-45% EBIT) (EBIT 6,9%):** Giá hợp lý \$1,47 (-48,4%) - Suy thoái ĐNA + nợ xấu tăng buộc trích lập mạnh: doanh thu lùi về \$3,37B (-15%), biên EBIT tụt 45% về 6,9%, P/E về 15,0x + \$3,0B tiền ròng (chiết khấu vốn đệm ngân hàng).
-- **Bear Case (25%):** \$2,15 (-23,2%) - Cạnh tranh khuyến mãi tại Indonesia, Việt Nam và Malaysia bùng phát trở lại kéo biên EBIT trượt xuống dưới 8%; nợ xấu mảng GrabFin/Digibank tăng buộc tăng mạnh trích lập dự phòng; Uber hoặc SoftBank thoái vốn gây áp lực cung kéo EV/Revenue về 1,2x cộng tiền ròng chiết khấu.
-- **Base Case (50%):** \$3,75 (+33,9%) - Doanh thu duy trì tốc độ +16%/năm lên quanh \$4,6 tỷ nhờ nhu cầu di chuyển, giao nhận ổn định và đóng góp của GrabAds; biên EBIT bình thường hóa đạt 12,5%; mảng FinTech tăng trưởng có kiểm soát nợ xấu; thị trường định giá quanh 15x EV/EBITDA bình thường hóa cộng lớp đệm tiền ròng \$3,83 tỷ.
-- **Bull Case (25%):** \$4,95 (+76,8%) - Đòn bẩy vận hành vượt kỳ vọng đưa biên EBIT tiến lên 16% - 18% (tương đương hiệu suất Q3 2026 duy trì cả năm), GXS/GXBank đạt điểm hòa vốn sớm với tỷ lệ nợ xấu thấp và doanh nghiệp dùng tiền ròng mua lại cổ phiếu hấp thụ lượng hàng tiềm tàng từ cổ đông chiến lược; tái định giá lên 22x EPS bình thường hóa.
-- **Weighted EV:** \$3,65 (+30,4%) | **R:R:** 1,46x
+- **Bear Case (25%):** \$2,15 (-22,9%) - Cạnh tranh khuyến mãi tại Indonesia, Việt Nam và Malaysia bùng phát trở lại kéo biên EBIT trượt xuống dưới 8%; nợ xấu mảng GrabFin/Digibank tăng buộc tăng mạnh trích lập dự phòng; Uber hoặc SoftBank thoái vốn gây áp lực cung kéo EV/Revenue về 1,2x cộng tiền ròng chiết khấu.
+- **Base Case (50%):** \$3,75 (+34,4%) - Doanh thu duy trì tốc độ +16%/năm lên quanh \$4,6 tỷ nhờ nhu cầu di chuyển, giao nhận ổn định và đóng góp của GrabAds; biên EBIT bình thường hóa đạt 12,5%; mảng FinTech tăng trưởng có kiểm soát nợ xấu; thị trường định giá quanh 15x EV/EBITDA bình thường hóa cộng lớp đệm tiền ròng \$3,83 tỷ.
+- **Bull Case (25%):** \$4,95 (+77,4%) - Đòn bẩy vận hành vượt kỳ vọng đưa biên EBIT tiến lên 16% - 18% (tương đương hiệu suất Q3 2026 duy trì cả năm), GXS/GXBank đạt điểm hòa vốn sớm với tỷ lệ nợ xấu thấp và doanh nghiệp dùng tiền ròng mua lại cổ phiếu hấp thụ lượng hàng tiềm tàng từ cổ đông chiến lược; tái định giá lên 22x EPS bình thường hóa.
+- **Weighted EV:** \$3,65 (+30,8%) | **R:R:** 1,50x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

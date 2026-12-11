@@ -1,6 +1,6 @@
 # Adobe Inc. (ADBE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$224,51 (04/12/2026 17:01 CET) | **Vốn hóa:** \$84,71B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Phần mềm Sáng tạo, Tài liệu Số & Trải nghiệm Khách hàng SaaS (Creative / Document / Experience Cloud) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$207,89 (11/12/2026 22:00 CET) | **Vốn hóa:** \$84,71B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Phần mềm Sáng tạo, Tài liệu Số & Trải nghiệm Khách hàng SaaS (Creative / Document / Experience Cloud) | **Lynch:** Stalwart
 
 *Đế chế phần mềm sáng tạo với biên gộp 89,3% và \$9,35 tỷ FCF bị tái định giá về đáy Forward P/E 7,94x vì nỗi lo GenAI (Sora/Midjourney/Canva) ăn mòn tăng trưởng ghế Creative Cloud và phản ứng mệt mỏi với giá thuê bao.*
 
@@ -83,14 +83,14 @@ Shantanu Narayen (61 tuổi, Chủ tịch & CEO, tổng thù lao \$5,80 triệu)
 - **FY2028E (Base):** Doanh thu \$29,48B (+5,9%) | Biên EBIT 34,5% | LN ròng \$8,14B | EPS \$21,55 | FCF/cp \$19,39
 - **FY2029E (Base):** Doanh thu \$30,84B (+4,6%) | Biên EBIT 34,5% | LN ròng \$8,51B | EPS \$22,88 | FCF/cp \$20,60
 - **FY2030E (Base):** Doanh thu \$31,90B (+3,4%) | Biên EBIT 34,5% | LN ròng \$8,80B | EPS \$24,03 | FCF/cp \$21,63
-- **Định giá Ngược 2030 tại \$224,51:** Cần giá 2030 đạt \$328,71 (P/E 12,4x, EPS \$26,47, LN \$9,70B vs Base \$8,80B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +10%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$207,89:** Cần giá 2030 đạt \$304,37 (P/E 12,4x, EPS \$24,51, LN \$8,98B vs Base \$8,80B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +2%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY26-27) (EBIT 34,5%):** Giá hợp lý \$245,68 (+12,9%) - Doanh thu giữ nền TTM \$25,97B (trước đà tăng FY27), biên EBIT chuẩn hóa 34,5%, thuế 20% (NOPAT \$7,17B), P/E mục tiêu 13,5x trừ \$1,15B nợ ròng trên 389,2M CP.
 - **Tầng 2 - Sốc Nén Biên AI & Rời ghế SMB (-25% EBIT) (EBIT 25,9%):** Giá hợp lý \$141,31 (-35,1%) - Doanh thu giảm -6% về \$24,41B do mất thị phần SMB, chi phí GPU và chiến tranh giá ép biên EBIT giảm 25% về 25,9% (NOPAT \$5,06B), P/E nén 18% về 11,1x trừ \$1,15B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Gián đoạn GenAI Nặng (-45% EBIT) (EBIT 19,0%):** Giá hợp lý \$78,93 (-63,7%) - Cú sốc cầu + AI thay thế diện rộng làm doanh thu giảm -15% về \$22,07B, biên EBIT lùi 45% về 19,0% (NOPAT \$3,35B), P/E phòng thủ 9,5x trừ \$1,15B nợ ròng.
-- **Bear Case (30%):** \$155,00 (-31,0%) - Công cụ GenAI video/ảnh bên ngoài và Canva/Figma ăn mòn phân khúc SMB/prosumer, kéo tăng trưởng doanh thu chậm về dưới +5%/năm; chi phí suy luận GPU Firefly và tích hợp Semrush đẩy biên EBIT lùi về 28% - 30%; hậu quả dàn xếp FTC làm tăng tỷ lệ hủy thuê bao; thị trường ép bội số P/E về 8,5x - 9,5x (tiệm cận mục tiêu thấp \$140).
-- **Base Case (45%):** \$255,00 (+13,6%) - Creative & Marketing Professionals (CMP) giữ chân được khách hàng doanh nghiệp nhờ an toàn bản quyền Firefly và tích hợp Semrush, trong khi BP&C (Acrobat AI) duy trì tăng trưởng hai chữ số giúp tổng doanh thu tăng +8,5%/năm; biên EBIT ổn định quanh 34,5%; mua lại cổ phiếu quỹ ~\$8 - \$9 tỷ/năm giúp EPS tăng 2 chữ số và P/E phục hồi khiêm tốn lên 13,5x (sát trung vị \$260 Phố Wall).
-- **Bull Case (25%):** \$330,00 (+47,0%) - Firefly và hệ sinh thái 1 tỷ MAU chuyển đổi thành công thành động cơ tăng ARPU và thu hút khách hàng mới, đẩy tăng trưởng doanh thu tái tăng tốc trên +12%/năm; lo ngại co hẹp số ghế dịu xuống giúp biên EBIT giữ >= 36% và thị trường tái định giá cổ phiếu lên 17,5x - 18x.
-- **Weighted EV:** \$243,75 (+8,6%) | **R:R:** 0,44x
+- **Bear Case (30%):** \$155,00 (-25,4%) - Công cụ GenAI video/ảnh bên ngoài và Canva/Figma ăn mòn phân khúc SMB/prosumer, kéo tăng trưởng doanh thu chậm về dưới +5%/năm; chi phí suy luận GPU Firefly và tích hợp Semrush đẩy biên EBIT lùi về 28% - 30%; hậu quả dàn xếp FTC làm tăng tỷ lệ hủy thuê bao; thị trường ép bội số P/E về 8,5x - 9,5x (tiệm cận mục tiêu thấp \$140).
+- **Base Case (45%):** \$255,00 (+22,7%) - Creative & Marketing Professionals (CMP) giữ chân được khách hàng doanh nghiệp nhờ an toàn bản quyền Firefly và tích hợp Semrush, trong khi BP&C (Acrobat AI) duy trì tăng trưởng hai chữ số giúp tổng doanh thu tăng +8,5%/năm; biên EBIT ổn định quanh 34,5%; mua lại cổ phiếu quỹ ~\$8 - \$9 tỷ/năm giúp EPS tăng 2 chữ số và P/E phục hồi khiêm tốn lên 13,5x (sát trung vị \$260 Phố Wall).
+- **Bull Case (25%):** \$330,00 (+58,7%) - Firefly và hệ sinh thái 1 tỷ MAU chuyển đổi thành công thành động cơ tăng ARPU và thu hút khách hàng mới, đẩy tăng trưởng doanh thu tái tăng tốc trên +12%/năm; lo ngại co hẹp số ghế dịu xuống giúp biên EBIT giữ >= 36% và thị trường tái định giá cổ phiếu lên 17,5x - 18x.
+- **Weighted EV:** \$243,75 (+17,2%) | **R:R:** 0,89x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,3/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Dell Technologies (DELL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$357,56 (04/12/2026 17:01 CET) | **Vốn hóa:** \$242,10B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Máy chủ AI, Hạ tầng Lưu trữ Doanh nghiệp & Thiết bị Đầu cuối (OEM) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$300,80 (11/12/2026 22:02 CET) | **Vốn hóa:** \$242,10B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Máy chủ AI, Hạ tầng Lưu trữ Doanh nghiệp & Thiết bị Đầu cuối (OEM) | **Lynch:** Cyclical
 
 *Cú bùng nổ ISG đẩy doanh thu Q3 FY27 tăng +103% YoY lên kỷ lục \$54,94 tỷ với backlog AI \$132,3 tỷ và giải phóng FCF \$3,47 tỷ trở lại, nhưng cấu trúc đa hạng cổ phiếu, vốn CSH âm và biên gộp ~20% giữ rủi ro chu kỳ ở mức cao.*
 
@@ -82,14 +82,14 @@ Sự hiện diện của Nhà sáng lập/Chủ tịch kiêm CEO Michael Saul De
 - **FY2028E (Base):** Doanh thu \$218,90B (+9,4%) | Biên EBIT 12,0% | LN ròng \$21,54B | EPS \$32,88 | FCF/cp \$29,59
 - **FY2029E (Base):** Doanh thu \$234,44B (+7,1%) | Biên EBIT 12,0% | LN ròng \$23,07B | EPS \$34,70 | FCF/cp \$31,23
 - **FY2030E (Base):** Doanh thu \$246,23B (+5,0%) | Biên EBIT 12,0% | LN ròng \$24,23B | EPS \$35,90 | FCF/cp \$32,31
-- **Định giá Ngược 2030 tại \$357,56:** Cần giá 2030 đạt \$523,51 (P/E 12,0x, EPS \$43,77, LN \$29,54B vs Base \$24,23B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +22% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$300,80:** Cần giá 2030 đạt \$440,40 (P/E 12,0x, EPS \$36,82, LN \$24,85B vs Base \$24,23B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +3%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E \$202B -> Chuẩn hóa) (EBIT 12,0%):** Giá hợp lý \$399,72 (+5,0%) - Doanh thu đạt \$202,0B (khớp hướng dẫn FY27 nâng mới), biên EBIT chuẩn hóa giữ 12,0% (thận trọng hơn 13,5% Q3 FY27), thuế 18% (NOPAT \$19,88B); áp dụng 14,0x EV/NOPAT trừ nợ ròng \$24,14B trên 635,81M cp tổng.
 - **Tầng 2 - Nén Biên LN (Sốc Thiếu Bộ nhớ & Tỷ trọng AI Server Biên mỏng) (EBIT 9,0%):** Giá hợp lý \$212,73 (-44,1%) - Doanh thu lùi về \$180,0B, chi phí DRAM/cạnh tranh OEM ép biên EBIT giảm 300 bps về 9,0% (NOPAT \$13,28B); bội số nén về 12,0x trừ nợ ròng \$24,14B trên 635,81M cp.
 - **Tầng 3 - Đảo chiều Chu kỳ CapEx AI & Suy thoái PC Doanh nghiệp (EBIT 6,5%):** Giá hợp lý \$83,59 (-78,0%) - Backlog hủy/trì hoãn kéo doanh thu về \$145,0B, đòn bẩy hoạt động kéo biên EBIT xuống 6,5% (NOPAT \$7,73B); bội số phòng thủ 10,0x trừ nợ ròng \$24,14B.
-- **Bear Case (25%):** \$275,00 (-23,1%) - Chi tiêu máy chủ AI doanh nghiệp chững lại hoặc thiếu hụt/tăng giá bộ nhớ DRAM ép biên gộp về 17%-18%; tồn kho chậm xoay vòng khiến FCF quay lại mức âm và P/E nén về ~8x.
-- **Base Case (50%):** \$450,00 (+25,9%) - Backlog \$132,3 tỷ giải ngân đều đặn giúp doanh thu FY27 đạt ~\$202B và tăng trưởng ~14%/năm giai đoạn sau, biên EBIT ổn định vùng 10,5%-12,0%, FCF dương bền vững >\$8B-\$10B/năm; cổ phiếu định giá lại quanh 13x-14x.
-- **Bull Case (25%):** \$560,00 (+56,6%) - Sóng nâng cấp AI doanh nghiệp + PC AI thương mại bùng nổ đồng thời trong 2027, tỷ trọng lưu trữ biên cao đẩy biên EBIT vượt 13%-14% và FCF vượt \$12B/năm; định giá mở rộng lên 15x-16x.
-- **Weighted EV:** \$433,75 (+21,3%) | **R:R:** 1,12x
+- **Bear Case (25%):** \$275,00 (-8,6%) - Chi tiêu máy chủ AI doanh nghiệp chững lại hoặc thiếu hụt/tăng giá bộ nhớ DRAM ép biên gộp về 17%-18%; tồn kho chậm xoay vòng khiến FCF quay lại mức âm và P/E nén về ~8x.
+- **Base Case (50%):** \$450,00 (+49,6%) - Backlog \$132,3 tỷ giải ngân đều đặn giúp doanh thu FY27 đạt ~\$202B và tăng trưởng ~14%/năm giai đoạn sau, biên EBIT ổn định vùng 10,5%-12,0%, FCF dương bền vững >\$8B-\$10B/năm; cổ phiếu định giá lại quanh 13x-14x.
+- **Bull Case (25%):** \$560,00 (+86,2%) - Sóng nâng cấp AI doanh nghiệp + PC AI thương mại bùng nổ đồng thời trong 2027, tỷ trọng lưu trữ biên cao đẩy biên EBIT vượt 13%-14% và FCF vượt \$12B/năm; định giá mở rộng lên 15x-16x.
+- **Weighted EV:** \$433,75 (+44,2%) | **R:R:** 5,78x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,8/10) & Phản đề Munger
 

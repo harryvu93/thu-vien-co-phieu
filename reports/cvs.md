@@ -1,6 +1,6 @@
 # CVS Health Corp. (CVS) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$86,29 (04/12/2026 17:01 CET) | **Vốn hóa:** \$108,37B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Chăm sóc Sức khỏe Tích hợp Đang Tái cấu trúc (Aetna + Caremark PBM + Nhà thuốc bán lẻ CVS) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$80,16 (11/12/2026 22:00 CET) | **Vốn hóa:** \$108,37B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Chăm sóc Sức khỏe Tích hợp Đang Tái cấu trúc (Aetna + Caremark PBM + Nhà thuốc bán lẻ CVS) | **Lynch:** Turnaround
 
 *Cú xoay trục lịch sử ngày 04/11/2026: CVS tuyên bố tách đôi tập đoàn vào nửa đầu 2028 (tách rời 9.000 nhà thuốc bán lẻ khỏi Aetna/Caremark), kết hợp Aetna MBR giảm về 91,3%, FCF \$11,83 tỷ và tái khởi động buyback ngay Q4/2026 ở mức Forward P/E 9,7x.*
 
@@ -82,14 +82,14 @@ Cấu trúc quản trị bước vào giai đoạn chuyển mình rõ nét: CEO 
 - **FY2028E (Base):** Doanh thu \$452,45B (+3,8%) | Biên EBIT 8,8% | LN ròng \$30,06B | EPS \$23,49 | FCF/cp \$21,15
 - **FY2029E (Base):** Doanh thu \$467,11B (+3,2%) | Biên EBIT 11,3% | LN ròng \$39,85B | EPS \$31,15 | FCF/cp \$28,03
 - **FY2030E (Base):** Doanh thu \$480,06B (+2,8%) | Biên EBIT 13,8% | LN ròng \$50,02B | EPS \$39,09 | FCF/cp \$35,18
-- **Định giá Ngược 2030 tại \$86,29:** Cần giá 2030 đạt \$126,34 (P/E 10,6x, EPS \$11,94, LN \$15,28B vs Base \$50,02B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 31% mức dự phóng Base Case (\$50,02B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$80,16:** Cần giá 2030 đạt \$117,36 (P/E 10,6x, EPS \$11,09, LN \$14,19B vs Base \$50,02B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 28% mức dự phóng Base Case (\$50,02B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Tách đôi & Giảm nợ (FY27E) (EBIT 3,8%):** Giá hợp lý \$102,15 (+20,6%) - Doanh thu FY27E tăng +4,8% lên \$438,23B; Aetna tiếp tục tối ưu MBR giúp biên EBIT chuẩn hóa về 3,8% (NOPAT \$12,57B sau thuế 24,5%); EV/NOPAT 15,2x trừ nợ ròng \$60,41B trên 1.279,47M cp.
 - **Tầng 2 - Sốc Cải tổ PBM & Chững Biên Aetna (EBIT 2,9%):** Giá hợp lý \$64,19 (-24,2%) - Luật PBM siết phí Caremark và chi phí y tế Aetna tăng trở lại kéo doanh thu đi ngang \$420,00B, biên EBIT nén về 2,9% (NOPAT \$9,20B); bội số EV/NOPAT 15,5x trừ nợ ròng \$60,41B.
 - **Tầng 3 - Sốc Chia tách Đổ vỡ & Chi phí Nợ Cao (EBIT 2,3%):** Giá hợp lý \$39,65 (-53,2%) - Buộc thoái vốn bất lợi hoặc suy thoái bán lẻ đẩy doanh thu về \$400,00B, biên EBIT tụt còn 2,3% (NOPAT \$6,95B); bội số EV/NOPAT 16,0x trừ đòn bẩy nợ ròng \$60,41B.
-- **Bear Case (25%):** \$65,00 (-24,7%) - Đạo luật cải tổ PBM đánh mạnh vào nguồn thu Caremark, chi phí y tế Aetna tăng trở lại làm MBR vượt 93% và chi phí chuẩn bị chia tách 2028 đội vốn; P/E nén xuống ~7,5x (dưới đáy 52W \$69,51).
-- **Base Case (50%):** \$102,00 (+18,2%) - Aetna duy trì đà cải thiện MBR hướng về ~90%, PCW hưởng lợi từ làn sóng đóng cửa quầy thuốc đối thủ, CVS trả thêm \$4B - \$5B nợ mỗi năm kèm buyback từ Q4/26 và thị trường tái định giá dần đón đầu thương vụ tách đôi 1H 2028 lên 11,5x EPS (dưới trung bình Phố Wall \$109,31).
-- **Bull Case (25%):** \$128,00 (+48,3%) - Kế hoạch tách đôi 'CVS Health' và 'CVS Pharmacy' giải phóng mạnh mẽ giá trị từng phần (sum-of-the-parts), Aetna phục hồi biên >4,0% kết hợp Oak Street/Signify có lãi thực và Caremark vượt qua sóng gió lập pháp; P/E vươn lên 13,5x - 14x (gần vùng cao Phố Wall \$146).
-- **Weighted EV:** \$99,25 (+15,0%) | **R:R:** 0,74x
+- **Bear Case (25%):** \$65,00 (-18,9%) - Đạo luật cải tổ PBM đánh mạnh vào nguồn thu Caremark, chi phí y tế Aetna tăng trở lại làm MBR vượt 93% và chi phí chuẩn bị chia tách 2028 đội vốn; P/E nén xuống ~7,5x (dưới đáy 52W \$69,51).
+- **Base Case (50%):** \$102,00 (+27,2%) - Aetna duy trì đà cải thiện MBR hướng về ~90%, PCW hưởng lợi từ làn sóng đóng cửa quầy thuốc đối thủ, CVS trả thêm \$4B - \$5B nợ mỗi năm kèm buyback từ Q4/26 và thị trường tái định giá dần đón đầu thương vụ tách đôi 1H 2028 lên 11,5x EPS (dưới trung bình Phố Wall \$109,31).
+- **Bull Case (25%):** \$128,00 (+59,7%) - Kế hoạch tách đôi 'CVS Health' và 'CVS Pharmacy' giải phóng mạnh mẽ giá trị từng phần (sum-of-the-parts), Aetna phục hồi biên >4,0% kết hợp Oak Street/Signify có lãi thực và Caremark vượt qua sóng gió lập pháp; P/E vươn lên 13,5x - 14x (gần vùng cao Phố Wall \$146).
+- **Weighted EV:** \$99,25 (+23,8%) | **R:R:** 1,44x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,6/10) & Phản đề Munger
 

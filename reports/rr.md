@@ -1,6 +1,6 @@
 # Rolls-Royce Holdings (RR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 1.407,4 GBp (04/12/2026 16:46 CET) | **Vốn hóa:** 116,25B GBp | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Động cơ hàng không thân rộng (Widebody EFH), Hệ thống điện dự phòng AI (Power Systems) & Lò phản ứng hạt nhân nhỏ SMR | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** 1.424,6 GBp (11/12/2026 17:38 CET) | **Vốn hóa:** 116,25B GBp | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Động cơ hàng không thân rộng (Widebody EFH), Hệ thống điện dự phòng AI (Power Systems) & Lò phản ứng hạt nhân nhỏ SMR | **Lynch:** Turnaround
 
 *Kỳ tích tái cấu trúc dưới thời CEO Tufan Erginbilgic đưa biên EBIT H1/2026 lên 22,5%, tiền mặt ròng +£2,14 tỷ và kích hoạt gói buyback £1,5 tỷ (trong chương trình £7B - £9B), nhưng thị giá 1.424,6 GBp (P/E 38,5x / P/B 41,5x) đòi hỏi kỷ luật trước tăng trưởng EFH chuẩn hóa và độ nhạy kế toán LTSA.*
 
@@ -82,14 +82,14 @@ Sự lột xác của Rolls-Royce gắn liền với dấu ấn quản trị k�
 - **FY2028E (Base):** Doanh thu 27,14B GBP (+7,5%) | Biên EBIT 20,5% | LN ròng 4,34B GBP | EPS 54,81 GBp | FCF/cp 49,33 GBp
 - **FY2029E (Base):** Doanh thu 28,77B GBP (+6,0%) | Biên EBIT 20,5% | LN ròng 4,60B GBP | EPS 58,98 GBp | FCF/cp 53,08 GBp
 - **FY2030E (Base):** Doanh thu 30,10B GBP (+4,7%) | Biên EBIT 20,5% | LN ròng 4,81B GBP | EPS 62,66 GBp | FCF/cp 56,40 GBp
-- **Định giá Ngược 2030 tại 1.407,4 GBp:** Cần giá 2030 đạt 2.060,6 GBp (P/E 24,8x, EPS 82,95 GBp, LN 6,37B GBP vs Base 4,81B GBP). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +32% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 1.424,6 GBp:** Cần giá 2030 đạt 2.085,8 GBp (P/E 24,8x, EPS 83,97 GBp, LN 6,45B GBP vs Base 4,81B GBP). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +34% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E EFH >115% & Power Systems AI) (EBIT 20,5%):** Giá hợp lý 1.580,3 GBp (+10,9%) - Doanh thu FY27E tăng +10,5% lên £25,59B nhờ Power Systems (£8,6B backlog) và Civil Aerospace; biên EBIT giữ 20,5% (thuế 22,0%, NOPAT £4,09B); EV/NOPAT 31,0x cộng +£2,11B tiền mặt ròng trên 8.160,24M cp (x100 GBp).
 - **Tầng 2 - Hạ nhiệt EFH & Điều chỉnh Giả định LTSA / Power Systems (EBIT 17,5%):** Giá hợp lý 1.049,4 GBp (-26,3%) - Lưu lượng bay đường dài chững lại và hết phần thuận lợi LTSA catch-ups kéo doanh thu về £23,00B, biên EBIT lùi về 17,5% (NOPAT £3,14B); EV/NOPAT nén về 26,6x cộng +£2,11B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Sự cố Tuabin Mới (EBIT 14,0%):** Giá hợp lý 614,7 GBp (-56,9%) - Cú sốc du lịch đường dài kết hợp lỗi bảo dưỡng mới trên dòng Trent kéo doanh thu xuống £20,00B, biên EBIT 14,0% (NOPAT £2,18B); EV/NOPAT phòng thủ 22,0x cộng +£2,11B tiền mặt ròng.
-- **Bear Case (25%):** 1.050,0 GBp (-25,4%) - Tăng trưởng giờ bay thân rộng (EFH) chậm lại do kinh tế toàn cầu hạ nhiệt hoặc sự cố độ bền động cơ Trent XWB-97/1000 làm đội chi phí bảo dưỡng (điều chỉnh giảm lợi nhuận LTSA), đồng thời đơn hàng backup AI hạ nhiệt; Forward P/E nén từ 28x về 21x.
-- **Base Case (50%):** 1.580,0 GBp (+12,3%) - Doanh thu tăng trưởng 10,5%/năm lên ~25,6 tỷ GBP nhờ EFH tăng ổn định, Power Systems bùng nổ đơn hàng trung tâm dữ liệu AI và biên EBIT giữ vững 20,5%; FCF tiến tới 4,8 - 5,2 tỷ GBP hỗ trợ cổ phiếu giao dịch tại 27x Forward P/E (thận trọng hơn mức đồng thuận lạc quan 1.745 GBp của Phố Wall).
-- **Bull Case (25%):** 1.900,0 GBp (+35,0%) - Cải tiến độ bền Trent kéo dài chu kỳ bảo dưỡng giúp lợi nhuận hậu mãi bùng nổ, Power Systems AI trở thành động cơ tăng trưởng siêu lợi nhuận và chính phủ Anh/châu Âu trao gói hợp đồng SMR thương mại quy mô lớn; thị trường định giá lại lên 32x - 33x Forward P/E.
-- **Weighted EV:** 1.527,5 GBp (+8,5%) | **R:R:** 0,48x
+- **Bear Case (25%):** 1.050,0 GBp (-26,3%) - Tăng trưởng giờ bay thân rộng (EFH) chậm lại do kinh tế toàn cầu hạ nhiệt hoặc sự cố độ bền động cơ Trent XWB-97/1000 làm đội chi phí bảo dưỡng (điều chỉnh giảm lợi nhuận LTSA), đồng thời đơn hàng backup AI hạ nhiệt; Forward P/E nén từ 28x về 21x.
+- **Base Case (50%):** 1.580,0 GBp (+10,9%) - Doanh thu tăng trưởng 10,5%/năm lên ~25,6 tỷ GBP nhờ EFH tăng ổn định, Power Systems bùng nổ đơn hàng trung tâm dữ liệu AI và biên EBIT giữ vững 20,5%; FCF tiến tới 4,8 - 5,2 tỷ GBP hỗ trợ cổ phiếu giao dịch tại 27x Forward P/E (thận trọng hơn mức đồng thuận lạc quan 1.745 GBp của Phố Wall).
+- **Bull Case (25%):** 1.900,0 GBp (+33,4%) - Cải tiến độ bền Trent kéo dài chu kỳ bảo dưỡng giúp lợi nhuận hậu mãi bùng nổ, Power Systems AI trở thành động cơ tăng trưởng siêu lợi nhuận và chính phủ Anh/châu Âu trao gói hợp đồng SMR thương mại quy mô lớn; thị trường định giá lại lên 32x - 33x Forward P/E.
+- **Weighted EV:** 1.527,5 GBp (+7,2%) | **R:R:** 0,41x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

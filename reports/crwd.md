@@ -1,6 +1,6 @@
 # CrowdStrike Holdings (CRWD) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$267,31 (04/12/2026 17:01 CET) | **Vốn hóa:** \$275,49B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Điểm cuối, Đám mây (CNAPP), SIEM & Siêu nền tảng Zero Trust | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$231,40 (11/12/2026 22:00 CET) | **Vốn hóa:** \$275,49B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Điểm cuối, Đám mây (CNAPP), SIEM & Siêu nền tảng Zero Trust | **Lynch:** Fast Grower
 
 *Cỗ máy tăng tốc tăng trưởng Q3 FY27 với Net New ARR kỷ lục \$419,2 triệu (+58% YoY), tổng ARR \$6,26 tỷ (+27% YoY) và Falcon Flex nhân đôi lên \$2,79 tỷ; vừa tung cú M&A chấn động ngành thâu tóm Zscaler giá \$43,9 tỷ toàn cổ phiếu tạo gã khổng lồ \$10B+ ARR tại mức định giá 47,2x EV/Rev.*
 
@@ -82,14 +82,14 @@ Bước ngoặt tháng 11/2026 - thâu tóm Zscaler giá \$43,9 tỷ toàn bằn
 - **FY2028E (Base):** Doanh thu \$8,17B (+17,0%) | Biên EBIT 14,0% | LN ròng \$938,4M | EPS \$0,938 | FCF/cp \$0,845
 - **FY2029E (Base):** Doanh thu \$9,20B (+12,5%) | Biên EBIT 14,0% | LN ròng \$1,06B | EPS \$1,07 | FCF/cp \$0,965
 - **FY2030E (Base):** Doanh thu \$9,97B (+8,4%) | Biên EBIT 14,0% | LN ròng \$1,14B | EPS \$1,18 | FCF/cp \$1,06
-- **Định giá Ngược 2030 tại \$267,31:** Cần giá 2030 đạt \$391,37 (P/E 32,2x, EPS \$12,15, LN \$11,79B vs Base \$1,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +930% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$231,40:** Cần giá 2030 đạt \$338,79 (P/E 32,2x, EPS \$10,52, LN \$10,21B vs Base \$1,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +792% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Chuẩn hóa FY27E (Độc lập + Dự phòng Pha loãng) (EBIT 8,0%):** Giá hợp lý \$262,03 (-2,0%) - Doanh thu FY27E đạt \$6,40B (+26% YoY), GAAP EBIT hồi phục lên 8,0% (Non-GAAP 26,0%, FCF ~\$2,25B tức biên 35%). Áp dụng EV/FCF 118,0x (phản ánh chiết khấu sáp nhập ZS) cộng \$4,54B tiền mặt ròng trên 1.030,6M CP.
 - **Tầng 2 - Trì hoãn DOJ Thương vụ ZS & Nén Bội số (EBIT 2,0%):** Giá hợp lý \$182,71 (-31,6%) - Tăng trưởng chậm lại về nền TTM \$5,75B, biên GAAP EBIT chỉ đạt 2,0% (FCF lùi về ~\$1,75B) do chi phí pháp lý M&A và khách hàng trì hoãn ký mới, EV/FCF nén về 105,0x cộng \$4,54B tiền mặt ròng.
 - **Tầng 3 - Đổ vỡ Thương vụ M&A & Suy thoái SaaS (EBIT -3,0%):** Giá hợp lý \$117,93 (-55,9%) - Doanh thu về \$5,20B, GAAP EBIT âm -3,0% (FCF ~\$1,30B) do phí phá vỡ hợp đồng/chi phí tư vấn và nén EV/FCF về 90,0x cộng \$4,54B tiền mặt ròng.
-- **Bear Case (25%):** \$185,00 (-30,8%) - DOJ Mỹ hoặc Ủy ban Châu Âu khởi kiện ngăn chặn hoặc kéo dài điều tra thương vụ Zscaler, đồng thời tăng trưởng Net New ARR hạ nhiệt từ +58% về <20% khiến thị trường tái định giá cổ phiếu từ 47x EV/Rev về ~30x.
-- **Base Case (50%):** \$260,00 (-2,7%) - CRWD duy trì tăng trưởng doanh thu ~25% - 26% với Falcon Flex vượt \$3,5 tỷ ARR, tiến trình sáp nhập Zscaler đi đúng lộ trình H2 FY28, nhưng cổ phiếu dao động tích lũy quanh mục tiêu Phố Wall (\$252 - \$254) để hấp thụ bội số cao và mức pha loãng 15,9%.
-- **Bull Case (25%):** \$335,00 (+25,3%) - Thương vụ Zscaler nhận chấp thuận thuận lợi sớm hơn dự kiến, mở khóa liên minh \$10B+ ARR với biên FCF hợp nhất >32% và Falcon Guardian AI bứt phá mạnh, đẩy cổ phiếu vượt mức đỉnh mục tiêu \$320 của Phố Wall.
-- **Weighted EV:** \$260,00 (-2,7%) | **R:R:** 0,09x
+- **Bear Case (25%):** \$185,00 (-20,1%) - DOJ Mỹ hoặc Ủy ban Châu Âu khởi kiện ngăn chặn hoặc kéo dài điều tra thương vụ Zscaler, đồng thời tăng trưởng Net New ARR hạ nhiệt từ +58% về <20% khiến thị trường tái định giá cổ phiếu từ 47x EV/Rev về ~30x.
+- **Base Case (50%):** \$260,00 (+12,4%) - CRWD duy trì tăng trưởng doanh thu ~25% - 26% với Falcon Flex vượt \$3,5 tỷ ARR, tiến trình sáp nhập Zscaler đi đúng lộ trình H2 FY28, nhưng cổ phiếu dao động tích lũy quanh mục tiêu Phố Wall (\$252 - \$254) để hấp thụ bội số cao và mức pha loãng 15,9%.
+- **Bull Case (25%):** \$335,00 (+44,8%) - Thương vụ Zscaler nhận chấp thuận thuận lợi sớm hơn dự kiến, mở khóa liên minh \$10B+ ARR với biên FCF hợp nhất >32% và Falcon Guardian AI bứt phá mạnh, đẩy cổ phiếu vượt mức đỉnh mục tiêu \$320 của Phố Wall.
+- **Weighted EV:** \$260,00 (+12,4%) | **R:R:** 0,62x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

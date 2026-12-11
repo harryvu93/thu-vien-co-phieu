@@ -1,6 +1,6 @@
 # Atlas Copco AB (Class B) (ATCOb) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 169,80 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 843,34B SEK | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Thiết bị Công nghiệp Chuyên dụng, Máy nén khí & Công nghệ Chân không Bán dẫn (Specialty Industrial Machinery & Semicon Vacuum) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 165,55 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 843,34B SEK | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Thiết bị Công nghiệp Chuyên dụng, Máy nén khí & Công nghệ Chân không Bán dẫn (Specialty Industrial Machinery & Semicon Vacuum) | **Lynch:** Stalwart
 
 *Cỗ máy lãi kép công nghiệp tinh hoa của gia tộc Wallenberg giao dịch tại 172,80 SEK (Trailing P/E 30,48x, Forward P/E 22,35x) khi doanh thu Q3/2026 tăng tốc lên 47,92 tỷ SEK nhờ đà phục hồi của mảng Vacuum Technique bán dẫn cùng biên EBIT 21,01% và CapEx siêu nhẹ dưới 3% doanh thu.*
 
@@ -84,14 +84,14 @@ Atlas Copco áp dụng cấu trúc hai hạng cổ phiếu truyền thống củ
 - **FY2028E (Base):** Doanh thu 198,56B SEK (+5,7%) | Biên EBIT 21,5% | LN ròng 32,87B SEK | EPS 6,94 SEK | FCF/cp 6,25 SEK
 - **FY2029E (Base):** Doanh thu 208,09B SEK (+4,8%) | Biên EBIT 21,5% | LN ròng 34,45B SEK | EPS 7,39 SEK | FCF/cp 6,65 SEK
 - **FY2030E (Base):** Doanh thu 216,39B SEK (+4,0%) | Biên EBIT 21,5% | LN ròng 35,82B SEK | EPS 7,80 SEK | FCF/cp 7,02 SEK
-- **Định giá Ngược 2030 tại 169,80 SEK:** Cần giá 2030 đạt 248,60 SEK (P/E 23,0x, EPS 10,81 SEK, LN 49,66B SEK vs Base 35,82B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +39% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 165,55 SEK:** Cần giá 2030 đạt 242,38 SEK (P/E 23,0x, EPS 10,54 SEK, LN 48,41B SEK vs Base 35,82B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E WFE & Compressor) (EBIT 21,5%):** Giá hợp lý 189,42 SEK (+9,6%) - Doanh thu FY27E đạt 192,00 tỷ SEK (khớp run-rate Q3 47,92B x 4 nhờ đà đơn hàng 52,34B SEK); biên EBIT 21,5% (thuế 23,0%, NOPAT 31,79 tỷ SEK); bội số EV/NOPAT 29,5x trừ 13,23 tỷ SEK nợ ròng trên 4.880,45M cp A+B.
 - **Tầng 2 - Hạ nhiệt WFE Bán dẫn & Chậm PMI Châu Âu (EBIT 19,0%):** Giá hợp lý 133,68 SEK (-22,6%) - Chi tiêu fab bán dẫn chững lại kéo doanh thu về 175,00 tỷ SEK (-1% vs TTM); áp lực cạnh tranh/tỷ giá nén biên EBIT về 19,0% (NOPAT 25,60B SEK); bội số lùi về 26,0x trừ 13,23B nợ ròng.
 - **Tầng 3 - Suy thoái Công nghiệp Kép & Giãn Fab Bán dẫn (EBIT 17,0%):** Giá hợp lý 92,91 SEK (-46,2%) - Suy thoái đồng thời châu Âu - Mỹ - bán dẫn kéo doanh thu lùi về 155,00 tỷ SEK, biên EBIT giảm về 17,0% (NOPAT 20,29B SEK); bội số phòng thủ 23,0x trừ 13,23B nợ ròng.
-- **Bear Case (25%):** 138,00 SEK (-18,7%) - Đầu tư thiết bị sản xuất bán dẫn (WFE) hạ nhiệt trở lại trong năm 2027 khiến đơn hàng Vacuum Technique suy giảm, đồng thời PMI sản xuất châu Âu yếu làm chậm mảng Industrial Technique. Doanh thu chỉ tăng 2%, biên EBIT lùi về 19,0% và thị trường nén bội số về ~19x - 20x P/E dự phóng (tương đương đáy 52 tuần 135,80 SEK).
-- **Base Case (50%):** 192,00 SEK (+13,1%) - Vacuum Technique tiếp tục đà phục hồi ổn định cùng chu kỳ bán dẫn AI/HBM trong khi Compressor Technique và mảng dịch vụ hậu mãi giữ vững tăng trưởng đều đặn. Doanh thu tăng ~7,5%/năm, biên EBIT mở rộng nhẹ lên 21,5% và FCF duy trì trên 26 tỷ SEK/năm, hỗ trợ bội số chất lượng cao ~25x lợi nhuận dự phóng.
-- **Bull Case (25%):** 228,00 SEK (+34,3%) - Làn sóng xây dựng fab bán dẫn thế hệ mới (EUV/2nm/HBM) thúc đẩy đơn hàng Vacuum Technique bứt phá mạnh, đòn bẩy hoạt động kéo biên EBIT lên trên 23,0% và các thương vụ bolt-on M&A đóng góp tăng trưởng vượt kỳ vọng, đưa giá tiến sát mục tiêu 235 SEK của giới phân tích.
-- **Weighted EV:** 187,50 SEK (+10,4%) | **R:R:** 0,70x
+- **Bear Case (25%):** 138,00 SEK (-16,6%) - Đầu tư thiết bị sản xuất bán dẫn (WFE) hạ nhiệt trở lại trong năm 2027 khiến đơn hàng Vacuum Technique suy giảm, đồng thời PMI sản xuất châu Âu yếu làm chậm mảng Industrial Technique. Doanh thu chỉ tăng 2%, biên EBIT lùi về 19,0% và thị trường nén bội số về ~19x - 20x P/E dự phóng (tương đương đáy 52 tuần 135,80 SEK).
+- **Base Case (50%):** 192,00 SEK (+16,0%) - Vacuum Technique tiếp tục đà phục hồi ổn định cùng chu kỳ bán dẫn AI/HBM trong khi Compressor Technique và mảng dịch vụ hậu mãi giữ vững tăng trưởng đều đặn. Doanh thu tăng ~7,5%/năm, biên EBIT mở rộng nhẹ lên 21,5% và FCF duy trì trên 26 tỷ SEK/năm, hỗ trợ bội số chất lượng cao ~25x lợi nhuận dự phóng.
+- **Bull Case (25%):** 228,00 SEK (+37,7%) - Làn sóng xây dựng fab bán dẫn thế hệ mới (EUV/2nm/HBM) thúc đẩy đơn hàng Vacuum Technique bứt phá mạnh, đòn bẩy hoạt động kéo biên EBIT lên trên 23,0% và các thương vụ bolt-on M&A đóng góp tăng trưởng vượt kỳ vọng, đưa giá tiến sát mục tiêu 235 SEK của giới phân tích.
+- **Weighted EV:** 187,50 SEK (+13,3%) | **R:R:** 0,96x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,9/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Uber Technologies (UBER) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$66,03 (04/12/2026 17:01 CET) | **Vốn hóa:** \$132,78B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng Di chuyển Đa phương thức (Mobility), Giao nhận (Delivery) & Hạ tầng Điều phối Robotaxi | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$60,37 (11/12/2026 22:00 CET) | **Vốn hóa:** \$132,78B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng Di chuyển Đa phương thức (Mobility), Giao nhận (Delivery) & Hạ tầng Điều phối Robotaxi | **Lynch:** Stalwart
 
 *Đế chế hai chiều Mobility và Delivery đạt \$56,5 tỷ doanh thu TTM với 215 triệu người dùng hàng tháng, \$10,4 tỷ FCF (GAAP 4Q) và CapEx chỉ 0,56% doanh thu, đang giao dịch sát đáy 52 tuần tại 14,8x Forward P/E khi Phố Wall định giá chiết khấu mạnh rủi ro phân tách từ Waymo và robotaxi.*
 
@@ -82,14 +82,14 @@ Bộ máy quản trị cấp cao kết hợp kinh nghiệm điều hành toàn c
 - **FY2028E (Base):** Doanh thu \$67,53B (+8,4%) | Biên EBIT 15,5% | LN ròng \$8,58B | EPS \$4,33 | FCF/cp \$3,90
 - **FY2029E (Base):** Doanh thu \$71,99B (+6,6%) | Biên EBIT 15,5% | LN ròng \$9,15B | EPS \$4,69 | FCF/cp \$4,22
 - **FY2030E (Base):** Doanh thu \$75,57B (+5,0%) | Biên EBIT 15,5% | LN ròng \$9,61B | EPS \$5,00 | FCF/cp \$4,50
-- **Định giá Ngược 2030 tại \$66,03:** Cần giá 2030 đạt \$96,67 (P/E 17,5x, EPS \$5,53, LN \$10,63B vs Base \$9,61B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +11%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$60,37:** Cần giá 2030 đạt \$88,39 (P/E 17,5x, EPS \$5,06, LN \$9,72B vs Base \$9,61B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +1%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E Quy mô & Đòn bẩy) (EBIT 15,5%):** Giá hợp lý \$69,78 (+7,3%) - Doanh thu tăng +10% lên \$62,18B (GB +18%), biên EBIT cải thiện lên 15,5% (tương đương mức Non-GAAP Q3/2026), thuế 18%, bội số P/E 19x trừ \$7,67B nợ ròng.
 - **Tầng 2 - Cạnh tranh AV & Nén Biên (-25% EBIT) (EBIT 10,1%):** Giá hợp lý \$27,50 (-57,7%) - Waymo/Tesla lấy thị phần tại các thành phố lớn khiến doanh thu giảm -6% về \$53,14B, Uber tăng trợ giá/chi phí AV kéo biên EBIT giảm 25% về 10,1% (từ mức 13,5%), P/E nén về 14,5x.
 - **Tầng 3 - Suy thoái Vĩ mô & Sốc Cấu trúc (-45% EBIT) (EBIT 7,4%):** Giá hợp lý \$13,38 (-79,4%) - Suy thoái tiêu dùng (-15% doanh thu về \$48,05B) cộng gánh nặng tích hợp Delivery Hero kéo biên EBIT giảm 45% về 7,4%, thị trường định giá phòng thủ 12,0x P/E trừ \$7,67B nợ ròng.
-- **Bear Case (30%):** \$48,00 (-27,3%) - Waymo và các dịch vụ robotaxi trực tiếp chiếm thị phần nhanh tại các đô thị sinh lời cao nhất ở Mỹ mà không đi qua mạng lưới Uber, khiến tăng trưởng doanh thu Uber chậm lại dưới 5%/năm và take rate Mobility bị ép; thị trường nén định giá về ~11x Forward P/E.
-- **Base Case (45%):** \$82,00 (+24,2%) - Mảng Mobility và Delivery duy trì tăng trưởng ~10%/năm nhờ Uber One và quảng cáo biên cao; Uber chứng minh vai trò đối tác điều phối hữu ích cho các hãng AV (như Motional, đối tác ngoài Tesla/Waymo); biên EBIT mở rộng lên 13,5% và mua lại cổ phiếu từ \$8B+ FCF đẩy bội số hồi về ~18x Forward P/E.
-- **Bull Case (25%):** \$102,00 (+54,5%) - Thị trường AV chứng minh tính phân mảnh phần cứng khiến mọi hãng xe đều cần kết nối vào thanh khoản nhu cầu của Uber để tối ưu hiệu suất vốn; doanh thu tăng >13%/năm, biên EBIT vượt 15% và FCF vượt \$12 tỷ đưa cổ phiếu về vùng mục tiêu Phố Wall (~\$98 - \$102).
-- **Weighted EV:** \$76,80 (+16,3%) | **R:R:** 0,89x
+- **Bear Case (30%):** \$48,00 (-20,5%) - Waymo và các dịch vụ robotaxi trực tiếp chiếm thị phần nhanh tại các đô thị sinh lời cao nhất ở Mỹ mà không đi qua mạng lưới Uber, khiến tăng trưởng doanh thu Uber chậm lại dưới 5%/năm và take rate Mobility bị ép; thị trường nén định giá về ~11x Forward P/E.
+- **Base Case (45%):** \$82,00 (+35,8%) - Mảng Mobility và Delivery duy trì tăng trưởng ~10%/năm nhờ Uber One và quảng cáo biên cao; Uber chứng minh vai trò đối tác điều phối hữu ích cho các hãng AV (như Motional, đối tác ngoài Tesla/Waymo); biên EBIT mở rộng lên 13,5% và mua lại cổ phiếu từ \$8B+ FCF đẩy bội số hồi về ~18x Forward P/E.
+- **Bull Case (25%):** \$102,00 (+69,0%) - Thị trường AV chứng minh tính phân mảnh phần cứng khiến mọi hãng xe đều cần kết nối vào thanh khoản nhu cầu của Uber để tối ưu hiệu suất vốn; doanh thu tăng >13%/năm, biên EBIT vượt 15% và FCF vượt \$12 tỷ đưa cổ phiếu về vùng mục tiêu Phố Wall (~\$98 - \$102).
+- **Weighted EV:** \$76,80 (+27,2%) | **R:R:** 1,75x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

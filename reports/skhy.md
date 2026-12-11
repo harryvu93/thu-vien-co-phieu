@@ -1,6 +1,6 @@
 # SK hynix Inc. (ADR) (SKHY) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$130,30 (04/12/2026 17:01 CET) | **Vốn hóa:** \$990,20B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bộ nhớ bán dẫn AI & Lưu trữ (HBM3E/HBM4 DRAM & NAND Flash - NASDAQ ADR 10:1) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$128,85 (11/12/2026 22:00 CET) | **Vốn hóa:** \$990,20B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bộ nhớ bán dẫn AI & Lưu trữ (HBM3E/HBM4 DRAM & NAND Flash - NASDAQ ADR 10:1) | **Lynch:** Cyclical
 
 *Vua bộ nhớ HBM3E/HBM4 trên NASDAQ ADR (SKHY: \$140,42; 10 ADS = 1 cp 000660.KS) với biên EBIT Q3 kỷ lục 79,7%, tiền ròng 96,34T KRW và gói buyback lịch sử 40T KRW; Fwd P/E 3,47x nhưng chịu phí ADR ~38% so với sàn Seoul.*
 
@@ -85,14 +85,14 @@ Cơ cấu quản trị kỹ trị gắn bó lâu năm dưới sự điều hành
 - **FY2028E (Base):** Doanh thu 292,72T KRW (+4,0%) | Biên EBIT 45,0% | LN ròng 102,74T KRW | EPS \$10,73 | FCF/cp \$9,66
 - **FY2029E (Base):** Doanh thu 302,96T KRW (+3,5%) | Biên EBIT 45,0% | LN ròng 106,34T KRW | EPS \$10,95 | FCF/cp \$9,85
 - **FY2030E (Base):** Doanh thu 312,20T KRW (+3,1%) | Biên EBIT 45,0% | LN ròng 109,58T KRW | EPS \$11,11 | FCF/cp \$10,00
-- **Định giá Ngược 2030 tại \$130,30:** Cần giá 2030 đạt \$190,77 (P/E 9,2x, EPS \$20,74, LN 204,48T KRW vs Base 109,58T KRW). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +87% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$128,85:** Cần giá 2030 đạt \$188,65 (P/E 9,2x, EPS \$20,51, LN 202,20T KRW vs Base 109,58T KRW). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +85% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa Chu kỳ HBM (USD/ADS) (EBIT 50,0%):** Giá hợp lý \$179,33 (+27,7%) - Doanh thu chuẩn hóa đạt 350.000B KRW (giữa mức TTM 269,3T và run-rate Q3 >418T); biên EBIT bình thường hóa từ 74,5% về 50,0%, thuế 22,0% (NOPAT 136.500B KRW); 11,5x EV/NOPAT cộng tiền ròng 96.337,2B KRW quy đổi tỷ giá 0,000759 trên 7.051,7M ADS.
 - **Tầng 2 - Cạnh tranh HBM4 & Bốc hơi Phí ADR (EBIT 32,0%):** Giá hợp lý \$73,23 (-47,8%) - Samsung/Micron giành thị phần kéo doanh thu về 260.000B KRW và biên EBIT giảm về 32,0% (NOPAT 64.896B KRW); bội số chu kỳ nén về 9,0x cộng tiền ròng 96.337,2B KRW (tương đương xóa bỏ phí ADR về định giá KRX).
 - **Tầng 3 - Mùa đông Bộ nhớ & Cắt giảm AI CapEx (EBIT 18,0%):** Giá hợp lý \$30,20 (-78,5%) - Dư cung toàn ngành kéo doanh thu về 175.000B KRW và biên EBIT lùi về 18,0% (NOPAT 24.570B KRW); bội số 7,5x cộng tiền ròng 96.337,2B KRW (ghi nhận mức sàn tài sản tiền mặt + fab).
-- **Bear Case (25%):** \$95,00 (-27,1%) - Samsung Electronics và Micron đạt bước ngoặt yield HBM4 sớm năm 2027 khiến biên EBIT chuẩn hóa lùi về 28-30%, đồng thời chênh lệch ADR +38% bị xóa sạch về sát giá quy đổi KRX 000660.KS (~\$95-\$100/ADS).
-- **Base Case (50%):** \$182,00 (+39,7%) - Thiếu hụt bộ nhớ HBM3E/HBM4 kéo dài hết năm 2027; SK hynix giữ thị phần dẫn đầu với biên EBIT bình quân chu kỳ chuẩn hóa ~45% và công bố chính sách hoàn vốn cổ đông hào phóng hơn từ kho tiền ròng \$73B (vẫn thấp hơn 28% so với target trung bình \$253 của Phố Wall để trừ hao rủi ro ADR premium).
-- **Bull Case (25%):** \$255,00 (+95,7%) - Siêu chu kỳ AI suy luận giữ tình trạng khan hiếm cấu trúc đến 2028; biên EBIT duy trì >55-60% và thị trường Mỹ tái định giá mã ADR lên vùng 10x-12x EPS bình quân hóa (khớp mục tiêu trung bình \$253 của 14 định chế phân tích).
-- **Weighted EV:** \$178,50 (+37,0%) | **R:R:** 1,46x
+- **Bear Case (25%):** \$95,00 (-26,3%) - Samsung Electronics và Micron đạt bước ngoặt yield HBM4 sớm năm 2027 khiến biên EBIT chuẩn hóa lùi về 28-30%, đồng thời chênh lệch ADR +38% bị xóa sạch về sát giá quy đổi KRX 000660.KS (~\$95-\$100/ADS).
+- **Base Case (50%):** \$182,00 (+41,2%) - Thiếu hụt bộ nhớ HBM3E/HBM4 kéo dài hết năm 2027; SK hynix giữ thị phần dẫn đầu với biên EBIT bình quân chu kỳ chuẩn hóa ~45% và công bố chính sách hoàn vốn cổ đông hào phóng hơn từ kho tiền ròng \$73B (vẫn thấp hơn 28% so với target trung bình \$253 của Phố Wall để trừ hao rủi ro ADR premium).
+- **Bull Case (25%):** \$255,00 (+97,9%) - Siêu chu kỳ AI suy luận giữ tình trạng khan hiếm cấu trúc đến 2028; biên EBIT duy trì >55-60% và thị trường Mỹ tái định giá mã ADR lên vùng 10x-12x EPS bình quân hóa (khớp mục tiêu trung bình \$253 của 14 định chế phân tích).
+- **Weighted EV:** \$178,50 (+38,5%) | **R:R:** 1,57x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,0/10) & Phản đề Munger
 

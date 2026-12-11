@@ -1,6 +1,6 @@
 # Barrick Mining Corporation (B) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$37,81 (04/12/2026 17:01 CET) | **Vốn hóa:** \$60,67B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Vàng & Đồng Đa quốc gia (Senior Gold & Copper Producer) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$35,25 (11/12/2026 22:00 CET) | **Vốn hóa:** \$60,67B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Vàng & Đồng Đa quốc gia (Senior Gold & Copper Producer) | **Lynch:** Cyclical
 
 *Tập đoàn khai khoáng vàng - đồng đổi tên từ Barrick Gold giao dịch tại mức chiết khấu sâu 37,255 USD (Trailing P/E 9,53x, Forward P/E 8,89x, EV/EBITDA 5,03x) với +909 triệu USD tiền mặt ròng, vừa ký thỏa thuận hợp nhất Fourmile vào NGM (08/2026) và nộp hồ sơ S-1 chuẩn bị IPO tài sản Bắc Mỹ (ABGC), nhưng bị Phố Wall chiết khấu vì Gold AISC Q3/26 tăng vọt lên 1.911 USD/oz.*
 
@@ -85,14 +85,14 @@ Barrick vừa trải qua đợt chuyển giao lãnh đạo cấp cao nhất kể
 - **FY2028E (Base):** Doanh thu \$22,76B (+2,6%) | Biên EBIT 30,0% | LN ròng \$4,64B | EPS \$2,94 | FCF/cp \$2,64
 - **FY2029E (Base):** Doanh thu \$23,31B (+2,4%) | Biên EBIT 30,0% | LN ròng \$4,75B | EPS \$3,05 | FCF/cp \$2,75
 - **FY2030E (Base):** Doanh thu \$23,82B (+2,2%) | Biên EBIT 30,0% | LN ròng \$4,86B | EPS \$3,17 | FCF/cp \$2,85
-- **Định giá Ngược 2030 tại \$37,81:** Cần giá 2030 đạt \$55,36 (P/E 10,1x, EPS \$5,47, LN \$8,39B vs Base \$4,86B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$35,25:** Cần giá 2030 đạt \$51,61 (P/E 10,1x, EPS \$5,10, LN \$7,82B vs Base \$4,86B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +61% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa & Mở khóa IPO ABGC (EBIT 32,0%):** Giá hợp lý \$40,65 (+9,1%) - Doanh thu 22,23 tỷ USD (+3,0%), AISC hạ nhẹ về 1.700 USD/oz giúp biên EBIT thuộc CĐ mẹ điều chỉnh đạt 32,0% (thấp hơn 52,0% hợp nhất do phần chia NGM/PV; NOPAT 4,84 tỷ USD); EV/NOPAT 13,5x cộng +0,91 tỷ USD tiền ròng trên 1.628,6M CP.
 - **Tầng 2 - Giá Vàng Hạ nhiệt (-15%) & AISC Neo Cao >\$1.900/oz (EBIT 27,0%):** Giá hợp lý \$29,13 (-21,8%) - Vàng hạ nhiệt kéo doanh thu về 19,50 tỷ USD; AISC neo cao ép biên EBIT thuộc CĐ mẹ điều chỉnh về 27,0% (NOPAT 3,58 tỷ USD); bội số 13,0x cộng +0,91 tỷ USD tiền ròng.
 - **Tầng 3 - Sốc Vàng (-25%) + Tái Gián đoạn Mali/Reko Diq (EBIT 19,0%):** Giá hợp lý \$16,70 (-55,2%) - Doanh thu lùi về 16,96 tỷ USD (mức FY25), đòn bẩy AISC cao ép biên EBIT điều chỉnh về 19,0% (NOPAT 2,19 tỷ USD); bội số phòng thủ 12,0x cộng +0,91 tỷ USD tiền ròng.
-- **Bear Case (25%):** \$28,00 (-25,9%) - Giá vàng sụt giảm 20% - 25% từ vùng đỉnh trong khi Gold AISC của Barrick tiếp tục neo cao trên 1.900 USD/oz và Copper AISC trên 4,50 USD/lb, bóp nghẹt biên lợi nhuận nhanh hơn nhóm Tier-1; hoặc IPO ABGC bị trì hoãn và tái bùng phát bất ổn tại Mali/Reko Diq.
-- **Base Case (50%):** \$43,50 (+15,0%) - Giá vàng giữ nền thuận lợi, ban lãnh đạo mới dưới thời CEO Mark F. Hill cải thiện dần hàm lượng quặng giúp Gold AISC hạ nhiệt từ 1.911 USD/oz về vùng 1.650 - 1.750 USD/oz, niêm yết thành công cổ phần thiểu số American Barrick Gold Corp (ABGC) và giữ kỷ luật CapEx tại Reko Diq, giúp cổ phiếu tái định giá nhẹ lên ~10,5x - 11x lợi nhuận chuẩn hóa.
-- **Bull Case (25%):** \$54,00 (+42,8%) - Cả giá vàng và giá đồng đồng loạt tăng mạnh trong bối cảnh IPO ABGC mở khóa định giá tài sản Bắc Mỹ (NGM + Fourmile + Pueblo Viejo), kéo AISC tập đoàn về dưới 1.600 USD/oz và thu hẹp khoảng cách EV/EBITDA so với Newmont, đưa thị giá quay lại vùng đỉnh 52 tuần (54,69 USD) và mục tiêu trung vị Phố Wall (51,70 USD).
-- **Weighted EV:** \$42,25 (+11,7%) | **R:R:** 0,58x
+- **Bear Case (25%):** \$28,00 (-20,6%) - Giá vàng sụt giảm 20% - 25% từ vùng đỉnh trong khi Gold AISC của Barrick tiếp tục neo cao trên 1.900 USD/oz và Copper AISC trên 4,50 USD/lb, bóp nghẹt biên lợi nhuận nhanh hơn nhóm Tier-1; hoặc IPO ABGC bị trì hoãn và tái bùng phát bất ổn tại Mali/Reko Diq.
+- **Base Case (50%):** \$43,50 (+23,4%) - Giá vàng giữ nền thuận lợi, ban lãnh đạo mới dưới thời CEO Mark F. Hill cải thiện dần hàm lượng quặng giúp Gold AISC hạ nhiệt từ 1.911 USD/oz về vùng 1.650 - 1.750 USD/oz, niêm yết thành công cổ phần thiểu số American Barrick Gold Corp (ABGC) và giữ kỷ luật CapEx tại Reko Diq, giúp cổ phiếu tái định giá nhẹ lên ~10,5x - 11x lợi nhuận chuẩn hóa.
+- **Bull Case (25%):** \$54,00 (+53,2%) - Cả giá vàng và giá đồng đồng loạt tăng mạnh trong bối cảnh IPO ABGC mở khóa định giá tài sản Bắc Mỹ (NGM + Fourmile + Pueblo Viejo), kéo AISC tập đoàn về dưới 1.600 USD/oz và thu hẹp khoảng cách EV/EBITDA so với Newmont, đưa thị giá quay lại vùng đỉnh 52 tuần (54,69 USD) và mục tiêu trung vị Phố Wall (51,70 USD).
+- **Weighted EV:** \$42,25 (+19,9%) | **R:R:** 1,14x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,3/10) & Phản đề Munger
 

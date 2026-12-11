@@ -1,6 +1,6 @@
 # ServiceNow Inc. (NOW) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$87,74 (04/12/2026 17:01 CET) | **Vốn hóa:** \$90,97B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng Tự động hóa Quy trình Doanh nghiệp (Enterprise Workflow SaaS) & An ninh Tự trị AI | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$75,55 (11/12/2026 22:00 CET) | **Vốn hóa:** \$90,97B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng Tự động hóa Quy trình Doanh nghiệp (Enterprise Workflow SaaS) & An ninh Tự trị AI | **Lynch:** Fast Grower
 
 *Động cơ quy trình doanh nghiệp tăng trưởng doanh thu +20,5% YoY với cRPO \$13,65 tỷ và mục tiêu AI ACV \$1,7 tỷ vừa chiết khấu gần 50% về \$87,64 (Forward P/E 18,3x), trong bối cảnh biên gộp Q3 co về 70,5% và nợ vay tăng lên \$8,42 tỷ hậu M&A Armis và Veza.*
 
@@ -82,14 +82,14 @@ Bước ngoặt chiến lược năm 2026 của ServiceNow là mở rộng từ 
 - **FY2028E (Base):** Doanh thu \$19,87B (+12,0%) | Biên EBIT 15,5% | LN ròng \$2,53B | EPS \$2,51 | FCF/cp \$2,26
 - **FY2029E (Base):** Doanh thu \$21,66B (+9,0%) | Biên EBIT 15,5% | LN ròng \$2,75B | EPS \$2,78 | FCF/cp \$2,50
 - **FY2030E (Base):** Doanh thu \$23,03B (+6,3%) | Biên EBIT 15,5% | LN ròng \$2,93B | EPS \$3,00 | FCF/cp \$2,70
-- **Định giá Ngược 2030 tại \$87,74:** Cần giá 2030 đạt \$128,46 (P/E 22,1x, EPS \$5,82, LN \$5,68B vs Base \$2,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +94% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$75,55:** Cần giá 2030 đạt \$110,61 (P/E 22,1x, EPS \$5,01, LN \$4,89B vs Base \$2,93B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +67% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 15,5%):** Giá hợp lý \$111,85 (+27,6%) - Doanh thu FY27E tăng +18% lên \$18,21B, biên EBIT GAAP hồi phục về 15,5% (non-GAAP ~32,0%, FCF ~\$5,45B). Áp dụng EV/FCF 22,0x trừ \$3,81B nợ ròng trên 1.037,92M CP.
 - **Tầng 2 - Sốc Chi phí AI & Chậm cRPO (-25% EBIT) (EBIT 11,6%):** Giá hợp lý \$63,96 (-27,0%) - Tăng trưởng chững lại quanh nền TTM \$15,43B, biên EBIT GAAP nén 25% về 11,6% (FCF lùi về ~\$3,90B) do chi phí GPU và tích hợp M&A chậm, EV/FCF nén về 18,0x trừ \$3,81B nợ ròng.
 - **Tầng 3 - Suy thoái IT Doanh nghiệp & Xói mòn Seat (-45% EBIT) (EBIT 8,5%):** Giá hợp lý \$34,63 (-60,5%) - Doanh thu giảm -10% về \$13,89B, biên EBIT GAAP tụt 45% về 8,5% (FCF ~\$2,65B), EV/FCF phòng thủ 15,0x trừ \$3,81B nợ ròng.
-- **Bear Case (25%):** \$65,00 (-25,9%) - Tăng trưởng doanh thu chậm lại dưới 14%/năm do doanh nghiệp cắt giảm nhân sự (seat contraction) dưới tác động của AI và độ trễ chốt deal; biên gộp tiếp tục trượt dưới 68% vì chi phí đám mây AI và tích hợp Armis/Veza kéo dài; thị trường định giá lại về 14x Forward P/E.
-- **Base Case (50%):** \$112,00 (+27,6%) - ServiceNow duy trì tăng trưởng doanh thu ~18%/năm nhờ Now Assist (AI ACV >\$1,7B) và bán chéo Armis/Veza; biên gộp ổn định lại quanh 72% - 73% GAAP (~80% non-GAAP sub) và dòng tiền FCF giữ trên 30% doanh thu, giúp cổ phiếu hồi phục về 23x - 24x thu nhập chuẩn hóa.
-- **Bull Case (25%):** \$145,00 (+65,3%) - Kiến trúc Autonomous Security & Risk (Armis + Veza) cùng Now Assist và RaptorDB trở thành chuẩn mực điều phối AI mặc định của Fortune 500, giữ tăng trưởng trên 21% - 22%, mở rộng biên EBIT GAAP lên 18%+ và tái định giá cổ phiếu về ~28x Forward P/E (tiệm cận mục tiêu Phố Wall \$155).
-- **Weighted EV:** \$108,50 (+23,7%) | **R:R:** 1,07x
+- **Bear Case (25%):** \$65,00 (-14,0%) - Tăng trưởng doanh thu chậm lại dưới 14%/năm do doanh nghiệp cắt giảm nhân sự (seat contraction) dưới tác động của AI và độ trễ chốt deal; biên gộp tiếp tục trượt dưới 68% vì chi phí đám mây AI và tích hợp Armis/Veza kéo dài; thị trường định giá lại về 14x Forward P/E.
+- **Base Case (50%):** \$112,00 (+48,2%) - ServiceNow duy trì tăng trưởng doanh thu ~18%/năm nhờ Now Assist (AI ACV >\$1,7B) và bán chéo Armis/Veza; biên gộp ổn định lại quanh 72% - 73% GAAP (~80% non-GAAP sub) và dòng tiền FCF giữ trên 30% doanh thu, giúp cổ phiếu hồi phục về 23x - 24x thu nhập chuẩn hóa.
+- **Bull Case (25%):** \$145,00 (+91,9%) - Kiến trúc Autonomous Security & Risk (Armis + Veza) cùng Now Assist và RaptorDB trở thành chuẩn mực điều phối AI mặc định của Fortune 500, giữ tăng trưởng trên 21% - 22%, mở rộng biên EBIT GAAP lên 18%+ và tái định giá cổ phiếu về ~28x Forward P/E (tiệm cận mục tiêu Phố Wall \$155).
+- **Weighted EV:** \$108,50 (+43,6%) | **R:R:** 3,45x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,5/10) & Phản đề Munger
 

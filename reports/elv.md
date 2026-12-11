@@ -1,6 +1,6 @@
 # Elevance Health (ELV) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$389,52 (04/12/2026 17:01 CET) | **Vốn hóa:** \$83,27B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Quản lý (Managed Care / Blue Cross Blue Shield) & Dịch vụ Dược phẩm/Y tế Tích hợp (Carelon) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$369,68 (11/12/2026 22:00 CET) | **Vốn hóa:** \$83,27B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Quản lý (Managed Care / Blue Cross Blue Shield) & Dịch vụ Dược phẩm/Y tế Tích hợp (Carelon) | **Lynch:** Stalwart
 
 *Vượt dự báo Q3/2026 nhờ Benefit Expense Ratio (MLR) cải thiện 70 bps xuống 90,6% và Carelon tăng +17% lợi nhuận hoạt động, Elevance Health nâng mục tiêu EPS 2026 lên >=\$29,00 và giao dịch ở 12,72x Forward P/E bất chấp đáy biên Medicaid -1,75% và tranh chấp Star Ratings với CMS.*
 
@@ -81,14 +81,14 @@ Ngành Bảo hiểm Y tế Quản lý (Managed Care) tại Mỹ vận hành theo
 - **FY2028E (Base):** Doanh thu \$219,35B (+4,0%) | Biên EBIT 9,2% | LN ròng \$15,72B | EPS \$72,78 | FCF/cp \$65,50
 - **FY2029E (Base):** Doanh thu \$227,03B (+3,5%) | Biên EBIT 11,6% | LN ròng \$20,45B | EPS \$94,67 | FCF/cp \$85,20
 - **FY2030E (Base):** Doanh thu \$233,95B (+3,1%) | Biên EBIT 14,0% | LN ròng \$25,38B | EPS \$117,48 | FCF/cp \$105,74
-- **Định giá Ngược 2030 tại \$389,52:** Cần giá 2030 đạt \$570,30 (P/E 13,3x, EPS \$42,75, LN \$9,24B vs Base \$25,38B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 36% mức dự phóng Base Case (\$25,38B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$369,68:** Cần giá 2030 đạt \$541,25 (P/E 13,3x, EPS \$40,57, LN \$8,77B vs Base \$25,38B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 35% mức dự phóng Base Case (\$25,38B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 4,5%):** Giá hợp lý \$443,26 (+15,0%) - Doanh thu FY27E tăng +5,0% lên \$211,92B nhờ tái định phí Medicaid và Carelon; biên EBIT hồi về 4,5% (NOPAT \$7,39B sau thuế 22,5%); EV/NOPAT 12,0x cộng tiền ròng \$7,09B trên 216,06M cp.
 - **Tầng 2 - Sốc Độ trễ Medicaid Kéo dài & Thất thu Star Ratings (EBIT 3,6%):** Giá hợp lý \$309,36 (-19,7%) - Rút bớt Medicaid kéo tăng trưởng doanh thu về +1,1% (\$204,0B) và lạm phát y tế + mất bonus CMS ghìm biên EBIT ở 3,6% (NOPAT \$5,69B); EV/NOPAT nén về 10,5x cộng tiền ròng \$7,09B.
 - **Tầng 3 - Bùng phát Bồi thường Ngoại trú & Bổ sung Dự phòng IBNR (EBIT 2,8%):** Giá hợp lý \$231,37 (-40,0%) - Cú sốc utilization toàn ngành làm BER vượt 92,5%, doanh thu thu hẹp về \$198,0B (-1,9%) và biên EBIT rớt về 2,8% (NOPAT \$4,29B); EV/NOPAT 10,0x cộng tiền ròng \$7,09B.
-- **Bear Case (25%):** \$310,00 (-20,4%) - Tình trạng lạm phát chi phí khám chữa bệnh ngoại trú/nội trú kéo dài và chính quyền các bang tiếp tục chậm cập nhật biểu phí Medicaid tương xứng với mức độ nặng của bệnh nhân; biên EBIT bị ghìm quanh 3,4% - 3,5% và thị trường nén định giá về ~11x EPS suy giảm (~\$28).
-- **Base Case (50%):** \$445,00 (+14,2%) - Các đợt tái đàm phán biểu phí Medicaid từng bước bù đắp chi phí thực tế trong năm 2027, mảng Thương mại giữ vững kỷ luật giá và Carelon đóng góp tích cực giúp biên EBIT phục hồi về mức 4,5%; cổ phiếu được định giá lại về ~14,5x Forward EPS (~\$30,7).
-- **Bull Case (25%):** \$515,00 (+32,2%) - Chu kỳ phí Medicaid đảo chiều thuận lợi sớm hơn dự kiến kết hợp với bùng nổ hợp đồng bên thứ ba của CarelonRx/Carelon Services, đưa biên EBIT quay lại vùng 5,0%+ và EPS vượt \$34; bội số phục hồi lên ~15x P/E tiệm cận vùng mục tiêu cao của Phố Wall.
-- **Weighted EV:** \$428,75 (+10,1%) | **R:R:** 0,70x
+- **Bear Case (25%):** \$310,00 (-16,1%) - Tình trạng lạm phát chi phí khám chữa bệnh ngoại trú/nội trú kéo dài và chính quyền các bang tiếp tục chậm cập nhật biểu phí Medicaid tương xứng với mức độ nặng của bệnh nhân; biên EBIT bị ghìm quanh 3,4% - 3,5% và thị trường nén định giá về ~11x EPS suy giảm (~\$28).
+- **Base Case (50%):** \$445,00 (+20,4%) - Các đợt tái đàm phán biểu phí Medicaid từng bước bù đắp chi phí thực tế trong năm 2027, mảng Thương mại giữ vững kỷ luật giá và Carelon đóng góp tích cực giúp biên EBIT phục hồi về mức 4,5%; cổ phiếu được định giá lại về ~14,5x Forward EPS (~\$30,7).
+- **Bull Case (25%):** \$515,00 (+39,3%) - Chu kỳ phí Medicaid đảo chiều thuận lợi sớm hơn dự kiến kết hợp với bùng nổ hợp đồng bên thứ ba của CarelonRx/Carelon Services, đưa biên EBIT quay lại vùng 5,0%+ và EPS vượt \$34; bội số phục hồi lên ~15x P/E tiệm cận vùng mục tiêu cao của Phố Wall.
+- **Weighted EV:** \$428,75 (+16,0%) | **R:R:** 1,26x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Applied Materials (AMAT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$320,20 (04/12/2026 17:01 CET) | **Vốn hóa:** \$273,01B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị Sản xuất Bán dẫn (WFE Đa dạng - Lắng đọng/CMP/Đóng gói & Dịch vụ AGS) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$309,87 (11/12/2026 22:00 CET) | **Vốn hóa:** \$273,01B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị Sản xuất Bán dẫn (WFE Đa dạng - Lắng đọng/CMP/Đóng gói & Dịch vụ AGS) | **Lynch:** Cyclical
 
 *Nhà cung cấp WFE số 1 thế giới về độ rộng danh mục đạt kỷ lục FY26 (\$34,45B; Q4 \$10,41B +53% YoY), vừa khép lại điều tra DOJ/SEC bằng khoản phạt BIS \$252,5M và chi \$2,0B buyback Q4, đang giao dịch ở 13,89x Fwd P/E sau nhịp giảm 53,5% từ đỉnh.*
 
@@ -84,14 +84,14 @@ Cơ cấu quản trị của AMAT nổi bật với tính kỷ luật và mức 
 - **FY2028E (Base):** Doanh thu \$39,80B (+6,8%) | Biên EBIT 32,0% | LN ròng \$11,02B | EPS \$14,31 | FCF/cp \$12,88
 - **FY2029E (Base):** Doanh thu \$41,98B (+5,5%) | Biên EBIT 32,0% | LN ròng \$11,62B | EPS \$15,32 | FCF/cp \$13,79
 - **FY2030E (Base):** Doanh thu \$43,78B (+4,3%) | Biên EBIT 32,0% | LN ròng \$12,12B | EPS \$16,22 | FCF/cp \$14,60
-- **Định giá Ngược 2030 tại \$320,20:** Cần giá 2030 đạt \$468,81 (P/E 17,5x, EPS \$26,82, LN \$20,04B vs Base \$12,12B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +65% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$309,87:** Cần giá 2030 đạt \$453,68 (P/E 17,5x, EPS \$25,95, LN \$19,39B vs Base \$12,12B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Run-Rate) (EBIT 34,0%):** Giá hợp lý \$348,75 (+1,4%) - Doanh thu FY27E đạt \$40,50B (từ nền Q4 \$10,41B/quý nhờ GAA 2nm, DRAM/HBM và AGS); biên EBIT đạt 34,0% (thận trọng hơn Q4 35,1%), thuế 13,5%, EV/NOPAT 23,0x cộng \$2,81B tiền ròng trên 793,60M cp.
 - **Tầng 2 - Nén Biên LN (Sốc ICAPS & Giảm tốc Trung Quốc) (EBIT 29,0%):** Giá hợp lý \$194,14 (-43,6%) - Cạnh tranh nội địa Trung Quốc và siết xuất khẩu kéo doanh thu lùi về \$33,50B; biên EBIT co về 29,0% (gần mức FY24); bội số tái định giá giảm về 18,0x NOPAT cộng \$2,81B tiền ròng.
 - **Tầng 3 - Suy thoái WFE & Đóng băng Mở rộng Fab (EBIT 25,0%):** Giá hợp lý \$115,94 (-66,3%) - Chu kỳ công nghệ hạ nhiệt mạnh kéo doanh thu về \$27,50B (mức FY24-FY25); đòn bẩy hoạt động ép biên EBIT về 25,0%; bội số phòng thủ 15,0x NOPAT cộng \$2,81B tiền ròng.
-- **Bear Case (25%):** \$260,00 (-18,8%) - Chi tiêu WFE giảm tốc khi nút ICAPS thừa công suất và quy định xuất khẩu Trung Quốc siết chặt thêm; CapEx EPIC Center tiếp tục đè nặng FCF, thị trường trả mức 15x trên EPS suy giảm ~\$17,30.
-- **Base Case (50%):** \$450,00 (+40,5%) - WFE duy trì nền cao nhờ chuyển dịch GAA 2nm, đóng gói tiên tiến Hybrid Bonding/HBM và nguồn thu AGS; doanh thu tăng bình quân 9,5%/năm với biên EBIT bình thường hóa 32,0%, P/E hồi phục lên 19x-20x trên EPS ~\$22,50-\$23,50.
-- **Bull Case (25%):** \$590,00 (+84,3%) - Chu kỳ AI mở rộng sang Edge AI kéo phục hồi ICAPS song song GAA/HBM; AMAT giành thêm thị phần nhờ hệ sinh thái EPIC Center và đạt P/E 23x trên EPS ~\$25,65.
-- **Weighted EV:** \$437,50 (+36,6%) | **R:R:** 2,16x
+- **Bear Case (25%):** \$260,00 (-16,1%) - Chi tiêu WFE giảm tốc khi nút ICAPS thừa công suất và quy định xuất khẩu Trung Quốc siết chặt thêm; CapEx EPIC Center tiếp tục đè nặng FCF, thị trường trả mức 15x trên EPS suy giảm ~\$17,30.
+- **Base Case (50%):** \$450,00 (+45,2%) - WFE duy trì nền cao nhờ chuyển dịch GAA 2nm, đóng gói tiên tiến Hybrid Bonding/HBM và nguồn thu AGS; doanh thu tăng bình quân 9,5%/năm với biên EBIT bình thường hóa 32,0%, P/E hồi phục lên 19x-20x trên EPS ~\$22,50-\$23,50.
+- **Bull Case (25%):** \$590,00 (+90,4%) - Chu kỳ AI mở rộng sang Edge AI kéo phục hồi ICAPS song song GAA/HBM; AMAT giành thêm thị phần nhờ hệ sinh thái EPIC Center và đạt P/E 23x trên EPS ~\$25,65.
+- **Weighted EV:** \$437,50 (+41,2%) | **R:R:** 2,81x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,8/10) & Phản đề Munger
 

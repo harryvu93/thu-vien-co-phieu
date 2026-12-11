@@ -1,6 +1,6 @@
 # Nordea Bank Abp (NDASE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 180,75 SEK (04/12/2026 17:00 CET) | **Vốn hóa:** 616,81B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Đa năng Toàn Bắc Âu (Pan-Nordic Universal Banking & Wealth Management) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 178,05 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 616,81B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Đa năng Toàn Bắc Âu (Pan-Nordic Universal Banking & Wealth Management) | **Lynch:** Stalwart
 
 *Ngân hàng đa năng số 1 Bắc Âu duy trì ROE Q3/2026 tới 15,1% (C/I 45,0%, CET1 15,8%, AuM kỷ lục €509,4B) và nhận phán quyết phạt nhẹ 155M DKK tại Đan Mạch (11/2026, bác bỏ 5/7 cáo buộc), đang lùi về 181,75 SEK (Trailing P/E 12,15x, cổ tức 7,75%) chỉ vì tạm hoãn buyback chờ ECB duyệt mô hình rủi ro.*
 
@@ -84,14 +84,14 @@ Nordea là trường hợp độc nhất trong ngành ngân hàng Bắc Âu khi 
 - **FY2028E (Base):** Doanh thu 11,97B EUR (+1,7%) | Biên EBIT 50,8% | LN ròng 4,65B EUR | EPS 15,33 SEK | FCF/cp 13,80 SEK
 - **FY2029E (Base):** Doanh thu 12,18B EUR (+1,8%) | Biên EBIT 49,8% | LN ròng 4,64B EUR | EPS 15,08 SEK | FCF/cp 13,57 SEK
 - **FY2030E (Base):** Doanh thu 12,41B EUR (+1,9%) | Biên EBIT 48,8% | LN ròng 4,63B EUR | EPS 14,83 SEK | FCF/cp 13,35 SEK
-- **Định giá Ngược 2030 tại 180,75 SEK:** Cần giá 2030 đạt 264,64 SEK (P/E 12,4x, EPS 21,31 SEK, LN 6,66B EUR vs Base 4,63B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +44% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 178,05 SEK:** Cần giá 2030 đạt 260,68 SEK (P/E 12,4x, EPS 20,99 SEK, LN 6,56B EUR vs Base 4,63B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +42% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 52,8%):** Giá hợp lý 201,56 SEK (+10,9%) - Doanh thu FY27E tăng +1,5% lên €11,75B nhờ Wealth Management (€509B AuM); biên EBIT giữ 52,8% (thuế 23,5%, NOPAT €4,75B); P/E 12,5x quy đổi tỷ giá 11,53 SEK/EUR trên 3.393,8M CP, net_cash_b = 0.
 - **Tầng 2 - Hoãn Buyback kéo dài & Nén NIM (EBIT 47,5%):** Giá hợp lý 158,31 SEK (-12,9%) - ECB siết REA buộc hoãn buyback hết 2027 và lãi suất giảm kéo doanh thu về €11,15B (-3,7%); biên EBIT nén về 47,5% (NOPAT €4,05B); bội số 11,5x quy đổi SEK.
 - **Tầng 3 - Sốc Tín dụng CRE Bắc Âu & Suy thoái (EBIT 41,0%):** Giá hợp lý 121,91 SEK (-32,9%) - Suy thoái toàn vùng Bắc Âu kéo doanh thu về €10,40B (-10,2%) và trích lập dự phòng CRE tăng lên 30-40 bps ép biên EBIT còn 41,0% (NOPAT €3,26B); bội số phòng thủ 11,0x.
-- **Bear Case (25%):** 152,00 SEK (-15,9%) - ECB và các NHTW Bắc Âu cắt giảm lãi suất nhanh làm NII sụt giảm mạnh hơn bù đắp từ phí; ECB siết yêu cầu vốn buộc Nordea trì hoãn buyback sang cuối 2027 và cắt tỷ lệ chi trả cổ tức. Cổ phiếu nén về ~10,0x EPS chuẩn hóa (sát đáy 52 tuần 153,85 SEK).
-- **Base Case (50%):** 202,00 SEK (+11,8%) - Án phạt AML Đan Mạch 155 triệu DKK khép lại dứt điểm bất định pháp lý; Nordea nối lại chương trình buyback trong 2027 nhờ bộ đệm CET1 vững chắc, giữ ROE quanh 14,0% - 14,5%. Định giá hồi phục về ~13,5x EPS chuẩn hóa (tương đương mục tiêu trung bình Phố Wall 204,04 SEK).
-- **Bull Case (25%):** 232,00 SEK (+28,4%) - Dòng tiền mảng Asset & Wealth Management cùng ngân hàng đầu tư doanh nghiệp (LC&I) bứt tốc giúp doanh thu EUR quay lại tăng trưởng dương +3% - +4%; hoàn trả vốn dồi dào thúc đẩy cổ phiếu tái định giá lên ~15,0x EPS (sát mục tiêu cao nhất Phố Wall 236,20 SEK).
-- **Weighted EV:** 197,00 SEK (+9,0%) | **R:R:** 0,74x
+- **Bear Case (25%):** 152,00 SEK (-14,6%) - ECB và các NHTW Bắc Âu cắt giảm lãi suất nhanh làm NII sụt giảm mạnh hơn bù đắp từ phí; ECB siết yêu cầu vốn buộc Nordea trì hoãn buyback sang cuối 2027 và cắt tỷ lệ chi trả cổ tức. Cổ phiếu nén về ~10,0x EPS chuẩn hóa (sát đáy 52 tuần 153,85 SEK).
+- **Base Case (50%):** 202,00 SEK (+13,5%) - Án phạt AML Đan Mạch 155 triệu DKK khép lại dứt điểm bất định pháp lý; Nordea nối lại chương trình buyback trong 2027 nhờ bộ đệm CET1 vững chắc, giữ ROE quanh 14,0% - 14,5%. Định giá hồi phục về ~13,5x EPS chuẩn hóa (tương đương mục tiêu trung bình Phố Wall 204,04 SEK).
+- **Bull Case (25%):** 232,00 SEK (+30,3%) - Dòng tiền mảng Asset & Wealth Management cùng ngân hàng đầu tư doanh nghiệp (LC&I) bứt tốc giúp doanh thu EUR quay lại tăng trưởng dương +3% - +4%; hoàn trả vốn dồi dào thúc đẩy cổ phiếu tái định giá lên ~15,0x EPS (sát mục tiêu cao nhất Phố Wall 236,20 SEK).
+- **Weighted EV:** 197,00 SEK (+10,6%) | **R:R:** 0,92x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,5/10) & Phản đề Munger
 

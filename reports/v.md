@@ -1,6 +1,6 @@
 # Visa Inc. (V) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$434,30 (04/12/2026 17:01 CET) | **Vốn hóa:** \$800,58B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thanh toán Toàn cầu & Hạ tầng Xử lý Giao dịch (Open-Loop Payment Network) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$429,40 (11/12/2026 22:00 CET) | **Vốn hóa:** \$800,58B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thanh toán Toàn cầu & Hạ tầng Xử lý Giao dịch (Open-Loop Payment Network) | **Lynch:** Stalwart
 
 *Độc quyền song hành thanh toán toàn cầu với biên EBIT 66,3% và \$20,98 tỷ FCF, nhưng P/E trượt 34,5x sát đỉnh 52 tuần để lại biên an toàn mỏng trước vụ kiện chống độc quyền DOJ và rủi ro stablecoin.*
 
@@ -84,14 +84,14 @@ Cơ cấu quản trị của Visa rất ổn định và có tính kế thừa n
 - **FY2028E (Base):** Doanh thu \$54,13B (+7,8%) | Biên EBIT 64,0% | LN ròng \$28,41B | EPS \$16,98 | FCF/cp \$15,28
 - **FY2029E (Base):** Doanh thu \$57,49B (+6,2%) | Biên EBIT 63,0% | LN ròng \$29,70B | EPS \$18,02 | FCF/cp \$16,22
 - **FY2030E (Base):** Doanh thu \$60,22B (+4,8%) | Biên EBIT 62,0% | LN ròng \$30,62B | EPS \$18,86 | FCF/cp \$16,98
-- **Định giá Ngược 2030 tại \$434,30:** Cần giá 2030 đạt \$635,86 (P/E 24,8x, EPS \$25,60, LN \$41,55B vs Base \$30,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +36% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$429,40:** Cần giá 2030 đạt \$628,68 (P/E 24,8x, EPS \$25,31, LN \$41,08B vs Base \$30,62B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +34% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 66,0%):** Giá hợp lý \$458,56 (+6,9%) - Doanh thu FY27E tăng +11,0% lên \$50,95B nhờ VAS (+22%) và cross-border bù đắp tái ký 25% hợp đồng; biên EBIT giữ 66,0% (NOPAT \$27,57B); bội số EV/NOPAT 29,0x trừ nợ ròng \$8,87B trên 1.724,5M cp.
 - **Tầng 2 - Sốc Pháp lý DOJ & Incentives Leo thang (EBIT 61,0%):** Giá hợp lý \$325,52 (-24,1%) - Án lệ định tuyến thẻ ghi nợ DOJ và tái ký hợp đồng đẩy client incentives >31% làm doanh thu chỉ tăng +3,5% lên \$47,50B; biên EBIT co 500 bps về 61,0% (NOPAT \$23,76B); bội số nén về 24,0x.
 - **Tầng 3 - Suy thoái Du lịch Xuyên biên giới & Nén Bội số (EBIT 57,0%):** Giá hợp lý \$230,66 (-46,2%) - Suy thoái toàn cầu kéo cross-border và TMĐT giảm, doanh thu lùi về \$43,50B (-5,2% vs FY26); biên EBIT co về 57,0% (NOPAT \$20,33B); bội số phòng thủ 20,0x.
-- **Bear Case (25%):** \$350,00 (-19,4%) - Áp lực từ vụ kiện DOJ buộc mở rộng định tuyến thẻ ghi nợ thay thế hoặc dự luật giới hạn phí thẻ tại Mỹ làm chậm tăng trưởng doanh thu ròng xuống 7% - 8%/năm, trong khi client incentives tăng mạnh và du lịch xuyên biên giới hạ nhiệt; P/E nén về ~20x - 21x.
-- **Base Case (50%):** \$465,00 (+7,1%) - Doanh thu tăng trưởng 10,5% - 11,5%/năm nhờ giao dịch xuyên biên giới bền vững, Visa Direct và mảng Dịch vụ Giá trị Gia tăng (AI chống gian lận) bù đắp mức tăng của client incentives; biên EBIT ổn định quanh 65% - 66% và thị trường duy trì định giá ~26x - 27x Forward P/E (sát trung vị Phố Wall \$462,50).
-- **Bull Case (25%):** \$530,00 (+22,0%) - Thương mại hóa mạnh mẽ các giải pháp bảo mật AI, Visa Direct (B2B/P2P) và hạ tầng thanh toán đa tiền tệ/stablecoin giúp doanh thu tăng >13%/năm với đòn bẩy hoạt động cao, trong khi rủi ro pháp lý DOJ được giải quyết bằng dàn xếp nhẹ; bội số mở rộng lên 29x - 30x Forward P/E.
-- **Weighted EV:** \$452,50 (+4,2%) | **R:R:** 0,36x
+- **Bear Case (25%):** \$350,00 (-18,5%) - Áp lực từ vụ kiện DOJ buộc mở rộng định tuyến thẻ ghi nợ thay thế hoặc dự luật giới hạn phí thẻ tại Mỹ làm chậm tăng trưởng doanh thu ròng xuống 7% - 8%/năm, trong khi client incentives tăng mạnh và du lịch xuyên biên giới hạ nhiệt; P/E nén về ~20x - 21x.
+- **Base Case (50%):** \$465,00 (+8,3%) - Doanh thu tăng trưởng 10,5% - 11,5%/năm nhờ giao dịch xuyên biên giới bền vững, Visa Direct và mảng Dịch vụ Giá trị Gia tăng (AI chống gian lận) bù đắp mức tăng của client incentives; biên EBIT ổn định quanh 65% - 66% và thị trường duy trì định giá ~26x - 27x Forward P/E (sát trung vị Phố Wall \$462,50).
+- **Bull Case (25%):** \$530,00 (+23,4%) - Thương mại hóa mạnh mẽ các giải pháp bảo mật AI, Visa Direct (B2B/P2P) và hạ tầng thanh toán đa tiền tệ/stablecoin giúp doanh thu tăng >13%/năm với đòn bẩy hoạt động cao, trong khi rủi ro pháp lý DOJ được giải quyết bằng dàn xếp nhẹ; bội số mở rộng lên 29x - 30x Forward P/E.
+- **Weighted EV:** \$452,50 (+5,4%) | **R:R:** 0,45x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,9/10) & Phản đề Munger
 

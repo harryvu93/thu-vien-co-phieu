@@ -1,6 +1,6 @@
 # Space Exploration Technologies Corp. (SpaceX) (SPCX) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$131,81 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,88T | **Ngành:** Công nghệ & AI | **Sub-sector:** Hạ tầng Siêu trí tuệ (AI Compute & LLM), Internet Vệ tinh LEO (Starlink) & Phóng Tàu vũ trụ Tái sử dụng | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$144,76 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,88T | **Ngành:** Công nghệ & AI | **Sub-sector:** Hạ tầng Siêu trí tuệ (AI Compute & LLM), Internet Vệ tinh LEO (Starlink) & Phóng Tàu vũ trụ Tái sử dụng | **Lynch:** Fast Grower
 
 *Tập đoàn tích hợp dọc giữa độc quyền phóng vũ trụ, cỗ máy tiền Starlink (biên EBIT ~45%) và mảng Siêu trí tuệ tăng +830% YoY lên 51,9% doanh thu; nhưng định giá \$1,88T trên 13,58 tỷ CP pha loãng đối diện áp lực CapEx Q4 dự kiến \$35B - \$40B, rủi ro khách hàng tập trung 34,5% và mở khóa lock-up ~797,6M CP ngày 08/12/2026.*
 
@@ -81,14 +81,14 @@ Quyền lực quản trị tại SpaceX tập trung tuyệt đối vào Founder,
 - **FY2028E (Base):** Doanh thu \$54,60B (+26,8%) | Biên EBIT 24,0% | LN ròng \$10,75B | EPS \$0,768 | FCF/cp \$0,691
 - **FY2029E (Base):** Doanh thu \$65,09B (+19,2%) | Biên EBIT 24,0% | LN ròng \$12,81B | EPS \$0,902 | FCF/cp \$0,812
 - **FY2030E (Base):** Doanh thu \$73,13B (+12,4%) | Biên EBIT 24,0% | LN ròng \$14,39B | EPS \$0,998 | FCF/cp \$0,899
-- **Định giá Ngược 2030 tại \$131,81:** Cần giá 2030 đạt \$192,98 (P/E 35,0x, EPS \$5,52, LN \$79,57B vs Base \$14,39B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +453% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$144,76:** Cần giá 2030 đạt \$211,94 (P/E 35,0x, EPS \$6,06, LN \$87,39B vs Base \$14,39B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +507% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base 5Y DCF) (EBIT 24,0%):** Giá hợp lý \$105,63 (-19,9%) - CAGR 5Y đạt 55% trên nền TTM \$32,04B (Q1/27 đạt \$33B-\$37B), biên EBIT bình thường hóa 24,0% sau khấu hao GPU, WACC 10,5%, P/E kết thúc 38x.
 - **Tầng 2 - Chậm Compute & Khấu hao Nặng (-25% EBIT) (EBIT 18,0%):** Giá hợp lý \$35,54 (-73,0%) - Tăng trưởng CAGR hạ về 38,5% do khách hàng lớn tự chủ GPU, khấu hao Colossus kéo biên EBIT về 18,0%, P/E nén về 28x, WACC 11,5%.
 - **Tầng 3 - Mùa đông AI & Co hẹp Bội số (-45% EBIT) (EBIT 13,2%):** Giá hợp lý \$14,76 (-88,8%) - CAGR giảm còn 25% (chủ yếu dựa vào Starlink ~40% EBIT), mảng SI lỗ sau khấu hao kéo biên hợp nhất về 13,2%, P/E về 22x, WACC 12,5%.
-- **Bear Case (25%):** \$85,00 (-35,5%) - Đợt hết hạn lock-up tháng 12/2026 kích hoạt làn sóng bán tháo từ cổ đông tiền IPO trong khi tốc độ tăng trưởng doanh thu SI chững lại dưới 35% và chi phí khấu hao từ \$50B+ CapEx năm 2026 ăn mòn biên EBIT về dưới 10%; thị trường nén định giá về ~28x lợi nhuận suy giảm (vẫn cao hơn đáy mục tiêu \$70 của Phố Wall).
-- **Base Case (50%):** \$155,00 (+17,6%) - SpaceX vượt qua áp lực mở khóa lock-up tháng 12/2026 tương đối ổn định; doanh thu năm 2027 đạt ~\$80 - \$88 tỷ nhờ Starlink chạm mốc ~20 triệu thuê bao (duy trì biên EBIT ~44%) và mảng SI thương mại hóa dần cụm Colossus + Cursor; biên EBIT hợp nhất đạt ~22% - 24% dù khấu hao tăng cao, thị trường chiết khấu ở mức ~40x Forward P/E.
-- **Bull Case (25%):** \$235,00 (+78,3%) - Starship đạt nhịp độ tái sử dụng thương mại hàng tuần giúp chi phí phóng giảm đột phá, Starlink vượt 25 triệu thuê bao cộng hưởng dịch vụ Direct-to-Cell, và mảng SI chứng minh ROIC vượt trội trên hạ tầng Colossus/Grok/Cursor giúp doanh thu vượt \$100 tỷ năm 2027 với biên EBITDA >45%; cổ phiếu tái kiểm định vùng đỉnh lịch sử \$225,64 (tiệm cận trung vị Phố Wall \$247,50).
-- **Weighted EV:** \$157,50 (+19,5%) | **R:R:** 0,50x
+- **Bear Case (25%):** \$85,00 (-41,3%) - Đợt hết hạn lock-up tháng 12/2026 kích hoạt làn sóng bán tháo từ cổ đông tiền IPO trong khi tốc độ tăng trưởng doanh thu SI chững lại dưới 35% và chi phí khấu hao từ \$50B+ CapEx năm 2026 ăn mòn biên EBIT về dưới 10%; thị trường nén định giá về ~28x lợi nhuận suy giảm (vẫn cao hơn đáy mục tiêu \$70 của Phố Wall).
+- **Base Case (50%):** \$155,00 (+7,1%) - SpaceX vượt qua áp lực mở khóa lock-up tháng 12/2026 tương đối ổn định; doanh thu năm 2027 đạt ~\$80 - \$88 tỷ nhờ Starlink chạm mốc ~20 triệu thuê bao (duy trì biên EBIT ~44%) và mảng SI thương mại hóa dần cụm Colossus + Cursor; biên EBIT hợp nhất đạt ~22% - 24% dù khấu hao tăng cao, thị trường chiết khấu ở mức ~40x Forward P/E.
+- **Bull Case (25%):** \$235,00 (+62,3%) - Starship đạt nhịp độ tái sử dụng thương mại hàng tuần giúp chi phí phóng giảm đột phá, Starlink vượt 25 triệu thuê bao cộng hưởng dịch vụ Direct-to-Cell, và mảng SI chứng minh ROIC vượt trội trên hạ tầng Colossus/Grok/Cursor giúp doanh thu vượt \$100 tỷ năm 2027 với biên EBITDA >45%; cổ phiếu tái kiểm định vùng đỉnh lịch sử \$225,64 (tiệm cận trung vị Phố Wall \$247,50).
+- **Weighted EV:** \$157,50 (+8,8%) | **R:R:** 0,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,2/10) & Phản đề Munger
 

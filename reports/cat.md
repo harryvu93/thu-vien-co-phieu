@@ -1,6 +1,6 @@
 # Caterpillar Inc. (CAT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$590,27 (04/12/2026 17:01 CET) | **Vốn hóa:** \$274,28B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Máy móc hạng nặng Xây dựng, Khai khoáng & Phát điện Trung tâm Dữ liệu AI | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$530,00 (11/12/2026 22:00 CET) | **Vốn hóa:** \$274,28B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Máy móc hạng nặng Xây dựng, Khai khoáng & Phát điện Trung tâm Dữ liệu AI | **Lynch:** Cyclical
 
 *Đầu tàu máy móc hạng nặng lập kỷ lục doanh thu quý \$20,68 tỷ và backlog \$78 tỷ (+96% YoY) nhờ máy phát điện/Solar Turbines cho AI Data Center, nhưng nhịp giảm -44,2% từ đỉnh vẫn giữ EV/EBITDA ở 18,07x kèm rủi ro giảm tồn kho đại lý Q4.*
 
@@ -85,14 +85,14 @@ Cơ cấu lãnh đạo của Caterpillar thể hiện tính kế thừa nội b�
 - **FY2028E (Base):** Doanh thu \$86,23B (+4,9%) | Biên EBIT 18,5% | LN ròng \$12,60B | EPS \$28,39 | FCF/cp \$25,55
 - **FY2029E (Base):** Doanh thu \$89,77B (+4,1%) | Biên EBIT 18,5% | LN ròng \$13,12B | EPS \$30,00 | FCF/cp \$27,00
 - **FY2030E (Base):** Doanh thu \$92,80B (+3,4%) | Biên EBIT 18,5% | LN ròng \$13,56B | EPS \$31,49 | FCF/cp \$28,34
-- **Định giá Ngược 2030 tại \$590,27:** Cần giá 2030 đạt \$864,22 (P/E 17,9x, EPS \$48,17, LN \$20,75B vs Base \$13,56B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$530,00:** Cần giá 2030 đạt \$775,97 (P/E 17,9x, EPS \$43,25, LN \$18,63B vs Base \$13,56B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +37% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa 2027E (AI Power bù Xây dựng) (EBIT 18,5%):** Giá hợp lý \$564,92 (-5,8%) - Doanh thu 2027E tăng +6,5% lên \$82,83B, biên EBIT bình thường hóa 18,5% (loại trừ hoàn thuế một lần), thuế 21% -> NOPAT \$12,11B; nhân 24,5x EV/NOPAT trừ nợ ròng hợp nhất \$38,10B trên 457,59M cp.
 - **Tầng 2 - Đại lý Xả tồn kho & Nén Bội số Chu kỳ về 19,5x (EBIT 15,5%):** Giá hợp lý \$300,29 (-49,9%) - Xây dựng/khai khoáng suy yếu kéo doanh thu về \$73,50B, thuế quan và cạnh tranh ép biên EBIT về 15,5%, thuế 21% -> NOPAT \$9,00B; nhân 19,5x trừ nợ ròng \$38,10B trên 457,59M cp.
 - **Tầng 3 - Suy thoái Vĩ mô Kép & Chậm Đầu tư Data Center (EBIT 12,5%):** Giá hợp lý \$123,91 (-79,3%) - Suy thoái toàn cầu kéo doanh thu lùi về \$64,00B, biên EBIT về 12,5%, thuế 21% -> NOPAT \$6,32B; bội số đáy chu kỳ 15,0x trừ nợ ròng \$38,10B trên 457,59M cp.
-- **Bear Case (25%):** \$460,00 (-22,1%) - Xây dựng thương mại và khai khoáng suy yếu rõ rệt khiến đại lý xả tồn kho (destocking), trong khi đơn hàng máy phát điện AI tạm chững; biên EBIT lùi về ~14,5% và bội số nén về vùng đáy/giữa chu kỳ ~14x EPS bình thường hóa.
-- **Base Case (50%):** \$680,00 (+15,2%) - Doanh thu tăng trưởng bình thường hóa 6,5%/năm nhờ tồn đọng đơn hàng Energy & Transportation (AI data center power) và mảng dịch vụ hậu mãi bù đắp sự chậm lại nhẹ của Xây dựng; biên EBIT giữ quanh 18,5% và thị trường định giá quanh 19,5x EPS bình thường hóa.
-- **Bull Case (25%):** \$830,00 (+40,6%) - Siêu chu kỳ phát điện trung tâm dữ liệu AI kết hợp chu kỳ đầu tư khai khoáng (đồng/năng lượng) và hạ tầng bùng nổ đồng thời; biên EBIT mở rộng trên 20,5%, EPS tiếp tục vượt kỳ vọng và cổ phiếu hồi phục về sát vùng đồng thuận Phố Wall (\$807,26).
-- **Weighted EV:** \$662,50 (+12,2%) | **R:R:** 0,69x
+- **Bear Case (25%):** \$460,00 (-13,2%) - Xây dựng thương mại và khai khoáng suy yếu rõ rệt khiến đại lý xả tồn kho (destocking), trong khi đơn hàng máy phát điện AI tạm chững; biên EBIT lùi về ~14,5% và bội số nén về vùng đáy/giữa chu kỳ ~14x EPS bình thường hóa.
+- **Base Case (50%):** \$680,00 (+28,3%) - Doanh thu tăng trưởng bình thường hóa 6,5%/năm nhờ tồn đọng đơn hàng Energy & Transportation (AI data center power) và mảng dịch vụ hậu mãi bù đắp sự chậm lại nhẹ của Xây dựng; biên EBIT giữ quanh 18,5% và thị trường định giá quanh 19,5x EPS bình thường hóa.
+- **Bull Case (25%):** \$830,00 (+56,6%) - Siêu chu kỳ phát điện trung tâm dữ liệu AI kết hợp chu kỳ đầu tư khai khoáng (đồng/năng lượng) và hạ tầng bùng nổ đồng thời; biên EBIT mở rộng trên 20,5%, EPS tiếp tục vượt kỳ vọng và cổ phiếu hồi phục về sát vùng đồng thuận Phố Wall (\$807,26).
+- **Weighted EV:** \$662,50 (+25,0%) | **R:R:** 2,14x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

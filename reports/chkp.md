@@ -1,6 +1,6 @@
 # Check Point Software (CHKP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$181,75 (04/12/2026 17:01 CET) | **Vốn hóa:** \$18,56B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Mạng Truyền thống, Tường lửa & Nền tảng Hợp nhất (Network Firewall & Infinity) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$170,31 (11/12/2026 22:00 CET) | **Vốn hóa:** \$18,56B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Mạng Truyền thống, Tường lửa & Nền tảng Hợp nhất (Network Firewall & Infinity) | **Lynch:** Stalwart
 
 *Cỗ máy tạo tiền mặt biên gộp 87,2% và tỷ suất mua lại cổ phiếu quỹ ~\$1,2 tỷ/năm đang chuyển dịch dưới thời CEO Nadav Zafrir: thuê bao bảo mật Q3/2026 tăng +11% (\$338,6M) nhưng phần cứng tường lửa Quantum giảm -19%, đẩy thị giá \$181,75 lên cao hơn 17,8% so với mục tiêu đồng thuận \$154,25.*
 
@@ -82,14 +82,14 @@ Cơ cấu lãnh đạo giao thoa giữa di sản sáng lập và thế hệ mớ
 - **FY2028E (Base):** Doanh thu \$3,04B (+4,6%) | Biên EBIT 35,0% | LN ròng \$904,4M | EPS \$9,13 | FCF/cp \$8,22
 - **FY2029E (Base):** Doanh thu \$3,16B (+3,9%) | Biên EBIT 35,0% | LN ròng \$939,7M | EPS \$9,63 | FCF/cp \$8,67
 - **FY2030E (Base):** Doanh thu \$3,26B (+3,3%) | Biên EBIT 35,0% | LN ròng \$970,4M | EPS \$10,10 | FCF/cp \$9,09
-- **Định giá Ngược 2030 tại \$181,75:** Cần giá 2030 đạt \$266,10 (P/E 18,4x, EPS \$14,46, LN \$1,39B vs Base \$970,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$170,31:** Cần giá 2030 đạt \$249,35 (P/E 18,4x, EPS \$13,55, LN \$1,30B vs Base \$970,4M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +34% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 36,0% (Non-GAAP)):** Giá hợp lý \$193,28 (+6,3%) - Doanh thu tăng nhẹ +4% lên \$2,87B khi phần cứng chạm đáy, biên EBIT Non-GAAP giữ 36,0% (FCF ~\$1,05B). Áp dụng EV/FCF 17,5x cộng \$0,18B tiền mặt ròng (yfinance ST basis) trên 96M CP (sau buyback).
 - **Tầng 2 - Phần cứng Tiếp tục Suy giảm (-15% EBIT) (EBIT 30,6% (Non-GAAP)):** Giá hợp lý \$126,64 (-30,3%) - Doanh thu đi ngang \$2,76B do Quantum phục hồi thất bại, biên EBIT Non-GAAP nén 15% về 30,6% do chi phí GTM (FCF ~\$850M), EV/FCF nén về 15,0x cộng \$0,18B tiền mặt ròng trên 102,1M CP.
 - **Tầng 3 - Suy thoái IT & Mất Thị phần Lõi (-30% EBIT) (EBIT 25,2% (Non-GAAP)):** Giá hợp lý \$84,52 (-53,5%) - Doanh thu giảm -8% về \$2,54B, biên EBIT Non-GAAP tụt 30% về 25,2% (FCF ~\$650M), EV/FCF phòng thủ 13,0x cộng \$0,18B tiền mặt ròng trên 102,1M CP.
-- **Bear Case (25%):** \$140,00 (-23,0%) - Chu kỳ tường lửa Quantum tiếp tục suy giảm sang nửa đầu 2027 khiến tổng doanh thu tăng trưởng âm -2% đến -3%; chi phí GTM nén biên EBIT Non-GAAP về 33% và thị trường định giá lại về 13x Forward P/E.
-- **Base Case (50%):** \$180,00 (-1,0%) - Mảng phần cứng chạm đáy từ Q4/2026, Security Subscriptions duy trì tăng +10% - 11% kéo tổng doanh thu tăng nhẹ +3% - 4%/năm; chương trình buyback ~\$1,2 tỷ/năm giúp EPS tăng ~9% và giữ Forward P/E quanh 16x.
-- **Bull Case (25%):** \$215,00 (+18,3%) - Chu kỳ nâng cấp tường lửa doanh nghiệp bật mạnh kết hợp bán chéo thành công CloudGuard, SASE và AI Security (Cyata/Cyclops), đưa tổng tăng trưởng lên +7% - 8%/năm và tái định giá cổ phiếu lên 19x Forward P/E.
-- **Weighted EV:** \$178,75 (-1,7%) | **R:R:** 0,07x
+- **Bear Case (25%):** \$140,00 (-17,8%) - Chu kỳ tường lửa Quantum tiếp tục suy giảm sang nửa đầu 2027 khiến tổng doanh thu tăng trưởng âm -2% đến -3%; chi phí GTM nén biên EBIT Non-GAAP về 33% và thị trường định giá lại về 13x Forward P/E.
+- **Base Case (50%):** \$180,00 (+5,7%) - Mảng phần cứng chạm đáy từ Q4/2026, Security Subscriptions duy trì tăng +10% - 11% kéo tổng doanh thu tăng nhẹ +3% - 4%/năm; chương trình buyback ~\$1,2 tỷ/năm giúp EPS tăng ~9% và giữ Forward P/E quanh 16x.
+- **Bull Case (25%):** \$215,00 (+26,2%) - Chu kỳ nâng cấp tường lửa doanh nghiệp bật mạnh kết hợp bán chéo thành công CloudGuard, SASE và AI Security (Cyata/Cyclops), đưa tổng tăng trưởng lên +7% - 8%/năm và tái định giá cổ phiếu lên 19x Forward P/E.
+- **Weighted EV:** \$178,75 (+5,0%) | **R:R:** 0,32x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

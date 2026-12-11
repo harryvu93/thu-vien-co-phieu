@@ -1,6 +1,6 @@
 # Duolingo Inc. (DUOL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$164,78 (04/12/2026 17:01 CET) | **Vốn hóa:** \$7,25B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** EdTech tiêu dùng, Học tập trò chơi hóa (Gamified Learning) & Trợ lý AI | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$166,38 (11/12/2026 22:00 CET) | **Vốn hóa:** \$7,25B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** EdTech tiêu dùng, Học tập trò chơi hóa (Gamified Learning) & Trợ lý AI | **Lynch:** Fast Grower
 
 *Nền tảng EdTech số 1 thế giới bứt phá lên 64,9 triệu DAU (+29% YoY) cùng \$1,29 tỷ tiền ròng, nhưng quyết định ngừng bán mới gói Duolingo Max để đưa AI Video Call vào Super đã kéo biên EBIT Q3/2026 về 7,83% và giữ tăng trưởng doanh thu ở mức +13,7% YoY.*
 
@@ -47,7 +47,7 @@ Phân ngành EdTech tiêu dùng theo mô hình Freemium vận hành trên kinh t
 - **Ray Dalio (Chu kỳ Vĩ mô):** Với \$1,29 tỷ tiền mặt ròng và mức giá thuê bao năm dưới \$100, Duolingo gần như miễn nhiễm với chu kỳ thắt chặt tín dụng và suy thoái chi tiêu nhỏ lẻ. Tuy nhiên, 62% doanh thu đến từ ngoài Hoa Kỳ khiến tỷ giá USD mạnh tạo áp lực quy đổi, và sự gia tăng DAU nhanh nhất tại các thị trường mới nổi kéo ARPU trung bình đi xuống. Ở chiều ngược lại, các phán quyết chống độc quyền ép Apple/Google mở cổng thanh toán trực tiếp trên web (direct billing) đang là cơn gió thuận cấu trúc giúp cải thiện biên gộp dài hạn.
 - **Morgan Housel (Trụ vững & Sai số):** Khả năng sinh tồn tài chính của Duolingo gần như tuyệt đối nhờ \$1,37 tỷ tiền mặt, hầu như không nợ vay và hơn \$310 triệu FCF dương mỗi năm. Song biên độ dao động giá cổ phiếu trong 52 tuần rất khốc liệt (\$87,89 - \$213,37, chênh lệch 2,4 lần) vì định giá nhạy cảm cực mạnh với từng thay đổi nhỏ trong tăng trưởng Bookings và biên gộp do chi phí AI. Khoảng trống sai số nằm ở việc chỉ giải ngân khi mức giá phản ánh kỳ vọng khiêm tốn thay vì hưng phấn quá đà.
 - *Peer DUOL:* Fwd P/E 19,9x | Biên EBIT 12,7% | ROE 10,4% | 8HT 6,5/10
-- *Peer META:* Fwd P/E 17,8x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
+- *Peer META:* Fwd P/E 19,3x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
 - *Peer SHOP:* Fwd P/E 57,5x | Biên EBIT 18,1% | ROE 16,8% | 8HT 6,7/10
 - *Peer ZM:* Fwd P/E 14,2x | Biên EBIT 24,0% | ROE 28,6% | 8HT 7,2/10
 - *Peer UBER:* Fwd P/E 14,8x | Biên EBIT 12,4% | ROE 12,3% | 8HT 7,1/10
@@ -80,14 +80,14 @@ Phân ngành EdTech tiêu dùng theo mô hình Freemium vận hành trên kinh t
 - **FY2028E (Base):** Doanh thu \$1,46B (+10,2%) | Biên EBIT 15,0% | LN ròng \$173,5M | EPS \$3,79 | FCF/cp \$3,41
 - **FY2029E (Base):** Doanh thu \$1,58B (+7,8%) | Biên EBIT 15,0% | LN ròng \$187,0M | EPS \$4,15 | FCF/cp \$3,73
 - **FY2030E (Base):** Doanh thu \$1,67B (+5,6%) | Biên EBIT 15,0% | LN ròng \$197,6M | EPS \$4,45 | FCF/cp \$4,00
-- **Định giá Ngược 2030 tại \$164,78:** Cần giá 2030 đạt \$241,25 (P/E 22,1x, EPS \$10,93, LN \$485,3M vs Base \$197,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +146% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$166,38:** Cần giá 2030 đạt \$243,60 (P/E 22,1x, EPS \$11,03, LN \$490,0M vs Base \$197,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +148% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E Quy mô mới & Phục hồi EBIT) (EBIT 15,0%):** Giá hợp lý \$109,32 (-28,9%) - Doanh thu đạt \$1,36 tỷ (+15% YoY trên nền \$1,18B TTM), biên EBIT phục hồi từ 7,8% về 15,0% khi doanh thu hấp thụ R&D/AI, P/E 24x trên 47,18M cổ phần pha loãng + \$1,29B tiền ròng.
 - **Tầng 2 - Cạnh tranh GenAI Nén Biên (-25% EBIT) (EBIT 10,1%):** Giá hợp lý \$63,95 (-58,4%) - Tăng trưởng chậm về \$1,11B (-6% vs nền TTM), chi phí suy luận và marketing phòng thủ giữ biên EBIT ở 10,1%, thị trường nén bội số P/E về 19,5x + \$1,29B tiền ròng.
 - **Tầng 3 - Sốc Mất Khách vào AI Miễn phí (-45% EBIT) (EBIT 7,4%):** Giá hợp lý \$47,17 (-69,3%) - Bookings đảo chiều khiến doanh thu lùi về \$1,00B (-15%), biên EBIT kẹt tại 7,4% (tương đương đáy Q3/2026), bội số nén về 16,0x + \$1,29B tiền ròng.
-- **Bear Case (25%):** \$108,00 (-34,5%) - Tăng trưởng doanh thu giảm xuống dưới 9% do các gia sư AI miễn phí (ChatGPT/Gemini) làm chậm tỷ lệ chuyển đổi thuê bao trả phí; biên EBIT kẹt ở 7% - 8% vì chi phí AI và marketing phòng thủ; EV/EBITDA nén về ~20x (tương đương vùng mục tiêu thấp nhất của Phố Wall).
-- **Base Case (50%):** \$165,00 (+0,1%) - Doanh thu tăng trưởng 13% - 15%/năm nhờ cá nhân hóa AI giữ chân 65M+ DAU và nâng nhẹ ARPU qua Duolingo Max; biên EBIT phục hồi dần về 13% - 14% khi doanh thu hấp thụ chi phí R&D; cổ phiếu giao dịch quanh 21x Forward P/E cộng tiền ròng \$1,29 tỷ.
-- **Bull Case (25%):** \$210,00 (+27,4%) - Duolingo Max bùng nổ giúp tăng trưởng doanh thu tăng tốc trở lại >20%/năm và biên EBIT vươn lên 17% - 18%; chi phí hoa hồng App Store giảm giúp mở rộng biên gộp vượt 75%, đưa cổ phiếu về đỉnh mục tiêu Phố Wall \$210.
-- **Weighted EV:** \$162,00 (-1,7%) | **R:R:** 0,00x
+- **Bear Case (25%):** \$108,00 (-35,1%) - Tăng trưởng doanh thu giảm xuống dưới 9% do các gia sư AI miễn phí (ChatGPT/Gemini) làm chậm tỷ lệ chuyển đổi thuê bao trả phí; biên EBIT kẹt ở 7% - 8% vì chi phí AI và marketing phòng thủ; EV/EBITDA nén về ~20x (tương đương vùng mục tiêu thấp nhất của Phố Wall).
+- **Base Case (50%):** \$165,00 (-0,8%) - Doanh thu tăng trưởng 13% - 15%/năm nhờ cá nhân hóa AI giữ chân 65M+ DAU và nâng nhẹ ARPU qua Duolingo Max; biên EBIT phục hồi dần về 13% - 14% khi doanh thu hấp thụ chi phí R&D; cổ phiếu giao dịch quanh 21x Forward P/E cộng tiền ròng \$1,29 tỷ.
+- **Bull Case (25%):** \$210,00 (+26,2%) - Duolingo Max bùng nổ giúp tăng trưởng doanh thu tăng tốc trở lại >20%/năm và biên EBIT vươn lên 17% - 18%; chi phí hoa hồng App Store giảm giúp mở rộng biên gộp vượt 75%, đưa cổ phiếu về đỉnh mục tiêu Phố Wall \$210.
+- **Weighted EV:** \$162,00 (-2,6%) | **R:R:** 0,08x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,5/10) & Phản đề Munger
 

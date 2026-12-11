@@ -1,6 +1,6 @@
 # Deere & Company (DE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$676,11 (04/12/2026 17:01 CET) | **Vốn hóa:** \$179,07B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Máy móc Nông nghiệp Chính xác (Precision Ag), Thiết bị Xây dựng & Tài trợ Captive | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$629,22 (11/12/2026 22:00 CET) | **Vốn hóa:** \$179,07B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Máy móc Nông nghiệp Chính xác (Precision Ag), Thiết bị Xây dựng & Tài trợ Captive | **Lynch:** Cyclical
 
 *Khép lại FY2026 với \$47,70 tỷ doanh thu (+4% YoY) và CEO tuyên bố chu kỳ nông nghiệp đã tạo đáy, nhưng thị giá \$664,13 (37,8x P/E trượt, 25,1x Forward P/E) cách đỉnh chưa tới 8% để lại biên an toàn bằng không.*
 
@@ -83,14 +83,14 @@ Theo kỷ luật Section 9 Công nghiệp, nhà đầu tư cần đặc biệt l
 - **FY2028E (Base):** Doanh thu \$52,28B (+4,4%) | Biên EBIT 18,5% | LN ròng \$7,54B | EPS \$28,84 | FCF/cp \$25,95
 - **FY2029E (Base):** Doanh thu \$54,31B (+3,9%) | Biên EBIT 18,5% | LN ròng \$7,84B | EPS \$30,41 | FCF/cp \$27,37
 - **FY2030E (Base):** Doanh thu \$56,15B (+3,4%) | Biên EBIT 18,5% | LN ròng \$8,10B | EPS \$31,92 | FCF/cp \$28,73
-- **Định giá Ngược 2030 tại \$676,11:** Cần giá 2030 đạt \$989,89 (P/E 19,3x, EPS \$51,24, LN \$13,00B vs Base \$8,10B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$629,22:** Cần giá 2030 đạt \$921,24 (P/E 19,3x, EPS \$47,68, LN \$12,10B vs Base \$8,10B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +49% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Phục hồi Vừa phải (FY2028E) (EBIT 18,5%):** Giá hợp lý \$602,48 (-9,3%) - Doanh thu FY28E tăng 5,5%/năm từ \$47,70B lên \$53,09B, biên EBIT hợp nhất 18,5%, thuế 22% -> NOPAT \$7,66B; nhân 28,5x EV/NOPAT trừ nợ ròng hợp nhất \$55,88B (gồm John Deere Financial) trên 269,63M cp.
 - **Tầng 2 - Nông nghiệp Đình trệ & Thuế quan Ép Biên (EBIT 15,5%):** Giá hợp lý \$287,77 (-56,7%) - PPA không phục hồi khiến doanh thu lùi về \$46,00B, thuế quan và cạnh tranh kéo biên EBIT về 15,5%, thuế 22% -> NOPAT \$5,56B; bội số nén về 24,0x EV/NOPAT trừ \$55,88B nợ ròng trên 269,63M cp.
 - **Tầng 3 - Suy thoái Nông nghiệp Sâu & Nợ xấu Captive Tăng (EBIT 12,0%):** Giá hợp lý \$70,47 (-89,4%) - Giá nông sản sụt sâu kéo doanh thu về \$40,00B, biên EBIT 12,0%, thuế 22% -> NOPAT \$3,74B; bội số đáy chu kỳ 20,0x EV/NOPAT trừ \$55,88B nợ ròng trên 269,63M cp.
-- **Bear Case (30%):** \$500,00 (-26,0%) - Thu nhập nông hộ cây trồng Bắc Mỹ tiếp tục chạm đáy sang năm 2027, thuế quan Section 301/thép ăn mòn biên lợi nhuận và nợ xấu John Deere Financial nhích tăng; thị trường cắt giảm kỳ vọng tăng trưởng và nén bội số từ 25x về 18,5x Forward EPS.
-- **Base Case (45%):** \$665,00 (-1,6%) - Mảng PPA tạo đáy đi ngang trong khi biên gộp duy trì vững quanh 35% - 36% nhờ phần mềm/cảm biến Precision Ag và đóng góp của Construction & Forestry; doanh thu tăng bình quân 5,5%/năm, biên EBIT bình thường hóa 18,5% và thị trường giữ bội số ~21x - 22x EPS phục hồi (thấp hơn nhẹ mục tiêu Phố Wall \$701,36 do áp lực định giá).
-- **Bull Case (25%):** \$790,00 (+16,8%) - Giá nông sản phục hồi kích hoạt chu kỳ thay thế đội máy kéo công suất lớn tại Bắc Mỹ và Nam Mỹ sớm hơn dự kiến, kết hợp doanh thu SaaS Precision Ag tăng tốc đẩy doanh thu vượt \$55 tỷ và biên EBIT trở lại >21,5%.
-- **Weighted EV:** \$646,75 (-4,3%) | **R:R:** 0,17x
+- **Bear Case (30%):** \$500,00 (-20,5%) - Thu nhập nông hộ cây trồng Bắc Mỹ tiếp tục chạm đáy sang năm 2027, thuế quan Section 301/thép ăn mòn biên lợi nhuận và nợ xấu John Deere Financial nhích tăng; thị trường cắt giảm kỳ vọng tăng trưởng và nén bội số từ 25x về 18,5x Forward EPS.
+- **Base Case (45%):** \$665,00 (+5,7%) - Mảng PPA tạo đáy đi ngang trong khi biên gộp duy trì vững quanh 35% - 36% nhờ phần mềm/cảm biến Precision Ag và đóng góp của Construction & Forestry; doanh thu tăng bình quân 5,5%/năm, biên EBIT bình thường hóa 18,5% và thị trường giữ bội số ~21x - 22x EPS phục hồi (thấp hơn nhẹ mục tiêu Phố Wall \$701,36 do áp lực định giá).
+- **Bull Case (25%):** \$790,00 (+25,6%) - Giá nông sản phục hồi kích hoạt chu kỳ thay thế đội máy kéo công suất lớn tại Bắc Mỹ và Nam Mỹ sớm hơn dự kiến, kết hợp doanh thu SaaS Precision Ag tăng tốc đẩy doanh thu vượt \$55 tỷ và biên EBIT trở lại >21,5%.
+- **Weighted EV:** \$646,75 (+2,8%) | **R:R:** 0,28x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,6/10) & Phản đề Munger
 

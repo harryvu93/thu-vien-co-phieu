@@ -1,6 +1,6 @@
 # Finnair Oyj (FIA1S) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €5,54 (04/12/2026 17:00 CET) | **Vốn hóa:** 1,15B EUR | **Ngành:** Hàng không | **Sub-sector:** Hàng không Quốc gia Bắc Âu Chặng dài - Trung chuyển (Nordic Network & Long-Haul Carrier) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** €6,28 (11/12/2026 17:29 CET) | **Vốn hóa:** 1,15B EUR | **Ngành:** Hàng không | **Sub-sector:** Hàng không Quốc gia Bắc Âu Chặng dài - Trung chuyển (Nordic Network & Long-Haul Carrier) | **Lynch:** Cyclical
 
 *Hãng hàng không quốc gia Phần Lan (Nhà nước nắm 55,68%) tăng +112% lên 5,60 EUR (sát đỉnh 52 tuần 5,74 EUR) sau thông báo nâng dự báo lợi nhuận tích cực (13/10) và Q3/2026 đạt €953,2M doanh thu (+14,2% YoY, Cargo +35,4%), nhưng Forward P/E nhảy vọt lên 21,82x (cao hơn mục tiêu Phố Wall 3,70 EUR tới +51%) khi hedge nhiên liệu 2027 giảm mạnh từ 81% xuống 34%.*
 
@@ -83,14 +83,14 @@ Tuy vậy, mô hình kết nối tại một thị trường nội địa chỉ 
 - **FY2028E (Base):** Doanh thu 3,65B EUR (+2,8%) | Biên EBIT 8,8% | LN ròng 256,9M EUR | EPS €1,25 | FCF/cp €1,13
 - **FY2029E (Base):** Doanh thu 3,74B EUR (+2,5%) | Biên EBIT 11,3% | LN ròng 338,0M EUR | EPS €1,65 | FCF/cp €1,49
 - **FY2030E (Base):** Doanh thu 3,82B EUR (+2,2%) | Biên EBIT 13,8% | LN ròng 421,8M EUR | EPS €2,06 | FCF/cp €1,85
-- **Định giá Ngược 2030 tại €5,54:** Cần giá 2030 đạt €8,12 (P/E 9,2x, EPS €0,882, LN 180,8M EUR vs Base 421,8M EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 43% mức dự phóng Base Case (421,8M EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại €6,28:** Cần giá 2030 đạt €9,19 (P/E 9,2x, EPS €0,999, LN 204,6M EUR vs Base 421,8M EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 48% mức dự phóng Base Case (421,8M EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 2,6x, EBIT 3,8%) (EBIT 3,8%):** Giá hợp lý 4,52 EUR (-19,3%) - Doanh thu giữ nền 3,44 tỷ EUR, biên EBIT bình thường hóa về 3,8% (130,7 triệu EUR) cộng khấu hao ~212,7 triệu EUR cho EBITDA 343,4 triệu EUR; áp dụng EV/EBITDA 2,6x hiện tại (EV 892,8M EUR) cộng tiền ròng +33 triệu EUR chia 204,85 triệu CP.
 - **Tầng 2 - Giá dầu Tăng khi Hedge 2027 Còn 34% (EV/EBITDA 2,4x, EBIT 2,4%) (EBIT 2,4%):** Giá hợp lý 3,56 EUR (-36,4%) - Doanh thu giảm -6% về 3,23 tỷ EUR khi cầu Cargo hạ nhiệt, chi phí nhiên liệu tăng kéo biên EBIT về 2,4% (77,5M EUR, EBITDA 290,2M EUR); EV/EBITDA 2,4x cộng tiền ròng +33M EUR chia 204,85M CP.
 - **Tầng 3 - Suy thoái Châu Âu + Đứt gãy Đường bay (EV/EBITDA 2,2x, EBIT 1,0%) (EBIT 1,0%):** Giá hợp lý 2,76 EUR (-50,7%) - Suy thoái kéo doanh thu giảm -15% về 2,92 tỷ EUR, biên EBIT co về 1,0% (29,2M EUR, EBITDA 241,9M EUR); EV/EBITDA 2,2x cộng tiền ròng +33M EUR chia 204,85M CP.
-- **Bear Case (30%):** €3,20 (-42,3%) - Giá nhiên liệu hàng không phục hồi trở lại hoặc dư cung tuyến Bắc Đại Tây Dương kéo RASM đi xuống trong khi không phận Nga tiếp tục đóng vô thời hạn. Biên EBIT lùi về vùng 2,0% - 2,5% như năm 2025, đưa cổ phiếu quay lại vùng định giá trung bình của các chuyên gia (2,90 - 3,70 EUR).
-- **Base Case (45%):** €4,50 (-18,8%) - Finnair duy trì kỷ luật công suất và lợi ích từ cho thuê ướt tàu bay, đạt tăng trưởng doanh thu 3,5%/năm với biên EBIT chuẩn hóa quanh 3,8% - 4,2%. Tuy nhiên, thị giá điều chỉnh từ vùng quá mua 5,60 EUR về sát biên trên mục tiêu Phố Wall (4,60 EUR) khi Forward P/E 21,82x dần chiết khấu trở lại.
-- **Bull Case (25%):** €6,40 (+15,4%) - Giá nhiên liệu tiếp tục duy trì ở mức thấp kỷ lục nhiều năm kết hợp với triển vọng nới lỏng hoặc mở lại một phần tuyến bay rút ngắn hành trình sang Đông Á, giúp biên EBIT duy trì bền vững trên 6,0% - 7,0% và lợi nhuận vượt xa dự báo đồng thuận hiện tại của 4 chuyên gia.
-- **Weighted EV:** €4,58 (-17,4%) | **R:R:** 0,41x
+- **Bear Case (30%):** €3,20 (-49,0%) - Giá nhiên liệu hàng không phục hồi trở lại hoặc dư cung tuyến Bắc Đại Tây Dương kéo RASM đi xuống trong khi không phận Nga tiếp tục đóng vô thời hạn. Biên EBIT lùi về vùng 2,0% - 2,5% như năm 2025, đưa cổ phiếu quay lại vùng định giá trung bình của các chuyên gia (2,90 - 3,70 EUR).
+- **Base Case (45%):** €4,50 (-28,3%) - Finnair duy trì kỷ luật công suất và lợi ích từ cho thuê ướt tàu bay, đạt tăng trưởng doanh thu 3,5%/năm với biên EBIT chuẩn hóa quanh 3,8% - 4,2%. Tuy nhiên, thị giá điều chỉnh từ vùng quá mua 5,60 EUR về sát biên trên mục tiêu Phố Wall (4,60 EUR) khi Forward P/E 21,82x dần chiết khấu trở lại.
+- **Bull Case (25%):** €6,40 (+2,0%) - Giá nhiên liệu tiếp tục duy trì ở mức thấp kỷ lục nhiều năm kết hợp với triển vọng nới lỏng hoặc mở lại một phần tuyến bay rút ngắn hành trình sang Đông Á, giúp biên EBIT duy trì bền vững trên 6,0% - 7,0% và lợi nhuận vượt xa dự báo đồng thuận hiện tại của 4 chuyên gia.
+- **Weighted EV:** €4,58 (-27,0%) | **R:R:** 0,55x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (4,8/10) & Phản đề Munger
 

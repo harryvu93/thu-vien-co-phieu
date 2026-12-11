@@ -1,6 +1,6 @@
 # Humana Inc. (HUM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$437,08 (04/12/2026 17:01 CET) | **Vốn hóa:** \$52,17B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Chuyên biệt Medicare Advantage & Chăm sóc Sức khỏe Tích hợp (CenterWell) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$414,77 (11/12/2026 22:01 CET) | **Vốn hóa:** \$52,17B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Chuyên biệt Medicare Advantage & Chăm sóc Sức khỏe Tích hợp (CenterWell) | **Lynch:** Turnaround
 
 *Cú lội ngược dòng lịch sử đưa 95% hội viên Medicare Advantage trở lại mức 4,0+ Sao cho năm 2027 giúp cổ phiếu bật +166% từ đáy \$163 lên \$434,41, nhưng biên EBIT TTM mới đạt 1,82%, tiền HoldCo chỉ \$528 triệu và Forward P/E 23,3x đòi hỏi thực thi hoàn hảo tới năm 2028.*
 
@@ -82,14 +82,14 @@ Thứ ba, tính mùa vụ Q1-Q4 và chu kỳ dự phòng IBNR tạo ra độ l�
 - **FY2028E (Base):** Doanh thu \$173,24B (+5,5%) | Biên EBIT 8,0% | LN ròng \$10,53B | EPS \$87,70 | FCF/cp \$78,93
 - **FY2029E (Base):** Doanh thu \$181,04B (+4,5%) | Biên EBIT 10,5% | LN ròng \$14,45B | EPS \$120,29 | FCF/cp \$108,26
 - **FY2030E (Base):** Doanh thu \$187,56B (+3,6%) | Biên EBIT 13,0% | LN ròng \$18,53B | EPS \$154,29 | FCF/cp \$138,86
-- **Định giá Ngược 2030 tại \$437,08:** Cần giá 2030 đạt \$639,93 (P/E 17,0x, EPS \$37,60, LN \$4,52B vs Base \$18,53B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 24% mức dự phóng Base Case (\$18,53B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$414,77:** Cần giá 2030 đạt \$607,26 (P/E 17,0x, EPS \$35,68, LN \$4,29B vs Base \$18,53B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 23% mức dự phóng Base Case (\$18,53B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Phục hồi (FY27E-28E) (EBIT 3,0%):** Giá hợp lý \$484,70 (+11,6%) - Doanh thu tăng +7,5% lên \$165,75B; tái định giá gói MA và kiểm soát SG&A đưa biên EBIT chuẩn hóa về 3,0% (NOPAT \$3,78B sau thuế 24%); EV/NOPAT 12,3x cộng tiền ròng hợp nhất \$11,73B (lưu ý phần lớn khóa tại RBC) trên 120,1M cp.
 - **Tầng 2 - Sốc Chi phí Y tế & Sức ép CMS (EBIT 2,0%):** Giá hợp lý \$307,63 (-29,2%) - Medical cost trend vượt 9% và hội viên mới làm chậm đà phục hồi; doanh thu đạt \$158,00B, biên EBIT bị nén về 2,0% (NOPAT \$2,40B); thị trường chiết khấu EV/NOPAT về 10,5x cộng tiền ròng hợp nhất \$11,73B.
 - **Tầng 3 - Sốc Chính sách Nghiêm trọng (RADV & Tụt Star) (EBIT 1,3%):** Giá hợp lý \$219,42 (-49,5%) - Chính phủ siết mạnh thanh toán MA hoặc bùng phát lạm phát y tế kéo doanh thu giảm về \$148,00B, biên EBIT rơi xuống 1,3% (NOPAT \$1,46B); bội số phòng thủ 10,0x cộng tiền ròng hợp nhất \$11,73B.
-- **Bear Case (25%):** \$290,00 (-33,7%) - Chi phí sử dụng y tế vượt 9% do hội viên MA mới gia tăng tỷ lệ nhập viện, Q4/2026 tái diễn lỗ nặng và thông báo CMS Rate Notice 2028 gây thất vọng; biên EBIT kẹt ở 1,6% - 2,0% và P/E nén về ~16x (sát đáy mục tiêu Phố Wall \$280).
-- **Base Case (50%):** \$485,00 (+11,0%) - Humana giữ kỷ luật chi phí y tế trong vùng high-single-digit năm 2027 trước khi hạch toán đầy đủ thưởng 95% Star Ratings 4+ Sao vào năm 2028; biên EBIT phục hồi từng bước lên 3,0% và CenterWell tiếp tục mở rộng, tương ứng ~19x - 20x EPS chuẩn hóa (thận trọng dưới trung bình Phố Wall \$511,40).
-- **Bull Case (25%):** \$580,00 (+32,7%) - Lạm phát y tế hạ nhiệt về mid-single-digit, 95% Star Ratings giúp biên MA vượt mốc 3,5% sớm hơn dự kiến kết hợp đòn bẩy lợi nhuận từ 30%+ tăng trưởng bệnh nhân CenterWell; bội số định giá đạt 21x - 22x EPS 2028 nâng cao (gần đỉnh Phố Wall \$602).
-- **Weighted EV:** \$460,00 (+5,2%) | **R:R:** 0,33x
+- **Bear Case (25%):** \$290,00 (-30,1%) - Chi phí sử dụng y tế vượt 9% do hội viên MA mới gia tăng tỷ lệ nhập viện, Q4/2026 tái diễn lỗ nặng và thông báo CMS Rate Notice 2028 gây thất vọng; biên EBIT kẹt ở 1,6% - 2,0% và P/E nén về ~16x (sát đáy mục tiêu Phố Wall \$280).
+- **Base Case (50%):** \$485,00 (+16,9%) - Humana giữ kỷ luật chi phí y tế trong vùng high-single-digit năm 2027 trước khi hạch toán đầy đủ thưởng 95% Star Ratings 4+ Sao vào năm 2028; biên EBIT phục hồi từng bước lên 3,0% và CenterWell tiếp tục mở rộng, tương ứng ~19x - 20x EPS chuẩn hóa (thận trọng dưới trung bình Phố Wall \$511,40).
+- **Bull Case (25%):** \$580,00 (+39,8%) - Lạm phát y tế hạ nhiệt về mid-single-digit, 95% Star Ratings giúp biên MA vượt mốc 3,5% sớm hơn dự kiến kết hợp đòn bẩy lợi nhuận từ 30%+ tăng trưởng bệnh nhân CenterWell; bội số định giá đạt 21x - 22x EPS 2028 nâng cao (gần đỉnh Phố Wall \$602).
+- **Weighted EV:** \$460,00 (+10,9%) | **R:R:** 0,56x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Marvell Technology (MRVL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$150,81 (04/12/2026 17:01 CET) | **Vốn hóa:** \$145,64B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bán dẫn Hạ tầng Dữ liệu (Custom AI XPU ASIC & DSP Quang học AI) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$148,86 (11/12/2026 22:00 CET) | **Vốn hóa:** \$145,64B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bán dẫn Hạ tầng Dữ liệu (Custom AI XPU ASIC & DSP Quang học AI) | **Lynch:** Fast Grower
 
 *Bùng nổ doanh thu Q3 FY27 lên kỷ lục \$3,155 tỷ (+52% YoY) nhờ Data Center chiếm 84% tỷ trọng và thương vụ hợp nhất \$115 tỷ EV với Lumentum, nhưng biên EBIT GAAP chỉ 18%-20%, SBC \$299M/quý và phụ thuộc hyperscaler đòi hỏi biên an toàn lớn.*
 
@@ -81,14 +81,14 @@ Ban lãnh đạo dưới quyền Chủ tịch kiêm CEO Matthew J. Murphy (52 tu
 - **FY2028E (Base):** Doanh thu \$13,58B (+12,1%) | Biên EBIT 24,0% | LN ròng \$2,80B | EPS \$3,29 | FCF/cp \$2,96
 - **FY2029E (Base):** Doanh thu \$14,82B (+9,1%) | Biên EBIT 24,0% | LN ròng \$3,06B | EPS \$3,64 | FCF/cp \$3,28
 - **FY2030E (Base):** Doanh thu \$15,77B (+6,5%) | Biên EBIT 24,0% | LN ròng \$3,26B | EPS \$3,94 | FCF/cp \$3,54
-- **Định giá Ngược 2030 tại \$150,81:** Cần giá 2030 đạt \$220,81 (P/E 25,8x, EPS \$8,57, LN \$7,09B vs Base \$3,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +118% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$148,86:** Cần giá 2030 đạt \$217,95 (P/E 25,8x, EPS \$8,46, LN \$6,99B vs Base \$3,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +115% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở FY28E (Hấp thụ Đà Q4 \$3,90B/quý) (EBIT 24,0%):** Giá hợp lý \$179,38 (+10,8%) - Doanh thu tiến lên \$17,50B (tương đương bình quân ~\$4,38B/quý), biên EBIT GAAP mở rộng từ 20,4% (Q3) lên 24,0% nhờ đòn bẩy quy mô, thuế 14% (NOPAT \$3,61B); áp dụng EV/NOPAT 44,0x trừ nợ ròng \$1,37B trên 878,2M cp.
 - **Tầng 2 - Nén Biên LN (ASIC Biên mỏng & Chậm tích hợp Lumentum) (EBIT 18,0%):** Giá hợp lý \$102,79 (-36,5%) - Tỷ trọng Custom XPU biên thấp và chậm hiệp lực kéo doanh thu chững ở \$14,80B, biên EBIT GAAP lùi về 18,0% (NOPAT \$2,29B); bội số nén về 40,0x NOPAT trừ nợ ròng \$1,37B.
 - **Tầng 3 - Sốc Vĩ mô (Hyperscaler cắt CapEx & Mất Socket XPU) (EBIT 13,0%):** Giá hợp lý \$49,85 (-69,2%) - Cú sốc cắt giảm CapEx AI và mất một chương trình ASIC lớn kéo doanh thu về \$11,50B, biên EBIT GAAP nén còn 13,0% (NOPAT \$1,29B); bội số phòng thủ 35,0x trừ nợ ròng \$1,37B.
-- **Bear Case (30%):** \$105,00 (-30,4%) - Chi tiêu CapEx của các hyperscaler giảm tốc rõ rệt hoặc AWS/Microsoft dịch chuyển chương trình chip AI thế hệ mới sang Broadcom/đội ngũ nội bộ; định giá bị nén về ~8x EV/Sales khi biên lợi nhuận gộp GAAP giảm dưới 50% và thương vụ Lumentum gặp trở ngại pháp lý.
-- **Base Case (45%):** \$195,00 (+29,3%) - Vị thế dẫn đầu DSP quang học 800G/1.6T được giữ vững cùng tiến độ giao hàng ổn định ở các chương trình Custom XPU hiện hữu; doanh thu mở rộng theo đà hướng dẫn Q4 \$3,90B/quý và biên EBIT GAAP cải thiện lên vùng 24,0%.
-- **Bull Case (25%):** \$265,00 (+75,7%) - Thắng thêm chương trình Custom XPU từ hyperscaler thứ ba/tư, bùng nổ Photonic Fabric (Celestial AI) và hoàn tất sớm sáp nhập Lumentum vào cuối 2027, đẩy doanh thu vượt \$18B-\$20B và thị trường tái định giá tiến sát mục tiêu đồng thuận \$257.
-- **Weighted EV:** \$185,50 (+23,0%) | **R:R:** 0,96x
+- **Bear Case (30%):** \$105,00 (-29,5%) - Chi tiêu CapEx của các hyperscaler giảm tốc rõ rệt hoặc AWS/Microsoft dịch chuyển chương trình chip AI thế hệ mới sang Broadcom/đội ngũ nội bộ; định giá bị nén về ~8x EV/Sales khi biên lợi nhuận gộp GAAP giảm dưới 50% và thương vụ Lumentum gặp trở ngại pháp lý.
+- **Base Case (45%):** \$195,00 (+31,0%) - Vị thế dẫn đầu DSP quang học 800G/1.6T được giữ vững cùng tiến độ giao hàng ổn định ở các chương trình Custom XPU hiện hữu; doanh thu mở rộng theo đà hướng dẫn Q4 \$3,90B/quý và biên EBIT GAAP cải thiện lên vùng 24,0%.
+- **Bull Case (25%):** \$265,00 (+78,0%) - Thắng thêm chương trình Custom XPU từ hyperscaler thứ ba/tư, bùng nổ Photonic Fabric (Celestial AI) và hoàn tất sớm sáp nhập Lumentum vào cuối 2027, đẩy doanh thu vượt \$18B-\$20B và thị trường tái định giá tiến sát mục tiêu đồng thuận \$257.
+- **Weighted EV:** \$185,50 (+24,6%) | **R:R:** 1,05x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,5/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Eli Lilly and Co. (LLY) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$1.422,98 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,24T | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Dẫn đầu GLP-1 / Béo phì, Chuyển hóa & Thần kinh-Ung thư | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$1.374,86 (11/12/2026 22:02 CET) | **Vốn hóa:** \$1,24T | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Dẫn đầu GLP-1 / Béo phì, Chuyển hóa & Thần kinh-Ung thư | **Lynch:** Fast Grower
 
 *Vị vua tuyệt đối của kỷ nguyên GLP-1 với doanh thu Q3/2026 tăng +38,6% lên \$24,40 tỷ, nâng dự báo FY26 lên \$91 - \$92 tỷ và vừa ra mắt viên uống Foundayo (orforglipron), nhưng ở 45,0x Trailing P/E và siêu CapEx ~\$19 tỷ TTM kéo lợi suất FCF xuống dưới 0,8%, dư địa sai số rất mỏng.*
 
@@ -82,14 +82,14 @@ Cấu trúc quản trị của Eli Lilly thuộc nhóm kỷ luật và có tính
 - **FY2028E (Base):** Doanh thu \$111,48B (+12,1%) | Biên EBIT 46,0% | LN ròng \$42,05B | EPS \$48,66 | FCF/cp \$43,79
 - **FY2029E (Base):** Doanh thu \$121,65B (+9,1%) | Biên EBIT 45,0% | LN ròng \$44,89B | EPS \$52,73 | FCF/cp \$47,46
 - **FY2030E (Base):** Doanh thu \$129,50B (+6,5%) | Biên EBIT 44,0% | LN ròng \$46,72B | EPS \$55,72 | FCF/cp \$50,15
-- **Định giá Ngược 2030 tại \$1.422,98:** Cần giá 2030 đạt \$2.083,39 (P/E 23,9x, EPS \$87,10, LN \$73,03B vs Base \$46,72B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +56% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$1.374,86:** Cần giá 2030 đạt \$2.012,93 (P/E 23,9x, EPS \$84,15, LN \$70,56B vs Base \$46,72B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +51% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 48,0%):** Giá hợp lý \$1.392,19 (+0,3%) - Doanh thu FY27E đạt \$102,0B (+18,0% vs TTM \$86,46B; +11,5% vs guidance FY26); biên EBIT giữ 48,0%, thuế 18,0% (NOPAT \$40,15B); bội số EV/NOPAT 32,0x trừ nợ ròng \$44,62B trên 890,75M cp.
 - **Tầng 2 - Sốc Ép giá GLP-1 & Cạnh tranh Viên uống (EBIT 41,0%):** Giá hợp lý \$852,73 (-38,5%) - Doanh thu đi ngang \$92,0B (bằng guidance FY26) do giảm giá thực thu sâu hơn và cạnh tranh từ Wegovy/Ozempic pill; biên EBIT lùi 700 bps về 41,0% (NOPAT \$30,93B); bội số nén về 26,0x trừ nợ ròng \$44,62B.
 - **Tầng 3 - Sốc Chính sách IRA & Sụt giảm Khấu hao (EBIT 35,0%):** Giá hợp lý \$531,16 (-61,7%) - Siết chi trả bảo hiểm béo phì tại Mỹ và trục trặc lâm sàng/thị phần kéo doanh thu về \$82,0B và biên EBIT về 35,0% (NOPAT \$23,53B); bội số phòng thủ 22,0x trừ nợ ròng \$44,62B.
-- **Bear Case (25%):** \$1.020,00 (-28,3%) - Áp lực cạnh tranh từ viên uống Ozempic/Wegovy mới của Novo Nordisk cùng đàm phán giá Medicare/PBM tại Mỹ khiến giá bán ròng GLP-1 giảm sâu, biên EBIT lùi về 42% và tồn kho \$18,2 tỷ chậm giải phóng; thị trường nén định giá về ~20x Forward P/E.
-- **Base Case (50%):** \$1.500,00 (+5,4%) - Doanh thu tiếp tục tăng trưởng ~17% - 19%/năm nhờ mở rộng bảo hiểm cho Zepbound, duy trì thế dẫn đầu trước Novo và thương mại hóa thuận lợi orforglipron; biên EBIT ổn định quanh 48% - 50% và CapEx đạt đỉnh từ 2027 giúp FCF tăng tốc, tương ứng ~27x Forward EPS (sát mục tiêu TB \$1.482,65).
-- **Bull Case (25%):** \$1.720,00 (+20,9%) - Orforglipron và retatrutide thống lĩnh hoàn toàn thị trường béo phì toàn cầu trị giá >100 tỷ USD, Kisunla đóng góp thêm ở mảng Alzheimer và dòng tiền FCF bật tăng mạnh vượt \$25 tỷ/năm; cổ phiếu vươn tới đỉnh dự báo Phố Wall (\$1.720).
-- **Weighted EV:** \$1.435,00 (+0,8%) | **R:R:** 0,19x
+- **Bear Case (25%):** \$1.020,00 (-25,8%) - Áp lực cạnh tranh từ viên uống Ozempic/Wegovy mới của Novo Nordisk cùng đàm phán giá Medicare/PBM tại Mỹ khiến giá bán ròng GLP-1 giảm sâu, biên EBIT lùi về 42% và tồn kho \$18,2 tỷ chậm giải phóng; thị trường nén định giá về ~20x Forward P/E.
+- **Base Case (50%):** \$1.500,00 (+9,1%) - Doanh thu tiếp tục tăng trưởng ~17% - 19%/năm nhờ mở rộng bảo hiểm cho Zepbound, duy trì thế dẫn đầu trước Novo và thương mại hóa thuận lợi orforglipron; biên EBIT ổn định quanh 48% - 50% và CapEx đạt đỉnh từ 2027 giúp FCF tăng tốc, tương ứng ~27x Forward EPS (sát mục tiêu TB \$1.482,65).
+- **Bull Case (25%):** \$1.720,00 (+25,1%) - Orforglipron và retatrutide thống lĩnh hoàn toàn thị trường béo phì toàn cầu trị giá >100 tỷ USD, Kisunla đóng góp thêm ở mảng Alzheimer và dòng tiền FCF bật tăng mạnh vượt \$25 tỷ/năm; cổ phiếu vươn tới đỉnh dự báo Phố Wall (\$1.720).
+- **Weighted EV:** \$1.435,00 (+4,4%) | **R:R:** 0,35x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

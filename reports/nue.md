@@ -1,6 +1,6 @@
 # Nucor Corp. (NUE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$269,85 (04/12/2026 17:01 CET) | **Vốn hóa:** \$59,12B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Thép Lò điện Hồ quang (EAF Mini-Mill) & Sản phẩm Thép Hạ nguồn Hoa Kỳ (US EAF Steel & Downstream Products) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$251,41 (11/12/2026 22:00 CET) | **Vốn hóa:** \$59,12B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Thép Lò điện Hồ quang (EAF Mini-Mill) & Sản phẩm Thép Hạ nguồn Hoa Kỳ (US EAF Steel & Downstream Products) | **Lynch:** Cyclical
 
 *Nhà vô địch thép lò điện hồ quang số 1 Bắc Mỹ giao dịch tại 262,81 USD (Trailing P/E 16,75x, Forward P/E 11,07x, P/B 2,59x) khi doanh thu TTM bật tăng +32,0% lên 38,83 tỷ USD và FCF Q3/2026 vọt lên 1,61 tỷ USD nhờ biên thép phục hồi, song thị giá đã tăng ~70% từ đáy tiến sát đỉnh 287,70 USD.*
 
@@ -82,14 +82,14 @@ Nucor Corp. là chuẩn mực quản trị doanh nghiệp kiểu Mỹ trong ngà
 - **FY2028E (Base):** Doanh thu \$42,27B (+4,1%) | Biên EBIT 12,5% | LN ròng \$4,07B | EPS \$18,64 | FCF/cp \$16,78
 - **FY2029E (Base):** Doanh thu \$43,83B (+3,7%) | Biên EBIT 12,5% | LN ròng \$4,22B | EPS \$19,62 | FCF/cp \$17,66
 - **FY2030E (Base):** Doanh thu \$45,27B (+3,3%) | Biên EBIT 12,5% | LN ròng \$4,36B | EPS \$20,58 | FCF/cp \$18,52
-- **Định giá Ngược 2030 tại \$269,85:** Cần giá 2030 đạt \$395,08 (P/E 12,4x, EPS \$31,81, LN \$6,74B vs Base \$4,36B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +55% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$251,41:** Cần giá 2030 đạt \$368,09 (P/E 12,4x, EPS \$29,64, LN \$6,28B vs Base \$4,36B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +44% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E Chuẩn hóa) (EBIT 14,0%):** Giá hợp lý \$267,98 (+2,0%) - Doanh thu tăng +5,0% lên 40,77 tỷ USD khi West Virginia tăng tải; biên EBIT giữ ở mức trên trung bình chu kỳ 14,0% (thận trọng hơn Q3 16,73%; NOPAT 4,40 tỷ USD); EV/NOPAT 14,5x trừ nợ ròng 3,45 tỷ USD trên 224,94M CP.
 - **Tầng 2 - Dư cung EAF & Nén Spread về Mid-Low (EBIT 10,0%):** Giá hợp lý \$151,03 (-42,5%) - Cạnh tranh thép dẹt EAF mới kéo doanh thu về 36,00 tỷ USD và ép biên EBIT về 10,0% (NOPAT 2,77 tỷ USD); bội số nén về 13,5x trừ nợ ròng 3,45 tỷ USD.
 - **Tầng 3 - Suy thoái Xây dựng Mỹ (Đáy Biên FY25) (EBIT 8,2%):** Giá hợp lý \$103,26 (-60,7%) - Cầu xây dựng thương mại giảm kéo doanh thu về 32,50 tỷ USD (mức FY25) và biên EBIT lùi về đáy 8,2% của năm 2025 (NOPAT 2,05 tỷ USD); bội số phòng thủ 13,0x trừ nợ ròng 3,45 tỷ USD.
-- **Bear Case (25%):** \$190,00 (-29,6%) - Nguồn cung EAF mới tại Mỹ tràn ngập thị trường trong năm 2027 đúng lúc xây dựng thương mại chững lại do lãi suất neo cao, ép US scrap-to-steel spread thu hẹp mạnh. Doanh thu lùi về ~34 tỷ USD, biên EBIT rơi từ 13,3% về mức đáy gần nhất ~8,5% và cổ phiếu bị nén định giá về vùng P/B ~1,8x (tương đương ~190 USD).
-- **Base Case (50%):** \$285,00 (+5,6%) - Hạ tầng lưới điện, data center AI và hàng rào thuế quan Mỹ giữ US metal spreads ở mức lành mạnh xuyên qua giai đoạn nguồn cung mới gia nhập (West Virginia đạt 50% công suất cuối 2027). Doanh thu tăng trưởng chuẩn hóa 5,0%/năm trên nền 38,83 tỷ USD, biên EBIT giữ vững quanh 12,5% và CapEx hạ nhiệt về ~2,5 tỷ USD/năm giúp FCF đạt 4 - 5 tỷ USD/năm.
-- **Bull Case (25%):** \$340,00 (+26,0%) - Làn sóng xây dựng nhà máy sản xuất nội địa Mỹ, lưới điện và trung tâm dữ liệu tạo ra chu kỳ thiếu hụt thép kéo dài, giữ biên EBIT trên 15,5% khi các nhà máy mới (West Virginia, Brandenburg) hoạt động hiệu quả và đòn bẩy mua lại cổ phiếu quỹ khuếch đại EPS, đưa giá tiến sát đỉnh dự phóng 345 USD của Phố Wall.
-- **Weighted EV:** \$275,00 (+1,9%) | **R:R:** 0,19x
+- **Bear Case (25%):** \$190,00 (-24,4%) - Nguồn cung EAF mới tại Mỹ tràn ngập thị trường trong năm 2027 đúng lúc xây dựng thương mại chững lại do lãi suất neo cao, ép US scrap-to-steel spread thu hẹp mạnh. Doanh thu lùi về ~34 tỷ USD, biên EBIT rơi từ 13,3% về mức đáy gần nhất ~8,5% và cổ phiếu bị nén định giá về vùng P/B ~1,8x (tương đương ~190 USD).
+- **Base Case (50%):** \$285,00 (+13,4%) - Hạ tầng lưới điện, data center AI và hàng rào thuế quan Mỹ giữ US metal spreads ở mức lành mạnh xuyên qua giai đoạn nguồn cung mới gia nhập (West Virginia đạt 50% công suất cuối 2027). Doanh thu tăng trưởng chuẩn hóa 5,0%/năm trên nền 38,83 tỷ USD, biên EBIT giữ vững quanh 12,5% và CapEx hạ nhiệt về ~2,5 tỷ USD/năm giúp FCF đạt 4 - 5 tỷ USD/năm.
+- **Bull Case (25%):** \$340,00 (+35,2%) - Làn sóng xây dựng nhà máy sản xuất nội địa Mỹ, lưới điện và trung tâm dữ liệu tạo ra chu kỳ thiếu hụt thép kéo dài, giữ biên EBIT trên 15,5% khi các nhà máy mới (West Virginia, Brandenburg) hoạt động hiệu quả và đòn bẩy mua lại cổ phiếu quỹ khuếch đại EPS, đưa giá tiến sát đỉnh dự phóng 345 USD của Phố Wall.
+- **Weighted EV:** \$275,00 (+9,4%) | **R:R:** 0,55x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

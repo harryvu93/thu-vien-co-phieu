@@ -1,6 +1,6 @@
 # First Solar Inc. (FSLR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$149,96 (04/12/2026 17:01 CET) | **Vốn hóa:** \$16,44B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Sản xuất Tấm pin Năng lượng Mặt trời Màng mỏng CadTel (Thin-Film Utility Solar Manufacturing) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$144,56 (11/12/2026 22:00 CET) | **Vốn hóa:** \$16,44B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Sản xuất Tấm pin Năng lượng Mặt trời Màng mỏng CadTel (Thin-Film Utility Solar Manufacturing) | **Lynch:** Cyclical
 
 *Nhà sản xuất pin mặt trời màng mỏng CadTel hàng đầu nước Mỹ đã lao dốc -52,4% từ đỉnh xuống 152,93 USD (Forward P/E 6,61x, EV/EBITDA 6,05x, tiền mặt ròng 1,30 tỷ USD) do lo ngại sửa đổi IRA 45X, hạ guidance doanh thu 2026 về 4,6 - 4,9 tỷ USD và OCF 9M/26 âm -402,7 triệu USD, bất chấp backlog 44,0 GW (13,5 tỷ USD) và gói mua lại cổ phiếu 500 triệu USD (150 triệu USD ASR).*
 
@@ -82,14 +82,14 @@ Ban lãnh đạo First Solar duy trì tính ổn định lâu dài và cơ cấu
 - **FY2028E (Base):** Doanh thu \$5,50B (+4,4%) | Biên EBIT 24,0% | LN ròng \$1,08B | EPS \$10,38 | FCF/cp \$9,35
 - **FY2029E (Base):** Doanh thu \$5,70B (+3,6%) | Biên EBIT 24,0% | LN ròng \$1,12B | EPS \$10,92 | FCF/cp \$9,83
 - **FY2030E (Base):** Doanh thu \$5,86B (+2,9%) | Biên EBIT 24,0% | LN ròng \$1,15B | EPS \$11,41 | FCF/cp \$10,27
-- **Định giá Ngược 2030 tại \$149,96:** Cần giá 2030 đạt \$219,55 (P/E 10,1x, EPS \$21,69, LN \$2,19B vs Base \$1,15B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +90% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$144,56:** Cần giá 2030 đạt \$211,65 (P/E 10,1x, EPS \$20,91, LN \$2,12B vs Base \$1,15B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +83% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (45X Giữ nguyên nhưng Giảm dần Dài hạn) (EBIT 24,0%):** Giá hợp lý \$183,49 (+20,0%) - Doanh thu 2027 ở mức \$4,80 tỷ (theo guidance 2026 \$4,6B - \$4,9B), biên EBIT chuẩn hóa 24,0% (thay cho 37,7% TTM để chiết khấu rủi ro trợ cấp; NOPAT \$945M sau thuế 18%), EV/NOPAT 19,5x cộng Net Cash \$1,30B trên 107,48M cp.
 - **Tầng 2 - Sốc Sửa đổi / Rút ngắn 45X & Tồn kho Kéo dài (EBIT 16,0%):** Giá hợp lý \$110,94 (-27,5%) - Quốc hội Mỹ siết điều kiện 45X khiến doanh thu lùi về \$4,50 tỷ và biên EBIT chuẩn hóa hạ về 16,0% (NOPAT \$590M), bội số EV/NOPAT 18,0x cộng Net Cash \$1,30B.
 - **Tầng 3 - Bãi bỏ 45X Sớm & Chiến tranh Giá Tấm pin (EBIT 10,0%):** Giá hợp lý \$67,01 (-56,2%) - Mất phần lớn trợ cấp sản xuất Mỹ kèm dư cung làm doanh thu tụt về \$4,00 tỷ (-20,2% vs TTM), biên EBIT lùi về mặt bằng sản xuất thuần 10,0% (NOPAT \$328M), EV/NOPAT 18,0x cộng Net Cash \$1,30B.
-- **Bear Case (30%):** \$110,00 (-26,6%) - Quốc hội Mỹ rút ngắn sớm thời hạn hoặc siết chặt điều kiện nhận tín dụng thuế IRA Section 45X và áp dụng quy định thương mại bất lợi cho công suất ngoài Mỹ, kéo biên EBIT dài hạn từ 37,7% về vùng 14% - 16% trong khi doanh thu lùi về ~4,5 tỷ USD; thị trường định giá lại cổ phiếu gần vùng 1,1x giá trị sổ sách.
-- **Base Case (45%):** \$185,00 (+23,4%) - Cốt lõi tín dụng thuế sản xuất nội địa Mỹ 45X được giữ lại (dù có thể siết điều kiện nguồn gốc linh kiện FEOC) và hàng rào thuế quan tiếp tục bảo vệ thị phần Mỹ; lượng tồn kho 1,49 tỷ USD được giải phóng dần thành tiền mặt giúp OCF hồi phục và cổ phiếu tái định giá từ 6,6x lên vùng 9x - 10x lợi nhuận chuẩn hóa.
-- **Bull Case (25%):** \$245,00 (+63,4%) - Rủi ro chính sách Washington qua đi theo hướng có lợi cho nhà sản xuất nội địa Mỹ, các trung tâm dữ liệu AI đẩy mạnh ký hợp đồng mua điện mặt trời kèm lưu trữ (PPA) giúp đơn hàng mới tăng tốc trở lại, đưa cổ phiếu hồi phục về gần mục tiêu trung bình của Phố Wall (250,67 USD).
-- **Weighted EV:** \$177,50 (+18,4%) | **R:R:** 0,88x
+- **Bear Case (30%):** \$110,00 (-23,9%) - Quốc hội Mỹ rút ngắn sớm thời hạn hoặc siết chặt điều kiện nhận tín dụng thuế IRA Section 45X và áp dụng quy định thương mại bất lợi cho công suất ngoài Mỹ, kéo biên EBIT dài hạn từ 37,7% về vùng 14% - 16% trong khi doanh thu lùi về ~4,5 tỷ USD; thị trường định giá lại cổ phiếu gần vùng 1,1x giá trị sổ sách.
+- **Base Case (45%):** \$185,00 (+28,0%) - Cốt lõi tín dụng thuế sản xuất nội địa Mỹ 45X được giữ lại (dù có thể siết điều kiện nguồn gốc linh kiện FEOC) và hàng rào thuế quan tiếp tục bảo vệ thị phần Mỹ; lượng tồn kho 1,49 tỷ USD được giải phóng dần thành tiền mặt giúp OCF hồi phục và cổ phiếu tái định giá từ 6,6x lên vùng 9x - 10x lợi nhuận chuẩn hóa.
+- **Bull Case (25%):** \$245,00 (+69,5%) - Rủi ro chính sách Washington qua đi theo hướng có lợi cho nhà sản xuất nội địa Mỹ, các trung tâm dữ liệu AI đẩy mạnh ký hợp đồng mua điện mặt trời kèm lưu trữ (PPA) giúp đơn hàng mới tăng tốc trở lại, đưa cổ phiếu hồi phục về gần mục tiêu trung bình của Phố Wall (250,67 USD).
+- **Weighted EV:** \$177,50 (+22,8%) | **R:R:** 1,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,6/10) & Phản đề Munger
 

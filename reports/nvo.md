@@ -1,6 +1,6 @@
 # Novo Nordisk A/S (ADR) (NVO) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$41,58 (04/12/2026 17:01 CET) | **Vốn hóa:** \$184,22B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm Chuyển hóa, GLP-1 / Béo phì, Tiểu đường & Bệnh hiếm (Đan Mạch) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$40,67 (11/12/2026 22:00 CET) | **Vốn hóa:** \$184,22B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm Chuyển hóa, GLP-1 / Béo phì, Tiểu đường & Bệnh hiếm (Đan Mạch) | **Lynch:** Turnaround
 
 *Cựu vương GLP-1 đang tái cấu trúc quyết liệt dưới thời CEO Mike Doustdar sau cú sụt 72% từ đỉnh: P/E 10,5x và cổ tức 4,36% rất hấp dẫn bề mặt, doanh thu Q3 đạt 79,2 tỷ DKK (+4% CER) cùng phê duyệt viên uống Ozempic 25 mg tháng 12/2026, nhưng khoản phải thu tăng +26,1% YoY và nợ ròng 88,1 tỷ DKK đòi hỏi kỷ luật kiểm toán cao.*
 
@@ -81,14 +81,14 @@ Cơ cấu quản trị mang đậm dấu ấn Bắc Âu dưới quyền kiểm s
 - **FY2028E (Base):** Doanh thu 365,05B DKK (+4,3%) | Biên EBIT 38,0% | LN ròng 109,59B DKK | EPS \$3,63 | FCF/cp \$3,27
 - **FY2029E (Base):** Doanh thu 378,56B DKK (+3,7%) | Biên EBIT 38,0% | LN ròng 113,64B DKK | EPS \$3,82 | FCF/cp \$3,44
 - **FY2030E (Base):** Doanh thu 390,52B DKK (+3,2%) | Biên EBIT 38,0% | LN ròng 117,23B DKK | EPS \$4,00 | FCF/cp \$3,60
-- **Định giá Ngược 2030 tại \$41,58:** Cần giá 2030 đạt \$60,88 (P/E 12,4x, EPS \$4,90, LN 143,64B DKK vs Base 117,23B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +23% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$40,67:** Cần giá 2030 đạt \$59,54 (P/E 12,4x, EPS \$4,79, LN 140,50B DKK vs Base 117,23B DKK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +20% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 38,0%):** Giá hợp lý \$41,91 (+0,2%) - Doanh thu chuẩn hóa 320,0B DKK (loại trừ 26,8B DKK hoàn nhập 340B Q1/26); biên EBIT điều chỉnh 38,0%, thuế 21,0% (NOPAT 96,06B DKK); EV/NOPAT 14,5x trừ nợ ròng 88,13B DKK, quy đổi 0,1415 USD/DKK trên 4.405,15M cp A+B.
 - **Tầng 2 - Sốc Cạnh tranh Thuốc uống & Chiết khấu Mỹ (EBIT 34,0%):** Giá hợp lý \$30,82 (-26,3%) - Doanh thu lùi về 300,0B DKK do mất thị phần vào Foundayo và tăng chiết khấu PBM; biên EBIT giảm về 34,0% (NOPAT 80,58B DKK); bội số 13,0x trừ nợ ròng 88,13B DKK (tỷ giá 0,1415).
 - **Tầng 3 - Xói mòn Semaglutide Quốc tế & Cú sốc IRA (EBIT 28,0%):** Giá hợp lý \$18,66 (-55,4%) - Generic semaglutide tại các thị trường ngoài Mỹ kết hợp cắt giảm giá IRA mạnh đẩy doanh thu về 275,0B DKK và biên EBIT về 28,0% (NOPAT 60,83B DKK); bội số phòng thủ 11,0x trừ nợ ròng 88,13B DKK.
-- **Bear Case (30%):** \$32,00 (-23,0%) - Tirzepatide và orforglipron của Eli Lilly tiếp tục lấy thị phần, đàm phán giá IRA cùng hàng generic ngoài Mỹ kéo tăng trưởng doanh thu về mức âm và biên EBIT trượt xuống dưới 25%; khoản phải thu 95,1 tỷ DKK phát sinh điều chỉnh giảm giá, nén bội số về 9,5x EPS.
-- **Base Case (45%):** \$44,00 (+5,8%) - Viên uống Ozempic liều cao và Wegovy đường uống giúp ổn định tăng trưởng doanh thu quanh 5% - 6%/năm, biên EBIT giữ vùng 36% - 38% (trung bình hóa sau giai đoạn tái cấu trúc), CapEx hạ nhiệt giúp FCF phục hồi và cổ tức 4,36% giữ đáy định giá ở ~12,5x EPS (sát mục tiêu TB Phố Wall \$44,51).
-- **Bull Case (25%):** \$58,00 (+39,5%) - Nhu cầu toàn cầu cho GLP-1 đường uống mở rộng nhanh hơn dự kiến giúp Novo tăng tốc trở lại 10% - 12%/năm, biên EBIT phục hồi lên 43%+, FCF bật tăng mạnh khi chu kỳ CapEx hoàn tất giúp định giá mở rộng lại vùng 16x - 17x EPS.
-- **Weighted EV:** \$43,90 (+5,6%) | **R:R:** 0,25x
+- **Bear Case (30%):** \$32,00 (-21,3%) - Tirzepatide và orforglipron của Eli Lilly tiếp tục lấy thị phần, đàm phán giá IRA cùng hàng generic ngoài Mỹ kéo tăng trưởng doanh thu về mức âm và biên EBIT trượt xuống dưới 25%; khoản phải thu 95,1 tỷ DKK phát sinh điều chỉnh giảm giá, nén bội số về 9,5x EPS.
+- **Base Case (45%):** \$44,00 (+8,2%) - Viên uống Ozempic liều cao và Wegovy đường uống giúp ổn định tăng trưởng doanh thu quanh 5% - 6%/năm, biên EBIT giữ vùng 36% - 38% (trung bình hóa sau giai đoạn tái cấu trúc), CapEx hạ nhiệt giúp FCF phục hồi và cổ tức 4,36% giữ đáy định giá ở ~12,5x EPS (sát mục tiêu TB Phố Wall \$44,51).
+- **Bull Case (25%):** \$58,00 (+42,6%) - Nhu cầu toàn cầu cho GLP-1 đường uống mở rộng nhanh hơn dự kiến giúp Novo tăng tốc trở lại 10% - 12%/năm, biên EBIT phục hồi lên 43%+, FCF bật tăng mạnh khi chu kỳ CapEx hoàn tất giúp định giá mở rộng lại vùng 16x - 17x EPS.
+- **Weighted EV:** \$43,90 (+7,9%) | **R:R:** 0,38x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,1/10) & Phản đề Munger
 

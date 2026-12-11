@@ -1,6 +1,6 @@
 # The Cigna Group (CI) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$274,85 (04/12/2026 17:01 CET) | **Vốn hóa:** \$70,45B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Quản lý Phúc lợi Dược phẩm (Evernorth PBM / Specialty Pharmacy) & Bảo hiểm Y tế Thương mại/Stop-Loss | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$258,95 (11/12/2026 22:00 CET) | **Vốn hóa:** \$70,45B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Quản lý Phúc lợi Dược phẩm (Evernorth PBM / Specialty Pharmacy) & Bảo hiểm Y tế Thương mại/Stop-Loss | **Lynch:** Stalwart
 
 *Thoái sạch Medicare Advantage cho HCSC (\$3,7B) và bước vào kỷ nguyên tân CEO Brian Evanko (07/2026), cỗ máy \$286,32 tỷ doanh thu tạo \$8,19 tỷ FCF (FCF Yield 11,6%) đang giao dịch sát đáy 52W tại 8,03x Forward P/E sau thỏa thuận cải cách PBM với FTC.*
 
@@ -81,14 +81,14 @@ Cấu trúc quản trị chuyển giao thế hệ vững chắc với Chủ tị
 - **FY2028E (Base):** Doanh thu \$308,55B (+3,6%) | Biên EBIT 8,8% | LN ròng \$21,31B | EPS \$80,89 | FCF/cp \$72,80
 - **FY2029E (Base):** Doanh thu \$318,18B (+3,1%) | Biên EBIT 11,3% | LN ròng \$28,22B | EPS \$107,11 | FCF/cp \$96,40
 - **FY2030E (Base):** Doanh thu \$326,79B (+2,7%) | Biên EBIT 13,8% | LN ròng \$35,40B | EPS \$134,35 | FCF/cp \$120,91
-- **Định giá Ngược 2030 tại \$274,85:** Cần giá 2030 đạt \$402,41 (P/E 8,7x, EPS \$46,04, LN \$12,13B vs Base \$35,40B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 34% mức dự phóng Base Case (\$35,40B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$258,95:** Cần giá 2030 đạt \$379,13 (P/E 8,7x, EPS \$43,38, LN \$11,43B vs Base \$35,40B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 32% mức dự phóng Base Case (\$35,40B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 3,8%):** Giá hợp lý \$309,37 (+15,7%) - Doanh thu FY27E tăng +4,5% lên \$299,20B nhờ Accredo/biosimilars và Cigna Healthcare; biên EBIT giữ ổn định ở 3,8% (NOPAT \$8,93B sau thuế 21,5%); EV/NOPAT 11,8x trừ nợ ròng \$23,85B trên 263,50M cp.
 - **Tầng 2 - Sốc Cải cách PBM Nặng & Bồi thường Stop-Loss Leo thang (EBIT 2,9%):** Giá hợp lý \$211,69 (-20,8%) - Mất doanh số một số hợp đồng chuyển sang đối thủ mới kéo doanh thu về \$280,0B (-2,2%), áp lực chuyển đổi phí PBM + stop-loss nén biên EBIT về 2,9% (NOPAT \$6,37B); EV/NOPAT 12,5x trừ nợ ròng \$23,85B.
 - **Tầng 3 - Luật Delinking Tách Accredo & Suy giảm Biên Cấu trúc (EBIT 2,3%):** Giá hợp lý \$140,57 (-47,4%) - Luật liên bang ép tách rời PBM và cắt sâu biên lợi nhuận làm doanh thu co về \$250,0B (-12,7%) và biên EBIT rơi về 2,3% (NOPAT \$4,51B); EV/NOPAT 13,5x trừ nợ ròng \$23,85B.
-- **Bear Case (25%):** \$225,00 (-18,1%) - Quốc hội Mỹ thông qua đạo luật cải cách PBM hà khắc buộc xóa bỏ đồng thời spread pricing, phí quản lý dựa trên % giá niêm yết thuốc (list price) và giữ chiết khấu, trong khi bồi thường stop-loss tiếp tục leo thang; biên EBIT trượt về ~2,9% và cổ phiếu bị kẹt ở ~7,5x EPS (~\$30).
-- **Base Case (50%):** \$315,00 (+14,6%) - Cải cách PBM dừng ở mức yêu cầu minh bạch hóa báo cáo cho doanh nghiệp (pass-through model) mà Evernorth đã chuẩn bị sẵn; mảng thuốc chuyên khoa Accredo và biosimilars bù đắp biên lợi nhuận, mảng Cigna Healthcare tái định giá stop-loss ổn định; FCF ~\$8B+/năm giúp mua lại 7%-9% cổ phiếu và định giá hồi nhẹ về ~9,5x EPS (~\$33,2).
-- **Bull Case (25%):** \$370,00 (+34,6%) - Áp lực lập pháp lên PBM hạ nhiệt hoặc chuyển đổi sang mô hình thu phí cố định mang lại biên lợi nhuận bền vững hơn dự kiến; làn sóng biosimilars (Humira, Stelara) bùng nổ qua Accredo thúc đẩy EBIT tăng trưởng 2 chữ số và bội số tái định giá lên ~11x EPS (~\$33,6+), khớp vùng mục tiêu Phố Wall.
-- **Weighted EV:** \$306,25 (+11,4%) | **R:R:** 0,81x
+- **Bear Case (25%):** \$225,00 (-13,1%) - Quốc hội Mỹ thông qua đạo luật cải cách PBM hà khắc buộc xóa bỏ đồng thời spread pricing, phí quản lý dựa trên % giá niêm yết thuốc (list price) và giữ chiết khấu, trong khi bồi thường stop-loss tiếp tục leo thang; biên EBIT trượt về ~2,9% và cổ phiếu bị kẹt ở ~7,5x EPS (~\$30).
+- **Base Case (50%):** \$315,00 (+21,6%) - Cải cách PBM dừng ở mức yêu cầu minh bạch hóa báo cáo cho doanh nghiệp (pass-through model) mà Evernorth đã chuẩn bị sẵn; mảng thuốc chuyên khoa Accredo và biosimilars bù đắp biên lợi nhuận, mảng Cigna Healthcare tái định giá stop-loss ổn định; FCF ~\$8B+/năm giúp mua lại 7%-9% cổ phiếu và định giá hồi nhẹ về ~9,5x EPS (~\$33,2).
+- **Bull Case (25%):** \$370,00 (+42,9%) - Áp lực lập pháp lên PBM hạ nhiệt hoặc chuyển đổi sang mô hình thu phí cố định mang lại biên lợi nhuận bền vững hơn dự kiến; làn sóng biosimilars (Humira, Stelara) bùng nổ qua Accredo thúc đẩy EBIT tăng trưởng 2 chữ số và bội số tái định giá lên ~11x EPS (~\$33,6+), khớp vùng mục tiêu Phố Wall.
+- **Weighted EV:** \$306,25 (+18,3%) | **R:R:** 1,65x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,0/10) & Phản đề Munger
 

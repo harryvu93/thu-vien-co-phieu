@@ -1,6 +1,6 @@
 # Gen Digital Inc. (GEN) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$32,27 (04/12/2026 17:01 CET) | **Vốn hóa:** \$19,15B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Mạng Tiêu dùng, Bảo vệ Danh tính & Sức khỏe Tài chính Số (Consumer Cyber Safety & Trust) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$31,32 (11/12/2026 22:00 CET) | **Vốn hóa:** \$19,15B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Mạng Tiêu dùng, Bảo vệ Danh tính & Sức khỏe Tài chính Số (Consumer Cyber Safety & Trust) | **Lynch:** Stalwart
 
 *Cỗ máy FCF \$1,81 tỷ (tỷ suất FCF ~9,5% trên vốn hóa, CapEx chỉ 0,3% DT) với 83 triệu khách hàng trả phí (Norton, Avast, LifeLock, MoneyLion) tăng trưởng doanh thu Q2 FY27 +12,2% YoY lên \$1,37 tỷ, vẫn giao dịch ở Forward P/E 9,67x bất chấp thị giá lập đỉnh 52 tuần \$32,27 vì gánh nặng nợ \$8,12 tỷ.*
 
@@ -81,14 +81,14 @@ Bước chuyển chiến lược của Gen Digital giai đoạn 2025 - 2026 là 
 - **FY2028E (Base):** Doanh thu \$5,99B (+6,4%) | Biên EBIT 42,0% | LN ròng \$2,01B | EPS \$3,50 | FCF/cp \$3,15
 - **FY2029E (Base):** Doanh thu \$6,30B (+5,1%) | Biên EBIT 42,0% | LN ròng \$2,12B | EPS \$3,73 | FCF/cp \$3,36
 - **FY2030E (Base):** Doanh thu \$6,55B (+3,9%) | Biên EBIT 42,0% | LN ròng \$2,20B | EPS \$3,94 | FCF/cp \$3,54
-- **Định giá Ngược 2030 tại \$32,27:** Cần giá 2030 đạt \$47,25 (P/E 10,6x, EPS \$4,47, LN \$2,49B vs Base \$2,20B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +13%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$31,32:** Cần giá 2030 đạt \$45,86 (P/E 10,6x, EPS \$4,33, LN \$2,42B vs Base \$2,20B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +10%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 42,0%):** Giá hợp lý \$36,15 (+12,0%) - Doanh thu FY27E đạt \$5,49B (+10%), biên EBIT GAAP chuẩn hóa 42,0% (FCF ~\$1,85B). Áp dụng EV/FCF 15,5x trừ \$7,53B nợ ròng trên 585M CP (sau buyback).
 - **Tầng 2 - Suy thoái Tiêu dùng & Trust-Based Chậm lại (-20% EBIT) (EBIT 33,6%):** Giá hợp lý \$17,98 (-44,3%) - Doanh thu đi ngang quanh \$5,23B do MoneyLion sụt giảm, biên EBIT nén 20% về 33,6% (FCF ~\$1,40B), EV/FCF nén về 13,0x trừ \$7,53B nợ ròng trên 593,28M CP.
 - **Tầng 3 - Khủng hoảng Tín dụng & Thắt chặt Thanh khoản (-35% EBIT) (EBIT 27,3%):** Giá hợp lý \$7,66 (-76,3%) - Doanh thu giảm -8% về \$4,81B, biên EBIT giảm 35% về 27,3% (FCF ~\$1,05B), EV/FCF phòng thủ 11,5x trừ \$7,53B nợ ròng trên 593,28M CP.
-- **Bear Case (25%):** \$24,00 (-25,6%) - Kinh tế tiêu dùng Mỹ suy yếu làm mảng Trust-Based (MoneyLion) giảm tốc về một chữ số và tỷ lệ rời bỏ tăng nhẹ; nhà đầu tư lo ngại khối nợ \$8,1 tỷ trong môi trường lãi suất cao, nén Forward P/E về 8,0x.
-- **Base Case (50%):** \$36,00 (+11,6%) - Gen Digital duy trì tăng trưởng doanh thu +9% - 10%/năm (khớp guidance FY27 \$5,47B - \$5,52B), nâng FCF lên ~\$1,9 tỷ giúp giảm nợ ròng dưới 2,5x EBITDA và mua lại ~\$700M CP/năm; Forward P/E nhích nhẹ lên 11,5x - 12x.
-- **Bull Case (25%):** \$44,00 (+36,3%) - Làn sóng phòng chống lừa đảo AI đẩy mạnh chuyển đổi khách hàng miễn phí sang gói cao cấp Norton 360/LifeLock, giữ tăng trưởng hợp nhất >= 12% và đẩy nhanh trả nợ, giúp thị trường tái định giá lên 14,5x Forward P/E (tiệm cận đỉnh Phố Wall \$46).
-- **Weighted EV:** \$35,00 (+8,5%) | **R:R:** 0,45x
+- **Bear Case (25%):** \$24,00 (-23,4%) - Kinh tế tiêu dùng Mỹ suy yếu làm mảng Trust-Based (MoneyLion) giảm tốc về một chữ số và tỷ lệ rời bỏ tăng nhẹ; nhà đầu tư lo ngại khối nợ \$8,1 tỷ trong môi trường lãi suất cao, nén Forward P/E về 8,0x.
+- **Base Case (50%):** \$36,00 (+14,9%) - Gen Digital duy trì tăng trưởng doanh thu +9% - 10%/năm (khớp guidance FY27 \$5,47B - \$5,52B), nâng FCF lên ~\$1,9 tỷ giúp giảm nợ ròng dưới 2,5x EBITDA và mua lại ~\$700M CP/năm; Forward P/E nhích nhẹ lên 11,5x - 12x.
+- **Bull Case (25%):** \$44,00 (+40,5%) - Làn sóng phòng chống lừa đảo AI đẩy mạnh chuyển đổi khách hàng miễn phí sang gói cao cấp Norton 360/LifeLock, giữ tăng trưởng hợp nhất >= 12% và đẩy nhanh trả nợ, giúp thị trường tái định giá lên 14,5x Forward P/E (tiệm cận đỉnh Phố Wall \$46).
+- **Weighted EV:** \$35,00 (+11,7%) | **R:R:** 0,64x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # RTX Corporation (RTX) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$207,87 (04/12/2026 17:01 CET) | **Vốn hóa:** \$276,47B | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Động cơ hàng không, Hệ thống phụ tùng hậu mãi (Aftermarket) & Phòng thủ tên lửa | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$206,04 (11/12/2026 22:00 CET) | **Vốn hóa:** \$276,47B | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Động cơ hàng không, Hệ thống phụ tùng hậu mãi (Aftermarket) & Phòng thủ tên lửa | **Lynch:** Stalwart
 
 *Gã khổng lồ song hành Hàng không dân dụng & Quốc phòng với backlog kỷ lục \$340 tỷ và hướng dẫn FCF 2026 nâng lần 3 lên \$9,0 - \$9,2 tỷ, nhưng định giá P/E 33,3x đòi hỏi thực thi hoàn hảo trước gánh nặng nợ ròng \$29,7 tỷ và số tàu bay GTF nằm đất (AOG) vẫn đi ngang.*
 
@@ -83,14 +83,14 @@ Trong hệ sinh thái Hàng không Vũ trụ & Quốc phòng toàn cầu, RTX đ
 - **FY2028E (Base):** Doanh thu \$109,59B (+6,3%) | Biên EBIT 13,8% | LN ròng \$12,33B | EPS \$9,41 | FCF/cp \$8,47
 - **FY2029E (Base):** Doanh thu \$115,29B (+5,2%) | Biên EBIT 13,8% | LN ròng \$12,97B | EPS \$10,05 | FCF/cp \$9,05
 - **FY2030E (Base):** Doanh thu \$120,14B (+4,2%) | Biên EBIT 13,8% | LN ròng \$13,51B | EPS \$10,64 | FCF/cp \$9,57
-- **Định giá Ngược 2030 tại \$207,87:** Cần giá 2030 đạt \$304,34 (P/E 22,5x, EPS \$13,50, LN \$17,15B vs Base \$13,51B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +27% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$206,04:** Cần giá 2030 đạt \$301,66 (P/E 22,5x, EPS \$13,38, LN \$17,00B vs Base \$13,51B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +26% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Backlog \$340B & Hậu mãi) (EBIT 13,8%):** Giá hợp lý \$227,91 (+11,2%) - Doanh thu FY27E tăng +8,5% lên \$104,15B nhờ hậu mãi Collins/P&W và giao hàng Raytheon; biên EBIT mở rộng lên 13,8% (thuế 18,5%, NOPAT \$11,71B); EV/NOPAT 28,8x trừ \$29,70B nợ ròng trên 1.349,44M cp.
 - **Tầng 2 - Kéo dài AOG GTF & Phá sản Khách hàng / Nghẽn Rèn đúc (EBIT 11,8%):** Giá hợp lý \$165,67 (-19,1%) - Chi phí bảo dưỡng GTF dai dẳng và thiếu hụt vật liệu rèn đúc giữ doanh thu ở \$97,50B, biên EBIT lùi về 11,8% (NOPAT \$9,38B); EV/NOPAT nén về 27,0x trừ \$29,70B nợ ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Lỗi Kỹ thuật Mới (EBIT 9,5%):** Giá hợp lý \$96,59 (-52,9%) - Suy thoái làm giảm giờ bay thương mại và phát sinh sự cố mới trên GTF Advantage kéo doanh thu về \$88,00B, biên EBIT 9,5% (NOPAT \$6,81B); EV/NOPAT phòng thủ 23,5x trừ \$29,70B nợ ròng.
-- **Bear Case (25%):** \$165,00 (-20,6%) - Chi phí bảo hành/bồi thường GTF phát sinh thêm hoặc tình trạng thiếu phụ tùng rèn đúc kìm hãm sản lượng giao hàng Collins & P&W; biên EBIT chững lại ở 11,5% - 12,0% và thị trường tái định giá cổ phiếu về 19x - 20x Forward P/E.
-- **Base Case (50%):** \$228,00 (+9,7%) - Doanh thu tăng trưởng 8% - 9%/năm vượt mốc 104 tỷ USD nhờ hậu mãi hàng không dân dụng và sản lượng tên lửa Raytheon; biên EBIT mở rộng đều lên 13,8% - 14,0%, FCF tiến về 9,5 - 10,0 tỷ USD; cổ phiếu giao dịch quanh 24,5x EPS dự phóng (khớp mục tiêu trung bình Phố Wall \$227,88).
-- **Bull Case (25%):** \$260,00 (+25,1%) - Hiệu suất thương mại hóa GTF Advantage vượt kỳ vọng giúp cắt giảm chi phí MRO, đồng thời chu kỳ bổ sung tên lửa Patriot/AMRAAM và đơn hàng Boeing/Airbus tăng tốc đẩy biên EBIT lên >14,5% và FCF vượt 11 tỷ USD; bội số mở rộng lên 27x.
-- **Weighted EV:** \$220,25 (+6,0%) | **R:R:** 0,47x
+- **Bear Case (25%):** \$165,00 (-19,9%) - Chi phí bảo hành/bồi thường GTF phát sinh thêm hoặc tình trạng thiếu phụ tùng rèn đúc kìm hãm sản lượng giao hàng Collins & P&W; biên EBIT chững lại ở 11,5% - 12,0% và thị trường tái định giá cổ phiếu về 19x - 20x Forward P/E.
+- **Base Case (50%):** \$228,00 (+10,7%) - Doanh thu tăng trưởng 8% - 9%/năm vượt mốc 104 tỷ USD nhờ hậu mãi hàng không dân dụng và sản lượng tên lửa Raytheon; biên EBIT mở rộng đều lên 13,8% - 14,0%, FCF tiến về 9,5 - 10,0 tỷ USD; cổ phiếu giao dịch quanh 24,5x EPS dự phóng (khớp mục tiêu trung bình Phố Wall \$227,88).
+- **Bull Case (25%):** \$260,00 (+26,2%) - Hiệu suất thương mại hóa GTF Advantage vượt kỳ vọng giúp cắt giảm chi phí MRO, đồng thời chu kỳ bổ sung tên lửa Patriot/AMRAAM và đơn hàng Boeing/Airbus tăng tốc đẩy biên EBIT lên >14,5% và FCF vượt 11 tỷ USD; bội số mở rộng lên 27x.
+- **Weighted EV:** \$220,25 (+6,9%) | **R:R:** 0,54x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

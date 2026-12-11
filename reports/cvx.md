@@ -1,6 +1,6 @@
 # Chevron Corp. (CVX) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$211,59 (04/12/2026 17:01 CET) | **Vốn hóa:** \$416,54B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí tích hợp trọng tâm Thượng nguồn (Upstream-weighted Integrated Oil & LNG) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$198,47 (11/12/2026 22:02 CET) | **Vốn hóa:** \$416,54B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí tích hợp trọng tâm Thượng nguồn (Upstream-weighted Integrated Oil & LNG) | **Lynch:** Cyclical
 
 *Siêu cổ phiếu cổ tức 3,30% được Berkshire Hathaway nắm giữ 4,29%, đang bước vào giai đoạn gặt hái dòng tiền tự do và giảm nợ thần tốc hơn 11,9 tỷ USD trong 2 quý, nhưng biến động lợi nhuận theo giá dầu cực lớn đòi hỏi kỷ luật giá mua.*
 
@@ -83,14 +83,14 @@ Ban lãnh đạo cấp cao tại Chevron duy trì cơ cấu ổn định và g�
 - **FY2028E (Base):** Doanh thu \$237,02B (+2,3%) | Biên EBIT 13,5% | LN ròng \$24,64B | EPS \$13,01 | FCF/cp \$11,71
 - **FY2029E (Base):** Doanh thu \$242,23B (+2,2%) | Biên EBIT 13,5% | LN ròng \$25,18B | EPS \$13,50 | FCF/cp \$12,15
 - **FY2030E (Base):** Doanh thu \$247,34B (+2,1%) | Biên EBIT 13,5% | LN ròng \$25,71B | EPS \$14,00 | FCF/cp \$12,60
-- **Định giá Ngược 2030 tại \$211,59:** Cần giá 2030 đạt \$309,79 (P/E 12,4x, EPS \$24,94, LN \$45,81B vs Base \$25,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +78% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$198,47:** Cần giá 2030 đạt \$290,58 (P/E 12,4x, EPS \$23,40, LN \$42,97B vs Base \$25,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +67% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$70-\$78/thùng) (EBIT 13,5%):** Giá hợp lý \$224,12 (+5,0%) - Doanh thu tăng +2,5% lên \$231,92B, biên EBIT chuẩn hóa 13,5% (NOPAT thuế 23% đạt \$24,11B); áp dụng bội số 19,0x EV/NOPAT trừ nợ ròng \$20,73B trên 1.951,25M cp.
 - **Tầng 2 - Sốc Dầu Brent \$60 & CPC/Lọc dầu Hạ nhiệt (EBIT 10,5%):** Giá hợp lý \$150,25 (-29,6%) - Doanh thu giảm -12% về \$199,11B (gần mức FY2025 \$184,4B), biên EBIT nén về 10,5% (NOPAT \$16,10B); bội số 19,5x EV/NOPAT trừ nợ ròng \$20,73B.
 - **Tầng 3 - Suy thoái Vĩ mô & Sốc Địa chính trị (Brent \$48) (EBIT 8,0%):** Giá hợp lý \$87,09 (-59,2%) - Doanh thu giảm -24% về \$171,96B, biên EBIT co về 8,0% (NOPAT \$10,59B); bội số phòng thủ chu kỳ 18,0x EV/NOPAT trừ nợ ròng \$20,73B.
-- **Bear Case (25%):** \$165,00 (-22,0%) - Giá dầu lùi về \$55 - \$60/thùng khiến lợi nhuận ròng thu hẹp về vùng 12 - 14 tỷ USD (tương đương năm 2025), cộng thêm rủi ro gián đoạn tại Kazakhstan hoặc thăm dò Namibia kém khả quan; cổ phiếu điều chỉnh về ~1,7x P/B.
-- **Base Case (50%):** \$230,00 (+8,7%) - Giá dầu ổn định vùng \$70 - \$78/thùng; dòng tiền TCO và Permian tiếp tục đưa nợ ròng về mức rất thấp và duy trì buyback đều đặn, biên EBIT chuẩn hóa 13,5% và P/E mục tiêu 13,5x (thấp hơn nhẹ mức TB Phố Wall \$242,29).
-- **Bull Case (25%):** \$268,00 (+26,7%) - Giá dầu neo trên \$85/thùng kéo dài, kết hợp kết quả khoan tích cực tại Namibia/Guyana và biên lọc dầu cải thiện; FCF vượt 35 tỷ USD/năm đẩy cổ phiếu tiệm cận mức mục tiêu cao của Phố Wall (\$272).
-- **Weighted EV:** \$223,25 (+5,5%) | **R:R:** 0,40x
+- **Bear Case (25%):** \$165,00 (-16,9%) - Giá dầu lùi về \$55 - \$60/thùng khiến lợi nhuận ròng thu hẹp về vùng 12 - 14 tỷ USD (tương đương năm 2025), cộng thêm rủi ro gián đoạn tại Kazakhstan hoặc thăm dò Namibia kém khả quan; cổ phiếu điều chỉnh về ~1,7x P/B.
+- **Base Case (50%):** \$230,00 (+15,9%) - Giá dầu ổn định vùng \$70 - \$78/thùng; dòng tiền TCO và Permian tiếp tục đưa nợ ròng về mức rất thấp và duy trì buyback đều đặn, biên EBIT chuẩn hóa 13,5% và P/E mục tiêu 13,5x (thấp hơn nhẹ mức TB Phố Wall \$242,29).
+- **Bull Case (25%):** \$268,00 (+35,0%) - Giá dầu neo trên \$85/thùng kéo dài, kết hợp kết quả khoan tích cực tại Namibia/Guyana và biên lọc dầu cải thiện; FCF vượt 35 tỷ USD/năm đẩy cổ phiếu tiệm cận mức mục tiêu cao của Phố Wall (\$272).
+- **Weighted EV:** \$223,25 (+12,5%) | **R:R:** 0,94x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

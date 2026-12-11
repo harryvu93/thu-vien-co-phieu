@@ -1,6 +1,6 @@
 # Coinbase Global (COIN) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$93,06 (04/12/2026 17:01 CET) | **Vốn hóa:** \$25,55B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Sàn Giao dịch Tài sản số, Lưu ký & Hạ tầng Onchain (Crypto Exchange & Custody) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$97,53 (11/12/2026 22:00 CET) | **Vốn hóa:** \$25,55B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Sàn Giao dịch Tài sản số, Lưu ký & Hạ tầng Onchain (Crypto Exchange & Custody) | **Lynch:** Cyclical
 
 *Cổ phiếu rơi -66% từ đỉnh về sát đáy 52 tuần (\$93,07 - \$96,49) khi Bitcoin sụp đổ dưới \$54.000 và doanh thu giao dịch Q3 giảm -44% YoY, nhưng mảng Subscription & Services đã đạt 49% doanh thu ròng (\$570,2M với \$22B USDC kỷ lục), cộng \$8,82B tiền mặt và buyback \$4B tạo nền sinh tồn vững chắc ở P/B 1,83x.*
 
@@ -81,14 +81,14 @@ Nhóm sáng lập Brian Armstrong (42 tuổi, thù lao \$9,71M, thực hiện qu
 - **FY2028E (Base):** Doanh thu \$6,67B (+9,6%) | Biên EBIT 20,0% | LN ròng \$1,07B | EPS \$4,91 | FCF/cp \$4,42
 - **FY2029E (Base):** Doanh thu \$7,16B (+7,4%) | Biên EBIT 20,0% | LN ròng \$1,15B | EPS \$5,36 | FCF/cp \$4,82
 - **FY2030E (Base):** Doanh thu \$7,55B (+5,4%) | Biên EBIT 20,0% | LN ròng \$1,21B | EPS \$5,73 | FCF/cp \$5,16
-- **Định giá Ngược 2030 tại \$93,06:** Cần giá 2030 đạt \$136,26 (P/E 22,1x, EPS \$6,17, LN \$1,30B vs Base \$1,21B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +8%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$97,53:** Cần giá 2030 đạt \$142,79 (P/E 22,1x, EPS \$6,47, LN \$1,36B vs Base \$1,21B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +13%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
 - **Tầng 1 - Cơ sở Xuyên Chu kỳ (Base Model) (EBIT 20,0%):** Giá hợp lý \$79,75 (-14,3%) - Doanh thu TTM \$5,44B tăng trưởng +14,0%/năm nhờ USDC, Deribit, Base & Prediction Markets; biên EBIT bình thường hóa 20,0% (tương đương FY25), thuế 20%, P/E 24,0x, WACC 11,5% (net_cash_b=0,0).
 - **Tầng 2 - Mùa đông Crypto Kéo dài & Hạ Lãi suất (-30% EBIT) (EBIT 14,0%):** Giá hợp lý \$36,80 (-60,5%) - Doanh thu lùi về \$4,80B (+6,0% CAGR) khi spot trầm lắng và lãi suất USDC giảm; biên EBIT nén về 14,0%, P/E mục tiêu 20,0x, WACC 12,5%.
 - **Tầng 3 - Sốc Đóng băng Thanh khoản & Phí (-60% EBIT) (EBIT 8,0%):** Giá hợp lý \$13,70 (-85,3%) - Bitcoin suy giảm kéo dài dưới \$45.000, doanh thu thu hẹp về \$4,10B (0% CAGR), biên EBIT còn 8,0%, bội số phòng thủ 16,0x, WACC 13,5%.
-- **Bear Case (35%):** \$62,00 (-33,4%) - Mùa đông crypto kéo dài suốt năm 2027 với Bitcoin giảm sâu dưới \$45.000 do lo ngại an ninh mã hóa lượng tử chưa được giải tỏa; doanh thu giao dịch sụt thêm -25%, thu nhập USDC giảm theo lãi suất và biên EBIT rơi về mức âm, đẩy cổ phiếu về vùng 1,0x - 1,1x giá trị sổ sách (~\$60 - \$65).
-- **Base Case (40%):** \$115,00 (+23,6%) - Thị trường tài sản số ổn định lại quanh vùng tích lũy; doanh thu định kỳ từ USDC, lưu ký ETF, Base L2 và mở rộng phái sinh giúp bù đắp áp lực nén phí giao dịch giao ngay, đưa doanh thu tăng trưởng bình quân ~12% và biên EBIT hồi phục về ~15% xuyên chu kỳ.
-- **Bull Case (25%):** \$175,00 (+88,0%) - Tâm lý thị trường crypto phục hồi mạnh mẽ trong nửa cuối 2027, khối lượng giao dịch bán lẻ và phái sinh toàn cầu bật tăng mạnh trên nền chi phí cố định đã tinh gọn, đẩy biên EBIT lên 25% - 30% và đưa cổ phiếu tiến gần mức mục tiêu trung bình của Phố Wall (\$187,74).
-- **Weighted EV:** \$111,45 (+19,8%) | **R:R:** 0,71x
+- **Bear Case (35%):** \$62,00 (-36,4%) - Mùa đông crypto kéo dài suốt năm 2027 với Bitcoin giảm sâu dưới \$45.000 do lo ngại an ninh mã hóa lượng tử chưa được giải tỏa; doanh thu giao dịch sụt thêm -25%, thu nhập USDC giảm theo lãi suất và biên EBIT rơi về mức âm, đẩy cổ phiếu về vùng 1,0x - 1,1x giá trị sổ sách (~\$60 - \$65).
+- **Base Case (40%):** \$115,00 (+17,9%) - Thị trường tài sản số ổn định lại quanh vùng tích lũy; doanh thu định kỳ từ USDC, lưu ký ETF, Base L2 và mở rộng phái sinh giúp bù đắp áp lực nén phí giao dịch giao ngay, đưa doanh thu tăng trưởng bình quân ~12% và biên EBIT hồi phục về ~15% xuyên chu kỳ.
+- **Bull Case (25%):** \$175,00 (+79,4%) - Tâm lý thị trường crypto phục hồi mạnh mẽ trong nửa cuối 2027, khối lượng giao dịch bán lẻ và phái sinh toàn cầu bật tăng mạnh trên nền chi phí cố định đã tinh gọn, đẩy biên EBIT lên 25% - 30% và đưa cổ phiếu tiến gần mức mục tiêu trung bình của Phố Wall (\$187,74).
+- **Weighted EV:** \$111,45 (+14,3%) | **R:R:** 0,49x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,2/10) & Phản đề Munger
 

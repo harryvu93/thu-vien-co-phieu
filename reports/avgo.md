@@ -1,6 +1,6 @@
 # Broadcom Inc. (AVGO) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$313,35 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,64T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Chip AI Tùy biến (Custom ASIC), Mạng Trung tâm Dữ liệu & Phần mềm Hạ tầng | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$350,80 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,64T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Chip AI Tùy biến (Custom ASIC), Mạng Trung tâm Dữ liệu & Phần mềm Hạ tầng | **Lynch:** Fast Grower
 
 *Đế chế song hành chip XPU/mạng Tomahawk AI và phần mềm VMware với doanh thu AI Q3 tăng +221% YoY và biên FCF 46%, đang giao dịch ở Forward P/E 17,7x sau nhịp giảm 31% trước thềm báo cáo ngày 09/12.*
 
@@ -83,14 +83,14 @@ Phân ngành Chip AI Tùy biến (Custom ASIC/XPU) và Mạng Trung tâm Dữ li
 - **FY2028E (Base):** Doanh thu \$123,52B (+15,7%) | Biên EBIT 47,0% | LN ròng \$49,93B | EPS \$10,78 | FCF/cp \$9,70
 - **FY2029E (Base):** Doanh thu \$137,75B (+11,5%) | Biên EBIT 46,0% | LN ròng \$54,49B | EPS \$11,95 | FCF/cp \$10,75
 - **FY2030E (Base):** Doanh thu \$148,46B (+7,8%) | Biên EBIT 45,0% | LN ròng \$57,45B | EPS \$12,79 | FCF/cp \$11,51
-- **Định giá Ngược 2030 tại \$313,35:** Cần giá 2030 đạt \$458,78 (P/E 22,1x, EPS \$20,78, LN \$93,37B vs Base \$57,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$350,80:** Cần giá 2030 đạt \$513,61 (P/E 22,1x, EPS \$23,26, LN \$104,53B vs Base \$57,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +82% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 51,0%):** Giá hợp lý \$365,61 (+6,7%) - Doanh thu FY27E đạt \$145,0B (bảo thủ hơn lộ trình \$115B AI + \$40B phần mềm/Non-AI) với biên EBIT 51,0% và thuế 14,0% (NOPAT \$63,60B); áp dụng 28,0x EV/NOPAT trừ nợ ròng \$35,44B trên 4.773,6M cp.
 - **Tầng 2 - Sốc Mất 1 Khách hàng XPU & Chậm VMware (EBIT 43,0%):** Giá hợp lý \$170,75 (-50,2%) - Mất một phần đơn hàng Google/OpenAI kéo doanh thu FY27E về \$115,0B và biên EBIT lùi 800 bps về 43,0% (NOPAT \$42,53B); bội số nén về 20,0x EV/NOPAT trừ nợ ròng \$35,44B.
 - **Tầng 3 - Đóng băng AI CapEx Toàn cầu (EBIT 35,0%):** Giá hợp lý \$77,70 (-77,3%) - Hyperscaler cắt giảm CapEx kéo doanh thu lùi về \$90,0B (ngang mức TTM hiện tại), biên EBIT nén về 35,0% (NOPAT \$27,09B); bội số phòng thủ 15,0x trừ nợ ròng \$35,44B.
-- **Bear Case (25%):** \$270,00 (-13,8%) - Doanh thu AI không đạt kỳ vọng 21,7 tỷ USD do Google cắt giảm đơn hàng TPU hoặc chuyển sang thiết kế nội bộ/đối tác rẻ hơn; khách hàng VMware phản ứng rời bỏ hạ tầng; P/E nén về ~16x trên kỳ vọng tăng trưởng chậm lại còn 10%.
-- **Base Case (50%):** \$455,00 (+45,2%) - Mảng AI XPU + chuyển mạch mạng Ethernet duy trì tăng trưởng cao và doanh thu AI vượt ngưỡng hứa hẹn 21,7 tỷ USD; doanh thu hợp nhất tăng ~24%/năm, biên EBIT giữ quanh 49%, trả nợ đều giúp thị trường tái định giá lên P/E 23x.
-- **Bull Case (25%):** \$550,00 (+75,5%) - Thêm ít nhất 1 - 2 khách hàng hyperscaler mới đưa chip custom XPU vào sản xuất hàng loạt (volume ramp) trong 2027 kết hợp nâng cấp mạng AI 800G/1.6T; tăng trưởng doanh thu vượt 35% và FCF vượt 50 tỷ USD đẩy P/E lên 27x - 28x.
-- **Weighted EV:** \$432,50 (+38,0%) | **R:R:** 3,27x
+- **Bear Case (25%):** \$270,00 (-23,0%) - Doanh thu AI không đạt kỳ vọng 21,7 tỷ USD do Google cắt giảm đơn hàng TPU hoặc chuyển sang thiết kế nội bộ/đối tác rẻ hơn; khách hàng VMware phản ứng rời bỏ hạ tầng; P/E nén về ~16x trên kỳ vọng tăng trưởng chậm lại còn 10%.
+- **Base Case (50%):** \$455,00 (+29,7%) - Mảng AI XPU + chuyển mạch mạng Ethernet duy trì tăng trưởng cao và doanh thu AI vượt ngưỡng hứa hẹn 21,7 tỷ USD; doanh thu hợp nhất tăng ~24%/năm, biên EBIT giữ quanh 49%, trả nợ đều giúp thị trường tái định giá lên P/E 23x.
+- **Bull Case (25%):** \$550,00 (+56,8%) - Thêm ít nhất 1 - 2 khách hàng hyperscaler mới đưa chip custom XPU vào sản xuất hàng loạt (volume ramp) trong 2027 kết hợp nâng cấp mạng AI 800G/1.6T; tăng trưởng doanh thu vượt 35% và FCF vượt 50 tỷ USD đẩy P/E lên 27x - 28x.
+- **Weighted EV:** \$432,50 (+23,3%) | **R:R:** 1,29x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,9/10) & Phản đề Munger
 

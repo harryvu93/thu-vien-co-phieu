@@ -1,6 +1,6 @@
 # Canadian Natural Resources (CNQ) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$47,09 (04/12/2026 17:01 CET) | **Vốn hóa:** \$96,44B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Thăm dò & Khai thác Cát dầu và Dầu khí Tích hợp Thượng nguồn (Oil Sands & E&P) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$44,26 (11/12/2026 22:00 CET) | **Vốn hóa:** \$96,44B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Thăm dò & Khai thác Cát dầu và Dầu khí Tích hợp Thượng nguồn (Oil Sands & E&P) | **Lynch:** Cyclical
 
 *Cỗ máy khai thác cát dầu suy giảm thấp hàng đầu Bắc Mỹ với biên EBITDA 46,6% và ROE 32,4%, giao dịch tại 11,2x Forward P/E giữa nhịp điều chỉnh 21% của giá dầu tháng 11 và tranh cãi thương vụ Advantage 1,8 tỷ USD.*
 
@@ -81,14 +81,14 @@ Ban điều hành CNQ có sự liên kết lợi ích tốt với cổ đông: t
 - **FY2028E (Base):** Doanh thu 50,72B CAD (+2,8%) | Biên EBIT 25,0% | LN ròng 9,64B CAD | EPS \$3,47 | FCF/cp \$3,12
 - **FY2029E (Base):** Doanh thu 52,09B CAD (+2,7%) | Biên EBIT 25,0% | LN ròng 9,90B CAD | EPS \$3,61 | FCF/cp \$3,25
 - **FY2030E (Base):** Doanh thu 53,45B CAD (+2,6%) | Biên EBIT 25,0% | LN ròng 10,16B CAD | EPS \$3,76 | FCF/cp \$3,39
-- **Định giá Ngược 2030 tại \$47,09:** Cần giá 2030 đạt \$68,94 (P/E 10,6x, EPS \$6,52, LN 17,58B CAD vs Base 10,16B CAD). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$44,26:** Cần giá 2030 đạt \$64,80 (P/E 10,6x, EPS \$6,12, LN 16,53B CAD vs Base 10,16B CAD). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (WTI \$65-\$72/thùng, FX 0,71) (EBIT 25,0%):** Giá hợp lý \$46,47 (-1,9%) - Doanh thu CAD tăng +3,0% lên 49,39 tỷ CAD, biên EBIT chuẩn hóa 25,0% (NOPAT thuế 24% đạt 9,38B CAD); bội số 15,8x EV/NOPAT trừ nợ ròng 15,06B CAD trên 2.035,13M cp (quy đổi USD x0,71).
 - **Tầng 2 - Sốc Dầu WTI \$55 & Chiết khấu WCS Giãn rộng (EBIT 20,0%):** Giá hợp lý \$31,67 (-33,2%) - Doanh thu lùi -12% về 42,20 tỷ CAD, biên EBIT co về 20,0% (NOPAT 6,41B CAD); bội số 16,5x EV/NOPAT trừ nợ ròng 15,06B CAD (x0,71 USD/CAD).
 - **Tầng 3 - Suy thoái Sâu (WTI \$45 & Tắc nghẽn Đường ống) (EBIT 15,0%):** Giá hợp lý \$19,77 (-58,3%) - Doanh thu giảm -25% về 35,96 tỷ CAD, biên EBIT nén về 15,0% (NOPAT 4,10B CAD); bội số phòng thủ tài sản 17,5x EV/NOPAT trừ nợ ròng 15,06B CAD (x0,71).
-- **Bear Case (25%):** \$36,00 (-23,6%) - Giá dầu WTI tiếp tục suy yếu quanh \$52 - \$58/thùng sau cú giảm tháng 11, chênh lệch WCS-WTI nới rộng và thương vụ Advantage gây pha loãng hiệu quả vốn; biên EBIT lùi về ~20% và cổ phiếu giao dịch về đáy chu kỳ ~9x P/E bình thường hóa.
-- **Base Case (50%):** \$50,50 (+7,2%) - Giá dầu WTI ổn định vùng \$65 - \$72/thùng, tuyến TMX giữ mức chiết khấu WCS hẹp, doanh thu tăng trưởng bình thường hóa 3%/năm với biên EBIT 25% trên nền báo cáo CAD; CNQ duy trì 10x - 11x EV/FCF và hoàn trả cổ tức 3,7% kèm mua lại cổ phiếu (tiệm cận mục tiêu Phố Wall \$48,75).
-- **Bull Case (25%):** \$60,00 (+27,4%) - Giá dầu phục hồi mạnh trên \$78 - \$82/thùng nhờ thắt chặt nguồn cung toàn cầu và nhu cầu dầu nặng từ các nhà máy lọc dầu châu Á/Mỹ; CNQ thu hẹp nợ nhanh chóng, mở rộng buyback và định giá lại về 13x - 14x EV/FCF.
-- **Weighted EV:** \$49,25 (+4,6%) | **R:R:** 0,31x
+- **Bear Case (25%):** \$36,00 (-18,7%) - Giá dầu WTI tiếp tục suy yếu quanh \$52 - \$58/thùng sau cú giảm tháng 11, chênh lệch WCS-WTI nới rộng và thương vụ Advantage gây pha loãng hiệu quả vốn; biên EBIT lùi về ~20% và cổ phiếu giao dịch về đáy chu kỳ ~9x P/E bình thường hóa.
+- **Base Case (50%):** \$50,50 (+14,1%) - Giá dầu WTI ổn định vùng \$65 - \$72/thùng, tuyến TMX giữ mức chiết khấu WCS hẹp, doanh thu tăng trưởng bình thường hóa 3%/năm với biên EBIT 25% trên nền báo cáo CAD; CNQ duy trì 10x - 11x EV/FCF và hoàn trả cổ tức 3,7% kèm mua lại cổ phiếu (tiệm cận mục tiêu Phố Wall \$48,75).
+- **Bull Case (25%):** \$60,00 (+35,6%) - Giá dầu phục hồi mạnh trên \$78 - \$82/thùng nhờ thắt chặt nguồn cung toàn cầu và nhu cầu dầu nặng từ các nhà máy lọc dầu châu Á/Mỹ; CNQ thu hẹp nợ nhanh chóng, mở rộng buyback và định giá lại về 13x - 14x EV/FCF.
+- **Weighted EV:** \$49,25 (+11,3%) | **R:R:** 0,76x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

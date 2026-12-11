@@ -1,6 +1,6 @@
 # Cloudflare Inc. (NET) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$384,01 (04/12/2026 17:01 CET) | **Vốn hóa:** \$137,63B | **Ngành:** An ninh mạng | **Sub-sector:** Hạ tầng Biên Toàn cầu, Zero Trust SASE & Nền tảng AI Tác nhân (Workers AI) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$309,43 (11/12/2026 22:02 CET) | **Vốn hóa:** \$137,63B | **Ngành:** An ninh mạng | **Sub-sector:** Hạ tầng Biên Toàn cầu, Zero Trust SASE & Nền tảng AI Tác nhân (Workers AI) | **Lynch:** Fast Grower
 
 *Cỗ máy tăng tốc tăng trưởng nhanh nhất nhóm tại +39% YoY trong Q3/2026 (\$782,5 triệu, vượt mốc run-rate \$3 tỷ; NRR tăng lên 122%; RPO +34%) nhờ bệ phóng Workers AI và Project Quantum Leap, nhưng giao dịch tại \$384,01 tương ứng EV/Rev 50,2x và Forward P/E 205,5x với nợ chuyển đổi \$4,71 tỷ.*
 
@@ -82,14 +82,14 @@ Bước sang năm 2026 - 2027, 'Đạo diễn Act 4' của Cloudflare tập trun
 - **FY2028E (Base):** Doanh thu \$4,31B (+22,6%) | Biên EBIT 12,0% | LN ròng \$424,2M | EPS \$1,22 | FCF/cp \$1,10
 - **FY2029E (Base):** Doanh thu \$5,02B (+16,4%) | Biên EBIT 12,0% | LN ròng \$493,8M | EPS \$1,44 | FCF/cp \$1,30
 - **FY2030E (Base):** Doanh thu \$5,56B (+10,8%) | Biên EBIT 12,0% | LN ròng \$547,2M | EPS \$1,62 | FCF/cp \$1,46
-- **Định giá Ngược 2030 tại \$384,01:** Cần giá 2030 đạt \$562,23 (P/E 32,2x, EPS \$17,46, LN \$5,89B vs Base \$547,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +977% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$309,43:** Cần giá 2030 đạt \$453,04 (P/E 32,2x, EPS \$14,07, LN \$4,75B vs Base \$547,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +767% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa FY27E (+33% Tăng trưởng) (EBIT 3,0% (Non-GAAP 19%)):** Giá hợp lý \$359,38 (-6,4%) - Doanh thu FY27E đạt \$3,95B (+33% trên nền guide FY26 \$2,96B), Non-GAAP EBIT đạt 19,0% (GAAP ~3,0%). Áp dụng EV/Revenue 32,5x cộng \$0,42B tiền mặt ròng trên 358,39M CP pha loãng.
 - **Tầng 2 - Giảm tốc Tăng trưởng về 22% & Nén Bội số (EBIT -3,0%):** Giá hợp lý \$206,81 (-46,1%) - Doanh thu FY27E chỉ đạt \$3,35B, GAAP EBIT -3,0% do chi phí GPU và SBC neo cao, thị trường nén EV/Revenue về 22,0x cộng \$0,42B tiền mặt ròng.
 - **Tầng 3 - Bán tháo Toàn ngành & Sốc CapEx AI (EBIT -8,0%):** Giá hợp lý \$126,73 (-67,0%) - Doanh thu chững về \$3,00B, GAAP EBIT -8,0%, thị trường định giá lại về EV/Revenue 15,0x cộng \$0,42B tiền mặt ròng.
-- **Bear Case (25%):** \$210,00 (-45,3%) - Tăng trưởng doanh thu giảm tốc từ +39% về <25% trong năm 2027 khi hợp đồng Workers AI chậm thương mại hóa, hoặc thị trường lãi suất cao nén bội số từ 50,2x EV/Rev về vùng ~22x - 24x (tương đương cận dưới Phố Wall \$190 - \$220).
-- **Base Case (50%):** \$360,00 (-6,3%) - Cloudflare duy trì tăng trưởng +32% - 35% năm 2027 lên ~\$3,95 tỷ, đạt lợi nhuận GAAP nhẹ từ Q4/2026 và giữ NRR >120%, nhưng cổ phiếu điều chỉnh nhẹ/tích lũy quanh mục tiêu Phố Wall (\$346 - \$355) khi EV/Rev nén về ~32x - 33x.
-- **Bull Case (25%):** \$465,00 (+21,1%) - Động cơ Act 4 (Workers AI) kết hợp sóng nâng cấp hậu lượng tử Project Quantum Leap giữ tốc độ tăng trưởng vượt +38% - 40% suốt năm 2027, mở rộng biên FCF lên >20% và đẩy cổ phiếu vượt đỉnh mục tiêu \$430 của Phố Wall.
-- **Weighted EV:** \$348,75 (-9,2%) | **R:R:** 0,20x
+- **Bear Case (25%):** \$210,00 (-32,1%) - Tăng trưởng doanh thu giảm tốc từ +39% về <25% trong năm 2027 khi hợp đồng Workers AI chậm thương mại hóa, hoặc thị trường lãi suất cao nén bội số từ 50,2x EV/Rev về vùng ~22x - 24x (tương đương cận dưới Phố Wall \$190 - \$220).
+- **Base Case (50%):** \$360,00 (+16,3%) - Cloudflare duy trì tăng trưởng +32% - 35% năm 2027 lên ~\$3,95 tỷ, đạt lợi nhuận GAAP nhẹ từ Q4/2026 và giữ NRR >120%, nhưng cổ phiếu điều chỉnh nhẹ/tích lũy quanh mục tiêu Phố Wall (\$346 - \$355) khi EV/Rev nén về ~32x - 33x.
+- **Bull Case (25%):** \$465,00 (+50,3%) - Động cơ Act 4 (Workers AI) kết hợp sóng nâng cấp hậu lượng tử Project Quantum Leap giữ tốc độ tăng trưởng vượt +38% - 40% suốt năm 2027, mở rộng biên FCF lên >20% và đẩy cổ phiếu vượt đỉnh mục tiêu \$430 của Phố Wall.
+- **Weighted EV:** \$348,75 (+12,7%) | **R:R:** 0,51x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Clas Ohlson AB (CLASb) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 547,50 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 32,61B SEK | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ Chuyên biệt Nhà cửa, Điện tử & DIY Bắc Âu (Nordic Specialty Home & DIY Retail) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** 553,00 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 32,61B SEK | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ Chuyên biệt Nhà cửa, Điện tử & DIY Bắc Âu (Nordic Specialty Home & DIY Retail) | **Lynch:** Fast Grower
 
 *Ngôi sao tái cấu trúc bán lẻ Bắc Âu bước vào đỉnh cao vận hành mới tại Q2 FY26/27 (công bố 03/12/2026): doanh thu tăng +17% YoY lên 3,53 tỷ SEK (+11% hữu cơ), biên gộp vọt lên 49,5%, EBIT tăng +26% lên 516 triệu SEK (biên 14,6%), ROCE đạt 35,9% và doanh số tháng 11/2026 khởi đầu Q3 bùng nổ +23% YoY (+15% hữu cơ); tuy nhiên, tại 513,00 SEK (gần đỉnh 560 SEK, cao hơn mục tiêu 493,75 SEK của Phố Wall), rủi ro đồng USD mạnh lại và nền so sánh cao đang thu hẹp biên an toàn.*
 
@@ -82,14 +82,14 @@ Clas Ohlson áp dụng cấu trúc cổ phiếu hai hạng (dual-class): cổ ph
 - **FY2028E (Base):** Doanh thu 14,68B SEK (+5,8%) | Biên EBIT 12,5% | LN ròng 1,45B SEK | EPS 25,85 SEK | FCF/cp 23,27 SEK
 - **FY2029E (Base):** Doanh thu 15,37B SEK (+4,7%) | Biên EBIT 12,5% | LN ròng 1,52B SEK | EPS 27,48 SEK | FCF/cp 24,73 SEK
 - **FY2030E (Base):** Doanh thu 15,94B SEK (+3,7%) | Biên EBIT 12,5% | LN ròng 1,57B SEK | EPS 28,93 SEK | FCF/cp 26,04 SEK
-- **Định giá Ngược 2030 tại 547,50 SEK:** Cần giá 2030 đạt 801,59 SEK (P/E 19,3x, EPS 41,49 SEK, LN 2,26B SEK vs Base 1,57B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 553,00 SEK:** Cần giá 2030 đạt 809,65 SEK (P/E 19,3x, EPS 41,91 SEK, LN 2,28B SEK vs Base 1,57B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +45% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY26/27E Chuẩn hóa) (EBIT 12,8%):** Giá hợp lý 507,98 SEK (-1,0%) - Doanh thu FY26/27E đạt ~14,00 tỷ SEK (+11,9% vs FY26 nhờ Q2 & tháng 11 bứt tốc), biên EBIT giữ 12,8% và thuế 21,0% (NOPAT 1,416 tỷ SEK), P/E mục tiêu 20,5x cộng tiền mặt ròng +0,34 tỷ SEK trên 57,80M CP.
 - **Tầng 2 - Sốc Đồng USD Mạnh & Cước Biển (-22% Biên EBIT) (EBIT 10,0%):** Giá hợp lý 307,94 SEK (-40,0%) - USD tăng giá đẩy giá vốn nhập hàng châu Á làm biên gộp lùi về ~44,5% và biên EBIT giảm về 10,0% trên doanh thu 13,00 tỷ SEK (NOPAT 1,027 tỷ SEK), thị trường nén P/E về 17,0x.
 - **Tầng 3 - Suy thoái Tiêu dùng Bắc Âu & Cạnh tranh Temu (-35% Biên EBIT) (EBIT 8,3%):** Giá hợp lý 199,98 SEK (-61,0%) - Sức mua DIY/gia dụng suy yếu kéo doanh thu về 11,80 tỷ SEK, đòn bẩy chi phí thuê cố định kéo biên EBIT về 8,3% (NOPAT 0,774 tỷ SEK), P/E phòng thủ 14,5x.
-- **Bear Case (25%):** 390,00 SEK (-28,8%) - Đồng USD tăng giá trở lại so với SEK/NOK làm giá vốn nhập khẩu tăng vọt, kéo biên gộp từ 48% xuống 43,5% và biên EBIT giảm về 9,5%; tăng trưởng doanh thu chậm lại còn 3% - 4% trên nền cao, P/E nén về 18x.
-- **Base Case (50%):** 495,00 SEK (-9,6%) - Tăng trưởng doanh thu bình thường hóa về 8%/năm khi hiệu ứng nền thấp qua đi; Spares và thương mại điện tử giữ biên gộp quanh 46,5% - 47,5% và biên EBIT ổn định ở 12,0% - 12,5%, cổ phiếu giao dịch tại vùng 21x P/E (trùng khớp trung vị Phố Wall 495 SEK).
-- **Bull Case (25%):** 590,00 SEK (+7,8%) - Mảng phụ tùng Spares và thương mại điện tử bùng nổ vượt dự kiến kết hợp đồng SEK mạnh lên giúp biên gộp vượt 49% và biên EBIT mở rộng lên 13,5% - 14,0%; thị trường duy trì định giá tăng trưởng 24x - 25x P/E.
-- **Weighted EV:** 492,50 SEK (-10,0%) | **R:R:** 0,35x
+- **Bear Case (25%):** 390,00 SEK (-29,5%) - Đồng USD tăng giá trở lại so với SEK/NOK làm giá vốn nhập khẩu tăng vọt, kéo biên gộp từ 48% xuống 43,5% và biên EBIT giảm về 9,5%; tăng trưởng doanh thu chậm lại còn 3% - 4% trên nền cao, P/E nén về 18x.
+- **Base Case (50%):** 495,00 SEK (-10,5%) - Tăng trưởng doanh thu bình thường hóa về 8%/năm khi hiệu ứng nền thấp qua đi; Spares và thương mại điện tử giữ biên gộp quanh 46,5% - 47,5% và biên EBIT ổn định ở 12,0% - 12,5%, cổ phiếu giao dịch tại vùng 21x P/E (trùng khớp trung vị Phố Wall 495 SEK).
+- **Bull Case (25%):** 590,00 SEK (+6,7%) - Mảng phụ tùng Spares và thương mại điện tử bùng nổ vượt dự kiến kết hợp đồng SEK mạnh lên giúp biên gộp vượt 49% và biên EBIT mở rộng lên 13,5% - 14,0%; thị trường duy trì định giá tăng trưởng 24x - 25x P/E.
+- **Weighted EV:** 492,50 SEK (-10,9%) | **R:R:** 0,37x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,3/10) & Phản đề Munger
 

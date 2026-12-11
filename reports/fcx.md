@@ -1,6 +1,6 @@
 # Freeport-McMoRan (FCX) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$54,17 (04/12/2026 17:01 CET) | **Vốn hóa:** \$77,37B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Đồng & Vàng Quy mô Lớn (Tier-1 Copper & Gold Mining) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$51,04 (11/12/2026 22:03 CET) | **Vốn hóa:** \$77,37B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Đồng & Vàng Quy mô Lớn (Tier-1 Copper & Gold Mining) | **Lynch:** Cyclical
 
 *Nhà sản xuất đồng niêm yết hàng đầu phương Tây giao dịch tại 53,92 USD (-32,8% từ đỉnh 52 tuần 80,24 USD, Forward P/E 12,87x, EV/EBITDA 9,52x) khi Grasberg chạy ~67% công suất và nhà máy luyện đồng Manyar tái vận hành từ cuối tháng 8/2026, trong lúc thị trường chiết khấu chi phí C1 Q3/26 ở 2,07 USD/lb và gánh nặng CapEx ~4,3 tỷ USD/năm.*
 
@@ -81,14 +81,14 @@ Phân ngành Khai thác Đồng (Copper Mining) là huyết mạch vật lý c�
 - **FY2028E (Base):** Doanh thu \$28,93B (+4,3%) | Biên EBIT 19,5% | LN ròng \$3,95B | EPS \$2,84 | FCF/cp \$2,55
 - **FY2029E (Base):** Doanh thu \$30,00B (+3,7%) | Biên EBIT 19,5% | LN ròng \$4,09B | EPS \$2,99 | FCF/cp \$2,69
 - **FY2030E (Base):** Doanh thu \$30,95B (+3,2%) | Biên EBIT 19,5% | LN ròng \$4,22B | EPS \$3,13 | FCF/cp \$2,81
-- **Định giá Ngược 2030 tại \$54,17:** Cần giá 2030 đạt \$79,31 (P/E 13,3x, EPS \$5,95, LN \$8,03B vs Base \$4,22B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +90% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$51,04:** Cần giá 2030 đạt \$74,73 (P/E 13,3x, EPS \$5,60, LN \$7,57B vs Base \$4,22B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +79% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Phục hồi Grasberg 80% (2027E Run-Rate) (EBIT 22,5%):** Giá hợp lý \$57,33 (+6,3%) - Doanh thu hồi phục lên 29,50 tỷ USD; biên EBIT điều chỉnh thuộc CĐ công ty mẹ đạt 22,5% (tương đương ~31% hợp nhất trước phần chia PTFI; NOPAT mẹ 4,65 tỷ USD); EV/NOPAT 19,0x trừ nợ ròng 6,02 tỷ USD trên 1.434,9M CP.
 - **Tầng 2 - Chậm Phục hồi Grasberg & Giá Đồng về \$4,30/lb (EBIT 18,0%):** Giá hợp lý \$36,15 (-33,0%) - Công suất Grasberg bị ghìm dưới 75% khiến doanh thu đi ngang 25,50 tỷ USD và C1 neo cao ép biên EBIT điều chỉnh về 18,0% (NOPAT mẹ 3,21 tỷ USD); bội số 18,0x trừ nợ ròng 6,02 tỷ USD.
 - **Tầng 3 - Suy thoái Công nghiệp Toàn cầu (Đồng < \$3,60/lb) (EBIT 13,5%):** Giá hợp lý \$19,52 (-63,8%) - Cầu đồng suy yếu kéo doanh thu về 22,50 tỷ USD; đòn bẩy chi phí C1 ép biên EBIT điều chỉnh về 13,5% (NOPAT mẹ 2,13 tỷ USD); bội số phòng thủ 16,0x trừ nợ ròng 6,02 tỷ USD.
-- **Bear Case (25%):** \$40,00 (-26,2%) - Kinh tế toàn cầu và bất động sản/công nghiệp Trung Quốc suy yếu kéo giá đồng lùi về vùng 3,60 - 4,00 USD/lb, trong khi tiến độ nâng công suất hầm lò Grasberg chậm hơn kế hoạch khiến chi phí C1 duy trì trên 2,05 USD/lb và FCF rơi về gần mức hòa vốn.
-- **Base Case (50%):** \$64,00 (+18,1%) - Hầm lò Grasberg Block Cave nâng dần công suất từ 67% lên 80% vào giữa năm 2027 và hướng tới toàn tải cuối năm, nhà máy luyện đồng Manyar vận hành ổn định giải phóng tồn kho 8,43 tỷ USD, giá đồng duy trì vùng 4,80 - 5,50 USD/lb giúp chi phí C1 hạ dần về 1,70 - 1,80 USD/lb và cổ phiếu tái định giá về 14x - 15x lợi nhuận chuẩn hóa.
-- **Bull Case (25%):** \$80,00 (+47,7%) - Thiếu hụt nguồn cung đồng toàn cầu trước làn sóng đầu tư lưới điện trung tâm dữ liệu AI giữ giá đồng vượt 5,80 - 6,50 USD/lb, kết hợp Grasberg hồi phục toàn tải sớm và hoàn tất pháp lý gia hạn giấy phép IUPK sau 2041 tại Indonesia, đưa thị giá tiến sát vùng mục tiêu 78,22 - 83,00 USD của Phố Wall.
-- **Weighted EV:** \$62,00 (+14,5%) | **R:R:** 0,69x
+- **Bear Case (25%):** \$40,00 (-21,6%) - Kinh tế toàn cầu và bất động sản/công nghiệp Trung Quốc suy yếu kéo giá đồng lùi về vùng 3,60 - 4,00 USD/lb, trong khi tiến độ nâng công suất hầm lò Grasberg chậm hơn kế hoạch khiến chi phí C1 duy trì trên 2,05 USD/lb và FCF rơi về gần mức hòa vốn.
+- **Base Case (50%):** \$64,00 (+25,4%) - Hầm lò Grasberg Block Cave nâng dần công suất từ 67% lên 80% vào giữa năm 2027 và hướng tới toàn tải cuối năm, nhà máy luyện đồng Manyar vận hành ổn định giải phóng tồn kho 8,43 tỷ USD, giá đồng duy trì vùng 4,80 - 5,50 USD/lb giúp chi phí C1 hạ dần về 1,70 - 1,80 USD/lb và cổ phiếu tái định giá về 14x - 15x lợi nhuận chuẩn hóa.
+- **Bull Case (25%):** \$80,00 (+56,7%) - Thiếu hụt nguồn cung đồng toàn cầu trước làn sóng đầu tư lưới điện trung tâm dữ liệu AI giữ giá đồng vượt 5,80 - 6,50 USD/lb, kết hợp Grasberg hồi phục toàn tải sớm và hoàn tất pháp lý gia hạn giấy phép IUPK sau 2041 tại Indonesia, đưa thị giá tiến sát vùng mục tiêu 78,22 - 83,00 USD của Phố Wall.
+- **Weighted EV:** \$62,00 (+21,5%) | **R:R:** 1,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,5/10) & Phản đề Munger
 

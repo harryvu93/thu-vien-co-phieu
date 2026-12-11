@@ -1,6 +1,6 @@
 # AbbVie Inc. (ABBV) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$288,56 (04/12/2026 17:01 CET) | **Vốn hóa:** \$503,16B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Miễn dịch học, Thần kinh & Thẩm mỹ y khoa | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$290,78 (11/12/2026 22:02 CET) | **Vốn hóa:** \$503,16B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Miễn dịch học, Thần kinh & Thẩm mỹ y khoa | **Lynch:** Stalwart
 
 *Cặp siêu bom tấn miễn dịch Skyrizi (\$5,78B Q3) và Rinvoq (\$2,71B Q3) cùng bước ngoặt duyệt Juvmo (Parkinson) giúp AbbVie vượt dốc Humira với doanh thu TTM \$66,01 tỷ (+10,3% YoY) và tăng cổ tức +5,2%, nhưng thương vụ \$10,9 tỷ mua Apogee đẩy nợ vay lên \$81,32 tỷ và vốn chủ sở hữu âm -\$4,58 tỷ.*
 
@@ -83,14 +83,14 @@ Bốn đặc thù kiểm toán sống còn của sub-sector này gồm: (1) Tác
 - **FY2028E (Base):** Doanh thu \$74,66B (+5,8%) | Biên EBIT 36,5% | LN ròng \$22,75B | EPS \$13,27 | FCF/cp \$11,94
 - **FY2029E (Base):** Doanh thu \$78,17B (+4,7%) | Biên EBIT 36,5% | LN ròng \$23,82B | EPS \$14,10 | FCF/cp \$12,69
 - **FY2030E (Base):** Doanh thu \$81,07B (+3,7%) | Biên EBIT 36,5% | LN ròng \$24,71B | EPS \$14,85 | FCF/cp \$13,36
-- **Định giá Ngược 2030 tại \$288,56:** Cần giá 2030 đạt \$422,48 (P/E 17,5x, EPS \$24,17, LN \$40,22B vs Base \$24,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$290,78:** Cần giá 2030 đạt \$425,73 (P/E 17,5x, EPS \$24,36, LN \$40,53B vs Base \$24,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +64% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 36,5%):** Giá hợp lý \$285,87 (+0,4%) - Doanh thu FY27E tăng +8,0% lên \$71,30B nhờ Skyrizi, Rinvoq và Juvmo; biên EBIT 36,5%, thuế 16,5% (NOPAT \$21,73B); bội số EV/NOPAT 26,5x trừ nợ ròng \$70,54B trên 1.767,62M cp.
 - **Tầng 2 - Giảm tốc Miễn dịch & Áp lực Đòn bẩy Nợ (EBIT 33,0%):** Giá hợp lý \$200,31 (-29,6%) - Tăng trưởng chững lại đẩy doanh thu về \$67,00B (+1,5% vs TTM), cạnh tranh PBM kéo biên EBIT về 33,0% (NOPAT \$18,46B); bội số nén về 23,0x trừ nợ ròng \$70,54B.
 - **Tầng 3 - Sốc IRA, Thẩm mỹ & Rủi ro M&A Impairment (EBIT 29,0%):** Giá hợp lý \$127,22 (-55,3%) - Mảng Thẩm mỹ giảm sâu kết hợp xói mòn giá IRA/cạnh tranh kéo doanh thu về \$61,00B và biên EBIT về 29,0% (NOPAT \$14,77B); bội số phòng thủ 20,0x trừ nợ ròng \$70,54B.
-- **Bear Case (25%):** \$235,00 (-18,6%) - Tăng trưởng Skyrizi/Rinvoq chậm lại dưới áp lực cạnh tranh và chiết khấu PBM, mảng Thẩm mỹ suy yếu do tiêu dùng thắt chặt và gánh nặng nợ \$81,3B khiến bội số nén về ~14,5x Forward EPS.
-- **Base Case (50%):** \$315,00 (+9,2%) - Doanh thu duy trì tốc độ ~8%/năm nhờ Skyrizi, Rinvoq và bộ đôi đau nửa đầu Qulipta/Ubrelvy; biên EBIT giữ quanh 36,5%, công ty bắt đầu giảm nợ ròng từ FCF ~\$18 tỷ/năm; bội số định giá hợp lý 19x Forward EPS.
-- **Bull Case (25%):** \$355,00 (+23,0%) - Danh mục ung thư (Elahere, Epkinly, Emrelis) và thần kinh tăng tốc vượt kỳ vọng, đẩy tăng trưởng doanh thu lên 11%+, giúp AbbVie tái định giá lên 21x - 22x Forward EPS (vượt đỉnh đồng thuận \$350).
-- **Weighted EV:** \$305,00 (+5,7%) | **R:R:** 0,49x
+- **Bear Case (25%):** \$235,00 (-19,2%) - Tăng trưởng Skyrizi/Rinvoq chậm lại dưới áp lực cạnh tranh và chiết khấu PBM, mảng Thẩm mỹ suy yếu do tiêu dùng thắt chặt và gánh nặng nợ \$81,3B khiến bội số nén về ~14,5x Forward EPS.
+- **Base Case (50%):** \$315,00 (+8,3%) - Doanh thu duy trì tốc độ ~8%/năm nhờ Skyrizi, Rinvoq và bộ đôi đau nửa đầu Qulipta/Ubrelvy; biên EBIT giữ quanh 36,5%, công ty bắt đầu giảm nợ ròng từ FCF ~\$18 tỷ/năm; bội số định giá hợp lý 19x Forward EPS.
+- **Bull Case (25%):** \$355,00 (+22,1%) - Danh mục ung thư (Elahere, Epkinly, Emrelis) và thần kinh tăng tốc vượt kỳ vọng, đẩy tăng trưởng doanh thu lên 11%+, giúp AbbVie tái định giá lên 21x - 22x Forward EPS (vượt đỉnh đồng thuận \$350).
+- **Weighted EV:** \$305,00 (+4,9%) | **R:R:** 0,43x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

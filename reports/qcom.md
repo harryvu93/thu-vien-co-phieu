@@ -1,6 +1,6 @@
 # Qualcomm Inc. (QCOM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$164,80 (04/12/2026 17:01 CET) | **Vốn hóa:** \$177,52B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bán dẫn Di động, SoC Biên (Edge AI), IoT & Ô tô + Bản quyền Không dây (Fabless) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$155,65 (11/12/2026 22:00 CET) | **Vốn hóa:** \$177,52B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Bán dẫn Di động, SoC Biên (Edge AI), IoT & Ô tô + Bản quyền Không dây (Fabless) | **Lynch:** Stalwart
 
 *Cỗ máy FCF \$9,11B/năm vừa gia hạn bản quyền QTL dài hạn với Apple (09/2026), thắng trách nhiệm kiện Arm (10/2026) và đưa mảng Ô tô chạm \$2,0B/quý (+89% YoY), đang giao dịch ở 13,6x Fwd P/E giữa quá trình chuyển giao modem Apple.*
 
@@ -83,14 +83,14 @@ Khác với chip máy chủ trung tâm dữ liệu nơi Nvidia độc chiếm ph
 - **FY2028E (Base):** Doanh thu \$46,55B (+3,7%) | Biên EBIT 22,5% | LN ròng \$8,90B | EPS \$8,58 | FCF/cp \$7,72
 - **FY2029E (Base):** Doanh thu \$48,08B (+3,3%) | Biên EBIT 22,5% | LN ròng \$9,20B | EPS \$8,99 | FCF/cp \$8,09
 - **FY2030E (Base):** Doanh thu \$49,50B (+2,9%) | Biên EBIT 22,5% | LN ròng \$9,47B | EPS \$9,40 | FCF/cp \$8,46
-- **Định giá Ngược 2030 tại \$164,80:** Cần giá 2030 đạt \$241,28 (P/E 13,8x, EPS \$17,48, LN \$17,61B vs Base \$9,47B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +86% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$155,65:** Cần giá 2030 đạt \$227,89 (P/E 13,8x, EPS \$16,51, LN \$16,63B vs Base \$9,47B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +76% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Hậu Apple Modem) (EBIT 22,5%):** Giá hợp lý \$167,22 (+0,8%) - Doanh thu FY27E đạt \$44,50B (Ô tô + IoT + Data Center bù đắp modem Apple); biên EBIT giữ ở 22,5% (sau gánh nặng R&D Data Center -300 bps), thuế 15,0%, EV/NOPAT 22,0x trừ nợ ròng \$8,31B trên 1.070,0M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Hụt Apple + Giảm giá Android) (EBIT 18,5%):** Giá hợp lý \$102,53 (-38,2%) - Apple rút modem nhanh hơn dự kiến và thị phần Android Trung Quốc mất cho MediaTek kéo doanh thu về \$39,50B; biên EBIT nén về 18,5%, bội số giảm về 19,0x NOPAT trừ nợ ròng \$8,31B.
 - **Tầng 3 - Suy thoái Tiêu dùng & Căng thẳng QTL/Trung Quốc (EBIT 15,5%):** Giá hợp lý \$61,19 (-63,1%) - Suy thoái smartphone toàn cầu + sức ép thuế quan Trung Quốc kéo doanh thu lùi về \$35,00B; biên EBIT co về 15,5%, bội số phòng thủ 16,0x NOPAT trừ nợ ròng \$8,31B.
-- **Bear Case (25%):** \$120,00 (-27,2%) - Apple cắt giảm modem Qualcomm nhanh hơn dự kiến, thị phần Android Trung Quốc mất vào tay MediaTek buộc QCT giảm giá; doanh thu lùi về ~\$38-39B, biên EBIT nén xuống 17,5%-18,5% và tồn kho \$8,64B phải trích lập giảm giá.
-- **Base Case (50%):** \$180,00 (+9,2%) - Tăng trưởng >60% của mảng ngoài di động (Automotive \$8B+ run-rate, IoT và Data Center) bù đắp phần lớn cú rơi modem Apple; doanh thu ổn định quanh \$44-46B với biên EBIT bình thường hóa ~22,5% và FCF duy trì trên \$9-10B/năm.
-- **Bull Case (25%):** \$235,00 (+42,6%) - Snapdragon X Elite/Plus chiếm thị phần đáng kể trên AI PC Windows, Automotive vượt mốc \$10B/năm và mảng Data Center tiến nhanh tới mục tiêu \$5B, kéo doanh thu lên >\$50B và biên EBIT >25%.
-- **Weighted EV:** \$178,75 (+8,5%) | **R:R:** 0,34x
+- **Bear Case (25%):** \$120,00 (-22,9%) - Apple cắt giảm modem Qualcomm nhanh hơn dự kiến, thị phần Android Trung Quốc mất vào tay MediaTek buộc QCT giảm giá; doanh thu lùi về ~\$38-39B, biên EBIT nén xuống 17,5%-18,5% và tồn kho \$8,64B phải trích lập giảm giá.
+- **Base Case (50%):** \$180,00 (+15,6%) - Tăng trưởng >60% của mảng ngoài di động (Automotive \$8B+ run-rate, IoT và Data Center) bù đắp phần lớn cú rơi modem Apple; doanh thu ổn định quanh \$44-46B với biên EBIT bình thường hóa ~22,5% và FCF duy trì trên \$9-10B/năm.
+- **Bull Case (25%):** \$235,00 (+51,0%) - Snapdragon X Elite/Plus chiếm thị phần đáng kể trên AI PC Windows, Automotive vượt mốc \$10B/năm và mảng Data Center tiến nhanh tới mục tiêu \$5B, kéo doanh thu lên >\$50B và biên EBIT >25%.
+- **Weighted EV:** \$178,75 (+14,8%) | **R:R:** 0,68x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,3/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Pfizer Inc. (PFE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$28,86 (04/12/2026 17:01 CET) | **Vốn hóa:** \$160,08B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Đa chuyên khoa, Ung thư học ADC & Vắc-xin | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$27,82 (11/12/2026 22:01 CET) | **Vốn hóa:** \$160,08B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Đa chuyên khoa, Ung thư học ADC & Vắc-xin | **Lynch:** Turnaround
 
 *Vượt kỳ vọng Q3/2026 và nâng dự báo doanh thu cả năm lên \$62 - \$64 tỷ nhờ Seagen (Padcev +39% tại Mỹ) cùng thương vụ \$10 tỷ mua Metsera béo phì, nhưng Forward P/E 9,51x và cổ tức 6,01% vẫn đối mặt bài toán nợ ròng \$49,13 tỷ trước bức tường sáng chế 2027 - 2028.*
 
@@ -83,14 +83,14 @@ Cơ cấu lãnh đạo cấp cao do Chủ tịch kiêm CEO Albert Bourla (63 tu�
 - **FY2028E (Base):** Doanh thu \$63,75B (+0,3%) | Biên EBIT 28,0% | LN ròng \$15,17B | EPS \$2,74 | FCF/cp \$2,47
 - **FY2029E (Base):** Doanh thu \$64,19B (+0,7%) | Biên EBIT 28,0% | LN ròng \$15,28B | EPS \$2,80 | FCF/cp \$2,52
 - **FY2030E (Base):** Doanh thu \$64,87B (+1,1%) | Biên EBIT 28,0% | LN ròng \$15,44B | EPS \$2,88 | FCF/cp \$2,59
-- **Định giá Ngược 2030 tại \$28,86:** Cần giá 2030 đạt \$42,25 (P/E 9,2x, EPS \$4,59, LN \$24,64B vs Base \$15,44B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$27,82:** Cần giá 2030 đạt \$40,73 (P/E 9,2x, EPS \$4,43, LN \$23,75B vs Base \$15,44B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +54% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 28,0%):** Giá hợp lý \$29,72 (+5,8%) - Doanh thu FY27E đi ngang nhẹ -0,5% (\$63,30B) khi Seagen/Vyndaqel bù đắp suy giảm COVID và đầu kỳ LOE; biên EBIT đạt 28,0% (NOPAT \$15,07B sau thuế 15%); EV/NOPAT 14,5x trừ nợ ròng \$49,13B trên 5.699,9M cp.
 - **Tầng 2 - Sốc LOE Ibrance/Xtandi & Cạnh tranh Eliquis EU (EBIT 24,5%):** Giá hợp lý \$21,96 (-21,8%) - Doanh thu trượt -6,0% về \$59,80B và biên EBIT lùi 350 bps về 24,5% (NOPAT \$12,45B) do mất doanh thu thuốc biên cao; EV/NOPAT giữ 14,0x trừ nợ ròng \$49,13B.
 - **Tầng 3 - Thất bại Phase III Béo phì & Cắt giảm Cổ tức (EBIT 21,0%):** Giá hợp lý \$15,72 (-44,0%) - Mất độc quyền diện rộng kèm thất bại lâm sàng kéo doanh thu về \$55,50B (-12,8%) và biên EBIT nén về 21,0% (NOPAT \$9,91B); EV/NOPAT 14,0x trừ nợ ròng \$49,13B.
-- **Bear Case (30%):** \$22,00 (-23,8%) - Áp lực mất độc quyền Eliquis, Ibrance và cạnh tranh Abrysvo khiến doanh thu giảm -3% đến -4%/năm; FCF tụt về \$9 - \$10 tỷ buộc Pfizer cắt giảm hoặc đóng băng cổ tức 6,01%, ép Forward P/E xuống ~7,5x - 8,0x.
-- **Base Case (45%):** \$30,00 (+4,0%) - Doanh thu đi ngang quanh \$62 - \$64 tỷ nhờ Seagen (Padcev, Adcetris) và Litfulo bù đắp suy giảm thuốc cũ; kỷ luật chi phí giữ biên EBIT ~28%, FCF đạt \$12 - \$13 tỷ đủ vừa trả cổ tức vừa giảm nợ chậm; cổ phiếu giữ mức 10x Forward EPS (khớp trung vị \$30,00).
-- **Bull Case (25%):** \$36,00 (+24,7%) - Danh mục ung thư ADC Seagen tăng tốc hai chữ số, Litfulo và pipeline thế hệ mới (kể cả hợp tác AI sinh học) mở khóa tăng trưởng doanh thu dương +3% - +4%, đưa định giá phục hồi về 12x Forward EPS (tiệm cận đỉnh đồng thuận \$37,00).
-- **Weighted EV:** \$29,10 (+0,8%) | **R:R:** 0,17x
+- **Bear Case (30%):** \$22,00 (-20,9%) - Áp lực mất độc quyền Eliquis, Ibrance và cạnh tranh Abrysvo khiến doanh thu giảm -3% đến -4%/năm; FCF tụt về \$9 - \$10 tỷ buộc Pfizer cắt giảm hoặc đóng băng cổ tức 6,01%, ép Forward P/E xuống ~7,5x - 8,0x.
+- **Base Case (45%):** \$30,00 (+7,8%) - Doanh thu đi ngang quanh \$62 - \$64 tỷ nhờ Seagen (Padcev, Adcetris) và Litfulo bù đắp suy giảm thuốc cũ; kỷ luật chi phí giữ biên EBIT ~28%, FCF đạt \$12 - \$13 tỷ đủ vừa trả cổ tức vừa giảm nợ chậm; cổ phiếu giữ mức 10x Forward EPS (khớp trung vị \$30,00).
+- **Bull Case (25%):** \$36,00 (+29,4%) - Danh mục ung thư ADC Seagen tăng tốc hai chữ số, Litfulo và pipeline thế hệ mới (kể cả hợp tác AI sinh học) mở khóa tăng trưởng doanh thu dương +3% - +4%, đưa định giá phục hồi về 12x Forward EPS (tiệm cận đỉnh đồng thuận \$37,00).
+- **Weighted EV:** \$29,10 (+4,6%) | **R:R:** 0,37x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,1/10) & Phản đề Munger
 

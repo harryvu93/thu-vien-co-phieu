@@ -1,6 +1,6 @@
 # Volvo AB (Class B) (VOLVb) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 346,00 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 698,49B SEK | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe tải hạng nặng, Máy xây dựng & Dịch vụ Tài chính Nội bộ (Heavy-Duty Commercial Trucks & Construction Equipment) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** 341,10 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 698,49B SEK | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe tải hạng nặng, Máy xây dựng & Dịch vụ Tài chính Nội bộ (Heavy-Duty Commercial Trucks & Construction Equipment) | **Lynch:** Cyclical
 
 *Nhà sản xuất xe tải hạng nặng và máy xây dựng hàng đầu châu Âu giao dịch tại 343,50 SEK (Forward P/E 13,80x, cổ tức 2,53%) khi doanh thu Q3/2026 hồi phục +8,0% YoY và biên EBIT đạt 12,48%, nhưng vẫn đối mặt chu kỳ cước vận tải toàn cầu, áp lực CapEx điện hóa và khối nợ hợp nhất 269,65 tỷ SEK gắn với mảng tài chính khách hàng VFS.*
 
@@ -85,14 +85,14 @@ Cơ cấu quản trị của AB Volvo mang đậm dấu ấn mô hình Thụy Đ
 - **FY2028E (Base):** Doanh thu 518,57B SEK (+3,7%) | Biên EBIT 11,5% | LN ròng 45,32B SEK | EPS 22,97 SEK | FCF/cp 20,68 SEK
 - **FY2029E (Base):** Doanh thu 535,68B SEK (+3,3%) | Biên EBIT 11,5% | LN ròng 46,82B SEK | EPS 24,09 SEK | FCF/cp 21,68 SEK
 - **FY2030E (Base):** Doanh thu 551,43B SEK (+2,9%) | Biên EBIT 11,5% | LN ròng 48,19B SEK | EPS 25,18 SEK | FCF/cp 22,66 SEK
-- **Định giá Ngược 2030 tại 346,00 SEK:** Cần giá 2030 đạt 506,58 SEK (P/E 13,3x, EPS 37,97 SEK, LN 72,69B SEK vs Base 48,19B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +51% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 341,10 SEK:** Cần giá 2030 đạt 499,40 SEK (P/E 13,3x, EPS 37,44 SEK, LN 71,66B SEK vs Base 48,19B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +49% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chu kỳ Phục hồi (FY27E) (EBIT 11,5%):** Giá hợp lý 357,03 SEK (+3,9%) - Doanh thu đạt 502,00 tỷ SEK (+4,5% nhờ xe tải Bắc Mỹ & châu Âu ổn định), biên EBIT hợp nhất 11,5% tạo lợi nhuận ròng hợp nhất (sau lãi vay & thuế 24%) đạt 44,00 tỷ SEK; bội số P/E 16,5x trên tổng 2.033,45M cp A+B (tính cả VFS trong LN hợp nhất).
 - **Tầng 2 - Hạ nhiệt Cước Vận tải & Trích lập VFS (EBIT 9,5%):** Giá hợp lý 263,59 SEK (-23,3%) - Suy giảm đơn hàng kéo doanh thu về 455,00 tỷ SEK, biên EBIT nén về 9,5% và tăng dự phòng nợ xấu VFS kéo lợi nhuận ròng còn 33,50 tỷ SEK; P/E chu kỳ 16,0x trên 2.033,45M cp A+B.
 - **Tầng 3 - Suy thoái Vận tải Nặng & Thuế quan (EBIT 7,5%):** Giá hợp lý 171,51 SEK (-50,1%) - Suy thoái công nghiệp kép đẩy doanh thu về 410,00 tỷ SEK, biên EBIT lùi về 7,5% và lợi nhuận ròng giảm còn 22,50 tỷ SEK; P/E phòng thủ 15,5x trên 2.033,45M cp A+B.
-- **Bear Case (25%):** 265,00 SEK (-23,4%) - Suy thoái cước vận tải kéo dài tại Bắc Mỹ và châu Âu khiến đơn hàng xe tải mới sụt giảm trở lại, tồn kho 82,27 tỷ SEK buộc hãng phải giảm giá bán và rủi ro nợ xấu tại mảng VFS gia tăng. Biên EBIT nén về 8,5% - 9,0%, đẩy cổ phiếu về dưới vùng đáy 52 tuần.
-- **Base Case (50%):** 365,00 SEK (+5,5%) - Đơn hàng xe tải và máy xây dựng phục hồi vừa phải trong năm 2027 nhờ nhu cầu thay thế đội xe cũ, doanh thu tăng trưởng quanh 4,5%/năm, biên EBIT giữ ổn định ở vùng 11,5% nhờ tỷ trọng dịch vụ hậu mãi cao và FCF cải thiện vào mùa giao hàng Q4. Định giá quanh 14,5x lợi nhuận dự phóng.
-- **Bull Case (25%):** 435,00 SEK (+25,7%) - Chu kỳ mua xe đón đầu tiêu chuẩn khí thải EPA 2027 tại Bắc Mỹ bùng nổ đồng thời thị trường xây dựng và châu Âu tăng tốc mạnh mẽ, giúp công suất nhà máy tối ưu hóa và đẩy biên EBIT trở lại vùng 13,0% - 13,5%, đưa giá tiến gần mức đỉnh mục tiêu 450 SEK của Phố Wall.
-- **Weighted EV:** 357,50 SEK (+3,3%) | **R:R:** 0,23x
+- **Bear Case (25%):** 265,00 SEK (-22,3%) - Suy thoái cước vận tải kéo dài tại Bắc Mỹ và châu Âu khiến đơn hàng xe tải mới sụt giảm trở lại, tồn kho 82,27 tỷ SEK buộc hãng phải giảm giá bán và rủi ro nợ xấu tại mảng VFS gia tăng. Biên EBIT nén về 8,5% - 9,0%, đẩy cổ phiếu về dưới vùng đáy 52 tuần.
+- **Base Case (50%):** 365,00 SEK (+7,0%) - Đơn hàng xe tải và máy xây dựng phục hồi vừa phải trong năm 2027 nhờ nhu cầu thay thế đội xe cũ, doanh thu tăng trưởng quanh 4,5%/năm, biên EBIT giữ ổn định ở vùng 11,5% nhờ tỷ trọng dịch vụ hậu mãi cao và FCF cải thiện vào mùa giao hàng Q4. Định giá quanh 14,5x lợi nhuận dự phóng.
+- **Bull Case (25%):** 435,00 SEK (+27,5%) - Chu kỳ mua xe đón đầu tiêu chuẩn khí thải EPA 2027 tại Bắc Mỹ bùng nổ đồng thời thị trường xây dựng và châu Âu tăng tốc mạnh mẽ, giúp công suất nhà máy tối ưu hóa và đẩy biên EBIT trở lại vùng 13,0% - 13,5%, đưa giá tiến gần mức đỉnh mục tiêu 450 SEK của Phố Wall.
+- **Weighted EV:** 357,50 SEK (+4,8%) | **R:R:** 0,31x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

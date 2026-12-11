@@ -1,6 +1,6 @@
 # Northern Trust Corp. (NTRS) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$168,08 (04/12/2026 17:01 CET) | **Vốn hóa:** \$30,91B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Lưu ký Tổ chức & Quản lý Gia sản Giới Siêu giàu (Global Custody Bank & Wealth Management) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$154,38 (11/12/2026 22:00 CET) | **Vốn hóa:** \$30,91B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Lưu ký Tổ chức & Quản lý Gia sản Giới Siêu giàu (Global Custody Bank & Wealth Management) | **Lynch:** Stalwart
 
 *Định chế lưu ký và quản lý gia sản 137 năm tuổi với \$19,9 nghìn tỷ tài sản lưu ký (AUC/A) và \$2,0 nghìn tỷ AUM vừa công bố Q3/2026 ấn tượng: lợi nhuận ròng vọt +40% YoY lên \$642,9M, ROTCE đạt 20,1%, CET1 tăng lên 12,4% và phê duyệt gói buyback mới \$3,5 tỷ; tuy nhiên thị giá \$170,69 (P/B 2,48x, Forward P/E đi ngang 13,08x) phản ánh phần lớn chu kỳ thuận lợi khi 9/10 quỹ lớn chốt lời nhẹ.*
 
@@ -81,14 +81,14 @@ Theo kỷ luật kiểm toán Section 9 cho phân ngành Trust & Custody Bank, �
 - **FY2028E (Base):** Doanh thu \$10,14B (+4,0%) | Biên EBIT 33,0% | LN ròng \$2,59B | EPS \$13,90 | FCF/cp \$12,51
 - **FY2029E (Base):** Doanh thu \$10,49B (+3,5%) | Biên EBIT 33,0% | LN ròng \$2,68B | EPS \$14,17 | FCF/cp \$12,76
 - **FY2030E (Base):** Doanh thu \$10,81B (+3,1%) | Biên EBIT 33,0% | LN ròng \$2,77B | EPS \$14,39 | FCF/cp \$12,95
-- **Định giá Ngược 2030 tại \$168,08:** Cần giá 2030 đạt \$246,09 (P/E 12,0x, EPS \$20,58, LN \$3,95B vs Base \$2,77B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$154,38:** Cần giá 2030 đạt \$226,03 (P/E 12,0x, EPS \$18,90, LN \$3,63B vs Base \$2,77B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +31% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (2027E Base Normalized) (EBIT 33,0%):** Giá hợp lý \$179,91 (+5,4%) - Doanh thu 2027E đạt \$9,80B (+5,0% từ nền TTM); biên hoạt động chuẩn hóa về 33,0% khi NII dịu lại (thuế 22,5%, NOPAT \$2,51B); P/E mục tiêu 13,0x trên 181,1M CP (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Hạ Lãi suất Nhanh & Thu hẹp NIM (EBIT 29,0%):** Giá hợp lý \$135,52 (-20,6%) - Fed cắt lãi suất sâu kéo NII giảm mạnh, doanh thu lùi về \$9,10B (-2,5%); đòn bẩy chi phí công nghệ nén biên hoạt động về 29,0% (NOPAT \$2,05B); bội số nén về 12,0x.
 - **Tầng 3 - Thị trường Gấu (-20% AUC/A) + Hạ Lãi suất Khẩn cấp (EBIT 24,0%):** Giá hợp lý \$89,51 (-47,6%) - Cú sốc kép đánh vào cả phí AUC/A và NII: doanh thu giảm về \$8,30B (-11,0%); biên hoạt động co về 24,0% (NOPAT \$1,54B); bội số phòng thủ 10,5x.
-- **Bear Case (25%):** \$140,00 (-16,7%) - Fed cắt giảm lãi suất nhanh hơn dự kiến làm NIM và NII co hẹp mạnh, kết hợp nhịp điều chỉnh -15% trên thị trường cổ phiếu/trái phiếu kéo giảm phí quản trị AUC/AUA; chi phí công nghệ/nhân sự đẩy Efficiency Ratio tăng nhẹ làm biên hoạt động lùi về 29%; thị trường nén bội số về ~11,5x P/E (P/B ~1,9x).
-- **Base Case (50%):** \$180,00 (+7,1%) - Thị trường tài sản toàn cầu duy trì ổn định giúp phí ủy thác và quản lý tài sản tăng +5% - +6%/năm, bù đắp phần nào việc NII bình thường hóa khi lãi suất hạ dần; kiểm soát chi phí giữ biên hoạt động quanh 33% và lực mua lại cổ phiếu quỹ duy trì EPS ổn định ở bội số ~13,5x (khớp trung vị \$180,00 và trung bình \$180,75 của Phố Wall).
-- **Bull Case (25%):** \$205,00 (+22,0%) - Lãi suất duy trì ở mức có lợi cho NIM lâu hơn kỳ vọng trong khi dòng tiền ròng vào phân khúc Wealth Management siêu giàu và thị trường vốn bùng nổ kéo doanh thu tăng +8% - +10%/năm; đòn bẩy hoạt động giữ ROE >= 19% và tái định giá cổ phiếu lên ~15x P/E (vượt đỉnh mục tiêu \$194).
-- **Weighted EV:** \$176,25 (+4,9%) | **R:R:** 0,42x
+- **Bear Case (25%):** \$140,00 (-9,3%) - Fed cắt giảm lãi suất nhanh hơn dự kiến làm NIM và NII co hẹp mạnh, kết hợp nhịp điều chỉnh -15% trên thị trường cổ phiếu/trái phiếu kéo giảm phí quản trị AUC/AUA; chi phí công nghệ/nhân sự đẩy Efficiency Ratio tăng nhẹ làm biên hoạt động lùi về 29%; thị trường nén bội số về ~11,5x P/E (P/B ~1,9x).
+- **Base Case (50%):** \$180,00 (+16,6%) - Thị trường tài sản toàn cầu duy trì ổn định giúp phí ủy thác và quản lý tài sản tăng +5% - +6%/năm, bù đắp phần nào việc NII bình thường hóa khi lãi suất hạ dần; kiểm soát chi phí giữ biên hoạt động quanh 33% và lực mua lại cổ phiếu quỹ duy trì EPS ổn định ở bội số ~13,5x (khớp trung vị \$180,00 và trung bình \$180,75 của Phố Wall).
+- **Bull Case (25%):** \$205,00 (+32,8%) - Lãi suất duy trì ở mức có lợi cho NIM lâu hơn kỳ vọng trong khi dòng tiền ròng vào phân khúc Wealth Management siêu giàu và thị trường vốn bùng nổ kéo doanh thu tăng +8% - +10%/năm; đòn bẩy hoạt động giữ ROE >= 19% và tái định giá cổ phiếu lên ~15x P/E (vượt đỉnh mục tiêu \$194).
+- **Weighted EV:** \$176,25 (+14,2%) | **R:R:** 1,78x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

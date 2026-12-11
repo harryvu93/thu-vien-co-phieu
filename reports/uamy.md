@@ -1,6 +1,6 @@
 # United States Antimony (UAMY) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$2,42 (04/12/2026 17:01 CET) | **Vốn hóa:** \$390,5M | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Antimony & Khoáng sản công nghiệp nhỏ (Zeolite) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$2,02 (11/12/2026 22:00 CET) | **Vốn hóa:** \$390,5M | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Antimony & Khoáng sản công nghiệp nhỏ (Zeolite) | **Lynch:** Turnaround
 
 *Nhà luyện kim antimon và khai thác zeolite quy mô siêu nhỏ tại Bắc Mỹ (100 nhân sự) hưởng lợi từ hợp đồng độc quyền 5 năm tới \$245M với Cơ quan Hậu cần Quốc phòng Mỹ (DLA - đóng góp \$5,1M trong Q3/2026), nhưng vẫn lỗ hoạt động -\$5,98M (-\$9,53M lỗ ròng Q3), đốt -\$56,5M FCF TTM, tồn kho phình to \$28,1M và giá cổ phiếu đã rơi -79% từ đỉnh \$12,64 xuống \$2,615 trước áp lực pha loãng ATM.*
 
@@ -81,14 +81,14 @@ Ban lãnh đạo có độ tuổi rất cao trên tổng quy mô chỉ 100 nhân
 - **FY2028E (Base):** Doanh thu \$64,2M (+11,8%) | Biên EBIT 8,0% | LN ròng \$4,1M | EPS \$0,026 | FCF/cp \$0,024
 - **FY2029E (Base):** Doanh thu \$69,8M (+8,7%) | Biên EBIT 8,0% | LN ròng \$4,4M | EPS \$0,028 | FCF/cp \$0,025
 - **FY2030E (Base):** Doanh thu \$73,9M (+5,9%) | Biên EBIT 8,0% | LN ròng \$4,7M | EPS \$0,029 | FCF/cp \$0,027
-- **Định giá Ngược 2030 tại \$2,42:** Cần giá 2030 đạt \$3,54 (P/E 16,6x, EPS \$0,214, LN \$33,8M vs Base \$4,7M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +624% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$2,02:** Cần giá 2030 đạt \$2,96 (P/E 16,6x, EPS \$0,179, LN \$28,3M vs Base \$4,7M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +506% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hợp đồng DLA (FY27E) (EBIT 6,0%):** Giá hợp lý \$2,37 (-9,4%) - Doanh thu mở rộng lên \$55,0M (+45% vs TTM) nhờ giao hàng DLA đều đặn và Zeolite tăng trưởng; kiểm soát chi phí giúp biên EBIT chạm +6,0%; bội số nén về 5,8x EV/Doanh thu + \$34,5M tiền mặt ròng TTM trên 149,33M CP.
 - **Tầng 2 - Giá Antimon Hạ nhiệt & Chậm Nghiệm thu DLA (EBIT -12,0%):** Giá hợp lý \$1,02 (-61,0%) - Doanh thu chỉ đạt \$42,0M, chi phí cố định và thăm dò giữ biên EBIT âm -12,0%; bội số tái định giá về 3,2x EV/Doanh thu (mặt bằng chế biến khoáng sản nhỏ) + \$18,0M tiền mặt ròng (giảm do đốt OCF).
 - **Tầng 3 - Trung Quốc Nới Xuất khẩu & Pha loãng lên 180M Cổ phiếu (EBIT -30,0%):** Giá hợp lý \$0,41 (-84,3%) - Giá antimon toàn cầu sụp đổ kéo doanh thu về \$32,0M, biên EBIT -30,0%, công ty buộc phát hành cổ phiếu pha loãng lên 180M CP; định giá nén về 2,0x EV/Doanh thu + \$10,0M tiền mặt.
-- **Bear Case (35%):** \$1,35 (-44,1%) - Giá antimony hạ nhiệt khi nguồn cung thay thế hoặc chính sách xuất khẩu của Trung Quốc nới lỏng; UAMY gặp khó khi giải phóng 28,1 triệu USD tồn kho ở biên gộp cao và buộc phải phát hành thêm cổ phiếu pha loãng trong năm 2027.
-- **Base Case (45%):** \$2,45 (+1,4%) - Doanh thu mở rộng lên 50-60 triệu USD/năm và biên gộp ổn định quanh 30%-35%, giúp lỗ hoạt động thu hẹp dần, nhưng chi phí SG&A và vốn lưu động tiếp tục giữ FCF quanh mức âm/hòa vốn và ép EV/Sales nén về vùng 5,5x-6,0x.
-- **Bull Case (20%):** \$4,80 (+98,8%) - Nguồn cung antimony toàn cầu thiếu hụt nghiêm trọng kết hợp hợp đồng dự trữ chiến lược quy mô lớn từ Bộ Quốc phòng Mỹ giúp doanh thu bứt phá lên 75-90 triệu USD/năm với biên EBITDA dương 15%-20%.
-- **Weighted EV:** \$2,54 (+5,2%) | **R:R:** 0,03x
+- **Bear Case (35%):** \$1,35 (-33,2%) - Giá antimony hạ nhiệt khi nguồn cung thay thế hoặc chính sách xuất khẩu của Trung Quốc nới lỏng; UAMY gặp khó khi giải phóng 28,1 triệu USD tồn kho ở biên gộp cao và buộc phải phát hành thêm cổ phiếu pha loãng trong năm 2027.
+- **Base Case (45%):** \$2,45 (+21,3%) - Doanh thu mở rộng lên 50-60 triệu USD/năm và biên gộp ổn định quanh 30%-35%, giúp lỗ hoạt động thu hẹp dần, nhưng chi phí SG&A và vốn lưu động tiếp tục giữ FCF quanh mức âm/hòa vốn và ép EV/Sales nén về vùng 5,5x-6,0x.
+- **Bull Case (20%):** \$4,80 (+137,6%) - Nguồn cung antimony toàn cầu thiếu hụt nghiêm trọng kết hợp hợp đồng dự trữ chiến lược quy mô lớn từ Bộ Quốc phòng Mỹ giúp doanh thu bứt phá lên 75-90 triệu USD/năm với biên EBITDA dương 15%-20%.
+- **Weighted EV:** \$2,54 (+25,7%) | **R:R:** 0,64x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (4,1/10) & Phản đề Munger
 

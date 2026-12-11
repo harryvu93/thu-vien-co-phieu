@@ -1,6 +1,6 @@
 # Wells Fargo & Co. (WFC) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$81,14 (04/12/2026 17:01 CET) | **Vốn hóa:** \$242,78B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Nội địa Mỹ (US Retail, Commercial, Wealth & Expanding CIB) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$75,61 (11/12/2026 22:03 CET) | **Vốn hóa:** \$242,78B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Nội địa Mỹ (US Retail, Commercial, Wealth & Expanding CIB) | **Lynch:** Stalwart
 
 *Ngân hàng tiền tệ có ROE dẫn đầu nhóm đạt 12,91% và ROA 1,08% nhờ kỷ luật chi phí và mua cổ phiếu quỹ mạnh mẽ dưới thời Charlie Scharf, nhưng định giá đã tái lập lên 1,53x P/B trong khi doanh thu TTM gần như đi ngang (+0,4% YoY) và còn rủi ro từ danh mục bất động sản thương mại CRE.*
 
@@ -82,14 +82,14 @@ Với việc Fed gỡ bỏ lệnh giới hạn tài sản \$1,95 nghìn tỷ (As
 - **FY2028E (Base):** Doanh thu \$87,32B (+2,5%) | Biên EBIT 32,9% | LN ròng \$23,27B | EPS \$7,52 | FCF/cp \$6,77
 - **FY2029E (Base):** Doanh thu \$89,50B (+2,5%) | Biên EBIT 32,9% | LN ròng \$23,85B | EPS \$7,60 | FCF/cp \$6,84
 - **FY2030E (Base):** Doanh thu \$91,74B (+2,5%) | Biên EBIT 32,9% | LN ròng \$24,45B | EPS \$7,67 | FCF/cp \$6,91
-- **Định giá Ngược 2030 tại \$81,14:** Cần giá 2030 đạt \$118,80 (P/E 10,3x, EPS \$11,53, LN \$36,73B vs Base \$24,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$75,61:** Cần giá 2030 đạt \$110,70 (P/E 10,3x, EPS \$10,74, LN \$34,23B vs Base \$24,45B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +40% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 32,9%):** Giá hợp lý \$89,24 (+10,3%) - Doanh thu 2027E tăng +2,5% lên \$85,19B nhờ NII (~\$50B+ năm) và CIB/WIM mở rộng hậu Asset Cap; biên EBIT giữ 32,9% (NOPAT \$22,70B); bội số 11,8x trên 3.001,9M cp (Net Cash = \$0,0B).
 - **Tầng 2 - Sốc Dự phòng CRE Văn phòng & NIM Co hẹp (EBIT 28,0%):** Giá hợp lý \$61,20 (-24,3%) - Tổn thất CRE văn phòng buộc tăng dự phòng và NIM lùi về 2,25% kéo doanh thu về \$81,00B (-2,5%); biên EBIT co về 28,0% (NOPAT \$18,37B); bội số nén về 10,0x (~1,15x P/B).
 - **Tầng 3 - Suy thoái Tín dụng Nội địa Mỹ & Nén P/B (EBIT 22,0%):** Giá hợp lý \$40,60 (-49,8%) - Suy thoái nội địa Mỹ đẩy NCOs tăng mạnh và phí CIB suy giảm, kéo doanh thu về \$76,00B (-8,6%); biên EBIT về 22,0% (NOPAT \$13,54B); bội số phòng thủ 9,0x (~0,80x P/B).
-- **Bear Case (25%):** \$66,00 (-18,7%) - Tổn thất trên danh mục cho vay bất động sản thương mại (CRE văn phòng) và nợ xấu tiêu dùng tăng mạnh buộc WFC tăng trích lập dự phòng, trong khi doanh thu tiếp tục đi ngang và NIM hạ nhiệt; ROE lùi về ~10,5% và bội số P/B co lại về ~1,20x (~8,8x EPS).
-- **Base Case (50%):** \$90,00 (+10,9%) - Doanh thu dần phục hồi lên mức tăng trưởng 2% - 3%/năm nhờ đóng góp phí từ mảng CIB và Wealth, hiệu quả vận hành duy trì ROE quanh ~13% và chương trình mua cổ phiếu quỹ giảm ~4% - 5% lượng cổ phiếu mỗi năm; cổ phiếu giao dịch tại ~11,2x Forward EPS (~1,65x P/B).
-- **Bull Case (25%):** \$106,00 (+30,6%) - Tăng trưởng tín dụng thương mại và thị phần CIB bứt tốc mạnh mẽ trong môi trường kinh tế Mỹ hạ cánh mềm, giúp doanh thu tăng > 5%/năm và ROE vươn lên 14,5% - 15,0%; thị trường nâng định giá lên ~13,0x Forward EPS (~1,9x P/B), sát mục tiêu cao \$108 của Phố Wall.
-- **Weighted EV:** \$88,00 (+8,5%) | **R:R:** 0,59x
+- **Bear Case (25%):** \$66,00 (-12,7%) - Tổn thất trên danh mục cho vay bất động sản thương mại (CRE văn phòng) và nợ xấu tiêu dùng tăng mạnh buộc WFC tăng trích lập dự phòng, trong khi doanh thu tiếp tục đi ngang và NIM hạ nhiệt; ROE lùi về ~10,5% và bội số P/B co lại về ~1,20x (~8,8x EPS).
+- **Base Case (50%):** \$90,00 (+19,0%) - Doanh thu dần phục hồi lên mức tăng trưởng 2% - 3%/năm nhờ đóng góp phí từ mảng CIB và Wealth, hiệu quả vận hành duy trì ROE quanh ~13% và chương trình mua cổ phiếu quỹ giảm ~4% - 5% lượng cổ phiếu mỗi năm; cổ phiếu giao dịch tại ~11,2x Forward EPS (~1,65x P/B).
+- **Bull Case (25%):** \$106,00 (+40,2%) - Tăng trưởng tín dụng thương mại và thị phần CIB bứt tốc mạnh mẽ trong môi trường kinh tế Mỹ hạ cánh mềm, giúp doanh thu tăng > 5%/năm và ROE vươn lên 14,5% - 15,0%; thị trường nâng định giá lên ~13,0x Forward EPS (~1,9x P/B), sát mục tiêu cao \$108 của Phố Wall.
+- **Weighted EV:** \$88,00 (+16,4%) | **R:R:** 1,50x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Costco Wholesale (COST) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$1.114,06 (04/12/2026 17:01 CET) | **Vốn hóa:** \$487,32B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Kho bán buôn hội viên (Membership Warehouse Club) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$1.048,88 (11/12/2026 22:00 CET) | **Vốn hóa:** \$487,32B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Kho bán buôn hội viên (Membership Warehouse Club) | **Lynch:** Stalwart
 
 *Cỗ máy thu phí hội viên đạt \$5,91 tỷ doanh thu phí trong FY26 (tỷ lệ gia hạn Bắc Mỹ 92,9%), quay vòng tồn kho ~14,1 lần/năm và vừa tuyên bố cổ tức đặc biệt \$30,00/cp (~\$13,3 tỷ) vào tháng 11/2026, nhưng P/E trượt 52,97x (\$1.099,72) không còn biên an toàn.*
 
@@ -82,14 +82,14 @@ Phân ngành Kho bán buôn hội viên (Membership Warehouse Club) vận hành 
 - **FY2028E (Base):** Doanh thu \$346,48B (+6,4%) | Biên EBIT 8,9% | LN ròng \$22,97B | EPS \$51,84 | FCF/cp \$46,66
 - **FY2029E (Base):** Doanh thu \$364,92B (+5,3%) | Biên EBIT 11,4% | LN ròng \$30,99B | EPS \$69,94 | FCF/cp \$62,95
 - **FY2030E (Base):** Doanh thu \$380,85B (+4,4%) | Biên EBIT 13,9% | LN ròng \$39,44B | EPS \$89,00 | FCF/cp \$80,10
-- **Định giá Ngược 2030 tại \$1.114,06:** Cần giá 2030 đạt \$1.631,10 (P/E 35,0x, EPS \$46,66, LN \$20,67B vs Base \$39,44B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 52% mức dự phóng Base Case (\$39,44B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$1.048,88:** Cần giá 2030 đạt \$1.535,67 (P/E 35,0x, EPS \$43,93, LN \$19,47B vs Base \$39,44B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 49% mức dự phóng Base Case (\$39,44B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E theo Target P/E 38x) (EBIT 3,9%):** Giá hợp lý \$844,62 (-23,2%) - Doanh thu FY27E tăng +8,5% lên \$328,92B, biên EBIT 3,9% (NOPAT \$9,56B); áp dụng bội số mục tiêu 38,0x (giảm từ 53x hiện tại) cộng tiền mặt ròng \$11,12B trên 443,13M cp.
 - **Tầng 2 - Sốc Thuế quan Non-Food & Comps Hạ nhiệt (EBIT 3,2%):** Giá hợp lý \$509,29 (-53,7%) - Lạm phát thực phẩm tắt dần và thuế quan ép doanh thu đi ngang \$300,00B, biên EBIT co về 3,2% (NOPAT \$7,15B); thị trường định giá lại về 30,0x cộng \$11,12B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng & Chi tiêu Non-Food Đóng băng (EBIT 2,6%):** Giá hợp lý \$324,08 (-70,5%) - Suy thoái kéo doanh thu lùi -6% về \$285,00B, biên EBIT nén về 2,6% (NOPAT \$5,52B) do cắt giảm giá mạnh giữ khách; bội số lùi về 24,0x cộng \$11,12B tiền mặt ròng.
-- **Bear Case (30%):** \$820,00 (-26,4%) - Tăng trưởng doanh số cửa hàng hiện hữu (comps) hạ nhiệt từ 8%-10% về 4%-5% khi lạm phát thực phẩm giảm tốc và tiêu dùng non-food suy yếu; thị trường tái định giá bội số từ 44x forward P/E về vùng 31x-32x hợp lý hơn.
-- **Base Case (50%):** \$1.115,00 (+0,1%) - Doanh thu tăng trưởng 8,0%-9,0%/năm nhờ 25-30 kho mở mới và sức hút Kirkland Signature; biên EBIT nhích nhẹ lên 3,9%-4,0% nhờ phí hội viên; tuy nhiên hệ số P/E nén dần về ~40x khiến giá cổ phiếu chỉ đi ngang/tăng nhẹ quanh mục tiêu Phố Wall (\$1.095,50).
-- **Bull Case (20%):** \$1.310,00 (+17,6%) - Mở rộng kho quốc tế (Châu Á, Châu Âu) và thương mại điện tử tăng tốc giúp doanh thu tăng >10%/năm, EPS tăng ~15%/năm và thị trường tiếp tục trả bội số khan hiếm 45x+ P/E (sát đỉnh dự báo Phố Wall \$1.315).
-- **Weighted EV:** \$1.065,50 (-4,4%) | **R:R:** 0,00x
+- **Bear Case (30%):** \$820,00 (-21,8%) - Tăng trưởng doanh số cửa hàng hiện hữu (comps) hạ nhiệt từ 8%-10% về 4%-5% khi lạm phát thực phẩm giảm tốc và tiêu dùng non-food suy yếu; thị trường tái định giá bội số từ 44x forward P/E về vùng 31x-32x hợp lý hơn.
+- **Base Case (50%):** \$1.115,00 (+6,3%) - Doanh thu tăng trưởng 8,0%-9,0%/năm nhờ 25-30 kho mở mới và sức hút Kirkland Signature; biên EBIT nhích nhẹ lên 3,9%-4,0% nhờ phí hội viên; tuy nhiên hệ số P/E nén dần về ~40x khiến giá cổ phiếu chỉ đi ngang/tăng nhẹ quanh mục tiêu Phố Wall (\$1.095,50).
+- **Bull Case (20%):** \$1.310,00 (+24,9%) - Mở rộng kho quốc tế (Châu Á, Châu Âu) và thương mại điện tử tăng tốc giúp doanh thu tăng >10%/năm, EPS tăng ~15%/năm và thị trường tiếp tục trả bội số khan hiếm 45x+ P/E (sát đỉnh dự báo Phố Wall \$1.315).
+- **Weighted EV:** \$1.065,50 (+1,6%) | **R:R:** 0,29x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

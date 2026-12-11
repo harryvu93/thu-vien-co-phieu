@@ -1,6 +1,6 @@
 # Citigroup Inc. (C) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$116,38 (04/12/2026 17:01 CET) | **Vốn hóa:** \$195,22B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank - Services/TTS, Markets, Banking & US Personal Banking) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$107,68 (11/12/2026 22:03 CET) | **Vốn hóa:** \$195,22B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank - Services/TTS, Markets, Banking & US Personal Banking) | **Lynch:** Turnaround
 
 *Câu chuyện tái cấu trúc quy mô lớn nhất Phố Wall giao dịch tại 1,02x P/B và 8,97x Forward P/E: Q3/2026 ghi nhận doanh thu tốt nhất thập kỷ (\$23,84 tỷ, +8% YoY) và ROTCE bật lên 11,5% nhờ viên ngọc Services (ROTCE 31,2%) cùng Markets, nhưng vẫn chịu áp lực từ sự cố tính sai \$35B RWA tại Anh và rủi ro thẻ tín dụng tiêu dùng Mỹ.*
 
@@ -83,14 +83,14 @@ Trong phân ngành Ngân hàng Tiền tệ Toàn cầu (Global Money Center Bank
 - **FY2028E (Base):** Doanh thu \$91,14B (+4,3%) | Biên EBIT 32,0% | LN ròng \$22,46B | EPS \$13,17 | FCF/cp \$11,85
 - **FY2029E (Base):** Doanh thu \$94,51B (+3,7%) | Biên EBIT 32,0% | LN ròng \$23,29B | EPS \$13,45 | FCF/cp \$12,11
 - **FY2030E (Base):** Doanh thu \$97,50B (+3,2%) | Biên EBIT 32,0% | LN ròng \$24,02B | EPS \$13,67 | FCF/cp \$12,31
-- **Định giá Ngược 2030 tại \$116,38:** Cần giá 2030 đạt \$170,39 (P/E 9,2x, EPS \$18,52, LN \$32,54B vs Base \$24,02B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$107,68:** Cần giá 2030 đạt \$157,65 (P/E 9,2x, EPS \$17,14, LN \$30,10B vs Base \$24,02B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +25% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 32,0%):** Giá hợp lý \$148,55 (+27,6%) - Doanh thu TTM \$83,30B tăng trưởng +5,5%/năm nhờ Services & Banking, biên EBIT chuẩn hóa 32,0%, thuế 23%, P/E mục tiêu 10,0x, WACC 10,0% (net_cash_b=0,0 theo chuẩn Ngân hàng).
 - **Tầng 2 - Bình thường hóa Thẻ Tín dụng & Chi phí Tuân thủ (-16% EBIT) (EBIT 27,0%):** Giá hợp lý \$96,13 (-17,4%) - Doanh thu chậm lại về \$80,00B (+3,0% CAGR) do Markets hạ nhiệt, dự phòng thẻ USPB và chi phí Consent Orders kéo biên EBIT về 27,0%, P/E nén 8,5x, WACC 11,0%.
 - **Tầng 3 - Suy thoái Tiêu dùng Mỹ & Phạt Pháp lý (-31% EBIT) (EBIT 22,0%):** Giá hợp lý \$62,32 (-46,5%) - Thất nghiệp Mỹ tăng mạnh đẩy NCO thẻ USPB vọt lên >5%, doanh thu lùi về \$76,00B (+1,0% CAGR), biên EBIT giảm về 22,0%, P/E phòng thủ 7,5x, WACC 12,0%.
-- **Bear Case (25%):** \$95,00 (-18,4%) - Kinh tế Mỹ hạ nhiệt khiến tỷ lệ xóa nợ ròng thẻ tín dụng (USPB NCOs) tăng vọt, doanh thu Markets sụt giảm sau chu kỳ biến động cao và chi phí khắc phục Consent Orders kéo dài; ROE tụt về ~7,5% và P/B bị chiết khấu trở lại mức ~0,82x.
-- **Base Case (50%):** \$135,00 (+16,0%) - Mảng Services tiếp tục tăng trưởng ổn định, mảng Banking gia tăng thị phần dưới thời Viswas Raghavan và kỷ luật cắt giảm chi phí giúp ROE hợp nhất nhích lên ~10,5%; cổ phiếu tái định giá lên ~10,0x Forward EPS (tương đương ~1,16x P/B).
-- **Bull Case (25%):** \$162,00 (+39,2%) - Hoàn tất tách/IPO Banamex giải phóng vốn thặng dư CET1 cho buyback tăng tốc, cơ quan quản lý dỡ bỏ các lệnh giám sát trọng yếu giúp giảm mạnh chi phí tuân thủ, đưa ROE lên 11,5% - 12,0% và mở khóa bội số ~1,38x P/B (~11,5x EPS), tiệm cận vùng mục tiêu cao của Phố Wall.
-- **Weighted EV:** \$131,75 (+13,2%) | **R:R:** 0,87x
+- **Bear Case (25%):** \$95,00 (-11,8%) - Kinh tế Mỹ hạ nhiệt khiến tỷ lệ xóa nợ ròng thẻ tín dụng (USPB NCOs) tăng vọt, doanh thu Markets sụt giảm sau chu kỳ biến động cao và chi phí khắc phục Consent Orders kéo dài; ROE tụt về ~7,5% và P/B bị chiết khấu trở lại mức ~0,82x.
+- **Base Case (50%):** \$135,00 (+25,4%) - Mảng Services tiếp tục tăng trưởng ổn định, mảng Banking gia tăng thị phần dưới thời Viswas Raghavan và kỷ luật cắt giảm chi phí giúp ROE hợp nhất nhích lên ~10,5%; cổ phiếu tái định giá lên ~10,0x Forward EPS (tương đương ~1,16x P/B).
+- **Bull Case (25%):** \$162,00 (+50,4%) - Hoàn tất tách/IPO Banamex giải phóng vốn thặng dư CET1 cho buyback tăng tốc, cơ quan quản lý dỡ bỏ các lệnh giám sát trọng yếu giúp giảm mạnh chi phí tuân thủ, đưa ROE lên 11,5% - 12,0% và mở khóa bội số ~1,38x P/B (~11,5x EPS), tiệm cận vùng mục tiêu cao của Phố Wall.
+- **Weighted EV:** \$131,75 (+22,4%) | **R:R:** 2,15x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

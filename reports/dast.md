@@ -1,6 +1,6 @@
 # Dassault Systèmes (DAST) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €23,41 (04/12/2026 16:46 CET) | **Vốn hóa:** 30,41B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Phần mềm PLM, Thiết kế 3D, Mô phỏng Virtual Twins & Khoa học Sự sống SaaS (Industrial PLM & Aerospace/Defense Software) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** €22,52 (11/12/2026 17:39 CET) | **Vốn hóa:** 30,41B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Phần mềm PLM, Thiết kế 3D, Mô phỏng Virtual Twins & Khoa học Sự sống SaaS (Industrial PLM & Aerospace/Defense Software) | **Lynch:** Stalwart
 
 *Chuẩn mực toàn cầu về phần mềm thiết kế 3D, mô phỏng kỹ thuật và quản lý vòng đời sản phẩm cho ngành hàng không - quốc phòng - công nghiệp (CATIA, SOLIDWORKS, 3DEXPERIENCE) đang giao dịch tại €23,14 (Forward P/E 15,95x, EV/EBITDA 16,17x) với biên gộp 84,2%, tiền mặt ròng +€1,05 tỷ và 49,05% sở hữu gia đình Dassault; sau khi hoàn tất mua ArisGlobal (tới \$2 tỷ) và công bố mục tiêu AI 2029 (>€8 tỷ doanh thu) tại CMD 11/2026.*
 
@@ -83,14 +83,14 @@ Cấu trúc quản trị của Dassault Systèmes tiêu biểu cho mô hình 'Ow
 - **FY2028E (Base):** Doanh thu 7,05B EUR (+5,4%) | Biên EBIT 24,5% | LN ròng 1,37B EUR | EPS €1,08 | FCF/cp €0,969
 - **FY2029E (Base):** Doanh thu 7,38B EUR (+4,6%) | Biên EBIT 24,5% | LN ròng 1,44B EUR | EPS €1,14 | FCF/cp €1,03
 - **FY2030E (Base):** Doanh thu 7,66B EUR (+3,9%) | Biên EBIT 24,5% | LN ròng 1,49B EUR | EPS €1,21 | FCF/cp €1,09
-- **Định giá Ngược 2030 tại €23,41:** Cần giá 2030 đạt €34,27 (P/E 19,3x, EPS €1,77, LN 2,19B EUR vs Base 1,49B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +47% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €22,52:** Cần giá 2030 đạt €32,97 (P/E 19,3x, EPS €1,71, LN 2,11B EUR vs Base 1,49B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +41% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Tăng tốc lên ~€6,80B) (EBIT 25,0%):** Giá hợp lý €25,48 (+10,1%) - Doanh thu FY27E đạt €6,80 tỷ (hợp nhất ArisGlobal + tăng trưởng hữu cơ ~5%); biên EBIT GAAP chuẩn hóa 25,0% (thuế 20,5%, NOPAT €1,35B); EV/NOPAT 24,0x cộng €1,05B tiền ròng Q3 trên 1.314,25M cp.
 - **Tầng 2 - Sốc Ô tô Châu Âu & Trì trệ Medidata/ArisGlobal (EBIT 22,0%):** Giá hợp lý €18,41 (-20,5%) - Chi tiêu R&D công nghiệp đóng băng giữ doanh thu quanh €6,30 tỷ; chi phí tích hợp ArisGlobal và AI nén biên EBIT GAAP về 22,0% (NOPAT €1,10B); bội số lùi về 21,0x cộng €1,05B tiền ròng.
 - **Tầng 3 - Suy thoái SaaS Công nghiệp & Suy giảm Goodwill (EBIT 19,0%):** Giá hợp lý €12,80 (-44,7%) - Khách hàng cắt giảm số lượng seat thuê bao kéo doanh thu về €5,80 tỷ; đòn bẩy hoạt động ép biên EBIT GAAP xuống 19,0% (NOPAT €0,88B); bội số phòng thủ 18,0x cộng €1,05B tiền ròng.
-- **Bear Case (25%):** €17,00 (-27,4%) - Ngành ô tô châu Âu kéo dài suy thoái, tích hợp ArisGlobal phát sinh ma sát và Medidata tiếp tục mất thị phần về tay Veeva Systems khiến tăng trưởng doanh thu tụt về dưới 3%/năm; chi phí AI và khấu hao M&A kéo biên EBIT GAAP về 21%. Thị trường ép giá về mục tiêu thấp €17,00 (sát đáy 52W €15,83).
-- **Base Case (50%):** €25,50 (+8,9%) - 3DEXPERIENCE Cloud giữ nhịp +20% - +30%/năm, Mainstream giữ +7% - +8% và Medidata/ArisGlobal ổn định tăng nhẹ giúp doanh thu hợp nhất tăng 7,0%/năm hướng về lộ trình 2029; biên EBIT GAAP giữ vững quanh 24,5% - 25,5%. Bội số duy trì ~21x GAAP (~17x Non-IFRS), khớp sát mục tiêu TB €25,51 của 19 chuyên gia.
-- **Bull Case (25%):** €32,00 (+36,7%) - Nhu cầu AI 'Generation 7' (Virtual Companions tính phí theo mức sử dụng) bùng nổ trong hàng không - quốc phòng và Medidata/ArisGlobal quay lại tăng trưởng hai chữ số đúng lộ trình CMD 2029 (>€8B); đòn bẩy hoạt động đẩy biên EBIT GAAP vượt 27% và định giá bật lên €32,00 (sát mục tiêu cao €33,35).
-- **Weighted EV:** €25,00 (+6,8%) | **R:R:** 0,33x
+- **Bear Case (25%):** €17,00 (-24,5%) - Ngành ô tô châu Âu kéo dài suy thoái, tích hợp ArisGlobal phát sinh ma sát và Medidata tiếp tục mất thị phần về tay Veeva Systems khiến tăng trưởng doanh thu tụt về dưới 3%/năm; chi phí AI và khấu hao M&A kéo biên EBIT GAAP về 21%. Thị trường ép giá về mục tiêu thấp €17,00 (sát đáy 52W €15,83).
+- **Base Case (50%):** €25,50 (+13,2%) - 3DEXPERIENCE Cloud giữ nhịp +20% - +30%/năm, Mainstream giữ +7% - +8% và Medidata/ArisGlobal ổn định tăng nhẹ giúp doanh thu hợp nhất tăng 7,0%/năm hướng về lộ trình 2029; biên EBIT GAAP giữ vững quanh 24,5% - 25,5%. Bội số duy trì ~21x GAAP (~17x Non-IFRS), khớp sát mục tiêu TB €25,51 của 19 chuyên gia.
+- **Bull Case (25%):** €32,00 (+42,1%) - Nhu cầu AI 'Generation 7' (Virtual Companions tính phí theo mức sử dụng) bùng nổ trong hàng không - quốc phòng và Medidata/ArisGlobal quay lại tăng trưởng hai chữ số đúng lộ trình CMD 2029 (>€8B); đòn bẩy hoạt động đẩy biên EBIT GAAP vượt 27% và định giá bật lên €32,00 (sát mục tiêu cao €33,35).
+- **Weighted EV:** €25,00 (+11,0%) | **R:R:** 0,54x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

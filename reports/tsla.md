@@ -1,6 +1,6 @@
 # Tesla Inc. (TSLA) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$411,25 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,69T | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe điện (EV), Lưu trữ năng lượng (Megapack) & Trí tuệ nhân tạo vật lý (Robotaxi / Optimus) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$349,17 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,69T | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Xe điện (EV), Lưu trữ năng lượng (Megapack) & Trí tuệ nhân tạo vật lý (Robotaxi / Optimus) | **Lynch:** Fast Grower
 
 *Dẫn đầu hệ sinh thái xe điện và tăng trưởng bùng nổ mảng lưu trữ năng lượng Megapack, nhưng định giá P/E 469,6x và FCF bị nén bởi CapEx AI khiến toàn bộ vốn hóa đặt cược vào thực thi Robotaxi và Optimus.*
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị xoay quanh CEO Elon Musk (54 tuổi, nắm quyền biểu
 - **FY2028E (Base):** Doanh thu \$130,48B (+11,0%) | Biên EBIT 8,5% | LN ròng \$9,09B | EPS \$2,30 | FCF/cp \$2,07
 - **FY2029E (Base):** Doanh thu \$141,57B (+8,5%) | Biên EBIT 8,5% | LN ròng \$9,87B | EPS \$2,50 | FCF/cp \$2,25
 - **FY2030E (Base):** Doanh thu \$150,42B (+6,2%) | Biên EBIT 8,5% | LN ròng \$10,48B | EPS \$2,65 | FCF/cp \$2,39
-- **Định giá Ngược 2030 tại \$411,25:** Cần giá 2030 đạt \$602,11 (P/E 35,0x, EPS \$17,20, LN \$68,00B vs Base \$10,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +549% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$349,17:** Cần giá 2030 đạt \$511,22 (P/E 35,0x, EPS \$14,61, LN \$57,74B vs Base \$10,48B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +451% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở SOTP (Ô tô/Energy chuẩn hóa + Quyền chọn AI từng phần) (EBIT 8,5%):** Giá hợp lý \$387,60 (-9,3%) - Doanh thu 2030E đạt \$187,5B (CAGR ~16% 4 năm), biên EBIT lõi 8,5%, thuế 18% -> NOPAT \$13,07B nhân 45,0x = \$588,1B; cộng quyền chọn Robotaxi/Optimus \$915,0B và tiền ròng \$29,0B trên 3.952,76M cp.
 - **Tầng 2 - Trễ Robotaxi 24 tháng & Chiến tranh giá EV kéo dài (EBIT 6,0%):** Giá hợp lý \$178,08 (-58,3%) - Doanh thu chuẩn hóa đạt \$148,0B, biên EBIT nén về 6,0%, thuế 18% -> NOPAT \$7,28B nhân 35,0x = \$254,9B; quyền chọn AI chiết khấu còn \$420,0B cộng \$29,0B tiền ròng trên 3.952,76M cp.
 - **Tầng 3 - Sốc NHTSA đình chỉ FSD & Xóa toàn bộ phần bù AI (EBIT 3,5%):** Giá hợp lý \$75,74 (-82,3%) - Doanh thu đi ngang \$100,0B, biên EBIT 3,5% (bằng TTM), thuế 18% -> NOPAT \$2,87B nhân 28,0x = \$80,4B; cộng định giá riêng mảng Megapack \$190,0B và \$29,0B tiền ròng (0 quyền chọn Robotaxi).
-- **Bear Case (30%):** \$210,00 (-48,9%) - Thương mại hóa Robotaxi bị trì hoãn do rào cản pháp lý hoặc sự cố an toàn; cạnh tranh EV khiến biên EBIT duy trì dưới 4% và CapEx AI tiếp tục hút cạn FCF. Thị trường cắt giảm phần bù quyền chọn AI, kéo vốn hóa về vùng phản ánh mảng xe điện + Megapack tăng trưởng trung bình.
-- **Base Case (45%):** \$390,00 (-5,2%) - Mảng Megapack tăng trưởng >35% giúp biên gộp hợp nhất ổn định quanh 19% - 21%; doanh số ô tô phục hồi nhẹ nhờ các phiên bản giá hợp lý hơn và FSD mở rộng có kiểm soát. Tuy vậy, định giá hạ nhiệt dần từ 197x Forward P/E xuống vùng trung dung gần mục tiêu \$422 của Phố Wall.
-- **Bull Case (25%):** \$580,00 (+41,0%) - Tesla đạt đột phá pháp lý và vận hành đội xe Robotaxi tự hành sinh doanh thu phần mềm biên cao, đồng thời Megapack tăng tốc vượt kỳ vọng và Optimus bước vào triển khai thương mại tại nhà máy đối tác, tiệm cận đỉnh dự phóng \$600 của Phố Wall.
-- **Weighted EV:** \$383,50 (-6,7%) | **R:R:** 0,14x
+- **Bear Case (30%):** \$210,00 (-39,9%) - Thương mại hóa Robotaxi bị trì hoãn do rào cản pháp lý hoặc sự cố an toàn; cạnh tranh EV khiến biên EBIT duy trì dưới 4% và CapEx AI tiếp tục hút cạn FCF. Thị trường cắt giảm phần bù quyền chọn AI, kéo vốn hóa về vùng phản ánh mảng xe điện + Megapack tăng trưởng trung bình.
+- **Base Case (45%):** \$390,00 (+11,7%) - Mảng Megapack tăng trưởng >35% giúp biên gộp hợp nhất ổn định quanh 19% - 21%; doanh số ô tô phục hồi nhẹ nhờ các phiên bản giá hợp lý hơn và FSD mở rộng có kiểm soát. Tuy vậy, định giá hạ nhiệt dần từ 197x Forward P/E xuống vùng trung dung gần mục tiêu \$422 của Phố Wall.
+- **Bull Case (25%):** \$580,00 (+66,1%) - Tesla đạt đột phá pháp lý và vận hành đội xe Robotaxi tự hành sinh doanh thu phần mềm biên cao, đồng thời Megapack tăng tốc vượt kỳ vọng và Optimus bước vào triển khai thương mại tại nhà máy đối tác, tiệm cận đỉnh dự phóng \$600 của Phố Wall.
+- **Weighted EV:** \$383,50 (+9,8%) | **R:R:** 0,29x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,1/10) & Phản đề Munger
 

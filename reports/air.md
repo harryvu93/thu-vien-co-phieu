@@ -1,6 +1,6 @@
 # Airbus SE (AIR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €202,35 (04/12/2026 16:46 CET) | **Vốn hóa:** 160,08B EUR | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hàng không Vũ trụ & Quốc phòng - Song độc quyền Máy bay Thương mại (Commercial Aerospace Duopoly & Defense) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** €202,60 (11/12/2026 17:35 CET) | **Vốn hóa:** 160,08B EUR | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hàng không Vũ trụ & Quốc phòng - Song độc quyền Máy bay Thương mại (Commercial Aerospace Duopoly & Defense) | **Lynch:** Stalwart
 
 *Gã khổng lồ song độc quyền hàng không thương mại toàn cầu giao dịch tại 202,85 EUR (Forward P/E 23,54x, EV/EBITDA 18,05x) với danh mục đơn hàng tồn đọng nhiều năm, nhưng dòng tiền tự do TTM bị nén về 0,98 tỷ EUR do tồn kho dở dang phình lên 51,37 tỷ EUR từ nút thắt chuỗi cung ứng động cơ và linh kiện.*
 
@@ -83,14 +83,14 @@ Cấu trúc sở hữu và quản trị của Airbus SE mang tính đặc thù l
 - **FY2028E (Base):** Doanh thu 85,68B EUR (+5,3%) | Biên EBIT 9,5% | LN ròng 6,10B EUR | EPS €7,74 | FCF/cp €6,96
 - **FY2029E (Base):** Doanh thu 89,52B EUR (+4,5%) | Biên EBIT 9,5% | LN ròng 6,38B EUR | EPS €8,08 | FCF/cp €7,27
 - **FY2030E (Base):** Doanh thu 92,85B EUR (+3,7%) | Biên EBIT 9,5% | LN ròng 6,62B EUR | EPS €8,38 | FCF/cp €7,54
-- **Định giá Ngược 2030 tại €202,35:** Cần giá 2030 đạt €296,26 (P/E 20,2x, EPS €14,64, LN 11,55B EUR vs Base 6,62B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +75% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €202,60:** Cần giá 2030 đạt €296,63 (P/E 20,2x, EPS €14,66, LN 11,57B EUR vs Base 6,62B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +75% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Ramp Sản lượng) (EBIT 10,0%):** Giá hợp lý €214,85 (+5,9%) - Doanh thu FY27E đạt €83,14B (+8,5% nhờ đà giao hàng ~900+ máy bay và Defence tăng trưởng); biên EBIT chuẩn hóa 10,0% (thuế 25,0%, NOPAT €6,24B); bội số EV/NOPAT 27,5x trừ €1,93B nợ ròng theo chuẩn raw_yf trên 789,14M cp.
 - **Tầng 2 - Sốc Chuỗi cung ứng Động cơ & Spirit (EBIT 8,5%):** Giá hợp lý €161,38 (-20,4%) - Nút thắt P&W/CFM kéo dài sang 2027 kìm doanh thu ở mức €78,00B; chi phí tích hợp Spirit và tồn kho cao nén biên EBIT về 8,5% (NOPAT €4,97B); bội số lùi về 26,0x trừ €1,93B nợ ròng.
 - **Tầng 3 - Suy thoái Hàng không Toàn cầu & Thuế quan (EBIT 6,5%):** Giá hợp lý €99,86 (-50,8%) - Hãng bay hoãn nhận tàu đẩy doanh thu về €69,00B (-10% vs TTM); đòn bẩy hoạt động ép biên EBIT xuống 6,5% (NOPAT €3,36B); bội số phòng thủ 24,0x trừ €1,93B nợ ròng.
-- **Bear Case (25%):** €168,00 (-17,0%) - Nút thắt động cơ GTF/LEAP và nội thất cabin kéo dài sang năm 2027 buộc Airbus tiếp tục hạ kế hoạch giao máy bay thương mại, tồn kho WIP duy trì trên 50 tỷ EUR làm FCF cả năm hụt mục tiêu sâu. Biên EBIT nén về 7,5% - 8,0% và bội số lùi về ~19x lợi nhuận.
-- **Base Case (50%):** €225,00 (+11,2%) - Đợt giao hàng cao điểm Q4 giúp giải phóng đáng kể lượng tồn kho 51,37 tỷ EUR và kéo FCF phục hồi mạnh, trong khi sản lượng A320neo nhích dần lên trong năm 2027. Doanh thu tăng trưởng ~7%/năm, biên EBIT mở rộng lên 9,5% nhờ hiệu ứng quy mô và tái cấu trúc Space Systems, giao dịch quanh 22x lợi nhuận dự phóng (gần sát mục tiêu 232 EUR của Phố Wall).
-- **Bull Case (25%):** €265,00 (+31,0%) - Chuỗi cung ứng động cơ và cabin thông thoáng nhanh hơn dự kiến, giúp dòng họ A320neo tiến sát tốc độ sản xuất mục tiêu 75 chiếc/tháng, giải phóng dòng vốn lưu động khổng lồ tạo ra 5,5 - 6,5 tỷ EUR FCF/năm và đẩy biên EBIT vượt 11,0% cùng cổ tức/mua lại cổ phiếu tăng mạnh.
-- **Weighted EV:** €220,75 (+9,1%) | **R:R:** 0,66x
+- **Bear Case (25%):** €168,00 (-17,1%) - Nút thắt động cơ GTF/LEAP và nội thất cabin kéo dài sang năm 2027 buộc Airbus tiếp tục hạ kế hoạch giao máy bay thương mại, tồn kho WIP duy trì trên 50 tỷ EUR làm FCF cả năm hụt mục tiêu sâu. Biên EBIT nén về 7,5% - 8,0% và bội số lùi về ~19x lợi nhuận.
+- **Base Case (50%):** €225,00 (+11,1%) - Đợt giao hàng cao điểm Q4 giúp giải phóng đáng kể lượng tồn kho 51,37 tỷ EUR và kéo FCF phục hồi mạnh, trong khi sản lượng A320neo nhích dần lên trong năm 2027. Doanh thu tăng trưởng ~7%/năm, biên EBIT mở rộng lên 9,5% nhờ hiệu ứng quy mô và tái cấu trúc Space Systems, giao dịch quanh 22x lợi nhuận dự phóng (gần sát mục tiêu 232 EUR của Phố Wall).
+- **Bull Case (25%):** €265,00 (+30,8%) - Chuỗi cung ứng động cơ và cabin thông thoáng nhanh hơn dự kiến, giúp dòng họ A320neo tiến sát tốc độ sản xuất mục tiêu 75 chiếc/tháng, giải phóng dòng vốn lưu động khổng lồ tạo ra 5,5 - 6,5 tỷ EUR FCF/năm và đẩy biên EBIT vượt 11,0% cùng cổ tức/mua lại cổ phiếu tăng mạnh.
+- **Weighted EV:** €220,75 (+9,0%) | **R:R:** 0,65x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

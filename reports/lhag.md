@@ -1,6 +1,6 @@
 # Deutsche Lufthansa AG (LHAG) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €8,90 (04/12/2026 16:46 CET) | **Vốn hóa:** 10,64B EUR | **Ngành:** Hàng không | **Sub-sector:** Hàng không Mạng lưới Truyền thống, Vận tải Hàng hóa & Bảo dưỡng MRO (Legacy Network Carrier, Cargo & MRO) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** €9,30 (11/12/2026 17:35 CET) | **Vốn hóa:** 10,64B EUR | **Ngành:** Hàng không | **Sub-sector:** Hàng không Mạng lưới Truyền thống, Vận tải Hàng hóa & Bảo dưỡng MRO (Legacy Network Carrier, Cargo & MRO) | **Lynch:** Cyclical
 
 *Tập đoàn hàng không Đức giao dịch tại 8,85 EUR (P/B 0,76x, Forward P/E 7,15x) với bệ đỡ Lufthansa Technik (EBIT 9M €515M) và Cargo (+231% EBIT Q3), nhưng thương hiệu lõi Lufthansa Airlines thua lỗ, hóa đơn dầu €9,3B và FCF TTM âm (-4,89 tỷ EUR) đang đè nặng định giá.*
 
@@ -85,14 +85,14 @@ Cấu trúc quản trị hai tầng kiểu Đức của Lufthansa được dẫn
 - **FY2028E (Base):** Doanh thu 45,36B EUR (+3,5%) | Biên EBIT 9,1% | LN ròng 3,10B EUR | EPS €2,50 | FCF/cp €2,25
 - **FY2029E (Base):** Doanh thu 46,72B EUR (+3,0%) | Biên EBIT 11,6% | LN ròng 4,05B EUR | EPS €3,22 | FCF/cp €2,90
 - **FY2030E (Base):** Doanh thu 47,91B EUR (+2,5%) | Biên EBIT 14,0% | LN ròng 5,03B EUR | EPS €3,94 | FCF/cp €3,55
-- **Định giá Ngược 2030 tại €8,90:** Cần giá 2030 đạt €13,03 (P/E 8,0x, EPS €1,63, LN 2,08B EUR vs Base 5,03B EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 41% mức dự phóng Base Case (5,03B EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại €9,30:** Cần giá 2030 đạt €13,61 (P/E 8,0x, EPS €1,70, LN 2,17B EUR vs Base 5,03B EUR). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 43% mức dự phóng Base Case (5,03B EUR), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Turnaround & Hợp nhất ITA 90%) (EBIT 4,3%):** Giá hợp lý €9,87 (+11,5%) - Doanh thu tăng +4,5% lên €44,04B; cải tổ hãng mẹ và đóng góp từ Technik/Cargo nâng biên EBIT lên 4,3% (thuế 25,0%, NOPAT €1.42B); bội số 12,5x EV/NOPAT trừ €5,89B nợ ròng trên 1.202,05M cp.
 - **Tầng 2 - Dầu Neo Cao (€9,3B+) & Đình công Tái diễn (EBIT 3,1%):** Giá hợp lý €6,92 (-21,8%) - Doanh thu giữ nền TTM €42,14B; hãng mẹ tiếp tục trễ tiến độ cắt giảm chi phí giữ biên EBIT ở 3,1% (NOPAT €0.98B); bội số EV/NOPAT 14,5x trừ €5,89B nợ ròng.
 - **Tầng 3 - Suy thoái Eurozone & Trục trặc Hợp nhất ITA Airways (EBIT 2,2%):** Giá hợp lý €4,08 (-53,9%) - Nhu cầu bay doanh nhân Đức giảm kéo doanh thu xuống €38,50B (-8,6%); biên EBIT nén về 2,2% (NOPAT €0.64B); bội số neo theo giá trị sàn Technik (17,0x EV/NOPAT = EV €10,8B) trừ €5,89B nợ ròng.
-- **Bear Case (25%):** €6,50 (-26,9%) - Đình công mới tại Đức hoặc chi phí nhiên liệu bật tăng trong khi kinh tế khu vực Eurozone trì trệ làm giảm nhu cầu hạng thương gia, kéo biên EBIT rơi về dưới 2,0%. FCF tiếp tục âm nặng khiến nợ ròng vượt 7,5 tỷ EUR và thị trường định giá cổ phiếu quanh vùng đáy 52 tuần / mục tiêu thấp nhất của Phố Wall (6,50 EUR).
-- **Base Case (50%):** €9,40 (+5,6%) - Chương trình tái cấu trúc hãng mẹ Lufthansa Airlines dần phát huy tác dụng kết hợp với nguồn thu ổn định từ Lufthansa Technik và Lufthansa Cargo, đưa biên EBIT phục hồi lên vùng 4,0% - 4,5%. Doanh thu tăng ~4,5%/năm và cổ phiếu giao dịch gần sát mục tiêu trung bình của 19 chuyên gia (9,49 EUR, tương ứng ~7,6x Forward P/E).
-- **Bull Case (25%):** €12,20 (+37,1%) - Giá nhiên liệu giảm bền vững, hòa bình lao động được duy trì, quá trình hợp nhất ITA Airways tạo hiệu ứng cộng hưởng tại Nam Âu và ban lãnh đạo công bố phương án mở khóa giá trị mảng Lufthansa Technik (như bán cổ phần thiểu số hoặc tách niêm yết), nâng biên EBIT lên 6,0% và tái định giá cổ phiếu lên ~9,5x lợi nhuận.
-- **Weighted EV:** €9,38 (+5,4%) | **R:R:** 0,21x
+- **Bear Case (25%):** €6,50 (-30,1%) - Đình công mới tại Đức hoặc chi phí nhiên liệu bật tăng trong khi kinh tế khu vực Eurozone trì trệ làm giảm nhu cầu hạng thương gia, kéo biên EBIT rơi về dưới 2,0%. FCF tiếp tục âm nặng khiến nợ ròng vượt 7,5 tỷ EUR và thị trường định giá cổ phiếu quanh vùng đáy 52 tuần / mục tiêu thấp nhất của Phố Wall (6,50 EUR).
+- **Base Case (50%):** €9,40 (+1,1%) - Chương trình tái cấu trúc hãng mẹ Lufthansa Airlines dần phát huy tác dụng kết hợp với nguồn thu ổn định từ Lufthansa Technik và Lufthansa Cargo, đưa biên EBIT phục hồi lên vùng 4,0% - 4,5%. Doanh thu tăng ~4,5%/năm và cổ phiếu giao dịch gần sát mục tiêu trung bình của 19 chuyên gia (9,49 EUR, tương ứng ~7,6x Forward P/E).
+- **Bull Case (25%):** €12,20 (+31,2%) - Giá nhiên liệu giảm bền vững, hòa bình lao động được duy trì, quá trình hợp nhất ITA Airways tạo hiệu ứng cộng hưởng tại Nam Âu và ban lãnh đạo công bố phương án mở khóa giá trị mảng Lufthansa Technik (như bán cổ phần thiểu số hoặc tách niêm yết), nâng biên EBIT lên 6,0% và tái định giá cổ phiếu lên ~9,5x lợi nhuận.
+- **Weighted EV:** €9,38 (+0,9%) | **R:R:** 0,04x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,4/10) & Phản đề Munger
 

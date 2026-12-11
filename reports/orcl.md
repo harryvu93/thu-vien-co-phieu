@@ -1,6 +1,6 @@
 # Oracle Corporation (ORCL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$98,51 (04/12/2026 17:01 CET) | **Vốn hóa:** \$338,49B | **Ngành:** Công nghệ & AI | **Sub-sector:** Hạ tầng Đám mây AI (OCI) & Cơ sở dữ liệu / ERP Doanh nghiệp | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$97,18 (11/12/2026 22:03 CET) | **Vốn hóa:** \$338,49B | **Ngành:** Công nghệ & AI | **Sub-sector:** Hạ tầng Đám mây AI (OCI) & Cơ sở dữ liệu / ERP Doanh nghiệp | **Lynch:** Stalwart
 
 *Backlog hợp đồng hạ tầng AI trên OCI thúc đẩy doanh thu TTM tăng +29,6% lên \$71,78B và đưa Forward P/E về 9,8x, nhưng đốt dòng tiền tự do -\$45,85B TTM vì CapEx và gánh nặng nợ \$169,14B tạo áp lực tài chính cực lớn.*
 
@@ -82,14 +82,14 @@ Cấu trúc quản trị của Oracle mang đậm dấu ấn nhà sáng lập: C
 - **FY2028E (Base):** Doanh thu \$94,74B (+13,2%) | Biên EBIT 32,0% | LN ròng \$24,86B | EPS \$7,74 | FCF/cp \$6,97
 - **FY2029E (Base):** Doanh thu \$104,03B (+9,8%) | Biên EBIT 32,0% | LN ròng \$27,30B | EPS \$8,37 | FCF/cp \$7,54
 - **FY2030E (Base):** Doanh thu \$111,04B (+6,7%) | Biên EBIT 32,0% | LN ròng \$29,14B | EPS \$8,81 | FCF/cp \$7,92
-- **Định giá Ngược 2030 tại \$98,51:** Cần giá 2030 đạt \$144,23 (P/E 13,8x, EPS \$10,45, LN \$34,58B vs Base \$29,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +19% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$97,18:** Cần giá 2030 đạt \$142,28 (P/E 13,8x, EPS \$10,31, LN \$34,12B vs Base \$29,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +17% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Guidance) (EBIT 32,0%):** Giá hợp lý \$116,99 (+7,8%) - Doanh thu đạt \$90,0B (+25,4% vs TTM, khớp guidance >=\$90B); biên EBIT 32,0% / EBITDA 46,0% (\$41,4B); áp dụng EV/EBITDA 12,0x trừ nợ ròng \$132,07B trên 3.117,7M cp.
 - **Tầng 2 - Nén Biên OCI & Trễ Backlog (EBIT 26,0%):** Giá hợp lý \$65,41 (-39,8%) - Giải ngân RPO chậm kéo doanh thu FY27E về \$80,0B; cạnh tranh giá thuê GPU ép biên EBIT xuống 26,0% / EBITDA 40,0% (\$32,0B); bội số nén về 10,5x EV/EBITDA trừ nợ ròng \$132,07B.
 - **Tầng 3 - Sốc Tín dụng & Khấu hao GPU (EBIT 21,0%):** Giá hợp lý \$30,38 (-72,0%) - Suy thoái AI kéo doanh thu về \$72,0B, khấu hao cố định kéo biên EBIT về 21,0% / EBITDA 35,0% (\$25,2B); bội số về vùng phòng thủ 9,0x EV/EBITDA trừ nợ ròng \$132,07B.
-- **Bear Case (30%):** \$78,00 (-20,8%) - Khách hàng AI trì hoãn hoặc điều chỉnh tiến độ giải ngân backlog, khiến tăng trưởng doanh thu chững về 10 - 12%/năm trong khi CapEx vẫn neo cao >\$65B/năm, ép FCF tiếp tục âm nặng và gây áp lực hạ bậc tín nhiệm nợ \$169B.
-- **Base Case (45%):** \$135,00 (+37,0%) - Oracle chuyển hóa ổn định RPO/Backlog OCI thành doanh thu (CAGR ~18 - 20% giai đoạn 2027 - 2029), biên EBIT giữ ở vùng 32% nhờ đòn bẩy quy mô phần mềm/đa đám mây bù đắp khấu hao GPU, và cường độ CapEx đạt đỉnh trong năm 2027.
-- **Bull Case (25%):** \$180,00 (+82,7%) - Nhu cầu AI doanh nghiệp và đa đám mây giúp Oracle duy trì tăng trưởng >25%/năm tới 2028, biên EBIT mở rộng lại 35%+, OCF vượt \$65B/năm giúp trả nợ nhanh chóng và thu hẹp khoảng cách về vùng mục tiêu trung vị của phố Wall (\$225).
-- **Weighted EV:** \$129,15 (+31,1%) | **R:R:** 1,78x
+- **Bear Case (30%):** \$78,00 (-19,7%) - Khách hàng AI trì hoãn hoặc điều chỉnh tiến độ giải ngân backlog, khiến tăng trưởng doanh thu chững về 10 - 12%/năm trong khi CapEx vẫn neo cao >\$65B/năm, ép FCF tiếp tục âm nặng và gây áp lực hạ bậc tín nhiệm nợ \$169B.
+- **Base Case (45%):** \$135,00 (+38,9%) - Oracle chuyển hóa ổn định RPO/Backlog OCI thành doanh thu (CAGR ~18 - 20% giai đoạn 2027 - 2029), biên EBIT giữ ở vùng 32% nhờ đòn bẩy quy mô phần mềm/đa đám mây bù đắp khấu hao GPU, và cường độ CapEx đạt đỉnh trong năm 2027.
+- **Bull Case (25%):** \$180,00 (+85,2%) - Nhu cầu AI doanh nghiệp và đa đám mây giúp Oracle duy trì tăng trưởng >25%/năm tới 2028, biên EBIT mở rộng lại 35%+, OCF vượt \$65B/năm giúp trả nợ nhanh chóng và thu hẹp khoảng cách về vùng mục tiêu trung vị của phố Wall (\$225).
+- **Weighted EV:** \$129,15 (+32,9%) | **R:R:** 1,97x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,1/10) & Phản đề Munger
 

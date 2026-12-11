@@ -1,6 +1,6 @@
 # Microsoft Corporation (MSFT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$451,50 (04/12/2026 17:01 CET) | **Vốn hóa:** \$3,47T | **Ngành:** Công nghệ & AI | **Sub-sector:** Phần mềm Doanh nghiệp, Hạ tầng Đám mây (Cloud) & AI Quy mô lớn | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$439,91 (11/12/2026 22:00 CET) | **Vốn hóa:** \$3,47T | **Ngành:** Công nghệ & AI | **Sub-sector:** Phần mềm Doanh nghiệp, Hạ tầng Đám mây (Cloud) & AI Quy mô lớn | **Lynch:** Stalwart
 
 *Cỗ máy đám mây và phần mềm doanh nghiệp tăng trưởng doanh thu 18,8% với biên EBIT 47,1%, đang giao dịch ở Forward P/E 19,3x khi thị trường chiết khấu mạnh cú nhảy CapEx AI lên 135,9 tỷ USD TTM.*
 
@@ -48,7 +48,7 @@ Trong phân ngành Phần mềm Doanh nghiệp & Hạ tầng Đám mây AI quy m
 - **Morgan Housel (Trụ vững & Sai số):** Khả năng sinh tồn tài chính của Microsoft gần như tuyệt đối với \$64,51 tỷ tiền mặt và \$195,88 tỷ OCF hàng năm. Thử thách thực sự nằm ở 'thuế biến động tâm lý' theo Housel: khi thị trường lo sợ hóa đơn CapEx \$170 tỷ/năm nén FCF ngắn hạn, cổ phiếu hoàn toàn có thể trải qua các nhịp điều chỉnh 20% - 25% (như từ đỉnh \$559,15 xuống vùng \$450 - \$468) hoặc đi ngang kéo dài nhiều quý trước khi công suất AI mới hoàn toàn chuyển hóa thành FCF ròng.
 - *Peer MSFT:* Fwd P/E 19,3x | Biên EBIT 47,1% | ROE 34,2% | 8HT 7,6/10
 - *Peer ORCL:* Fwd P/E 9,8x | Biên EBIT 34,3% | ROE 41,2% | 8HT 6,1/10
-- *Peer META:* Fwd P/E 17,8x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
+- *Peer META:* Fwd P/E 19,3x | Biên EBIT 37,8% | ROE 32,3% | 8HT 6,8/10
 - *Peer PLTR:* Fwd P/E 71,1x | Biên EBIT 45,6% | ROE 40,9% | 8HT 6,1/10
 - *Peer CRM:* Fwd P/E 11,2x | Biên EBIT 21,5% | ROE 19,4% | 8HT 7,1/10
 
@@ -80,14 +80,14 @@ Trong phân ngành Phần mềm Doanh nghiệp & Hạ tầng Đám mây AI quy m
 - **FY2028E (Base):** Doanh thu \$421,83B (+9,3%) | Biên EBIT 43,5% | LN ròng \$150,47B | EPS \$20,88 | FCF/cp \$18,79
 - **FY2029E (Base):** Doanh thu \$452,20B (+7,2%) | Biên EBIT 42,5% | LN ròng \$157,59B | EPS \$22,21 | FCF/cp \$19,98
 - **FY2030E (Base):** Doanh thu \$476,21B (+5,3%) | Biên EBIT 41,5% | LN ròng \$162,05B | EPS \$23,18 | FCF/cp \$20,86
-- **Định giá Ngược 2030 tại \$451,50:** Cần giá 2030 đạt \$661,04 (P/E 21,2x, EPS \$31,24, LN \$218,39B vs Base \$162,05B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$439,91:** Cần giá 2030 đạt \$644,07 (P/E 21,2x, EPS \$30,44, LN \$212,78B vs Base \$162,05B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +31% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 45,5%):** Giá hợp lý \$484,52 (+3,6%) - Doanh thu tăng +13,5% lên \$393,20B theo đà Azure +48%; biên EBIT bình thường hóa về 45,5% (sau khấu hao GPU tăng); áp dụng EV/NOPAT 25,0x trừ nợ ròng \$69,42B trên 7.426,2M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Khấu hao AI) (EBIT 39,5%):** Giá hợp lý \$313,41 (-33,0%) - Doanh thu hụt tăng trưởng về \$370,0B (+6,8%) do trễ hạ tầng điện; khấu hao cụm GPU kéo biên EBIT giảm 600 bps xuống 39,5%; bội số nén về 20,0x NOPAT trừ nợ ròng \$69,42B.
 - **Tầng 3 - Suy thoái Vĩ mô & Ngưng Cấp GPU (EBIT 34,0%):** Giá hợp lý \$194,88 (-58,3%) - Suy thoái doanh nghiệp kéo doanh thu lùi nhẹ về \$340,0B (-1,9% vs TTM), công suất AI dư thừa ép biên EBIT về 34,0%; bội số về vùng phòng thủ 16,0x trừ nợ ròng \$69,42B.
-- **Bear Case (25%):** \$375,00 (-16,9%) - Chi phí khấu hao từ chu kỳ CapEx 135+ tỷ USD/năm tăng nhanh hơn tốc độ chuyển hóa Azure AI ARR, khiến biên EBIT nén từ 47,1% xuống ~41,5% và FCF bị kìm hãm; P/E nén về 17x.
-- **Base Case (50%):** \$560,00 (+24,0%) - Doanh thu tăng trưởng 13,5%/năm nhờ Azure AI, M365 Copilot và hệ sinh thái phần mềm doanh nghiệp; biên EBIT giữ ổn định ở 45,5% dù khấu hao tăng, và cường độ CapEx/doanh thu bắt đầu tạo đỉnh; thị trường tái định giá lên 23x - 24x Forward P/E.
-- **Bull Case (25%):** \$650,00 (+44,0%) - Nhu cầu AI doanh nghiệp (Agentic AI & Copilot) bùng nổ giúp doanh thu tăng tốc >16%/năm trong khi CapEx hạ nhiệt tương đối, giải phóng dòng tiền tự do bật trở lại trên 90 tỷ USD/năm; bội số P/E mở rộng lên 27x (tiệm cận mục tiêu \$636 của Phố Wall).
-- **Weighted EV:** \$536,25 (+18,8%) | **R:R:** 1,42x
+- **Bear Case (25%):** \$375,00 (-14,8%) - Chi phí khấu hao từ chu kỳ CapEx 135+ tỷ USD/năm tăng nhanh hơn tốc độ chuyển hóa Azure AI ARR, khiến biên EBIT nén từ 47,1% xuống ~41,5% và FCF bị kìm hãm; P/E nén về 17x.
+- **Base Case (50%):** \$560,00 (+27,3%) - Doanh thu tăng trưởng 13,5%/năm nhờ Azure AI, M365 Copilot và hệ sinh thái phần mềm doanh nghiệp; biên EBIT giữ ổn định ở 45,5% dù khấu hao tăng, và cường độ CapEx/doanh thu bắt đầu tạo đỉnh; thị trường tái định giá lên 23x - 24x Forward P/E.
+- **Bull Case (25%):** \$650,00 (+47,8%) - Nhu cầu AI doanh nghiệp (Agentic AI & Copilot) bùng nổ giúp doanh thu tăng tốc >16%/năm trong khi CapEx hạ nhiệt tương đối, giải phóng dòng tiền tự do bật trở lại trên 90 tỷ USD/năm; bội số P/E mở rộng lên 27x (tiệm cận mục tiêu \$636 của Phố Wall).
+- **Weighted EV:** \$536,25 (+21,9%) | **R:R:** 1,85x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

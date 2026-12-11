@@ -1,6 +1,6 @@
 # Equinor ASA (EQNR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$39,60 (04/12/2026 17:01 CET) | **Vốn hóa:** \$94,93B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí Tích hợp Bắc Âu & Khí đốt Lục địa Na Uy (NCS Oil/Gas & Offshore Wind) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$36,69 (11/12/2026 22:00 CET) | **Vốn hóa:** \$94,93B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Dầu khí Tích hợp Bắc Âu & Khí đốt Lục địa Na Uy (NCS Oil/Gas & Offshore Wind) | **Lynch:** Cyclical
 
 *Nhà cung cấp khí đốt chủ chốt cho Tây Âu với lợi nhuận hoạt động điều chỉnh Q3/2026 vọt lên 12,35 tỷ USD (biên EBIT TTM 32,1%, nâng tăng trưởng sản lượng 2026 lên ~4% và tăng gấp đôi buyback 2026 lên 3,0 tỷ USD), nhưng thuế tài nguyên Na Uy 78% và thị giá 40,16 USD đã tiệm cận mục tiêu Phố Wall 41,16 USD.*
 
@@ -51,7 +51,7 @@ Phân ngành Dầu khí Tích hợp Bắc Âu (Norwegian Continental Shelf - NCS
 - **Morgan Housel (Trụ vững & Sai số):** Nợ ròng gần như bằng không (0,12x EBITDA) và lượng tiền mặt dự trữ lớn giúp Equinor gần như miễn nhiễm trước rủi ro phá sản hay khủng hoảng thanh khoản. Tuy nhiên, thị giá biến động từ \$22,26 đến \$49,08 trong 52 tuần qua (gấp hơn 2 lần từ đáy lên đỉnh) nhắc nhở nhà đầu tư rằng cổ phiếu năng lượng luôn trải qua những chu kỳ hưng phấn và bi quan dữ dội theo giá khí đốt.
 - *Peer EQNR:* Fwd P/E 7,6x | Biên EBIT 32,1% | ROE 27,6% | 8HT 6,5/10
 - *Peer SHELI:* Fwd P/E 8,5x | Biên EBIT 15,2% | ROE 17,4% | 8HT 7,7/10
-- *Peer AKRBP:* Fwd P/E 10,3x | Biên EBIT 68,8% | ROE 17,7% | 8HT 6,9/10
+- *Peer AKRBP:* Fwd P/E 8,9x | Biên EBIT 68,8% | ROE 17,7% | 8HT 7,1/10
 - *Peer XOM:* Fwd P/E 13,0x | Biên EBIT 12,9% | ROE 15,5% | 8HT 7,4/10
 - *Peer CVX:* Fwd P/E 13,0x | Biên EBIT 15,1% | ROE 13,9% | 8HT 7,2/10
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị của Equinor mang đậm nét Bắc Âu: mức lương t
 - **FY2028E (Base):** Doanh thu \$124,21B (+1,5%) | Biên EBIT 28,0% | LN ròng \$20,87B | EPS \$9,10 | FCF/cp \$8,19
 - **FY2029E (Base):** Doanh thu \$126,08B (+1,5%) | Biên EBIT 28,0% | LN ròng \$21,18B | EPS \$9,38 | FCF/cp \$8,44
 - **FY2030E (Base):** Doanh thu \$127,97B (+1,5%) | Biên EBIT 28,0% | LN ròng \$21,50B | EPS \$9,66 | FCF/cp \$8,70
-- **Định giá Ngược 2030 tại \$39,60:** Cần giá 2030 đạt \$57,99 (P/E 8,3x, EPS \$7,00, LN \$15,58B vs Base \$21,50B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 72% mức dự phóng Base Case (\$21,50B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$36,69:** Cần giá 2030 đạt \$53,72 (P/E 8,3x, EPS \$6,49, LN \$14,44B vs Base \$21,50B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 67% mức dự phóng Base Case (\$21,50B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Khí TTF Bình thường hóa \$11 - \$14, Brent \$68) (EBIT 28,0%):** Giá hợp lý \$40,65 (+1,2%) - Doanh thu giữ nền \$120,57B, giá khí hạ nhiệt từ đỉnh Q3 kéo biên EBIT từ 32,1% về 28,0%, thuế hỗn hợp 68% -> NOPAT \$10,80B; EV/NOPAT 9,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.
 - **Tầng 2 - Làn sóng LNG 2027 - 2028 (Khí \$8/mmbtu, Brent \$60) (EBIT 22,0%):** Giá hợp lý \$25,37 (-36,8%) - Doanh thu lùi -10% về \$108,50B, biên EBIT nén về 22,0%, thuế 68% -> NOPAT \$7,64B; bội số thu hẹp về 8,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.
 - **Tầng 3 - Sốc Nhu cầu EU & Giảm giá trị Mảng PWR (-47% EBIT) (EBIT 17,0%):** Giá hợp lý \$14,82 (-63,1%) - Suy thoái công nghiệp đẩy doanh thu về \$95,00B, biên EBIT hạ về 17,0%, thuế 68% -> NOPAT \$5,17B; bội số phòng thủ 7,0x trừ 20% nợ ròng (-\$1,13B) trên 2.363,8M cp.
-- **Bear Case (30%):** \$32,00 (-19,2%) - Nguồn cung LNG toàn cầu dồi dào đẩy giá khí TTF Châu Âu và dầu Brent đi xuống dưới \$60/thùng; mảng điện gió ngoài khơi tiếp tục phát sinh chi phí hoặc giảm giá trị tài sản trong khi CapEx neo cao tại \$13 - \$14 tỷ/năm, kéo FCF sau thuế về dưới \$7 tỷ.
-- **Base Case (45%):** \$41,50 (+4,8%) - Giá dầu Brent dao động bình thường hóa \$65 - \$72/thùng và khí đốt Châu Âu hạ nhiệt dần từ đỉnh \$20/mmbtu; Equinor giữ biên EBIT bình thường hóa 28,0% với thuế suất hỗn hợp ~68%, hoàn thành Empire Wind trong H1/2027 và thực thi khung buyback \$2 - \$4 tỷ/năm, giữ thị giá quanh mục tiêu Phố Wall \$41,16 USD.
-- **Bull Case (25%):** \$50,50 (+27,5%) - Cú sốc nguồn cung năng lượng hoặc mùa đông khắc nghiệt tại Châu Âu đẩy giá khí TTF và dầu Brent tăng vọt trở lại, kích hoạt tính phòng hộ Beta âm của EQNR và nâng dòng tiền tự do vượt \$18 tỷ/năm kèm cổ tức đặc biệt.
-- **Weighted EV:** \$40,90 (+3,3%) | **R:R:** 0,25x
+- **Bear Case (30%):** \$32,00 (-12,8%) - Nguồn cung LNG toàn cầu dồi dào đẩy giá khí TTF Châu Âu và dầu Brent đi xuống dưới \$60/thùng; mảng điện gió ngoài khơi tiếp tục phát sinh chi phí hoặc giảm giá trị tài sản trong khi CapEx neo cao tại \$13 - \$14 tỷ/năm, kéo FCF sau thuế về dưới \$7 tỷ.
+- **Base Case (45%):** \$41,50 (+13,1%) - Giá dầu Brent dao động bình thường hóa \$65 - \$72/thùng và khí đốt Châu Âu hạ nhiệt dần từ đỉnh \$20/mmbtu; Equinor giữ biên EBIT bình thường hóa 28,0% với thuế suất hỗn hợp ~68%, hoàn thành Empire Wind trong H1/2027 và thực thi khung buyback \$2 - \$4 tỷ/năm, giữ thị giá quanh mục tiêu Phố Wall \$41,16 USD.
+- **Bull Case (25%):** \$50,50 (+37,6%) - Cú sốc nguồn cung năng lượng hoặc mùa đông khắc nghiệt tại Châu Âu đẩy giá khí TTF và dầu Brent tăng vọt trở lại, kích hoạt tính phòng hộ Beta âm của EQNR và nâng dòng tiền tự do vượt \$18 tỷ/năm kèm cổ tức đặc biệt.
+- **Weighted EV:** \$40,90 (+11,5%) | **R:R:** 1,03x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,5/10) & Phản đề Munger
 

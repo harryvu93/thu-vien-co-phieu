@@ -1,6 +1,6 @@
 # Thales S.A. (TCFP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €260,30 (04/12/2026 16:46 CET) | **Vốn hóa:** 53,17B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Điện tử Quốc phòng, An ninh mạng & Không gian Châu Âu (European Defense Tech, Avionics & Cybersecurity) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** €273,50 (11/12/2026 17:35 CET) | **Vốn hóa:** 53,17B EUR | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Điện tử Quốc phòng, An ninh mạng & Không gian Châu Âu (European Defense Tech, Avionics & Cybersecurity) | **Lynch:** Stalwart
 
 *Cường quốc điện tử quốc phòng và an ninh mạng Pháp dưới khối kiểm soát Nhà nước Pháp - Dassault Aviation (56,14%) đang giao dịch tại €258,70 (Forward P/E 20,87x, EV/EBITDA 16,69x) nhờ cỗ máy dòng tiền FCF TTM €4,25 tỷ và đơn hàng 9M/2026 tăng +15% hữu cơ lên €19,12 tỷ (Book-to-Bill 1,16x); tuy nhiên định giá sát đỉnh 52 tuần đòi hỏi thận trọng trước rủi ro phụ thuế Pháp và tiến độ mảng Không gian - Cyber.*
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị Thales S.A. được dẫn dắt ổn định bởi Chủ
 - **FY2028E (Base):** Doanh thu 25,51B EUR (+5,3%) | Biên EBIT 12,0% | LN ròng 2,27B EUR | EPS €11,36 | FCF/cp €10,22
 - **FY2029E (Base):** Doanh thu 26,66B EUR (+4,5%) | Biên EBIT 12,0% | LN ròng 2,37B EUR | EPS €12,05 | FCF/cp €10,85
 - **FY2030E (Base):** Doanh thu 27,65B EUR (+3,7%) | Biên EBIT 12,0% | LN ròng 2,46B EUR | EPS €12,69 | FCF/cp €11,42
-- **Định giá Ngược 2030 tại €260,30:** Cần giá 2030 đạt €381,11 (P/E 19,8x, EPS €19,27, LN 3,73B EUR vs Base 2,46B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +52% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €273,50:** Cần giá 2030 đạt €400,43 (P/E 19,8x, EPS €20,24, LN 3,92B EUR vs Base 2,46B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +60% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Tăng trưởng 7% & Biên Chuẩn hóa) (EBIT 12,2%):** Giá hợp lý €276,11 (+6,7%) - Doanh thu FY27E đạt €24,40 tỷ (+7% từ TTM); biên EBIT chuẩn hóa 12,2% (thuế 26%, NOPAT €2,20B); EV/NOPAT 26,0x trừ €0,52B nợ ròng trên 205,55M cp.
 - **Tầng 2 - Sốc Phụ thuế Pháp & Đình trệ Cyber/Space (EBIT 10,5%):** Giá hợp lý €198,73 (-23,2%) - Digital tiếp tục suy giảm và dự án Space bị trì hoãn giữ doanh thu ở €22,80 tỷ; biên EBIT nén về 10,5% và phụ thuế Pháp kéo thuế suất lên 28% (NOPAT €1,72B); EV/NOPAT 24,0x trừ €0,52B nợ ròng.
 - **Tầng 3 - Tháo chạy Crowded Longs & Đóng băng Ngân sách Châu Âu (EBIT 9,0%):** Giá hợp lý €136,50 (-47,2%) - Hạ nhiệt địa chính trị và cắt giảm chi tiêu công Pháp đẩy doanh thu về €21,00 tỷ; biên EBIT lùi về 9,0% ở thuế suất 28% (NOPAT €1,36B); EV/NOPAT 21,0x trừ €0,52B nợ ròng.
-- **Bear Case (25%):** €215,00 (-17,4%) - Tâm lý chốt lời vị thế 'crowded longs' lan rộng trong nhóm quốc phòng châu Âu, chính phủ Pháp gia hạn phụ thuế doanh nghiệp đặc biệt (nâng thuế hiệu lực lên ~28%) và mảng Cyber & Digital tiếp tục đình trệ biên EBIT dưới 11%. Forward P/E nén về 17,5x, kéo giá về vùng đáy 52 tuần (€211,90).
-- **Base Case (50%):** €282,00 (+8,3%) - Quốc phòng giữ tăng trưởng 10% - 12% nhờ backlog €52,4 tỷ, Aerospace hưởng lợi hậu mãi hàng không và Cyber & Digital phục hồi về biên 12,5% - 13,5%, đưa biên EBIT chuẩn hóa về ~12,2% và FCF bình thường hóa quanh €2,4 - €2,7 tỷ/năm. Bội số giữ ở ~22x thu nhập dự phóng, khớp sát mục tiêu TB €283,37 của 19 chuyên gia.
-- **Bull Case (25%):** €325,00 (+24,9%) - EU phê duyệt suôn sẻ Project Bromo giải phóng gánh nặng đầu tư vệ tinh cho Thales, trong khi đơn hàng phòng không SAMP/T NG, Rafale và Imperva đẩy tăng trưởng hữu cơ lên >9%/năm, biên EBIT vượt 13,0% và bội số mở rộng lên 25x+ (sát mục tiêu cao €330,00).
-- **Weighted EV:** €276,00 (+6,0%) | **R:R:** 0,48x
+- **Bear Case (25%):** €215,00 (-21,4%) - Tâm lý chốt lời vị thế 'crowded longs' lan rộng trong nhóm quốc phòng châu Âu, chính phủ Pháp gia hạn phụ thuế doanh nghiệp đặc biệt (nâng thuế hiệu lực lên ~28%) và mảng Cyber & Digital tiếp tục đình trệ biên EBIT dưới 11%. Forward P/E nén về 17,5x, kéo giá về vùng đáy 52 tuần (€211,90).
+- **Base Case (50%):** €282,00 (+3,1%) - Quốc phòng giữ tăng trưởng 10% - 12% nhờ backlog €52,4 tỷ, Aerospace hưởng lợi hậu mãi hàng không và Cyber & Digital phục hồi về biên 12,5% - 13,5%, đưa biên EBIT chuẩn hóa về ~12,2% và FCF bình thường hóa quanh €2,4 - €2,7 tỷ/năm. Bội số giữ ở ~22x thu nhập dự phóng, khớp sát mục tiêu TB €283,37 của 19 chuyên gia.
+- **Bull Case (25%):** €325,00 (+18,8%) - EU phê duyệt suôn sẻ Project Bromo giải phóng gánh nặng đầu tư vệ tinh cho Thales, trong khi đơn hàng phòng không SAMP/T NG, Rafale và Imperva đẩy tăng trưởng hữu cơ lên >9%/năm, biên EBIT vượt 13,0% và bội số mở rộng lên 25x+ (sát mục tiêu cao €330,00).
+- **Weighted EV:** €276,00 (+0,9%) | **R:R:** 0,15x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,5/10) & Phản đề Munger
 

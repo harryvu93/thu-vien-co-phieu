@@ -1,6 +1,6 @@
 # Klarna Group plc (KLAR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$14,71 (04/12/2026 17:01 CET) | **Vốn hóa:** \$5,63B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Số & Mạng lưới Thanh toán BNPL Toàn cầu (Digital Bank & Buy Now, Pay Later) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$15,38 (11/12/2026 22:00 CET) | **Vốn hóa:** \$5,63B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Số & Mạng lưới Thanh toán BNPL Toàn cầu (Digital Bank & Buy Now, Pay Later) | **Lynch:** Turnaround
 
 *Cổ phiếu giảm -63,0% từ giá IPO \$40 xuống \$14,79 (1,36x P/S, Forward P/E 22,5x) dù doanh thu Q3/2026 đạt \$1,009 tỷ (+12% YoY) và biên TMD tăng vọt +32% YoY lên \$371M nhờ đòn bẩy AI, Walmart/OnePay và Fair Financing, khi thị trường vẫn thận trọng với lỗ ròng GAAP -\$65M, cấu trúc dual-class và nguồn cung hậu lock-up.*
 
@@ -81,14 +81,14 @@ Cơ cấu lãnh đạo mang đậm dấu ấn nhà sáng lập với CEO Sebasti
 - **FY2028E (Base):** Doanh thu \$5,05B (+9,2%) | Biên EBIT 11,0% | LN ròng \$433,1M | EPS \$1,11 | FCF/cp \$0,995
 - **FY2029E (Base):** Doanh thu \$5,40B (+7,1%) | Biên EBIT 11,0% | LN ròng \$463,7M | EPS \$1,17 | FCF/cp \$1,05
 - **FY2030E (Base):** Doanh thu \$5,68B (+5,2%) | Biên EBIT 11,0% | LN ròng \$487,6M | EPS \$1,21 | FCF/cp \$1,09
-- **Định giá Ngược 2030 tại \$14,71:** Cần giá 2030 đạt \$21,54 (P/E 16,1x, EPS \$1,34, LN \$540,2M vs Base \$487,6M). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch +11%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$15,38:** Cần giá 2030 đạt \$22,52 (P/E 16,1x, EPS \$1,40, LN \$564,6M vs Base \$487,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 11,0%):** Giá hợp lý \$17,00 (+14,9%) - Doanh thu FY27E tăng +13,5% lên \$4,71B nhờ Fair Financing và Klarna Card; biên EBIT chuẩn hóa 11,0% (thuế 22%, NOPAT \$404M); bội số 16,0x EV/NOPAT trên 380,35M CP, net_cash_b = \$0.
 - **Tầng 2 - Sốc Tín dụng Mỹ & Thắt chặt Forward-Flow (EBIT 7,5%):** Giá hợp lý \$10,37 (-29,9%) - Dự phòng rủi ro tín dụng tăng +20 bps lên 0,76% GMV khi tiêu dùng Mỹ chậm lại; doanh thu chỉ đạt \$4,35B và biên EBIT bị nén về 7,5% (NOPAT \$255M); bội số 15,5x, net_cash_b = \$0.
 - **Tầng 3 - Suy thoái Tiêu dùng & Đóng băng Thanh khoản (EBIT 3,5%):** Giá hợp lý \$7,00 (-52,7%) - Kinh tế Mỹ - EU suy thoái kéo doanh thu lùi -6% về \$3,90B, mất tín dụng vượt 0,85% GMV khiến biên EBIT thu hẹp còn 3,5% (NOPAT \$106,5M); định giá theo 1,2x P/B phòng thủ (~25,0x đáy chu kỳ).
-- **Bear Case (25%):** \$10,00 (-32,0%) - Kinh tế Mỹ suy yếu khiến tỷ lệ thất nghiệp tăng, đẩy dự phòng rủi ro tín dụng vượt 0,75% - 0,85% GMV; các đối tác forward-flow thu hẹp hạn mức hoặc nâng chi phí chiết khấu trong khi tiến độ xin US industrial bank charter bị trì hoãn; mục tiêu có lãi GAAP bị lùi sang nửa cuối 2027 và thị trường nén định giá về ~1,5x - 1,6x P/B.
-- **Base Case (50%):** \$17,50 (+18,9%) - Klarna hoàn thành kế hoạch FY2026 (doanh thu ~\$4,12 tỷ, TMD ~\$1,63 tỷ, Adj. OI ~\$290 triệu) và đạt điểm hòa vốn/lãi ròng GAAP dương từ Q4/2026; năm FY2027 doanh thu tăng trưởng ~13% - 14% nhờ Fair Financing và Klarna Card trong khi dự phòng tín dụng giữ ổn định quanh 0,55% - 0,60% GMV, đưa cổ phiếu tiệm cận trung vị Phố Wall (\$18,00).
-- **Bull Case (25%):** \$24,00 (+63,1%) - Klarna nhận được chấp thuận thuận lợi cho US industrial bank charter giúp thay thế dần nguồn vốn forward-flow đắt đỏ bằng tiền gửi Mỹ, đồng thời đòn bẩy AI và quy mô Klarna Card (>2x) đẩy biên hoạt động GAAP lên 10%+ trên nền tăng trưởng doanh thu > 16%/năm, tái định giá cổ phiếu về ~22x - 24x lợi nhuận chuẩn hóa.
-- **Weighted EV:** \$17,25 (+17,2%) | **R:R:** 0,59x
+- **Bear Case (25%):** \$10,00 (-35,0%) - Kinh tế Mỹ suy yếu khiến tỷ lệ thất nghiệp tăng, đẩy dự phòng rủi ro tín dụng vượt 0,75% - 0,85% GMV; các đối tác forward-flow thu hẹp hạn mức hoặc nâng chi phí chiết khấu trong khi tiến độ xin US industrial bank charter bị trì hoãn; mục tiêu có lãi GAAP bị lùi sang nửa cuối 2027 và thị trường nén định giá về ~1,5x - 1,6x P/B.
+- **Base Case (50%):** \$17,50 (+13,8%) - Klarna hoàn thành kế hoạch FY2026 (doanh thu ~\$4,12 tỷ, TMD ~\$1,63 tỷ, Adj. OI ~\$290 triệu) và đạt điểm hòa vốn/lãi ròng GAAP dương từ Q4/2026; năm FY2027 doanh thu tăng trưởng ~13% - 14% nhờ Fair Financing và Klarna Card trong khi dự phòng tín dụng giữ ổn định quanh 0,55% - 0,60% GMV, đưa cổ phiếu tiệm cận trung vị Phố Wall (\$18,00).
+- **Bull Case (25%):** \$24,00 (+56,0%) - Klarna nhận được chấp thuận thuận lợi cho US industrial bank charter giúp thay thế dần nguồn vốn forward-flow đắt đỏ bằng tiền gửi Mỹ, đồng thời đòn bẩy AI và quy mô Klarna Card (>2x) đẩy biên hoạt động GAAP lên 10%+ trên nền tăng trưởng doanh thu > 16%/năm, tái định giá cổ phiếu về ~22x - 24x lợi nhuận chuẩn hóa.
+- **Weighted EV:** \$17,25 (+12,2%) | **R:R:** 0,39x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,9/10) & Phản đề Munger
 

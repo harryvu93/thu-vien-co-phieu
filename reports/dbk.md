@@ -1,6 +1,6 @@
 # Deutsche Bank AG (DBKGn) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €30,07 (04/12/2026 16:46 CET) | **Vốn hóa:** 56,84B EUR | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Toàn cầu Đa năng châu Âu (Corporate Bank, Investment Bank/FICC, Private Bank/Postbank & DWS Asset Management) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** €29,54 (11/12/2026 17:39 CET) | **Vốn hóa:** 56,84B EUR | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Toàn cầu Đa năng châu Âu (Corporate Bank, Investment Bank/FICC, Private Bank/Postbank & DWS Asset Management) | **Lynch:** Turnaround
 
 *Ngân hàng trụ cột nước Đức lập kỷ lục lợi nhuận sau thuế Q3/2026 đạt €1,9 tỷ (quý thứ 3 liên tiếp kỷ lục, C/I giảm về 62,4%, CET1 14,0%) và hoàn tất €1,5 tỷ buyback trong năm 2026, nhưng vẫn giao dịch ở mức chiết khấu sâu 0,72x P/B và 7,73x Forward P/E tại €30,66 do ROE TTM mới ở 8,98% và rủi ro tín dụng doanh nghiệp Đức/CRE.*
 
@@ -85,14 +85,14 @@ Hội đồng điều hành (Management Board) do CEO Christian Sewing (55 tuổ
 - **FY2028E (Base):** Doanh thu 32,45B EUR (+2,7%) | Biên EBIT 32,3% | LN ròng 7,55B EUR | EPS €3,95 | FCF/cp €3,56
 - **FY2029E (Base):** Doanh thu 33,25B EUR (+2,5%) | Biên EBIT 32,3% | LN ròng 7,73B EUR | EPS €3,99 | FCF/cp €3,59
 - **FY2030E (Base):** Doanh thu 34,00B EUR (+2,3%) | Biên EBIT 32,3% | LN ròng 7,91B EUR | EPS €4,02 | FCF/cp €3,62
-- **Định giá Ngược 2030 tại €30,07:** Cần giá 2030 đạt €44,03 (P/E 8,1x, EPS €5,44, LN 10,70B EUR vs Base 7,91B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €29,54:** Cần giá 2030 đạt €43,25 (P/E 8,1x, EPS €5,34, LN 10,51B EUR vs Base 7,91B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +33% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 32,3%):** Giá hợp lý €34,95 (+14,0%) - Doanh thu FY27E tăng +3,2% lên €31,66B nhờ Corporate Bank và DWS/Wealth; biên EBIT giữ ở 32,3% (thuế 28%, NOPAT €7,36B); P/E mục tiêu 8,8x (~0,82x P/B), net_cash_b = €0.
 - **Tầng 2 - Sốc Tín dụng Mittelstand/CRE & Hạ nhiệt FICC (EBIT 26,5%):** Giá hợp lý €23,68 (-22,8%) - Kinh tế Đức tăng trưởng âm nhẹ kéo doanh thu lùi về €29,50B; tăng trích lập dự phòng tín dụng và FICC chậm lại kéo biên EBIT giảm về 26,5% (NOPAT €5,63B); P/E nén còn 7,8x.
 - **Tầng 3 - Suy thoái Eurozone Sâu & Sự cố Pháp lý Mới (EBIT 20,0%):** Giá hợp lý €16,90 (-44,9%) - Suy thoái kép kèm làn sóng nợ xấu CRE/doanh nghiệp kéo doanh thu về €27,20B và nén biên EBIT xuống 20,0% (NOPAT €3,92B); định giá lùi về vùng khủng hoảng niềm tin 8,0x (0,4x P/B).
-- **Bear Case (25%):** €23,00 (-23,5%) - Kinh tế Đức suy thoái sâu hơn khiến nợ xấu khối doanh nghiệp Mittelstand và BĐS thương mại (CRE) tăng mạnh; ECB hạ lãi suất quyết liệt làm co hẹp NIM trong khi doanh thu FICC hạ nhiệt. ROE rơi xuống ~7,0%, đẩy định giá lùi về ~0,54x P/B (~6,0x Forward EPS), quanh đáy 52 tuần.
-- **Base Case (50%):** €35,00 (+16,4%) - Kinh tế châu Âu tăng trưởng chậm nhưng tránh được đổ vỡ tín dụng hệ thống; mảng Corporate Bank và DWS giữ nhịp ổn định giúp doanh thu tăng ~3%/năm và ROE cải thiện dần lên vùng 9,5% - 10,0%. Cổ phiếu tái định giá nhẹ lên ~0,82x P/B (~8,8x Forward EPS), tiệm cận mục tiêu trung bình Phố Wall (35,58 EUR).
-- **Bull Case (25%):** €42,00 (+39,7%) - Chính sách kích thích tài khóa tại Đức cải thiện niềm tin đầu tư doanh nghiệp, hoạt động M&A/DCM phục hồi mạnh cùng FICC sôi động đẩy ROE vượt mốc 11,0%. Thị trường thu hẹp mức chiết khấu xuống ~0,98x P/B (~10,6x Forward EPS).
-- **Weighted EV:** €33,75 (+12,2%) | **R:R:** 0,70x
+- **Bear Case (25%):** €23,00 (-22,1%) - Kinh tế Đức suy thoái sâu hơn khiến nợ xấu khối doanh nghiệp Mittelstand và BĐS thương mại (CRE) tăng mạnh; ECB hạ lãi suất quyết liệt làm co hẹp NIM trong khi doanh thu FICC hạ nhiệt. ROE rơi xuống ~7,0%, đẩy định giá lùi về ~0,54x P/B (~6,0x Forward EPS), quanh đáy 52 tuần.
+- **Base Case (50%):** €35,00 (+18,5%) - Kinh tế châu Âu tăng trưởng chậm nhưng tránh được đổ vỡ tín dụng hệ thống; mảng Corporate Bank và DWS giữ nhịp ổn định giúp doanh thu tăng ~3%/năm và ROE cải thiện dần lên vùng 9,5% - 10,0%. Cổ phiếu tái định giá nhẹ lên ~0,82x P/B (~8,8x Forward EPS), tiệm cận mục tiêu trung bình Phố Wall (35,58 EUR).
+- **Bull Case (25%):** €42,00 (+42,2%) - Chính sách kích thích tài khóa tại Đức cải thiện niềm tin đầu tư doanh nghiệp, hoạt động M&A/DCM phục hồi mạnh cùng FICC sôi động đẩy ROE vượt mốc 11,0%. Thị trường thu hẹp mức chiết khấu xuống ~0,98x P/B (~10,6x Forward EPS).
+- **Weighted EV:** €33,75 (+14,3%) | **R:R:** 0,83x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

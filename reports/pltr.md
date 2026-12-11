@@ -1,6 +1,6 @@
 # Palantir Technologies (PLTR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$178,54 (04/12/2026 17:01 CET) | **Vốn hóa:** \$439,49B | **Ngành:** Công nghệ & AI | **Sub-sector:** Nền tảng Phần mềm Dữ liệu & AI Doanh nghiệp / Quốc phòng (AIP, Foundry, Gotham) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$179,83 (11/12/2026 22:00 CET) | **Vốn hóa:** \$439,49B | **Ngành:** Công nghệ & AI | **Sub-sector:** Nền tảng Phần mềm Dữ liệu & AI Doanh nghiệp / Quốc phòng (AIP, Foundry, Gotham) | **Lynch:** Fast Grower
 
 *Nền tảng AIP đưa doanh thu Q3/2026 bùng nổ +95,9% YoY lên \$2,313 tỷ (Thương mại Mỹ \$984M lần đầu vượt Chính phủ Mỹ \$953M) với Rule of 40 đạt 158% và +\$10,34B tiền ròng, nhưng định giá cực đoan 60,3x P/S và 120,0x Trailing P/E không chừa chỗ cho bất kỳ cú chững tăng trưởng nào.*
 
@@ -81,14 +81,14 @@ Quyền lực quản trị tại Palantir được khóa chặt thông qua cổ 
 - **FY2028E (Base):** Doanh thu \$12,39B (+26,6%) | Biên EBIT 45,0% | LN ròng \$4,69B | EPS \$2,09 | FCF/cp \$1,88
 - **FY2029E (Base):** Doanh thu \$14,74B (+18,9%) | Biên EBIT 45,0% | LN ròng \$5,57B | EPS \$2,53 | FCF/cp \$2,27
 - **FY2030E (Base):** Doanh thu \$16,50B (+12,0%) | Biên EBIT 45,0% | LN ròng \$6,24B | EPS \$2,87 | FCF/cp \$2,59
-- **Định giá Ngược 2030 tại \$178,54:** Cần giá 2030 đạt \$261,40 (P/E 35,0x, EPS \$7,47, LN \$16,22B vs Base \$6,24B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +160% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$179,83:** Cần giá 2030 đạt \$263,29 (P/E 35,0x, EPS \$7,52, LN \$16,33B vs Base \$6,24B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +162% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Hoàn hảo (Base 5Y DCF) (EBIT 45,0%):** Giá hợp lý \$183,41 (+2,7%) - CAGR 5Y đạt 42% (DT 2031 ~\$42,1B), biên EBIT GAAP giữ 45,0%, Exit P/E 40x, WACC 10,5%, cộng +\$10,34B tiền ròng.
 - **Tầng 2 - Giảm tốc AI & Nén Bội số (-25% EBIT) (EBIT 33,8%):** Giá hợp lý \$63,38 (-64,5%) - Cạnh tranh hyperscaler kéo CAGR về 29,4%, tăng chi phí bán hàng/SBC ép biên EBIT về 33,8%, Exit P/E nén về 28x, WACC 11,5%.
 - **Tầng 3 - Chuẩn hóa SaaS Trưởng thành (-45% EBIT) (EBIT 24,8%):** Giá hợp lý \$27,84 (-84,4%) - CAGR 5Y hạ còn 20%, biên EBIT bình thường hóa về 24,8% (giống SaaS trưởng thành), Exit P/E phòng thủ 22x, WACC 12,5%.
-- **Bear Case (30%):** \$105,00 (-41,2%) - Tăng trưởng doanh thu hạ nhiệt nhanh về 25 - 30%/năm khi khách hàng doanh nghiệp thận trọng với ROI của AI hoặc đối thủ Microsoft/Databricks giành hợp đồng; thị trường nén bội số từ 60x Sales và 71x Fwd P/E xuống vùng ~25x Sales / 35x Fwd P/E.
-- **Base Case (45%):** \$195,00 (+9,2%) - Palantir duy trì CAGR doanh thu ~38 - 42% giai đoạn 2027 - 2029 với điểm Rule of 40 giữ trên 80% và biên EBIT ổn định 43% - 45%; bội số P/E nén dần khi lợi nhuận đuổi kịp vốn hóa \$440B.
-- **Bull Case (25%):** \$255,00 (+42,8%) - AIP trở thành chuẩn hệ điều hành AI doanh nghiệp toàn cầu tương tự vị thế ERP của SAP trước đây, giúp doanh thu giữ đà >50%/năm vượt mốc \$18B vào năm 2028 với biên EBIT tiệm cận 50%.
-- **Weighted EV:** \$183,00 (+2,5%) | **R:R:** 0,22x
+- **Bear Case (30%):** \$105,00 (-41,6%) - Tăng trưởng doanh thu hạ nhiệt nhanh về 25 - 30%/năm khi khách hàng doanh nghiệp thận trọng với ROI của AI hoặc đối thủ Microsoft/Databricks giành hợp đồng; thị trường nén bội số từ 60x Sales và 71x Fwd P/E xuống vùng ~25x Sales / 35x Fwd P/E.
+- **Base Case (45%):** \$195,00 (+8,4%) - Palantir duy trì CAGR doanh thu ~38 - 42% giai đoạn 2027 - 2029 với điểm Rule of 40 giữ trên 80% và biên EBIT ổn định 43% - 45%; bội số P/E nén dần khi lợi nhuận đuổi kịp vốn hóa \$440B.
+- **Bull Case (25%):** \$255,00 (+41,8%) - AIP trở thành chuẩn hệ điều hành AI doanh nghiệp toàn cầu tương tự vị thế ERP của SAP trước đây, giúp doanh thu giữ đà >50%/năm vượt mốc \$18B vào năm 2028 với biên EBIT tiệm cận 50%.
+- **Weighted EV:** \$183,00 (+1,8%) | **R:R:** 0,20x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,1/10) & Phản đề Munger
 

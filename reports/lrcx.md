@@ -1,6 +1,6 @@
 # Lam Research (LRCX) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$195,52 (04/12/2026 17:01 CET) | **Vốn hóa:** \$262,11B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị Sản xuất Bán dẫn (WFE - Khắc & Lắng đọng / Dịch vụ CSBG) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$182,15 (11/12/2026 22:00 CET) | **Vốn hóa:** \$262,11B | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị Sản xuất Bán dẫn (WFE - Khắc & Lắng đọng / Dịch vụ CSBG) | **Lynch:** Cyclical
 
 *Độc quyền nhóm khắc (Etch) và lắng đọng (Deposition) cho GAA/HBM/3D NAND lập kỷ lục 5 quý liên tiếp (\$8,22B Q1 FY27, biên EBIT >40%) kèm gói buyback \$25B, nhưng chiết khấu 52% từ đỉnh do lo ngại đỉnh chu kỳ WFE và tỷ trọng Trung Quốc 35%.*
 
@@ -85,14 +85,14 @@ Cập nhật 04/12/2026 về làn sóng CapEx bộ nhớ 4 hãng (2027-2029): Nh
 - **FY2028E (Base):** Doanh thu \$31,21B (+8,4%) | Biên EBIT 36,5% | LN ròng \$9,74B | EPS \$8,04 | FCF/cp \$7,23
 - **FY2029E (Base):** Doanh thu \$33,27B (+6,6%) | Biên EBIT 36,5% | LN ròng \$10,38B | EPS \$8,70 | FCF/cp \$7,83
 - **FY2030E (Base):** Doanh thu \$34,93B (+5,0%) | Biên EBIT 36,5% | LN ròng \$10,90B | EPS \$9,27 | FCF/cp \$8,34
-- **Định giá Ngược 2030 tại \$195,52:** Cần giá 2030 đạt \$286,26 (P/E 20,2x, EPS \$14,14, LN \$16,63B vs Base \$10,90B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$182,15:** Cần giá 2030 đạt \$266,69 (P/E 20,2x, EPS \$13,18, LN \$15,49B vs Base \$10,90B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +42% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Run-Rate) (EBIT 38,0%):** Giá hợp lý \$215,20 (+2,6%) - Doanh thu FY27E đạt \$34,00B (phản ánh nền Q1 \$8,22B và Q2 guidance \$8,60B dù Trung Quốc hạ nhiệt nhẹ); biên EBIT chuẩn hóa 38,0%, thuế 14,5%, EV/NOPAT 24,0x cộng \$3,70B tiền ròng trên 1.249,17M cp.
 - **Tầng 2 - Nén Biên LN (Sốc Cắt giảm Trung Quốc) (EBIT 32,5%):** Giá hợp lý \$125,31 (-40,3%) - Lệnh siết xuất khẩu kéo tỷ trọng Trung Quốc từ 35% về ~18%, đưa doanh thu về \$27,50B; đòn bẩy hoạt động nén biên EBIT về 32,5%, bội số giảm về 20,0x NOPAT cộng \$3,70B tiền ròng.
 - **Tầng 3 - Suy thoái Chu kỳ WFE (-25% CapEx Fab) (EBIT 27,0%):** Giá hợp lý \$68,01 (-67,6%) - Đóng băng mở rộng fab bộ nhớ/logic khiến doanh thu lùi về \$22,00B (vùng giữa FY25-FY26); biên EBIT lùi về 27,0% (thấp hơn đáy FY24 28,7%), bội số phòng thủ 16,0x NOPAT cộng \$3,70B.
-- **Bear Case (25%):** \$160,00 (-18,2%) - Chu kỳ WFE đảo chiều giảm -15% trong năm tới do khách hàng bộ nhớ/logic trì hoãn mở rộng fab và Mỹ siết dịch vụ/phụ tùng CSBG tại Trung Quốc; biên EBIT co về 29%, P/E bị nén về 16x.
-- **Base Case (50%):** \$285,00 (+45,8%) - Nhu cầu WFE cho tiến trình GAA 2nm, HBM4 và 3D NAND thế hệ mới bù đắp sự hạ nhiệt tại Trung Quốc; doanh thu bình thường hóa tăng 12%/năm với biên EBIT 36,5% và hệ số P/E hợp lý 22x trên EPS ~\$12,95.
-- **Bull Case (25%):** \$375,00 (+91,8%) - Siêu chu kỳ AI Fab kéo dài sang 2028, tỷ trọng khắc sâu và lắng đọng Molybdenum/ALD trên mỗi wafer tăng đột biến, giúp LRCX giữ biên EBIT >38% và định giá lại lên 25x trên EPS \$15,00.
-- **Weighted EV:** \$276,25 (+41,3%) | **R:R:** 2,52x
+- **Bear Case (25%):** \$160,00 (-12,2%) - Chu kỳ WFE đảo chiều giảm -15% trong năm tới do khách hàng bộ nhớ/logic trì hoãn mở rộng fab và Mỹ siết dịch vụ/phụ tùng CSBG tại Trung Quốc; biên EBIT co về 29%, P/E bị nén về 16x.
+- **Base Case (50%):** \$285,00 (+56,5%) - Nhu cầu WFE cho tiến trình GAA 2nm, HBM4 và 3D NAND thế hệ mới bù đắp sự hạ nhiệt tại Trung Quốc; doanh thu bình thường hóa tăng 12%/năm với biên EBIT 36,5% và hệ số P/E hợp lý 22x trên EPS ~\$12,95.
+- **Bull Case (25%):** \$375,00 (+105,9%) - Siêu chu kỳ AI Fab kéo dài sang 2028, tỷ trọng khắc sâu và lắng đọng Molybdenum/ALD trên mỗi wafer tăng đột biến, giúp LRCX giữ biên EBIT >38% và định giá lại lên 25x trên EPS \$15,00.
+- **Weighted EV:** \$276,25 (+51,7%) | **R:R:** 4,64x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,8/10) & Phản đề Munger
 

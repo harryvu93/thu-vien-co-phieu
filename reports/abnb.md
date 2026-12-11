@@ -1,6 +1,6 @@
 # Airbnb Inc. (ABNB) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$182,16 (04/12/2026 17:01 CET) | **Vốn hóa:** \$108,46B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nền tảng Du lịch Trực tuyến (OTA) & Lưu trú Chia sẻ (Alternative Accommodations, Experiences & Services) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$189,61 (11/12/2026 22:00 CET) | **Vốn hóa:** \$108,46B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nền tảng Du lịch Trực tuyến (OTA) & Lưu trú Chia sẻ (Alternative Accommodations, Experiences & Services) | **Lynch:** Fast Grower
 
 *Nền tảng lưu trú chia sẻ tái tăng tốc doanh thu Q3/2026 +18,9% YoY lên \$4,87 tỷ (155 triệu đêm & chỗ trải nghiệm, GBV \$27,7 tỷ) và công bố gói buyback mới \$12 tỷ với \$10,08 tỷ tiền mặt ròng, nhưng P/E 34,1x và chi phí SBC \$1,40 tỷ trong 9M/2026 để lại biên an toàn mỏng trước siết chặt STR tại EU và đô thị lớn.*
 
@@ -82,14 +82,14 @@ Airbnb được điều hành bởi bộ ba đồng sáng lập Brian Chesky (Ch
 - **FY2028E (Base):** Doanh thu \$16,96B (+9,3%) | Biên EBIT 23,5% | LN ròng \$3,15B | EPS \$7,64 | FCF/cp \$6,88
 - **FY2029E (Base):** Doanh thu \$18,18B (+7,2%) | Biên EBIT 23,5% | LN ròng \$3,38B | EPS \$8,32 | FCF/cp \$7,49
 - **FY2030E (Base):** Doanh thu \$19,15B (+5,3%) | Biên EBIT 23,5% | LN ròng \$3,55B | EPS \$8,89 | FCF/cp \$8,00
-- **Định giá Ngược 2030 tại \$182,16:** Cần giá 2030 đạt \$266,70 (P/E 24,8x, EPS \$10,74, LN \$4,29B vs Base \$3,55B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$189,61:** Cần giá 2030 đạt \$277,61 (P/E 24,8x, EPS \$11,18, LN \$4,47B vs Base \$3,55B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +26% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 27,0x) (EBIT 23,5%):** Giá hợp lý \$149,71 (-17,6%) - Doanh thu tăng +13,5% lên \$15,81 tỷ, biên EBIT 23,5%, thuế 21,0% (NOPAT \$2,94 tỷ); áp dụng target P/E 27,0x cộng \$10,08 tỷ tiền mặt ròng (\$89,33 tỷ) chia cho ~596,7 triệu cổ phần kinh tế (Class A + Class B).
 - **Tầng 2 - Hết đà RNPL & Đầu tư Dịch vụ Mới (-25% EBIT) (EBIT 17,6%):** Giá hợp lý \$84,02 (-53,8%) - Cầu du lịch chững lại (-6% doanh thu về \$13,09 tỷ), chi phí AI/Services kéo biên EBIT giảm 25% về 17,6% (NOPAT \$1,82 tỷ), P/E nén về 22,0x cộng \$10,08 tỷ tiền mặt ròng trên 596,7 triệu CP kinh tế.
 - **Tầng 3 - Suy thoái Du lịch & Siết Đô thị Toàn cầu (-45% EBIT) (EBIT 12,9%):** Giá hợp lý \$53,35 (-70,6%) - Suy thoái kéo doanh thu giảm -15% về \$11,84 tỷ, biên EBIT giảm 45% về 12,9% (NOPAT \$1,21 tỷ), P/E phòng thủ 18,0x cộng \$10,08 tỷ tiền mặt ròng trên 596,7 triệu CP kinh tế.
-- **Bear Case (25%):** \$140,00 (-23,1%) - Tăng trưởng Nights & Seats Booked hụt hơi về 7% - 8% khi hiệu ứng Reserve Now, Pay Later qua đỉnh và quy định EU 2024/1028 cắt giảm nguồn cung đô thị; đầu tư vào Experiences/Services và AI kéo biên EBIT lùi về 19,5%; thị trường nén định giá về 21x Forward P/E.
-- **Base Case (50%):** \$198,00 (+8,7%) - Doanh thu tăng trưởng bình quân +13,5%/năm nhờ mở rộng thị trường quốc tế và đóng góp ban đầu từ dịch vụ mới; biên EBIT duy trì quanh 23,5% nhờ lưu lượng trực tiếp và phí 15,5% host-only; thị trường giữ bội số hợp lý quanh 27x Forward P/E (thấp nhẹ so với trung bình 39 chuyên gia là \$207,18).
-- **Bull Case (25%):** \$240,00 (+31,8%) - Mảng Experiences & Services mở rộng thành công thành nguồn thu tỷ USD mới, giúp doanh thu duy trì đà tăng >+17%/năm và đòn bẩy hoạt động đẩy biên EBIT vượt 25,5%; hiệu ứng tìm kiếm AI tích hợp giữ chân người dùng trực tiếp và P/E giữ vùng 30x (tiệm cận mục tiêu cao \$245).
-- **Weighted EV:** \$194,00 (+6,5%) | **R:R:** 0,38x
+- **Bear Case (25%):** \$140,00 (-26,2%) - Tăng trưởng Nights & Seats Booked hụt hơi về 7% - 8% khi hiệu ứng Reserve Now, Pay Later qua đỉnh và quy định EU 2024/1028 cắt giảm nguồn cung đô thị; đầu tư vào Experiences/Services và AI kéo biên EBIT lùi về 19,5%; thị trường nén định giá về 21x Forward P/E.
+- **Base Case (50%):** \$198,00 (+4,4%) - Doanh thu tăng trưởng bình quân +13,5%/năm nhờ mở rộng thị trường quốc tế và đóng góp ban đầu từ dịch vụ mới; biên EBIT duy trì quanh 23,5% nhờ lưu lượng trực tiếp và phí 15,5% host-only; thị trường giữ bội số hợp lý quanh 27x Forward P/E (thấp nhẹ so với trung bình 39 chuyên gia là \$207,18).
+- **Bull Case (25%):** \$240,00 (+26,6%) - Mảng Experiences & Services mở rộng thành công thành nguồn thu tỷ USD mới, giúp doanh thu duy trì đà tăng >+17%/năm và đòn bẩy hoạt động đẩy biên EBIT vượt 25,5%; hiệu ứng tìm kiếm AI tích hợp giữ chân người dùng trực tiếp và P/E giữ vùng 30x (tiệm cận mục tiêu cao \$245).
+- **Weighted EV:** \$194,00 (+2,3%) | **R:R:** 0,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

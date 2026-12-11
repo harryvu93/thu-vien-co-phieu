@@ -1,6 +1,6 @@
 # Apple Inc. (AAPL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$347,30 (04/12/2026 17:01 CET) | **Vốn hóa:** \$5,03T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị tiêu dùng cao cấp, Silicon tự thiết kế & Hệ sinh thái Dịch vụ | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$338,65 (11/12/2026 22:00 CET) | **Vốn hóa:** \$5,03T | **Ngành:** Bán dẫn & Phần cứng | **Sub-sector:** Thiết bị tiêu dùng cao cấp, Silicon tự thiết kế & Hệ sinh thái Dịch vụ | **Lynch:** Stalwart
 
 *Cỗ máy tạo dòng tiền tự do \$136,1 tỷ FY26 với hệ sinh thái 2 tỷ+ thiết bị và 1,5 tỷ thuê bao trả phí dưới thời tân CEO John Ternus, nhưng P/E 38,5x và tồn kho tăng vọt 154% khiến biên an toàn gần như bằng không.*
 
@@ -86,14 +86,14 @@ Cấu trúc quản trị bước vào kỷ nguyên hậu Tim Cook một cách ê
 - **FY2028E (Base):** Doanh thu \$546,66B (+6,3%) | Biên EBIT 33,0% | LN ròng \$150,63B | EPS \$10,68 | FCF/cp \$9,62
 - **FY2029E (Base):** Doanh thu \$575,09B (+5,2%) | Biên EBIT 33,0% | LN ròng \$158,47B | EPS \$11,41 | FCF/cp \$10,27
 - **FY2030E (Base):** Doanh thu \$599,30B (+4,2%) | Biên EBIT 33,0% | LN ròng \$165,14B | EPS \$12,07 | FCF/cp \$10,86
-- **Định giá Ngược 2030 tại \$347,30:** Cần giá 2030 đạt \$508,48 (P/E 26,7x, EPS \$19,06, LN \$260,71B vs Base \$165,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +58% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$338,65:** Cần giá 2030 đạt \$495,82 (P/E 26,7x, EPS \$18,58, LN \$254,22B vs Base \$165,14B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +54% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 33,0%):** Giá hợp lý \$342,19 (-1,1%) - Doanh thu FY27E tăng +8,5% lên \$519,53B nhờ Dịch vụ +10% và iPhone ổn định; biên EBIT giữ nguyên 33,0% (NOPAT \$143,16B); bội số EV/NOPAT 35,0x trừ nợ ròng \$37,76B trên 14.532,2M cp.
 - **Tầng 2 - Sốc Thuế quan, Bộ nhớ & Tồn kho (EBIT 28,0%):** Giá hợp lý \$184,67 (-46,7%) - Doanh thu đi ngang \$485,0B (+1,3% vs FY26) do nhu cầu iPhone Duo chững và chiết khấu tồn kho; lạm phát DRAM + thuế quan kéo biên EBIT giảm 500 bps về 28,0% (NOPAT \$113,39B); bội số nén về 24,0x trừ nợ ròng \$37,76B.
 - **Tầng 3 - Suy thoái Vĩ mô & Cắt phí App Store (EBIT 24,0%):** Giá hợp lý \$107,86 (-68,8%) - Suy thoái tiêu dùng kết hợp phán quyết DOJ/DMA ép giảm phí Dịch vụ kéo doanh thu về \$445,0B (-7,1% vs FY26) và biên EBIT về 24,0% (NOPAT \$89,18B); bội số phòng thủ 18,0x trừ nợ ròng \$37,76B.
-- **Bear Case (25%):** \$260,00 (-25,1%) - Tăng trưởng doanh thu chậm lại còn 4% - 5% do sự cố iPhone Duo làm suy giảm nhu cầu nâng cấp, tồn kho 14,5 tỷ USD buộc phải chiết khấu và phí App Store bị cắt giảm bởi phán quyết chống độc quyền; P/E nén về 24x - 25x.
-- **Base Case (50%):** \$355,00 (+2,2%) - Doanh thu tăng 8% - 9%/năm nhờ Dịch vụ duy trì đà tăng hai chữ số và HomeView bù đắp phần nào mảng Wearables; biên EBIT giữ quanh 33%, thị trường chấp nhận P/E mục tiêu ~30x - 31x (sát trung vị Phố Wall \$356,50).
-- **Bull Case (25%):** \$415,00 (+19,5%) - Siêu chu kỳ nâng cấp AI trên iPhone/Mac kết hợp HomeView thành công giúp doanh thu tăng tốc >12%/năm, biên gộp vượt 50% nhờ đòn bẩy Dịch vụ; bội số giữ ở 34x - 35x.
-- **Weighted EV:** \$346,25 (-0,3%) | **R:R:** 0,09x
+- **Bear Case (25%):** \$260,00 (-23,2%) - Tăng trưởng doanh thu chậm lại còn 4% - 5% do sự cố iPhone Duo làm suy giảm nhu cầu nâng cấp, tồn kho 14,5 tỷ USD buộc phải chiết khấu và phí App Store bị cắt giảm bởi phán quyết chống độc quyền; P/E nén về 24x - 25x.
+- **Base Case (50%):** \$355,00 (+4,8%) - Doanh thu tăng 8% - 9%/năm nhờ Dịch vụ duy trì đà tăng hai chữ số và HomeView bù đắp phần nào mảng Wearables; biên EBIT giữ quanh 33%, thị trường chấp nhận P/E mục tiêu ~30x - 31x (sát trung vị Phố Wall \$356,50).
+- **Bull Case (25%):** \$415,00 (+22,5%) - Siêu chu kỳ nâng cấp AI trên iPhone/Mac kết hợp HomeView thành công giúp doanh thu tăng tốc >12%/năm, biên gộp vượt 50% nhờ đòn bẩy Dịch vụ; bội số giữ ở 34x - 35x.
+- **Weighted EV:** \$346,25 (+2,2%) | **R:R:** 0,21x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

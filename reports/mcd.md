@@ -1,6 +1,6 @@
 # McDonald's Corp. (MCD) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$285,87 (04/12/2026 17:01 CET) | **Vốn hóa:** \$197,16B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Chuỗi Nhà hàng Phục vụ Nhanh (QSR), Nhượng quyền & Bất động sản Thương mại | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$283,78 (11/12/2026 22:00 CET) | **Vốn hóa:** \$197,16B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Chuỗi Nhà hàng Phục vụ Nhanh (QSR), Nhượng quyền & Bất động sản Thương mại | **Lynch:** Stalwart
 
 *Cỗ máy nhượng quyền 46.554 nhà hàng (~95% franchised) đạt \$38B+ systemwide sales Q3/2026 với biên EBIT 46,1% và cổ tức tăng +4% lên \$1,93/quý, nhưng doanh thu TTM chững lại (+1,1%), SSSG Mỹ -0,2% và nợ ròng \$53,35 tỷ đặt trọng tâm vào chiến dịch McValue 2.0.*
 
@@ -80,14 +80,14 @@ Cơ cấu quản trị điều hành ổn định với dàn lãnh đạo nòng 
 - **FY2028E (Base):** Doanh thu \$30,04B (+3,8%) | Biên EBIT 44,0% | LN ròng \$10,51B | EPS \$15,35 | FCF/cp \$13,81
 - **FY2029E (Base):** Doanh thu \$31,09B (+3,5%) | Biên EBIT 43,0% | LN ròng \$10,63B | EPS \$15,76 | FCF/cp \$14,18
 - **FY2030E (Base):** Doanh thu \$32,07B (+3,2%) | Biên EBIT 42,0% | LN ròng \$10,71B | EPS \$16,12 | FCF/cp \$14,51
-- **Định giá Ngược 2030 tại \$285,87:** Cần giá 2030 đạt \$418,53 (P/E 20,7x, EPS \$20,22, LN \$13,43B vs Base \$10,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +25% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$283,78:** Cần giá 2030 đạt \$415,48 (P/E 20,7x, EPS \$20,07, LN \$13,34B vs Base \$10,71B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +25% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EBIT 46,0% & Target P/E 22,5x) (EBIT 46,0%):** Giá hợp lý \$262,85 (-5,9%) - Doanh thu tăng +4,5% lên \$29,03B, biên EBIT duy trì 46,0% (NOPAT \$10,62B); bội số 22,5x trừ nợ ròng \$53,35B trên 705,78M cp.
 - **Tầng 2 - Chiến tranh Giá QSR & Trợ giá Nhượng quyền (EBIT 43,0%):** Giá hợp lý \$174,73 (-37,5%) - Traffic suy yếu kéo doanh thu lùi về \$27,20B, trợ giá combo kéo biên EBIT về 43,0% (NOPAT \$9,30B); bội số nén về 19,0x trừ nợ ròng \$53,35B.
 - **Tầng 3 - Suy thoái Sâu & Tái cấp vốn Lãi suất Cao (EBIT 39,0%):** Giá hợp lý \$103,64 (-62,9%) - Suy thoái kéo doanh thu về \$25,50B, biên EBIT giảm về 39,0% (NOPAT \$7,91B) do giảm thu tiền thuê theo doanh số; bội số 16,0x trừ nợ ròng \$53,35B.
-- **Bear Case (25%):** \$240,00 (-16,0%) - Lưu lượng khách thu nhập thấp tại Mỹ và châu Âu (như Pháp) tiếp tục suy giảm, buộc MCD tung khuyến mãi mạnh khiến tăng trưởng doanh thu đi ngang (~1%) và biên EBIT nén về 43%; P/E chiết khấu về vùng 17,5x - 18,0x.
-- **Base Case (50%):** \$305,00 (+6,7%) - Doanh thu tăng trưởng 4,5%/năm nhờ mở mới cửa hàng quốc tế và ổn định traffic qua các combo giá trị hợp lý; biên EBIT duy trì quanh 46%, P/E phục hồi lên 22,5x (sát trung vị đồng thuận Phố Wall \$300,00).
-- **Bull Case (25%):** \$350,00 (+22,4%) - Nhu cầu tiêu dùng hồi phục mạnh kết hợp thành công từ mảng đồ uống/gà rán và cải cách nhượng quyền giúp doanh thu tăng tốc 6,5%/năm; biên EBIT mở rộng lên 47,5% và P/E tái định giá lên 25,0x (vượt nhẹ đỉnh 52 tuần \$341,75).
-- **Weighted EV:** \$300,00 (+4,9%) | **R:R:** 0,42x
+- **Bear Case (25%):** \$240,00 (-15,4%) - Lưu lượng khách thu nhập thấp tại Mỹ và châu Âu (như Pháp) tiếp tục suy giảm, buộc MCD tung khuyến mãi mạnh khiến tăng trưởng doanh thu đi ngang (~1%) và biên EBIT nén về 43%; P/E chiết khấu về vùng 17,5x - 18,0x.
+- **Base Case (50%):** \$305,00 (+7,5%) - Doanh thu tăng trưởng 4,5%/năm nhờ mở mới cửa hàng quốc tế và ổn định traffic qua các combo giá trị hợp lý; biên EBIT duy trì quanh 46%, P/E phục hồi lên 22,5x (sát trung vị đồng thuận Phố Wall \$300,00).
+- **Bull Case (25%):** \$350,00 (+23,3%) - Nhu cầu tiêu dùng hồi phục mạnh kết hợp thành công từ mảng đồ uống/gà rán và cải cách nhượng quyền giúp doanh thu tăng tốc 6,5%/năm; biên EBIT mở rộng lên 47,5% và P/E tái định giá lên 25,0x (vượt nhẹ đỉnh 52 tuần \$341,75).
+- **Weighted EV:** \$300,00 (+5,7%) | **R:R:** 0,48x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

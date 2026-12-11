@@ -1,6 +1,6 @@
 # AstraZeneca PLC (AZN) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$190,50 (04/12/2026 17:00 CET) | **Vốn hóa:** \$289,16B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Đa chuyên khoa (Ung thư, Tim mạch-Chuyển hóa, Hô hấp & Bệnh hiếm) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$184,69 (11/12/2026 22:00 CET) | **Vốn hóa:** \$289,16B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Dược phẩm sinh học Đa chuyên khoa (Ung thư, Tim mạch-Chuyển hóa, Hô hấp & Bệnh hiếm) | **Lynch:** Stalwart
 
 *Hoàn tất niêm yết trực tiếp cổ phiếu phổ thông trên NYSE đầu năm 2026 và đạt tăng trưởng lợi nhuận lõi Q3/2026 +17% YoY nhờ trụ cột Ung thư học (\$21,89B trong 9M), AZN giao dịch tại 16,48x Forward P/E với đường ống thuốc mới >\$20 tỷ bù đắp vách đá sáng chế Farxiga và áp lực VBP Trung Quốc.*
 
@@ -86,14 +86,14 @@ Quản trị doanh nghiệp ổn định và giàu kinh nghiệm chuyên môn: C
 - **FY2028E (Base):** Doanh thu \$70,67B (+5,9%) | Biên EBIT 26,5% | LN ròng \$14,98B | EPS \$9,96 | FCF/cp \$8,96
 - **FY2029E (Base):** Doanh thu \$74,12B (+4,9%) | Biên EBIT 26,5% | LN ròng \$15,71B | EPS \$10,60 | FCF/cp \$9,54
 - **FY2030E (Base):** Doanh thu \$77,04B (+3,9%) | Biên EBIT 26,5% | LN ròng \$16,33B | EPS \$11,19 | FCF/cp \$10,07
-- **Định giá Ngược 2030 tại \$190,50:** Cần giá 2030 đạt \$278,91 (P/E 17,0x, EPS \$16,39, LN \$23,92B vs Base \$16,33B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$184,69:** Cần giá 2030 đạt \$270,40 (P/E 17,0x, EPS \$15,89, LN \$23,19B vs Base \$16,33B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +42% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 26,5%):** Giá hợp lý \$208,71 (+11,9%) - Doanh thu FY27E tăng +8,0% lên \$67,37B nhờ Ung thư học và Alexion; biên EBIT giữ ở 26,5% (NOPAT \$14,28B sau thuế 20%); bội số EV/NOPAT 24,5x trừ nợ ròng \$26,16B trên 1.550,92M cp.
 - **Tầng 2 - Sốc Farxiga LOE Nặng & Thuế quan / VBP Trung Quốc (EBIT 22,5%):** Giá hợp lý \$149,25 (-20,0%) - CVRM giảm sâu hơn dự kiến kèm thuế quan Mỹ kéo tăng trưởng doanh thu FY27E xuống còn +2,0% (\$63,63B) và biên EBIT lùi 400 bps về 22,5% (NOPAT \$11,45B); EV/NOPAT nén về 22,5x trừ nợ ròng \$26,16B.
 - **Tầng 3 - Thất bại Phase III Trọng điểm & Áp giá IRA Sâu (EBIT 19,0%):** Giá hợp lý \$96,79 (-48,1%) - Kết hợp suy giảm doanh thu -4,6% về \$59,50B do mất độc quyền nhanh + thất bại lâm sàng ADC/oral GLP-1, biên EBIT nén về 19,0% (NOPAT \$9,04B); EV/NOPAT phòng thủ 19,5x trừ nợ ròng \$26,16B.
-- **Bear Case (25%):** \$155,00 (-18,6%) - Doanh thu Farxiga và Soliris xói mòn nhanh hơn dự kiến do cạnh tranh generic/IRA tại Mỹ, kết hợp thất bại thử nghiệm lâm sàng Phase III ở mảng ADC/ung thư hoặc gián đoạn kinh doanh tại Trung Quốc; biên EBIT lùi về 22% và P/E nén về ~14x.
-- **Base Case (50%):** \$210,00 (+10,2%) - Doanh thu tăng trưởng ổn định 7,5% - 8,5%/năm nhờ Tagrisso, Enhertu, Datroway, Ultomiris và Tezspire bù đắp đà giảm của Farxiga; biên EBIT giữ quanh 26% - 27%, thị trường định giá lại AZN ở 18,5x Forward P/E (sát mục tiêu trung bình Phố Wall \$209,34).
-- **Bull Case (25%):** \$242,00 (+27,0%) - Danh mục thuốc mới \$20 tỷ vượt kỳ vọng thương mại hóa, dữ liệu lâm sàng mảng ung thư và thuốc chuyển hóa/GLP-1 đường uống đột phá giúp doanh thu tăng tốc >11%/năm và biên EBIT tiến sát 30%; bội số mở rộng lên 21x Forward P/E.
-- **Weighted EV:** \$204,25 (+7,2%) | **R:R:** 0,55x
+- **Bear Case (25%):** \$155,00 (-16,1%) - Doanh thu Farxiga và Soliris xói mòn nhanh hơn dự kiến do cạnh tranh generic/IRA tại Mỹ, kết hợp thất bại thử nghiệm lâm sàng Phase III ở mảng ADC/ung thư hoặc gián đoạn kinh doanh tại Trung Quốc; biên EBIT lùi về 22% và P/E nén về ~14x.
+- **Base Case (50%):** \$210,00 (+13,7%) - Doanh thu tăng trưởng ổn định 7,5% - 8,5%/năm nhờ Tagrisso, Enhertu, Datroway, Ultomiris và Tezspire bù đắp đà giảm của Farxiga; biên EBIT giữ quanh 26% - 27%, thị trường định giá lại AZN ở 18,5x Forward P/E (sát mục tiêu trung bình Phố Wall \$209,34).
+- **Bull Case (25%):** \$242,00 (+31,0%) - Danh mục thuốc mới \$20 tỷ vượt kỳ vọng thương mại hóa, dữ liệu lâm sàng mảng ung thư và thuốc chuyển hóa/GLP-1 đường uống đột phá giúp doanh thu tăng tốc >11%/năm và biên EBIT tiến sát 30%; bội số mở rộng lên 21x Forward P/E.
+- **Weighted EV:** \$204,25 (+10,6%) | **R:R:** 0,85x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

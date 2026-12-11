@@ -1,6 +1,6 @@
 # Robinhood Markets (HOOD) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$70,19 (04/12/2026 17:01 CET) | **Vốn hóa:** \$64,74B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Bán lẻ, Phái sinh & Tài sản số (Retail Brokerage & Fintech) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$67,13 (11/12/2026 22:00 CET) | **Vốn hóa:** \$64,74B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Bán lẻ, Phái sinh & Tài sản số (Retail Brokerage & Fintech) | **Lynch:** Fast Grower
 
 *Doanh thu Q3/2026 lập kỷ lục lịch sử \$1,42 tỷ (+12% YoY) nhờ Options (+31%), Equities (+41%), Robinhood Gold (5,2 triệu thuê bao) và bùng nổ Prediction Markets (>6x lên \$173M), bất chấp crypto lao dốc -55% YoY; tuy nhiên P/S 12,74x khiến HOOD (\$70,19 - \$71,90) nhạy cảm cao với lãi suất và mùa đông crypto.*
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị nổi bật với sự kết hợp giữa nhà sáng lậ
 - **FY2028E (Base):** Doanh thu \$6,79B (+13,8%) | Biên EBIT 45,0% | LN ròng \$2,44B | EPS \$2,99 | FCF/cp \$2,69
 - **FY2029E (Base):** Doanh thu \$7,48B (+10,2%) | Biên EBIT 45,0% | LN ròng \$2,69B | EPS \$3,25 | FCF/cp \$2,92
 - **FY2030E (Base):** Doanh thu \$8,00B (+7,0%) | Biên EBIT 45,0% | LN ròng \$2,88B | EPS \$3,42 | FCF/cp \$3,08
-- **Định giá Ngược 2030 tại \$70,19:** Cần giá 2030 đạt \$102,77 (P/E 23,9x, EPS \$4,30, LN \$3,62B vs Base \$2,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +26% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$67,13:** Cần giá 2030 đạt \$98,29 (P/E 23,9x, EPS \$4,11, LN \$3,46B vs Base \$2,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +20% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 45,0%):** Giá hợp lý \$59,26 (-15,6%) - Doanh thu TTM \$5,08B tăng trưởng 21,0%/năm nhờ Options, Gold & Prediction Markets; biên EBIT 45,0%, thuế 20%, P/E mục tiêu 26,0x, WACC 10,5% (net_cash_b=0,0 theo chuẩn Tài chính).
 - **Tầng 2 - Hạ Lãi suất & Hạ nhiệt Options/Event (-20% EBIT) (EBIT 36,0%):** Giá hợp lý \$30,53 (-56,5%) - Fed cắt giảm lãi suất kéo NII giảm sâu và quy định hạn chế Event Contracts; doanh thu nền \$4,80B (tăng trưởng 12,0%), biên EBIT về 36,0%, P/E 20,0x, WACC 11,5%.
 - **Tầng 3 - Thị trường Gấu Kép (Chứng khoán + Crypto, -38% EBIT) (EBIT 28,0%):** Giá hợp lý \$14,86 (-78,8%) - Thị trường chứng khoán và crypto suy giảm đồng thời khiến doanh thu co về \$4,30B (+4,0% CAGR), margin book thu hẹp, biên EBIT về 28,0%, P/E 15,0x, WACC 12,5%.
-- **Bear Case (30%):** \$45,00 (-35,9%) - Mùa đông crypto kéo dài khiến doanh thu giao dịch tài sản số lao dốc, kết hợp Fed hạ lãi suất nhanh làm thu nhập lãi thuần (cash sweep & margin) co hẹp. Tăng trưởng doanh thu chững về < 5% và biên EBIT lùi về 32% - 35%, kéo định giá về ~16x - 17x P/E và ~7x P/S.
-- **Base Case (45%):** \$82,00 (+16,8%) - Dòng tiền nạp ròng và Tài sản Lưu ký (AUC) tiếp tục tăng trưởng ~18% - 20%/năm nhờ Robinhood Gold và tài khoản hưu trí, bù đắp sự trầm lắng của mảng crypto. Doanh thu tăng ~16%/năm với biên EBIT giữ quanh 44%, định giá hợp lý quanh 22x - 24x Forward P/E.
-- **Bull Case (25%):** \$115,00 (+63,8%) - Thị trường tiền mã hóa và giao dịch chứng khoán cá nhân phục hồi mạnh mẽ trong năm 2027, kết hợp mở rộng thị phần quốc tế (Anh/EU) và dư nợ thẻ tín dụng/margin giúp doanh thu vượt \$6,5 tỷ và EPS bật tăng, đưa cổ phiếu tiến sát trung vị mục tiêu Phố Wall (\$120).
-- **Weighted EV:** \$79,15 (+12,8%) | **R:R:** 0,47x
+- **Bear Case (30%):** \$45,00 (-33,0%) - Mùa đông crypto kéo dài khiến doanh thu giao dịch tài sản số lao dốc, kết hợp Fed hạ lãi suất nhanh làm thu nhập lãi thuần (cash sweep & margin) co hẹp. Tăng trưởng doanh thu chững về < 5% và biên EBIT lùi về 32% - 35%, kéo định giá về ~16x - 17x P/E và ~7x P/S.
+- **Base Case (45%):** \$82,00 (+22,2%) - Dòng tiền nạp ròng và Tài sản Lưu ký (AUC) tiếp tục tăng trưởng ~18% - 20%/năm nhờ Robinhood Gold và tài khoản hưu trí, bù đắp sự trầm lắng của mảng crypto. Doanh thu tăng ~16%/năm với biên EBIT giữ quanh 44%, định giá hợp lý quanh 22x - 24x Forward P/E.
+- **Bull Case (25%):** \$115,00 (+71,3%) - Thị trường tiền mã hóa và giao dịch chứng khoán cá nhân phục hồi mạnh mẽ trong năm 2027, kết hợp mở rộng thị phần quốc tế (Anh/EU) và dư nợ thẻ tín dụng/margin giúp doanh thu vượt \$6,5 tỷ và EPS bật tăng, đưa cổ phiếu tiến sát trung vị mục tiêu Phố Wall (\$120).
+- **Weighted EV:** \$79,15 (+17,9%) | **R:R:** 0,67x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

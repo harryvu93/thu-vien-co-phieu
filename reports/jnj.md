@@ -1,6 +1,6 @@
 # Johnson & Johnson (JNJ) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$270,75 (04/12/2026 17:01 CET) | **Vốn hóa:** \$636,25B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Y tế Tích hợp: Dược phẩm Đặc trị (Innovative Medicine) & Thiết bị Y khoa (MedTech) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$258,48 (11/12/2026 22:00 CET) | **Vốn hóa:** \$636,25B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Y tế Tích hợp: Dược phẩm Đặc trị (Innovative Medicine) & Thiết bị Y khoa (MedTech) | **Lynch:** Stalwart
 
 *Bước qua cột mốc lịch sử >\$100 tỷ doanh thu FY26 nhờ Darzalex (\$4,24B Q3) và Tremfya (+68,2% vượt qua hố sâu Stelara) cùng màn lắp đặt thương mại robot OTTAVA, nhưng chi phí M&A (Firefly Bio, thỏa thuận \$2,2B-\$3,3B Ollin) và đề xuất dàn xếp \$5,5B Talc khiến lợi nhuận ròng Q3 còn \$210M và tỷ lệ FCF/OCF giảm về 70,7%.*
 
@@ -82,14 +82,14 @@ Cơ cấu quản trị đại chúng lâu đời, ổn định và minh bạch d
 - **FY2028E (Base):** Doanh thu \$109,11B (+4,5%) | Biên EBIT 26,6% | LN ròng \$23,95B | EPS \$10,25 | FCF/cp \$9,23
 - **FY2029E (Base):** Doanh thu \$113,28B (+3,8%) | Biên EBIT 26,6% | LN ròng \$24,86B | EPS \$10,81 | FCF/cp \$9,73
 - **FY2030E (Base):** Doanh thu \$116,94B (+3,2%) | Biên EBIT 26,6% | LN ròng \$25,66B | EPS \$11,32 | FCF/cp \$10,19
-- **Định giá Ngược 2030 tại \$270,75:** Cần giá 2030 đạt \$396,41 (P/E 20,2x, EPS \$19,59, LN \$44,38B vs Base \$25,66B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$258,48:** Cần giá 2030 đạt \$378,44 (P/E 20,2x, EPS \$18,70, LN \$42,37B vs Base \$25,66B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +65% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 26,6%):** Giá hợp lý \$261,67 (-1,0%) - Doanh thu FY27E tăng +5,8% lên \$105,10B nhờ Darzalex, Tremfya và MedTech; biên EBIT phục hồi về 26,6%, thuế 17,5% (NOPAT \$23,06B); bội số EV/NOPAT 28,5x trừ nợ ròng \$27,42B trên 2.407,31M cp.
 - **Tầng 2 - Nén Biên MedTech & Chi phí Tích hợp M&A (EBIT 24,0%):** Giá hợp lý \$198,35 (-25,0%) - Doanh thu đi ngang \$100,00B do Stelara giảm nhanh hơn và VBP Trung Quốc kéo MedTech; biên EBIT giảm 260 bps về 24,0% (NOPAT \$19,80B); bội số nén về 25,5x trừ nợ ròng \$27,42B.
 - **Tầng 3 - Đổ vỡ Dàn xếp 95% Talc & Suy thoái Chuỗi cung ứng (EBIT 21,0%):** Giá hợp lý \$137,44 (-48,0%) - Áp lực kiện tụng Talc kéo dài kết hợp biên gộp MedTech co hẹp đẩy doanh thu về \$94,00B và biên EBIT về 21,0% (NOPAT \$16,29B); bội số phòng thủ 22,0x trừ nợ ròng \$27,42B.
-- **Bear Case (25%):** \$215,00 (-20,6%) - Vụ kiện phấn rôm phát sinh phán quyết bất lợi buộc tăng mạnh dự phòng tiền mặt, đà xói mòn Stelara diễn ra nhanh hơn tăng trưởng MedTech, kéo Forward P/E nén về ~18,5x (tiệm cận vùng đáy 52 tuần \$199,91).
-- **Base Case (55%):** \$280,00 (+3,4%) - Doanh thu tăng đều ~5,5% - 6,0%/năm nhờ Darzalex, MedTech và đóng góp mới; biên EBIT phục hồi quanh 26,6%, FCF đạt ~\$19 - \$20 tỷ đủ bảo vệ chuỗi cổ tức 2,0%, bội số giữ quanh 22x - 23x Forward EPS (khớp mục tiêu \$279,94 - \$281,50).
-- **Bull Case (20%):** \$315,00 (+16,3%) - Dàn xếp dứt điểm vụ kiện phấn rôm với chi phí trong dự toán, danh mục Crohn's/ung thư và robot phẫu thuật MedTech tạo bứt phá tăng trưởng >8%/năm, đẩy định giá lên ~25x Forward EPS (gần đỉnh đồng thuận \$320).
-- **Weighted EV:** \$270,75 (-0,0%) | **R:R:** 0,17x
+- **Bear Case (25%):** \$215,00 (-16,8%) - Vụ kiện phấn rôm phát sinh phán quyết bất lợi buộc tăng mạnh dự phòng tiền mặt, đà xói mòn Stelara diễn ra nhanh hơn tăng trưởng MedTech, kéo Forward P/E nén về ~18,5x (tiệm cận vùng đáy 52 tuần \$199,91).
+- **Base Case (55%):** \$280,00 (+8,3%) - Doanh thu tăng đều ~5,5% - 6,0%/năm nhờ Darzalex, MedTech và đóng góp mới; biên EBIT phục hồi quanh 26,6%, FCF đạt ~\$19 - \$20 tỷ đủ bảo vệ chuỗi cổ tức 2,0%, bội số giữ quanh 22x - 23x Forward EPS (khớp mục tiêu \$279,94 - \$281,50).
+- **Bull Case (20%):** \$315,00 (+21,9%) - Dàn xếp dứt điểm vụ kiện phấn rôm với chi phí trong dự toán, danh mục Crohn's/ung thư và robot phẫu thuật MedTech tạo bứt phá tăng trưởng >8%/năm, đẩy định giá lên ~25x Forward EPS (gần đỉnh đồng thuận \$320).
+- **Weighted EV:** \$270,75 (+4,7%) | **R:R:** 0,49x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

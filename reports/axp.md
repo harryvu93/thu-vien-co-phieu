@@ -1,6 +1,6 @@
 # American Express (AXP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$311,67 (04/12/2026 17:01 CET) | **Vốn hóa:** \$209,85B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thẻ Khép kín & Cho vay Tiêu dùng Cao cấp (Closed-Loop Card Network & Bank Lender) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$300,52 (11/12/2026 22:01 CET) | **Vốn hóa:** \$209,85B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Mạng lưới Thẻ Khép kín & Cho vay Tiêu dùng Cao cấp (Closed-Loop Card Network & Bank Lender) | **Lynch:** Stalwart
 
 *Mạng lưới thẻ khép kín cao cấp được Berkshire Hathaway nắm 22,6% với ROE 35,9% và Forward P/E 15,5x rẻ nhất ngành, đổi lại rủi ro chu kỳ tín dụng trên bảng cân đối và chi phí phần thưởng ngày càng đắt.*
 
@@ -83,14 +83,14 @@ Quản trị của American Express được neo giữ bởi cổ đông lớn n
 - **FY2028E (Base):** Doanh thu \$84,17B (+6,8%) | Biên EBIT 19,5% | LN ròng \$12,97B | EPS \$18,77 | FCF/cp \$16,89
 - **FY2029E (Base):** Doanh thu \$88,78B (+5,5%) | Biên EBIT 19,5% | LN ròng \$13,68B | EPS \$19,51 | FCF/cp \$17,55
 - **FY2030E (Base):** Doanh thu \$92,58B (+4,3%) | Biên EBIT 19,5% | LN ròng \$14,26B | EPS \$20,04 | FCF/cp \$18,03
-- **Định giá Ngược 2030 tại \$311,67:** Cần giá 2030 đạt \$456,32 (P/E 16,1x, EPS \$28,34, LN \$20,17B vs Base \$14,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +41% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$300,52:** Cần giá 2030 đạt \$439,99 (P/E 16,1x, EPS \$27,33, LN \$19,45B vs Base \$14,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +36% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 19,5%):** Giá hợp lý \$357,36 (+14,2%) - Doanh thu 2027E tăng +9,5% lên \$79,77B nhờ Net Card Fees (+14%) và tiêu dùng cao cấp; biên EBIT giữ 19,5% (NOPAT \$12,29B); bội số 19,5x trên 670,6M cp (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Tín dụng Chu kỳ & Lạm phát Phần thưởng (EBIT 16,0%):** Giá hợp lý \$210,65 (-32,7%) - Kinh tế Mỹ giảm tốc khiến doanh thu chỉ tăng +2,3% (\$74,50B); dự phòng nợ xấu và chi phí rewards kéo biên EBIT giảm 350 bps về 16,0% (NOPAT \$9,42B); bội số nén về 15,0x.
 - **Tầng 3 - Suy thoái Thất nghiệp White-Collar & Nén Bội số (EBIT 13,0%):** Giá hợp lý \$135,39 (-56,7%) - Suy thoái mạnh đánh vào nhóm khách hàng thu nhập cao và doanh nghiệp SME, doanh thu co về \$68,00B (-6,7%); biên EBIT về 13,0% (NOPAT \$6,98B); bội số phòng thủ 13,0x.
-- **Bear Case (25%):** \$260,00 (-16,6%) - Kinh tế Mỹ suy yếu và tỷ lệ thất nghiệp nhóm thu nhập trung-cao tăng khiến dự phòng rủi ro tín dụng (credit loss provisions) và tỷ lệ xóa nợ tăng vọt, trong khi chi tiêu du lịch doanh nghiệp chững lại và chi phí phần thưởng không giảm; P/E nén về ~13x.
-- **Base Case (50%):** \$360,00 (+15,5%) - Doanh thu tăng trưởng 9,5%/năm nhờ nguồn thu phí thường niên thẻ (Net Card Fees) và chi tiêu khách hàng cao cấp bền vững, chất lượng tín dụng được kiểm soát tốt, ROE duy trì ~34% - 35%; cổ phiếu tái định giá lên ~17,5x Forward P/E (sát trung vị Phố Wall \$361,00).
-- **Bull Case (25%):** \$415,00 (+33,2%) - Kinh tế hạ cánh mềm hoàn hảo thúc đẩy bùng nổ chi tiêu du lịch/SME thương mại và mở rộng quốc tế, kết hợp mua lại cổ phiếu quỹ tích cực ở vùng giá thấp giúp EPS tăng tốc >15%/năm; bội số phục hồi lên 19,5x - 20x Forward P/E.
-- **Weighted EV:** \$348,75 (+11,9%) | **R:R:** 0,94x
+- **Bear Case (25%):** \$260,00 (-13,5%) - Kinh tế Mỹ suy yếu và tỷ lệ thất nghiệp nhóm thu nhập trung-cao tăng khiến dự phòng rủi ro tín dụng (credit loss provisions) và tỷ lệ xóa nợ tăng vọt, trong khi chi tiêu du lịch doanh nghiệp chững lại và chi phí phần thưởng không giảm; P/E nén về ~13x.
+- **Base Case (50%):** \$360,00 (+19,8%) - Doanh thu tăng trưởng 9,5%/năm nhờ nguồn thu phí thường niên thẻ (Net Card Fees) và chi tiêu khách hàng cao cấp bền vững, chất lượng tín dụng được kiểm soát tốt, ROE duy trì ~34% - 35%; cổ phiếu tái định giá lên ~17,5x Forward P/E (sát trung vị Phố Wall \$361,00).
+- **Bull Case (25%):** \$415,00 (+38,1%) - Kinh tế hạ cánh mềm hoàn hảo thúc đẩy bùng nổ chi tiêu du lịch/SME thương mại và mở rộng quốc tế, kết hợp mua lại cổ phiếu quỹ tích cực ở vùng giá thấp giúp EPS tăng tốc >15%/năm; bội số phục hồi lên 19,5x - 20x Forward P/E.
+- **Weighted EV:** \$348,75 (+16,0%) | **R:R:** 1,47x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Abercrombie & Fitch (ANF) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$183,59 (04/12/2026 17:01 CET) | **Vốn hóa:** \$7,56B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ thời trang chuyên biệt đa kênh (Specialty Apparel Omnichannel - A&F & Hollister) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$178,66 (11/12/2026 22:02 CET) | **Vốn hóa:** \$7,56B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Bán lẻ thời trang chuyên biệt đa kênh (Specialty Apparel Omnichannel - A&F & Hollister) | **Lynch:** Cyclical
 
 *Cú lột xác thương hiệu ấn tượng đưa doanh thu TTM lên 5,49 tỷ USD và ROE 42,7%, nhưng giá cổ phiếu gần đỉnh 52 tuần (\$178,20) đối mặt rủi ro đỉnh chu kỳ thời trang, áp lực giảm giá 41% toàn ngành và thuế quan nhập khẩu.*
 
@@ -81,14 +81,14 @@ Cú lột xác của ANF giai đoạn FY24 - FY26 đưa biên gộp từ 56,9% (
 - **FY2028E (Base):** Doanh thu \$6,05B (+4,6%) | Biên EBIT 12,2% | LN ròng \$560,7M | EPS \$13,62 | FCF/cp \$12,26
 - **FY2029E (Base):** Doanh thu \$6,28B (+3,9%) | Biên EBIT 12,2% | LN ròng \$582,5M | EPS \$14,37 | FCF/cp \$12,93
 - **FY2030E (Base):** Doanh thu \$6,49B (+3,3%) | Biên EBIT 12,2% | LN ròng \$601,6M | EPS \$15,06 | FCF/cp \$13,56
-- **Định giá Ngược 2030 tại \$183,59:** Cần giá 2030 đạt \$268,79 (P/E 12,4x, EPS \$21,64, LN \$864,4M vs Base \$601,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +44% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$178,66:** Cần giá 2030 đạt \$261,58 (P/E 12,4x, EPS \$21,06, LN \$841,2M vs Base \$601,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +40% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa Hậu Hoàn thuế (FY27E) (EBIT 12,2%):** Giá hợp lý \$184,64 (+3,6%) - Doanh thu tăng +6,0% lên \$5,82B; loại trừ hoàn thuế IEEPA, biên EBIT lõi chuẩn hóa 12,2% (NOPAT \$0.54B); bội số 15,5x trừ \$0,53B nợ ròng trên 42.43M CP.
 - **Tầng 2 - Sốc Khuyến mãi 41% & Thuế quan Mới (-25% EBIT) (EBIT 9,2%):** Giá hợp lý \$109,64 (-38,5%) - Doanh thu đi ngang tại \$5,49B; cạnh tranh giảm giá ép biên EBIT giảm 25% về 9,2% (NOPAT \$0.38B); bội số chu kỳ nén về 13,5x trừ \$0,53B nợ ròng.
 - **Tầng 3 - Đảo chiều Chu kỳ Thời trang & Định phí Thuê (-45% EBIT) (EBIT 6,7%):** Giá hợp lý \$53,51 (-70,0%) - Gu thẩm mỹ lệch pha kéo doanh thu giảm -9% về \$5,00B và đòn bẩy thuê mặt bằng ép biên EBIT về 6,7% (NOPAT \$0.25B); bội số 11,0x trừ \$0,53B nợ ròng.
-- **Bear Case (25%):** \$122,00 (-33,5%) - Tăng trưởng doanh thu chững về 0%-2% khi thương hiệu Abercrombie bão hòa tại Châu Mỹ; khuyến mãi toàn ngành và thuế quan ép biên gộp giảm 250-300 bps về 59% và biên EBIT lùi về 8,5%-9,0%; thị trường định giá lại P/E xuống 10,5x.
-- **Base Case (50%):** \$190,00 (+3,5%) - Doanh thu tăng trưởng 5,5%-6,5%/năm nhờ Hollister và mở rộng EMEA/APAC bù đắp hạ nhiệt tại Mỹ; biên EBIT duy trì quanh 12,0%-12,5% và mua lại cổ phiếu giúp EPS tăng trưởng ổn định, neo tại P/E 13,5x-14,0x (khớp trung vị Phố Wall \$190).
-- **Bull Case (25%):** \$230,00 (+25,3%) - Động lực song mã Abercrombie - Hollister bứt phá tại thị trường quốc tế giúp doanh thu tăng 9%-10%/năm, biên EBIT phục hồi lên 13,5%-14,0%, nâng mức định giá lên P/E 15,5x nhờ chứng minh được tính bền vững vượt chu kỳ.
-- **Weighted EV:** \$183,00 (-0,3%) | **R:R:** 0,10x
+- **Bear Case (25%):** \$122,00 (-31,7%) - Tăng trưởng doanh thu chững về 0%-2% khi thương hiệu Abercrombie bão hòa tại Châu Mỹ; khuyến mãi toàn ngành và thuế quan ép biên gộp giảm 250-300 bps về 59% và biên EBIT lùi về 8,5%-9,0%; thị trường định giá lại P/E xuống 10,5x.
+- **Base Case (50%):** \$190,00 (+6,3%) - Doanh thu tăng trưởng 5,5%-6,5%/năm nhờ Hollister và mở rộng EMEA/APAC bù đắp hạ nhiệt tại Mỹ; biên EBIT duy trì quanh 12,0%-12,5% và mua lại cổ phiếu giúp EPS tăng trưởng ổn định, neo tại P/E 13,5x-14,0x (khớp trung vị Phố Wall \$190).
+- **Bull Case (25%):** \$230,00 (+28,7%) - Động lực song mã Abercrombie - Hollister bứt phá tại thị trường quốc tế giúp doanh thu tăng 9%-10%/năm, biên EBIT phục hồi lên 13,5%-14,0%, nâng mức định giá lên P/E 15,5x nhờ chứng minh được tính bền vững vượt chu kỳ.
+- **Weighted EV:** \$183,00 (+2,4%) | **R:R:** 0,20x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,6/10) & Phản đề Munger
 

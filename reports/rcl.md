@@ -1,6 +1,6 @@
 # Royal Caribbean Group (RCL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$335,07 (04/12/2026 17:01 CET) | **Vốn hóa:** \$89,85B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Du thuyền Biển Toàn cầu & Khu nghỉ dưỡng Điểm đến Độc quyền (Global Cruise & Destination Leisure) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$330,94 (11/12/2026 22:02 CET) | **Vốn hóa:** \$89,85B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Du thuyền Biển Toàn cầu & Khu nghỉ dưỡng Điểm đến Độc quyền (Global Cruise & Destination Leisure) | **Lynch:** Cyclical
 
 *Dẫn đầu ngành du thuyền với đội tàu 69 chiếc và biên EBIT kỷ lục 27,64% nhờ lực đẩy tàu Icon/Star và điểm đến độc quyền, nhưng nợ vay 23,17 tỷ USD và chu kỳ CapEx đóng tàu khiến FCF TTM âm 50 triệu USD.*
 
@@ -82,14 +82,14 @@ Cơ cấu quản trị của RCL được đánh giá cao về chiều sâu chuy
 - **FY2028E (Base):** Doanh thu \$21,83B (+6,2%) | Biên EBIT 28,0% | LN ròng \$5,87B | EPS \$21,29 | FCF/cp \$19,16
 - **FY2029E (Base):** Doanh thu \$22,94B (+5,1%) | Biên EBIT 28,0% | LN ròng \$6,17B | EPS \$22,04 | FCF/cp \$19,84
 - **FY2030E (Base):** Doanh thu \$23,87B (+4,1%) | Biên EBIT 28,0% | LN ròng \$6,42B | EPS \$22,60 | FCF/cp \$20,34
-- **Định giá Ngược 2030 tại \$335,07:** Cần giá 2030 đạt \$490,58 (P/E 16,1x, EPS \$30,47, LN \$8,65B vs Base \$6,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +35% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$330,94:** Cần giá 2030 đạt \$484,53 (P/E 16,1x, EPS \$30,09, LN \$8,54B vs Base \$6,42B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +33% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Lộ trình Perfecta 2027E (EBIT 28,0%):** Giá hợp lý \$344,45 (+2,5%) - Doanh thu tăng +8,5% lên \$20,77B; biên EBIT giữ 28,0% (thuế hàng hải 4%, NOPAT \$5.58B); EV/NOPAT 20,5x trừ \$22,32B nợ ròng trên 267.47M CP.
 - **Tầng 2 - Sốc Hạ nhiệt Net Yield & Nhiên liệu (-25% EBIT) (EBIT 21,0%):** Giá hợp lý \$226,72 (-32,5%) - Doanh thu chững lại tại \$19,14B; phải hạ giá vé giữ Load Factor kéo biên EBIT giảm 25% về 21,0% (NOPAT \$3.86B); EV/NOPAT 21,5x trừ \$22,32B nợ ròng.
 - **Tầng 3 - Suy thoái Sâu Du lịch Biển & Định phí Nợ (-45% EBIT) (EBIT 15,4%):** Giá hợp lý \$82,92 (-75,3%) - Suy thoái tiêu dùng đẩy doanh thu về \$17,20B (-10%), biên EBIT lùi về 15,4% (NOPAT \$2.54B); EV/NOPAT nén về 17,5x trừ \$22,32B nợ ròng.
-- **Bear Case (25%):** \$255,00 (-23,9%) - Kinh tế Mỹ hạ nhiệt làm yếu sức mua tầng lớp trung lưu, buộc RCL giảm giá vé giữ tỷ lệ lấp đầy; Net Yield chững lại và chi phí nhiên liệu/lãi vay kéo biên EBIT từ 27,6% về 22%, thị trường chiết khấu bội số chu kỳ về 13x (tiệm cận mục tiêu thấp \$270).
-- **Base Case (50%):** \$360,00 (+7,4%) - Nhu cầu du thuyền tiếp tục giữ vững nhờ chênh lệch giá hấp dẫn so với nghỉ dưỡng trên cạn; doanh thu tăng 8,5%/năm, biên EBIT duy trì quanh 28% và Forward P/E giữ quanh 17x - 17,5x khi nợ ròng/EBITDA giảm dần về dưới 2,8x (khớp trung vị Phố Wall \$361).
-- **Bull Case (25%):** \$415,00 (+23,9%) - Quyền định giá từ siêu tàu Icon/Star và 100+ dự án điểm đến giúp doanh thu tăng >10%/năm, biên EBIT vượt 29,5% và nhịp CapEx hạ nhiệt sau bàn giao tàu mở khóa hơn 3,5 tỷ USD FCF để giảm mạnh nợ vay và mua lại cổ phiếu; P/E đạt 19x - 20x (sát mục tiêu cao \$425).
-- **Weighted EV:** \$347,50 (+3,7%) | **R:R:** 0,31x
+- **Bear Case (25%):** \$255,00 (-22,9%) - Kinh tế Mỹ hạ nhiệt làm yếu sức mua tầng lớp trung lưu, buộc RCL giảm giá vé giữ tỷ lệ lấp đầy; Net Yield chững lại và chi phí nhiên liệu/lãi vay kéo biên EBIT từ 27,6% về 22%, thị trường chiết khấu bội số chu kỳ về 13x (tiệm cận mục tiêu thấp \$270).
+- **Base Case (50%):** \$360,00 (+8,8%) - Nhu cầu du thuyền tiếp tục giữ vững nhờ chênh lệch giá hấp dẫn so với nghỉ dưỡng trên cạn; doanh thu tăng 8,5%/năm, biên EBIT duy trì quanh 28% và Forward P/E giữ quanh 17x - 17,5x khi nợ ròng/EBITDA giảm dần về dưới 2,8x (khớp trung vị Phố Wall \$361).
+- **Bull Case (25%):** \$415,00 (+25,4%) - Quyền định giá từ siêu tàu Icon/Star và 100+ dự án điểm đến giúp doanh thu tăng >10%/năm, biên EBIT vượt 29,5% và nhịp CapEx hạ nhiệt sau bàn giao tàu mở khóa hơn 3,5 tỷ USD FCF để giảm mạnh nợ vay và mua lại cổ phiếu; P/E đạt 19x - 20x (sát mục tiêu cao \$425).
+- **Weighted EV:** \$347,50 (+5,0%) | **R:R:** 0,38x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,2/10) & Phản đề Munger
 

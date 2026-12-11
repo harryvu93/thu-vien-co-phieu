@@ -1,6 +1,6 @@
 # Shell plc (SHELI) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 3.761,0 GBp (04/12/2026 16:46 CET) | **Vốn hóa:** 211,88B GBp | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Tập đoàn Dầu khí Tích hợp Siêu lớn & Kinh doanh LNG Toàn cầu (Supermajor & Integrated LNG) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** 3.591,5 GBp (11/12/2026 17:39 CET) | **Vốn hóa:** 211,88B GBp | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Tập đoàn Dầu khí Tích hợp Siêu lớn & Kinh doanh LNG Toàn cầu (Supermajor & Integrated LNG) | **Lynch:** Cyclical
 
 *Ông hoàng giao dịch LNG toàn cầu với dòng tiền hoạt động Q3/2026 đạt 21,04 tỷ USD (OCF TTM 57,98 tỷ USD, FCF TTM 29,05 tỷ USD) và vừa nâng tốc độ mua lại cổ phiếu quỹ lên 5,0 tỷ USD/quý, vẫn giao dịch tại 8,51x Forward P/E và 3,84x EV/EBITDA - chiết khấu sâu so với các đại gia Mỹ.*
 
@@ -83,14 +83,14 @@ Quản trị doanh nghiệp tại Shell ghi nhận sự chuyển biến tích c�
 - **FY2028E (Base):** Doanh thu \$331,98B (+1,7%) | Biên EBIT 12,0% | LN ròng \$28,68B | EPS 413,7 GBp | FCF/cp 372,3 GBp
 - **FY2029E (Base):** Doanh thu \$337,96B (+1,8%) | Biên EBIT 12,0% | LN ròng \$29,20B | EPS 427,6 GBp | FCF/cp 384,8 GBp
 - **FY2030E (Base):** Doanh thu \$344,34B (+1,9%) | Biên EBIT 12,0% | LN ròng \$29,75B | EPS 442,3 GBp | FCF/cp 398,0 GBp
-- **Định giá Ngược 2030 tại 3.761,0 GBp:** Cần giá 2030 đạt 5.506,5 GBp (P/E 9,0x, EPS 610,7 GBp, LN \$41,08B vs Base \$29,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +38% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 3.591,5 GBp:** Cần giá 2030 đạt 5.258,3 GBp (P/E 9,0x, EPS 583,2 GBp, LN \$39,23B vs Base \$29,75B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +32% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Brent \$68 - \$72, Crack Spread Hạ nhiệt) (EBIT 12,0%):** Giá hợp lý 3.968 GBp (+5,4%) - Doanh thu giữ nền \$321,29 tỷ, biên EBIT bình thường hóa từ 15,25% TTM về 12,0%, thuế 28% -> NOPAT \$27,76B; EV/NOPAT 10,5x trừ 20% trọng số nợ ròng (-\$7,93B, phản ánh đệm tiền mặt \$36,43B & buyback) trên 5.626,81M cp.
 - **Tầng 2 - Dư cung LNG & Lọc hóa dầu Kém sắc (-21% EBIT) (EBIT 9,5%):** Giá hợp lý 2.491 GBp (-33,9%) - Doanh thu lùi -6% về \$302,00 tỷ, biên lọc dầu hạ về trung bình lịch sử kéo biên EBIT về 9,5%, thuế 28% -> NOPAT \$20,66B; bội số nén còn 9,0x trừ 20% nợ ròng (-\$7,93B) trên 5.626,81M cp.
 - **Tầng 3 - Suy thoái Vĩ mô Toàn cầu (Brent <\$55, Hóa dầu Thua lỗ) (EBIT 7,0%):** Giá hợp lý 1.441 GBp (-61,7%) - Cú sốc cầu đẩy doanh thu xuống \$275,00 tỷ, biên EBIT co về 7,0%, thuế 28% -> NOPAT \$13,86B; bội số phòng thủ 8,0x trừ 20% nợ ròng (-\$7,93B) trên 5.626,81M cp.
-- **Bear Case (25%):** 3.100,0 GBp (-17,6%) - Giá dầu Brent rơi xuống dưới \$58/thùng, làn sóng nguồn cung LNG mới làm hẹp biên giao dịch giữa Châu Âu và Châu Á trong khi mảng hóa chất tiếp tục thua lỗ/biên mỏng; biên EBIT lùi về ~9,5% và cổ phiếu quay về vùng 7,5x P/E.
-- **Base Case (50%):** 4.250,0 GBp (+13,0%) - Giá dầu Brent dao động bình thường hóa \$65 - \$72/thùng và biên lọc dầu hạ nhiệt dần từ đỉnh \$42/bbl; mảng Integrated Gas duy trì sức mạnh giao dịch LNG (hưởng lợi từ ARC Resources & LNG Canada) kết hợp đóng góp bán lẻ từ Tri Star Energy. Biên EBIT bình thường hóa ở 12,0% trên nền doanh thu \$321,29 tỷ tạo FCF >\$24 tỷ/năm duy trì nhịp buyback \$3,5 - \$5,0 tỷ/quý, đưa thị giá về sát trung vị Phố Wall 4.234,9 GBp.
-- **Bull Case (25%):** 4.950,0 GBp (+31,6%) - Giá dầu và khí đốt bật tăng hoặc biên lọc hóa dầu phục hồi mạnh; kỷ luật ROIC giúp thị trường Phố Wall định giá lại Shell thu hẹp chiết khấu với Exxon/Chevron lên mức 11x Forward P/E (sát mục tiêu cao nhất của Phố Wall 4.969,0 GBp).
-- **Weighted EV:** 4.137,5 GBp (+10,0%) | **R:R:** 0,74x
+- **Bear Case (25%):** 3.100,0 GBp (-13,7%) - Giá dầu Brent rơi xuống dưới \$58/thùng, làn sóng nguồn cung LNG mới làm hẹp biên giao dịch giữa Châu Âu và Châu Á trong khi mảng hóa chất tiếp tục thua lỗ/biên mỏng; biên EBIT lùi về ~9,5% và cổ phiếu quay về vùng 7,5x P/E.
+- **Base Case (50%):** 4.250,0 GBp (+18,3%) - Giá dầu Brent dao động bình thường hóa \$65 - \$72/thùng và biên lọc dầu hạ nhiệt dần từ đỉnh \$42/bbl; mảng Integrated Gas duy trì sức mạnh giao dịch LNG (hưởng lợi từ ARC Resources & LNG Canada) kết hợp đóng góp bán lẻ từ Tri Star Energy. Biên EBIT bình thường hóa ở 12,0% trên nền doanh thu \$321,29 tỷ tạo FCF >\$24 tỷ/năm duy trì nhịp buyback \$3,5 - \$5,0 tỷ/quý, đưa thị giá về sát trung vị Phố Wall 4.234,9 GBp.
+- **Bull Case (25%):** 4.950,0 GBp (+37,8%) - Giá dầu và khí đốt bật tăng hoặc biên lọc hóa dầu phục hồi mạnh; kỷ luật ROIC giúp thị trường Phố Wall định giá lại Shell thu hẹp chiết khấu với Exxon/Chevron lên mức 11x Forward P/E (sát mục tiêu cao nhất của Phố Wall 4.969,0 GBp).
+- **Weighted EV:** 4.137,5 GBp (+15,2%) | **R:R:** 1,34x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,7/10) & Phản đề Munger
 

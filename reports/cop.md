@@ -1,6 +1,6 @@
 # ConocoPhillips (COP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$137,55 (04/12/2026 17:01 CET) | **Vốn hóa:** \$163,26B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Thăm dò & Khai thác Độc lập thuần túy (Pure-Play E&P & LNG) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$128,37 (11/12/2026 22:00 CET) | **Vốn hóa:** \$163,26B | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Thăm dò & Khai thác Độc lập thuần túy (Pure-Play E&P & LNG) | **Lynch:** Cyclical
 
 *Ông lớn E&P thuần túy sở hữu kho trữ lượng chi phí cung ứng dưới \$35/thùng WTI và biên EBIT vượt trội 25,88% ở mức EV/EBITDA chỉ 6,02x, nhưng không có bộ đệm lọc dầu và đang gánh chu kỳ CapEx nặng cho dự án Willow & Qatar LNG.*
 
@@ -55,7 +55,7 @@ Lợi thế sống còn trong sub-sector này nằm ở ba yếu tố mà COP đ
 - *Peer XOM:* Fwd P/E 13,0x | Biên EBIT 12,9% | ROE 15,5% | 8HT 7,4/10
 - *Peer CVX:* Fwd P/E 13,0x | Biên EBIT 15,1% | ROE 13,9% | 8HT 7,2/10
 - *Peer CNQ:* Fwd P/E 11,2x | Biên EBIT 30,7% | ROE 32,4% | 8HT 7,2/10
-- *Peer AKRBP:* Fwd P/E 10,3x | Biên EBIT 68,8% | ROE 17,7% | 8HT 6,9/10
+- *Peer AKRBP:* Fwd P/E 8,9x | Biên EBIT 68,8% | ROE 17,7% | 8HT 7,1/10
 
 ## 6. Ban Lãnh đạo, SEC Form 4 & Sở hữu Tổ chức Form 13F Q3/2026
 
@@ -85,14 +85,14 @@ Quản trị doanh nghiệp tại COP nổi bật với khung phân bổ vốn m
 - **FY2028E (Base):** Doanh thu \$73,24B (+2,9%) | Biên EBIT 23,0% | LN ròng \$12,63B | EPS \$11,01 | FCF/cp \$9,91
 - **FY2029E (Base):** Doanh thu \$75,15B (+2,6%) | Biên EBIT 23,0% | LN ròng \$12,96B | EPS \$11,47 | FCF/cp \$10,32
 - **FY2030E (Base):** Doanh thu \$76,90B (+2,3%) | Biên EBIT 23,0% | LN ròng \$13,26B | EPS \$11,92 | FCF/cp \$10,73
-- **Định giá Ngược 2030 tại \$137,55:** Cần giá 2030 đạt \$201,39 (P/E 11,5x, EPS \$17,51, LN \$19,49B vs Base \$13,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +47% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$128,37:** Cần giá 2030 đạt \$187,95 (P/E 11,5x, EPS \$16,34, LN \$18,19B vs Base \$13,26B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +37% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (WTI \$70-\$75/thùng) (EBIT 23,0%):** Giá hợp lý \$139,73 (+1,2%) - Doanh thu tăng +3,5% lên \$71,38B, biên EBIT chuẩn hóa 23,0% (NOPAT thuế 25% đạt \$12,31B); áp dụng bội số 14,5x EV/NOPAT trừ nợ ròng \$13,33B trên 1.182,34M cp.
 - **Tầng 2 - Sốc Dầu WTI \$58 - \$60/thùng (EBIT 18,0%):** Giá hợp lý \$96,13 (-30,4%) - Doanh thu giảm -12% về \$60,69B (gần mức FY2025 \$58,94B), biên EBIT co về 18,0% (NOPAT \$8,19B); bội số 15,5x EV/NOPAT trừ nợ ròng \$13,33B.
 - **Tầng 3 - Suy thoái Hàng hóa Sâu (WTI \$48-\$50) (EBIT 13,0%):** Giá hợp lý \$56,98 (-58,7%) - Doanh thu giảm -25% về \$51,73B, biên EBIT bị ép về 13,0% (NOPAT \$5,04B); bội số phòng thủ tài sản 16,0x EV/NOPAT trừ nợ ròng \$13,33B.
-- **Bear Case (25%):** \$102,00 (-25,8%) - Giá dầu WTI giảm về \$55 - \$60/thùng và khí đốt suy yếu; không có mảng lọc dầu đỡ đòn khiến lợi nhuận ròng rơi về 5 - 6 tỷ USD trong khi CapEx Willow/LNG vẫn ngốn 11 - 12 tỷ USD/năm làm FCF gần như về không, kéo cổ phiếu lùi về vùng đáy 52 tuần (\$90,75 - \$105).
-- **Base Case (50%):** \$150,00 (+9,1%) - Giá dầu WTI bình quân \$70 - \$75/thùng; tăng trưởng sản lượng Lower 48 giữ biên EBIT chuẩn hóa quanh 23,0% và OCF ~21 - 23 tỷ USD đủ tài trợ CapEx lẫn cổ tức 2,64%, đưa cổ phiếu về vùng trung vị đồng thuận Phố Wall (\$150,00; TB \$152,33).
-- **Bull Case (25%):** \$178,00 (+29,4%) - Dầu WTI vượt \$85/thùng kéo dài kết hợp giá LNG toàn cầu tăng mạnh; dòng tiền thặng dư cho phép đẩy mạnh buyback và giảm nợ ròng xuống dưới 10 tỷ USD, đưa cổ phiếu tiến sát mức định giá cao của giới phân tích (\$185).
-- **Weighted EV:** \$145,00 (+5,4%) | **R:R:** 0,35x
+- **Bear Case (25%):** \$102,00 (-20,5%) - Giá dầu WTI giảm về \$55 - \$60/thùng và khí đốt suy yếu; không có mảng lọc dầu đỡ đòn khiến lợi nhuận ròng rơi về 5 - 6 tỷ USD trong khi CapEx Willow/LNG vẫn ngốn 11 - 12 tỷ USD/năm làm FCF gần như về không, kéo cổ phiếu lùi về vùng đáy 52 tuần (\$90,75 - \$105).
+- **Base Case (50%):** \$150,00 (+16,8%) - Giá dầu WTI bình quân \$70 - \$75/thùng; tăng trưởng sản lượng Lower 48 giữ biên EBIT chuẩn hóa quanh 23,0% và OCF ~21 - 23 tỷ USD đủ tài trợ CapEx lẫn cổ tức 2,64%, đưa cổ phiếu về vùng trung vị đồng thuận Phố Wall (\$150,00; TB \$152,33).
+- **Bull Case (25%):** \$178,00 (+38,7%) - Dầu WTI vượt \$85/thùng kéo dài kết hợp giá LNG toàn cầu tăng mạnh; dòng tiền thặng dư cho phép đẩy mạnh buyback và giảm nợ ròng xuống dưới 10 tỷ USD, đưa cổ phiếu tiến sát mức định giá cao của giới phân tích (\$185).
+- **Weighted EV:** \$145,00 (+13,0%) | **R:R:** 0,82x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,0/10) & Phản đề Munger
 

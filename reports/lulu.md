@@ -1,6 +1,6 @@
 # Lululemon Athletica (LULU) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$104,57 (04/12/2026 17:01 CET) | **Vốn hóa:** \$12,02B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Thời trang thể thao kỹ thuật cao cấp (Technical Athletic Apparel & Athleisure) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$95,68 (11/12/2026 22:00 CET) | **Vốn hóa:** \$12,02B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Thời trang thể thao kỹ thuật cao cấp (Technical Athletic Apparel & Athleisure) | **Lynch:** Turnaround
 
 *Cựu siêu sao tăng trưởng giảm 54% từ đỉnh xuống vùng định giá rẻ kỷ lục (P/E trượt 8,54x, EV/EBITDA 5,14x) khi doanh thu TTM đảo chiều -4,3% và tồn kho phình to, đặt cược vào cuộc tái thiết sản phẩm dưới thời tân CEO Heidi O'Neill.*
 
@@ -82,14 +82,14 @@ Cơ cấu ban điều hành LULU đang ở thời điểm chuyển giao bản l�
 - **FY2028E (Base):** Doanh thu \$11,65B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,33B | EPS \$12,96 | FCF/cp \$11,66
 - **FY2029E (Base):** Doanh thu \$11,94B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,36B | EPS \$13,48 | FCF/cp \$12,13
 - **FY2030E (Base):** Doanh thu \$12,24B (+2,5%) | Biên EBIT 15,5% | LN ròng \$1,39B | EPS \$14,03 | FCF/cp \$12,63
-- **Định giá Ngược 2030 tại \$104,57:** Cần giá 2030 đạt \$153,10 (P/E 11,5x, EPS \$13,31, LN \$1,32B vs Base \$1,39B). Thị giá hiện tại đang phản ánh tương đối cân bằng quanh kịch bản Base Case 2030 (chênh lệch -5%), lợi nhuận tương lai phụ thuộc vào khả năng bảo vệ biên EBIT.
+- **Định giá Ngược 2030 tại \$95,68:** Cần giá 2030 đạt \$140,09 (P/E 11,5x, EPS \$12,18, LN \$1,21B vs Base \$1,39B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 87% mức dự phóng Base Case (\$1,39B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Ổn định Turnaround (2027E) (EBIT 15,5%):** Giá hợp lý \$112,55 (+8,4%) - Doanh thu giữ nền \$11,09B khi Châu Mỹ ngừng rơi (-1% đến 0%) và Quốc tế bù đắp; biên EBIT chuẩn hóa 15,5% (NOPAT \$1.26B); P/E phục hồi nhẹ về 10,0x trừ \$0,75B nợ ròng trên 105.59M CP.
 - **Tầng 2 - Sốc Kéo dài Suy giảm Bắc Mỹ & Xả Tồn kho (-25% EBIT) (EBIT 11,6%):** Giá hợp lý \$73,44 (-29,2%) - Doanh thu lùi về \$10,50B (cận trên guidance FY26); tồn kho buộc tăng markdowns kéo biên EBIT giảm 25% về 11,6% (NOPAT \$0.90B); bội số 9,5x trừ \$0,75B nợ ròng.
 - **Tầng 3 - Suy thoái Tiêu dùng & Mất Thị phần Nặng (-45% EBIT) (EBIT 8,5%):** Giá hợp lý \$42,18 (-59,4%) - Suy thoái Mỹ cộng cạnh tranh Alo/Vuori đẩy doanh thu về \$9,80B (-11,6%), biên EBIT tụt về 8,5% tương đồng bán lẻ đại trà (NOPAT \$0.61B); bội số 8,5x trừ \$0,75B nợ ròng.
-- **Bear Case (30%):** \$72,00 (-31,1%) - Doanh số Bắc Mỹ tiếp tục sụt giảm sâu hơn (-6% đến -8% YoY) trước sức ép của Alo Yoga và Vuori; tồn kho 1,71 tỷ USD buộc LULU phải khuyến mãi diện rộng, kéo biên gộp xuống 51% và biên EBIT về 12,0%; cổ phiếu bị định giá ở mức 9,5x EPS suy giảm.
-- **Base Case (45%):** \$115,00 (+10,0%) - Tân CEO Heidi O'Neill và CPO Maggie Gauger từng bước hãm đà rơi tại Bắc Mỹ về mức đi ngang (0% đến +1%) từ cuối 2027, trong khi Quốc tế duy trì tăng trưởng hai chữ số giúp doanh thu hợp nhất tăng nhẹ +2,5%; biên EBIT ổn định quanh 15,5% và P/E tái định giá về 12,5x.
-- **Bull Case (25%):** \$160,00 (+53,0%) - Cuộc cách mạng sản phẩm mới thành công vang dội giúp LULU giành lại thị phần tại Mỹ và bứt phá ở Trung Quốc/Châu Âu; doanh thu hồi phục +6%-8%/năm, biên EBIT bật tăng lại vùng 18%-19% và thị trường trả lại mức P/E 15,5x-16,0x.
-- **Weighted EV:** \$113,35 (+8,4%) | **R:R:** 0,32x
+- **Bear Case (30%):** \$72,00 (-24,7%) - Doanh số Bắc Mỹ tiếp tục sụt giảm sâu hơn (-6% đến -8% YoY) trước sức ép của Alo Yoga và Vuori; tồn kho 1,71 tỷ USD buộc LULU phải khuyến mãi diện rộng, kéo biên gộp xuống 51% và biên EBIT về 12,0%; cổ phiếu bị định giá ở mức 9,5x EPS suy giảm.
+- **Base Case (45%):** \$115,00 (+20,2%) - Tân CEO Heidi O'Neill và CPO Maggie Gauger từng bước hãm đà rơi tại Bắc Mỹ về mức đi ngang (0% đến +1%) từ cuối 2027, trong khi Quốc tế duy trì tăng trưởng hai chữ số giúp doanh thu hợp nhất tăng nhẹ +2,5%; biên EBIT ổn định quanh 15,5% và P/E tái định giá về 12,5x.
+- **Bull Case (25%):** \$160,00 (+67,2%) - Cuộc cách mạng sản phẩm mới thành công vang dội giúp LULU giành lại thị phần tại Mỹ và bứt phá ở Trung Quốc/Châu Âu; doanh thu hồi phục +6%-8%/năm, biên EBIT bật tăng lại vùng 18%-19% và thị trường trả lại mức P/E 15,5x-16,0x.
+- **Weighted EV:** \$113,35 (+18,5%) | **R:R:** 0,82x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,5/10) & Phản đề Munger
 

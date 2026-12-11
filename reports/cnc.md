@@ -1,6 +1,6 @@
 # Centene Corporation (CNC) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$65,86 (04/12/2026 17:01 CET) | **Vốn hóa:** \$32,01B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Chính phủ & Sàn ACA (Medicaid, ACA Marketplace Ambetter & Medicare) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$60,89 (11/12/2026 22:02 CET) | **Vốn hóa:** \$32,01B | **Ngành:** Y tế & Dược phẩm | **Sub-sector:** Bảo hiểm Y tế Chính phủ & Sàn ACA (Medicaid, ACA Marketplace Ambetter & Medicare) | **Lynch:** Turnaround
 
 *Ông lớn số 1 Medicaid và ACA vừa giúp Medicare Advantage hòa vốn sớm 1 năm và nâng EPS FY26 lên >\$5,20 bất chấp thành viên ACA giảm từ 5,8 triệu xuống 3,4 triệu, nhưng tiền HoldCo chỉ \$175 triệu, OCF Q3 âm -\$3,67 tỷ và Star Ratings yếu (42% đạt 3,5+ Sao) đòi hỏi kỷ luật biên an toàn.*
 
@@ -82,14 +82,14 @@ Hai cơ chế kỹ thuật sống còn quyết định thành bại của Centen
 - **FY2028E (Base):** Doanh thu \$190,51B (+2,7%) | Biên EBIT 7,3% | LN ròng \$10,57B | EPS \$21,35 | FCF/cp \$19,21
 - **FY2029E (Base):** Doanh thu \$195,31B (+2,5%) | Biên EBIT 9,8% | LN ròng \$14,55B | EPS \$29,38 | FCF/cp \$26,44
 - **FY2030E (Base):** Doanh thu \$199,95B (+2,4%) | Biên EBIT 12,3% | LN ròng \$18,69B | EPS \$37,75 | FCF/cp \$33,98
-- **Định giá Ngược 2030 tại \$65,86:** Cần giá 2030 đạt \$96,42 (P/E 11,5x, EPS \$8,38, LN \$4,15B vs Base \$18,69B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 22% mức dự phóng Base Case (\$18,69B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$60,89:** Cần giá 2030 đạt \$89,15 (P/E 11,5x, EPS \$7,75, LN \$3,84B vs Base \$18,69B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 21% mức dự phóng Base Case (\$18,69B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng Ổn định (FY27E) (EBIT 2,3%):** Giá hợp lý \$72,01 (+11,4%) - Doanh thu FY27E tăng nhẹ +3,0% lên \$185,82B khi Medicaid bù đắp ACA co hẹp; HBR ổn định ~90,8% và Adj SG&A 6,5% đưa biên EBIT chuẩn hóa về 2,3% (NOPAT \$3,25B sau thuế 24%); EV/NOPAT 8,5x cộng tiền ròng hợp nhất \$8,04B trên 495,07M cp.
 - **Tầng 2 - Sốc Phí Medicaid Trễ & Bất lợi ACA (EBIT 1,5%):** Giá hợp lý \$45,25 (-30,0%) - Bù trừ Risk Adjustment thấp hơn kỳ vọng và lạm phát y tế kéo doanh thu về \$175,00B, biên EBIT tụt xuống 1,5% (NOPAT \$2,00B); bội số EV/NOPAT nén về 7,2x cộng tiền ròng hợp nhất \$8,04B.
 - **Tầng 3 - Sốc Hết Trợ cấp Toàn diện & Khóa Vốn RBC (EBIT 1,0%):** Giá hợp lý \$32,70 (-49,4%) - Sàn ACA co cụm thêm kèm các bang siết ngân sách Medicaid đẩy doanh thu về \$165,00B, biên EBIT nén còn 1,0% (NOPAT \$1,25B); bội số khủng hoảng 6,5x cộng tiền ròng hợp nhất \$8,04B.
-- **Bear Case (30%):** \$44,00 (-33,2%) - Độ trễ điều chỉnh phí Medicaid kéo HBR trên 93%, khoản phải thu \$20,33B chậm thu hồi khiến HoldCo thiếu đệm thanh khoản và Medicare Advantage tái lỗ do Star Ratings yếu; biên EBIT kẹt ở 1,2% - 1,5% và P/E nén về ~10x EPS suy giảm.
-- **Base Case (45%):** \$72,00 (+9,3%) - Định phí Medicaid bắt kịp acuity trong năm 2027, sàn ACA Marketplace giữ biên 4% - 5% nhờ kỷ luật giá và MA duy trì hòa vốn; tiết giảm chi phí từ cắt giảm 7.000 nhân sự giữ Adj SG&A ~6,5% và đưa biên EBIT về ~2,3%, định giá ~12,5x EPS.
-- **Bull Case (25%):** \$88,00 (+33,6%) - Quốc hội Mỹ gia hạn hoặc điều chỉnh hỗ trợ trợ cấp ACA giúp ổn định quy mô thành viên, Medicaid HBR hạ về 90% - 91% và biên EBIT vươn lên ~3,0%; định giá tái xếp hạng lên 13,5x EPS (sát đỉnh Phố Wall \$90).
-- **Weighted EV:** \$67,60 (+2,6%) | **R:R:** 0,28x
+- **Bear Case (30%):** \$44,00 (-27,7%) - Độ trễ điều chỉnh phí Medicaid kéo HBR trên 93%, khoản phải thu \$20,33B chậm thu hồi khiến HoldCo thiếu đệm thanh khoản và Medicare Advantage tái lỗ do Star Ratings yếu; biên EBIT kẹt ở 1,2% - 1,5% và P/E nén về ~10x EPS suy giảm.
+- **Base Case (45%):** \$72,00 (+18,2%) - Định phí Medicaid bắt kịp acuity trong năm 2027, sàn ACA Marketplace giữ biên 4% - 5% nhờ kỷ luật giá và MA duy trì hòa vốn; tiết giảm chi phí từ cắt giảm 7.000 nhân sự giữ Adj SG&A ~6,5% và đưa biên EBIT về ~2,3%, định giá ~12,5x EPS.
+- **Bull Case (25%):** \$88,00 (+44,5%) - Quốc hội Mỹ gia hạn hoặc điều chỉnh hỗ trợ trợ cấp ACA giúp ổn định quy mô thành viên, Medicaid HBR hạ về 90% - 91% và biên EBIT vươn lên ~3,0%; định giá tái xếp hạng lên 13,5x EPS (sát đỉnh Phố Wall \$90).
+- **Weighted EV:** \$67,60 (+11,0%) | **R:R:** 0,66x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,7/10) & Phản đề Munger
 

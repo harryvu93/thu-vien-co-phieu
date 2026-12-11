@@ -1,6 +1,6 @@
 # Circle Internet (USDC) (CRCL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$44,07 (04/12/2026 17:01 CET) | **Vốn hóa:** \$11,70B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Hạ tầng Stablecoin & Thanh toán Blockchain được quản lý (USDC / EURC) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$44,08 (11/12/2026 22:00 CET) | **Vốn hóa:** \$11,70B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Hạ tầng Stablecoin & Thanh toán Blockchain được quản lý (USDC / EURC) | **Lynch:** Cyclical
 
 *Nhà phát hành USDC chuẩn pháp lý Mỹ hàng đầu sở hữu \$1,68 tỷ tiền mặt ròng doanh nghiệp ở vùng giá gần đáy 52 tuần (\$44,07 - \$45,62), nhưng chất lượng lợi nhuận Q3/2026 bị nhiễu bởi \$181,8 triệu bán trước token ARC trong khi thu nhập dự trữ cốt lõi giảm -8% YoY và chi phí chia sẻ cho Coinbase leo lên 30% tổng cung.*
 
@@ -80,7 +80,7 @@ Bộ máy lãnh đạo gồm Đồng sáng lập, Chủ tịch & CEO Jeremy D. A
 - **FY2028E (Base):** Doanh thu \$3,57B (+7,8%) | Biên EBIT 12,5% | LN ròng \$352,9M | EPS \$1,53 | FCF/cp \$1,38
 - **FY2029E (Base):** Doanh thu \$3,79B (+6,2%) | Biên EBIT 12,5% | LN ròng \$374,7M | EPS \$1,65 | FCF/cp \$1,49
 - **FY2030E (Base):** Doanh thu \$3,98B (+4,8%) | Biên EBIT 12,5% | LN ròng \$392,6M | EPS \$1,76 | FCF/cp \$1,58
-- **Định giá Ngược 2030 tại \$44,07:** Cần giá 2030 đạt \$64,52 (P/E 25,8x, EPS \$2,50, LN \$560,0M vs Base \$392,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$44,08:** Cần giá 2030 đạt \$64,54 (P/E 25,8x, EPS \$2,51, LN \$560,1M vs Base \$392,6M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +43% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base DCF) (EBIT 12,5%):** Giá hợp lý \$41,51 (-5,8%) - CAGR doanh thu 11% (Cung USDC đạt ~\$90B, lợi suất ~3,3%), biên EBIT bình thường hóa 12,5%, WACC 10,5%, P/E kết thúc 28x (net_cash_b=0 theo chuẩn Tài chính).
 - **Tầng 2 - Hạ Lãi suất & Chia sẻ Cao (-24% EBIT) (EBIT 9,5%):** Giá hợp lý \$21,17 (-52,0%) - Lãi suất dự trữ lùi về 2,75%, chi phí phân phối Coinbase/Binance nén biên EBIT về 9,5%, CAGR chậm còn 7,5%, bội số về 22x, WACC 11,5%.
 - **Tầng 3 - Mùa đông Crypto & Sốc Lãi suất (-44% EBIT) (EBIT 7,0%):** Giá hợp lý \$10,71 (-75,7%) - Mùa đông crypto kéo cung USDC giảm về \$60B-\$65B, lãi suất 2,25%, biên EBIT còn 7,0%, CAGR 4,5%, bội số phòng thủ 17x, WACC 12,5%.

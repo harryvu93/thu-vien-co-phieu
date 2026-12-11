@@ -1,6 +1,6 @@
 # Okta Inc. (OKTA) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$228,41 (04/12/2026 17:01 CET) | **Vốn hóa:** \$39,96B | **Ngành:** An ninh mạng | **Sub-sector:** Quản trị Danh tính & Truy cập Đám mây (IAM, CIAM & AI Agent Identity) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$195,50 (11/12/2026 22:00 CET) | **Vốn hóa:** \$39,96B | **Ngành:** An ninh mạng | **Sub-sector:** Quản trị Danh tính & Truy cập Đám mây (IAM, CIAM & AI Agent Identity) | **Lynch:** Stalwart
 
 *Hãng bảo mật danh tính độc lập hàng đầu vừa gia nhập S&P 500 với RPO vượt \$5,02 tỷ (+17% YoY), doanh thu TTM \$3,17 tỷ (+12,4% YoY) và FCF \$1,04 tỷ, song thị giá \$228,41 (tăng >260% từ đáy 52 tuần) đã đẩy Forward P/E lên 52,13x và vượt nhẹ mục tiêu Phố Wall (\$225,31).*
 
@@ -80,14 +80,14 @@ Sang giai đoạn 2026 - 2027, biên giới tăng trưởng mới của phân ng
 - **FY2028E (Base):** Doanh thu \$3,89B (+9,8%) | Biên EBIT 26,0% | LN ròng \$810,1M | EPS \$4,77 | FCF/cp \$4,30
 - **FY2029E (Base):** Doanh thu \$4,19B (+7,7%) | Biên EBIT 26,0% | LN ròng \$872,5M | EPS \$5,22 | FCF/cp \$4,70
 - **FY2030E (Base):** Doanh thu \$4,44B (+5,8%) | Biên EBIT 26,0% | LN ròng \$923,2M | EPS \$5,61 | FCF/cp \$5,04
-- **Định giá Ngược 2030 tại \$228,41:** Cần giá 2030 đạt \$334,42 (P/E 35,0x, EPS \$9,55, LN \$1,57B vs Base \$923,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$195,50:** Cần giá 2030 đạt \$286,23 (P/E 35,0x, EPS \$8,18, LN \$1,35B vs Base \$923,2M). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +46% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY28E) (EBIT 27,0% (Non-GAAP)):** Giá hợp lý \$201,19 (-11,9%) - Doanh thu FY28E tăng +13% lên \$3,58B, biên EBIT Non-GAAP đạt 27,0% (FCF ~\$1,10B). Áp dụng EV/FCF 30,0x cộng \$2,20B tiền mặt ròng trên 174,96M CP.
 - **Tầng 2 - Sốc Giảm tốc cRPO về 9% & Nén Bội số (-20% EBIT) (EBIT 21,6% (Non-GAAP)):** Giá hợp lý \$115,68 (-49,4%) - AI agent thương mại hóa chậm, tăng trưởng doanh thu lùi về +9% quanh \$3,45B, biên EBIT Non-GAAP co 20% về 21,6% (FCF ~\$820M), EV/FCF nén về 22,0x cộng \$2,20B tiền mặt ròng.
 - **Tầng 3 - Suy thoái SaaS & Cạnh tranh Microsoft (-35% EBIT) (EBIT 17,5% (Non-GAAP)):** Giá hợp lý \$74,30 (-67,5%) - Doanh thu đi ngang \$3,17B, biên EBIT Non-GAAP giảm 35% về 17,5% (FCF ~\$600M), EV/FCF phòng thủ 18,0x cộng \$2,20B tiền mặt ròng.
-- **Bear Case (30%):** \$145,00 (-36,5%) - Tăng trưởng doanh thu chậm lại dưới 10% trong FY28 do cạnh tranh từ Microsoft Entra ID và Palo Alto-CyberArk, trong khi doanh thu AI Agents chậm thương mại hóa; bội số nén từ 52x Forward P/E về ~26x FCF.
-- **Base Case (45%):** \$220,00 (-3,7%) - Okta duy trì tăng trưởng doanh thu ~11% - 12%/năm, giữ vững biên EBIT Non-GAAP 26% và FCF ~\$1,1 tỷ trong FY28; cổ phiếu đi ngang tích lũy quanh vùng mục tiêu đồng thuận Phố Wall (~\$225) tương ứng ~33x FCF.
-- **Bull Case (25%):** \$275,00 (+20,4%) - Okta/Auth0 for AI Agents bùng nổ thành chuẩn mực xác thực cho kỷ nguyên tác nhân AI doanh nghiệp, đẩy tăng trưởng doanh thu và cRPO tái tăng tốc vượt 16% - 18% trong FY28; thị trường duy trì bội số cao ~42x FCF.
-- **Weighted EV:** \$211,25 (-7,5%) | **R:R:** 0,21x
+- **Bear Case (30%):** \$145,00 (-25,8%) - Tăng trưởng doanh thu chậm lại dưới 10% trong FY28 do cạnh tranh từ Microsoft Entra ID và Palo Alto-CyberArk, trong khi doanh thu AI Agents chậm thương mại hóa; bội số nén từ 52x Forward P/E về ~26x FCF.
+- **Base Case (45%):** \$220,00 (+12,5%) - Okta duy trì tăng trưởng doanh thu ~11% - 12%/năm, giữ vững biên EBIT Non-GAAP 26% và FCF ~\$1,1 tỷ trong FY28; cổ phiếu đi ngang tích lũy quanh vùng mục tiêu đồng thuận Phố Wall (~\$225) tương ứng ~33x FCF.
+- **Bull Case (25%):** \$275,00 (+40,7%) - Okta/Auth0 for AI Agents bùng nổ thành chuẩn mực xác thực cho kỷ nguyên tác nhân AI doanh nghiệp, đẩy tăng trưởng doanh thu và cRPO tái tăng tốc vượt 16% - 18% trong FY28; thị trường duy trì bội số cao ~42x FCF.
+- **Weighted EV:** \$211,25 (+8,1%) | **R:R:** 0,49x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

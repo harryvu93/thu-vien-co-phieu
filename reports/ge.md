@@ -1,6 +1,6 @@
 # GE Aerospace (GE) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$337,81 (04/12/2026 17:01 CET) | **Vốn hóa:** \$351,00B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Động cơ hàng không thương mại, Hậu mãi MRO (>70% doanh thu) & Động lực Quốc phòng | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$346,19 (11/12/2026 22:00 CET) | **Vốn hóa:** \$351,00B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Động cơ hàng không thương mại, Hậu mãi MRO (>70% doanh thu) & Động lực Quốc phòng | **Lynch:** Stalwart
 
 *Con hào độc tôn với backlog dịch vụ >\$170 tỷ (\$212,1 tỷ tổng RPO) và hơn 45.000 động cơ thương mại giúp ROE đạt 50,2%, nhưng mức giá \$339,67 (P/E 38,8x, lợi suất FCF 1,8%) đã phản ánh trước nhiều năm tăng trưởng.*
 
@@ -84,14 +84,14 @@ Dưới sự lãnh đạo của Chủ tịch/CEO H. Lawrence Culp Jr. (62 tuổi
 - **FY2028E (Base):** Doanh thu \$61,68B (+7,6%) | Biên EBIT 21,5% | LN ròng \$10,61B | EPS \$10,58 | FCF/cp \$9,52
 - **FY2029E (Base):** Doanh thu \$65,45B (+6,1%) | Biên EBIT 21,5% | LN ròng \$11,26B | EPS \$11,40 | FCF/cp \$10,26
 - **FY2030E (Base):** Doanh thu \$68,60B (+4,8%) | Biên EBIT 21,5% | LN ròng \$11,80B | EPS \$12,13 | FCF/cp \$10,92
-- **Định giá Ngược 2030 tại \$337,81:** Cần giá 2030 đạt \$494,59 (P/E 26,7x, EPS \$18,54, LN \$18,03B vs Base \$11,80B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +53% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$346,19:** Cần giá 2030 đạt \$506,86 (P/E 26,7x, EPS \$19,00, LN \$18,48B vs Base \$11,80B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +57% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng 2028E (Thực thi trọn vẹn Backlog \$212B) (EBIT 21,5%):** Giá hợp lý \$331,51 (-2,4%) - Doanh thu 2028E tăng 10,5%/năm từ nền TTM \$52,58B lên \$64,20B, biên EBIT chuẩn hóa 21,5%, thuế 20% -> NOPAT \$11,04B; nhân bội số 32,0x EV/NOPAT trừ nợ ròng \$10,79B trên 1.033,35M cp.
 - **Tầng 2 - Pha loãng GE9X & Nén Bội số về Mức Công nghiệp Cao cấp (EBIT 19,0%):** Giá hợp lý \$207,99 (-38,8%) - Doanh thu đạt \$55,00B, chi phí OE/GE9X kéo biên EBIT về 19,0%, thuế 20% -> NOPAT \$8,36B; thị trường nén bội số về 27,0x EV/NOPAT trừ nợ ròng \$10,79B trên 1.033,35M cp.
 - **Tầng 3 - Sốc Giờ bay RPK & Đình trệ Chuỗi cung ứng (EBIT 15,5%):** Giá hợp lý \$112,31 (-66,9%) - Suy thoái hàng không kéo doanh thu lùi về \$46,50B và biên EBIT về 15,5%, thuế 20% -> NOPAT \$5,77B; bội số phòng thủ 22,0x trừ nợ ròng \$10,79B trên 1.033,35M cp.
-- **Bear Case (25%):** \$260,00 (-23,0%) - Tăng trưởng giờ bay toàn cầu hạ nhiệt hoặc tắc nghẽn chuỗi cung ứng kéo dài làm chậm doanh thu bảo dưỡng; khoản phải thu tiếp tục phình to kìm hãm FCF; thị trường nén P/E từ 38,8x về vùng hợp lý hơn là 26x - 27x.
-- **Base Case (50%):** \$360,00 (+6,6%) - Mảng dịch vụ hậu mãi giữ vững đà tăng trưởng 10% - 12%/năm, biên EBIT mở rộng dần về 21,5% nhờ đòn bẩy phụ tùng và kỷ luật FLIGHT DECK; FCF đạt 7,5 - 8,5 tỷ USD/năm và bội số hạ nhẹ về ~32x Forward P/E.
-- **Bull Case (25%):** \$425,00 (+25,8%) - Siêu chu kỳ bảo dưỡng động cơ CFM56 kéo dài hơn dự kiến kết hợp mở rộng công suất MRO và hợp đồng quốc phòng tăng tốc đưa FCF vượt 9,5 tỷ USD; cổ phiếu giữ mức định giá cao cấp ~35x tiệm cận mục tiêu đỉnh \$431.
-- **Weighted EV:** \$351,25 (+4,0%) | **R:R:** 0,29x
+- **Bear Case (25%):** \$260,00 (-24,9%) - Tăng trưởng giờ bay toàn cầu hạ nhiệt hoặc tắc nghẽn chuỗi cung ứng kéo dài làm chậm doanh thu bảo dưỡng; khoản phải thu tiếp tục phình to kìm hãm FCF; thị trường nén P/E từ 38,8x về vùng hợp lý hơn là 26x - 27x.
+- **Base Case (50%):** \$360,00 (+4,0%) - Mảng dịch vụ hậu mãi giữ vững đà tăng trưởng 10% - 12%/năm, biên EBIT mở rộng dần về 21,5% nhờ đòn bẩy phụ tùng và kỷ luật FLIGHT DECK; FCF đạt 7,5 - 8,5 tỷ USD/năm và bội số hạ nhẹ về ~32x Forward P/E.
+- **Bull Case (25%):** \$425,00 (+22,8%) - Siêu chu kỳ bảo dưỡng động cơ CFM56 kéo dài hơn dự kiến kết hợp mở rộng công suất MRO và hợp đồng quốc phòng tăng tốc đưa FCF vượt 9,5 tỷ USD; cổ phiếu giữ mức định giá cao cấp ~35x tiệm cận mục tiêu đỉnh \$431.
+- **Weighted EV:** \$351,25 (+1,5%) | **R:R:** 0,16x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

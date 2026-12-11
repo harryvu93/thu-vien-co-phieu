@@ -1,6 +1,6 @@
 # Kongsberg Gruppen (KOG) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 388,60 NOK (04/12/2026 16:29 CET) | **Vốn hóa:** 338,48B NOK | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Tên lửa Chính xác (NSM/JSM), Phòng không NASAMS & Hệ thống Hàng không - Biển sâu (Pure-Play Defence & Discovery Hậu Tách Maritime) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** 387,80 NOK (11/12/2026 16:28 CET) | **Vốn hóa:** 338,48B NOK | **Ngành:** Quốc phòng & An ninh | **Sub-sector:** Tên lửa Chính xác (NSM/JSM), Phòng không NASAMS & Hệ thống Hàng không - Biển sâu (Pure-Play Defence & Discovery Hậu Tách Maritime) | **Lynch:** Fast Grower
 
 *Nhà vô địch quốc phòng Bắc Âu hậu chia tách Kongsberg Maritime (23/04/2026) đang bứt phá mạnh mẽ với doanh thu Q3/2026 đạt 10,84 tỷ NOK theo chuẩn IFRS (+48,4% YoY; 11,30 tỷ NOK theo APM tỷ lệ, +50% YoY) và backlog kỷ lục 174,2 tỷ NOK; tuy nhiên thị giá 384,90 NOK (58,58x P/E trượt, 44,10x EV/EBITDA, 25,45x P/B) đã chiết khấu trước sự hoàn hảo.*
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị của Kongsberg Gruppen mang đậm dấu ấn mô hình 
 - **FY2028E (Base):** Doanh thu 51,82B NOK (+13,2%) | Biên EBIT 17,0% | LN ròng 6,87B NOK | EPS 8,05 NOK | FCF/cp 7,25 NOK
 - **FY2029E (Base):** Doanh thu 56,90B NOK (+9,8%) | Biên EBIT 17,0% | LN ròng 7,54B NOK | EPS 8,98 NOK | FCF/cp 8,08 NOK
 - **FY2030E (Base):** Doanh thu 60,73B NOK (+6,7%) | Biên EBIT 17,0% | LN ròng 8,05B NOK | EPS 9,73 NOK | FCF/cp 8,76 NOK
-- **Định giá Ngược 2030 tại 388,60 NOK:** Cần giá 2030 đạt 568,95 NOK (P/E 23,9x, EPS 23,79 NOK, LN 19,69B NOK vs Base 8,05B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +144% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 387,80 NOK:** Cần giá 2030 đạt 567,78 NOK (P/E 23,9x, EPS 23,74 NOK, LN 19,65B NOK vs Base 8,05B NOK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +144% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Mở rộng Công suất (2028E Ramp) (EBIT 17,5%):** Giá hợp lý 409,11 NOK (+6,3%) - Doanh thu tiến tới 63,0 tỷ NOK (+20%/năm từ nền FY26E) khi nhà máy tên lửa mới vào nhịp; biên EBIT 17,5% (thuế 22,0%, NOPAT 8,60 tỷ NOK); EV/NOPAT 41,5x + 2,89 tỷ NOK tiền ròng trên 879,39 triệu CP.
 - **Tầng 2 - Sốc Chậm Công suất & Nén Biên (Margin Squeeze) (EBIT 15,0%):** Giá hợp lý 278,29 NOK (-27,7%) - Chuỗi cung ứng tên lửa tắc nghẽn giữ doanh thu ở 53,0 tỷ NOK; chi phí mở rộng kéo biên EBIT về 15,0% (NOPAT 6,20 tỷ NOK); bội số nén nhẹ về 39,0x + 2,89 tỷ NOK tiền ròng.
 - **Tầng 3 - Ngừng bắn Châu Âu & Nén Bội số Toàn Ngành (EBIT 13,0%):** Giá hợp lý 188,93 NOK (-50,9%) - Đơn hàng bổ sung chậm lại kéo doanh thu về 46,0 tỷ NOK; biên EBIT hạ về 13,0% (NOPAT 4,66 tỷ NOK); tâm lý rút khỏi nhóm quốc phòng ép EV/NOPAT về 35,0x + 2,89 tỷ NOK tiền ròng.
-- **Bear Case (30%):** 290,00 NOK (-25,4%) - Áp lực nút thắt chuỗi cung ứng tên lửa hoặc điều chỉnh cơ cấu sản phẩm Maritime/Defence làm biên EBIT hạ nhẹ về 15,0%, trong khi kỳ vọng ngừng bắn tại châu Âu hoặc lãi suất neo cao kích hoạt nhịp nén bội số từ 33,6x Forward P/E xuống ~24x (xuyên qua đáy mục tiêu Phố Wall 320 NOK về gần vùng đáy 52 tuần 241,4 NOK).
-- **Base Case (45%):** 405,00 NOK (+4,2%) - Kongsberg duy trì tăng trưởng doanh thu 19% - 21%/năm giai đoạn 2027 - 2029 nhờ bàn giao NSM/JSM và NASAMS đúng tiến độ, biên EBIT ổn định ở 16,5% - 17,0%. Lợi nhuận tăng trưởng đuổi kịp bội số giúp cổ phiếu tiến nhẹ lên vùng mục tiêu trung bình của Phố Wall (~411,7 NOK) với mức tăng vốn khiêm tốn.
-- **Bull Case (25%):** 475,00 NOK (+22,2%) - Hàng loạt quốc gia NATO và đồng minh Thái Bình Dương ký mở rộng hợp đồng tên lửa NSM/JSM và phòng không NASAMS, kết hợp bùng nổ đơn hàng an ninh biển sâu Discovery giúp doanh thu tăng trưởng >25%/năm và biên EBIT vượt 18,0%, giữ vững định giá khan hiếm ở vùng 475 - 500 NOK.
-- **Weighted EV:** 388,00 NOK (-0,2%) | **R:R:** 0,17x
+- **Bear Case (30%):** 290,00 NOK (-25,2%) - Áp lực nút thắt chuỗi cung ứng tên lửa hoặc điều chỉnh cơ cấu sản phẩm Maritime/Defence làm biên EBIT hạ nhẹ về 15,0%, trong khi kỳ vọng ngừng bắn tại châu Âu hoặc lãi suất neo cao kích hoạt nhịp nén bội số từ 33,6x Forward P/E xuống ~24x (xuyên qua đáy mục tiêu Phố Wall 320 NOK về gần vùng đáy 52 tuần 241,4 NOK).
+- **Base Case (45%):** 405,00 NOK (+4,4%) - Kongsberg duy trì tăng trưởng doanh thu 19% - 21%/năm giai đoạn 2027 - 2029 nhờ bàn giao NSM/JSM và NASAMS đúng tiến độ, biên EBIT ổn định ở 16,5% - 17,0%. Lợi nhuận tăng trưởng đuổi kịp bội số giúp cổ phiếu tiến nhẹ lên vùng mục tiêu trung bình của Phố Wall (~411,7 NOK) với mức tăng vốn khiêm tốn.
+- **Bull Case (25%):** 475,00 NOK (+22,5%) - Hàng loạt quốc gia NATO và đồng minh Thái Bình Dương ký mở rộng hợp đồng tên lửa NSM/JSM và phòng không NASAMS, kết hợp bùng nổ đơn hàng an ninh biển sâu Discovery giúp doanh thu tăng trưởng >25%/năm và biên EBIT vượt 18,0%, giữ vững định giá khan hiếm ở vùng 475 - 500 NOK.
+- **Weighted EV:** 388,00 NOK (+0,1%) | **R:R:** 0,18x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,6/10) & Phản đề Munger
 

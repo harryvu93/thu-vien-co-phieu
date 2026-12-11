@@ -1,6 +1,6 @@
 # Fortinet Inc. (FTNT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$178,25 (04/12/2026 17:01 CET) | **Vốn hóa:** \$130,96B | **Ngành:** An ninh mạng | **Sub-sector:** Hội tụ Mạng-An ninh (FortiASIC), Tường lửa Doanh nghiệp & Unified SASE | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$173,11 (11/12/2026 22:00 CET) | **Vốn hóa:** \$130,96B | **Ngành:** An ninh mạng | **Sub-sector:** Hội tụ Mạng-An ninh (FortiASIC), Tường lửa Doanh nghiệp & Unified SASE | **Lynch:** Stalwart
 
 *Cỗ máy sinh lời GAAP vô địch ngành an ninh mạng với biên EBIT 32,9% (Q3 33,9%), ROE 153,1% và billings Q3/2026 tăng vọt +29% YoY lên \$2,34 tỷ (sản phẩm +37%); vừa bứt phá +8,3% lên \$178,25 (Forward P/E 45,7x) và vượt +20% so với mục tiêu Phố Wall (\$148,33).*
 
@@ -81,14 +81,14 @@ Cơ cấu lãnh đạo tinh gọn và đồng thuận cao dưới sự điều h
 - **FY2028E (Base):** Doanh thu \$10,10B (+11,8%) | Biên EBIT 33,0% | LN ròng \$2,80B | EPS \$3,93 | FCF/cp \$3,53
 - **FY2029E (Base):** Doanh thu \$11,00B (+8,9%) | Biên EBIT 33,0% | LN ròng \$3,05B | EPS \$4,34 | FCF/cp \$3,91
 - **FY2030E (Base):** Doanh thu \$11,70B (+6,3%) | Biên EBIT 33,0% | LN ròng \$3,24B | EPS \$4,69 | FCF/cp \$4,22
-- **Định giá Ngược 2030 tại \$178,25:** Cần giá 2030 đạt \$260,98 (P/E 31,3x, EPS \$8,34, LN \$5,77B vs Base \$3,24B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +78% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$173,11:** Cần giá 2030 đạt \$253,45 (P/E 31,3x, EPS \$8,10, LN \$5,60B vs Base \$3,24B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 33,0%):** Giá hợp lý \$167,32 (-6,1%) - Doanh thu FY27E tăng +16% lên \$9,15B, biên GAAP EBIT giữ vững 33,0% (lợi nhuận ròng ~\$2,58B sau thuế 16%). Áp dụng P/E 46,0x cộng \$4,24B tiền mặt ròng trên 734,71M CP.
 - **Tầng 2 - Hạ nhiệt Chu kỳ Phần cứng (-20% GAAP EBIT) (EBIT 26,4%):** Giá hợp lý \$114,79 (-35,6%) - Doanh thu đi ngang quanh nền TTM \$7,88B, biên GAAP EBIT nén 20% về 26,4% (lợi nhuận ròng ~\$1,78B) do giảm đòn bẩy phần cứng, P/E nén nhẹ về 45,0x cộng \$4,24B tiền mặt ròng.
 - **Tầng 3 - Suy thoái Hạ tầng Mạng & Thuế quan (-40% GAAP EBIT) (EBIT 19,8%):** Giá hợp lý \$71,10 (-60,1%) - Doanh thu giảm -10% về \$7,10B, biên GAAP EBIT tụt 40% về 19,8% (lợi nhuận ròng ~\$1,20B), thị trường định giá lại về P/E 40,0x cộng \$4,24B tiền mặt ròng.
-- **Bear Case (25%):** \$125,00 (-29,9%) - Chu kỳ thay thế tường lửa phần cứng đạt đỉnh và suy giảm trong nửa cuối 2027, khiến tăng trưởng doanh thu chung lùi về ~10% - 12% và thị trường định giá lại cổ phiếu từ 45,7x Forward P/E xuống ~32x (tiệm cận vùng cận dưới Phố Wall \$110 - \$130).
-- **Base Case (50%):** \$168,00 (-5,8%) - Doanh thu FY27 tăng ~16% - 17% lên ~\$9,15 tỷ nhờ chuyển hóa Service Billings (+26%) thành doanh thu dịch vụ tăng tốc (~17%-18%), biên GAAP EBIT duy trì quanh 33% và buyback \$2,0 tỷ hỗ trợ EPS, trong khi P/E tiêu hóa nhẹ từ 45,7x về ~40x - 42x.
-- **Bull Case (25%):** \$225,00 (+26,2%) - Làn sóng nâng cấp hạ tầng mạng AI và mật mã hậu lượng tử kéo dài siêu chu kỳ billings 2027 (+22%+ YoY), giúp doanh thu FY27 vượt \$9,5 tỷ, EPS tăng >25% và đẩy giá tiệm cận mục tiêu cao nhất của Phố Wall (\$240).
-- **Weighted EV:** \$171,50 (-3,8%) | **R:R:** 0,13x
+- **Bear Case (25%):** \$125,00 (-27,8%) - Chu kỳ thay thế tường lửa phần cứng đạt đỉnh và suy giảm trong nửa cuối 2027, khiến tăng trưởng doanh thu chung lùi về ~10% - 12% và thị trường định giá lại cổ phiếu từ 45,7x Forward P/E xuống ~32x (tiệm cận vùng cận dưới Phố Wall \$110 - \$130).
+- **Base Case (50%):** \$168,00 (-3,0%) - Doanh thu FY27 tăng ~16% - 17% lên ~\$9,15 tỷ nhờ chuyển hóa Service Billings (+26%) thành doanh thu dịch vụ tăng tốc (~17%-18%), biên GAAP EBIT duy trì quanh 33% và buyback \$2,0 tỷ hỗ trợ EPS, trong khi P/E tiêu hóa nhẹ từ 45,7x về ~40x - 42x.
+- **Bull Case (25%):** \$225,00 (+30,0%) - Làn sóng nâng cấp hạ tầng mạng AI và mật mã hậu lượng tử kéo dài siêu chu kỳ billings 2027 (+22%+ YoY), giúp doanh thu FY27 vượt \$9,5 tỷ, EPS tăng >25% và đẩy giá tiệm cận mục tiêu cao nhất của Phố Wall (\$240).
+- **Weighted EV:** \$171,50 (-0,9%) | **R:R:** 0,03x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (8,0/10) & Phản đề Munger
 

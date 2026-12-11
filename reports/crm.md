@@ -1,6 +1,6 @@
 # Salesforce Inc. (CRM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$187,51 (04/12/2026 17:01 CET) | **Vốn hóa:** \$147,29B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng CRM Doanh nghiệp, Dữ liệu (Data 360 / Informatica) & Tác nhân AI (Agentforce) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$164,55 (11/12/2026 22:00 CET) | **Vốn hóa:** \$147,29B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Nền tảng CRM Doanh nghiệp, Dữ liệu (Data 360 / Informatica) & Tác nhân AI (Agentforce) | **Lynch:** Stalwart
 
 *Gã khổng lồ CRM tạo \$15,2 - \$17,7 tỷ FCF mỗi năm vừa giảm gần 7% về \$178,97 (Forward P/E 11,2x) sau triển vọng Q4 FY27 thận trọng, giữa lúc nợ vay vọt lên \$42,4 tỷ hậu thương vụ Informatica và ASR \$25 tỷ.*
 
@@ -82,14 +82,14 @@ Cơ cấu lãnh đạo đứng đầu bởi Đồng sáng lập/Chủ tịch/CEO
 - **FY2028E (Base):** Doanh thu \$50,77B (+6,8%) | Biên EBIT 22,5% | LN ròng \$9,37B | EPS \$11,73 | FCF/cp \$10,56
 - **FY2029E (Base):** Doanh thu \$53,55B (+5,5%) | Biên EBIT 22,5% | LN ròng \$9,88B | EPS \$12,56 | FCF/cp \$11,31
 - **FY2030E (Base):** Doanh thu \$55,84B (+4,3%) | Biên EBIT 22,5% | LN ròng \$10,30B | EPS \$13,30 | FCF/cp \$11,97
-- **Định giá Ngược 2030 tại \$187,51:** Cần giá 2030 đạt \$274,53 (P/E 13,8x, EPS \$19,89, LN \$15,41B vs Base \$10,30B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$164,55:** Cần giá 2030 đạt \$240,92 (P/E 13,8x, EPS \$17,46, LN \$13,52B vs Base \$10,30B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +31% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E) (EBIT 22,5%):** Giá hợp lý \$214,13 (+19,6%) - DT đạt \$46,33B (trung vị guidance FY27), biên EBIT GAAP 22,5% (non-GAAP 34,3%, FCF chuẩn hóa ~\$14,8B). Áp dụng EV/FCF 14,0x trừ \$30,97B nợ ròng trên 823M CP.
 - **Tầng 2 - Sốc Chậm cRPO & Nén Biên (-25% EBIT) (EBIT 16,9%):** Giá hợp lý \$117,47 (-34,4%) - DT giảm -6% về \$43,55B do hết lực đẩy M&A, biên EBIT GAAP nén 25% về 16,9% (FCF lùi về ~\$11,1B), bội số EV/FCF nén về 11,5x trừ \$30,97B nợ ròng.
 - **Tầng 3 - Suy thoái Vĩ mô & Rủi ro Đòn bẩy (-45% EBIT) (EBIT 12,4%):** Giá hợp lý \$59,57 (-66,7%) - Cú sốc cầu (-15% DT về \$39,38B), biên EBIT GAAP lùi 45% về 12,4% (FCF về ~\$8,0B), bội số EV/FCF phòng thủ 10,0x trừ \$30,97B nợ ròng.
-- **Bear Case (25%):** \$138,00 (-26,4%) - Tăng trưởng hữu cơ trượt về 5% - 6% khi hết hiệu ứng cộng gộp Informatica và doanh nghiệp thu hẹp ghế CRM; áp lực trả lãi và tích hợp kéo biên EBIT GAAP về 17% - 18%; thị trường neo P/E ở vùng 9x - 10x vì gánh nặng nợ \$42,4 tỷ.
-- **Base Case (50%):** \$215,00 (+14,7%) - Tăng trưởng doanh thu ổn định quanh 9% - 10%/năm nhờ Data 360 (+26% CC) và Agentforce bù đắp sự bão hòa của mảng Apps cốt lõi; biên EBIT GAAP giữ 21,5% - 22,5% (non-GAAP ~34%); ban lãnh đạo dùng phần lớn \$15B+ FCF để giảm nợ ròng nhanh chóng, giúp P/E hồi phục về ~14x.
-- **Bull Case (25%):** \$265,00 (+41,3%) - Agentforce trở thành chuẩn mực tác nhân AI bán hàng/CSKH trên dữ liệu sạch Informatica + Data 360, đẩy tăng trưởng hữu cơ tăng tốc trở lại 12%+ và FCF vượt \$19 tỷ, tái định giá cổ phiếu lên ~17x Forward P/E (khớp mục tiêu trung bình Phố Wall \$262).
-- **Weighted EV:** \$208,25 (+11,1%) | **R:R:** 0,56x
+- **Bear Case (25%):** \$138,00 (-16,1%) - Tăng trưởng hữu cơ trượt về 5% - 6% khi hết hiệu ứng cộng gộp Informatica và doanh nghiệp thu hẹp ghế CRM; áp lực trả lãi và tích hợp kéo biên EBIT GAAP về 17% - 18%; thị trường neo P/E ở vùng 9x - 10x vì gánh nặng nợ \$42,4 tỷ.
+- **Base Case (50%):** \$215,00 (+30,7%) - Tăng trưởng doanh thu ổn định quanh 9% - 10%/năm nhờ Data 360 (+26% CC) và Agentforce bù đắp sự bão hòa của mảng Apps cốt lõi; biên EBIT GAAP giữ 21,5% - 22,5% (non-GAAP ~34%); ban lãnh đạo dùng phần lớn \$15B+ FCF để giảm nợ ròng nhanh chóng, giúp P/E hồi phục về ~14x.
+- **Bull Case (25%):** \$265,00 (+61,0%) - Agentforce trở thành chuẩn mực tác nhân AI bán hàng/CSKH trên dữ liệu sạch Informatica + Data 360, đẩy tăng trưởng hữu cơ tăng tốc trở lại 12%+ và FCF vượt \$19 tỷ, tái định giá cổ phiếu lên ~17x Forward P/E (khớp mục tiêu trung bình Phố Wall \$262).
+- **Weighted EV:** \$208,25 (+26,6%) | **R:R:** 1,90x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

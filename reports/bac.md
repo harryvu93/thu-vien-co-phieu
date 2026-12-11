@@ -1,6 +1,6 @@
 # Bank of America (BAC) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$46,74 (04/12/2026 17:01 CET) | **Vốn hóa:** \$328,42B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Bán lẻ & Quản lý Gia sản Toàn cầu (Consumer Banking, GWIM/Merrill, Global Banking & Markets) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$45,33 (11/12/2026 22:00 CET) | **Vốn hóa:** \$328,42B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Ngân hàng Tiền tệ Bán lẻ & Quản lý Gia sản Toàn cầu (Consumer Banking, GWIM/Merrill, Global Banking & Markets) | **Lynch:** Stalwart
 
 *Gã khổng lồ tiền gửi bán lẻ Mỹ sở hữu biên hoạt động dẫn đầu nhóm (35,31%) và lợi suất cổ tức 2,64% đang lùi sát đáy 52 tuần tại \$47,60 (Forward P/E 9,19x, P/B 1,21x) dưới áp lực lãi ròng Q3 giảm -16,8% YoY, lực bán tiếp diễn từ Berkshire Hathaway và bóng đen danh mục trái phiếu HTM.*
 
@@ -83,14 +83,14 @@ Cơ cấu quản trị kế nhiệm tại BAC đã định hình rõ: Chairman &
 - **FY2028E (Base):** Doanh thu \$123,17B (+3,4%) | Biên EBIT 35,3% | LN ròng \$34,78B | EPS \$4,89 | FCF/cp \$4,40
 - **FY2029E (Base):** Doanh thu \$126,99B (+3,1%) | Biên EBIT 35,3% | LN ròng \$35,86B | EPS \$4,97 | FCF/cp \$4,47
 - **FY2030E (Base):** Doanh thu \$130,58B (+2,8%) | Biên EBIT 35,3% | LN ròng \$36,88B | EPS \$5,04 | FCF/cp \$4,53
-- **Định giá Ngược 2030 tại \$46,74:** Cần giá 2030 đạt \$68,44 (P/E 9,9x, EPS \$6,89, LN \$50,45B vs Base \$36,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +37% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$45,33:** Cần giá 2030 đạt \$66,37 (P/E 9,9x, EPS \$6,68, LN \$48,92B vs Base \$36,88B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +33% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (2027E) (EBIT 35,3%):** Giá hợp lý \$54,76 (+15,0%) - Doanh thu 2027E tăng +4,0% lên \$119,46B nhờ NII tăng ~8% như guidance và GWIM tăng trưởng tốt; biên EBIT giữ 35,3% (NOPAT \$33,74B); bội số 11,2x trên 6.900,2M cp (Net Cash ngân hàng = \$0,0B).
 - **Tầng 2 - Sốc Lãi suất Cao 2027 & Áp lực Deposit Beta (EBIT 30,0%):** Giá hợp lý \$37,01 (-22,3%) - Fed giữ/tăng lãi suất 2027 làm deposit beta vọt và Global Markets yếu, kéo doanh thu về \$112,00B (-2,5%); biên EBIT co về 30,0% (NOPAT \$26,88B); bội số nén về 9,5x.
 - **Tầng 3 - Suy thoái Tín dụng Mỹ & Tăng Trích lập Nợ xấu (EBIT 24,0%):** Giá hợp lý \$24,60 (-48,3%) - Suy thoái kéo nợ xấu tiêu dùng/thương mại tăng buộc trích lập dự phòng lớn, doanh thu giảm về \$104,00B (-9,5%); biên EBIT hạ về 24,0% (NOPAT \$19,97B); bội số 8,5x (~0,85x P/B).
-- **Bear Case (25%):** \$39,00 (-16,6%) - Lạm phát Mỹ neo cao buộc Fed tái thắt chặt lãi suất năm 2027 khiến lỗ chưa thực hiện trên danh mục HTM mở rộng trở lại và deposit beta tăng vọt; lợi nhuận chịu sức ép kép, đẩy cổ phiếu về mức ~1,0x P/B (~8,0x EPS).
-- **Base Case (50%):** \$56,00 (+19,8%) - Kinh tế Mỹ duy trì tăng trưởng vừa phải giúp chất lượng tín dụng ổn định, trái phiếu HTM dần đáo hạn tự nhiên giúp NIM và lợi nhuận phục hồi lên mức ~\$5,20/CP; định giá hồi phục về ~10,8x Forward EPS (~1,40x P/B), vẫn dưới mức trung bình Phố Wall (\$62,11).
-- **Bull Case (25%):** \$66,00 (+41,2%) - Đường cong lợi suất dốc lên tích cực trong môi trường hạ cánh mềm, dòng tiền phí GWIM/Merrill và Investment Banking tăng trưởng mạnh đưa ROE vượt 12,5%; khi nguồn cung Berkshire kết thúc, cổ phiếu tái định giá lên ~12,5x EPS (~1,65x P/B), vượt đỉnh 52 tuần (\$65,23).
-- **Weighted EV:** \$54,25 (+16,1%) | **R:R:** 1,19x
+- **Bear Case (25%):** \$39,00 (-14,0%) - Lạm phát Mỹ neo cao buộc Fed tái thắt chặt lãi suất năm 2027 khiến lỗ chưa thực hiện trên danh mục HTM mở rộng trở lại và deposit beta tăng vọt; lợi nhuận chịu sức ép kép, đẩy cổ phiếu về mức ~1,0x P/B (~8,0x EPS).
+- **Base Case (50%):** \$56,00 (+23,5%) - Kinh tế Mỹ duy trì tăng trưởng vừa phải giúp chất lượng tín dụng ổn định, trái phiếu HTM dần đáo hạn tự nhiên giúp NIM và lợi nhuận phục hồi lên mức ~\$5,20/CP; định giá hồi phục về ~10,8x Forward EPS (~1,40x P/B), vẫn dưới mức trung bình Phố Wall (\$62,11).
+- **Bull Case (25%):** \$66,00 (+45,6%) - Đường cong lợi suất dốc lên tích cực trong môi trường hạ cánh mềm, dòng tiền phí GWIM/Merrill và Investment Banking tăng trưởng mạnh đưa ROE vượt 12,5%; khi nguồn cung Berkshire kết thúc, cổ phiếu tái định giá lên ~12,5x EPS (~1,65x P/B), vượt đỉnh 52 tuần (\$65,23).
+- **Weighted EV:** \$54,25 (+19,7%) | **R:R:** 1,69x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,4/10) & Phản đề Munger
 

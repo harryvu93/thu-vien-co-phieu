@@ -1,6 +1,6 @@
 # General Motors (GM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$84,72 (04/12/2026 17:01 CET) | **Vốn hóa:** \$68,19B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hãng xe truyền thống Bắc Mỹ, Bán tải/SUV ICE lợi nhuận cao & Tài chính ô tô (GM Financial) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$84,13 (11/12/2026 22:00 CET) | **Vốn hóa:** \$68,19B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Hãng xe truyền thống Bắc Mỹ, Bán tải/SUV ICE lợi nhuận cao & Tài chính ô tô (GM Financial) | **Lynch:** Cyclical
 
 *Cỗ máy tạo tiền từ xe bán tải và SUV cỡ lớn Bắc Mỹ vừa bứt phá ở Q3/2026 (doanh thu kỷ lục >\$50,0 tỷ, GMNA EBIT \$3,59 tỷ biên 8,7%, Auto FCF \$5,9 tỷ) và duyệt gói buyback khổng lồ \$20 tỷ ở Forward P/E chỉ 5,49x, nhưng phải gánh vết sẹo >\$11 tỷ chi phí tái cấu trúc EV/Cruise và \$130,7 tỷ nợ hợp nhất tại GM Financial.*
 
@@ -82,14 +82,14 @@ Theo kỷ luật Section 9, bốn chỉ số vận hành cốt lõi quyết đ�
 - **FY2028E (Base):** Doanh thu \$195,84B (+2,3%) | Biên EBIT 6,5% | LN ròng \$10,31B | EPS \$12,22 | FCF/cp \$11,00
 - **FY2029E (Base):** Doanh thu \$200,15B (+2,2%) | Biên EBIT 6,5% | LN ròng \$10,54B | EPS \$12,49 | FCF/cp \$11,24
 - **FY2030E (Base):** Doanh thu \$204,37B (+2,1%) | Biên EBIT 6,5% | LN ròng \$10,76B | EPS \$12,76 | FCF/cp \$11,48
-- **Định giá Ngược 2030 tại \$84,72:** Cần giá 2030 đạt \$124,05 (P/E 8,0x, EPS \$15,51, LN \$13,08B vs Base \$10,76B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +22% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$84,13:** Cần giá 2030 đạt \$123,17 (P/E 8,0x, EPS \$15,40, LN \$12,99B vs Base \$10,76B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Giữ Biên GMNA & Buyback) (EBIT 6,5%):** Giá hợp lý \$95,69 (+18,4%) - Doanh thu tăng +2,5% lên \$191,62 tỷ, biên EBIT chuẩn hóa 6,5% (NOPAT \$10,09B sau thuế 19%), bội số P/E trên NOPAT 8,0x (tách biệt nợ tự thanh khoản của GM Financial) trên 843,55M cp.
 - **Tầng 2 - Sốc Thuế quan USMCA & Tăng Khuyến mãi (EBIT 4,8%):** Giá hợp lý \$57,42 (-29,0%) - Doanh thu giảm -4,8% về \$178,00 tỷ; chi phí thuế quan và giảm giá bán kéo biên EBIT về 4,8% (NOPAT \$6,92B), bội số P/E trên NOPAT nén về 7,0x.
 - **Tầng 3 - Suy thoái Tiêu dùng & Nợ xấu GM Financial (EBIT 3,5%):** Giá hợp lý \$34,98 (-56,7%) - Suy thoái Mỹ đẩy doanh thu giảm -14,4% xuống \$160,00 tỷ và biên EBIT co về 3,5% (NOPAT \$4,54B) kèm trích lập dự phòng tín dụng tại GM Financial; bội số P/E trên NOPAT 6,5x.
-- **Bear Case (25%):** \$58,00 (-31,5%) - Thuế quan nhập khẩu linh kiện/xe từ Mexico và Canada siết chặt kết hợp lãi suất cao kéo nhu cầu xe Mỹ suy giảm; khuyến mãi tăng trở lại đẩy biên EBIT về 4,0% và nợ xấu tại GM Financial tăng lên.
-- **Base Case (50%):** \$96,00 (+13,3%) - Giá bán và thị phần bán tải/SUV Bắc Mỹ duy trì ổn định, thua lỗ mảng EV thu hẹp nhờ sản lượng pin tối ưu và các đợt buyback tiếp tục kéo giảm số lượng cổ phiếu. Định giá tái cân bằng từ 5,5x lên vùng 6,5x - 7,0x Forward P/E, tiệm cận đồng thuận Phố Wall (\$100 - \$101,38).
-- **Bull Case (25%):** \$125,00 (+47,5%) - Chính sách thương mại hỗ trợ sản xuất nội địa Mỹ (giảm rủi ro cạnh tranh xe giá rẻ Trung Quốc), mảng phần mềm Super Cruise/OnStar tăng trưởng cao và kỷ luật giá giữ biên EBIT vượt 7,5%, kéo định giá lên 8,0x P/E.
-- **Weighted EV:** \$93,75 (+10,7%) | **R:R:** 0,42x
+- **Bear Case (25%):** \$58,00 (-31,1%) - Thuế quan nhập khẩu linh kiện/xe từ Mexico và Canada siết chặt kết hợp lãi suất cao kéo nhu cầu xe Mỹ suy giảm; khuyến mãi tăng trở lại đẩy biên EBIT về 4,0% và nợ xấu tại GM Financial tăng lên.
+- **Base Case (50%):** \$96,00 (+14,1%) - Giá bán và thị phần bán tải/SUV Bắc Mỹ duy trì ổn định, thua lỗ mảng EV thu hẹp nhờ sản lượng pin tối ưu và các đợt buyback tiếp tục kéo giảm số lượng cổ phiếu. Định giá tái cân bằng từ 5,5x lên vùng 6,5x - 7,0x Forward P/E, tiệm cận đồng thuận Phố Wall (\$100 - \$101,38).
+- **Bull Case (25%):** \$125,00 (+48,6%) - Chính sách thương mại hỗ trợ sản xuất nội địa Mỹ (giảm rủi ro cạnh tranh xe giá rẻ Trung Quốc), mảng phần mềm Super Cruise/OnStar tăng trưởng cao và kỷ luật giá giữ biên EBIT vượt 7,5%, kéo định giá lên 8,0x P/E.
+- **Weighted EV:** \$93,75 (+11,4%) | **R:R:** 0,45x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,7/10) & Phản đề Munger
 

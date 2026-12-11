@@ -1,6 +1,6 @@
 # The Coca-Cola Company (KO) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$95,73 (04/12/2026 17:01 CET) | **Vốn hóa:** \$408,01B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nước giải khát Không cồn & Mô hình Cô đặc Syrup (Asset-Light Concentrate) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$94,18 (11/12/2026 22:00 CET) | **Vốn hóa:** \$408,01B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Nước giải khát Không cồn & Mô hình Cô đặc Syrup (Asset-Light Concentrate) | **Lynch:** Stalwart
 
 *Đế chế syrup cô đặc với biên gộp 62,3% và biên EBIT 32,2% vừa hoàn tất thoái vốn 75% CCBA châu Phi (11/2026) và nâng dự báo EPS 2026 tăng >= 11%, nhưng đợt tăng 39% lên \$94,85 (P/E 28,1x, cổ tức 2,24%) đã thu hẹp biên an toàn khi price/mix hạ nhiệt về +1% và tranh chấp thuế IRS tại Tòa Phúc thẩm 11 còn treo.*
 
@@ -84,14 +84,14 @@ Cơ cấu quản trị chuyển giao thế hệ tại Coca-Cola được đánh 
 - **FY2028E (Base):** Doanh thu \$56,18B (+4,6%) | Biên EBIT 32,2% | LN ròng \$14,56B | EPS \$3,49 | FCF/cp \$3,14
 - **FY2029E (Base):** Doanh thu \$58,42B (+4,0%) | Biên EBIT 32,2% | LN ròng \$15,14B | EPS \$3,68 | FCF/cp \$3,32
 - **FY2030E (Base):** Doanh thu \$60,44B (+3,5%) | Biên EBIT 32,2% | LN ròng \$15,67B | EPS \$3,87 | FCF/cp \$3,48
-- **Định giá Ngược 2030 tại \$95,73:** Cần giá 2030 đạt \$140,16 (P/E 22,1x, EPS \$6,35, LN \$25,71B vs Base \$15,67B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +64% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$94,18:** Cần giá 2030 đạt \$137,89 (P/E 22,1x, EPS \$6,24, LN \$25,29B vs Base \$15,67B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +61% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E mục tiêu 24,0x) (EBIT 32,2%):** Giá hợp lý \$76,90 (-18,9%) - Doanh thu tăng +5,8% lên \$54,01 tỷ, biên EBIT giữ 32,2%, thuế suất 19,5% (NOPAT \$14,00 tỷ); áp dụng target P/E 24,0x và điều chỉnh 20% nợ ròng (-\$5,18 tỷ) theo chuẩn mô hình trên 4.301,9 triệu CP.
 - **Tầng 2 - Cạn Price/Mix & Sốc Thuế (-25% EBIT) (EBIT 24,2%):** Giá hợp lý \$41,61 (-56,1%) - Doanh thu giảm -6% về \$47,99 tỷ do FX mạnh và mất đà giá, biên EBIT nén 25% về 24,2% do tăng chi phí marketing/trợ giá, thuế 19,5% (NOPAT \$9,35 tỷ), P/E nén -18% về 19,7x, trừ -\$5,18 tỷ điều chỉnh nợ ròng.
 - **Tầng 3 - Suy thoái Toàn cầu & Án phạt IRS (-45% EBIT) (EBIT 17,7%):** Giá hợp lý \$22,94 (-75,8%) - Cú sốc cầu & tỷ giá (-15% doanh thu về \$43,39 tỷ), biên EBIT giảm 45% về 17,7% (NOPAT \$6,18 tỷ), thị trường định giá phòng thủ ở P/E 16,8x (-30%), trừ -\$5,18 tỷ điều chỉnh nợ ròng.
-- **Bear Case (30%):** \$76,00 (-20,6%) - Động lực tăng giá (price/mix) chậm lại về dưới 3% trong khi đồng USD mạnh bào mòn doanh thu quốc tế; phán quyết bất lợi ở vụ kiện thuế IRS hoặc dòng tiền luân chuyển khỏi nhóm phòng thủ đắt đỏ khiến P/E nén từ 28x về mức trung bình lịch sử 21,5x.
-- **Base Case (50%):** \$95,00 (-0,8%) - Doanh thu tăng trưởng ổn định 5,8%/năm nhờ mở rộng mảng fairlife, Zero Sugar và giành thị phần đồ uống; biên EBIT duy trì 32,2% và OCF chuẩn hóa quanh 16 tỷ USD, nhưng cổ phiếu cần thời gian đi ngang để tiêu hóa mức P/E cao hiện tại về vùng 24x - 25x.
-- **Bull Case (20%):** \$108,00 (+12,8%) - Sản lượng toàn cầu bứt phá (> 4%/năm) kết hợp thuận lợi tỷ giá và hòa giải có lợi vụ kiện thuế IRS giúp giải phóng thêm hàng tỷ USD cho mua lại cổ phiếu quỹ; thị trường duy trì bội số cao cấp 27,5x - 28,5x (tiệm cận đỉnh mục tiêu Phố Wall \$112).
-- **Weighted EV:** \$91,90 (-4,0%) | **R:R:** 0,19x
+- **Bear Case (30%):** \$76,00 (-19,3%) - Động lực tăng giá (price/mix) chậm lại về dưới 3% trong khi đồng USD mạnh bào mòn doanh thu quốc tế; phán quyết bất lợi ở vụ kiện thuế IRS hoặc dòng tiền luân chuyển khỏi nhóm phòng thủ đắt đỏ khiến P/E nén từ 28x về mức trung bình lịch sử 21,5x.
+- **Base Case (50%):** \$95,00 (+0,9%) - Doanh thu tăng trưởng ổn định 5,8%/năm nhờ mở rộng mảng fairlife, Zero Sugar và giành thị phần đồ uống; biên EBIT duy trì 32,2% và OCF chuẩn hóa quanh 16 tỷ USD, nhưng cổ phiếu cần thời gian đi ngang để tiêu hóa mức P/E cao hiện tại về vùng 24x - 25x.
+- **Bull Case (20%):** \$108,00 (+14,7%) - Sản lượng toàn cầu bứt phá (> 4%/năm) kết hợp thuận lợi tỷ giá và hòa giải có lợi vụ kiện thuế IRS giúp giải phóng thêm hàng tỷ USD cho mua lại cổ phiếu quỹ; thị trường duy trì bội số cao cấp 27,5x - 28,5x (tiệm cận đỉnh mục tiêu Phố Wall \$112).
+- **Weighted EV:** \$91,90 (-2,4%) | **R:R:** 0,05x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,1/10) & Phản đề Munger
 

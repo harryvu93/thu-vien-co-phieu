@@ -1,6 +1,6 @@
 # Walmart Inc. (WMT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$128,10 (04/12/2026 17:01 CET) | **Vốn hóa:** \$997,73B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Đại siêu thị đa kênh & Hệ sinh thái quảng cáo bán lẻ (Omnichannel Mass Retail & Retail Media) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$124,17 (11/12/2026 22:00 CET) | **Vốn hóa:** \$997,73B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Đại siêu thị đa kênh & Hệ sinh thái quảng cáo bán lẻ (Omnichannel Mass Retail & Retail Media) | **Lynch:** Stalwart
 
 *Sau cột mốc chuyển niêm yết sang Nasdaq và gia nhập Nasdaq-100 đầu năm 2026, Walmart đẩy doanh thu TTM lên \$745,18 tỷ (Q3 FY27 đạt \$188,8 tỷ) với động cơ quảng cáo Walmart Connect (+37%-38%) và phí hội viên (+17%), nhưng P/E 49,03x và CapEx kỷ lục \$27-29 tỷ/năm nén chặt dòng tiền tự do.*
 
@@ -81,14 +81,14 @@ Quản trị của Walmart nổi bật với cấu trúc sở hữu gia đình W
 - **FY2028E (Base):** Doanh thu \$813,44B (+4,2%) | Biên EBIT 9,2% | LN ròng \$56,50B | EPS \$7,14 | FCF/cp \$6,42
 - **FY2029E (Base):** Doanh thu \$844,02B (+3,8%) | Biên EBIT 11,6% | LN ròng \$73,92B | EPS \$9,34 | FCF/cp \$8,40
 - **FY2030E (Base):** Doanh thu \$872,11B (+3,3%) | Biên EBIT 14,0% | LN ròng \$92,18B | EPS \$11,64 | FCF/cp \$10,48
-- **Định giá Ngược 2030 tại \$128,10:** Cần giá 2030 đạt \$187,55 (P/E 32,2x, EPS \$5,82, LN \$46,12B vs Base \$92,18B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 50% mức dự phóng Base Case (\$92,18B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$124,17:** Cần giá 2030 đạt \$181,80 (P/E 32,2x, EPS \$5,65, LN \$44,71B vs Base \$92,18B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 48% mức dự phóng Base Case (\$92,18B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Dự phóng (Theo Target P/E 35x & EBIT 4,4%) (EBIT 4,4%):** Giá hợp lý \$106,38 (-15,6%) - Doanh thu tăng +5,2% lên \$783,93B, biên EBIT mở rộng lên 4,4% (NOPAT \$26,04B) nhờ quảng cáo & tự động hóa; áp dụng bội số mục tiêu 35,0x trừ nợ ròng \$69,10B trên 7.918,5M cp.
 - **Tầng 2 - Thuế quan Ép Biên & Quảng cáo Chậm lại (EBIT 3,7%):** Giá hợp lý \$59,15 (-53,1%) - Doanh thu đi ngang \$740,00B, biên EBIT lùi về 3,7% (NOPAT \$20,67B) do hấp thụ thuế quan và chi phí giao hàng; bội số nén về 26,0x trừ nợ ròng \$69,10B.
 - **Tầng 3 - Suy thoái Vĩ mô & Chiến tranh Giá Bán lẻ (EBIT 3,0%):** Giá hợp lý \$31,89 (-74,7%) - Suy thoái kéo doanh thu về \$710,00B, biên EBIT nén về 3,0% (NOPAT \$16,08B) khi phải giảm giá sâu bảo vệ lưu lượng; bội số phòng thủ 20,0x trừ nợ ròng \$69,10B.
-- **Bear Case (25%):** \$102,00 (-20,4%) - Áp lực thuế quan và cạnh tranh giá bán làm biên gộp chững lại ở 24,2%; chi phí đầu tư tự động hóa tiếp tục giữ CapEx >28 tỷ USD/năm khiến FCF chậm phục hồi, kéo P/E dự phóng từ 39x về 30x (quay lại vùng đáy 52 tuần \$102,15).
-- **Base Case (50%):** \$138,00 (+7,7%) - Doanh thu duy trì tăng trưởng ổn định 5,0%-5,5%/năm nhờ lưu lượng thực phẩm; Walmart Connect, marketplace và tự động hóa kho đẩy biên EBIT mở rộng dần lên 4,4%-4,5% (EPS tăng 11%-13%/năm), cổ phiếu giữ vùng ~36x-38x forward P/E khớp đồng thuận Phố Wall (\$136,80 - \$140,00).
-- **Bull Case (25%):** \$156,00 (+21,8%) - Hiệu suất tự động hóa chuỗi cung ứng và quảng cáo Walmart Connect bùng nổ đẩy biên EBIT tiến sát 4,8%-5,0%, đồng thời thương vụ IPO tiềm năng tại hệ sinh thái Ấn Độ (Flipkart/PhonePe) giúp mở khóa định giá tài sản, đẩy cổ phiếu vượt vùng mục tiêu cao nhất của Phố Wall (\$155).
-- **Weighted EV:** \$133,50 (+4,2%) | **R:R:** 0,38x
+- **Bear Case (25%):** \$102,00 (-17,9%) - Áp lực thuế quan và cạnh tranh giá bán làm biên gộp chững lại ở 24,2%; chi phí đầu tư tự động hóa tiếp tục giữ CapEx >28 tỷ USD/năm khiến FCF chậm phục hồi, kéo P/E dự phóng từ 39x về 30x (quay lại vùng đáy 52 tuần \$102,15).
+- **Base Case (50%):** \$138,00 (+11,1%) - Doanh thu duy trì tăng trưởng ổn định 5,0%-5,5%/năm nhờ lưu lượng thực phẩm; Walmart Connect, marketplace và tự động hóa kho đẩy biên EBIT mở rộng dần lên 4,4%-4,5% (EPS tăng 11%-13%/năm), cổ phiếu giữ vùng ~36x-38x forward P/E khớp đồng thuận Phố Wall (\$136,80 - \$140,00).
+- **Bull Case (25%):** \$156,00 (+25,6%) - Hiệu suất tự động hóa chuỗi cung ứng và quảng cáo Walmart Connect bùng nổ đẩy biên EBIT tiến sát 4,8%-5,0%, đồng thời thương vụ IPO tiềm năng tại hệ sinh thái Ấn Độ (Flipkart/PhonePe) giúp mở khóa định giá tài sản, đẩy cổ phiếu vượt vùng mục tiêu cao nhất của Phố Wall (\$155).
+- **Weighted EV:** \$133,50 (+7,5%) | **R:R:** 0,62x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,5/10) & Phản đề Munger
 

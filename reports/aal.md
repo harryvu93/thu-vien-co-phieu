@@ -1,6 +1,6 @@
 # American Airlines Group (AAL) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$12,39 (04/12/2026 17:01 CET) | **Vốn hóa:** \$8,23B | **Ngành:** Hàng không | **Sub-sector:** Hàng không Truyền thống Mỹ Đòn bẩy Cao (US Legacy Carrier - Domestic-Heavy & High-Leverage Balance Sheet) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$12,92 (11/12/2026 22:00 CET) | **Vốn hóa:** \$8,23B | **Ngành:** Hàng không | **Sub-sector:** Hàng không Truyền thống Mỹ Đòn bẩy Cao (US Legacy Carrier - Domestic-Heavy & High-Leverage Balance Sheet) | **Lynch:** Turnaround
 
 *Hãng bay mạng lưới lớn tập trung nội địa Mỹ giao dịch tại \$12,43 (EV/EBITDA 10,80x, đắt hơn UAL 7,73x) sau Q3/2026 kỷ lục doanh thu \$16,34 tỷ (+19,3% YoY) nhưng lỗ GAAP -\$269 triệu do cú sốc nhiên liệu không phòng hộ (\$3,85/gallon) và cảnh báo Q4 \$4,70/gallon, trên nền VCSH âm -\$4,22 tỷ, nợ \$37,21 tỷ và FCF TTM chỉ \$29,25 triệu.*
 
@@ -84,14 +84,14 @@ Ban lãnh đạo AAL đứng đầu là CEO Robert D. Isom Jr. (61 tuổi, thù 
 - **FY2028E (Base):** Doanh thu \$65,56B (+3,4%) | Biên EBIT 7,8% | LN ròng \$3,94B | EPS \$5,94 | FCF/cp \$5,35
 - **FY2029E (Base):** Doanh thu \$67,45B (+2,9%) | Biên EBIT 10,3% | LN ròng \$5,35B | EPS \$8,07 | FCF/cp \$7,27
 - **FY2030E (Base):** Doanh thu \$69,07B (+2,4%) | Biên EBIT 12,8% | LN ròng \$6,81B | EPS \$10,27 | FCF/cp \$9,25
-- **Định giá Ngược 2030 tại \$12,39:** Cần giá 2030 đạt \$18,14 (P/E 8,7x, EPS \$2,08, LN \$1,38B vs Base \$6,81B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 20% mức dự phóng Base Case (\$6,81B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$12,92:** Cần giá 2030 đạt \$18,92 (P/E 8,7x, EPS \$2,16, LN \$1,43B vs Base \$6,81B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 21% mức dự phóng Base Case (\$6,81B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (EV/EBITDA 9,2x, EBIT 2,8%) (EBIT 2,8%):** Giá hợp lý \$12,44 (+0,1%) - Doanh thu giữ nền TTM \$60,98 tỷ, biên EBIT chuẩn hóa 2,8% (\$1,71 tỷ) cộng khấu hao ~\$2,28 tỷ cho EBITDA \$3,99 tỷ; định giá ở EV/EBITDA 9,2x (\$36,71 tỷ) trừ nợ ròng \$28,47 tỷ chia 662,62 triệu CP.
 - **Tầng 2 - Sốc Xăng bay \$4,70/gal Kéo dài (EV/EBITDA 10,5x, EBIT 1,4%) (EBIT 1,4%):** Giá hợp lý \$6,32 (-49,1%) - Tăng trưởng công suất 2027 giảm tốc (-3% doanh thu về \$59,15 tỷ), giá nhiên liệu cao nén biên EBIT 50% về 1,4% (\$0,83 tỷ EBIT, EBITDA \$3,11 tỷ); áp dụng bội số chu kỳ đáy EV/EBITDA 10,5x (\$32,66 tỷ) trừ nợ ròng \$28,47 tỷ.
 - **Tầng 3 - Suy thoái Nội địa Mỹ + Đòn bẩy Kẹt cứng (EBIT 0,5%) (EBIT 0,5%):** Giá hợp lý \$3,21 (-74,2%) - Suy thoái kéo doanh thu giảm -10% về \$54,88 tỷ, biên EBIT tụt về 0,5% (\$0,27 tỷ EBIT, EBITDA \$2,55 tỷ); EV bị nén về \$30,60 tỷ (12,0x EBITDA đáy) trừ nợ ròng \$28,47 tỷ phản ánh giá trị quyền chọn cổ phần mong manh.
-- **Bear Case (35%):** \$7,50 (-39,5%) - Kinh tế Mỹ hạ nhiệt hoặc giá nhiên liệu bay tăng khiến biên EBIT 1,84% trượt về vùng âm; FCF chuyển âm nặng buộc AAL phải vay thêm nợ lãi suất cao hoặc phát hành cổ phiếu pha loãng để tái tài trợ khối nợ 37,21 tỷ USD, đẩy giá tiến về vùng mục tiêu thấp của Phố Wall (6,10 - 8,00 USD).
-- **Base Case (45%):** \$12,50 (+0,9%) - Doanh thu tăng trưởng vừa phải ~4,5%/năm nhờ phục hồi một phần khách doanh nghiệp và dòng tiền ổn định từ thẻ AAdvantage, nhưng lạm phát chi phí lao động và gánh nặng lãi vay kìm hãm biên EBIT quanh 2,5% - 3,0%. FCF loanh quanh điểm hòa vốn khiến nợ vay giữ trên 34 - 36 tỷ USD và cổ phiếu đi ngang quanh 12 - 13 USD.
-- **Bull Case (20%):** \$17,00 (+37,2%) - Các hãng bay giá rẻ cắt giảm công suất nội địa giúp RASM tăng mạnh trong khi giá dầu hạ nhiệt; AAL nâng biên EBIT lên vùng 4,5% - 5,0%, tạo ra trên 1,5 tỷ USD FCF để đẩy nhanh trả nợ và kích hoạt sóng mua bù vị thế bán khống (short-covering) hướng về mục tiêu 15,53 - 17,00 USD.
-- **Weighted EV:** \$11,65 (-6,0%) | **R:R:** 0,02x
+- **Bear Case (35%):** \$7,50 (-42,0%) - Kinh tế Mỹ hạ nhiệt hoặc giá nhiên liệu bay tăng khiến biên EBIT 1,84% trượt về vùng âm; FCF chuyển âm nặng buộc AAL phải vay thêm nợ lãi suất cao hoặc phát hành cổ phiếu pha loãng để tái tài trợ khối nợ 37,21 tỷ USD, đẩy giá tiến về vùng mục tiêu thấp của Phố Wall (6,10 - 8,00 USD).
+- **Base Case (45%):** \$12,50 (-3,3%) - Doanh thu tăng trưởng vừa phải ~4,5%/năm nhờ phục hồi một phần khách doanh nghiệp và dòng tiền ổn định từ thẻ AAdvantage, nhưng lạm phát chi phí lao động và gánh nặng lãi vay kìm hãm biên EBIT quanh 2,5% - 3,0%. FCF loanh quanh điểm hòa vốn khiến nợ vay giữ trên 34 - 36 tỷ USD và cổ phiếu đi ngang quanh 12 - 13 USD.
+- **Bull Case (20%):** \$17,00 (+31,6%) - Các hãng bay giá rẻ cắt giảm công suất nội địa giúp RASM tăng mạnh trong khi giá dầu hạ nhiệt; AAL nâng biên EBIT lên vùng 4,5% - 5,0%, tạo ra trên 1,5 tỷ USD FCF để đẩy nhanh trả nợ và kích hoạt sóng mua bù vị thế bán khống (short-covering) hướng về mục tiêu 15,53 - 17,00 USD.
+- **Weighted EV:** \$11,65 (-9,8%) | **R:R:** 0,23x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (4,0/10) & Phản đề Munger
 

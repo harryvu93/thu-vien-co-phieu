@@ -1,6 +1,6 @@
 # Zoom Communications (ZM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$91,82 (04/12/2026 17:01 CET) | **Vốn hóa:** \$26,44B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Hợp tác doanh nghiệp (UCaaS), Tổng đài đám mây (CCaaS) & Trợ lý AI công sở | **Lynch:** Slow Grower
+> **Thị giá tham chiếu:** \$87,23 (11/12/2026 22:00 CET) | **Vốn hóa:** \$26,44B | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Hợp tác doanh nghiệp (UCaaS), Tổng đài đám mây (CCaaS) & Trợ lý AI công sở | **Lynch:** Slow Grower
 
 *Cỗ máy tạo \$1,83 tỷ FCF/năm với pháo đài tiền mặt ròng \$7,24 tỷ (27% vốn hóa), cổ tức tiền mặt lần đầu trong lịch sử (\$0,25/quý) và tài sản ẩn trị giá ~\$4 tỷ tại Anthropic, đang giao dịch quanh 10,3x EV/FCF khi mảng Enterprise bứt tốc +8,6% YoY.*
 
@@ -79,14 +79,14 @@ Nhà sáng lập Eric S. Yuan (55 tuổi, lương thưởng tiền mặt \$816.8
 - **FY2028E (Base):** Doanh thu \$5,47B (+3,8%) | Biên EBIT 24,0% | LN ròng \$1,05B | EPS \$4,15 | FCF/cp \$3,73
 - **FY2029E (Base):** Doanh thu \$5,65B (+3,2%) | Biên EBIT 24,0% | LN ròng \$1,08B | EPS \$4,35 | FCF/cp \$3,91
 - **FY2030E (Base):** Doanh thu \$5,80B (+2,7%) | Biên EBIT 24,0% | LN ròng \$1,11B | EPS \$4,53 | FCF/cp \$4,08
-- **Định giá Ngược 2030 tại \$91,82:** Cần giá 2030 đạt \$134,43 (P/E 14,7x, EPS \$9,13, LN \$2,24B vs Base \$1,11B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +102% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$87,23:** Cần giá 2030 đạt \$127,71 (P/E 14,7x, EPS \$8,68, LN \$2,13B vs Base \$1,11B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +92% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E +5% & Tiền ròng \$7,24B) (EBIT 24,0%):** Giá hợp lý \$90,08 (-1,3%) - Doanh thu đạt \$5,30B (+5% trên nền \$5,05B), biên EBIT GAAP giữ 24,0%, thuế 20%, P/E cốt lõi 16,0x cộng \$7,24B tiền mặt ròng (chưa tính tài sản ẩn Anthropic).
 - **Tầng 2 - Tăng trưởng 0% & Ép Biên (-25% EBIT) (EBIT 18,0%):** Giá hợp lý \$61,78 (-32,3%) - Áp lực Microsoft Teams kéo doanh thu giảm -6% về \$4,75B, chi phí AI và giữ khách nén biên EBIT giảm 25% về 18,0%, bội số P/E nén về 13,0x + \$7,24B tiền ròng.
 - **Tầng 3 - Suy thoái Sâu Cắt Ghế SaaS (-45% EBIT) (EBIT 13,2%):** Giá hợp lý \$46,81 (-48,7%) - Suy thoái mạnh làm doanh thu giảm -15% về \$4,29B, biên EBIT bị nén 45% về 13,2%, thị trường định giá phòng thủ 11,0x P/E + \$7,24B tiền ròng.
-- **Bear Case (25%):** \$76,00 (-17,2%) - Áp lực bán kèm từ Microsoft Teams và cạnh tranh giá khiến doanh thu chững lại ở mức 0% - 2%/năm; chi phí AI và bán hàng để giữ chân khách hàng kéo biên EBIT xuống dưới 20%; thị trường định giá cổ phiếu như tài sản suy giảm ở mức ~8,5x EV/FCF.
-- **Base Case (50%):** \$110,00 (+19,8%) - Doanh thu duy trì tăng trưởng 4,5% - 6,0%/năm nhờ Zoom Contact Center, Zoom Phone và Workvivo bù đắp phần nào mảng Meetings; biên EBIT giữ ổn định quanh 24%; mua lại cổ phiếu quỹ + cổ tức 1,11% giúp tái định giá về ~13x EV/FCF (tương ứng \$110, gần mức đồng thuận \$113,12).
-- **Bull Case (25%):** \$135,00 (+47,0%) - Thương mại hóa thành công Custom AI Companion và đà tăng tốc của Zoom Contact Center đẩy tăng trưởng doanh thu lên 8% - 10%/năm; thị trường tái định giá giá trị lõi kết hợp giải phóng giá trị từ \$7,24 tỷ tiền mặt ròng và danh mục đầu tư AI, tiến sát đỉnh Phố Wall \$137.
-- **Weighted EV:** \$107,75 (+17,3%) | **R:R:** 1,15x
+- **Bear Case (25%):** \$76,00 (-12,9%) - Áp lực bán kèm từ Microsoft Teams và cạnh tranh giá khiến doanh thu chững lại ở mức 0% - 2%/năm; chi phí AI và bán hàng để giữ chân khách hàng kéo biên EBIT xuống dưới 20%; thị trường định giá cổ phiếu như tài sản suy giảm ở mức ~8,5x EV/FCF.
+- **Base Case (50%):** \$110,00 (+26,1%) - Doanh thu duy trì tăng trưởng 4,5% - 6,0%/năm nhờ Zoom Contact Center, Zoom Phone và Workvivo bù đắp phần nào mảng Meetings; biên EBIT giữ ổn định quanh 24%; mua lại cổ phiếu quỹ + cổ tức 1,11% giúp tái định giá về ~13x EV/FCF (tương ứng \$110, gần mức đồng thuận \$113,12).
+- **Bull Case (25%):** \$135,00 (+54,8%) - Thương mại hóa thành công Custom AI Companion và đà tăng tốc của Zoom Contact Center đẩy tăng trưởng doanh thu lên 8% - 10%/năm; thị trường tái định giá giá trị lõi kết hợp giải phóng giá trị từ \$7,24 tỷ tiền mặt ròng và danh mục đầu tư AI, tiến sát đỉnh Phố Wall \$137.
+- **Weighted EV:** \$107,75 (+23,5%) | **R:R:** 2,03x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

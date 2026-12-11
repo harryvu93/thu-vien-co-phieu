@@ -1,6 +1,6 @@
 # Newmont Corp. (NEM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$113,30 (04/12/2026 17:01 CET) | **Vốn hóa:** \$115,67B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Vàng Senior Quy mô Lớn Khu vực Tier-1 (Senior Tier-1 Gold Producer) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$108,16 (11/12/2026 22:00 CET) | **Vốn hóa:** \$115,67B | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Khai thác Vàng Senior Quy mô Lớn Khu vực Tier-1 (Senior Tier-1 Gold Producer) | **Lynch:** Cyclical
 
 *Tập đoàn khai thác vàng số 1 thế giới giao dịch tại 111,31 USD (Trailing P/E 12,59x, Forward P/E 11,44x, EV/EBITDA 6,21x) với bảng cân đối lột xác sang +3,24 tỷ USD tiền mặt ròng, FCF TTM kỷ lục 9,15 tỷ USD nhờ AISC Q3/26 giữ ở 1.454 USD/oz và hoàn tất thoái vốn hậu thâu tóm Newcrest.*
 
@@ -86,14 +86,14 @@ Cơ cấu lãnh đạo Newmont vừa có bước chuyển giao êm thấm đầu
 - **FY2028E (Base):** Doanh thu \$27,88B (+2,3%) | Biên EBIT 38,0% | LN ròng \$7,63B | EPS \$7,56 | FCF/cp \$6,81
 - **FY2029E (Base):** Doanh thu \$28,49B (+2,2%) | Biên EBIT 38,0% | LN ròng \$7,79B | EPS \$7,85 | FCF/cp \$7,06
 - **FY2030E (Base):** Doanh thu \$29,09B (+2,1%) | Biên EBIT 38,0% | LN ròng \$7,96B | EPS \$8,14 | FCF/cp \$7,32
-- **Định giá Ngược 2030 tại \$113,30:** Cần giá 2030 đạt \$165,88 (P/E 12,0x, EPS \$13,87, LN \$13,57B vs Base \$7,96B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$108,16:** Cần giá 2030 đạt \$158,36 (P/E 12,0x, EPS \$13,24, LN \$12,95B vs Base \$7,96B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +63% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (Phục hồi 2027E) (EBIT 42,0%):** Giá hợp lý \$118,23 (+6,2%) - Doanh thu 27,28 tỷ USD (+2,5% nhờ sản lượng 2027 nhích tăng); giá vàng ổn định giúp biên EBIT giữ ở 42,0% (thận trọng hơn 55,6% TTM; NOPAT 8,25 tỷ USD); EV/NOPAT 14,5x cộng +3,24 tỷ USD tiền mặt ròng trên 1.039,2M CP.
 - **Tầng 2 - Sốc Giá Vàng (-20%) & Lạm phát AISC (EBIT 34,0%):** Giá hợp lý \$79,44 (-28,6%) - Giá vàng điều chỉnh -20% kéo doanh thu về 24,00 tỷ USD; AISC neo quanh 1.650 USD/oz ép biên EBIT về 34,0% (NOPAT 5,88 tỷ USD); bội số EV/NOPAT 13,5x cộng +3,24 tỷ USD tiền mặt ròng.
 - **Tầng 3 - Suy thoái Vàng Sâu (-35%) & Gián đoạn Mỏ (EBIT 25,0%):** Giá hợp lý \$49,28 (-55,7%) - Lãi suất thực tăng sốc kéo vàng về vùng 2.600 - 2.800 USD/oz, doanh thu lùi về 20,50 tỷ USD và biên EBIT co về 25,0% (NOPAT 3,69 tỷ USD); bội số phòng thủ 13,0x cộng +3,24 tỷ USD tiền mặt ròng.
-- **Bear Case (25%):** \$82,00 (-27,6%) - Đà điều chỉnh giá vàng kéo dài (-20% đến -25% từ vùng đỉnh) do lãi suất thực tại Mỹ neo cao và đồng USD mạnh, trong khi sản lượng thấp năm 2026 cộng lạm phát chi phí đẩy AISC duy trì quanh 1.650 - 1.750 USD/oz (sau cú tăng tạm Q4 ~1.900 USD/oz), kéo biên EBIT về 28% - 34% và cổ phiếu lùi về vùng đáy 52 tuần.
-- **Base Case (50%):** \$125,00 (+10,3%) - Giá vàng ổn định ở mặt bằng cao mới sau nhịp điều chỉnh cuối năm 2026, AISC duy trì quanh vùng 1.450 - 1.550 USD/oz trong năm 2027, sản lượng phục hồi sau giai đoạn chuyển tiếp 2026 nhờ Ahafo North và Tanami Expansion 2, kết hợp buyback tỷ USD hàng quý đưa định giá lên ~13x - 14x lợi nhuận chuẩn hóa.
-- **Bull Case (25%):** \$152,00 (+34,2%) - Ngân hàng trung ương các nước tiếp tục mua ròng vàng kỷ lục và rủi ro tài khóa toàn cầu đẩy giá vàng vượt đỉnh cũ, trong khi các mỏ Tier-1 của Newmont bước vào pha tăng sản lượng 2027 với biên EBIT giữ trên 45% và hiệu ứng rút gọn số lượng cổ phiếu, đưa thị giá vượt mục tiêu trung vị 140,00 USD hướng tới vùng 152 - 165 USD.
-- **Weighted EV:** \$121,00 (+6,8%) | **R:R:** 0,37x
+- **Bear Case (25%):** \$82,00 (-24,2%) - Đà điều chỉnh giá vàng kéo dài (-20% đến -25% từ vùng đỉnh) do lãi suất thực tại Mỹ neo cao và đồng USD mạnh, trong khi sản lượng thấp năm 2026 cộng lạm phát chi phí đẩy AISC duy trì quanh 1.650 - 1.750 USD/oz (sau cú tăng tạm Q4 ~1.900 USD/oz), kéo biên EBIT về 28% - 34% và cổ phiếu lùi về vùng đáy 52 tuần.
+- **Base Case (50%):** \$125,00 (+15,6%) - Giá vàng ổn định ở mặt bằng cao mới sau nhịp điều chỉnh cuối năm 2026, AISC duy trì quanh vùng 1.450 - 1.550 USD/oz trong năm 2027, sản lượng phục hồi sau giai đoạn chuyển tiếp 2026 nhờ Ahafo North và Tanami Expansion 2, kết hợp buyback tỷ USD hàng quý đưa định giá lên ~13x - 14x lợi nhuận chuẩn hóa.
+- **Bull Case (25%):** \$152,00 (+40,5%) - Ngân hàng trung ương các nước tiếp tục mua ròng vàng kỷ lục và rủi ro tài khóa toàn cầu đẩy giá vàng vượt đỉnh cũ, trong khi các mỏ Tier-1 của Newmont bước vào pha tăng sản lượng 2027 với biên EBIT giữ trên 45% và hiệu ứng rút gọn số lượng cổ phiếu, đưa thị giá vượt mục tiêu trung vị 140,00 USD hướng tới vùng 152 - 165 USD.
+- **Weighted EV:** \$121,00 (+11,9%) | **R:R:** 0,64x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,6/10) & Phản đề Munger
 

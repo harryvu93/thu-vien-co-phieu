@@ -1,6 +1,6 @@
 # Siemens Energy AG (ENR1n) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** €129,74 (04/12/2026 16:46 CET) | **Vốn hóa:** 113,49B EUR | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Công nghệ Năng lượng, Tua-bin Khí, Lưới điện HVDC & Điện gió (Energy Tech & Grid Infrastructure) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** €123,02 (11/12/2026 17:39 CET) | **Vốn hóa:** 113,49B EUR | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Công nghệ Năng lượng, Tua-bin Khí, Lưới điện HVDC & Điện gió (Energy Tech & Grid Infrastructure) | **Lynch:** Turnaround
 
 *Tập đoàn công nghệ năng lượng hàng đầu châu Âu đã xoay trục ngoạn mục từ khoản lỗ -4,53 tỷ EUR (FY23) lên doanh thu kỷ lục 44,24 tỷ EUR, backlog 164 tỷ EUR, Siemens Gamesa chính thức hòa vốn (+8 triệu EUR trước khoản mục đặc biệt) và tiền mặt ròng 8,18 tỷ EUR ở FY26, giúp công ty tăng cổ tức gấp >3 lần lên 2,30 EUR/cp và mở rộng buyback thêm 9 tỷ EUR.*
 
@@ -84,14 +84,14 @@ Cấu trúc quản trị hai tầng kiểu Đức (Vorstand và Aufsichtsrat) c�
 - **FY2028E (Base):** Doanh thu 52,03B EUR (+7,6%) | Biên EBIT 12,5% | LN ròng 4,81B EUR | EPS €5,83 | FCF/cp €5,25
 - **FY2029E (Base):** Doanh thu 55,10B EUR (+5,9%) | Biên EBIT 12,5% | LN ròng 5,10B EUR | EPS €6,27 | FCF/cp €5,64
 - **FY2030E (Base):** Doanh thu 57,51B EUR (+4,4%) | Biên EBIT 12,5% | LN ròng 5,32B EUR | EPS €6,64 | FCF/cp €5,98
-- **Định giá Ngược 2030 tại €129,74:** Cần giá 2030 đạt €189,95 (P/E 16,6x, EPS €11,47, LN 9,19B EUR vs Base 5,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +73% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại €123,02:** Cần giá 2030 đạt €180,11 (P/E 16,6x, EPS €10,88, LN 8,71B EUR vs Base 5,32B EUR). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +64% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E Thận trọng) (EBIT 12,5%):** Giá hợp lý 161,69 EUR (+21,2%) - Doanh thu tăng +11,0% lên 49,11 tỷ EUR (thấp hơn guidance 14% - 16%), biên EBIT đạt 12,5% (NOPAT 4,54 tỷ EUR sau thuế 26%), định giá EV/NOPAT 28,5x cộng Net Cash 8,18 tỷ EUR trên 850,85 triệu cp.
 - **Tầng 2 - Sốc Thuế quan Mỹ & Chững Đơn hàng Khí (EBIT 9,5%):** Giá hợp lý 99,88 EUR (-25,1%) - Doanh thu chỉ tăng +2,8% lên 45,50 tỷ EUR; chi phí thuế quan và Gamesa chậm hòa vốn kéo biên EBIT về 9,5% (NOPAT 3,20 tỷ EUR), bội số EV/NOPAT nén về 24,0x cộng Net Cash 8,18 tỷ EUR.
 - **Tầng 3 - Suy thoái Lưới điện & Tái lỗ Siemens Gamesa (EBIT 6,5%):** Giá hợp lý 59,26 EUR (-55,6%) - Đầu tư hạ tầng châu Âu suy giảm kèm lỗ bảo hành mới tại Gamesa đẩy doanh thu lùi về 40,00 tỷ EUR (-9,6% vs FY26), biên EBIT co về 6,5% (NOPAT 1,92 tỷ EUR), EV/NOPAT 22,0x cộng Net Cash 8,18 tỷ EUR.
-- **Bear Case (25%):** €98,00 (-24,5%) - Kinh tế châu Âu suy yếu kèm phát sinh thêm chi phí sửa lỗi hoặc chậm tiến độ tại Siemens Gamesa kéo biên EBIT hợp nhất lùi từ 11,5% về vùng 8,5%, trong khi lo ngại chu kỳ đầu tư hạ tầng AI hạ nhiệt ép Forward P/E xuống vùng 11x - 12x (tiệm cận mục tiêu thấp 100 EUR của giới phân tích).
-- **Base Case (50%):** €162,00 (+24,9%) - Grid Technologies và Gas Services duy trì đà tăng trưởng doanh thu 10% - 12%/năm với biên EBIT hợp nhất ổn định quanh 12,0% - 12,5%, Siemens Gamesa tiến sát điểm hòa vốn, giúp cổ phiếu tái định giá từ mức Forward P/E 15,0x hiện tại lên 18,0x (vẫn chiết khấu thận trọng hơn mục tiêu trung bình 191,78 EUR của giới phân tích).
-- **Bull Case (25%):** €198,00 (+52,6%) - Siemens Gamesa chính thức có lãi trở lại, siêu chu kỳ lưới điện HVDC và đơn hàng tua-bin khí cho trung tâm dữ liệu toàn cầu đẩy biên EBIT hợp nhất vượt 13,5%, thu hẹp khoảng cách định giá với GE Vernova và đưa hệ số định giá lên 20x - 21x (tiệm cận mục tiêu trung vị 200 EUR).
-- **Weighted EV:** €155,00 (+19,5%) | **R:R:** 1,02x
+- **Bear Case (25%):** €98,00 (-20,3%) - Kinh tế châu Âu suy yếu kèm phát sinh thêm chi phí sửa lỗi hoặc chậm tiến độ tại Siemens Gamesa kéo biên EBIT hợp nhất lùi từ 11,5% về vùng 8,5%, trong khi lo ngại chu kỳ đầu tư hạ tầng AI hạ nhiệt ép Forward P/E xuống vùng 11x - 12x (tiệm cận mục tiêu thấp 100 EUR của giới phân tích).
+- **Base Case (50%):** €162,00 (+31,7%) - Grid Technologies và Gas Services duy trì đà tăng trưởng doanh thu 10% - 12%/năm với biên EBIT hợp nhất ổn định quanh 12,0% - 12,5%, Siemens Gamesa tiến sát điểm hòa vốn, giúp cổ phiếu tái định giá từ mức Forward P/E 15,0x hiện tại lên 18,0x (vẫn chiết khấu thận trọng hơn mục tiêu trung bình 191,78 EUR của giới phân tích).
+- **Bull Case (25%):** €198,00 (+60,9%) - Siemens Gamesa chính thức có lãi trở lại, siêu chu kỳ lưới điện HVDC và đơn hàng tua-bin khí cho trung tâm dữ liệu toàn cầu đẩy biên EBIT hợp nhất vượt 13,5%, thu hẹp khoảng cách định giá với GE Vernova và đưa hệ số định giá lên 20x - 21x (tiệm cận mục tiêu trung vị 200 EUR).
+- **Weighted EV:** €155,00 (+26,0%) | **R:R:** 1,56x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (7,2/10) & Phản đề Munger
 

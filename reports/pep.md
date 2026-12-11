@@ -1,6 +1,6 @@
 # PepsiCo Inc. (PEP) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$139,49 (04/12/2026 17:01 CET) | **Vốn hóa:** \$190,27B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Đồ uống Không cồn & Thực phẩm Tiện lợi (Salty Snacks / Frito-Lay) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** \$133,97 (11/12/2026 22:00 CET) | **Vốn hóa:** \$190,27B | **Ngành:** Tiêu dùng & Bán lẻ | **Sub-sector:** Đồ uống Không cồn & Thực phẩm Tiện lợi (Salty Snacks / Frito-Lay) | **Lynch:** Stalwart
 
 *Cổ phiếu Dividend King (54 năm tăng cổ tức, yield 4,19%, Forward P/E 16,2x) đang đẩy mạnh tái cấu trúc dưới áp lực của quỹ Elliott Management (cắt giảm 20% SKU Mỹ), nhưng biên lợi nhuận PFNA giảm -13% YoY và việc hạ dự báo Core EPS 2026 về +1% - +2% cho thấy quá trình phục hồi Bắc Mỹ còn gập ghềnh.*
 
@@ -83,14 +83,14 @@ Bộ máy lãnh đạo cấp cao của PepsiCo có kinh nghiệm ngành tiêu d�
 - **FY2028E (Base):** Doanh thu \$105,34B (+3,4%) | Biên EBIT 16,0% | LN ròng \$13,48B | EPS \$10,20 | FCF/cp \$9,18
 - **FY2029E (Base):** Doanh thu \$108,60B (+3,1%) | Biên EBIT 16,0% | LN ròng \$13,90B | EPS \$10,67 | FCF/cp \$9,61
 - **FY2030E (Base):** Doanh thu \$111,68B (+2,8%) | Biên EBIT 16,0% | LN ròng \$14,29B | EPS \$11,14 | FCF/cp \$10,03
-- **Định giá Ngược 2030 tại \$139,49:** Cần giá 2030 đạt \$204,23 (P/E 15,2x, EPS \$13,45, LN \$17,26B vs Base \$14,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +21% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$133,97:** Cần giá 2030 đạt \$196,15 (P/E 15,2x, EPS \$12,92, LN \$16,58B vs Base \$14,29B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +16% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY27E, P/E 16,5x) (EBIT 16,0%):** Giá hợp lý \$152,37 (+9,1%) - Doanh thu tăng +4,0% lên \$102,17 tỷ, biên EBIT duy trì 16,0%, thuế suất 20,0% (NOPAT \$13,08 tỷ); áp dụng P/E mục tiêu 16,5x và điều chỉnh 20% nợ ròng (-\$8,14 tỷ) trên 1.362,74 triệu CP.
 - **Tầng 2 - Chiến tranh Giá PFNA & Đầu vào Tăng (-25% EBIT) (EBIT 12,0%):** Giá hợp lý \$81,86 (-41,4%) - Phải chiết khấu sâu kéo doanh thu giảm -6% về \$92,35 tỷ, biên EBIT giảm 25% về 12,0% (NOPAT \$8,87 tỷ), P/E nén -18% về 13,5x, trừ điều chỉnh nợ ròng -\$8,14 tỷ.
 - **Tầng 3 - Suy thoái & Sốc Cấu trúc GLP-1 (-45% EBIT) (EBIT 8,8%):** Giá hợp lý \$43,64 (-68,7%) - Cầu suy giảm mạnh (-15% doanh thu về \$83,50 tỷ), biên EBIT giảm 45% về 8,8% (NOPAT \$5,88 tỷ), bội số P/E lùi về 11,5x (-30%), trừ điều chỉnh nợ ròng -\$8,14 tỷ.
-- **Bear Case (25%):** \$115,00 (-17,6%) - Sản lượng Frito-Lay tại Bắc Mỹ suy giảm tiếp do tác động của thuốc GLP-1 và cạnh tranh nhãn riêng; khuyến mãi kéo biên EBIT lùi về 14,0%, FCF giảm xuống dưới 7,5 tỷ USD làm dấy lên lo ngại nợ vay trả cổ tức; P/E nén về 13,5x.
-- **Base Case (50%):** \$145,00 (+4,0%) - Doanh thu tăng trưởng 4,0%/năm nhờ thị trường quốc tế (EMEA, Mỹ Latinh, APAC) bù đắp Bắc Mỹ; biên EBIT duy trì 16,0% và CapEx kiểm soát quanh 4,1 - 4,3 tỷ USD giúp FCF phủ đủ cổ tức; P/E ổn định quanh 16,5x (sát mục tiêu Phố Wall \$141,27).
-- **Bull Case (25%):** \$168,00 (+20,4%) - Chiến lược đổi mới danh mục ít muối/bổ sung dinh dưỡng giúp sản lượng snack và đồ uống Bắc Mỹ phục hồi dương; biên EBIT mở rộng lên 17,2%, thị trường tái định giá cổ phiếu về bội số 19,5x (gần đỉnh 52 tuần \$171,48).
-- **Weighted EV:** \$143,25 (+2,7%) | **R:R:** 0,22x
+- **Bear Case (25%):** \$115,00 (-14,2%) - Sản lượng Frito-Lay tại Bắc Mỹ suy giảm tiếp do tác động của thuốc GLP-1 và cạnh tranh nhãn riêng; khuyến mãi kéo biên EBIT lùi về 14,0%, FCF giảm xuống dưới 7,5 tỷ USD làm dấy lên lo ngại nợ vay trả cổ tức; P/E nén về 13,5x.
+- **Base Case (50%):** \$145,00 (+8,2%) - Doanh thu tăng trưởng 4,0%/năm nhờ thị trường quốc tế (EMEA, Mỹ Latinh, APAC) bù đắp Bắc Mỹ; biên EBIT duy trì 16,0% và CapEx kiểm soát quanh 4,1 - 4,3 tỷ USD giúp FCF phủ đủ cổ tức; P/E ổn định quanh 16,5x (sát mục tiêu Phố Wall \$141,27).
+- **Bull Case (25%):** \$168,00 (+25,4%) - Chiến lược đổi mới danh mục ít muối/bổ sung dinh dưỡng giúp sản lượng snack và đồ uống Bắc Mỹ phục hồi dương; biên EBIT mở rộng lên 17,2%, thị trường tái định giá cổ phiếu về bội số 19,5x (gần đỉnh 52 tuần \$171,48).
+- **Weighted EV:** \$143,25 (+6,9%) | **R:R:** 0,58x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

@@ -1,6 +1,6 @@
 # Akamai Technologies (AKAM) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$108,82 (04/12/2026 17:01 CET) | **Vốn hóa:** \$15,70B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Biên Mạng, Phân mảnh Zero-Trust & Điện toán Đám mây Phân tán AI (Edge Security & Distributed AI Cloud) | **Lynch:** Turnaround
+> **Thị giá tham chiếu:** \$109,33 (11/12/2026 22:00 CET) | **Vốn hóa:** \$15,70B | **Ngành:** An ninh mạng | **Sub-sector:** An ninh Biên Mạng, Phân mảnh Zero-Trust & Điện toán Đám mây Phân tán AI (Edge Security & Distributed AI Cloud) | **Lynch:** Turnaround
 
 *Cú lột xác từ CDN truyền thống thành hạ tầng An ninh (\$622M/quý, 55,4% DT) và AI Cloud nhờ hợp đồng 7 năm \$11,6 tỷ với Anthropic, kéo cổ phiếu tăng ~20% lên \$108,82 sau nâng hạng của HSBC (\$163), nhưng cái giá ngắn hạn là CapEx Q3 vọt lên \$464M-\$605M và nợ vay tăng lên \$9,45 tỷ.*
 
@@ -81,14 +81,14 @@ Về kinh tế học đơn vị, bước chuyển sang Cloud Infrastructure Serv
 - **FY2028E (Base):** Doanh thu \$5,52B (+10,9%) | Biên EBIT 25,0% | LN ròng \$1,13B | EPS \$8,09 | FCF/cp \$7,28
 - **FY2029E (Base):** Doanh thu \$5,98B (+8,3%) | Biên EBIT 25,0% | LN ròng \$1,23B | EPS \$8,90 | FCF/cp \$8,01
 - **FY2030E (Base):** Doanh thu \$6,34B (+6,0%) | Biên EBIT 25,0% | LN ròng \$1,30B | EPS \$9,57 | FCF/cp \$8,62
-- **Định giá Ngược 2030 tại \$108,82:** Cần giá 2030 đạt \$159,32 (P/E 20,2x, EPS \$7,87, LN \$1,07B vs Base \$1,30B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 82% mức dự phóng Base Case (\$1,30B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$109,33:** Cần giá 2030 đạt \$160,07 (P/E 20,2x, EPS \$7,91, LN \$1,07B vs Base \$1,30B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 83% mức dự phóng Base Case (\$1,30B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (FY28E) (EBIT 25,0% (Non-GAAP)):** Giá hợp lý \$123,62 (+13,6%) - Doanh thu tiến lên ~\$5,25B (+18% bình quân từ CIS & Security), biên EBIT Non-GAAP phục hồi về 25,0% (NOPAT ~\$1,08B). Áp dụng EV/NOPAT 22,0x trừ \$5,93B nợ ròng trên 144,23M CP.
 - **Tầng 2 - Trễ Tiến độ DC & Nén Biên Cloud (-20% EBIT) (EBIT 20,0% (Non-GAAP)):** Giá hợp lý \$57,73 (-46,9%) - Tăng trưởng chậm lại quanh +10% (\$4,83B) do tắc nghẽn bàn giao DC, biên EBIT Non-GAAP tụt 20% về 20,0% (NOPAT ~\$792M), EV/NOPAT nén về 18,0x trừ \$5,93B nợ ròng.
 - **Tầng 3 - Rủi ro Tập trung Anthropic & Co hẹp Tín dụng (-35% EBIT) (EBIT 16,2% (Non-GAAP)):** Giá hợp lý \$19,52 (-82,1%) - Doanh thu chững lại nền \$4,39B, biên EBIT giảm 35% về 16,2% (NOPAT ~\$583M), EV/NOPAT phòng thủ 15,0x trừ \$5,93B nợ ròng.
-- **Bear Case (25%):** \$78,00 (-28,3%) - Tắc nghẽn chuỗi cung ứng trung tâm dữ liệu kéo dài sang 2027 khiến doanh thu CIS hụt mục tiêu \$1,1 tỷ, CapEx tiếp tục ăn mòn FCF về âm và S&P Global hạ bậc tín nhiệm do nợ \$9,45 tỷ; thị trường nén Forward P/E về 11,5x (quanh đáy 52 tuần \$77,37).
-- **Base Case (50%):** \$130,00 (+19,5%) - Security duy trì tăng trưởng +9% - +10% nhờ Guardicore, Noname API và nâng cấp PQC; CIS đạt mục tiêu ~\$1,15 tỷ năm 2027 kéo tổng tăng trưởng lên ~18%, đưa cổ phiếu về vùng mục tiêu đồng thuận Phố Wall (~\$131,87) ở ~18x Forward P/E.
-- **Bull Case (25%):** \$165,00 (+51,6%) - Anthropic kích hoạt tùy chọn mở rộng hợp đồng lên ~\$20 tỷ, kết hợp làn sóng nâng cấp Post-Quantum Cryptography (PQC) thúc đẩy tăng trưởng >22% và biên EBIT phục hồi nhanh về 27%+; cổ phiếu hướng tới mục tiêu của HSBC (\$163) và đỉnh 52 tuần (\$165,45).
-- **Weighted EV:** \$125,75 (+15,6%) | **R:R:** 0,69x
+- **Bear Case (25%):** \$78,00 (-28,7%) - Tắc nghẽn chuỗi cung ứng trung tâm dữ liệu kéo dài sang 2027 khiến doanh thu CIS hụt mục tiêu \$1,1 tỷ, CapEx tiếp tục ăn mòn FCF về âm và S&P Global hạ bậc tín nhiệm do nợ \$9,45 tỷ; thị trường nén Forward P/E về 11,5x (quanh đáy 52 tuần \$77,37).
+- **Base Case (50%):** \$130,00 (+18,9%) - Security duy trì tăng trưởng +9% - +10% nhờ Guardicore, Noname API và nâng cấp PQC; CIS đạt mục tiêu ~\$1,15 tỷ năm 2027 kéo tổng tăng trưởng lên ~18%, đưa cổ phiếu về vùng mục tiêu đồng thuận Phố Wall (~\$131,87) ở ~18x Forward P/E.
+- **Bull Case (25%):** \$165,00 (+50,9%) - Anthropic kích hoạt tùy chọn mở rộng hợp đồng lên ~\$20 tỷ, kết hợp làn sóng nâng cấp Post-Quantum Cryptography (PQC) thúc đẩy tăng trưởng >22% và biên EBIT phục hồi nhanh về 27%+; cổ phiếu hướng tới mục tiêu của HSBC (\$163) và đỉnh 52 tuần (\$165,45).
+- **Weighted EV:** \$125,75 (+15,0%) | **R:R:** 0,66x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

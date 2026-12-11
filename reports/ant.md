@@ -1,6 +1,6 @@
 # Anthropic, PBC (ANT) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$119,17 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,62T | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Mô hình AI Nền tảng & Nền tảng Tác nhân Doanh nghiệp (Frontier AI / Agentic Platforms) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$121,64 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,62T | **Ngành:** Phần mềm & Nền tảng | **Sub-sector:** Mô hình AI Nền tảng & Nền tảng Tác nhân Doanh nghiệp (Frontier AI / Agentic Platforms) | **Lynch:** Fast Grower
 
 *Anthropic bùng nổ doanh thu từ \$4,59B (FY25) lên \$33,2B trong 9M/2026 với NRR kỷ lục ~900%, nhưng biên gộp TTM chỉ 22,26% do phụ thuộc 44% - 48% kênh cloud marketplace, gánh ~\$895B cam kết hạ tầng ngoài CĐKT và định giá \$1,62T (P/S 45,9x) bị đẩy bởi lượng float siêu mỏng chỉ 1,47% hậu IPO.*
 
@@ -79,14 +79,14 @@ Anthropic hoạt động theo tư cách Public Benefit Corporation (PBC) với c
 - **FY2028E (Base):** Doanh thu \$59,98B (+26,6%) | Biên EBIT 22,0% | LN ròng \$10,56B | EPS \$0,767 | FCF/cp \$0,690
 - **FY2029E (Base):** Doanh thu \$71,32B (+18,9%) | Biên EBIT 22,0% | LN ròng \$12,55B | EPS \$0,898 | FCF/cp \$0,808
 - **FY2030E (Base):** Doanh thu \$79,86B (+12,0%) | Biên EBIT 22,0% | LN ròng \$14,06B | EPS \$0,991 | FCF/cp \$0,892
-- **Định giá Ngược 2030 tại \$119,17:** Cần giá 2030 đạt \$174,48 (P/E 29,4x, EPS \$5,93, LN \$84,08B vs Base \$14,06B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +498% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$121,64:** Cần giá 2030 đạt \$178,09 (P/E 29,4x, EPS \$6,05, LN \$85,82B vs Base \$14,06B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +511% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Lạc quan (5Y DCF Model) (EBIT 22,0%):** Giá hợp lý \$59,70 (-49,9%) - CAGR 5Y đạt 45% (DT 2031 ~\$226,1B), biên gộp phục hồi giúp biên EBIT đạt 22,0%, Exit P/E 32x, WACC 11,5% trên 13,37B CP quy đổi.
 - **Tầng 2 - Giảm tốc & Nén Biên Marketplace (-25% EBIT) (EBIT 16,5%):** Giá hợp lý \$20,43 (-82,9%) - Chiến tranh giá token kéo CAGR về 31,5%, phí cloud marketplace giữ biên EBIT ở 16,5%, Exit P/E nén về 24x, WACC 12,5%.
 - **Tầng 3 - Bão hòa AI & Áp lực Cam kết \$895B (-45% EBIT) (EBIT 12,1%):** Giá hợp lý \$7,46 (-93,7%) - CAGR hạ còn 20%, chi phí compute cố định và khấu hao kéo biên EBIT về 12,1%, Exit P/E về 19x, WACC 13,5%.
-- **Bear Case (30%):** \$72,00 (-39,6%) - Tăng trưởng doanh thu hạ nhiệt nhanh về 25% - 30%/năm trong năm 2027 do chiến tranh giá token và cạnh tranh trực tiếp từ các mô hình nội bộ của AWS, Google, OpenAI; biên gộp tiếp tục kẹt dưới 25% vì phí marketplace, trong khi áp lực chi trả cho cam kết \$895B làm tiêu hao dòng tiền và thị trường nén bội số khi hết hạn lock-up.
-- **Base Case (45%):** \$118,00 (-1,0%) - Anthropic duy trì tốc độ tăng trưởng cao ~45%/năm giai đoạn 2027 - 2029 (doanh thu hướng tới vùng \$90B - \$120B vào 2028), biên gộp cải thiện dần về vùng 35% - 45% nhờ tăng tỷ trọng sản phẩm trực tiếp như Claude Code/Cowork, nhưng định giá \$1,62T cần thời gian đi ngang tích lũy để lợi nhuận đuổi kịp vốn hóa.
-- **Bull Case (25%):** \$175,00 (+46,8%) - Hệ sinh thái tác nhân Claude Code, Cowork và Security trở thành chuẩn hạ tầng lao động trí thức toàn cầu, giúp Anthropic vượt mốc \$100B doanh thu sớm hơn dự kiến với biên lợi nhuận gộp bứt phá lên trên 55% và biên EBIT dương trên 20% vào năm 2028.
-- **Weighted EV:** \$118,45 (-0,6%) | **R:R:** 0,02x
+- **Bear Case (30%):** \$72,00 (-40,8%) - Tăng trưởng doanh thu hạ nhiệt nhanh về 25% - 30%/năm trong năm 2027 do chiến tranh giá token và cạnh tranh trực tiếp từ các mô hình nội bộ của AWS, Google, OpenAI; biên gộp tiếp tục kẹt dưới 25% vì phí marketplace, trong khi áp lực chi trả cho cam kết \$895B làm tiêu hao dòng tiền và thị trường nén bội số khi hết hạn lock-up.
+- **Base Case (45%):** \$118,00 (-3,0%) - Anthropic duy trì tốc độ tăng trưởng cao ~45%/năm giai đoạn 2027 - 2029 (doanh thu hướng tới vùng \$90B - \$120B vào 2028), biên gộp cải thiện dần về vùng 35% - 45% nhờ tăng tỷ trọng sản phẩm trực tiếp như Claude Code/Cowork, nhưng định giá \$1,62T cần thời gian đi ngang tích lũy để lợi nhuận đuổi kịp vốn hóa.
+- **Bull Case (25%):** \$175,00 (+43,9%) - Hệ sinh thái tác nhân Claude Code, Cowork và Security trở thành chuẩn hạ tầng lao động trí thức toàn cầu, giúp Anthropic vượt mốc \$100B doanh thu sớm hơn dự kiến với biên lợi nhuận gộp bứt phá lên trên 55% và biên EBIT dương trên 20% vào năm 2028.
+- **Weighted EV:** \$118,45 (-2,6%) | **R:R:** 0,06x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (5,0/10) & Phản đề Munger
 

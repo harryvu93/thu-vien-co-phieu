@@ -1,6 +1,6 @@
 # GE Vernova Inc. (GEV) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$780,66 (04/12/2026 17:01 CET) | **Vốn hóa:** \$226,40B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Thiết bị Nguồn điện, Tua-bin Khí & Lưới điện Cao áp (Power Grid, Gas Turbines & Electrification) | **Lynch:** Fast Grower
+> **Thị giá tham chiếu:** \$684,93 (11/12/2026 22:00 CET) | **Vốn hóa:** \$226,40B | **Ngành:** Công nghiệp & Ô tô | **Sub-sector:** Thiết bị Nguồn điện, Tua-bin Khí & Lưới điện Cao áp (Power Grid, Gas Turbines & Electrification) | **Lynch:** Fast Grower
 
 *Người khổng lồ hạ tầng điện lực Mỹ tách ra từ GE đang giao dịch tại 855,39 USD (Forward P/E 32,60x, EV/EBITDA 40,69x) nhờ làn sóng đơn hàng tua-bin khí và lưới điện cho trung tâm dữ liệu AI đẩy dòng tiền hoạt động TTM lên 19,22 tỷ USD, nhưng định giá đắt đỏ đòi hỏi biên lợi nhuận phải tiếp tục bứt phá và không cho phép vấp ngã ở mảng điện gió ngoài khơi.*
 
@@ -81,14 +81,14 @@ Phân ngành Thiết bị Nguồn điện, Tua-bin Khí và Lưới điện Cao 
 - **FY2028E (Base):** Doanh thu \$53,96B (+9,6%) | Biên EBIT 13,5% | LN ròng \$5,76B | EPS \$22,41 | FCF/cp \$20,17
 - **FY2029E (Base):** Doanh thu \$57,96B (+7,4%) | Biên EBIT 13,5% | LN ròng \$6,18B | EPS \$24,44 | FCF/cp \$21,99
 - **FY2030E (Base):** Doanh thu \$61,10B (+5,4%) | Biên EBIT 13,5% | LN ròng \$6,52B | EPS \$26,15 | FCF/cp \$23,54
-- **Định giá Ngược 2030 tại \$780,66:** Cần giá 2030 đạt \$1.142,96 (P/E 25,8x, EPS \$44,37, LN \$11,05B vs Base \$6,52B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +70% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại \$684,93:** Cần giá 2030 đạt \$1.002,81 (P/E 25,8x, EPS \$38,93, LN \$9,70B vs Base \$6,52B). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +49% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng 2028E (Chuẩn hóa sau tiền cọc) (EBIT 13,5%):** Giá hợp lý \$854,81 (-0,1%) - Doanh thu 2028E tăng CAGR 14,0% lên \$57,23B, biên EBIT chuẩn hóa 13,5%, thuế 21% -> NOPAT \$6,10B; nhân bội số 35,0x EV/NOPAT cộng tiền mặt ròng \$12,62B trên 264,68M cp.
 - **Tầng 2 - Chuẩn hóa Bội số (Nén về 25x) & Ách tắc Lưới điện (EBIT 11,0%):** Giá hợp lý \$457,58 (-46,5%) - Doanh thu đạt \$50,00B, chi phí Wind và tích hợp Trench kéo biên EBIT về 11,0%, thuế 21% -> NOPAT \$4,35B; thị trường nén EV/NOPAT về 25,0x cộng \$12,62B tiền ròng trên 264,68M cp.
 - **Tầng 3 - Sốc Đảo chiều CapEx AI & Lỗ Offshore Wind tái phát (EBIT 7,0%):** Giá hợp lý \$198,11 (-76,8%) - Khách hàng hoãn nhận tua-bin kéo doanh thu về \$40,00B, biên EBIT giảm về 7,0%, thuế 21% -> NOPAT \$2,21B; bội số chu kỳ 18,0x cộng \$12,62B tiền ròng trên 264,68M cp.
-- **Bear Case (25%):** \$650,00 (-16,7%) - Chi tiêu CapEx cho trung tâm dữ liệu AI chững lại hoặc ách tắc cấp phép lưới điện Mỹ làm chậm tốc độ chuyển đổi backlog thành doanh thu; mảng điện gió ngoài khơi phát sinh thêm dự phòng bảo hành khiến biên EBIT chững ở 9% - 10%, đồng thời Forward P/E bị nén từ 32,6x xuống 23x.
-- **Base Case (50%):** \$960,00 (+23,0%) - Backlog mảng Power và Electrification tiếp tục chuyển hóa đều đặn với tăng trưởng doanh thu 12% - 14%/năm, biên EBIT hợp nhất cải thiện dần lên vùng 12,5% - 13,5% nhờ tỷ trọng dịch vụ cao hơn và thu hẹp lỗ mảng Wind, giữ vững hệ số định giá quanh 28x lợi nhuận chuẩn hóa.
-- **Bull Case (25%):** \$1.220,00 (+56,3%) - Cải cách cấp phép lưới điện tại Mỹ (permitting reform) tháo gỡ nút thắt đấu nối, nhu cầu điện cho AI đẩy giá bán tua-bin khí và máy biến áp lên cao hơn kỳ vọng giúp biên EBIT tiến tới 15%+, thị trường định giá lại cổ phiếu về vùng mục tiêu trung bình - trung vị của Phố Wall (1.145 - 1.176 USD).
-- **Weighted EV:** \$947,50 (+21,4%) | **R:R:** 1,37x
+- **Bear Case (25%):** \$650,00 (-5,1%) - Chi tiêu CapEx cho trung tâm dữ liệu AI chững lại hoặc ách tắc cấp phép lưới điện Mỹ làm chậm tốc độ chuyển đổi backlog thành doanh thu; mảng điện gió ngoài khơi phát sinh thêm dự phòng bảo hành khiến biên EBIT chững ở 9% - 10%, đồng thời Forward P/E bị nén từ 32,6x xuống 23x.
+- **Base Case (50%):** \$960,00 (+40,2%) - Backlog mảng Power và Electrification tiếp tục chuyển hóa đều đặn với tăng trưởng doanh thu 12% - 14%/năm, biên EBIT hợp nhất cải thiện dần lên vùng 12,5% - 13,5% nhờ tỷ trọng dịch vụ cao hơn và thu hẹp lỗ mảng Wind, giữ vững hệ số định giá quanh 28x lợi nhuận chuẩn hóa.
+- **Bull Case (25%):** \$1.220,00 (+78,1%) - Cải cách cấp phép lưới điện tại Mỹ (permitting reform) tháo gỡ nút thắt đấu nối, nhu cầu điện cho AI đẩy giá bán tua-bin khí và máy biến áp lên cao hơn kỳ vọng giúp biên EBIT tiến tới 15%+, thị trường định giá lại cổ phiếu về vùng mục tiêu trung bình - trung vị của Phố Wall (1.145 - 1.176 USD).
+- **Weighted EV:** \$947,50 (+38,3%) | **R:R:** 7,87x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,8/10) & Phản đề Munger
 

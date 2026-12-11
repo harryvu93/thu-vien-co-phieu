@@ -1,6 +1,6 @@
 # Avanza Bank Holding (AVANZ) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 381,40 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 60,47B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Chứng khoán & Tiết kiệm Số (Digital Retail Brokerage & Savings Platform) | **Lynch:** Stalwart
+> **Thị giá tham chiếu:** 380,60 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 60,47B SEK | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Chứng khoán & Tiết kiệm Số (Digital Retail Brokerage & Savings Platform) | **Lynch:** Stalwart
 
 *Nền tảng tiết kiệm và môi giới số số 1 Thụy Điển (812 nhân sự, C/I Q3/2026 chỉ 28,2%, vốn tiết kiệm kỷ lục 1.276,6 tỷ SEK) sở hữu ROE TTM 36,93% và biên ròng 53,59%; nhưng thị giá 382,20 SEK đang giao dịch tại Forward P/E 29,35x (8,12x P/B) khi giao dịch mùa hè chững lại, chi phí mở rộng sang Đan Mạch khởi động (40 triệu SEK năm 2026) và kỳ vọng EPS bình thường hóa hậu đỉnh NII.*
 
@@ -83,14 +83,14 @@ Tuân thủ khung kiểm toán Section 9, bẫy phân tích phổ biến nhất 
 - **FY2028E (Base):** Doanh thu 6,11B SEK (+4,8%) | Biên EBIT 54,0% | LN ròng 2,62B SEK | EPS 16,07 SEK | FCF/cp 14,46 SEK
 - **FY2029E (Base):** Doanh thu 6,36B SEK (+4,2%) | Biên EBIT 53,0% | LN ròng 2,68B SEK | EPS 16,19 SEK | FCF/cp 14,57 SEK
 - **FY2030E (Base):** Doanh thu 6,60B SEK (+3,7%) | Biên EBIT 52,0% | LN ròng 2,72B SEK | EPS 16,22 SEK | FCF/cp 14,60 SEK
-- **Định giá Ngược 2030 tại 381,40 SEK:** Cần giá 2030 đạt 558,41 SEK (P/E 23,0x, EPS 24,28 SEK, LN 4,08B SEK vs Base 2,72B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +50% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 380,60 SEK:** Cần giá 2030 đạt 557,24 SEK (P/E 23,0x, EPS 24,23 SEK, LN 4,07B SEK vs Base 2,72B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +49% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Case Hậu Đỉnh NII) (EBIT 56,0%):** Giá hợp lý 388,57 SEK (+1,7%) - Doanh thu nền 5,53 tỷ SEK, biên EBIT chuẩn hóa về 56,0% (từ 62,85% TTM do NII hạ nhiệt & chi phí Đan Mạch), thuế 20,6% (NOPAT 2,46 tỷ SEK), P/E mục tiêu 25,0x trên 158,2 triệu CP.
 - **Tầng 2 - Sốc Giao dịch Trầm lắng & Nén NII (-18% EBIT) (EBIT 45,9%):** Giá hợp lý 240,37 SEK (-37,1%) - Thị trường đi ngang kéo doanh thu giảm -8% về 5,09 tỷ SEK, mất đòn bẩy NII khiến biên EBIT giảm 18% về 45,9% (NOPAT 1,86 tỷ SEK), thị trường tái định giá P/E về 20,5x.
 - **Tầng 3 - Thị trường Giá xuống Kéo dài & Đội vốn Đan Mạch (-32% EBIT) (EBIT 38,1%):** Giá hợp lý 147,33 SEK (-61,5%) - AUM giảm giá và giao dịch đóng băng làm doanh thu giảm -18% về 4,53 tỷ SEK, chi phí mở rộng Đan Mạch & IT kéo biên EBIT giảm 32% về 38,1% (NOPAT 1,37 tỷ SEK), P/E 17,0x.
-- **Bear Case (30%):** 295,00 SEK (-22,7%) - Riksbank hạ lãi suất nhanh khiến thu nhập lãi NII giảm mạnh hơn dự báo, đồng thời thanh khoản giao dịch cá nhân trầm lắng và chi phí nâng cấp IT hoặc mở rộng Đan Mạch kéo biên EBIT trượt về ~52%; thị trường tái định giá cổ phiếu về ~22,5x EPS điều chỉnh (thấp hơn đáy 52 tuần 318,40 SEK).
-- **Base Case (45%):** 395,00 SEK (+3,6%) - Dòng tiền nạp ròng (Net Inflows) và phí quản lý quỹ/hưu trí tiếp tục tăng trưởng bền vững giúp bù đắp phần lớn áp lực nén NII từ việc cắt giảm lãi suất; biên hoạt động giữ quanh 55% - 57% và cổ phiếu giao dịch ổn định quanh ~30x Forward EPS năm chuyển tiếp (~23x EPS bình thường hóa), sát dưới mục tiêu trung bình Phố Wall (410,06 SEK).
-- **Bull Case (25%):** 460,00 SEK (+20,6%) - Thị trường cổ phiếu và giao dịch xuyên biên giới (FX) của nhà đầu tư cá nhân bùng nổ mạnh mẽ song hành cùng dòng tiền nạp ròng kỷ lục, giúp tăng trưởng phí giao dịch và quỹ vượt xa lực cản NII; cổ phiếu tiến lên vùng 460 SEK (gần đỉnh mục tiêu Phố Wall 470,00 SEK).
-- **Weighted EV:** 381,25 SEK (-0,0%) | **R:R:** 0,16x
+- **Bear Case (30%):** 295,00 SEK (-22,5%) - Riksbank hạ lãi suất nhanh khiến thu nhập lãi NII giảm mạnh hơn dự báo, đồng thời thanh khoản giao dịch cá nhân trầm lắng và chi phí nâng cấp IT hoặc mở rộng Đan Mạch kéo biên EBIT trượt về ~52%; thị trường tái định giá cổ phiếu về ~22,5x EPS điều chỉnh (thấp hơn đáy 52 tuần 318,40 SEK).
+- **Base Case (45%):** 395,00 SEK (+3,8%) - Dòng tiền nạp ròng (Net Inflows) và phí quản lý quỹ/hưu trí tiếp tục tăng trưởng bền vững giúp bù đắp phần lớn áp lực nén NII từ việc cắt giảm lãi suất; biên hoạt động giữ quanh 55% - 57% và cổ phiếu giao dịch ổn định quanh ~30x Forward EPS năm chuyển tiếp (~23x EPS bình thường hóa), sát dưới mục tiêu trung bình Phố Wall (410,06 SEK).
+- **Bull Case (25%):** 460,00 SEK (+20,9%) - Thị trường cổ phiếu và giao dịch xuyên biên giới (FX) của nhà đầu tư cá nhân bùng nổ mạnh mẽ song hành cùng dòng tiền nạp ròng kỷ lục, giúp tăng trưởng phí giao dịch và quỹ vượt xa lực cản NII; cổ phiếu tiến lên vùng 460 SEK (gần đỉnh mục tiêu Phố Wall 470,00 SEK).
+- **Weighted EV:** 381,25 SEK (+0,2%) | **R:R:** 0,17x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 

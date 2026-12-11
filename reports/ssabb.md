@@ -1,6 +1,6 @@
 # SSAB AB (Class B) (SSABb) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 95,74 SEK (04/12/2026 17:01 CET) | **Vốn hóa:** 94,72B SEK | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Thép Đặc chủng Cường lực cao & Thép Tấm/Cuộn Bắc Âu - Bắc Mỹ (Specialty & Heavy Plate Steelmaking) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** 88,80 SEK (11/12/2026 17:29 CET) | **Vốn hóa:** 94,72B SEK | **Ngành:** Khai khoáng & Kim loại | **Sub-sector:** Thép Đặc chủng Cường lực cao & Thép Tấm/Cuộn Bắc Âu - Bắc Mỹ (Specialty & Heavy Plate Steelmaking) | **Lynch:** Cyclical
 
 *Tập đoàn thép đặc chủng hàng đầu Bắc Âu giao dịch tại 94,94 SEK (Trailing P/E 16,66x, Forward P/E 15,82x, P/B 1,29x) với bảng cân đối tiền mặt ròng +8,81 tỷ SEK (8,4 tỷ SEK theo báo cáo nội bộ Q3/26), nhưng dòng tiền tự do TTM âm 5,07 tỷ SEK do bước vào đỉnh chu kỳ CapEx chuyển đổi lò điện EAF tại Oxelosund (dời sang Q2/2027) và đại dự án Lulea ~50 tỷ SEK (dời sang cuối 2029).*
 
@@ -84,14 +84,14 @@ SSAB áp dụng cấu trúc hai hạng cổ phiếu tại Nasdaq Stockholm: ~295
 - **FY2028E (Base):** Doanh thu 106,79B SEK (+2,9%) | Biên EBIT 8,5% | LN ròng 7,17B SEK | EPS 6,98 SEK | FCF/cp 6,29 SEK
 - **FY2029E (Base):** Doanh thu 109,56B SEK (+2,6%) | Biên EBIT 8,5% | LN ròng 7,36B SEK | EPS 7,06 SEK | FCF/cp 6,35 SEK
 - **FY2030E (Base):** Doanh thu 112,12B SEK (+2,3%) | Biên EBIT 8,5% | LN ròng 7,53B SEK | EPS 7,12 SEK | FCF/cp 6,41 SEK
-- **Định giá Ngược 2030 tại 95,74 SEK:** Cần giá 2030 đạt 140,17 SEK (P/E 11,5x, EPS 12,19 SEK, LN 12,89B SEK vs Base 7,53B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +71% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+- **Định giá Ngược 2030 tại 88,80 SEK:** Cần giá 2030 đạt 130,01 SEK (P/E 11,5x, EPS 11,31 SEK, LN 11,96B SEK vs Base 7,53B SEK). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +59% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
 - **Tầng 1 - Cơ sở Dự phóng (FY27E) (EBIT 8,5%):** Giá hợp lý 96,50 SEK (+1,6%) - Doanh thu tăng +3,5% lên 104,08 tỷ SEK nhờ Special Steels giữ vững và Oxelosund đi vào vận hành Q2/27; biên EBIT chuẩn hóa 8,5% (NOPAT 6,99 tỷ SEK); bội số 12,5x cộng +8,81 tỷ SEK tiền mặt ròng trên 996,62 triệu CP A+B.
 - **Tầng 2 - Sốc Chu kỳ Thép & Chậm Giải ngân Tồn kho (EBIT 6,5%):** Giá hợp lý 63,75 SEK (-32,9%) - Nhu cầu châu Âu suy yếu cùng giá thép tấm Mỹ hạ nhiệt kéo doanh thu về 95,0 tỷ SEK; biên EBIT nén còn 6,5% (NOPAT 4,88 tỷ SEK); bội số 12,0x cộng +5,00 tỷ SEK tiền mặt ròng (giảm do CapEx tiếp tục âm FCF).
 - **Tầng 3 - Suy thoái Sâu & Đội vốn Đại dự án Lulea (EBIT 4,5%):** Giá hợp lý 39,88 SEK (-58,0%) - Suy thoái công nghiệp đẩy doanh thu xuống 86,0 tỷ SEK, biên EBIT rớt về 4,5% (NOPAT 3,06 tỷ SEK), đồng thời CapEx Lulea đội vốn hút cạn toàn bộ Net Cash về 0 tỷ SEK (P/E đáy chu kỳ 13,0x hoặc ~0,55x P/B).
-- **Bear Case (25%):** 70,00 SEK (-26,9%) - Kinh tế công nghiệp và xây dựng châu Âu suy thoái kéo dài, đồng thời biên thép tấm SSAB Americas hạ nhiệt mạnh do nguồn cung EAF mới tại Mỹ tăng lên. Doanh thu giảm về vùng 92 tỷ SEK, biên EBIT lùi về 5,5% trong khi CapEx Lulea vượt dự toán buộc SSAB phải cắt giảm cổ tức hoặc tăng vay nợ đáng kể, kéo cổ phiếu quay lại vùng đáy 52 tuần (P/B ~0,95x).
-- **Base Case (50%):** 96,00 SEK (+0,3%) - Thị trường thép tấm Mỹ và mảng Special Steels giữ được nhịp phục hồi ổn định, giúp doanh thu tăng trưởng khiêm tốn 3,0%/năm và biên EBIT chuẩn hóa quanh 8,0%. Tuy nhiên, CapEx duy trì trên 12 - 14 tỷ SEK/năm trong giai đoạn 2026 - 2027 khiến FCF vẫn chịu áp lực, neo định giá quanh bội số 11,0x lợi nhuận chuẩn hóa (tương đương mục tiêu 93 - 96 SEK).
-- **Bull Case (25%):** 122,00 SEK (+27,4%) - Chu kỳ công nghiệp châu Âu hồi phục mạnh nhờ kích thích hạ tầng/quốc phòng cùng nhu cầu thép cường lực Hardox/Strenx tăng vọt và biên thép tấm Mỹ mở rộng. Biên EBIT bứt phá lên 10,5%, dòng tiền OCF đạt >16 tỷ SEK giúp tự cân bằng được CapEx Lulea, mở đường tái định giá lên ~13x lợi nhuận chuẩn hóa.
-- **Weighted EV:** 96,00 SEK (+0,3%) | **R:R:** 0,01x
+- **Bear Case (25%):** 70,00 SEK (-21,2%) - Kinh tế công nghiệp và xây dựng châu Âu suy thoái kéo dài, đồng thời biên thép tấm SSAB Americas hạ nhiệt mạnh do nguồn cung EAF mới tại Mỹ tăng lên. Doanh thu giảm về vùng 92 tỷ SEK, biên EBIT lùi về 5,5% trong khi CapEx Lulea vượt dự toán buộc SSAB phải cắt giảm cổ tức hoặc tăng vay nợ đáng kể, kéo cổ phiếu quay lại vùng đáy 52 tuần (P/B ~0,95x).
+- **Base Case (50%):** 96,00 SEK (+8,1%) - Thị trường thép tấm Mỹ và mảng Special Steels giữ được nhịp phục hồi ổn định, giúp doanh thu tăng trưởng khiêm tốn 3,0%/năm và biên EBIT chuẩn hóa quanh 8,0%. Tuy nhiên, CapEx duy trì trên 12 - 14 tỷ SEK/năm trong giai đoạn 2026 - 2027 khiến FCF vẫn chịu áp lực, neo định giá quanh bội số 11,0x lợi nhuận chuẩn hóa (tương đương mục tiêu 93 - 96 SEK).
+- **Bull Case (25%):** 122,00 SEK (+37,4%) - Chu kỳ công nghiệp châu Âu hồi phục mạnh nhờ kích thích hạ tầng/quốc phòng cùng nhu cầu thép cường lực Hardox/Strenx tăng vọt và biên thép tấm Mỹ mở rộng. Biên EBIT bứt phá lên 10,5%, dòng tiền OCF đạt >16 tỷ SEK giúp tự cân bằng được CapEx Lulea, mở đường tái định giá lên ~13x lợi nhuận chuẩn hóa.
+- **Weighted EV:** 96,00 SEK (+8,1%) | **R:R:** 0,38x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,2/10) & Phản đề Munger
 

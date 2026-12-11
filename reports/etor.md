@@ -1,6 +1,6 @@
 # eToro Group (ETOR) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** \$18,62 (04/12/2026 17:01 CET) | **Vốn hóa:** \$1,46B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Đa tài sản & Giao dịch Xã hội (CopyTrader / Crypto / Cổ phiếu) | **Lynch:** Cyclical
+> **Thị giá tham chiếu:** \$17,73 (11/12/2026 22:00 CET) | **Vốn hóa:** \$1,46B | **Ngành:** Tài chính & Ngân hàng | **Sub-sector:** Nền tảng Môi giới Đa tài sản & Giao dịch Xã hội (CopyTrader / Crypto / Cổ phiếu) | **Lynch:** Cyclical
 
 *Giao dịch ở đáy 52 tuần (\$18,42 - \$18,62; P/B 1,08x) với \$848,4M tiền mặt ròng (~58% vốn hóa) và 4,39 triệu tài khoản nạp tiền (+18% YoY), giúp cổ phiếu định giá EV chỉ ~2,6x EBIT TTM; tuy nhiên lợi nhuận Q3 sụt -74% YoY còn \$15M và rủi ro chu kỳ crypto đòi hỏi kỷ luật chờ đợi.*
 
@@ -82,14 +82,14 @@ eToro do anh em nhà sáng lập Jonathan Alexander Assia (Chủ tịch & CEO, 4
 - **FY2028E (Base):** Doanh thu \$9,89B (+2,8%) | Biên EBIT 7,3% | LN ròng \$577,6M | EPS \$8,39 | FCF/cp \$7,55
 - **FY2029E (Base):** Doanh thu \$10,16B (+2,7%) | Biên EBIT 9,8% | LN ròng \$796,4M | EPS \$11,40 | FCF/cp \$10,26
 - **FY2030E (Base):** Doanh thu \$10,42B (+2,6%) | Biên EBIT 12,3% | LN ròng \$1,03B | EPS \$14,46 | FCF/cp \$13,02
-- **Định giá Ngược 2030 tại \$18,62:** Cần giá 2030 đạt \$27,26 (P/E 10,1x, EPS \$2,69, LN \$191,0M vs Base \$1,03B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 19% mức dự phóng Base Case (\$1,03B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại \$17,73:** Cần giá 2030 đạt \$25,96 (P/E 10,1x, EPS \$2,57, LN \$181,9M vs Base \$1,03B). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 18% mức dự phóng Base Case (\$1,03B), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa (Base Model) (EBIT 2,3%):** Giá hợp lý \$28,43 (+52,7%) - Doanh thu GAAP \$9,35B tăng trưởng +3,0%/năm, biên EBIT bình thường hóa 2,3% (~\$215M EBIT), thuế 20%, P/E 11,0x, WACC 11,0% (net_cash_b=0,0 theo chuẩn Tài chính).
 - **Tầng 2 - Kéo dài Trầm lắng Crypto & Hạ Lãi suất (-30% EBIT) (EBIT 1,6%):** Giá hợp lý \$15,06 (-19,1%) - Doanh thu GAAP lùi về \$8,50B (+1,5% CAGR), Net Contribution giảm do lãi suất hạ, biên EBIT về 1,6% (~\$136M EBIT), P/E 9,5x, WACC 12,0%.
 - **Tầng 3 - Đóng băng Giao dịch Bán lẻ Toàn cầu (-57% EBIT) (EBIT 1,0%):** Giá hợp lý \$6,95 (-62,7%) - Thị trường gấu đa tài sản làm doanh thu GAAP thu hẹp về \$7,50B (0% CAGR), biên EBIT nén về 1,0% (~\$75M EBIT, thấp hơn cả tốc độ Q3 hàng năm hóa), P/E 8,0x, WACC 13,0%.
-- **Bear Case (25%):** \$13,50 (-27,5%) - Mùa đông crypto kéo dài suốt năm 2027 khiến giao dịch bán lẻ đóng băng, kéo lãi ròng quý về mức đáy \$10M - \$12M (~\$45M/năm, EBIT ~\$60M) và thu nhập lãi suất giảm theo chu kỳ hạ lãi suất. Thị trường chiết khấu cổ phiếu xuống dưới giá trị sổ sách (0,80x P/B) do tâm lý bi quan và lo ngại địa chính trị Israel.
-- **Base Case (50%):** \$25,00 (+34,3%) - Giao dịch crypto ổn định trở lại ở mức trung bình trong khi mảng cổ phiếu/ETF tiếp tục tăng trưởng +15% - 20%/năm trên nền 4,39+ triệu tài khoản; doanh thu GAAP bình thường hóa quanh \$8,6 tỷ - \$9,3 tỷ với biên EBIT 2,3% (~\$215M EBIT, lãi ròng bình thường hóa ~\$135M - \$150M). Chương trình mua lại cổ phiếu \$250M+ rút bớt 10% - 12% lượng cổ phiếu lưu hành, tái định giá quanh 11x EPS bình thường hóa.
-- **Bull Case (25%):** \$36,00 (+93,3%) - Chu kỳ tăng giá crypto quay lại kết hợp mở rộng mạnh mẽ eToro Money và giao dịch quyền chọn/cổ phiếu toàn cầu đưa Net Contribution vượt \$900M/năm và lãi ròng quay lại vùng đỉnh >\$215M. Số lượng cổ phiếu thu gọn nhờ buyback giúp EPS bứt phá, cổ phiếu tái định giá về đúng mục tiêu trung bình của Phố Wall.
-- **Weighted EV:** \$24,88 (+33,6%) | **R:R:** 1,25x
+- **Bear Case (25%):** \$13,50 (-23,9%) - Mùa đông crypto kéo dài suốt năm 2027 khiến giao dịch bán lẻ đóng băng, kéo lãi ròng quý về mức đáy \$10M - \$12M (~\$45M/năm, EBIT ~\$60M) và thu nhập lãi suất giảm theo chu kỳ hạ lãi suất. Thị trường chiết khấu cổ phiếu xuống dưới giá trị sổ sách (0,80x P/B) do tâm lý bi quan và lo ngại địa chính trị Israel.
+- **Base Case (50%):** \$25,00 (+41,0%) - Giao dịch crypto ổn định trở lại ở mức trung bình trong khi mảng cổ phiếu/ETF tiếp tục tăng trưởng +15% - 20%/năm trên nền 4,39+ triệu tài khoản; doanh thu GAAP bình thường hóa quanh \$8,6 tỷ - \$9,3 tỷ với biên EBIT 2,3% (~\$215M EBIT, lãi ròng bình thường hóa ~\$135M - \$150M). Chương trình mua lại cổ phiếu \$250M+ rút bớt 10% - 12% lượng cổ phiếu lưu hành, tái định giá quanh 11x EPS bình thường hóa.
+- **Bull Case (25%):** \$36,00 (+103,0%) - Chu kỳ tăng giá crypto quay lại kết hợp mở rộng mạnh mẽ eToro Money và giao dịch quyền chọn/cổ phiếu toàn cầu đưa Net Contribution vượt \$900M/năm và lãi ròng quay lại vùng đỉnh >\$215M. Số lượng cổ phiếu thu gọn nhờ buyback giúp EPS bứt phá, cổ phiếu tái định giá về đúng mục tiêu trung bình của Phố Wall.
+- **Weighted EV:** \$24,88 (+40,3%) | **R:R:** 1,72x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,4/10) & Phản đề Munger
 

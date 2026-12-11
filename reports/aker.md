@@ -1,6 +1,6 @@
 # Aker ASA (AKER) - Báo cáo Phân tích Doanh nghiệp & Định giá Q3/2026
 
-> **Thị giá tham chiếu:** 1.058,00 NOK (04/12/2026 16:27 CET) | **Vốn hóa:** 79,18B NOK | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Tập đoàn Đầu tư Công nghiệp & Tài sản Ròng Bắc Âu (Norwegian Industrial Holding Company / Asset Play) | **Lynch:** Asset Play
+> **Thị giá tham chiếu:** 939,00 NOK (11/12/2026 16:25 CET) | **Vốn hóa:** 79,18B NOK | **Ngành:** Năng lượng & Dầu khí | **Sub-sector:** Tập đoàn Đầu tư Công nghiệp & Tài sản Ròng Bắc Âu (Norwegian Industrial Holding Company / Asset Play) | **Lynch:** Asset Play
 
 *Đế chế đầu tư công nghiệp 185 năm tuổi của tỷ phú Kjell Inge Rokke vừa ghi nhận NAV kỷ lục 111,2 tỷ NOK (1.509 NOK/cp tại Q3/2026, cổ tức 58 NOK/cp = 5,40%) nhờ bán Cognite 3,1 tỷ USD thu 14,7 tỷ NOK tiền mặt Q4 và Nscale (hạ tầng AI định giá 14,6 tỷ USD, nộp S-1 IPO NYSE) vươn lên tài sản lớn thứ 2, nhưng thị giá 1.074 NOK vẫn chiết khấu -28,8% dưới NAV.*
 
@@ -47,7 +47,7 @@ Aker ASA đại diện cho mô hình Tập đoàn Đầu tư Công nghiệp Bắ
 - **Ray Dalio (Chu kỳ Vĩ mô):** Dù Beta thống kê chỉ 0,402 (một phần do thanh khoản float thấp và cổ đông chi phối nắm giữ dài hạn), Aker ASA chịu tác động đa chiều từ chu kỳ vĩ mô toàn cầu: (1) giá dầu thô Brent và khí đốt châu Âu quyết định dòng cổ tức từ Aker BP; (2) lãi suất tại Na Uy (Norges Bank) và châu Âu tác động trực tiếp đến chi phí tái tài trợ khối nợ 45,77 tỷ NOK cũng như định giá tài sản bất động sản và công nghệ tăng trưởng dài hạn; và (3) tỷ giá USD/NOK vì phần lớn doanh thu của Aker BP, Aker BioMarine và thương vụ Cognite được định danh bằng USD trong khi cổ phiếu AKER niêm yết và chia cổ tức bằng NOK.
 - **Morgan Housel (Trụ vững & Sai số):** Lịch sử tồn tại từ năm 1841 qua nhiều chu kỳ khủng hoảng hàng hải và dầu khí cho thấy khả năng thích nghi và sinh tồn của Aker rất cao, được củng cố bởi cổ tức đều đặn (hiện 5,40%) và cơ cấu cổ đông gia đình không chịu áp lực giải chấp ngắn hạn. Tuy nhiên, biên độ dao động giá 52 tuần từ 718 đến 1.638 NOK (hiện giảm -34,4% từ đỉnh) chứng minh cổ phiếu HoldCo này hoàn toàn không êm đềm như chỉ số Beta 0,402 gợi ý; nhà đầu tư cần đủ kiên nhẫn tâm lý để chịu đựng các giai đoạn chiết khấu NAV kéo dài.
 - *Peer AKER:* Fwd P/E 40,9x | Biên EBIT 68,2% | ROE 45,1% | 8HT 6,9/10
-- *Peer AKRBP:* Fwd P/E 10,3x | Biên EBIT 68,8% | ROE 17,7% | 8HT 6,9/10
+- *Peer AKRBP:* Fwd P/E 8,9x | Biên EBIT 68,8% | ROE 17,7% | 8HT 7,1/10
 - *Peer EQNR:* Fwd P/E 7,6x | Biên EBIT 32,1% | ROE 27,6% | 8HT 6,5/10
 - *Peer SHELI:* Fwd P/E 8,5x | Biên EBIT 15,2% | ROE 17,4% | 8HT 7,7/10
 - *Peer KOG:* Fwd P/E 33,6x | Biên EBIT 16,5% | ROE 32,7% | 8HT 6,6/10
@@ -80,14 +80,14 @@ Bộ máy quản trị Aker ASA quy tụ Chủ tịch Kjell Inge Rokke (67 tuổ
 - **FY2028E (Base):** Doanh thu 42,01B NOK (+2,2%) | Biên EBIT 38,0% | LN ròng 12,45B NOK | EPS 174,09 NOK | FCF/cp 156,68 NOK
 - **FY2029E (Base):** Doanh thu 42,98B NOK (+2,3%) | Biên EBIT 38,0% | LN ròng 12,74B NOK | EPS 180,80 NOK | FCF/cp 162,72 NOK
 - **FY2030E (Base):** Doanh thu 44,00B NOK (+2,4%) | Biên EBIT 38,0% | LN ròng 13,04B NOK | EPS 187,95 NOK | FCF/cp 169,15 NOK
-- **Định giá Ngược 2030 tại 1.058,00 NOK:** Cần giá 2030 đạt 1.549,02 NOK (P/E 12,9x, EPS 120,27 NOK, LN 8,35B NOK vs Base 13,04B NOK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 64% mức dự phóng Base Case (13,04B NOK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
+- **Định giá Ngược 2030 tại 939,00 NOK:** Cần giá 2030 đạt 1.374,79 NOK (P/E 12,9x, EPS 106,74 NOK, LN 7,41B NOK vs Base 13,04B NOK). Thị trường đang chiết khấu khá thận trọng: lợi nhuận ròng 2030E hàm ý chỉ bằng 57% mức dự phóng Base Case (13,04B NOK), tạo biên đệm kỳ vọng nếu doanh nghiệp giữ đúng lộ trình.
 - **Tầng 1 - Cơ sở Chuẩn hóa SOTP (Q3 NAV 1.509 NOK, Chiết khấu HoldCo 20%) (EBIT 38,0% (Chuẩn hóa HoldCo)):** Giá hợp lý 1.207 NOK (+12,4%) - GAV giữ nền 127,5 tỷ NOK (Niêm yết 64,0B + Chưa niêm yết 60,5B gồm Nscale \$14,6B & Cognite \$3,1B + Tiền 3,0B), trừ nợ HoldCo 16,3B -> NAV 111,2B NOK (1.509 NOK/cp); áp chiết khấu HoldCo lịch sử 20%.
 - **Tầng 2 - Điều chỉnh Bội số AI (Nscale -25%) & Giá dầu (Niêm yết -15%) (EBIT 26,0% (Áp lực chu kỳ)):** Giá hợp lý 922 NOK (-14,1%) - Danh mục chưa niêm yết giảm -18% về 49,6B NOK và niêm yết giảm -15% về 54,4B NOK -> NAV lùi về 90,7B NOK (1.230 NOK/cp); chiết khấu HoldCo nới rộng lên 25%.
 - **Tầng 3 - Sốc Kép (Brent <\$55 + Đóng băng IPO AI/Nscale -45%) (EBIT 16,0% (Đáy chu kỳ)):** Giá hợp lý 683 NOK (-36,4%) - Danh mục niêm yết mất -25% (còn 48,0B NOK) và chưa niêm yết mất -35% (còn 39,3B NOK) -> NAV thu hẹp về 74,0B NOK (1.004 NOK/cp); chiết khấu HoldCo bi quan 32%.
-- **Bear Case (25%):** 820,00 NOK (-22,5%) - Giá dầu Brent lùi sâu về dưới 60 USD/thùng làm giảm kỳ vọng dòng tiền cổ tức từ Aker BP, trong khi khối nợ hợp nhất 45,77 tỷ NOK chịu áp lực lãi suất neo cao và các khoản đầu tư hạ tầng AI hoặc năng lượng tái tạo tiêu tốn thêm vốn. Chiết khấu NAV của HoldCo nới rộng lên vùng 35% - 40%, kéo giá về gần vùng đáy 52 tuần.
-- **Base Case (50%):** 1.240,00 NOK (+17,2%) - Aker BP duy trì cổ tức ~7,58% nuôi dưỡng dòng tiền HoldCo, thương vụ bán Cognite (3,1 tỷ USD) đóng hoàn tất Q4/2026 đem về 14,7 tỷ NOK đưa nợ ròng HoldCo về gần 0 và bảo vệ cổ tức 58 NOK/cp (5,40%). Nscale tiến triển thuận lợi theo hồ sơ S-1 IPO NYSE giúp chiết khấu NAV thu hẹp từ 28,8% về mức bình quân ~18% - 20% trên nền NAV ~1.509 NOK (1.240 NOK).
-- **Bull Case (25%):** 1.550,00 NOK (+46,5%) - Giá dầu phục hồi trên 80 USD/thùng thúc đẩy định giá lại Aker BP, ban lãnh đạo dùng tiền thu từ Cognite và cổ tức vượt kế hoạch để chi trả cổ tức đặc biệt hoặc giảm mạnh nợ hợp nhất, đồng thời thị trường định giá lại các tài sản AI infrastructure và Aker BioMarine, thu hẹp chiết khấu NAV xuống dưới 15% (tiệm cận mục tiêu trung vị 1.560 NOK).
-- **Weighted EV:** 1.212,50 NOK (+14,6%) | **R:R:** 0,76x
+- **Bear Case (25%):** 820,00 NOK (-12,7%) - Giá dầu Brent lùi sâu về dưới 60 USD/thùng làm giảm kỳ vọng dòng tiền cổ tức từ Aker BP, trong khi khối nợ hợp nhất 45,77 tỷ NOK chịu áp lực lãi suất neo cao và các khoản đầu tư hạ tầng AI hoặc năng lượng tái tạo tiêu tốn thêm vốn. Chiết khấu NAV của HoldCo nới rộng lên vùng 35% - 40%, kéo giá về gần vùng đáy 52 tuần.
+- **Base Case (50%):** 1.240,00 NOK (+32,1%) - Aker BP duy trì cổ tức ~7,58% nuôi dưỡng dòng tiền HoldCo, thương vụ bán Cognite (3,1 tỷ USD) đóng hoàn tất Q4/2026 đem về 14,7 tỷ NOK đưa nợ ròng HoldCo về gần 0 và bảo vệ cổ tức 58 NOK/cp (5,40%). Nscale tiến triển thuận lợi theo hồ sơ S-1 IPO NYSE giúp chiết khấu NAV thu hẹp từ 28,8% về mức bình quân ~18% - 20% trên nền NAV ~1.509 NOK (1.240 NOK).
+- **Bull Case (25%):** 1.550,00 NOK (+65,1%) - Giá dầu phục hồi trên 80 USD/thùng thúc đẩy định giá lại Aker BP, ban lãnh đạo dùng tiền thu từ Cognite và cổ tức vượt kế hoạch để chi trả cổ tức đặc biệt hoặc giảm mạnh nợ hợp nhất, đồng thời thị trường định giá lại các tài sản AI infrastructure và Aker BioMarine, thu hẹp chiết khấu NAV xuống dưới 15% (tiệm cận mục tiêu trung vị 1.560 NOK).
+- **Weighted EV:** 1.212,50 NOK (+29,1%) | **R:R:** 2,53x
 
 ## 9. Bình luận Độc lập, 8 Huyền thoại (6,9/10) & Phản đề Munger
 
