@@ -2488,7 +2488,7 @@ def render_one(slug, live_prices=None, peer_catalog=None):
 
 <style>@media print{{#hub-back-link{{display:none!important;}}}}</style>
 <a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
-__SANKEY_8Q_BLOCK__<!-- CHATBOT_WIDGET_START -->
+__SANKEY_8Q_BLOCK____GUIDANCE_AUDIT_BLOCK__<!-- CHATBOT_WIDGET_START -->
 <link rel="stylesheet" href="../assets/chatbot.css?v=1" />
 <script src="../assets/chatbot.js?v=1" data-root=".." data-slug="{esc(slug)}" defer></script>
 <!-- CHATBOT_WIDGET_END -->
@@ -2508,6 +2508,20 @@ __SANKEY_8Q_BLOCK__<!-- CHATBOT_WIDGET_START -->
     else:
         s8q_block = ""
     html_doc = html_doc.replace("__SANKEY_8Q_BLOCK__", s8q_block)
+
+    ga_path = ROOT / "data" / "guidance_audit" / f"{slug}.json"
+    if ga_path.exists():
+        ga_payload = ga_path.read_text(encoding="utf-8").replace("</", "<\\/")
+        ga_block = (
+            "<!-- GUIDANCE_AUDIT_START -->\n"
+            '<link rel="stylesheet" href="../assets/guidance_audit.css?v=1" />\n'
+            f'<script type="application/json" id="guidance-audit-data">{ga_payload}</script>\n'
+            f'<script src="../assets/guidance_audit.js?v=1" data-slug="{esc(slug)}" defer></script>\n'
+            "<!-- GUIDANCE_AUDIT_END -->\n"
+        )
+    else:
+        ga_block = ""
+    html_doc = html_doc.replace("__GUIDANCE_AUDIT_BLOCK__", ga_block)
 
     out_dir = ROOT / slug
     out_dir.mkdir(parents=True, exist_ok=True)
