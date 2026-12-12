@@ -45,6 +45,7 @@ SLUG_MAP = {
     "SPCX": "spcx", "FIG": "fig", "ANT": "ant", "KLAR": "klar",
     "PANW": "panw", "CRWD": "crwd", "FTNT": "ftnt", "NET": "net", "ZS": "zs",
     "OKTA": "okta", "CHKP": "chkp", "GEN": "gen", "S": "s", "AKAM": "akam",
+    "BRKb": "brkb", "9984": "9984", "BN": "bn", "PRX": "prx", "INVEb": "inveb", "INDUc": "induc",
 }
 
 

@@ -1,0 +1,2515 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Berkshire Hathaway Inc. (Class B) (BRKb): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.12);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.12);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.12);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      color-scheme: dark;
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.14);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Berkshire Hathaway Inc. (Class B) (BRKb) · Các Công ty Đầu tư</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-segments">2. Bức tranh TC Sankey &amp; Mảng KD</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. Định giá 2026-2030 &amp; DCF</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>BERKSHIRE HATHAWAY INC. (CLASS B) (NYQ: BRKb): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Pháo đài tài chính $1,191 nghìn tỷ bước vào kỷ nguyên hậu Buffett dưới sự dẫn dắt của CEO Greg Abel (63 tuổi) và Phó Chủ tịch Bảo hiểm Ajit Jain: kho dự trữ tiền mặt &amp; T-bills đạt $377,43 tỷ, lợi nhuận hoạt động Q3/2026 đạt $12,705 tỷ (-6% YoY do GEICO mềm hơn), vừa chi $9,6 tỷ mua lại cổ phiếu quỹ trong Q3 và thâu tóm Taylor Morrison trong bối cảnh P/B thực chất ~1,56x.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="brkb">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NYSE: BRKb)</div>
+      <div class="mpb-v"><span id="mpb-price">$560,72</span><span id="mpb-chg" class="mpb-pill neg">-$2,83 / -0,50%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $563,55</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">11/12/2026 22:00 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">NYSE · Phiên tham chiếu Yahoo Finance</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$464,01 - $596,92</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 11/12/2026 22:00 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$560,72 (12/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 11/12/2026</span> <span class="chip">BRKb: $560,72 · Vốn hóa $1,19T</span> <span class="chip">Nhóm Lynch: Stalwart</span> <span class="chip">Sub-sector: Tập đoàn Đầu tư &amp; Bảo hiểm Đa ngành (Diversified Holding &amp; Insurance Float Conglomerate)</span> <span class="chip">8 Huyền thoại: 8,4/10</span> <span class="chip">EV Trọng số: $605,00 (+7,9%)</span> <span class="chip">Giá hiện tại / Vốn hóa: $560,72 / $1.191,26B</span> <span class="chip">P/E Trailing / Forward &amp; P/B thực: 15,69x / 24,58x</span> <span class="chip">Doanh thu TTM / Biên Hoạt động: $395,36B (+11,2%) / 26,60%</span> <span class="chip">Hiệu quả Sinh lời (ROE / FCF): ROE 10,57% / FCF $52,47B</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Chuyển giao thế hệ thành công dưới thời CEO Greg Abel và pháo đài thanh khoản $377,43 tỷ: Năm 2026 đánh dấu giai đoạn vận hành trọn vẹn của Berkshire Hathaway dưới quyền CEO Greg Abel (63 tuổi), cùng Phó Chủ tịch Bảo hiểm Ajit Jain (73 tuổi) và CFO Charles Chang (56 tuổi). Dù cổ phiếu không chia cổ tức (0%), bảng cân đối hợp nhất Q3/2026 ghi nhận kỷ lục thanh khoản $377,43 tỷ tiền mặt và trái phiếu Kho bạc Mỹ ngắn hạn so với $130,78 tỷ nợ vay hợp nhất (chủ yếu là nợ phi truy đòi tại Berkshire Hathaway Energy và BNSF, D/E chỉ 17,13%), giúp Berkshire sở hữu lượng tiền ròng dương kỷ lục +$246,65 tỷ.</p>
+<p>Kỷ luật vận hành Q3/2026 và sự trở lại của mua lại cổ phiếu quỹ ($9,6 tỷ): Báo cáo Q3/2026 (công bố ngày 07/11/2026) ghi nhận doanh thu $117,59 tỷ, lãi hoạt động lõi (Operating Earnings, loại trừ biến động danh mục cổ phiếu) đạt $12,705 tỷ (-6% YoY) chủ yếu do biên bảo hiểm xe GEICO bình thường hóa sau giai đoạn tăng phí mạnh, trong khi mảng Đường sắt BNSF, Năng lượng BHE và Dịch vụ/Bán lẻ duy trì dòng tiền vững chắc (FCF TTM đạt $52,47 tỷ). Điểm nhấn phân bổ vốn lớn nhất dưới thời Greg Abel là Berkshire đẩy mạnh mua lại cổ phiếu quỹ tới $9,6 tỷ ngay trong Q3 (và tiếp tục trong tháng 10) đồng thời thâu tóm hãng xây nhà Taylor Morrison thay vì giải ngân ồ ạt vào cổ phiếu niêm yết (chỉ bán ròng nhẹ $426M cổ phiếu Q3).</p>
+<p>Đọc đúng &#x27;bộ xương&#x27; kế toán: Bẫy P/B 0,001x và biến động lãi chưa thực hiện trên GAAP: Trên các bộ lọc tự động, BRK-B thường hiện P/B = 0,001x do lỗi chia vốn chủ sở hữu ($761,37 tỷ) cho mệnh giá cổ phần Class A quy đổi sai tỷ lệ 1:1.500; P/B thực chất ở mức $1.191,26B / $761,37B = 1,56x. Tương tự, quy chuẩn kế toán GAAP buộc ghi nhận biến động giá cổ phiếu (Apple, American Express, Coca-Cola, Bank of America, Occidental...) thẳng vào báo cáo kết quả kinh doanh hàng quý, khiến P/E Trailing (15,69x) thấp giả tạo so với Forward P/E cốt lõi (24,58x). Định giá Berkshire chuẩn xác đòi hỏi nhìn vào Lợi nhuận Hoạt động + Float Bảo hiểm + Giá trị Danh mục Cổ phiếu.</p>
+<p>Định giá &amp; hành động: Tại $560,72 (vốn hóa $1.191,26 tỷ, Beta chỉ 0,549), Berkshire Hathaway là cổ phiếu trụ cột (Stalwart) phòng thủ hàng đầu thế giới với Weighted EV đạt $605,00 (+7,9%). Việc ban lãnh đạo sẵn sàng mua lại $9,6 tỷ cổ phiếu quỹ trong Q3 gửi tín hiệu rõ ràng rằng mức giá quanh $520 - $560 thấp hơn ước tính giá trị nội tại bảo thủ của Greg Abel. Tuy nhiên biên an toàn hiện tại chỉ ở mức vừa phải (~1,56x P/B so với mức mua hời lịch sử 1,2x - 1,35x); ưu tiên tích lũy mạnh khi giá lùi về vùng $485 - $525.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Các Công ty Đầu tư</strong> · Sub-sector: <strong>Tập đoàn Đầu tư &amp; Bảo hiểm Đa ngành (Diversified Holding &amp; Insurance Float Conglomerate)</strong> · Phân loại Peter Lynch: <strong>Stalwart</strong> · Đánh giá đồng thuận Phố Wall: <strong>HOLD</strong> (Target Mean: $564,67, High: $628,00, Low: $510,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>P/B Thực chất &amp; Giá trị Cổ phiếu Quỹ (Buyback Yield)</strong></td><td>P/B thực ~1,56x (Vốn CSH $761,37B) | Mua lại $9,6B trong Q3/26</td><td>Lịch sử 10 năm Berkshire giao dịch vùng 1,20x - 1,60x Book Value; ban lãnh đạo thường mua lại mạnh dưới 1,45x - 1,55x</td><td class="text-pos">Mức mua lại $9,6 tỷ trong Q3 cho thấy Greg Abel đánh giá vùng giá $520 - $560 vẫn dưới giá trị nội tại thực tế của các công ty con chưa niêm yết như BNSF/BHE.</td></tr><tr><td><strong>Bảo hiểm &amp; Nguồn vốn Float Chi phí Âm (Combined Ratio)</strong></td><td>Lãi HĐ Q3 $12,705B (-6% YoY) do GEICO dịu lại | Float &gt;$170B chi phí âm</td><td>Combined Ratio dưới 95% giúp Berkshire huy động hàng trăm tỷ USD vốn float với chi phí âm thay vì đi vay</td><td class="text-pos">Kỷ luật định phí của Ajit Jain giữ nguồn float cực kỳ ổn định dù biên lợi nhuận GEICO điều chỉnh nhẹ từ đỉnh chu kỳ 2024 - 2025.</td></tr><tr><td><strong>Pháo đài Tiền mặt / T-bills &amp; Độ nhạy Lãi suất Fed</strong></td><td>Tiền &amp; T-bills $377,43B | Tổng nợ $130,78B (Tiền ròng +$246,65B)</td><td>Mỗi 100 bps thay đổi của lợi suất T-bills ngắn hạn tác động trực tiếp ~$3,5B - $3,7B thu nhập lãi trước thuế hàng năm</td><td class="text-warn">Lượng T-bills khổng lồ tạo ra thu nhập phi rủi ro hơn $14B - $15B/năm, nhưng sẽ giảm dần nếu Fed tiếp tục chu kỳ hạ lãi suất sâu về 2,5% - 3,0%.</td></tr><tr><td><strong>Lợi nhuận Hoạt động Lặp lại vs. Lãi/Lỗ Đầu tư GAAP</strong></td><td>P/E Trailing 15,69x vs. Forward P/E 24,58x | FCF TTM $52,47B</td><td>Chỉ đánh giá hiệu quả vận hành qua Operating Earnings (Q3 $12,705B) và FCF ($52,47B), bỏ qua biến động MTM</td><td class="text-warn">Sự chênh lệch giữa Trailing P/E 15,69x và Forward P/E 24,58x phản ánh rõ phần lãi chứng khoán chưa thực hiện trong 12 tháng qua.</td></tr><tr><td><strong>Hiệu quả Tái đầu tư Toàn hệ sinh thái (BNSF, BHE, M&amp;A)</strong></td><td>Mua Taylor Morrison trong Q3/26 | CapEx BHE lưới điện &amp; hạ tầng</td><td>Khả năng triển khai $377B tiền mặt vào các thương vụ thâu tóm trọn gói (whole-company acquisitions) tỷ suất sinh lời &gt;10%</td><td class="text-pos">Thâu tóm Taylor Morrison cho thấy Greg Abel tiếp tục hướng vào các doanh nghiệp dòng tiền thực tại Mỹ, nhưng quy mô $1,19T khiến từng thương vụ nhỏ khó kéo nhanh ROE.</td></tr><tr><td><strong>Rủi ro Kế nhiệm Hậu Warren Buffett &amp; Tập trung Danh mục</strong></td><td>Greg Abel (CEO), Ajit Jain (Insurance), Charles Chang (CFO)</td><td>Duy trì văn hóa phân quyền tuyệt đối cho các CEO công ty con và kỷ luật phân bổ vốn tập trung tại Omaha</td><td class="text-pos">Chuyển giao quản trị diễn ra mượt mà nhờ quá trình chuẩn bị nhiều năm, song vẫn cần thời gian để thị trường xác nhận kỷ luật chọn cổ phiếu của bộ máy hậu Buffett.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Berkshire Hathaway là hình mẫu chuẩn mực nhất thế giới của Tập đoàn Đầu tư &amp; Bảo hiểm Đa ngành (Insurance Float Conglomerate). Khác với các quỹ đầu tư hay HoldCo thông thường vốn phải đi vay ngân hàng hoặc phát hành trái phiếu chịu lãi (như SoftBank hay Brookfield), Berkshire lấy khối nghiệp vụ bảo hiểm (GEICO, Berkshire Hathaway Primary Group, General Re) làm &#x27;cỗ máy hút vốn chi phí âm&#x27; (Float &gt;$170 tỷ). Khi Combined Ratio dưới 100%, Berkshire thực chất được khách hàng trả tiền để giữ và đầu tư hàng trăm tỷ USD dài hạn. Dòng tiền đó được chuyển hóa thành hai lớp tài sản: (1) Các doanh nghiệp vận hành sở hữu 100% có tài sản thực vững chắc tại Mỹ (BNSF Railway, Berkshire Hathaway Energy, Manufacturing/Service/Retailing, Taylor Morrison) tạo dòng tiền tự do FCF $52,47 tỷ/năm, và (2) Kho dự trữ $377,43 tỷ T-bills + danh mục cổ phiếu blue-chip thanh khoản cao. Ở mức $560,72 (P/B thực ~1,56x), Berkshire không còn rẻ sâu như thời điểm P/B 1,1x - 1,2x, nhưng đóng vai trò tài sản bảo toàn sức mua và hưởng lợi trực tiếp nếu xảy ra hoảng loạn tín dụng nhờ hỏa lực tiền mặt không đối thủ.</p>
+      </section>
+
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bức tranh Tài chính Q3/2026, Dòng chảy Sankey &amp; Bóc tách Mảng Kinh doanh</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Bảo hiểm &amp; Nguồn vốn Float (GEICO, Gen Re, BH Reinsurance)</strong></td><td>Động cơ Float &gt;$170B &amp; Thu nhập đầu tư</td><td><strong>31,0%</strong></td><td class="">Bảo hiểm Q3 dịu nhẹ (-6% tổng HĐ)</td><td>Chi phí float âm + Lãi T-bills $377B</td><td>Trái tim tài chính dưới quyền Ajit Jain: tạo ra dòng vốn chi phí âm nuôi toàn bộ tập đoàn và hưởng lợi trực tiếp từ lợi suất trái phiếu Kho bạc.</td></tr><tr><td><strong>Đường sắt (BNSF) &amp; Năng lượng Hạ tầng (BHE)</strong></td><td>Tài sản thực &amp; Độc quyền tự nhiên</td><td><strong>24,0%</strong></td><td class="">Ổn định ~4% - 6%/năm</td><td>CapEx cao, dòng tiền điều tiết ổn định</td><td>Greg Abel am hiểu sâu sắc nhất mảng BHE; hai trụ cột này cung cấp điểm tựa tài sản hữu hình và che chắn lạm phát dài hạn.</td></tr><tr><td><strong>Sản xuất Công nghiệp, Dịch vụ &amp; Bán lẻ (MSR + Taylor Morrison)</strong></td><td>Precision Castparts, Lubrizol, Marmon, Dairy Queen, Taylor Morrison</td><td><strong>45,0%</strong></td><td class="">Tăng trưởng theo GDP Mỹ + M&amp;A mới</td><td>Tạo phần lớn FCF $52,47B/năm</td><td>Hệ sinh thái hơn 60 công ty con đóng góp dòng tiền mặt đều đặn hàng tuần về trụ sở Omaha để tái phân bổ.</td></tr></tbody>
+          </table>
+        </div>
+        <ul><li><strong>Tổng Thu nhập Hoạt động &amp; Chi phí Vận hành:</strong> Tổng thu nhập TTM đạt <strong>$395,36B</strong>; chi phí hoạt động (OpEx) và dự phòng rủi ro hấp thụ khoảng <strong>$290,19B</strong>.</li><li><strong>Đòn bẩy Chi phí Hoạt động &amp; EBIT:</strong> Chi phí vận hành (R&amp;D, SG&amp;A) ước tính <strong>$290,19B</strong>, đưa EBIT hoạt động đạt <strong>$105,17B</strong> (biên hoạt động <strong>26,6%</strong>).</li><li><strong>Lợi nhuận Ròng &amp; Chuyển hóa Tiền mặt:</strong> Lợi nhuận ròng GAAP TTM đạt <strong>$77,08B</strong> (biên ròng <strong>19,5%</strong>); Dòng tiền Tự do (FCF) TTM đạt <strong>$52,47B</strong> (biên FCF <strong>13,3%</strong>).</li></ul>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ Dòng chảy Tài chính 01 (Chuẩn NVDA Sankey)</div>
+              <h4 class="diagram-title">Dòng chảy Sankey Báo cáo Thu nhập Hợp nhất BRKb: Doanh thu -&gt; Lợi nhuận -&gt; FCF (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-sankey','brkb-sankey.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-sankey','brkb-sankey.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-sankey"></div>
+        </div>
+        <h3>Phân bổ Địa lý &amp; Động lực Khu vực</h3><div class="geo-grid"><div class="geo-card"><div class="geo-reg">Hoa Kỳ (Thị trường cốt lõi: Bảo hiểm, BNSF, BHE, MSR, Taylor Morrison) <strong>86,0%</strong></div><div class="geo-val">Gần như toàn bộ tài sản hạ tầng, T-bills và doanh thu bán lẻ</div><div class="geo-trend">Hưởng lợi trực tiếp từ khả năng chống chịu của nền kinh tế Mỹ và đầu tư hạ tầng nội địa.</div></div><div class="geo-card"><div class="geo-reg">Quốc tế (5 Nhà thương mại Nhật Bản, BYD phần còn lại, Bảo hiểm toàn cầu) <strong>14,0%</strong></div><div class="geo-val">Các khoản đầu tư cổ tức cao tại Nhật Bản (Itochu, Marubeni, Mitsubishi, Mitsui, Sumitomo) &amp; tái bảo hiểm toàn cầu</div><div class="geo-trend">Tài trợ bằng trái phiếu JPY lãi suất cực thấp để hưởng cổ tức JPY cao (~4% - 5%), mở rộng dấu ấn ngoài Mỹ an toàn tỷ giá.</div></div></div>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>15,7x / 24,6x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>-2,0x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>0,00x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>10,6%</strong><span>ROA: 5,2%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$377,43B</strong><span>Nợ: $130,78B</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>17,1%</strong><span>Current Ratio: 2,62x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Tại Q3/2026 (30/09/2026), Berkshire Hathaway sở hữu &#x27;bộ xương&#x27; bảng cân đối kế toán vững chắc nhất lịch sử doanh nghiệp niêm yết toàn cầu: tổng tiền mặt và T-bills hợp nhất đạt $377,43 tỷ (so với vốn chủ sở hữu $761,37 tỷ và tổng nợ vay hợp nhất chỉ $130,78 tỷ). Điểm đặc biệt quan trọng cần kiểm toán kỹ là tỷ lệ D/E hợp nhất chỉ 17,13%, trong đó phần lớn khối nợ $130,78 tỷ nằm tại các công ty con hạ tầng điều tiết (BHE và BNSF) dưới dạng nợ phi truy đòi vào công ty mẹ Omaha. Lưu ý khắc phục lỗi kỹ thuật trên dữ liệu yfinance: chỉ số price_to_book hiện 0,001x và enterprise_value hiện -$243,59 tỷ là do sự khác biệt giữa số lượng cổ phiếu Class B lưu hành (1.403,81 triệu) với tổng số cổ phiếu quy đổi cả Class A + Class B (2.124,52 triệu cổ phần B quy đổi cho vốn hóa $1.191,26 tỷ); trên thực tế P/B của BRK-B là $1.191,26B / $761,37B = 1,56x.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Doanh thu TTM đạt $395,36 tỷ (+11,2% YoY), trong đó riêng Q3/2026 ghi nhận $117,59 tỷ doanh thu và $28,51 tỷ lợi nhuận hoạt động GAAP ($22,11 tỷ lãi ròng GAAP). Tuy nhiên theo chuẩn Benjamin Graham, nhà đầu tư bắt buộc phải bóc tách khoản lãi/lỗ chưa thực hiện từ biến động thị giá danh mục cổ phiếu ra khỏi lợi nhuận lặp lại: Operating Earnings cốt lõi trong Q3/2026 thực chất đạt $12,705 tỷ (-6% YoY) do chu kỳ lợi nhuận mảng bảo hiểm GEICO dịu lại và chi phí khắc phục sự cố cháy rừng/pháp lý tiềm ẩn ở BHE. Dòng tiền từ hoạt động kinh doanh OCF đạt $45,11 tỷ và FCF đạt $52,47 tỷ, xác nhận chất lượng dòng tiền thực sự hoàn toàn vượt trội và hoàn toàn sạch sẽ, không phụ thuộc đòn bẩy.</p>
+          </div>
+        </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>41,8%</strong> · Hàng tồn kho / Doanh thu: <strong>N/A (mô hình dịch vụ/tài sản nhẹ)</strong> · Cường độ CapEx / OCF: <strong>44,9%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>55%</strong>.</div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Mô hình định giá P/E x Operating Earnings và DCF 5 năm của Berkshire nhạy cảm nhất với 3 biến số vĩ mô: (1) Lãi suất trái phiếu Kho bạc Mỹ kỳ hạn ngắn (quyết định dòng thu nhập lãi ~$14 tỷ - $15 tỷ/năm trên kho $377,43 tỷ tiền &amp; T-bills); (2) Khả năng giải ngân kho tiền mặt này vào một thương vụ M&amp;A quy mô lớn ($50B - $100B+) khi thị trường sụp đổ hoặc tiếp tục mua lại cổ phiếu quỹ như mức $9,6 tỷ ở Q3; và (3) Biên lợi nhuận bảo hiểm (Combined Ratio) của GEICO trước cạnh tranh từ Progressive và rủi ro thiên tai bão lớn.
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>$98,88B</td><td>N/A</td><td>$16,00B (16,2%)</td><td class="text-pos">$12,37B</td><td>$10,09B / -$4,86B</td><td>$5,23B</td></tr><tr><td><strong>09/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / N/A</td><td>N/A</td></tr><tr><td><strong>12/2025</strong></td><td>$111,44B</td><td>N/A</td><td>$25,75B (23,1%)</td><td class="text-pos">$19,20B</td><td>$11,19B / -$6,20B</td><td>$4,99B</td></tr><tr><td><strong>03/2026</strong></td><td>$92,07B</td><td>N/A</td><td>$13,62B (14,8%)</td><td class="text-pos">$10,11B</td><td>$10,44B / -$4,99B</td><td>$5,45B</td></tr><tr><td><strong>06/2026</strong></td><td>$117,89B</td><td>N/A</td><td>$33,40B (28,3%)</td><td class="text-pos">$25,67B</td><td>$11,21B / -$5,64B</td><td>$5,57B</td></tr><tr><td><strong>09/2026</strong></td><td>$117,59B</td><td>N/A</td><td>$28,50B (24,2%)</td><td class="text-pos">$22,11B</td><td>$12,26B / -$5,51B</td><td>$6,75B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','brkb-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','brkb-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','brkb-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','brkb-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$234,12B</td><td>-$26,15B</td><td>-$22,76B</td><td>$21,89B</td><td>$35,81B / $122,74B</td><td>$473,42B</td></tr><tr><td><strong>FY 2023</strong></td><td>$439,34B</td><td>$125,17B</td><td>$96,22B</td><td>$29,79B</td><td>$38,02B / $128,27B</td><td>$561,27B</td></tr><tr><td><strong>FY 2024</strong></td><td>$424,23B</td><td>$115,58B</td><td>$89,00B</td><td>$11,62B</td><td>$47,73B / $124,76B</td><td>$649,37B</td></tr><tr><td><strong>FY 2025</strong></td><td>$410,52B</td><td>$87,53B</td><td>$66,97B</td><td>$25,04B</td><td>$51,88B / $129,08B</td><td>$717,42B</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','brkb-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','brkb-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">07/11/2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>Công bố KQKD Q3/2026: Lãi HĐ $12,705B, Tiền mặt $377,43B &amp; Buyback $9,6B</h4><p>Berkshire chi $9,6 tỷ mua lại cổ phiếu quỹ ngay trong quý và tiếp tục giải ngân sang tháng 10, đồng thời giữ pháo đài thanh khoản $377,43 tỷ T-bills/tiền mặt.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Greg Abel chứng minh sẵn sàng hành động quyết liệt khi giá cổ phiếu nằm dưới ước tính giá trị nội tại.</div></div><div class="event-card event-pos"><div class="event-meta"><span class="event-date">Q3/2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>Thâu tóm trọn gói hãng xây nhà Mỹ Taylor Morrison</h4><p>Tận dụng lợi thế bảng cân đối để bổ sung tài sản bất động sản dân dụng tạo dòng tiền thực vào hệ sinh thái Clayton Homes và vật liệu xây dựng sẵn có.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Mở rộng dấu ấn ngành nhà ở Mỹ trong chu kỳ lãi suất thế chấp bắt đầu hạ nhiệt.</div></div><div class="event-card event-pos"><div class="event-meta"><span class="event-date">2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>Năm vận hành trọn vẹn đầu tiên của bộ máy Greg Abel - Ajit Jain - Charles Chang</h4><p>Bộ máy quản trị hậu Buffett duy trì đầy đủ kỷ luật không chia cổ tức, phân quyền công ty con và tích trữ thanh khoản cao kỷ lục.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Xóa tan nỗi lo đứt gãy văn hóa phân bổ vốn sau khi Warren Buffett chuyển giao quyền điều hành.</div></div>
+        </div>
+        <div class="f13-grid"><div class="f13-card"><h4>Hướng dẫn &amp; Giọng điệu Ban Lãnh đạo (Báo cáo Q3/2026 (Ngày 07/11/2026 - CEO Greg Abel &amp; CFO Charles Chang))</h4><p><strong>Guidance:</strong> Berkshire không đưa ra dự phóng EPS/doanh thu theo quý truyền thống; trọng tâm định hướng của Greg Abel là duy trì thanh khoản pháo đài ($377,43B), bảo toàn kỷ luật định phí bảo hiểm dưới 100% Combined Ratio và linh hoạt mua lại cổ phiếu quỹ bất kỳ khi nào giá thấp hơn ước tính giá trị nội tại bảo thủ.</p><p><strong>Thái độ điều hành:</strong> Cẩn trọng, kỷ luật và thực dụng tuyệt đối kiểu Omaha: ưu tiên chất lượng dòng tiền hoạt động thực ($12,705B Q3) hơn biến động thị giá ngắn hạn trên sàn.</p></div><div class="f13-card f13-warn"><h4>Trọng tâm Tranh luận với Giới Phân tích Phố Wall</h4><ul><li>Khi nào Berkshire sẽ triển khai quy mô lớn ($50B - $100B+) từ kho tiền $377,43B T-bills thay vì chỉ mua lại cổ phiếu quỹ và thâu tóm vừa như Taylor Morrison?</li><li>Mức giảm -6% YoY của Operating Earnings Q3 ($12,705B) do GEICO dịu lại có đánh dấu đỉnh chu kỳ biên lợi nhuận bảo hiểm xe hơi 2024 - 2026 hay chỉ là biến động theo quý?</li><li>Tác động của kịch bản Fed tiếp tục cắt giảm lãi suất trong 2027 lên thu nhập lãi từ kho trái phiếu Kho bạc ngắn hạn khổng lồ.</li></ul></div></div>
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-12T00:42:06</strong> (24/7 Wall St.): Warren Buffett Once Handed Rose Blumkin a $55 Million Check for 90% of Nebraska Furniture Mart With No Audit. She Had Started It With $500. At 95 She Quit, Then Opened a Rival Store Next Door. At 99 She Signed a Non-Compete, and Buffett Said That Belonged in the Guinness Book</li><li><strong>2026-12-11T23:14:00</strong> (Barrons.com): Warren Buffett’s Greatest Gift</li><li><strong>2026-12-11T22:38:07</strong> (My First Million): Warren Buffett Broke Every Health Rule and Made It to 96</li><li><strong>2026-12-11T21:38:00</strong> (Barrons.com): The AI Race Needs Cash, and Berkshire Has $350 Billion. Will Greg Abel Make a Move?</li><li><strong>2026-12-11T20:53:00</strong> (Zacks): Berkshire Hathaway&#x27;s Stock: Buy or Sell?</li></ul>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào đa tầng gần như bất khả xâm phạm: (1) Quy mô Float bảo hiểm chi phí âm khổng lồ cho phép đầu tư dài hạn mà không bao giờ đối mặt rủi ro giải chấp (margin call); (2) Mạng lưới đường sắt BNSF và hạ tầng lưới điện Berkshire Hathaway Energy (BHE) là các độc quyền tự nhiên có chi phí thay thế không thể tái lập tại Bắc Mỹ; và (3) Uy tín &#x27;người mua cuối cùng&#x27; (buyer of choice) giúp các gia đình sáng lập doanh nghiệp lớn (như các thương vụ thâu tóm gần đây kể cả Taylor Morrison) muốn bán đứt cho Berkshire với mức giá kỷ luật thay vì bán cho quỹ Private Equity đòn bẩy cao.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Thuộc nhóm Trụ cột Vững chắc (Stalwart) quy mô khổng lồ $1,191 nghìn tỷ. Định luật quy mô lớn (Law of Large Numbers) khiến Berkshire không thể tăng trưởng 20%/năm như thập kỷ 1980 - 2000; tốc độ tăng trưởng giá trị nội tại bền vững thực tế nằm quanh 7% - 10%/năm (tổng hợp từ tái đầu tư lợi nhuận BNSF/BHE/Manufacturing + mua lại cổ phiếu quỹ + lãi T-bills). Trả giá quá 1,7x - 1,8x Book Value cho nhóm Stalwart sẽ làm thu hẹp biên an toàn.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>Đội ngũ lãnh đạo mới tại Omaha vận hành cực kỳ thực dụng và minh bạch: CEO Greg Abel (63 tuổi) xuất thân từ điều hành năng lượng và các công ty phi bảo hiểm, nổi tiếng với sự am hiểu sâu sắc đến từng nhà máy, mạng lưới đường sắt và kỷ luật vốn; Phó Chủ tịch Ajit Jain (73 tuổi) là bộ não bảo hiểm tái định phí xuất sắc nhất ngành; CFO Charles Chang (56 tuổi) kế thừa chuẩn mực kế toán bảo thủ tuyệt đối. Việc đẩy mạnh mua lại cổ phiếu $9,6 tỷ ngay trong Q3/2026 chứng tỏ ban lãnh đạo mới tiếp thu trọn vẹn triết lý tạo giá trị trên mỗi cổ phần.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Beta thống kê chỉ 0,549 và lượng tiền ròng dương +$246,65 tỷ biến Berkshire thành công cụ phòng hộ tự nhiên chống lại kịch bản thắt chặt tín dụng và suy thoái của Ray Dalio. Trong khi các doanh nghiệp dùng đòn bẩy bị bóp nghẹt bởi Spread tín dụng phình to, Berkshire chính là đơn vị đi cấp thanh khoản lãi suất cao (như thời 2008 - 2011). Ngược lại, trong một thị trường &#x27;risk-on&#x27; hưng phấn mạnh với Fed cắt lãi suất sâu về 2%, cổ phiếu BRK-B thường tăng chậm hơn nhóm công nghệ tăng trưởng cao và thu nhập lãi T-bills bị thu hẹp.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Đây là cổ phiếu mang lại &#x27;khả năng ngủ ngon&#x27; cao bậc nhất trên thị trường chứng khoán toàn cầu. Không chia cổ tức để tránh rò rỉ thuế kép, giữ tỷ lệ đòn bẩy công ty mẹ gần bằng 0 và sẵn sàng ngồi trên $377B tiền mặt chờ cơ hội thập kỷ thay vì ép mình giải ngân khi định giá đắt đỏ là biểu hiện đỉnh cao của nghệ thuật sinh tồn dài hạn.
+        </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Các Công ty Đầu tư)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>BRKb (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Berkshire Hathaway Inc. (Class</span></td><td>$1,19T</td><td>24,6x</td><td>-2,0x</td><td>26,6%</td><td>26,6%</td><td>11,2%</td><td>10,6%</td><td><strong>8,4/10</strong></td></tr><tr><td><strong>BN</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Brookfield Corporation</span></td><td>$92,64B</td><td>11,5x</td><td>14,9x</td><td>32,5%</td><td>27,5%</td><td>13,1%</td><td>3,2%</td><td><strong>7,6/10</strong></td></tr><tr><td><strong>INVEb</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Investor AB (Class B)</span></td><td>$113,93B</td><td>25,8x</td><td>6,0x</td><td>87,6%</td><td>78,9%</td><td>-60,8%</td><td>21,5%</td><td><strong>8,3/10</strong></td></tr><tr><td><strong>JPM</strong><br/><span style='font-size:11.5px;color:var(--muted);'>JPMorgan Chase &amp; Co.</span></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>8,0/10</strong></td></tr><tr><td><strong>9984</strong><br/><span style='font-size:11.5px;color:var(--muted);'>SoftBank Group Corp.</span></td><td>$18,91T</td><td>11,2x</td><td>105,9x</td><td>51,3%</td><td>-6,3%</td><td>15,6%</td><td>9,8%</td><td><strong>5,9/10</strong></td></tr><tr><td><strong>PRX</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Prosus N.V.</span></td><td>$70,76B</td><td>7,7x</td><td>135,3x</td><td>45,4%</td><td>-0,4%</td><td>58,6%</td><td>17,8%</td><td><strong>7,4/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','brkb-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','brkb-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
+        <p>Ban lãnh đạo cấp cao hậu chuyển giao gồm CEO Greg Abel (63 tuổi), Phó Chủ tịch Bảo hiểm Ajit Jain (73 tuổi) và CFO Charles Chang (56 tuổi) tiếp tục duy trì cấu trúc quản trị phi tập trung nổi tiếng với chi phí văn phòng chính siêu gọn tại Omaha. Cổ phiếu Class A có quyền biểu quyết gấp 10.000 lần Class B giúp gia đình Buffett và các tổ chức văn hóa quỹ từ thiện kiểm soát định hướng dài hạn, bảo vệ Berkshire khỏi áp lực ngắn hạn hay các nhà đầu tư chủ động muốn xé lẻ tập đoàn.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. Gregory Edward Abel</strong></td><td>CEO, President &amp; Director</td><td>63</td><td>$22,0M</td></tr><tr><td><strong>Mr. Marc David Hamburg</strong></td><td>Executive Officer</td><td>75</td><td>$4,3M</td></tr><tr><td><strong>Mr. Ajit  Jain</strong></td><td>Vice Chairman of Insurance Operations &amp; Director</td><td>73</td><td>$22,0M</td></tr><tr><td><strong>Mr. Charles C. Chang</strong></td><td>Senior VP &amp; CFO</td><td>56</td><td>N/A</td></tr><tr><td><strong>Mr. Daniel Jerome Jaksich</strong></td><td>VP, Controller &amp; Principal Accounting Officer</td><td>N/A</td><td>N/A</td></tr><tr><td><strong>Mr. Michael J. O&#x27;Sullivan J.D.</strong></td><td>Senior VP &amp; General Counsel</td><td>59</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Không chia cổ tức tiền mặt (0% yield) để tối ưu hóa thuế và lãi kép nội bộ; trong Q3/2026 đã mua lại $9,6 tỷ cổ phiếu quỹ và tiếp tục mua trong tháng 10/2026.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Tỷ lệ phát hành cổ phiếu thưởng (SBC) gần bằng 0%; lượng cổ phiếu quy đổi thực chất giảm ròng đều đặn qua các đợt buyback quy mô tỷ USD.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Nội bộ và gia đình Buffett nắm quyền kiểm soát biểu quyết dài hạn thông qua cổ phiếu Class A; công ty mẹ không phát hành thêm cổ phần gây pha loãng.</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Cấu trúc hai hạng cổ phiếu Class A (10.000 quyền biểu quyết/CP) và Class B (1 quyền biểu quyết/CP) giúp bảo toàn chiến lược dài hạn hàng thập kỷ trước áp lực quỹ đầu cơ ngắn hạn.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Rủi ro chu kỳ giảm lãi suất T-bills làm thu hẹp thu nhập lãi trên kho $377B</strong></td><td>Vĩ mô &amp; Lãi suất</td><td class="text-warn"><strong>4/5 · 3/5</strong> (Điểm 12)</td><td>Mỗi 1% cắt giảm lãi suất ngắn hạn làm thu nhập lãi trước thuế giảm ~$3,5 tỷ - $3,7 tỷ/năm.</td><td>Nếu lãi suất giảm do suy thoái kinh tế, thị trường cổ phiếu rẻ đi sẽ mở ra cơ hội giải ngân kho tiền mặt này với tỷ suất sinh lời cao hơn nhiều.</td></tr><tr><td><strong>#2 Tổn thất bảo hiểm thiên tai cực đoan &amp; vụ kiện cháy rừng tại BHE</strong></td><td>Vận hành &amp; Pháp lý</td><td class="text-warn"><strong>3/5 · 3/5</strong> (Điểm 9)</td><td>Siêu bão lớn tại Mỹ hoặc các phán quyết bồi thường cháy rừng tại PacifiCorp (BHE) có thể ăn mòn lợi nhuận quý.</td><td>Quỹ vốn chủ sở hữu $761,37 tỷ và kỷ luật định phí tái bảo hiểm hàng năm của Ajit Jain giúp hấp thụ mọi cú sốc đơn lẻ.</td></tr><tr><td><strong>#3 Biên GEICO bình thường hóa &amp; Cạnh tranh từ Progressive</strong></td><td>Cạnh tranh Ngành</td><td class="text-pos"><strong>3/5 · 2/5</strong> (Điểm 6)</td><td>Biên lợi nhuận bảo hiểm ô tô đang rút khỏi đỉnh 2024 - 2025, góp phần kéo lợi nhuận HĐ Q3 giảm -6% YoY.</td><td>GEICO đã nâng cấp hệ thống định giá telematics và vẫn duy trì cấu trúc chi phí hoạt động (expense ratio) thấp nhất ngành.</td></tr><tr><td><strong>#4 Định luật Quy mô Lớn &amp; Tái đầu tư Hậu Buffett</strong></td><td>Phân bổ Vốn</td><td class="text-warn"><strong>4/5 · 3/5</strong> (Điểm 12)</td><td>Quy mô vốn hóa $1,19T khiến rất ít thương vụ đủ sức tác động rõ rệt lên tăng trưởng ROE (hiện 10,57%).</td><td>Đẩy mạnh buyback ($9,6B Q3) và tập trung các thương vụ hạ tầng/nhà ở có độ chắc chắn cao dưới tay Greg Abel.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','brkb-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','brkb-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Nền tảng cổ đông tổ chức và gia đình siêu dài hạn cực kỳ ổn định; công ty tự thân đã là &#x27;cổ đông mua ròng lớn nhất&#x27; với $9,6 tỷ buyback trong Q3/2026</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">64,9% lượng cổ phiếu Class B trôi nổi (Quỹ chỉ số Vanguard, BlackRock, State Street &amp; các quỹ giá trị)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">Gia đình Buffett &amp; Nội bộ giữ phần lớn quyền biểu quyết Class A (cộng các tổ chức dài hạn)</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Vanguard Group và BlackRock dẫn đầu khối tổ chức ở nhóm Class B, bên cạnh các quỹ giá trị hàng đầu như Bill &amp; Melinda Gates Foundation Trust và Gardner Russo &amp; Quinn.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge pos">Tích lũy Ổn định / Buyback Mạnh</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>8,76%</strong></td><td>122,98M cp</td><td>$68,96B</td><td class="text-pos">+1,49% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>8,48%</strong></td><td>119,02M cp</td><td>$66,73B</td><td class="text-pos">+0,55% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>5,51%</strong></td><td>77,28M cp</td><td>$43,33B</td><td class="text-pos">+2,02% (2026-09-30)</td></tr><tr><td><strong>Geode Capital Management, LLC</strong></td><td><strong>3,04%</strong></td><td>42,63M cp</td><td>$23,90B</td><td class="text-pos">+2,66% (2026-09-30)</td></tr><tr><td><strong>Morgan Stanley</strong></td><td><strong>1,96%</strong></td><td>27,49M cp</td><td>$15,42B</td><td class="text-pos">+3,10% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>1,74%</strong></td><td>24,40M cp</td><td>$13,68B</td><td class="text-pos">+0,07% (2026-09-30)</td></tr><tr><td><strong>Northern Trust Corporation</strong></td><td><strong>1,11%</strong></td><td>15,58M cp</td><td>$8,74B</td><td class="text-pos">+0,91% (2026-09-30)</td></tr><tr><td><strong>JPMORGAN CHASE &amp; CO</strong></td><td><strong>1,00%</strong></td><td>14,03M cp</td><td>$7,87B</td><td class="text-pos">+8,12% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','brkb-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','brkb-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 4,03% (56,58M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard 500 Index Fund:</strong> 3,48% (48,85M cp)</li><li><strong>iShares Trust-iShares Core S&amp;P 500 ETF:</strong> 1,77% (24,86M cp)</li><li><strong>Fidelity Concord Street Trust-Fidelity 500 Index Fund:</strong> 1,73% (24,25M cp)</li><li><strong>SPDR S&amp;P 500 ETF TRUST-State Street SPDR S&amp;P 500 ETF Trust:</strong> 1,63% (22,85M cp)</li><li>Trong Q3/2026, chính Berkshire Hathaway là người mua ròng quyết liệt nhất cổ phiếu của mình khi chi $9,6 tỷ mua lại cổ phiếu quỹ (tiếp tục giải ngân thêm trong tháng 10/2026).</li><li>Danh mục đầu tư cổ phiếu do Berkshire nắm giữ ghi nhận bán ròng rất nhẹ ($426 triệu trong Q3), phản ánh tâm thế thận trọng của Greg Abel trước định giá S&amp;P 500 cao.</li><li>Các quỹ giá trị dài hạn và quỹ chỉ số lõi S&amp;P 500 giữ ổn định tỷ trọng BRK-B (tỷ trọng hàng đầu trong nhóm Tài chính) như mỏ neo phòng thủ cho danh mục.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Việc ban lãnh đạo kích hoạt $9,6 tỷ buyback trong Q3/2026 là tín hiệu nội bộ đáng tin cậy nhất xác nhận mức giá quanh $520 - $560 không bị định giá quá cao so với giá trị các tài sản ngầm.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>9. Định giá Tương lai 2026-2030, Định giá Ngược, Stress Test 3 Lớp &amp; Mô phỏng DCF</h2>
+        <p>Kết hợp định giá P/B thực chất (Adjusted Book Value + Giá trị tài sản BNSF/GEICO cao hơn giá sổ sách) đối chiếu với mô hình Chuẩn hóa Hoạt động (Doanh thu nền $395,36B, tăng trưởng 5,5%/năm, biên EBIT chuẩn hóa gộp lãi T-bills 22,5%, thuế 21%, P/E mục tiêu 17,5x; hệ thống tính tự động đặt net_cash = 0 do cấu trúc tài chính/float bảo hiểm tránh tính trùng tiền mặt).</p>
+        
+        <h3>9.1. Dự phóng Kịch bản Cơ sở 5 Năm (FY2026E - FY2030E)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ tiêu Dự phóng (USD / USD)</th><th>FY2026E</th><th>FY2027E</th><th>FY2028E</th><th>FY2029E</th><th>FY2030E</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu Hợp nhất</strong></td><td>$395,36B</td><td><strong>$414,97B</strong></td><td>$433,31B</td><td>$450,12B</td><td><strong>$465,40B</strong></td></tr>
+              <tr><td><strong>Tăng trưởng Doanh thu</strong></td><td class="text-pos">+5,5%</td><td class="text-pos">+5,0%</td><td class="text-pos">+4,4%</td><td class="text-pos">+3,9%</td><td class="text-pos">+3,4%</td></tr>
+              <tr><td><strong>Biên EBIT Dự phóng</strong></td><td>22,5%</td><td>22,5%</td><td>22,5%</td><td>22,5%</td><td>22,5%</td></tr>
+              <tr><td><strong>Lợi nhuận Ròng (NOPAT / Chuẩn hóa)</strong></td><td>$70,28B</td><td><strong>$73,76B</strong></td><td>$77,02B</td><td>$80,01B</td><td><strong>$82,73B</strong></td></tr>
+              <tr><td><strong>Số Cổ phiếu Pha loãng Ước tính</strong></td><td>2,12B</td><td>2,09B</td><td>2,06B</td><td>2,03B</td><td>2,00B</td></tr>
+              <tr class="row-highlight"><td>EPS Dự phóng (USD)</td><td><strong>$33,08</strong></td><td><strong>$35,25</strong></td><td><strong>$37,37</strong></td><td><strong>$39,41</strong></td><td><strong>$41,36</strong></td></tr>
+              <tr><td><strong>Dòng tiền Tự do (FCF / cp)</strong></td><td>$29,77</td><td>$31,72</td><td>$33,63</td><td>$35,47</td><td>$37,23</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>9.2. Phân bổ 3 Kịch bản Xác suất &amp; Định giá Ngược đến Năm 2030</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kịch bản (Trọng số)</th><th>EPS FY27E</th><th>P/E 12T</th><th>Mục tiêu 12 Tháng</th><th>LN Ròng 2030E</th><th>Giá cuối 2030E</th><th>Giá trị Hợp lý Hôm nay (Chiết khấu 10%/năm)</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Bear (25%)</strong></td><td>$28,90</td><td>16,4x</td><td class="text-neg"><strong>$475,00 (-15,3%)</strong></td><td>$51,29B</td><td>$542,51</td><td class="text-neg"><strong>$370,54 (-33,9%)</strong></td></tr><tr class="row-highlight"><td><strong>Base (50%)</strong></td><td>$35,25</td><td>17,4x</td><td class="text-pos"><strong>$615,00 (+9,7%)</strong></td><td>$82,73B</td><td>$763,49</td><td class="text-neg"><strong>$521,47 (-7,0%)</strong></td></tr><tr><td><strong>Bull (25%)</strong></td><td>$41,59</td><td>17,2x</td><td class="text-pos"><strong>$715,00 (+27,5%)</strong></td><td>$114,16B</td><td>$958,65</td><td class="text-pos"><strong>$654,77 (+16,8%)</strong></td></tr><tr><td><strong>Kỳ vọng Xác suất (100%)</strong></td><td>-</td><td>-</td><td class="text-pos"><strong>$605,00 (+7,9%)</strong></td><td>$82,73B</td><td>-</td><td class="text-neg"><strong>$517,07 (-7,8%)</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Góc nhìn Định giá Ngược tại $560,72:</strong> Để đạt tỷ suất sinh lời 10%/năm tới cuối 2030 (giá cần đạt <strong>$820,95</strong> tại P/E cuối kỳ <strong>16,1x</strong>), thị giá hiện tại đang ngầm định EPS năm 2030 ở mức <strong>$50,99</strong> (tương đương <strong>$101,98B</strong> lợi nhuận ròng, so với Base Case <strong>$82,73B</strong>). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +23% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Định giá Tương lai 2026-2030</div>
+              <h4 class="diagram-title">Quỹ đạo Giá 2026-2030 &amp; Thác Kiểm tra Sức chịu đựng 3 Lớp (BRKb)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-future-val','brkb-future-valuation.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-future-val','brkb-future-valuation.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-future-val"></div>
+        </div>
+    
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="1186.1" step="0.1" value="395.36" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="395.36" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="22.5" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="22.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="21.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="21.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="17.5" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="17.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="5.5" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="5.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="8.2" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="8.2" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="2.8" /><input type="number" class="sim-num" id="num-term" step="0.1" value="2.8" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="1062.3" max="3186.8" step="1" value="2124.5" /><input type="number" class="sim-num" id="num-sh" step="1" value="2124.5" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng 0,00B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Chuẩn hóa (Fed hạ lãi nhẹ, Operating Earnings $52B/năm)</strong></td><td>Doanh thu nền $395,4B, biên EBIT gộp lãi T-bills 22,5%, P/B hợp lý 1,60x.</td><td><strong>22,5%</strong></td><td><strong>$615,00</strong></td><td class="text-pos">+9,7%</td><td>Vững tuyệt đối với +$246,65B tiền ròng hợp nhất và buyback bảo vệ vùng giá dưới $550.</td></tr><tr><td><strong>Tầng 2 - Lãi suất về 2,0% &amp; Bảo hiểm thiên tai nặng (-25% Operating Earnings)</strong></td><td>Thu nhập lãi T-bills giảm 40% và tổn thất thiên tai kéo biên hoạt động về 16,5%; thị trường nén về P/B 1,35x.</td><td><strong>16,5%</strong></td><td><strong>$505,00</strong></td><td class="text-neg">-9,9%</td><td>Khả năng chịu đòn xuất sắc; giảm mạnh doanh thu lãi nhưng FCF các công ty con BNSF/MSR vẫn trên $35B.</td></tr><tr><td><strong>Tầng 3 - Suy thoái toàn cầu kép &amp; Thị trường chứng khoán giảm 30%</strong></td><td>Danh mục cổ phiếu sụt 30% kéo Book Value giảm tạm thời, Operating Earnings nén -35%, P/B rơi về 1,20x.</td><td><strong>14,0%</strong></td><td><strong>$445,00</strong></td><td class="text-neg">-20,6%</td><td>Không có rủi ro thanh khoản; đây lại chính là kịch bản giúp Greg Abel giải ngân kho $377B T-bills tạo đột phá.</td></tr></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$475,00</span><span class="scen-delta">-15,3% vs. $560,72</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Kinh tế Mỹ hạ nhiệt làm giảm sản lượng vận tải BNSF và bán lẻ, GEICO mất thị phần khi cạnh tranh giá gay gắt hơn trong lúc xảy ra sự cố thiên tai/cháy rừng lớn ảnh hưởng BHE, và Fed cắt giảm lãi suất mạnh làm thu nhập lãi từ kho T-bills giảm hơn $4B/năm. Bội số thị trường nén về P/B ~1,30x.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Operating Earnings suy giảm 2 quý liên tiếp hoặc phát sinh nghĩa vụ bồi thường lớn từ vụ kiện cháy rừng.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá trượt về vùng $475 (tương đương vùng đáy 52 tuần $464 và 1,3x Book Value), nơi hoạt động buyback của Berkshire sẽ tăng tốc cực mạnh.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 50%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$615,00</span><span class="scen-delta">+9,7% vs. $560,72</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Operating Earnings duy trì đà tăng trưởng ổn định 6% - 8%/năm nhờ BNSF, BHE, các mảng công nghiệp-bán lẻ và đóng góp mới từ Taylor Morrison; lợi suất T-bills hạ nhẹ nhưng được bù đắp bằng chương trình mua lại cổ phiếu quỹ $20B - $25B/năm giúp EPS hoạt động tăng trưởng vững lên ~$26 - $28/cp Class B.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Tiếp tục duy trì buyback kỷ luật trên $5B - $9B mỗi quý hoặc công bố thương vụ M&amp;A chiến lược sinh lời cao.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Giá trị sổ sách trên cổ phần tăng trưởng 8% - 10%/năm hướng cổ phiếu lên $615 (P/B ~1,58x trên Book Value mở rộng).</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 25%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$715,00</span><span class="scen-delta">+27,5% vs. $560,72</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Thị trường chứng khoán toàn cầu xuất hiện nhịp điều chỉnh mạnh tạo cơ hội cho Greg Abel giải ngân $80B - $120B từ kho $377,43 tỷ T-bills vào các tài sản/cổ phiếu chất lượng cao giá rẻ (như phong cách 2008 - 2011), tạo bước nhảy vọt cho Earning Power dài hạn và tái định giá lên 1,75x Book Value.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Thương vụ thâu tóm quy mô lớn (&gt; $40B) hoặc giải ngân mạnh vào thời điểm thị trường chung hoảng loạn.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Kho tiền mặt chuyển hóa thành các tài sản tạo dòng tiền vĩnh viễn lợi suất &gt;10% - 12%.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-warn">$605,00</strong>
+              <span>25% × $475,00 + 50% × $615,00 + 25% × $715,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $560,72</small>
+              <strong class="text-warn">+7,9%</strong>
+              <span>Base Upside: +9,7% | Bear Downside: -15,3%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,63x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$485 - $525 (tương đương ~1,35x - 1,45x Book Value thực tế, vùng có biên an toàn Graham rõ rệt và đồng pha với vùng đẩy mạnh buyback).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$525 - $610 (nắm giữ làm mỏ neo phòng thủ danh mục, hưởng tăng trưởng giá trị nội tại ~8% - 10%/năm không chịu thuế cổ tức).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $680 (nếu P/B mở rộng vượt 1,80x - 1,90x mà chưa có thương vụ giải ngân kho tiền lớn).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','brkb-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','brkb-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--success);"><h4>Dấu ấn phân bổ vốn đầu tiên của Greg Abel: $9,6 tỷ buyback + thâu tóm Taylor Morrison</h4><p>Thay vì bị cuốn theo cơn sốt AI định giá cao, CEO Greg Abel thể hiện bản lĩnh Omaha chuẩn mực trong Q3/2026: chi $9,6 tỷ mua lại cổ phiếu BRK ở vùng chiết khấu nội tại và thâu tóm toàn bộ Taylor Morrison bằng tiền mặt, giữ vững kho đạn $377,43 tỷ T-bills.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Cảnh giác lỗi P/B 0,001x trên bộ lọc: Định giá thực chất đang ở 1,56x Book Value</h4><p>Nhiều bộ lọc tự động báo sai P/B của BRK-B là 0,001x do sai lệch mẫu số Class A/B. Trên vốn chủ sở hữu thực $761,37 tỷ và vốn hóa $1.191,26 tỷ, BRK-B đang giao dịch ở 1,56x P/B - vùng hợp lý nhưng không quá rẻ sâu, đòi hỏi kiên nhẫn giải ngân khi có nhịp rung lắc về $485 - $525.</p></div><div class="commentary-card" style="border-top-color:var(--success);"><h4>Pháo đài phòng thủ tối thượng nếu thị trường tín dụng Mỹ xuất hiện vết nứt</h4><p>Trong một chu kỳ vĩ mô còn nhiều bất định lãi suất và spread tín dụng doanh nghiệp, việc nắm giữ cổ phần một doanh nghiệp có Beta 0,549 và $246,65 tỷ tiền ròng dương mang lại quyền lựa chọn cực lớn mà ít danh mục nào tự xây được.</p></div>
+        </div>
+        <p>Berkshire Hathaway (BRK-B) tại $560,72 (P/B thực ~1,56x trên Vốn CSH $761,37B, Beta 0,549) sở hữu bảng cân đối kế toán an toàn bậc nhất toàn cầu với $377,43 tỷ tiền &amp; T-bills và FCF $52,47 tỷ, đạt Weighted EV $605,00 (+7,9%). Việc CEO Greg Abel kích hoạt $9,6 tỷ buyback trong Q3/2026 và thâu tóm Taylor Morrison chứng tỏ cỗ máy phân bổ vốn hậu Buffett vẫn vận hành cực kỳ sắc bén; vùng giá tích lũy biên an toàn tối ưu nằm quanh $485 - $525.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 8,4/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','brkb-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','brkb-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Pháo đài bảng cân đối không đối thủ với $377,43B tiền &amp; T-bills vs $130,78B nợ (D/E 17,13%); P/B thực ~1,56x không còn siêu rẻ nhưng khả năng sinh tồn đạt mức tuyệt đối.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Chất lượng FCF $52,47B cực cao, nhưng thu nhập T-bills nhạy với chu kỳ hạ lãi suất Fed và lợi nhuận GAAP chịu nhiễu từ biến động danh mục cổ phiếu.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">8,0/10</span></h4><p>Chuyển giao quyền lực sang Greg Abel, Ajit Jain và Charles Chang diễn ra bài bản; quyết định buyback $9,6B Q3/26 và mua Taylor Morrison cho thấy tư duy nhất quán.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge pos" style="float:right;">9,0/10</span></h4><p>Hình mẫu chuẩn mực của con hào kép: nguồn vốn float chi phí âm + độc quyền tự nhiên BNSF/BHE + danh tiếng người mua cuối cùng uy tín nhất nước Mỹ.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge pos" style="float:right;">8,5/10</span></h4><p>Cấu trúc quyền biểu quyết Class A/B bảo vệ văn hóa phân bổ vốn dài hạn khỏi sức ép Wall Street; rủi ro chính là định luật quy mô lớn làm chậm tỷ suất sinh lời trên kho tiền quá khổng lồ.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Stalwart $1,19T tăng trưởng nội tại ~7% - 10%/năm; không còn là cổ phiếu tăng trưởng nhanh nhưng mua lại cổ phiếu quỹ kỷ luật giúp bảo vệ tăng trưởng EPS.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge pos" style="float:right;">9,0/10</span></h4><p>Beta chỉ 0,549 và $377B T-bills biến BRK-B thành tài sản chống chịu suy thoái và thắt chặt tín dụng tốt nhất thế giới, đồng thời đóng vai trò nhà cung cấp thanh khoản khi khủng hoảng nổ ra.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge pos" style="float:right;">9,5/10</span></h4><p>Đỉnh cao của tư duy &#x27;dư địa sai số&#x27; và quyền được chờ đợi: không bao giờ bị ép bán, không chạy theo bong bóng để giải ngân $377B cho tới khi xuất hiện cơ hội rõ rệt.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 12/12/2026, BRK-B giao dịch ở $560,72 (52T: $464,01 - $596,92), vốn hóa $1.191,26 tỷ trên 2.124,52 triệu cổ phần Class B quy đổi, Beta 0,549 và không trả cổ tức.</li>
+<li>Báo cáo Q3/2026 (công bố 07/11/2026): Doanh thu quý đạt $117,59 tỷ, Operating Earnings cốt lõi đạt $12,705 tỷ (-6% YoY do biên GEICO dịu lại), lợi nhuận ròng GAAP $22,11 tỷ.</li>
+<li>Kho dự trữ tiền mặt &amp; T-bills hợp nhất đạt $377,43 tỷ so với tổng nợ $130,78 tỷ (D/E 17,13%) và vốn chủ sở hữu $761,37 tỷ (P/B thực ~1,56x; lỗi yfinance hiển thị 0,001x).</li>
+<li>Trong Q3/2026, CEO Greg Abel đẩy mạnh mua lại $9,6 tỷ cổ phiếu quỹ (tiếp tục mua thêm tháng 10), thâu tóm hãng xây nhà Taylor Morrison và chỉ bán ròng nhẹ $426 triệu cổ phiếu niêm yết.</li>
+<li>Dòng tiền TTM rất mạnh với OCF $45,11 tỷ và FCF $52,47 tỷ trên nền doanh thu TTM $395,36 tỷ (+11,2% YoY); bộ máy lãnh đạo cốt lõi gồm CEO Greg Abel (63), Phó Chủ tịch Ajit Jain (73), CFO Charles Chang (56).</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định lợi suất T-bills trung bình trong 2027 - 2030 hạ nhiệt về 3,0% - 3,5%, khiến thu nhập lãi từ kho tiền giảm nhẹ nhưng vẫn đạt &gt;$11B/năm.</li>
+<li>Giả định Combined Ratio của khối bảo hiểm duy trì dưới 95% - 96% mà không chịu cú sốc siêu bão hoặc tổn thất cháy rừng vượt dự phòng.</li>
+<li>Giả định Greg Abel duy trì tốc độ mua lại cổ phiếu quỹ ~$15B - $25B/năm khi P/B dưới 1,6x và không thực hiện các thương vụ M&amp;A đắt đỏ vượt quá giá trị nội tại.</li>
+<li>Giả định tăng trưởng doanh thu hợp nhất chuẩn hóa ~5,5%/năm cùng biên lợi nhuận hoạt động gộp lãi T-bills giữ ở 22,5%.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Định luật quy mô lớn ($1,191 nghìn tỷ vốn hóa): Dù có tìm được thương vụ $30B - $50B, tác động lên tốc độ tăng trưởng EPS dài hạn sẽ chậm hơn hẳn giai đoạn lịch sử, giới hạn kỳ vọng sinh lời quanh ~8% - 10%/năm.</li>
+<li>Lệ thuộc lớn vào thu nhập lãi T-bills ($377,43 tỷ): Nếu Fed cắt lãi suất sâu về dưới 2,0% trong kịch bản suy thoái mềm hoặc kích thích kinh tế, động cơ lợi nhuận phi rủi ro này sẽ sụt giảm nhanh chóng.</li>
+<li>Không trả cổ tức và mức P/B thực ~1,56x hiện tại không còn biên an toàn rẻ sâu: Lịch sử chứng minh điểm mua hời nhất của Berkshire là khi P/B lùi về vùng 1,20x - 1,35x, còn ở 1,56x cổ phiếu chủ yếu chỉ ngang giá trị nội tại hợp lý.</li>
+<li>Rủi ro pháp lý và chi phí CapEx chuyển dịch năng lượng tại Berkshire Hathaway Energy (BHE): Áp lực kiện tụng cháy rừng miền Tây Mỹ và yêu cầu đầu tư lưới điện dài hạn ngốn vốn.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Greg Abel thực hiện một thương vụ thâu tóm lớn (&gt; $50B) với bội số đắt đỏ dẫn đến suy giảm ROIC hoặc làm hao hụt nghiêm trọng bộ đệm thanh khoản mà không cải thiện dòng tiền trên cổ phần.</li>
+<li>Combined Ratio khối bảo hiểm vượt quá 102% trong 2 năm liên tiếp, phá vỡ lợi thế cấu trúc &#x27;nguồn vốn float chi phí âm&#x27;.</li>
+<li>Phát sinh án phí bồi thường cháy rừng quy mô hàng chục tỷ USD vượt dự phòng tại BHE hoặc thay đổi luật thuế doanh nghiệp/buyback đánh mạnh vào hoạt động giữ lại lợi nhuận của Mỹ.</li>
+<li>Ngừng mua lại cổ phiếu quỹ dù giá giao dịch xuống dưới 1,25x Book Value (cho thấy suy giảm niềm tin nội bộ vào giá trị danh mục tài sản).</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Hỏi các đại lý bảo hiểm và chuyên gia định phí ngành xe hơi Mỹ: Tốc độ tăng phí vs. tỷ lệ rời bỏ hợp đồng (churn) của GEICO trước Progressive trong Q3 - Q4/2026 đang diễn biến ra sao?</li>
+<li>Khảo sát khách hàng vận tải container và hàng rời của BNSF Railway tại miền Tây nước Mỹ: Thị phần đường sắt BNSF so với Union Pacific và vận tải xe tải đang cải thiện hay bị thu hẹp?</li>
+<li>Theo dõi hồ sơ pháp lý và thỏa thuận môi giới của thương vụ Taylor Morrison: Lợi thế chi phí vốn nội bộ của Berkshire giúp biên lợi nhuận gộp của Taylor Morrison cải thiện bao nhiêu điểm cơ bản?</li>
+<li>Kiểm tra báo cáo 13F hàng quý của Berkshire Hathaway: Danh mục cổ phiếu niêm yết (~$300B+) đang tiếp tục hạ tỷ trọng cổ phiếu ngân hàng/công nghệ hay âm thầm tích lũy nhóm ngành mới nào dưới thời Greg Abel?</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "brkb", "symbol": "BRKb", "currency": "USD", "finCurrency": "USD", "price": 560.72, "sankey": {"symbol": "BRKb", "finCur": "USD", "mode": "bank", "revB": 395.362, "gpB": 105.174, "ebitB": 105.174, "niB": 77.084, "fcfB": 52.474, "gmPct": 26.6, "omPct": 26.6, "nmPct": 19.5, "fcfPct": 13.3, "segments": [{"name": "Bảo hiểm & Nguồn vốn Float", "valB": 122.562, "pct": "31,0%", "yoy": "Bảo hiểm Q3 dịu nhẹ (-6% tổng HĐ)", "sub": "Chi phí float âm + Lãi T-bills $377B"}, {"name": "Đường sắt (BNSF) & Năng lư", "valB": 94.887, "pct": "24,0%", "yoy": "Ổn định ~4% - 6%/năm", "sub": "CapEx cao, dòng tiền điều tiết ổn định"}, {"name": "Sản xuất Công nghiệp, Dịch", "valB": 177.913, "pct": "45,0%", "yoy": "Tăng trưởng theo GDP Mỹ + M&A mới", "sub": "Tạo phần lớn FCF $52,47B/năm"}]}, "futureVal": {"symbol": "BRKb", "currency": "USD", "curPrice": 560.72, "w52Low": 464.01, "ev12m": 605.0, "pBear12m": 475.0, "pBase12m": 615.0, "pBull12m": 715.0, "pBase30": 763.49, "pBull30": 958.65, "stressFloor": 239.82, "stressTitle": "2. Thác Kiểm tra Sức chịu đựng 3 Lớp (EPS FY2027E)", "stressMode": "eps", "stressSteps": [{"label": "Base 27E", "v0": 0.0, "v1": 35.25, "valStr": "$35,25", "sub": "P/E 15,9x", "kind": "base"}, {"label": "A. Chậm Cầu", "v0": 33.13, "v1": 35.25, "valStr": "-$2,11", "sub": "-6% DT", "kind": "warn"}, {"label": "B. Nén Biên", "v0": 26.08, "v1": 33.13, "valStr": "-$7,05", "sub": "-25% EBIT", "kind": "neg"}, {"label": "C. Sốc Vĩ mô", "v0": 19.03, "v1": 26.08, "valStr": "-$7,05", "sub": "-45% EBIT", "kind": "neg"}, {"label": "EPS Sạch", "v0": 0.0, "v1": 19.03, "valStr": "$19,03", "sub": "P/E 29,5x", "kind": "pos"}], "bottomKpis": [{"k": "Kỳ vọng Xác suất (25/50/25)", "v": "$605,00 (+7,9%)", "s": "LN 2030 xác suất $82,73B | PV $517,07", "tone": "pos"}, {"k": "Mục tiêu Base Case 2030E", "v": "$763,49 (+36%)", "s": "LN 2030E $82,73B · Exit P/E 16,1x", "tone": "primary"}, {"k": "Định giá Ngược tại $560,72", "v": "EPS 30E $50,99", "s": "Đòi hỏi LN 2030 $101,98B (10%/năm)", "tone": "warn"}, {"k": "Vùng Sàn Stress Test Tầng 3", "v": "$239,82 (-57%)", "s": "EPS sạch $19,03 | Nén bội số phòng thủ", "tone": "neg"}]}, "segments": [{"name": "Bảo hiểm & Nguồn vốn Float (", "share": 31.0, "rev": "Động cơ Float >$170B & Thu nhập đầu tư", "yoy": "Bảo hiểm Q3 dịu nhẹ (-6% tổng HĐ)", "margin": "Chi phí float âm + Lãi T-bills $377B"}, {"name": "Đường sắt (BNSF) & Năng lượn", "share": 24.0, "rev": "Tài sản thực & Độc quyền tự nhiên", "yoy": "Ổn định ~4% - 6%/năm", "margin": "CapEx cao, dòng tiền điều tiết ổn định"}, {"name": "Sản xuất Công nghiệp, Dịch v", "share": 45.0, "rev": "Precision Castparts, Lubrizol, Marmon, Dairy Queen, Taylor Morrison", "yoy": "Tăng trưởng theo GDP Mỹ + M&A mới", "margin": "Tạo phần lớn FCF $52,47B/năm"}], "bridge": [{"label": "Doanh thu TTM", "val": 395362009088.0}, {"label": "Lợi nhuận Gộp", "val": 105174201657.58975}, {"label": "EBIT Hoạt động", "val": 105174201657.58975}, {"label": "Lợi nhuận Ròng", "val": 77083730911.88736}, {"label": "Dòng tiền FCF", "val": 52474249216.0}], "quarters": [{"label": "06/2025", "rev": 98879000000.0, "gp": null, "oi": 16003000000.0, "ni": 12370000000.0, "ocf": 10085000000.0, "fcf": 5227000000.0}, {"label": "09/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "12/2025", "rev": 111442000000.0, "gp": null, "oi": 25754000000.0, "ni": 19199000000.0, "ocf": 11192000000.0, "fcf": 4990000000.0}, {"label": "03/2026", "rev": 92070000000.0, "gp": null, "oi": 13620000000.0, "ni": 10106000000.0, "ocf": 10438000000.0, "fcf": 5452000000.0}, {"label": "06/2026", "rev": 117885000000.0, "gp": null, "oi": 33398000000.0, "ni": 25667000000.0, "ocf": 11215000000.0, "fcf": 5570000000.0}, {"label": "09/2026", "rev": 117593000000.0, "gp": null, "oi": 28505000000.0, "ni": 22112000000.0, "ocf": 12261000000.0, "fcf": 6755000000.0}], "annuals": [{"label": "FY22", "rev": 234121000000.0, "fcf": 21886000000.0, "cash": 35811000000.0, "debt": 122744000000.0}, {"label": "FY23", "rev": 439337000000.0, "fcf": 29787000000.0, "cash": 38022000000.0, "debt": 128271000000.0}, {"label": "FY24", "rev": 424232000000.0, "fcf": 11616000000.0, "cash": 47729000000.0, "debt": 124762000000.0}, {"label": "FY25", "rev": 410522000000.0, "fcf": 25042000000.0, "cash": 51877000000.0, "debt": 129081000000.0}], "peers": [{"symbol": "BRKb", "isTarget": true, "pe": 24.6, "ebitMargin": 26.6, "roe": 10.6}, {"symbol": "BN", "isTarget": false, "pe": 11.5, "ebitMargin": 27.5, "roe": 3.2}, {"symbol": "INVEb", "isTarget": false, "pe": 25.8, "ebitMargin": 78.9, "roe": 21.5}, {"symbol": "JPM", "isTarget": false, "pe": null, "ebitMargin": null, "roe": null}, {"symbol": "9984", "isTarget": false, "pe": 11.2, "ebitMargin": -6.3, "roe": 9.8}, {"symbol": "PRX", "isTarget": false, "pe": 7.7, "ebitMargin": -0.4, "roe": 17.8}], "risks": [{"idx": 1, "title": "Rủi ro chu kỳ giảm lãi suất T-bills làm thu hẹp thu nhập lãi trên kho $377B", "category": "Vĩ mô & Lãi suất", "prob": 4, "impact": 3}, {"idx": 2, "title": "Tổn thất bảo hiểm thiên tai cực đoan & vụ kiện cháy rừng tại BHE", "category": "Vận hành & Pháp lý", "prob": 3, "impact": 3}, {"idx": 3, "title": "Biên GEICO bình thường hóa & Cạnh tranh từ Progressive", "category": "Cạnh tranh Ngành", "prob": 3, "impact": 2}, {"idx": 4, "title": "Định luật Quy mô Lớn & Tái đầu tư Hậu Buffett", "category": "Phân bổ Vốn", "prob": 4, "impact": 3}], "holders": [{"name": "Blackrock Inc.", "pct": 8.76, "chg": 1.49}, {"name": "Vanguard Capital Managem", "pct": 8.48, "chg": 0.55}, {"name": "State Street Corporation", "pct": 5.51, "chg": 2.02}, {"name": "Geode Capital Management", "pct": 3.04, "chg": 2.66}, {"name": "Morgan Stanley", "pct": 1.96, "chg": 3.1}, {"name": "Vanguard Portfolio Manag", "pct": 1.74, "chg": 0.07}], "instPctStr": "64,9% lượng cổ phiếu Class B trôi nổi (Quỹ chỉ số Vanguard, BlackRock, State Street & các quỹ giá trị)", "insiderPctStr": "Gia đình Buffett & Nội bộ giữ phần lớn quyền biểu quyết Class A (cộng các tổ chức dài hạn)", "scenarios": {"price": 560.72, "bear": {"price": 475.0, "prob": 25}, "base": {"price": 615.0, "prob": 50}, "bull": {"price": 715.0, "prob": 25}, "ev": 605.0, "upside": 7.9}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 8.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 7.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 8.0}, {"name": "Buffett", "full": "Warren Buffett", "score": 9.0}, {"name": "Munger", "full": "Charlie Munger", "score": 8.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 7.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 9.0}, {"name": "Housel", "full": "Morgan Housel", "score": 9.5}], "avgScore": 8.4, "simDefaults": {"price": 560.72, "shares": 2124.52, "rev": 395.36, "growth": 5.5, "ebit": 22.5, "tax": 21.0, "pe": 17.5, "wacc": 8.2, "termG": 2.8, "netCash": 0.0, "fxToTrade": 1.0, "bearPrice": 475.0, "basePrice": 615.0, "bullPrice": 715.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawSegmentsChart() {
+      renderNvdaSankey("wrap-sankey", "svg-sankey", D.sankey, theme());
+    }
+
+    function drawFutureValChart() {
+      renderNvdaFuture("wrap-future-val", "svg-future-val", D.futureVal, theme());
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawSegmentsChart();
+      drawQuarterlyChart();
+      drawMarginsChart();
+      drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
+      draw13fChart();
+      drawFutureValChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function fmtSankeyB(b, cur) {
+      if (b === null || b === undefined) return "N/A";
+      const av = Math.abs(b);
+      const sg = b < 0 ? "-" : "";
+      const pre = cur === "USD" ? "$" : (cur === "EUR" ? "€" : (cur === "GBP" ? "£" : ""));
+      const suf = (cur === "USD" || cur === "EUR" || cur === "GBP") ? "" : (" " + cur);
+      if (av >= 1000) return sg + pre + fmtNum(av / 1000, 2) + "T" + suf;
+      if (av >= 1) return sg + pre + fmtNum(av, 2) + "B" + suf;
+      return sg + pre + fmtNum(av * 1000, 1) + "M" + suf;
+    }
+
+    function renderNvdaSankey(wrapId, svgId, S, T) {
+      const W = 1080, H = 530;
+      const rev = Math.max(0.05, S.revB || 1);
+      const scale = 290 / rev;
+      const topY = 86;
+      const wBar = 16;
+      const segs = S.segments && S.segments.length ? S.segments : [{ name: S.symbol, valB: rev, pct: "100%", yoy: "", sub: "" }];
+      const segCols = [T.c1, T.c2, T.c3, T.c4, T.c5];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">${svgEsc(S.symbol)} - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT SANKEY (${svgEsc(S.finCur)})</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Tổng Doanh thu TTM ${svgEsc(fmtSankeyB(rev, S.finCur))} · Biên EBIT ${fmtNum(S.omPct, 1)}% · Biên Ròng ${fmtNum(S.nmPct, 1)}%${S.fcfB !== null ? " · FCF " + svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : ""}</text>`;
+
+      const x1 = 235, x2 = 425;
+      let curY1 = topY + 10, curY2 = topY + 22;
+      const gap = Math.max(6, Math.min(12, 42 / segs.length));
+      segs.forEach((sg, idx) => {
+        const h = Math.max(6, (sg.valB / rev) * 290);
+        const y1a = curY1, y1b = curY1 + h;
+        const y2a = curY2, y2b = curY2 + h;
+        const col = segCols[idx % segCols.length];
+        const tip = `${sg.name}: ${fmtSankeyB(sg.valB, S.finCur)} (${sg.pct}${sg.yoy ? " | " + sg.yoy : ""})${sg.sub ? " - " + sg.sub : ""}`;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${col}" fill-opacity="0.26" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${col}" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 2}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="600">${svgEsc(sg.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${svgEsc(fmtSankeyB(sg.valB, S.finCur))} (${svgEsc(sg.pct)})${sg.yoy ? " · " + svgEsc(sg.yoy) : ""}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 22;
+      const revH = Math.max(24, curY2 - revTop);
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu Hợp nhất: ${svgEsc(fmtSankeyB(rev, S.finCur))}"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+
+      if (S.mode === "corporate") {
+        const x3 = 620, x4 = 815, x5 = 985;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB));
+        const cogs = Math.max(0.0, rev - gp);
+        const gpH = Math.max(12, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28" class="interactive-node" data-tip="Lợi nhuận Gộp: ${svgEsc(fmtSankeyB(gp, S.finCur))} (Biên ${fmtNum(S.gmPct || 0, 1)}%)"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.26" class="interactive-node" data-tip="Giá vốn Hàng bán: ${svgEsc(fmtSankeyB(cogs, S.finCur))}"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 0, 1)}%)</text>`;
+
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(10, Math.min(gpH, (ebit / gp) * gpH));
+        const opexH = Math.max(8, gpH - ebitH);
+        const opexV = Math.max(0, gp - ebit);
+        const ebitTop = topY;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + ebitH, x4, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.34" class="interactive-node" data-tip="EBIT Hoạt động: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (Biên ${fmtNum(S.omPct, 1)}%)"/>`;
+        if (opexV > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH, gpTop + gpH, x4, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Vận hành (R&amp;D, SG&amp;A): ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+          out += `<rect x="${x4}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+          out += `<text x="${x4 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">EBIT Hoạt động</text>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(10, Math.min(ebitH * 1.15, (ni / ebit) * ebitH));
+        const taxH = Math.max(6, Math.abs(ebitH - niH));
+        const netTop = topY;
+        const taxTop = netTop + Math.min(ebitH, niH) + 28;
+        out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + Math.min(ebitH, niH), x5, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34" class="interactive-node" data-tip="Lợi nhuận Ròng: ${svgEsc(fmtSankeyB(ni, S.finCur))} (Biên ${fmtNum(S.nmPct, 1)}%)"/>`;
+        out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+
+        const taxDiff = ebit - ni;
+        const taxCol = taxDiff >= 0 ? T.neg : T.c2;
+        const taxLbl = taxDiff >= 0 ? `Thuế &amp; Khác: -${fmtSankeyB(taxDiff, S.finCur)}` : `Thuế/TC Ròng: +${fmtSankeyB(-taxDiff, S.finCur)}`;
+        if (Math.abs(taxDiff) > 0.001) {
+          out += `<path d="${ribbonPath(x4 + wBar, ebitTop + Math.min(ebitH, niH), ebitTop + ebitH, x5, taxTop, taxTop + taxH)}" fill="${taxCol}" fill-opacity="0.22"/>`;
+          out += `<rect x="${x5}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${taxCol}"/>`;
+          out += `<text x="${x5 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${taxCol}" font-size="10.5" font-weight="600">${taxLbl}</text>`;
+        }
+      } else if (S.mode === "bank") {
+        const x3 = 685, x4 = 960;
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(18, Math.min(revH, (ebit / rev) * revH));
+        const opexH = Math.max(12, revH - ebitH);
+        const opexV = Math.max(0, rev - ebit);
+        const ebitTop = topY + 4;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + ebitH, x3, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.32" class="interactive-node" data-tip="Lợi nhuận Trước Thuế / EBIT: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)"/>`;
+        out += `<path d="${ribbonPath(x2 + wBar, revTop + ebitH, revTop + revH, x3, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Hoạt động &amp; Dự phòng Tín dụng: ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+        out += `<rect x="${x3}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Hoạt động / EBT</text>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+        out += `<rect x="${x3}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x3 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx &amp; Dự phòng (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(14, Math.min(ebitH, (ni / ebit) * ebitH));
+        const taxH = Math.max(8, ebitH - niH);
+        const netTop = topY + 4;
+        const taxTop = netTop + niH + 28;
+        out += `<path d="${ribbonPath(x3 + wBar, ebitTop, ebitTop + niH, x4, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34"/>`;
+        out += `<rect x="${x4}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+        if (ebit - ni > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, ebitTop + niH, ebitTop + ebitH, x4, taxTop, taxTop + taxH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x4}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x4 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${T.neg}" font-size="10.5" font-weight="600">Thuế &amp; Khác: -${svgEsc(fmtSankeyB(ebit - ni, S.finCur))}</text>`;
+        }
+      } else {
+        // Growth / Loss or Margin Compression mode
+        const x3 = 685, x4 = 960;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB !== null && S.gpB > 0 ? S.gpB : rev * 0.5));
+        const cogs = Math.max(0, rev - gp);
+        const gpH = Math.max(18, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 50, 1)}%)</text>`;
+
+        const opexTot = Math.max(gp, gp - S.ebitB);
+        const opH = Math.min(250, Math.max(24, gpH * 1.15));
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + gpH, x4, topY + 6, topY + 6 + opH)}" fill="${T.c3}" fill-opacity="0.28"/>`;
+        out += `<rect x="${x4}" y="${topY + 6}" width="${wBar}" height="${opH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x4 - 8}" y="${topY + 34}" text-anchor="end" fill="${T.c3}" font-size="12" font-weight="700">OpEx Tái đầu tư: ${svgEsc(fmtSankeyB(opexTot, S.finCur))}</text>`;
+        out += `<text x="${x4 - 8}" y="${topY + 54}" text-anchor="end" fill="${T.neg}" font-size="11.5" font-weight="700">EBIT: ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} | LN Ròng: ${svgEsc(fmtSankeyB(S.niB, S.finCur))}</text>`;
+      }
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="6" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="700">Điểm nhấn ${svgEsc(S.symbol)}:</text>`;
+      out += `<text x="190" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="600">Doanh thu ${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+      out += `<text x="410" y="${sy + 24}" fill="${T.c2}" font-size="11.5" font-weight="600">EBIT ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+      out += `<text x="655" y="${sy + 24}" fill="${S.niB >= 0 ? T.c4 : T.neg}" font-size="11.5" font-weight="600">LN Ròng ${svgEsc(fmtSankeyB(S.niB, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+      out += `<text x="900" y="${sy + 24}" fill="${T.muted}" font-size="11.5">FCF: ${S.fcfB !== null ? svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : "N/A"}</text>`;
+
+      const wrap = document.getElementById(wrapId);
+      if (wrap) wrap.innerHTML = svgWrap(svgId, W, H, out, T);
+    }
+
+    function renderNvdaFuture(wrapId, svgId, F, T) {
+      const W = 1080, H = 968;
+      const pctVsCur = p => {
+        if (!isFinite(p) || !isFinite(F.curPrice) || F.curPrice <= 0) return "";
+        const d = ((p / F.curPrice) - 1) * 100;
+        const absS = Math.abs(d).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+        return (d >= 0 ? "+" : "-") + absS + "%";
+      };
+      const cagr4 = p => {
+        if (!isFinite(p) || p <= 0 || !isFinite(F.curPrice) || F.curPrice <= 0) return "";
+        const c = (Math.pow(p / F.curPrice, 0.25) - 1) * 100;
+        const absS = Math.abs(c).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+        return (c >= 0 ? "+" : "-") + absS + "%/năm (4Y CAGR)";
+      };
+
+      let out = `<text x="28" y="36" fill="${T.fg}" font-size="19" font-weight="800">ĐỊNH GIÁ TƯƠNG LAI 2026-2030, ĐỊNH GIÁ NGƯỢC &amp; STRESS TEST 3 LỚP (${svgEsc(F.symbol)})</text>`;
+      out += `<text x="28" y="60" fill="${T.muted}" font-size="13.5">Trên: Quỹ đạo từ Đáy 52W (${svgEsc(fmtCurVal(F.w52Low, F.currency))}) -&gt; Thị giá (${svgEsc(fmtCurVal(F.curPrice, F.currency))}) -&gt; Đích 2027-2030 | Giữa: Thác Stress Test 3 lớp | Dưới: Tóm tắt 4 kịch bản</text>`;
+
+      // Panel 1: Full-width Trajectory
+      const tx = 28, ty = 80, tw = 1024, th = 342;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="10" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${tx + 20}" y="${ty + 28}" fill="${T.fg}" font-size="15.5" font-weight="800">1. Quỹ đạo 52W -&gt; Thị giá Hiện tại -&gt; Vùng Đích 2027-2030</text>`;
+
+      const pricesAll = [F.w52Low, F.curPrice, F.ev12m, F.pBear12m, F.pBase12m, F.pBase30, F.pBull30, F.stressFloor].filter(v => isFinite(v) && v > 0);
+      const minP = Math.max(0, Math.min(...pricesAll) * 0.85);
+      const maxP = Math.max(...pricesAll) * 1.12;
+      const py = p => ty + 66 + (th - 112) * (1 - (Math.max(minP, Math.min(maxP, p)) - minP) / Math.max(0.01, maxP - minP));
+
+      const pts = [
+        { x: tx + 105, p: F.w52Low, lbl: "Đáy 52W", col: T.muted, desc: "Mức giá thấp nhất trong 52 tuần gần nhất, làm điểm tham chiếu vùng hỗ trợ lịch sử." },
+        { x: tx + 285, p: (F.w52Low + F.curPrice) / 2, lbl: "Tích lũy", col: T.c4, desc: "Vùng cân bằng trung bình giữa đáy 52 tuần và thị giá hiện tại." },
+        { x: tx + 470, p: F.curPrice, lbl: "Hiện tại", col: T.c1, desc: "Thị giá tham chiếu hiện tại trên sàn giao dịch để đo biên an toàn và tỷ suất sinh lời." }
+      ];
+      const splitX = tx + 470;
+      for (let i = 0; i < pts.length - 1; i++) {
+        out += `<line x1="${pts[i].x}" y1="${py(pts[i].p)}" x2="${pts[i + 1].x}" y2="${py(pts[i + 1].p)}" stroke="${T.c1}" stroke-width="3.2"/>`;
+      }
+      pts.forEach((pt, idx) => {
+        const yPt = py(pt.p);
+        const valS = fmtCurVal(pt.p, F.currency);
+        const deltaS = idx < 2 ? pctVsCur(pt.p) : "Điểm neo hiện tại";
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc(pt.lbl)}" data-fv-val="${svgEsc(valS + ' (' + deltaS + ')')}" data-fv-detail="${svgEsc(pt.desc)}">`;
+        out += `<circle cx="${pt.x}" cy="${yPt}" r="18" fill="transparent"/>`;
+        out += `<circle cx="${pt.x}" cy="${yPt}" r="7.5" fill="${pt.col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${pt.x}" y="${yPt - 14}" text-anchor="middle" fill="${pt.col}" font-size="13.5" font-weight="800">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${pt.x}" y="${yPt + 24}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="700">${svgEsc(valS)}</text>`;
+        out += `</g>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 42}" x2="${splitX}" y2="${ty + th - 18}" stroke="${T.muted}" stroke-dasharray="5,5" stroke-width="1.5"/>`;
+      const endX = tx + tw - 318;
+      let targets = [
+        { p: F.pBull30, name: "Bull 2030", col: T.c2, detail: "Kịch bản tích cực đến cuối năm 2030: tăng trưởng vượt trội và mở rộng bội số định giá. Tỷ suất hàm ý: " + cagr4(F.pBull30) + "." },
+        { p: F.pBase30, name: "Base 2030", col: T.c1, detail: "Kịch bản cơ sở đến cuối năm 2030 theo mô hình DCF/EPS bình thường hóa. Tỷ suất hàm ý: " + cagr4(F.pBase30) + "." },
+        { p: F.ev12m, name: "EV 12T", col: T.c4, detail: "Giá trị kỳ vọng gia quyền 12 tháng tới từ 3 kịch bản Bear / Base / Bull theo xác suất trọng số." },
+        { p: F.pBear12m, name: "Bear 12T", col: T.c3, detail: "Kịch bản thận trọng 12 tháng tới khi tăng trưởng chững lại hoặc biên lợi nhuận bị nén." },
+        { p: F.stressFloor, name: "Stress T3", col: T.neg, detail: "Vùng sàn kiểm tra sức chịu đựng Tầng 3 (sốc vĩ mô, nén mạnh biên EBIT và bội số P/E phòng thủ)." }
+      ].sort((a, b) => py(a.p) - py(b.p));
+
+      const minY = ty + 48, maxY = ty + th - 48;
+      for (let i = 0; i < targets.length; i++) {
+        let yRaw = Math.max(minY, Math.min(maxY, py(targets[i].p) - 18));
+        if (i > 0 && yRaw < targets[i - 1].pillY + 46) yRaw = targets[i - 1].pillY + 46;
+        targets[i].pillY = yRaw;
+      }
+      for (let i = targets.length - 1; i >= 0; i--) {
+        if (i === targets.length - 1 && targets[i].pillY > maxY) targets[i].pillY = maxY;
+        if (i < targets.length - 1 && targets[i].pillY > targets[i + 1].pillY - 46) targets[i].pillY = targets[i + 1].pillY - 46;
+      }
+
+      targets.forEach(tg => {
+        const yEnd = tg.pillY + 18;
+        const pStr = fmtCurVal(tg.p, F.currency);
+        const pctS = pctVsCur(tg.p);
+        const fullLbl = `${tg.name}: ${pStr} (${pctS})`;
+        out += `<g class="interactive-node fv-item fv-target" data-fv-title="${svgEsc(tg.name)}" data-fv-val="${svgEsc(pStr + ' (' + pctS + ' vs hiện tại)')}" data-fv-detail="${svgEsc(tg.detail)}">`;
+        out += `<line x1="${splitX}" y1="${py(F.curPrice)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2.4" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="5" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 8}" y="${tg.pillY}" width="294" height="36" rx="7" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 20}" y="${tg.pillY + 23}" fill="#ffffff" font-size="13.5" font-weight="800">${svgEsc(fullLbl)}</text>`;
+        out += `</g>`;
+      });
+
+      // Panel 2: Full-width 3-Layer Stress Test Waterfall
+      const sx = 28, sy = 438, sw = 1024, sh = 328;
+      out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="10" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${sx + 20}" y="${sy + 28}" fill="${T.fg}" font-size="15.5" font-weight="800">${svgEsc(F.stressTitle)}</text>`;
+
+      const baseS = sy + sh - 56;
+      const plotH = 190;
+      const maxBar = Math.max(0.01, ...F.stressSteps.map(st => Math.max(st.v0, st.v1)));
+      const scS = plotH / maxBar;
+      for (let g = 1; g <= 3; g++) {
+        const gy = baseS - (plotH * g) / 3;
+        out += `<line x1="${sx + 48}" y1="${gy}" x2="${sx + sw - 36}" y2="${gy}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      }
+      out += `<line x1="${sx + 48}" y1="${baseS}" x2="${sx + sw - 36}" y2="${baseS}" stroke="${T.muted}" stroke-width="1.4"/>`;
+
+      const barW = 116;
+      const colStep = 192;
+      const startBx = sx + 70;
+      F.stressSteps.forEach((st, i) => {
+        const bx = startBx + i * colStep;
+        const top = baseS - Math.max(st.v0, st.v1) * scS;
+        const h = Math.max(14, Math.abs(st.v1 - st.v0) * scS);
+        const col = st.kind === "pos" ? T.c2 : (st.kind === "neg" ? T.neg : (st.kind === "warn" ? T.c3 : T.c1));
+        if (i < F.stressSteps.length - 1) {
+          const nextY = baseS - st.v1 * scS;
+          out += `<line x1="${bx + barW}" y1="${nextY}" x2="${bx + colStep}" y2="${nextY}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1.3"/>`;
+        }
+        const detail = `${st.label} (${st.sub}): Tác động ${st.valStr} trong thác kiểm tra sức chịu đựng 3 lớp từ mức cơ sở xuống mức EPS sạch phòng thủ.`;
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc('Stress Test: ' + st.label)}" data-fv-val="${svgEsc(st.valStr + ' | ' + st.sub)}" data-fv-detail="${svgEsc(detail)}">`;
+        out += `<rect x="${bx - 14}" y="${top - 24}" width="${barW + 28}" height="${h + 74}" fill="transparent"/>`;
+        out += `<rect x="${bx}" y="${top}" width="${barW}" height="${h}" rx="6" fill="${col}"/>`;
+        out += `<text x="${bx + barW / 2}" y="${top - 9}" text-anchor="middle" fill="${col}" font-size="15" font-weight="800">${svgEsc(st.valStr)}</text>`;
+        out += `<text x="${bx + barW / 2}" y="${baseS + 20}" text-anchor="middle" fill="${T.fg}" font-size="13.5" font-weight="700">${svgEsc(st.label)}</text>`;
+        out += `<text x="${bx + barW / 2}" y="${baseS + 39}" text-anchor="middle" fill="${T.muted}" font-size="12.5">${svgEsc(st.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      // Bottom 4 KPI cards in spacious 2x2 grid
+      const kpiStartY = 782;
+      (F.bottomKpis || []).forEach((c, i) => {
+        const row = Math.floor(i / 2);
+        const colIdx = i % 2;
+        const cx = 28 + colIdx * 520;
+        const cy = kpiStartY + row * 90;
+        const col = c.tone === "pos" ? T.c2 : (c.tone === "neg" ? T.neg : (c.tone === "warn" ? T.c3 : T.c1));
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc(c.k)}" data-fv-val="${svgEsc(c.v)}" data-fv-detail="${svgEsc(c.s)}">`;
+        out += `<rect x="${cx}" y="${cy}" width="504" height="78" rx="9" fill="${T.subtle}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 18}" y="${cy + 23}" fill="${T.muted}" font-size="13" font-weight="700">${svgEsc(c.k)}</text>`;
+        out += `<text x="${cx + 18}" y="${cy + 50}" fill="${col}" font-size="21" font-weight="800">${svgEsc(c.v)}</text>`;
+        out += `<text x="${cx + 18}" y="${cy + 69}" fill="${T.muted}" font-size="12.5">${svgEsc(c.s)}</text>`;
+        out += `</g>`;
+      });
+
+      const wrap = document.getElementById(wrapId);
+      if (!wrap) return;
+
+      const bannerStyle = `margin-bottom:10px;padding:10px 14px;border-radius:8px;border:1px solid ${T.border};background:${T.subtle};color:${T.fg};font-size:13px;line-height:1.45;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;`;
+      const bannerHtml = `<div id="${wrapId}-livebar" class="fv-live-bar" style="${bannerStyle}"><span>Di chuột hoặc nhấp vào từng kịch bản, cột Stress Test hoặc thẻ bên dưới để xem giải thích chi tiết.</span><span style="color:${T.muted};font-size:12px;font-weight:600;">Phóng to 2x (1080x968)</span></div>`;
+      wrap.innerHTML = bannerHtml + svgWrap(svgId, W, H, out, T);
+
+      let richTip = document.getElementById("fv-rich-tip");
+      if (!richTip) {
+        richTip = document.createElement("div");
+        richTip.id = "fv-rich-tip";
+        richTip.style.cssText = "position:fixed;z-index:9999;pointer-events:none;display:none;max-width:390px;background:#0f172a;color:#f8fafc;border:1px solid #38bdf8;border-radius:10px;padding:11px 14px;font-size:13px;line-height:1.45;box-shadow:0 12px 28px rgba(0,0,0,0.55);";
+        document.body.appendChild(richTip);
+      }
+      const liveBar = document.getElementById(wrapId + "-livebar");
+      const allTargets = wrap.querySelectorAll(".fv-target");
+      wrap.querySelectorAll(".fv-item").forEach(item => {
+        const showInfo = ev => {
+          const title = item.getAttribute("data-fv-title") || "";
+          const val = item.getAttribute("data-fv-val") || "";
+          const detail = item.getAttribute("data-fv-detail") || "";
+          if (liveBar) {
+            liveBar.innerHTML = `<span><strong style="color:${T.c1};">${svgEsc(title)}:</strong> <strong>${svgEsc(val)}</strong> - ${svgEsc(detail)}</span>`;
+          }
+          if (item.classList.contains("fv-target")) {
+            allTargets.forEach(t => { t.style.opacity = (t === item) ? "1" : "0.25"; });
+          }
+          if (ev) {
+            richTip.innerHTML = `<div style="font-weight:800;color:#38bdf8;margin-bottom:3px;">${svgEsc(title)}</div><div style="font-weight:700;font-size:14px;margin-bottom:4px;">${svgEsc(val)}</div><div style="color:#cbd5e1;font-size:12.5px;">${svgEsc(detail)}</div>`;
+            richTip.style.display = "block";
+            richTip.style.left = Math.min(window.innerWidth - 405, ev.clientX + 16) + "px";
+            richTip.style.top = Math.min(window.innerHeight - 135, ev.clientY + 16) + "px";
+          }
+        };
+        item.addEventListener("mouseenter", showInfo);
+        item.addEventListener("mousemove", showInfo);
+        item.addEventListener("click", ev => { ev.stopPropagation(); showInfo(null); });
+        item.addEventListener("mouseleave", () => {
+          richTip.style.display = "none";
+          allTargets.forEach(t => { t.style.opacity = "1"; });
+        });
+      });
+    }
+
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + safeWacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    try {
+      if (localStorage.getItem("tvcp_theme") === "light") {
+        document.documentElement.classList.remove("dark");
+      }
+    } catch (e) {}
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      try { localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); } catch (e) {}
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "brkb", "fetchedAtCET": "12/12/2026 07:35 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "brkb", "ticker": "BRK-B", "symbol": "BRKb", "exchange": "NYSE", "currency": "USD", "price": 560.72, "prevClose": 563.55, "changeAbs": -2.83, "changePct": -0.5, "quoteEpoch": 1797022802, "quoteTimeCET": "11/12/2026 22:00 CET", "quoteTimeLocal": "11/12/2026 16:00 EST", "quoteHourLocal": "16:00 EST", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 464.01, "week52High": 596.92, "basePrice": 560.72, "baseDate": "12/12/2026", "baseLabel": "12/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+<!-- SANKEY_8Q_START -->
+<link rel="stylesheet" href="../assets/sankey_8q.css?v=1" />
+<script type="application/json" id="sankey-8q-data">{
+  "slug": "brkb",
+  "symbol": "BRKb",
+  "finCur": "USD",
+  "source": "stockanalysis",
+  "updatedCET": "12/12/2026 07:36 CET",
+  "quarterCount": 8,
+  "ttm": {
+    "label": "TTM (4Q)",
+    "date": "2026-09-30",
+    "mode": "bank",
+    "segSource": "quarterly",
+    "revB": 395.362,
+    "gpB": null,
+    "cogsB": null,
+    "opexB": 290.187,
+    "ebitB": 105.175,
+    "niB": 77.084,
+    "taxOtherB": 28.091,
+    "fcfB": 22.767,
+    "eps": 35.831,
+    "gmPct": null,
+    "omPct": 26.6,
+    "nmPct": 19.5,
+    "fcfPct": 5.8,
+    "revYoyPct": 6.2,
+    "revQoqPct": null,
+    "ebitYoyPct": 16.0,
+    "niYoyPct": 14.3,
+    "gmYoyBps": null,
+    "omYoyBps": 224,
+    "nmYoyBps": 137,
+    "segments": [
+      {
+        "name": "Manufacturing",
+        "valB": 86.946,
+        "pct": "22,0%",
+        "yoy": ""
+      },
+      {
+        "name": "Pilot Travel Centers",
+        "valB": 53.099,
+        "pct": "13,4%",
+        "yoy": ""
+      },
+      {
+        "name": "McLane",
+        "valB": 49.412,
+        "pct": "12,5%",
+        "yoy": ""
+      },
+      {
+        "name": "Service and Retailing",
+        "valB": 46.081,
+        "pct": "11,7%",
+        "yoy": ""
+      },
+      {
+        "name": "GEICO Insurance",
+        "valB": 45.283,
+        "pct": "11,5%",
+        "yoy": ""
+      }
+    ]
+  },
+  "quarters": [
+    {
+      "label": "Q3 2026",
+      "date": "2026-09-30",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 105.647,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 78.121,
+      "ebitB": 27.526,
+      "niB": 22.112,
+      "taxOtherB": 5.414,
+      "fcfB": 6.755,
+      "eps": 10.335,
+      "gmPct": null,
+      "omPct": 26.1,
+      "nmPct": 20.9,
+      "fcfPct": 6.4,
+      "revYoyPct": 11.2,
+      "revQoqPct": 3.8,
+      "ebitYoyPct": -29.5,
+      "niYoyPct": -28.2,
+      "gmYoyBps": null,
+      "omYoyBps": -1500,
+      "nmYoyBps": -1153,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 24.001,
+          "pct": "22,7%",
+          "yoy": "+19,7%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 16.145,
+          "pct": "15,3%",
+          "yoy": "+48,4%"
+        },
+        {
+          "name": "McLane",
+          "valB": 12.327,
+          "pct": "11,7%",
+          "yoy": "-6,5%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 11.979,
+          "pct": "11,3%",
+          "yoy": "+13,1%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.405,
+          "pct": "10,8%",
+          "yoy": "+1,3%"
+        }
+      ]
+    },
+    {
+      "label": "Q2 2026",
+      "date": "2026-06-30",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 101.808,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 68.658,
+      "ebitB": 33.15,
+      "niB": 25.667,
+      "taxOtherB": 7.483,
+      "fcfB": 5.57,
+      "eps": 11.912,
+      "gmPct": null,
+      "omPct": 32.6,
+      "nmPct": 25.2,
+      "fcfPct": 5.5,
+      "revYoyPct": 10.0,
+      "revQoqPct": 8.7,
+      "ebitYoyPct": 59.8,
+      "niYoyPct": 107.5,
+      "gmYoyBps": null,
+      "omYoyBps": 1017,
+      "nmYoyBps": 1183,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 22.568,
+          "pct": "22,2%",
+          "yoy": "+13,0%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 14.932,
+          "pct": "14,7%",
+          "yoy": "+47,7%"
+        },
+        {
+          "name": "McLane",
+          "valB": 12.118,
+          "pct": "11,9%",
+          "yoy": "-3,8%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 11.884,
+          "pct": "11,7%",
+          "yoy": "+11,2%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.291,
+          "pct": "11,1%",
+          "yoy": "+2,1%"
+        }
+      ]
+    },
+    {
+      "label": "Q1 2026",
+      "date": "2026-03-31",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 93.675,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 80.231,
+      "ebitB": 13.444,
+      "niB": 10.106,
+      "taxOtherB": 3.338,
+      "fcfB": 5.452,
+      "eps": 4.685,
+      "gmPct": null,
+      "omPct": 14.4,
+      "nmPct": 10.8,
+      "fcfPct": 5.8,
+      "revYoyPct": 4.4,
+      "revQoqPct": -0.6,
+      "ebitYoyPct": 114.1,
+      "niYoyPct": 119.6,
+      "gmYoyBps": null,
+      "omYoyBps": 740,
+      "nmYoyBps": 567,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 20.672,
+          "pct": "22,1%",
+          "yoy": "+10,2%"
+        },
+        {
+          "name": "McLane",
+          "valB": 11.936,
+          "pct": "12,7%",
+          "yoy": "-2,0%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 11.245,
+          "pct": "12,0%",
+          "yoy": "+7,8%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.186,
+          "pct": "11,9%",
+          "yoy": "+4,0%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 10.989,
+          "pct": "11,7%",
+          "yoy": "+8,4%"
+        }
+      ]
+    },
+    {
+      "label": "Q4 2025",
+      "date": "2025-12-31",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 94.232,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 63.177,
+      "ebitB": 31.055,
+      "niB": 19.199,
+      "taxOtherB": 11.856,
+      "fcfB": 4.99,
+      "eps": 8.899,
+      "gmPct": null,
+      "omPct": 33.0,
+      "nmPct": 20.4,
+      "fcfPct": 5.3,
+      "revYoyPct": -0.7,
+      "revQoqPct": -0.8,
+      "ebitYoyPct": 26.3,
+      "niYoyPct": -2.5,
+      "gmYoyBps": null,
+      "omYoyBps": 709,
+      "nmYoyBps": -35,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 19.705,
+          "pct": "20,9%",
+          "yoy": "+2,7%"
+        },
+        {
+          "name": "McLane",
+          "valB": 13.031,
+          "pct": "13,8%",
+          "yoy": "-8,6%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.401,
+          "pct": "12,1%",
+          "yoy": "+5,1%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 11.229,
+          "pct": "11,9%",
+          "yoy": "+8,2%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 10.777,
+          "pct": "11,4%",
+          "yoy": "+0,2%"
+        }
+      ]
+    },
+    {
+      "label": "Q3 2025",
+      "date": "2025-09-30",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 94.972,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 55.936,
+      "ebitB": 39.036,
+      "niB": 30.796,
+      "taxOtherB": 8.24,
+      "fcfB": 8.203,
+      "eps": 14.275,
+      "gmPct": null,
+      "omPct": 41.1,
+      "nmPct": 32.4,
+      "fcfPct": 8.6,
+      "revYoyPct": 2.1,
+      "revQoqPct": 2.7,
+      "ebitYoyPct": 16.5,
+      "niYoyPct": 17.3,
+      "gmYoyBps": null,
+      "omYoyBps": 508,
+      "nmYoyBps": 417,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 20.047,
+          "pct": "21,1%",
+          "yoy": "+1,9%"
+        },
+        {
+          "name": "McLane",
+          "valB": 13.191,
+          "pct": "13,9%",
+          "yoy": "+3,7%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.264,
+          "pct": "11,9%",
+          "yoy": "+5,3%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 10.882,
+          "pct": "11,5%",
+          "yoy": "+2,4%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 10.593,
+          "pct": "11,2%",
+          "yoy": "+7,6%"
+        }
+      ]
+    },
+    {
+      "label": "Q2 2025",
+      "date": "2025-06-30",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 92.515,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 71.767,
+      "ebitB": 20.748,
+      "niB": 12.37,
+      "taxOtherB": 8.378,
+      "fcfB": 5.227,
+      "eps": 5.734,
+      "gmPct": null,
+      "omPct": 22.4,
+      "nmPct": 13.4,
+      "fcfPct": 5.6,
+      "revYoyPct": -1.2,
+      "revQoqPct": 3.1,
+      "ebitYoyPct": -47.0,
+      "niYoyPct": -59.2,
+      "gmYoyBps": null,
+      "omYoyBps": -1937,
+      "nmYoyBps": -1900,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 19.969,
+          "pct": "21,6%",
+          "yoy": "+0,7%"
+        },
+        {
+          "name": "McLane",
+          "valB": 12.601,
+          "pct": "13,6%",
+          "yoy": "+1,1%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 11.064,
+          "pct": "12,0%",
+          "yoy": "+5,7%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 10.688,
+          "pct": "11,6%",
+          "yoy": "+7,4%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 10.109,
+          "pct": "10,9%",
+          "yoy": "-22,2%"
+        }
+      ]
+    },
+    {
+      "label": "Q1 2025",
+      "date": "2025-03-31",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 89.725,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 83.446,
+      "ebitB": 6.279,
+      "niB": 4.603,
+      "taxOtherB": 1.676,
+      "fcfB": 6.622,
+      "eps": 2.134,
+      "gmPct": null,
+      "omPct": 7.0,
+      "nmPct": 5.1,
+      "fcfPct": 7.4,
+      "revYoyPct": -0.2,
+      "revQoqPct": -5.5,
+      "ebitYoyPct": -62.0,
+      "niYoyPct": -63.8,
+      "gmYoyBps": null,
+      "omYoyBps": -1139,
+      "nmYoyBps": -903,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 18.766,
+          "pct": "20,9%",
+          "yoy": "+1,3%"
+        },
+        {
+          "name": "McLane",
+          "valB": 12.175,
+          "pct": "13,6%",
+          "yoy": "-2,4%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 10.752,
+          "pct": "12,0%",
+          "yoy": "+5,1%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 10.43,
+          "pct": "11,6%",
+          "yoy": "-16,6%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 10.137,
+          "pct": "11,3%",
+          "yoy": "+4,5%"
+        }
+      ]
+    },
+    {
+      "label": "Q4 2024",
+      "date": "2024-12-31",
+      "mode": "bank",
+      "segSource": "quarterly",
+      "revB": 94.916,
+      "gpB": null,
+      "cogsB": null,
+      "opexB": 70.325,
+      "ebitB": 24.591,
+      "niB": 19.694,
+      "taxOtherB": 4.897,
+      "fcfB": -0.726,
+      "eps": 9.13,
+      "gmPct": null,
+      "omPct": 25.9,
+      "nmPct": 20.7,
+      "fcfPct": -0.8,
+      "revYoyPct": 1.6,
+      "revQoqPct": 2.1,
+      "ebitYoyPct": -48.4,
+      "niYoyPct": -47.6,
+      "gmYoyBps": null,
+      "omYoyBps": -2519,
+      "nmYoyBps": -1954,
+      "segments": [
+        {
+          "name": "Manufacturing",
+          "valB": 19.187,
+          "pct": "20,2%",
+          "yoy": "+1,8%"
+        },
+        {
+          "name": "McLane",
+          "valB": 14.251,
+          "pct": "15,0%",
+          "yoy": "+8,1%"
+        },
+        {
+          "name": "GEICO Insurance",
+          "valB": 10.85,
+          "pct": "11,4%",
+          "yoy": "+7,6%"
+        },
+        {
+          "name": "Pilot Travel Centers",
+          "valB": 10.759,
+          "pct": "11,3%",
+          "yoy": "-24,8%"
+        },
+        {
+          "name": "Service and Retailing",
+          "valB": 10.382,
+          "pct": "10,9%",
+          "yoy": "+4,0%"
+        }
+      ]
+    }
+  ]
+}</script>
+<script src="../assets/sankey_8q.js?v=1" data-slug="brkb" defer></script>
+<!-- SANKEY_8Q_END -->
+<!-- GUIDANCE_AUDIT_START -->
+<link rel="stylesheet" href="../assets/guidance_audit.css?v=1" />
+<script type="application/json" id="guidance-audit-data">{
+  "slug": "brkb",
+  "symbol": "BRKb",
+  "name": "Berkshire Hathaway Inc. (Class B)",
+  "finCur": "USD",
+  "priceCur": "USD",
+  "curPrice": 560.72,
+  "subSector": "Tập đoàn Đầu tư & Bảo hiểm Đa ngành (Diversified Holding & Insurance Float Conglomerate)",
+  "lynchType": "Stalwart",
+  "updatedCET": "12/12/2026 07:36 CET",
+  "score": 54,
+  "verdictLevel": "conditional",
+  "verdictLabel": "Khả thi có điều kiện (Conditional)",
+  "demandRegime": "Chững lại / Phân hóa theo chu kỳ",
+  "demandTone": "warn",
+  "runRateStatus": "on_track",
+  "runRateBadge": "Theo dõi sát tiến độ quý kế tiếp",
+  "runRateRatioPct": null,
+  "ttmVsFy0Pct": null,
+  "actuals": {
+    "q0Label": "Q0",
+    "q0RevB": null,
+    "q0YoyPct": null,
+    "q2YoyPct": null,
+    "runRateRevB": null,
+    "ttmRevB": null,
+    "ttmGmPct": null,
+    "ttmOmPct": null,
+    "ttmNmPct": null,
+    "ttmFcfB": null,
+    "ttmFcfPct": null
+  },
+  "consensus": {
+    "source": "stockanalysis_forecast",
+    "fy0Label": "FY2026E",
+    "fy1Label": "FY2027E",
+    "fy0RevB": 419.517,
+    "fy0RevGrowth": 12.9421,
+    "fy1RevB": 422.998,
+    "fy1RevGrowth": 0.829705,
+    "fy0Eps": 23.1268,
+    "fy0EpsGrowth": 12.1526,
+    "fy1Eps": 22.0984,
+    "fy1EpsGrowth": -4.4467,
+    "fy0FcfB": null,
+    "fy0GmPct": null,
+    "q1eRevB": 107.527,
+    "q1eRevGrowth": 14.1088,
+    "q1eEps": 5.8971,
+    "q1eEpsGrowth": 24.7251,
+    "q2eRevB": 103.849,
+    "q2eRevGrowth": 10.861,
+    "q2eEps": 5.75,
+    "q2eEpsGrowth": 9.3233,
+    "analystCount": 2,
+    "targetLow": 540.0,
+    "targetAvg": 584.0,
+    "targetMedian": 628.0,
+    "targetHigh": 628.0,
+    "targetUpsidePct": 4.2
+  },
+  "pillars": {
+    "guidanceAndRunRate": [
+      "Berkshire không đưa ra dự phóng EPS/doanh thu theo quý truyền thống; trọng tâm định hướng của Greg Abel là duy trì thanh khoản pháo đài ($377,43B), bảo toàn kỷ luật định phí bảo hiểm dưới 100% Combined Ratio và linh hoạt mua lại cổ phiếu quỹ bất kỳ khi nào giá thấp hơn ước tính giá trị nội tại bảo thủ.",
+      "Kiểm tra tốc độ thực tế: Doanh thu quý gần nhất (Q0) đạt N/A (quy đổi năm run-rate N/A), TTM đạt N/A. So với kỳ vọng năm FY2026E ($419,52B, +12,9%), run-rate hiện đạt N/A% (Theo dõi sát tiến độ quý kế tiếp).",
+      "Dự phóng FY2027E đạt $423,00B (+0,8%); biên gộp dự phóng N/A."
+    ],
+    "demandOutlook": [
+      "Động lực nhu cầu ngành (Tập đoàn Đầu tư & Bảo hiểm Đa ngành (Diversified Holding & Insurance Float Conglomerate) · Stalwart): Doanh thu Q0 tăng N/A YoY (so với mức N/A YoY cách đây 2 quý), định vị trạng thái 'Chững lại / Phân hóa theo chu kỳ'.",
+      "Quý kế tiếp (Q+1E) kỳ vọng đạt $107,53B (+14,1% YoY) và Q+2E đạt $103,85B (+10,9% YoY), cho phép kiểm chứng độ bền đơn hàng qua từng quý.",
+      "Thái độ ban điều hành & cung cầu: Cẩn trọng, kỷ luật và thực dụng tuyệt đối kiểu Omaha: ưu tiên chất lượng dòng tiền hoạt động thực ($12,705B Q3) hơn biến động thị giá ngắn hạn trên sàn."
+    ],
+    "marginAndCashReality": [
+      "Chất lượng lợi nhuận thực hiện: Biên EBIT TTM đạt N/A, biên ròng N/A và FCF TTM đạt N/A (biên FCF N/A).",
+      "Đệm bảng cân đối kế toán: D/E ở mức 17,1% quyết định khả năng tự tài trợ CapEx/R&D nếu cầu chững lại.",
+      "Tranh luận biên lợi nhuận lớn nhất: Khi nào Berkshire sẽ triển khai quy mô lớn ($50B - $100B+) từ kho tiền $377,43B T-bills thay vì chỉ mua lại cổ phiếu quỹ và thâu tóm vừa như Taylor Morrison?"
+    ],
+    "conditions": [
+      "Giả định lợi suất T-bills trung bình trong 2027 - 2030 hạ nhiệt về 3,0% - 3,5%, khiến thu nhập lãi từ kho tiền giảm nhẹ nhưng vẫn đạt >$11B/năm.",
+      "Giả định Combined Ratio của khối bảo hiểm duy trì dưới 95% - 96% mà không chịu cú sốc siêu bão hoặc tổn thất cháy rừng vượt dự phòng."
+    ],
+    "risks": [
+      "Greg Abel thực hiện một thương vụ thâu tóm lớn (> $50B) với bội số đắt đỏ dẫn đến suy giảm ROIC hoặc làm hao hụt nghiêm trọng bộ đệm thanh khoản mà không cải thiện dòng tiền trên cổ phần.",
+      "Combined Ratio khối bảo hiểm vượt quá 102% trong 2 năm liên tiếp, phá vỡ lợi thế cấu trúc 'nguồn vốn float chi phí âm'."
+    ]
+  }
+}</script>
+<script src="../assets/guidance_audit.js?v=1" data-slug="brkb" defer></script>
+<!-- GUIDANCE_AUDIT_END -->
+<!-- CHATBOT_WIDGET_START -->
+<link rel="stylesheet" href="../assets/chatbot.css?v=1" />
+<script src="../assets/chatbot.js?v=1" data-root=".." data-slug="brkb" defer></script>
+<!-- CHATBOT_WIDGET_END -->
+</body>
+</html>

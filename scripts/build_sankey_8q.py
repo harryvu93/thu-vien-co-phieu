@@ -73,6 +73,12 @@ SPECIAL_SA_PATHS = {
     "akrbp": ["quote/osl/AKRBP"],
     "kog": ["quote/osl/KOG"],
     "nas": ["quote/osl/NAS"],
+    "brkb": ["stocks/brk.b"],
+    "9984": ["quote/tyo/9984"],
+    "bn": ["stocks/bn"],
+    "prx": ["quote/ams/PRX", "quote/otc/PROSY"],
+    "inveb": ["quote/sto/INVE.A"],
+    "induc": ["quote/sto/INDU.A"],
 }
 
 SA_SUFFIX_MAP = {
@@ -86,6 +92,8 @@ SA_SUFFIX_MAP = {
     "MI": "bit",
     "SW": "swx",
     "TO": "tsx",
+    "AS": "ams",
+    "T": "tyo",
 }
 
 HEADERS_WEB = {

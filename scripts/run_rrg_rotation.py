@@ -25,7 +25,7 @@ CET_TZ = ZoneInfo("Europe/Berlin")
 
 US_UNIVERSE = [
     {"ticker": "XLK", "name": "Technology Select Sector", "group": "Sector", "lib_cats": ["Công nghệ & AI"], "defensive": False},
-    {"ticker": "XLF", "name": "Financial Select Sector", "group": "Sector", "lib_cats": ["Tài chính & Ngân hàng"], "defensive": False},
+    {"ticker": "XLF", "name": "Financial Select Sector", "group": "Sector", "lib_cats": ["Tài chính & Ngân hàng", "Các Công ty Đầu tư"], "defensive": False},
     {"ticker": "XLE", "name": "Energy Select Sector", "group": "Sector", "lib_cats": ["Năng lượng & Dầu khí"], "defensive": False},
     {"ticker": "XLI", "name": "Industrial Select Sector", "group": "Sector", "lib_cats": ["Công nghiệp & Ô tô", "Hàng không"], "defensive": False},
     {"ticker": "XLV", "name": "Health Care Select Sector", "group": "Sector", "lib_cats": ["Y tế & Dược phẩm"], "defensive": True},
@@ -60,6 +60,7 @@ NORDIC_UNIVERSE = [
     {"ticker": "EVO.ST", "name": "Evolution AB", "group": "Gaming", "slug": "evos", "currency": "SEK", "defensive": False},
     {"ticker": "EQNR.OL", "name": "Equinor ASA", "group": "Energy", "slug": "eqnr", "currency": "NOK", "defensive": True},
     {"ticker": "ERIC-B.ST", "name": "Telefonaktiebolaget LM Ericsson", "group": "Telecom", "slug": None, "currency": "SEK", "defensive": False},
+    {"ticker": "INVE-B.ST", "name": "Investor AB (Class B)", "group": "Investment", "slug": "inveb", "currency": "SEK", "defensive": False},
 ]
 
 

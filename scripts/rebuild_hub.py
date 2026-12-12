@@ -74,9 +74,9 @@ def fmt_signed_pct(val, dec=1):
 
 def market_bucket(yf_ticker):
     t = yf_ticker.upper()
-    if t.endswith((".ST", ".OL", ".CO", ".HE", ".DE", ".PA", ".MI", ".L", ".SW")):
+    if t.endswith((".ST", ".OL", ".CO", ".HE", ".DE", ".PA", ".MI", ".L", ".SW", ".AS")):
         return "eu"
-    if t.endswith((".KS", ".TO")):
+    if t.endswith((".KS", ".TO", ".T")):
         return "other"
     return "us"
 
@@ -95,6 +95,8 @@ def market_label(yf_ticker):
         return "Đức"
     if t.endswith(".PA"):
         return "Pháp"
+    if t.endswith(".AS"):
+        return "Hà Lan"
     if t.endswith(".MI"):
         return "Ý"
     if t.endswith(".L"):
@@ -103,6 +105,8 @@ def market_label(yf_ticker):
         return "Thụy Sĩ"
     if t.endswith(".KS"):
         return "Hàn Quốc"
+    if t.endswith(".T"):
+        return "Nhật Bản"
     if t.endswith(".TO"):
         return "Canada"
     return "Mỹ"

@@ -412,7 +412,7 @@ SCENARIOS = [
     },
 ]
 
-ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b", "chkp"}
+ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b", "chkp", "9984"}
 EU_SLUGS = {"nvo", "azn", "ryaay", "eqnr", "sheli"}
 
 INDICATORS = [
@@ -1003,9 +1003,18 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
     is_fintech_rate = slug in ("crcl", "coin", "hood", "etor", "avanz")
     is_fintech_credit = slug in ("klar", "sofi", "axp")
     is_cyber = (cat == "An ninh mạng")
+    is_invest = (cat == "Các Công ty Đầu tư")
 
     # 1. fed_hike
     if sc_id == "fed_hike":
+        if is_invest:
+            if slug == "brkb":
+                return 2, "Kho tiền mặt & T-bills kỷ lục (>$300B) của Berkshire hưởng lợi trực tiếp khi lãi suất ngắn hạn Mỹ neo cao, nâng thu nhập lãi bảo hiểm/kho bạc.", "Bù lại, các mảng nhạy lãi suất như BNSF, xây dựng nhà ở (Clayton Homes) và giá trị thị trường danh mục cổ phiếu có thể chậm nhịp."
+            if slug == "9984":
+                return -2, "Đòn bẩy nợ vay lớn và danh mục công nghệ/AI tăng trưởng cao (Arm, Vision Fund, OpenAI) chịu áp lực chiết khấu mạnh khi lãi suất USD neo cao.", "Mức chiết khấu NAV rộng và khả năng thu xếp tài trợ bằng tài sản thế chấp Arm giúp giảm rủi ro thanh khoản trực diện."
+            if slug == "bn":
+                return -1, "Tài sản thực (bất động sản, hạ tầng) và định giá đòn bẩy nợ tại các quỹ thành viên nhạy cảm với chi phí vốn USD tăng.", "Quỹ tín dụng Oaktree và mảng bảo hiểm nhân thọ (Wealth Solutions) hưởng lợi từ lợi suất đầu tư cao hơn."
+            return -1, "Mặt bằng chiết khấu WACC toàn cầu tăng nhẹ kìm hãm bội số các công ty con công nghệ/tăng trưởng trong danh mục (PRX, INVEb, INDUc).", "Bảng cân đối siêu khỏe (INVEb/INDUc đòn bẩy 1%-2%, PRX tiền mặt lớn) giúp tận dụng cơ hội mua tài sản rẻ."
         if is_cyber:
             if slug in ("chkp", "ftnt", "panw"):
                 return -1, "Doanh thu phần mềm bảo mật định kỳ và đệm tiền mặt lớn giúp chống chịu, nhưng mặt bằng WACC cao kìm hãm bội số ngành.", "Các hợp đồng đa năm kèm nền tảng dòng tiền tự do FCF 30%+ giúp bảo vệ giá trị hơn mặt bằng chung nhóm SaaS."
@@ -1034,6 +1043,12 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 2. fed_cut
     if sc_id == "fed_cut":
+        if is_invest:
+            if slug == "brkb":
+                return 0, "Thu nhập lãi từ kho T-bills khổng lồ giảm dần khi Fed hạ lãi, nhưng định giá danh mục cổ phiếu niêm yết và mảng công nghiệp/nhà ở phục hồi bù đắp.", "Lợi thế tiền mặt chờ săn thương vụ thâu tóm (elephants) vẫn giữ nguyên giá trị nếu kinh tế hạ cánh mềm."
+            if slug in ("bn", "9984", "prx"):
+                return 2, "Chi phí vốn giảm kích hoạt tái định giá tài sản thực/bất động sản (BN), danh mục công nghệ/AI (9984, PRX) và thu hẹp chiết khấu NAV.", "Nếu Fed cắt lãi vì suy thoái sâu, thu nhập phí hoạt động/thuê văn phòng và kết quả đầu tư mạo hiểm vẫn chịu áp lực."
+            return 1, "Nới lỏng tiền tệ toàn cầu hỗ trợ định giá cụm cổ phiếu công nghiệp đầu ngành Bắc Âu (Atlas Copco, ABB, Volvo, Sandvik) trong danh mục INVEb/INDUc.", "Tỷ lệ chiết khấu NAV của các công ty đầu tư Thụy Điển phụ thuộc thêm vào lãi suất Riksbank và tâm lý dòng vốn châu Âu."
         if is_cyber:
             if slug in ("panw", "crwd", "net", "zs", "s", "okta", "gen"):
                 return 2, "Chiết khấu WACC hạ nhiệt hỗ trợ nới rộng bội số EV/Sales cho nhóm SaaS an ninh mạng tăng trưởng cao và giảm chi phí lãi vay của GEN.", "Nếu Fed cắt lãi do suy thoái sâu khiến doanh nghiệp trì hoãn mở rộng ghế (seat), tăng trưởng billings ngắn hạn có thể chậm nhịp."
@@ -1128,6 +1143,16 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 7. ai_capex_slowdown
     if sc_id == "ai_capex_slowdown":
+        if is_invest:
+            if slug == "9984":
+                return -3, "Phơi nhiễm trực diện nhất với chu kỳ AI qua cổ phần Arm Holdings, cam kết Stargate/OpenAI và danh mục công nghệ Vision Fund.", "Tài sản lõi ngoài AI và dòng tiền viễn thông Nhật (SoftBank Corp) giúp tạo lớp đệm thanh khoản."
+            if slug == "prx":
+                return -2, "Danh mục gắn chặt với cổ phần Tencent và hệ sinh thái thương mại/AI tiêu dùng toàn cầu, nhạy cảm với điều chỉnh định giá công nghệ.", "Chương trình mua lại cổ phiếu quỹ mở (open-ended buyback) tận dụng chiết khấu NAV lớn để tạo giá trị trên mỗi cổ phiếu."
+            if slug == "bn":
+                return -1, "Kế hoạch đầu tư trung tâm dữ liệu và điện năng cho AI (Brookfield Infrastructure/Renewable) có thể giãn tiến độ nếu Hyperscalers giảm tốc.", "Hợp đồng điện lực/hạ tầng dài hạn (take-or-pay/PPA) với Big Tech giúp bảo vệ dòng tiền thuê ổn định."
+            if slug == "brkb":
+                return 1, "Tỷ trọng tiền mặt và kinh tế thực cực lớn giúp Berkshire ít chịu tổn thương khi định giá AI hạ nhiệt, thậm chí có cơ hội giải ngân giá rẻ.", "Cổ phần lớn tại Apple vẫn tạo biến động sổ sách ngắn hạn theo nhóm công nghệ vốn hóa lớn."
+            return 0, "Danh mục đầu tư tập trung vào công nghiệp tự động hóa, y tế và tài chính châu Âu (INVEb, INDUc), ít phụ thuộc trực tiếp vào chi tiêu GPU AI.", "Các công ty con như Atlas Copco (mảng bán dẫn/chân không) và ABB có mức độ gắn kết gián tiếp nhất định với CapEx công nghệ."
         if is_cyber:
             if slug == "net":
                 return -1, "Kỳ vọng mở rộng công suất suy luận biên (Workers AI / Quantum Leap) khiến NET nhạy hơn phần còn lại của nhóm an ninh mạng nếu CapEx AI chững.", "Nhu cầu Zero Trust và ứng dụng CDN/WAF cốt lõi vẫn tạo dòng tiền tăng trưởng >25% độc lập với chi tiêu GPU trung tâm dữ liệu."
@@ -1142,6 +1167,12 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 8. credit_recession
     if sc_id == "credit_recession":
+        if is_invest:
+            if slug == "brkb":
+                return 2, "Pháo đài tiền mặt T-bills khổng lồ và nguồn thu bảo hiểm phi chu kỳ cho phép Berkshire vừa đứng vững vừa mua thâu tóm tài sản giá hời trong suy thoái.", "Mảng đường sắt (BNSF), bán lẻ và bất động sản suy giảm nhẹ lợi nhuận hoạt động theo chu kỳ kinh tế."
+            if slug in ("9984", "bn"):
+                return -2, "Suy thoái tín dụng gây áp lực lên định giá danh mục đầu tư tư nhân, bất động sản thương mại (BN) và cấu trúc đòn bẩy của SoftBank (9984).", "Đệm thanh khoản lớn và đối tác tổ chức giúp tránh rủi ro bán tháo tài sản bắt buộc (forced selling)."
+            return 0, "Chiết khấu NAV có thể nới rộng ngắn hạn trong hoảng loạn thị trường, nhưng đòn bẩy siêu thấp (INVEb/INDUc) và tiền mặt lớn (PRX) bảo vệ khả năng trụ vững.", "Cổ tức nhận về từ các công ty công nghiệp/ngân hàng trong danh mục (Volvo, Sandvik, SHB, ABB) có thể đi ngang trong năm suy thoái."
         if is_cyber:
             if slug in ("panw", "crwd", "ftnt", "chkp", "gen"):
                 return 1, "Ngân sách bảo mật lõi nằm trong nhóm chi phí CNTT cuối cùng bị cắt giảm; các hãng nền tảng đầu ngành hút đơn hàng hợp nhất từ đối thủ nhỏ.", "Tốc độ mở rộng hợp đồng mới (upsell) vẫn chậm lại khi khách hàng đóng băng tuyển dụng hoặc siết chi phí gia tăng."
