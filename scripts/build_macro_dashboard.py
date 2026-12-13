@@ -1004,9 +1004,16 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
     is_fintech_credit = slug in ("klar", "sofi", "axp")
     is_cyber = (cat == "An ninh mạng")
     is_invest = (cat == "Các Công ty Đầu tư")
+    is_telecom = (cat == "Viễn thông")
 
     # 1. fed_hike
     if sc_id == "fed_hike":
+        if is_telecom:
+            if slug == "ericb":
+                return 0, "Vị thế tiền mặt ròng (+13,45B SEK) giúp Ericsson ít chịu chi phí lãi vay, nhưng nhà mạng toàn cầu thường giãn chi tiêu CapEx 5G khi lãi suất cao.", "Doanh thu bản quyền IPR (~13,5B SEK/năm) và hợp đồng dài hạn tại Mỹ bù đắp một phần nhịp chậm của phần cứng mạng RAN."
+            if slug == "gsat":
+                return 0, "Thị giá Globalstar đang neo chặt theo thỏa thuận mua lại $90/cp của Amazon ($11,57B) thay vì biến động lãi suất ngắn hạn.", "Nếu thương vụ kéo dài sang năm 2027 trong môi trường lãi suất cao, chênh lệch chiết khấu thời gian (arbitrage spread) có thể nới nhẹ."
+            return -1, "Các nhà mạng cổ tức và đòn bẩy nợ lớn (VZ, TMUS, TEL, TEL2b, TELIA) chịu áp lực chi phí tái tài trợ nợ và cạnh tranh từ lợi suất trái phiếu Kho bạc.", "Dòng tiền thuê bao di động/băng rộng trả sau định kỳ và tỷ lệ rời mạng (churn) thấp giúp bảo vệ khả năng trả cổ tức 4%-7%."
         if is_invest:
             if slug == "brkb":
                 return 2, "Kho tiền mặt & T-bills kỷ lục (>$300B) của Berkshire hưởng lợi trực tiếp khi lãi suất ngắn hạn Mỹ neo cao, nâng thu nhập lãi bảo hiểm/kho bạc.", "Bù lại, các mảng nhạy lãi suất như BNSF, xây dựng nhà ở (Clayton Homes) và giá trị thị trường danh mục cổ phiếu có thể chậm nhịp."
@@ -1043,6 +1050,12 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 2. fed_cut
     if sc_id == "fed_cut":
+        if is_telecom:
+            if slug == "ericb":
+                return 1, "Lãi suất hạ nhiệt giúp các nhà mạng (AT&T, Verizon, Châu Âu) giải ngân CapEx nâng cấp mạng 5G/OpenRAN thuận lợi hơn.", "Động lực tăng trưởng RAN toàn cầu vẫn phụ thuộc lớn vào chu kỳ công nghệ 5G-Advanced và áp lực giá linh kiện năm 2027."
+            if slug == "gsat":
+                return 0, "Giá cổ phiếu bị giới hạn trần quanh mức giá thâu tóm $90,00 của Amazon nên ít biến động theo nhịp cắt lãi suất.", "Phần tùy chọn nhận 0,3210 cổ phiếu AMZN (trần $90) giúp tăng tính ổn định nếu thị trường công nghệ phục hồi."
+            return 2, "Chi phí lãi vay trên khối nợ hạ tầng giảm rõ rệt đồng thời nâng sức hấp dẫn tương đối của cổ tức tiền mặt 4,1%-7,25% (VZ, TMUS, TEL, TEL2b, TELIA).", "Cạnh tranh khuyến mãi giữa các nhà mạng hoặc áp lực chi tiêu phổ tần vẫn có thể giữ CapEx ở mức cao nếu chu kỳ công nghệ mới tăng tốc."
         if is_invest:
             if slug == "brkb":
                 return 0, "Thu nhập lãi từ kho T-bills khổng lồ giảm dần khi Fed hạ lãi, nhưng định giá danh mục cổ phiếu niêm yết và mảng công nghiệp/nhà ở phục hồi bù đắp.", "Lợi thế tiền mặt chờ săn thương vụ thâu tóm (elephants) vẫn giữ nguyên giá trị nếu kinh tế hạ cánh mềm."
@@ -1071,6 +1084,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 3. trade_war_tariffs
     if sc_id == "trade_war_tariffs":
+        if is_telecom:
+            if slug == "ericb":
+                return -1, "Chuỗi cung ứng thiết bị viễn thông và linh kiện bán dẫn xuyên biên giới chịu rủi ro thuế quan và chi phí linh kiện tăng bước vào năm 2027.", "Bù lại, Ericsson hưởng lợi trực diện từ chính sách loại bỏ thiết bị mạng Trung Quốc (Huawei/ZTE) tại Mỹ và Châu Âu."
+            return 0, "Dịch vụ viễn thông di động, băng rộng nội địa và kết nối vệ tinh gần như miễn nhiễm trực tiếp trước thuế quan hàng hóa.", "Nếu thương chiến kéo dài đẩy chi phí thiết bị mạng (smartphone, router) tăng, người dùng có thể kéo dài chu kỳ nâng cấp máy."
         if is_cyber:
             if slug in ("ftnt", "panw"):
                 return 0, "Doanh thu thuê bao SaaS miễn nhiễm thuế quan hàng hóa và căng thẳng địa chính trị thúc đẩy phòng thủ mạng, bù đắp rủi ro thuế nhập khẩu phần cứng firewall.", "Nếu chuỗi cung ứng thiết bị mạng tại Đài Loan/Đông Nam Á chịu thuế đối ứng nặng, biên gộp mảng Product phần cứng có thể co nhẹ."
@@ -1125,6 +1142,12 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 6. geopolitics_nato
     if sc_id == "geopolitics_nato":
+        if is_telecom:
+            if slug == "ericb":
+                return 1, "An ninh hạ tầng số NATO thúc đẩy thay thế hoàn toàn thiết bị Trung Quốc và đầu tư mạng 5G chuyên dụng quốc phòng tại Châu Âu/Mỹ.", "Áp lực chuỗi cung ứng linh kiện và ngân sách nhà mạng châu Âu phân tán có thể làm tiến độ nâng cấp RAN diễn ra từng bước."
+            if slug == "gsat":
+                return 1, "Kết nối vệ tinh trực tiếp thiết bị (D2D) và hạ tầng dự phòng khẩn cấp ngày càng được ưu tiên trong bối cảnh xung đột địa chính trị.", "Thị giá chủ yếu vẫn bám sát tiến độ đóng thương vụ mua lại của Amazon ($90/cp)."
+            return 0, "Hoạt động viễn thông nội địa Bắc Mỹ và Bắc Âu ít chịu tác động trực tiếp từ xung đột biên giới.", "Rủi ro tấn công mạng nhắm vào hạ tầng viễn thông trọng yếu (Telia, Telenor, Verizon) đòi hỏi duy trì chi phí bảo mật cao."
         if is_cyber:
             if slug == "gen":
                 return 1, "Lo ngại an toàn số cá nhân gia tăng nhẹ trong bất ổn địa chính trị, hỗ trợ giữ chân thuê bao bảo mật tiêu dùng.", "Không hưởng lợi trực tiếp từ ngân sách an ninh quốc gia/NATO như nhóm bảo mật hạ tầng doanh nghiệp."
@@ -1143,6 +1166,10 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 7. ai_capex_slowdown
     if sc_id == "ai_capex_slowdown":
+        if is_telecom:
+            if slug in ("ericb", "gsat"):
+                return 0, "Ít phụ thuộc vào chu kỳ đầu tư GPU trung tâm dữ liệu; Ericsson bám theo chu kỳ mạng di động RAN còn Globalstar neo theo thương vụ Amazon.", "Xu hướng ứng dụng AI vào tối ưu hóa mạng lưới vẫn hỗ trợ hiệu quả vận hành dài hạn."
+            return 1, "Dòng tiền tổ chức thường xoay vòng sang nhóm viễn thông phòng thủ tạo FCF cao và cổ tức tiền mặt đều đặn khi cơn sốt CapEx AI hạ nhiệt.", "Tốc độ tăng trưởng doanh thu dịch vụ hữu cơ của nhà mạng chỉ ở mức 1,5%-6%/năm nên khó tạo đột biến bội số."
         if is_invest:
             if slug == "9984":
                 return -3, "Phơi nhiễm trực diện nhất với chu kỳ AI qua cổ phần Arm Holdings, cam kết Stargate/OpenAI và danh mục công nghệ Vision Fund.", "Tài sản lõi ngoài AI và dòng tiền viễn thông Nhật (SoftBank Corp) giúp tạo lớp đệm thanh khoản."
@@ -1167,6 +1194,12 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
 
     # 8. credit_recession
     if sc_id == "credit_recession":
+        if is_telecom:
+            if slug == "ericb":
+                return -1, "Các nhà mạng toàn cầu thường trì hoãn mở rộng CapEx thiết bị mạng 5G RAN trong suy thoái kinh tế, gây áp lực lên doanh số Networks.", "Vị thế tiền mặt ròng (+13,45B SEK) và nguồn thu bản quyền IPR ~13,5B SEK/năm bảo vệ khả năng sinh tồn vững vàng."
+            if slug == "gsat":
+                return 0, "Thương vụ sáp nhập bằng tiền mặt/cổ phiếu với Amazon ($11,57B) làm lớp đệm bảo vệ cổ phiếu khỏi suy thoái tín dụng thông thường.", "Rủi ro spread nới rộng tạm thời nếu thị trường chung bán tháo và đặt câu hỏi về điều kiện đóng giao dịch."
+            return 1, "Kết nối di động và internet là tiện ích thiết yếu cuối cùng bị cắt giảm; dòng tiền FCF ổn định giúp VZ, TMUS, TEL, TEL2b, TELIA giữ vững cổ tức.", "Phân khúc doanh nghiệp (B2B) và cước chuyển vùng quốc tế (roaming) có thể suy giảm nhẹ trong suy thoái."
         if is_invest:
             if slug == "brkb":
                 return 2, "Pháo đài tiền mặt T-bills khổng lồ và nguồn thu bảo hiểm phi chu kỳ cho phép Berkshire vừa đứng vững vừa mua thâu tóm tài sản giá hời trong suy thoái.", "Mảng đường sắt (BNSF), bán lẻ và bất động sản suy giảm nhẹ lợi nhuận hoạt động theo chu kỳ kinh tế."

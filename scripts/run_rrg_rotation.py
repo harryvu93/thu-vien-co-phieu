@@ -34,7 +34,7 @@ US_UNIVERSE = [
     {"ticker": "XLB", "name": "Materials Select Sector", "group": "Sector", "lib_cats": ["Khai khoáng & Kim loại"], "defensive": False},
     {"ticker": "XLU", "name": "Utilities Select Sector", "group": "Sector", "lib_cats": [], "defensive": True},
     {"ticker": "XLRE", "name": "Real Estate Select Sector", "group": "Sector", "lib_cats": [], "defensive": False},
-    {"ticker": "XLC", "name": "Communication Services", "group": "Sector", "lib_cats": ["Công nghệ & AI"], "defensive": False},
+    {"ticker": "XLC", "name": "Communication Services", "group": "Sector", "lib_cats": ["Công nghệ & AI", "Viễn thông"], "defensive": False},
     {"ticker": "SMH", "name": "VanEck Semiconductor ETF", "group": "Thematic", "lib_cats": ["Bán dẫn & Phần cứng"], "defensive": False},
     {"ticker": "CIBR", "name": "First Trust Cybersecurity ETF", "group": "Thematic", "lib_cats": ["An ninh mạng"], "defensive": False},
     {"ticker": "IGV", "name": "iShares Tech-Software ETF", "group": "Thematic", "lib_cats": ["Phần mềm & Nền tảng"], "defensive": False},
@@ -59,7 +59,9 @@ NORDIC_UNIVERSE = [
     {"ticker": "LUG.ST", "name": "Lundin Gold Inc.", "group": "Gold", "slug": "lug", "currency": "SEK", "defensive": True},
     {"ticker": "EVO.ST", "name": "Evolution AB", "group": "Gaming", "slug": "evos", "currency": "SEK", "defensive": False},
     {"ticker": "EQNR.OL", "name": "Equinor ASA", "group": "Energy", "slug": "eqnr", "currency": "NOK", "defensive": True},
-    {"ticker": "ERIC-B.ST", "name": "Telefonaktiebolaget LM Ericsson", "group": "Telecom", "slug": None, "currency": "SEK", "defensive": False},
+    {"ticker": "ERIC-B.ST", "name": "Telefonaktiebolaget LM Ericsson", "group": "Telecom", "slug": "ericb", "currency": "SEK", "defensive": False},
+    {"ticker": "TEL.OL", "name": "Telenor ASA", "group": "Telecom", "slug": "tel", "currency": "NOK", "defensive": True},
+    {"ticker": "TEL2-B.ST", "name": "Tele2 AB (Class B)", "group": "Telecom", "slug": "tel2b", "currency": "SEK", "defensive": True},
     {"ticker": "INVE-B.ST", "name": "Investor AB (Class B)", "group": "Investment", "slug": "inveb", "currency": "SEK", "defensive": False},
 ]
 

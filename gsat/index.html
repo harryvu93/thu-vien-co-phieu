@@ -1,0 +1,2514 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Globalstar, Inc. (GSAT): Báo cáo Tài chính, Quản trị &amp; Định giá Doanh nghiệp (Q3/2026)</title>
+  <style>
+    :root {
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --fg: #0f172a;
+      --muted: #475569;
+      --primary: #0284c7;
+      --primary-soft: #e0f2fe;
+      --success: #059669;
+      --success-soft: rgba(5, 150, 105, 0.12);
+      --warning: #b45309;
+      --warning-soft: rgba(180, 83, 9, 0.12);
+      --error: #dc2626;
+      --error-soft: rgba(220, 38, 38, 0.12);
+      --c1: #0284c7;
+      --c2: #059669;
+      --c3: #d97706;
+      --c4: #7c3aed;
+      --c5: #db2777;
+      --c6: #0d9488;
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    html.dark {
+      color-scheme: dark;
+      --bg-page: #020617;
+      --bg-card: #0f172a;
+      --bg-subtle: #1e293b;
+      --border: #1e293b;
+      --border-strong: #334155;
+      --fg: #f8fafc;
+      --muted: #94a3b8;
+      --primary: #38bdf8;
+      --primary-soft: rgba(56, 189, 248, 0.14);
+      --success: #10b981;
+      --success-soft: rgba(16, 185, 129, 0.14);
+      --warning: #f59e0b;
+      --warning-soft: rgba(245, 158, 11, 0.14);
+      --error: #ef4444;
+      --error-soft: rgba(239, 68, 68, 0.14);
+      --c1: #38bdf8;
+      --c2: #10b981;
+      --c3: #f59e0b;
+      --c4: #a78bfa;
+      --c5: #f472b6;
+      --c6: #2dd4bf;
+      --shadow: 0 1px 4px rgba(0, 0, 0, 0.45);
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--fg);
+      line-height: 1.65;
+      font-size: 15px;
+    }
+    a { color: var(--primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .topbar {
+      position: sticky; top: 0; z-index: 40;
+      background: var(--bg-card); border-bottom: 1px solid var(--border); box-shadow: var(--shadow);
+    }
+    .topbar-inner {
+      max-width: 1340px; margin: 0 auto; padding: 12px 20px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .badge {
+      display: inline-block; padding: 3px 9px; border-radius: 6px; font-size: 12px; font-weight: 700;
+      background: linear-gradient(135deg, #0284c7, #059669); color: #ffffff;
+    }
+    .brand-title { font-weight: 700; font-size: 15px; color: var(--fg); }
+    .actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .btn {
+      border: 1px solid var(--border-strong); background: var(--bg-card); color: var(--fg);
+      padding: 6px 12px; border-radius: 7px; font-size: 12.5px; font-weight: 600; cursor: pointer;
+    }
+    .btn:hover { background: var(--bg-subtle); }
+    .btn-primary { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .btn-primary { color: #020617; }
+    .btn-primary:hover { opacity: 0.92; background: var(--primary); }
+
+    .layout {
+      max-width: 1340px; margin: 0 auto; padding: 24px 20px 64px;
+      display: grid; grid-template-columns: 262px minmax(0, 1fr); gap: 28px; align-items: start;
+    }
+    @media (max-width: 1040px) {
+      .layout { grid-template-columns: 1fr; }
+      .sidebar { display: none; }
+    }
+    .sidebar {
+      position: sticky; top: 76px; background: var(--bg-card); border: 1px solid var(--border);
+      border-radius: 12px; padding: 16px; box-shadow: var(--shadow); font-size: 12.8px;
+    }
+    .sidebar h3 {
+      margin: 0 0 10px; font-size: 11.5px; text-transform: uppercase; letter-spacing: 0.06em; color: var(--muted);
+    }
+    .toc-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 4px; }
+    .toc-list a { display: block; padding: 5px 8px; border-radius: 6px; color: var(--muted); font-weight: 500; line-height: 1.35; }
+    .toc-list a:hover { background: var(--bg-subtle); color: var(--fg); text-decoration: none; }
+
+    .article { min-width: 0; display: flex; flex-direction: column; gap: 24px; }
+    .hero, .section-card {
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px;
+      padding: 26px; box-shadow: var(--shadow);
+    }
+    .hero h1 { margin: 0 0 10px; font-size: clamp(22px, 2.5vw, 30px); line-height: 1.25; letter-spacing: -0.02em; }
+    .hero-sub { margin: 0 0 16px; font-size: 15px; font-style: italic; color: var(--muted); }
+    .kpi-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+    .chip { background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 999px; padding: 4px 11px; font-size: 12.2px; font-weight: 600; }
+
+    .section-card h2 { margin: 0 0 14px; font-size: 20px; color: var(--primary); border-bottom: 1px solid var(--border); padding-bottom: 10px; }
+    .section-card h3 { margin: 22px 0 10px; font-size: 16.5px; color: var(--fg); }
+    .section-card p { margin: 0 0 12px; }
+    .section-card ul, .section-card ol { margin: 0 0 14px; padding-left: 22px; }
+    .section-card li { margin-bottom: 6px; }
+
+    .table-wrap { overflow-x: auto; border: 1px solid var(--border); border-radius: 10px; margin: 14px 0 18px; }
+    table { width: 100%; border-collapse: collapse; font-size: 13px; text-align: left; }
+    thead { background: var(--bg-subtle); border-bottom: 1px solid var(--border-strong); }
+    th, td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: top; }
+    tbody tr:last-child td { border-bottom: none; }
+    tbody tr:hover { background: var(--bg-subtle); }
+    .row-highlight { background: var(--primary-soft); font-weight: 600; }
+    .text-pos { color: var(--success); font-weight: 600; }
+    .text-neg { color: var(--error); font-weight: 600; }
+    .text-warn { color: var(--warning); font-weight: 600; }
+
+    .diagram-box { margin: 18px 0; border: 1px solid var(--border-strong); border-radius: 12px; padding: 16px; background: var(--bg-subtle); }
+    .diagram-head { display: flex; flex-wrap: wrap; align-items: flex-start; justify-content: space-between; gap: 10px; margin-bottom: 12px; }
+    .diagram-tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--primary); }
+    .diagram-title { margin: 2px 0 0; font-size: 15px; font-weight: 700; }
+    .svg-container svg { width: 100%; height: auto; display: block; border-radius: 8px; }
+    .interactive-node { cursor: pointer; transition: opacity 0.15s ease; }
+    .interactive-node:hover { opacity: 0.85; }
+
+    .callout { border-left: 4px solid var(--primary); background: var(--primary-soft); border-radius: 8px; padding: 16px 18px; margin: 12px 0 16px; }
+    .callout-ok { border-left-color: var(--success); background: var(--success-soft); }
+    .callout-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+
+    .commentary-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 16px 0 20px; }
+    @media (max-width: 820px) { .commentary-grid { grid-template-columns: 1fr; } }
+    .commentary-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 12px;
+      padding: 18px; border-top: 4px solid var(--primary);
+    }
+    .commentary-card h4 { margin: 0 0 8px; font-size: 15px; color: var(--fg); }
+    .commentary-card p { margin: 0 0 8px; font-size: 13.5px; }
+    .commentary-card p:last-child { margin-bottom: 0; }
+
+    .geo-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; margin: 12px 0 18px; }
+    .geo-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .geo-reg { font-size: 13px; color: var(--fg); display: flex; justify-content: space-between; margin-bottom: 4px; }
+    .geo-reg strong { color: var(--primary); }
+    .geo-val { font-size: 12.5px; color: var(--fg); font-weight: 600; }
+    .geo-trend { font-size: 11.5px; color: var(--muted); margin-top: 3px; }
+
+    .event-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 14px 0 18px; }
+    @media (max-width: 820px) { .event-grid { grid-template-columns: 1fr; } }
+    .event-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 10px; padding: 15px 16px; display: flex; flex-direction: column; gap: 6px;
+    }
+    .event-card.event-pos { border-left-color: var(--success); }
+    .event-card.event-warn { border-left-color: var(--warning); }
+    .event-card.event-neg { border-left-color: var(--error); }
+    .event-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .event-date { font-size: 11.5px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .event-card h4 { margin: 2px 0; font-size: 14.5px; color: var(--fg); }
+    .event-card p { margin: 0; font-size: 13px; }
+    .event-takeaway { font-size: 12.5px; color: var(--primary); margin-top: 4px; }
+
+    .pmpm-strip { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 10px; margin: 14px 0 18px; }
+    @media (max-width: 960px) { .pmpm-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .pmpm-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .pmpm-item { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 11px 13px; }
+    .pmpm-item small { display: block; font-size: 11px; font-weight: 700; color: var(--muted); text-transform: uppercase; }
+    .pmpm-item strong { display: block; font-size: 18px; margin: 3px 0; }
+    .pmpm-item span { font-size: 11.5px; color: var(--muted); }
+
+    .sim-box { margin: 22px 0 8px; border: 1px solid var(--border-strong); border-radius: 14px; padding: 20px; background: var(--bg-subtle); }
+    .sim-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+    .sim-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; border-bottom: 1px solid var(--border-strong); padding-bottom: 12px; }
+    .sim-tab-btn {
+      padding: 8px 14px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); font-size: 13px; font-weight: 700; cursor: pointer;
+    }
+    .sim-tab-btn.active { background: var(--primary); border-color: var(--primary); color: #ffffff; }
+    html.dark .sim-tab-btn.active { color: #020617; }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .sim-presets { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+    .sim-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin-bottom: 18px; }
+    @media (max-width: 760px) { .sim-grid { grid-template-columns: 1fr; } }
+    .sim-field { background: var(--bg-card); border: 1px solid var(--border); border-radius: 10px; padding: 12px 14px; }
+    .sim-field label { display: flex; justify-content: space-between; align-items: center; font-size: 12.5px; font-weight: 600; color: var(--fg); margin-bottom: 8px; gap: 8px; }
+    .sim-row { display: flex; align-items: center; gap: 10px; }
+    .sim-row input[type="range"] { flex: 1; accent-color: var(--primary); cursor: pointer; }
+    .sim-num { width: 92px; padding: 5px 8px; border: 1px solid var(--border-strong); border-radius: 6px; background: var(--bg-page); color: var(--fg); font-size: 13px; font-weight: 700; text-align: right; }
+    .sim-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }
+    @media (max-width: 900px) { .sim-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .sim-kpis { grid-template-columns: 1fr; } }
+    .sim-kpi { background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 10px; padding: 14px; }
+    .sim-kpi-label { font-size: 11.5px; font-weight: 600; color: var(--muted); text-transform: uppercase; letter-spacing: 0.03em; }
+    .sim-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); }
+    .sim-kpi-sub { font-size: 11.5px; color: var(--muted); }
+
+    .heatmap-box { margin-top: 16px; background: var(--bg-card); border: 1px solid var(--border-strong); border-radius: 12px; padding: 14px; }
+    .heatmap-title { font-size: 13.5px; font-weight: 700; margin: 0 0 8px; color: var(--fg); }
+    .heatmap-table td, .heatmap-table th { text-align: center; font-size: 12px; padding: 7px 6px; font-variant-numeric: tabular-nums; }
+    .heatmap-table td.cell-pos { background: var(--success-soft); color: var(--success); font-weight: 700; }
+    .heatmap-table td.cell-warn { background: var(--warning-soft); color: var(--warning); font-weight: 600; }
+    .heatmap-table td.cell-neg { background: var(--error-soft); color: var(--error); font-weight: 600; }
+    .heatmap-table td.cell-base { background: var(--primary-soft); color: var(--primary); font-weight: 800; outline: 2px solid var(--primary); outline-offset: -2px; }
+
+    .f13-kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; margin: 14px 0 18px; }
+    @media (max-width: 860px) { .f13-kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 520px) { .f13-kpis { grid-template-columns: 1fr; } }
+    .f13-kpi { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-radius: 10px; padding: 12px 14px; }
+    .f13-kpi-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); }
+    .f13-kpi-val { font-size: 20px; font-weight: 800; margin: 4px 0 2px; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .f13-kpi-sub { font-size: 11.5px; color: var(--muted); line-height: 1.4; }
+    .f13-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .f13-grid { grid-template-columns: 1fr; } }
+    .f13-card { background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary); border-radius: 10px; padding: 15px 16px; }
+    .f13-card.f13-warn { border-left-color: var(--warning); background: var(--warning-soft); }
+    .f13-card h4 { margin: 0 0 8px; font-size: 14.5px; color: var(--fg); }
+    .f13-card p, .f13-card li { font-size: 13px; line-height: 1.55; }
+    .f13-card ul { margin: 0; padding-left: 18px; }
+    .f13-badge { display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 11px; font-weight: 700; background: var(--primary-soft); color: var(--primary); }
+    .f13-badge.pos { background: var(--success-soft); color: var(--success); }
+    .f13-badge.neg { background: var(--error-soft); color: var(--error); }
+    .f13-badge.warn { background: var(--warning-soft); color: var(--warning); }
+
+    .scen-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; margin: 16px 0 18px; }
+    @media (max-width: 860px) { .scen-grid { grid-template-columns: 1fr; } }
+    .scen-card {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-top: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .scen-card.scen-bear { border-top-color: var(--error); }
+    .scen-card.scen-base { border-top-color: var(--primary); }
+    .scen-card.scen-bull { border-top-color: var(--success); }
+    .scen-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .scen-title { font-size: 15px; font-weight: 800; color: var(--fg); margin: 0; }
+    .scen-prob { font-size: 11.5px; font-weight: 800; padding: 3px 9px; border-radius: 999px; background: var(--primary-soft); color: var(--primary); }
+    .scen-bear .scen-prob { background: var(--error-soft); color: var(--error); }
+    .scen-bull .scen-prob { background: var(--success-soft); color: var(--success); }
+    .scen-price-row { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+    .scen-price { font-size: 24px; font-weight: 800; color: var(--fg); font-variant-numeric: tabular-nums; }
+    .scen-delta { font-size: 13px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .scen-bear .scen-delta { color: var(--error); }
+    .scen-base .scen-delta { color: var(--primary); }
+    .scen-bull .scen-delta { color: var(--success); }
+    .scen-block { font-size: 12.8px; line-height: 1.5; color: var(--fg); }
+    .scen-block strong { display: block; font-size: 11px; text-transform: uppercase; letter-spacing: 0.04em; color: var(--muted); margin-bottom: 2px; }
+
+    .scen-ev-box {
+      background: var(--bg-subtle); border: 1px solid var(--border-strong); border-left: 4px solid var(--primary);
+      border-radius: 12px; padding: 16px 18px; margin: 14px 0 18px;
+    }
+    .scen-ev-top { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-bottom: 14px; }
+    @media (max-width: 760px) { .scen-ev-top { grid-template-columns: 1fr; } }
+    .scen-ev-metric { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 11px 13px; }
+    .scen-ev-metric small { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; color: var(--muted); }
+    .scen-ev-metric strong { display: block; font-size: 20px; font-weight: 800; color: var(--fg); margin: 3px 0 2px; font-variant-numeric: tabular-nums; }
+    .scen-ev-metric span { font-size: 12px; color: var(--muted); }
+    .scen-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 760px) { .scen-zones { grid-template-columns: 1fr; } }
+    .scen-zone { background: var(--bg-card); border: 1px solid var(--border); border-top: 3px solid var(--primary); border-radius: 9px; padding: 10px 12px; font-size: 12.5px; }
+    .scen-zone.zone-buy { border-top-color: var(--success); }
+    .scen-zone.zone-hold { border-top-color: var(--primary); }
+    .scen-zone.zone-trim { border-top-color: var(--warning); }
+    .scen-zone strong { display: block; font-size: 12px; margin-bottom: 3px; }
+
+    #tooltip {
+      position: fixed; z-index: 60; pointer-events: none; display: none; max-width: 340px;
+      padding: 8px 11px; border-radius: 8px; border: 1px solid var(--border-strong);
+      background: var(--bg-card); color: var(--fg); box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+      font-size: 12px; line-height: 1.45;
+    }
+    @media print {
+      .topbar, .sidebar, .actions, .diagram-head .actions, .sim-presets, .sim-tabs, #hub-back-link { display: none !important; }
+      .tab-pane { display: block !important; margin-bottom: 18px; }
+      .layout { display: block; padding: 0; }
+      .section-card, .hero { box-shadow: none; border: none; padding: 12px 0; }
+    }
+<!-- MARKET_PRICE_CSS_START -->
+    .market-price-bar { margin: 14px 0 12px; padding: 12px 14px; background: var(--bg-subtle); border: 1px solid var(--border); border-radius: 12px; }
+    .mpb-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+    @media (max-width: 900px) { .mpb-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    @media (max-width: 560px) { .mpb-grid { grid-template-columns: 1fr; } }
+    .mpb-cell { background: var(--bg-card); border: 1px solid var(--border); border-radius: 9px; padding: 10px 12px; }
+    .mpb-k { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); }
+    .mpb-v { font-size: 16.5px; font-weight: 800; color: var(--fg); margin: 4px 0 2px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-variant-numeric: tabular-nums; }
+    .mpb-sub { font-size: 12px; color: var(--muted); line-height: 1.45; }
+    .mpb-pill { display: inline-flex; align-items: center; gap: 4px; padding: 2px 7px; border-radius: 999px; font-size: 11.5px; font-weight: 700; font-variant-numeric: tabular-nums; }
+    .mpb-pill.pos { background: var(--success-soft, rgba(5, 150, 105, 0.12)); color: var(--success, #059669); }
+    .mpb-pill.neg { background: var(--error-soft, rgba(220, 38, 38, 0.12)); color: var(--error, #dc2626); }
+    .mpb-dot { display: inline-block; width: 7px; height: 7px; border-radius: 999px; background: var(--muted); flex-shrink: 0; }
+    .mpb-dot.live { background: var(--success, #10b981); box-shadow: 0 0 0 3px var(--success-soft, rgba(16, 185, 129, 0.18)); }
+<!-- MARKET_PRICE_CSS_END -->
+  </style>
+</head>
+<body>
+  <div id="tooltip"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <span class="badge">DEEP-DIVE Q3/2026</span>
+        <span class="brand-title">Globalstar, Inc. (GSAT) · Viễn thông</span>
+      </div>
+      <div class="actions">
+        <button class="btn" id="btn-theme" type="button">Chế độ Tối / Sáng</button>
+        <button class="btn btn-primary" onclick="window.print()" type="button">In / Xuất PDF</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <h3>Mục lục Chuyên sâu (10 Phần)</h3>
+      <ul class="toc-list">
+        <li><a href="#sec-overview">1. Tóm tắt &amp; Sub-Sector (Sec. 9)</a></li>
+        <li><a href="#sec-segments">2. Bức tranh TC Sankey &amp; Mảng KD</a></li>
+        <li><a href="#sec-accounting">3. Kiểm toán Graham &amp; Biên LN</a></li>
+        <li><a href="#sec-catalysts">4. Sự kiện &amp; Earnings Call 2026</a></li>
+        <li><a href="#sec-moat">5. Con hào &amp; So sánh Đối thủ</a></li>
+        <li><a href="#sec-governance">6. Điều hành, Form 4 &amp; Vốn</a></li>
+        <li><a href="#sec-risks">7. Ma trận 6 Rủi ro Trọng yếu</a></li>
+        <li><a href="#sec-13f">8. Sở hữu Tổ chức &amp; Form 13F</a></li>
+        <li><a href="#sec-scenarios">9. Định giá 2026-2030 &amp; DCF</a></li>
+        <li><a href="#sec-legend-audit">10. Bình luận Độc lập &amp; 8 HT</a></li>
+      </ul>
+    </aside>
+
+    <main class="article">
+      <section class="hero">
+        <h1>GLOBALSTAR, INC. (NMS: GSAT): BÁO CÁO TÀI CHÍNH, QUẢN TRỊ &amp; ĐỊNH GIÁ DOANH NGHIỆP</h1>
+        <p class="hero-sub">Cổ phiếu chênh lệch sáp nhập vệ tinh trực tiếp thiết bị (D2D): Amazon công bố thâu tóm Globalstar trị giá ~$11,57 tỷ ngày 14/04/2026 ($90,00 tiền mặt tối đa 40% hoặc 0,3210 CP AMZN trần $90/cp). Ngày 27/10/2026 FCC đã phê duyệt chuyển nhượng giấy phép, dự kiến đóng thương vụ năm 2027. Thị giá $86,17 tạo biên spread cơ sở +4,4% trong lúc công ty tạm dừng guidance truyền thống.</p>
+        <!-- MARKET_PRICE_BAR_START -->
+<div class="market-price-bar" id="market-price-bar" data-price-key="gsat">
+  <div class="mpb-grid">
+    <div class="mpb-cell">
+      <div class="mpb-k">Thị giá mới nhất (NASDAQ: GSAT)</div>
+      <div class="mpb-v"><span id="mpb-price">$86,17</span><span id="mpb-chg" class="mpb-pill neg">-$0,115 / -0,13%</span></div>
+      <div class="mpb-sub" id="mpb-prev">Đóng cửa phiên trước: $86,28</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Ngày &amp; Giờ chốt giá</div>
+      <div class="mpb-v"><span class="mpb-dot live" id="mpb-dot"></span><span id="mpb-time-cet">11/12/2026 22:00 CET</span></div>
+      <div class="mpb-sub" id="mpb-session">NASDAQ · Phiên tham chiếu Yahoo Finance</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Biên độ 52 tuần &amp; Đồng bộ</div>
+      <div class="mpb-v" id="mpb-52w">$53,67 - $87,32</div>
+      <div class="mpb-sub" id="mpb-sync">Đồng bộ: 11/12/2026 22:00 CET · Yahoo Finance (v8/finance/chart)</div>
+    </div>
+    <div class="mpb-cell">
+      <div class="mpb-k">Mốc giá nền lập BCTC</div>
+      <div class="mpb-v" id="mpb-base">$86,17 (13/12/2026)</div>
+      <div class="mpb-sub" id="mpb-vs-base">Biến động từ ngày lập: 0,0% (bảng định giá neo giá nền)</div>
+    </div>
+  </div>
+</div>
+<!-- MARKET_PRICE_BAR_END -->
+        <div class="kpi-chips">
+          <span class="chip">Cập nhật: 11/12/2026</span> <span class="chip">GSAT: $86,17 · Vốn hóa $11,17B</span> <span class="chip">Nhóm Lynch: Asset Play</span> <span class="chip">Sub-sector: Thông tin Vệ tinh Quỹ đạo Thấp &amp; Chênh lệch Sáp nhập (LEO Satellite MSS &amp; M&amp;A Arbitrage)</span> <span class="chip">8 Huyền thoại: 6,4/10</span> <span class="chip">EV Trọng số: $85,05 (-1,3%)</span> <span class="chip">Giá hiện tại / Giá thâu tóm AMZN: $86,17 / $90,00 Deal Cap</span> <span class="chip">P/E Forward &amp; P/B Sổ sách: Fwd 145,41x / P/B 40,29x</span> <span class="chip">Doanh thu TTM / KQKD Q3/26: $277,70M (-4,0%) / Q3 $70,9M</span> <span class="chip">Sinh lời GAAP Q3 &amp; TTM: Lỗ Q3 -$15,7M (-$0,14/cp)</span>
+        </div>
+      </section>
+
+      <section id="sec-overview" class="section-card">
+        <h2>1. Tóm tắt Điều hành &amp; Chỉ số Đặc thù Ngành (Section 9)</h2>
+        <p>Thương vụ Amazon mua lại ~$11,57 tỷ chuyển hóa Globalstar thành bài toán Merger Arbitrage: Ngày 14/04/2026, Amazon đạt thỏa thuận chính thức thâu tóm Globalstar (NASDAQ: GSAT) nhằm tích hợp phổ tần MSS toàn cầu và trạm mặt đất vào mạng lưới vệ tinh quỹ đạo thấp Amazon Leo (tiền thân Project Kuiper) phục vụ kết nối trực tiếp tới điện thoại (Direct-to-Device - D2D) cạnh tranh với SpaceX Starlink. Cổ đông GSAT được chọn $90,00 tiền mặt/cp (trần tổng tỷ lệ tiền mặt tối đa 40%, phần vượt sẽ quy đổi theo tỷ lệ) hoặc 0,3210 cổ phiếu AMZN (trần định giá $90,00/cp), kèm khả năng điều chỉnh giảm tối đa $110 triệu nếu chậm mốc phóng vệ tinh.</p>
+<p>Nút thắt pháp lý FCC đã mở khóa ngày 27/10/2026: Sau khi FCC Space Bureau chính thức phê duyệt chuyển giao quyền kiểm soát giấy phép vệ tinh và trạm mặt đất sang Amazon ngày 27/10/2026 (với điều kiện duy trì các thỏa thuận an ninh chính phủ Mỹ cùng DoD/DOJ/FBI), lộ trình hoàn tất thương vụ hướng tới năm 2027 tùy thuộc nốt phê duyệt tại một số khu vực quốc tế (như Pháp) và các điều kiện đóng kỹ thuật. Từ thời điểm này, Globalstar ngừng tổ chức họp báo KQKD và ngừng cung cấp dự phóng (guidance) tài chính truyền thống.</p>
+<p>Hiện trạng vận hành Q3/2026 và vai trò bệ đỡ lịch sử của Apple: Doanh thu Q3/2026 đạt $70,9 triệu (-4% YoY, gồm $65,4M doanh thu dịch vụ và $5,5M thiết bị IoT thương mại tăng +31% YoY), Adj EBITDA đạt $30,3 triệu (giảm từ $37,6M cùng kỳ) và lỗ ròng GAAP -$15,7 triệu (-$0,14/cp) do chi phí lãi vay ngầm định tăng. Trong giai đoạn tiền sáp nhập, Apple từng đóng vai trò mỏ neo (~63% - 64% nguồn thu và tài trợ phần lớn CapEx chòm sao mới) giúp Globalstar phóng thành công loạt vệ tinh thay thế HIBLEO-4 đầu tiên và nhận phê duyệt chòm sao C-3 tại Mỹ lẫn Đức.</p>
+<p>Định giá &amp; hành động: Ở thị giá $86,17 (gần đỉnh 52 tuần $87,32, vốn hóa $11,17B, nội bộ Thermo/James Monroe III nắm tới 59,42%), GSAT không còn câu chuyện tăng trưởng độc lập mà mang lại biên chênh lệch (arbitrage spread) +4,4% nếu giao dịch đóng thành công ở $90,00 trong năm 2027. Trọng số kịch bản Weighted EV đạt $85,05 (-1,3% do tính cả xác suất rủi ro 15% thương vụ trục trặc về $55). Không phù hợp kỳ vọng nhân nhiều lần vốn; chỉ phù hợp nhà đầu tư chuyên arbitrage tích lũy khi có nhịp chiết khấu về $80 - $84.</p>
+        <div class="callout">
+          <strong>Định vị Chuỗi giá trị &amp; Ngành:</strong> Ngành: <strong>Viễn thông</strong> · Sub-sector: <strong>Thông tin Vệ tinh Quỹ đạo Thấp &amp; Chênh lệch Sáp nhập (LEO Satellite MSS &amp; M&amp;A Arbitrage)</strong> · Phân loại Peter Lynch: <strong>Asset Play</strong> · Đánh giá đồng thuận Phố Wall: <strong>NONE</strong> (Target Mean: $90,00, High: $90,00, Low: $90,00).
+        </div>
+        <h3>Bảng Chỉ số Đặc thù Quyết định của Sub-Sector</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ số Đặc thù Ngành</th><th>Mức Hiện tại</th><th>Ngưỡng Chuẩn / Ngành</th><th>Đánh giá Tác động</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Biên Chênh lệch Sáp nhập (Merger Arbitrage Spread vs. $90,00)</strong></td><td>Thị giá $86,17 vs Giá đề nghị $90,00 (+4,4% spread gộp; trần 40% tiền mặt / 0,3210 AMZN)</td><td>Spread 4% - 6% cho kỳ đóng 6 - 12 tháng hậu FCC approval phản ánh xác suất hoàn tất giao dịch ~85% - 90%</td><td class="text-warn">Phần thưởng tối đa bị chặn ở $90,00 (kèm trừ tối đa $110M nếu trễ tiến độ vệ tinh), nên dư địa tăng giá từ mặt bằng $86,17 rất mỏng so với rủi ro đuôi.</td></tr><tr><td><strong>Tiến độ Pháp lý FCC &amp; Chấp thuận Quốc tế (Mỹ, Pháp)</strong></td><td>FCC Space Bureau đã phê duyệt 27/10/2026; còn phê duyệt quốc tế &amp; D2D</td><td>Phê duyệt FCC tại Mỹ là rào cản lớn nhất; rủi ro còn lại nằm ở cơ quan quản lý viễn thông Pháp và điều kiện kỹ thuật D2D</td><td class="text-pos">Quyết định ngày 27/10/2026 của FCC giảm mạnh xác suất hủy kèo từ phía chống độc quyền Mỹ, mở đường đóng thương vụ trong năm 2027.</td></tr><tr><td><strong>Mốc Vận hành Vệ tinh HIBLEO-4 / C-3 &amp; Điều khoản Điều chỉnh $110M</strong></td><td>Đã phóng loạt HIBLEO-4 đầu tiên Q3/26; đạt phê duyệt C-3 tại Mỹ và Đức</td><td>Hoàn thành đúng hạn phóng vệ tinh thay thế để tránh bị Amazon trừ tới $110M (~$0,85/cp) vào tổng giá trị thanh toán</td><td class="text-pos">Việc phóng thành công loạt HIBLEO-4 đầu tiên giúp thu hẹp rủi ro bị khấu trừ giá trị sáp nhập, dù tiến độ cả chuỗi vẫn cần giám sát.</td></tr><tr><td><strong>Phụ thuộc Apple (~63%-64% Nguồn thu) &amp; Lợi nhuận Sổ sách</strong></td><td>Q3 DT $70,9M (-4% YoY) | Adj EBITDA $30,3M | Lỗ ròng Q3 -$15,7M</td><td>Apple tài trợ phần lớn nâng cấp hạ tầng nhưng áp lực khấu hao &amp; chi phí tài chính khiến lợi nhuận GAAP âm (-$378,9M FCF TTM)</td><td class="text-warn">Nếu định giá theo lợi nhuận vận hành độc lập (Fwd P/E 145x, P/B 40,3x), GSAT cực kỳ đắt; giá trị hoàn toàn dựa trên tài sản phổ tần S/L-band.</td></tr><tr><td><strong>Khả năng Đáo nợ &amp; Dòng tiền Trong thời gian Chờ Đóng Deal</strong></td><td>Tiền mặt $329,94M | Nợ $409,37M (D/E 147,68%) | OCF $472,76M</td><td>Duy trì đủ thanh khoản xây chòm sao vệ tinh mới cho đến khi về chung bảng cân đối của Amazon</td><td class="text-pos">Dòng tiền ứng trước từ đối tác và lượng tiền mặt $330M đủ giúp Globalstar vận hành an toàn đến ngày đóng sáp nhập 2027.</td></tr><tr><td><strong>Quyền Kiểm soát Cổ đông Lớn (Thermo / James Monroe III)</strong></td><td>Nội bộ nắm 59,42% (Định chế nắm 30,47%)</td><td>Cổ đông kiểm soát đồng thuận cao đảm bảo thông qua bỏ phiếu sáp nhập thuận lợi</td><td class="text-pos">Tỷ lệ nắm giữ 59,42% của Chủ tịch James Monroe III loại bỏ hoàn toàn rủi ro cổ đông bác bỏ thương vụ Amazon.</td></tr></tbody>
+          </table>
+        </div>
+        <p>Globalstar là trường hợp đặc biệt nhất trong nhóm Viễn thông: bản chất doanh nghiệp là nhà cung cấp dịch vụ vệ tinh quỹ đạo thấp (LEO MSS) nắm giữ dải phổ tần S-band và L-band cực kỳ quý hiếm cho kết nối trực tiếp tới smartphone (D2D), nhưng kể từ ngày 14/04/2026 cổ phiếu GSAT vận động gần như hoàn toàn theo logic &#x27;Chênh lệch Sáp nhập&#x27; (Merger Arbitrage) quanh mức giá thâu tóm $90,00 của Amazon ($11,57 tỷ). Do Globalstar đã tạm dừng hoàn toàn guidance tài chính và FCC đã bật đèn xanh vào ngày 27/10/2026, nhà đầu tư không thể định giá GSAT bằng P/E (đang âm/145x) hay P/B (40,3x), mà phải cân đo phần spread còn lại (+4,4% giữa $86,17 và $90,00) so với rủi ro trễ tiến độ quốc tế, điều chỉnh giảm tối đa $110M theo mốc vệ tinh, hoặc xác suất rất nhỏ thương vụ đổ bể khiến cổ phiếu rơi lại về giá trị độc lập (~$50 - $60).</p>
+      </section>
+
+      <section id="sec-segments" class="section-card">
+        <h2>2. Bức tranh Tài chính Q3/2026, Dòng chảy Sankey &amp; Bóc tách Mảng Kinh doanh</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Mảng Kinh doanh / Dòng Thu</th><th>Quy mô Doanh thu</th><th>Tỷ trọng / Biên</th><th>Tăng trưởng YoY</th><th>Biên LN / Đóng góp</th><th>Vai trò Chiến lược &amp; Kinh tế Đơn vị</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Dịch vụ Vệ tinh MSS &amp; Hợp tác Apple/Amazon Leo</strong></td><td>Q3 DT $65,4M (chiếm ~92% tổng DT)</td><td><strong>92,0%</strong></td><td class="text-neg">-6% YoY do điều chỉnh bồi hoàn chi phí</td><td>Adj EBITDA Q3 $30,3M</td><td>Bao gồm hợp đồng công suất mạng vệ tinh cho thiết bị tiêu dùng Apple và chuẩn bị hạ tầng D2D cho Amazon.</td></tr><tr><td><strong>Thiết bị IoT Thương mại &amp; Đầu cuối</strong></td><td>Q3 DT $5,5M (~8% tổng DT)</td><td><strong>8,0%</strong></td><td class="text-pos">+31% YoY</td><td>Tăng trưởng mạnh nhờ đơn hàng giám sát tài sản/năng lượng</td><td>Mảng thiết bị IoT vệ tinh phục hồi tích cực về doanh số thương mại.</td></tr></tbody>
+          </table>
+        </div>
+        <ul><li><strong>Giá vốn &amp; Lợi nhuận Gộp:</strong> Giá vốn hàng bán TTM khoảng <strong>$110,0M</strong> (39,6% doanh thu), tạo ra <strong>$168,0M</strong> lợi nhuận gộp (biên gộp <strong>60,6%</strong>).</li><li><strong>Đòn bẩy Chi phí Hoạt động &amp; EBIT:</strong> Chi phí vận hành (R&amp;D, SG&amp;A) ước tính <strong>$157,0M</strong>, đưa EBIT hoạt động đạt <strong>$11,0M</strong> (biên hoạt động <strong>3,9%</strong>).</li><li><strong>Lợi nhuận Ròng &amp; Chuyển hóa Tiền mặt:</strong> Lợi nhuận ròng GAAP TTM đạt <strong>-$69,0M</strong> (biên ròng <strong>-24,7%</strong>); Dòng tiền Tự do (FCF) TTM đạt <strong>-$379,0M</strong> (biên FCF <strong>-136,4%</strong>).</li></ul>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Sơ đồ Dòng chảy Tài chính 01 (Chuẩn NVDA Sankey)</div>
+              <h4 class="diagram-title">Dòng chảy Sankey Báo cáo Thu nhập Hợp nhất GSAT: Doanh thu -&gt; Lợi nhuận -&gt; FCF (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-sankey','gsat-sankey.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-sankey','gsat-sankey.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-sankey"></div>
+        </div>
+        <h3>Phân bổ Địa lý &amp; Động lực Khu vực</h3><div class="geo-grid"><div class="geo-card"><div class="geo-reg">Hoa Kỳ &amp; Bắc Mỹ (Phổ tần lõi, Trạm mặt đất &amp; Hợp tác Amazon/Apple) <strong>75,0%</strong></div><div class="geo-val">Trung tâm doanh thu dịch vụ và phê duyệt FCC 27/10/2026</div><div class="geo-trend">Thúc đẩy tích hợp trực tiếp vào mạng vệ tinh Amazon Leo D2D.</div></div><div class="geo-card"><div class="geo-reg">Châu Âu &amp; Quốc tế (Đức, Pháp &amp; Phủ sóng Toàn cầu) <strong>25,0%</strong></div><div class="geo-val">Chờ hoàn tất phê duyệt bổ sung tại Pháp sau khi Đức đã duyệt C-3</div><div class="geo-trend">Hoàn tất thủ tục pháp lý xuyên biên giới là bước cuối trước khi đóng thương vụ.</div></div></div>
+      </section>
+
+      <section id="sec-accounting" class="section-card">
+        <h2>3. Kiểm toán Kế toán, Biên Lợi nhuận &amp; Vốn Lưu động (Graham &amp; I. Fisher)</h2>
+        <div class="pmpm-strip">
+          <div class="pmpm-item"><small>P/E Trailing / Fwd</small><strong>N/A / 145,4x</strong><span>Định giá lợi nhuận</span></div>
+          <div class="pmpm-item"><small>EV / EBITDA</small><strong>135,0x</strong><span>Bội số doanh nghiệp</span></div>
+          <div class="pmpm-item"><small>P / B</small><strong>40,29x</strong><span>Giá / Giá trị sổ sách</span></div>
+          <div class="pmpm-item"><small>ROE / ROA</small><strong>-21,4%</strong><span>ROA: 0,3%</span></div>
+          <div class="pmpm-item"><small>Tiền mặt / Nợ</small><strong>$329,9M</strong><span>Nợ: $409,4M</span></div>
+          <div class="pmpm-item"><small>D/E &amp; Current</small><strong>147,7%</strong><span>Current Ratio: 1,59x</span></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ xương Bảng cân đối (Graham)</h4>
+            <p>Nhìn thuần túy theo Graham độc lập, bảng cân đối của Globalstar tại Q3/2026 có $329,94M tiền mặt so với $409,37M nợ vay (nợ ròng -$79,43M, D/E 147,68%) trên vốn chủ sở hữu rất mỏng, tạo P/B sổ sách lên tới 40,29x ở vốn hóa $11,17 tỷ. Toàn bộ luận điểm tài sản của GSAT không nằm trên sổ sách lịch sử mà nằm ở giá trị khan hiếm của dải phổ tần vô tuyến toàn cầu, được định giá xác nhận ở mức $11,57 tỷ qua thương vụ mua lại bằng tiền mặt và cổ phiếu của Amazon.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Dòng máu Lợi nhuận &amp; Dòng tiền</h4>
+            <p>Doanh thu TTM đạt $277,70M (-4,0% YoY; riêng Q3/26 đạt $70,9M), biên gộp 60,60% nhưng biên ròng TTM âm -24,72% (Q3 lỗ ròng -$15,7M do chi phí lãi vay phi tiền mặt và đầu tư hệ thống). Dòng tiền hoạt động OCF TTM đạt dương $472,76M chủ yếu nhờ khoản ứng trước tài trợ hạ tầng vệ tinh từ đối tác (Apple), nhưng sau khi trừ chi phí phóng chòm sao vệ tinh mới, FCF TTM âm -$378,87M. Rõ ràng Globalstar sẽ không đủ biên an toàn lợi nhuận nếu đứng một mình thiếu sự hậu thuẫn vốn của Apple hay Amazon.</p>
+          </div>
+        </div>
+        <div class="callout"><strong>Kiểm toán Vốn lưu động &amp; Tái đầu tư CapEx (Kỳ gần nhất):</strong> Phải thu / Doanh thu quý: <strong>31,5%</strong> · Hàng tồn kho / Doanh thu: <strong>15,8%</strong> · Cường độ CapEx / OCF: <strong>114,2%</strong> · Tỷ lệ chuyển hóa OCF / Lợi nhuận ròng: <strong>N/A</strong>.</div>
+        <div class="callout callout-warn">
+          <strong>Khiêm tốn trước Bảng tính (Irving Fisher):</strong> Không thể áp dụng định giá DCF độc lập chuẩn (vốn chỉ cho giá trị vận hành nhỏ hơn rất nhiều) làm mỏ neo khi đã có hợp đồng sáp nhập ràng buộc. Mô hình nhạy cảm nhất với 3 biến số sự kiện: (1) Thời điểm đóng giao dịch thực tế trong năm 2027 (kéo dài làm giảm tỷ suất sinh lời năm hóa của spread +4,4%); (2) Việc hoàn tất mốc phóng vệ tinh HIBLEO-4/C-3 để tránh điều chỉnh giá tối đa $110M; và (3) Thị giá cổ phiếu AMZN đối với phần 60%+ lựa chọn quy đổi bằng 0,3210 cổ phiếu AMZN (dù được đặt trần ở $90,00).
+        </div>
+
+        <h3>Kết quả Kinh doanh &amp; Dòng tiền các Quý gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kỳ BCTC</th><th>Doanh thu</th><th>Biên Gộp</th><th>EBIT (Biên EBIT)</th><th>Lợi nhuận ròng</th><th>OCF / CapEx</th><th>FCF</th></tr>
+            </thead>
+            <tbody><tr><td><strong>06/2025</strong></td><td>N/A</td><td>N/A</td><td>N/A (N/A)</td><td class="">N/A</td><td>N/A / -$81,2M</td><td>N/A</td></tr><tr><td><strong>09/2025</strong></td><td>$73,8M</td><td>65,3%</td><td>$10,3M (13,9%)</td><td class="text-pos">$1,1M</td><td>$236,0M / -$119,8M</td><td>$116,2M</td></tr><tr><td><strong>12/2025</strong></td><td>$72,0M</td><td>61,9%</td><td>-$296,0K (-0,4%)</td><td class="text-neg">-$11,6M</td><td>$175,9M / N/A</td><td>$459,4M</td></tr><tr><td><strong>03/2026</strong></td><td>$70,1M</td><td>63,0%</td><td>$8,2M (11,8%)</td><td class="text-neg">-$17,4M</td><td>$35,2M / -$116,4M</td><td>-$81,2M</td></tr><tr><td><strong>06/2026</strong></td><td>$64,8M</td><td>58,3%</td><td>-$4,8M (-7,4%)</td><td class="text-neg">-$26,5M</td><td>$124,5M / -$91,9M</td><td>$32,6M</td></tr><tr><td><strong>09/2026</strong></td><td>$70,9M</td><td>59,0%</td><td>$7,6M (10,7%)</td><td class="text-neg">-$15,7M</td><td>$137,1M / -$156,5M</td><td>-$19,4M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 02</div>
+              <h4 class="diagram-title">Xu hướng Doanh thu &amp; Lợi nhuận ròng / Dòng tiền theo Quý (USD)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-quarterly','gsat-quarterly.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-quarterly','gsat-quarterly.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-quarterly"></div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Chất lượng Lợi nhuận 03</div>
+              <h4 class="diagram-title">Quỹ đạo Biên Lợi nhuận Gộp, Biên EBIT &amp; Biên FCF qua các Quý (%)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-margins','gsat-margins.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-margins','gsat-margins.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-margins"></div>
+        </div>
+
+        <h3>Bảng Cân đối &amp; Lợi nhuận Thường niên gần nhất (USD)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Năm TC</th><th>Doanh thu</th><th>EBIT</th><th>LN Ròng</th><th>FCF</th><th>Tiền mặt / Tổng Nợ</th><th>Vốn Chủ sở hữu</th></tr>
+            </thead>
+            <tbody><tr><td><strong>FY 2022</strong></td><td>$148,5M</td><td>-$54,5M</td><td>-$256,9M</td><td>$23,8M</td><td>$32,1M / $222,1M</td><td>$314,8M</td></tr><tr><td><strong>FY 2023</strong></td><td>$223,8M</td><td>$198,0K</td><td>-$24,7M</td><td>-$92,5M</td><td>$56,7M / $392,5M</td><td>$379,0M</td></tr><tr><td><strong>FY 2024</strong></td><td>$250,3M</td><td>-$393,0K</td><td>-$63,2M</td><td>$320,3M</td><td>$391,2M / $541,9M</td><td>$358,9M</td></tr><tr><td><strong>FY 2025</strong></td><td>$273,0M</td><td>$14,7M</td><td>-$8,7M</td><td>$513,6M</td><td>$447,5M / $546,3M</td><td>$355,7M</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tài chính 04</div>
+              <h4 class="diagram-title">Cân đối Tiền mặt vs. Tổng Nợ &amp; Dòng tiền Tự do (FCF) Thường niên</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-cash','gsat-cash-debt.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-cash','gsat-cash-debt.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-cash"></div>
+        </div>
+      </section>
+
+      <section id="sec-catalysts" class="section-card">
+        <h2>4. Sự kiện Chiến lược 2026, Chất xúc tác &amp; Biên bản Earnings Call</h2>
+        <div class="event-grid">
+          <div class="event-card event-pos"><div class="event-meta"><span class="event-date">27/10/2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>FCC Space Bureau phê duyệt chuyển nhượng giấy phép sang Amazon</h4><p>FCC chấp thuận chuyển quyền kiểm soát giấy phép phổ tần MSS và trạm mặt đất của Globalstar cho Amazon kèm điều kiện an ninh quốc gia.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Gỡ bỏ rào cản pháp lý lớn nhất tại Mỹ cho thương vụ $11,57 tỷ.</div></div><div class="event-card event-pos"><div class="event-meta"><span class="event-date">Q3/2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>Phóng thành công loạt vệ tinh HIBLEO-4 đầu tiên &amp; Ngừng guidance truyền thống</h4><p>Hoàn thành cột mốc phóng vệ tinh thế hệ mới, nhận phê duyệt C-3 tại Mỹ &amp; Đức đồng thời ngừng họp KQKD định kỳ chờ đóng thương vụ năm 2027.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Giảm rủi ro bị Amazon khấu trừ $110M điều chỉnh tiến độ.</div></div><div class="event-card event-pos"><div class="event-meta"><span class="event-date">14/04/2026</span><span class="f13-badge pos">Thuận lợi</span></div><h4>Thỏa thuận Sáp nhập Amazon mua lại Globalstar giá $11,57 tỷ ($90/cp)</h4><p>Thanh toán tối đa $90,00 tiền mặt (trần 40%) hoặc 0,3210 CP AMZN (trần $90/cp), biến GSAT thành tài sản lõi cho mảng Direct-to-Device của Amazon Leo.</p><div class="event-takeaway"><strong>Hàm ý đầu tư:</strong> Định hình lại hoàn toàn hồ sơ đầu tư GSAT sang Merger Arbitrage.</div></div>
+        </div>
+        <div class="f13-grid"><div class="f13-card"><h4>Hướng dẫn &amp; Giọng điệu Ban Lãnh đạo (Thông cáo KQKD Q3/2026 (Không tổ chức Earnings Call do đang chờ đóng sáp nhập))</h4><p><strong>Guidance:</strong> Ban lãnh đạo chính thức ngừng công bố dự phóng tài chính hàng quý và ngừng tổ chức cuộc gọi KQKD để tập trung hoàn tất các mốc điều kiện đóng thương vụ bán cho Amazon trong năm 2027.</p><p><strong>Thái độ điều hành:</strong> Tập trung hoàn toàn vào lộ trình kỹ thuật (phóng HIBLEO-4, phê duyệt chòm sao C-3) và hoàn thiện hồ sơ pháp lý quốc tế hậu phê duyệt FCC ngày 27/10/2026.</p></div><div class="f13-card f13-warn"><h4>Trọng tâm Tranh luận với Giới Phân tích Phố Wall</h4><ul><li>Tiến độ cơ quan quản lý viễn thông Pháp và quốc tế có kịp hoàn tất trong nửa đầu năm 2027 không?</li><li>Tỷ lệ phân bổ thực tế giữa tiền mặt (tối đa 40% tại $90) và cổ phiếu AMZN (0,3210 CP) tại ngày chốt quyền cổ đông.</li></ul></div></div>
+        <h3>Tiêu điểm Tin tức Thị trường Gần nhất</h3><ul><li><strong>2026-12-10T18:01:22</strong> (Yahoo Finance): Amazon&#x27;s rocket deals show why catching up to SpaceX&#x27;s Starlink will be so hard</li><li><strong>2026-12-08T14:15:00</strong> (Zacks): ASTS Plummets 63% in a Year: Time to Reassess the Stock?</li><li><strong>2026-12-07T17:18:35</strong> (Trefis): What Sent AST SpaceMobile Stock Lower?</li><li><strong>2026-12-02T02:09:18</strong> (Simply Wall St.): AST SpaceMobile (ASTS) Is Featured In A 2030 Satellite D2D Growth Forecast</li><li><strong>2026-11-30T12:15:50</strong> (24/7 Wall St.): Rocket Lab’s Visibility is Precisely Why It Separates From AST Space Mobile Into 2027</li></ul>
+      </section>
+
+      <section id="sec-moat" class="section-card">
+        <h2>5. Con hào Kinh tế, So sánh Đối thủ Ngang ngành &amp; Chu kỳ Vĩ mô</h2>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);">
+            <h4>Bộ lọc kép, Con hào &amp; Phân bổ vốn (Warren Buffett)</h4>
+            <p>Con hào thực sự duy nhất của Globalstar là giấy phép độc quyền sử dụng dải phổ tần S/L-band trên phạm vi toàn cầu và hạ tầng trạm mặt đất đã triển khai sẵn. Khi cuộc đua kết nối vệ tinh trực tiếp điện thoại (D2D) bùng nổ giữa SpaceX Starlink (kết hợp T-Mobile) và Amazon Leo, phổ tần có sẵn của Globalstar là tài sản không thể tự sinh thêm bằng tiền.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c2);">
+            <h4>Vòng đời Doanh nghiệp &amp; PEG (Peter Lynch)</h4>
+            <p>Là một cổ phiếu &#x27;Asset Play&#x27; đã đi tới điểm mở khóa giá trị cuối cùng thông qua M&amp;A ($11,57 tỷ). Theo Peter Lynch, khi tài sản ẩn đã tìm được người mua trả giá trần $90,00, dư địa tăng trưởng gấp nhiều lần đã chấm dứt và chỉ còn phần lợi nhuận chênh lệch hợp đồng.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c3);">
+            <h4>Tái đầu tư R&amp;D &amp; Sức mạnh 5-10 năm (Philip Fisher)</h4>
+            <p>CEO Paul E. Jacobs (63 tuổi, cựu CEO Qualcomm giàu kinh nghiệm công nghệ vô tuyến), Chủ tịch James Monroe III (70 tuổi, nắm quyền chi phối 59,42% qua Thermo) và CFO Rebecca S. Clary (46 tuổi) đã điều hướng thành công từ một công ty vệ tinh bên bờ tái cấu trúc trở thành đối tác độc quyền của Apple và cuối cùng chốt bán giá trị kỷ lục $11,57 tỷ cho Amazon.</p>
+          </div>
+          <div class="commentary-card" style="border-top-color:var(--c4);">
+            <h4>Chu kỳ Vĩ mô, Lãi suất &amp; Chính sách (Ray Dalio)</h4>
+            <p>Mặc dù Beta lịch sử của GSAT lên tới 1,471 do biến động tin đồn M&amp;A trước tháng 4/2026, hiện tại cổ phiếu vận động tương đối độc lập với chu kỳ lãi suất hay tăng trưởng GDP, hành xử giống một trái phiếu ngắn hạn kèm quyền chọn đóng giao dịch năm 2027 của Amazon.</p>
+          </div>
+        </div>
+        <div class="callout callout-ok">
+          <strong>Khả năng Trụ vững &amp; Khoảng trống Sai số (Morgan Housel):</strong> Khả năng sống sót hoàn toàn được bảo chứng bởi bảng cân đối và cam kết chiến lược của Amazon (đã được FCC Mỹ phê duyệt ngày 27/10/2026). Rủi ro tâm lý lớn nhất của nhà đầu tư mua ở $86,17 là tính bất đối xứng lợi nhuận/rủi ro: lời tối đa +4,4% trong khi nếu xảy ra sự cố bất khả kháng hủy thương vụ, giá có thể rơi -35% trở về vùng $50 - $55.
+        </div>
+
+        <h3>Bảng So sánh Định giá &amp; Chất lượng Ngang ngành (Viễn thông)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Doanh nghiệp</th><th>Vốn hóa (USD)</th><th>Fwd P/E</th><th>EV/EBITDA</th><th>Biên Gộp</th><th>Biên EBIT</th><th>Tăng trưởng DT</th><th>ROE</th><th>Điểm 8 HT</th></tr>
+            </thead>
+            <tbody><tr class="row-highlight"><td><strong>GSAT (Mục tiêu)</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Globalstar, Inc.</span></td><td>$11,17B</td><td>145,4x</td><td>135,0x</td><td>60,6%</td><td>3,9%</td><td>-4,0%</td><td>-21,4%</td><td><strong>6,4/10</strong></td></tr><tr><td><strong>SPCX</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Space Exploration Technologies</span></td><td>$1,88T</td><td>47,6x</td><td>157,5x</td><td>56,8%</td><td>1,8%</td><td>161,4%</td><td>N/A</td><td><strong>6,2/10</strong></td></tr><tr><td><strong>AMZN</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Amazon.com Inc.</span></td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td>N/A</td><td><strong>7,5/10</strong></td></tr><tr><td><strong>AAPL</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Apple Inc.</span></td><td>$5,03T</td><td>32,7x</td><td>30,0x</td><td>48,8%</td><td>33,0%</td><td>11,7%</td><td>142,3%</td><td><strong>7,1/10</strong></td></tr><tr><td><strong>TMUS</strong><br/><span style='font-size:11.5px;color:var(--muted);'>T-Mobile US, Inc.</span></td><td>$167,65B</td><td>11,1x</td><td>7,9x</td><td>63,0%</td><td>22,7%</td><td>7,4%</td><td>19,4%</td><td><strong>7,8/10</strong></td></tr><tr><td><strong>VZ</strong><br/><span style='font-size:11.5px;color:var(--muted);'>Verizon Communications Inc.</span></td><td>$198,65B</td><td>9,0x</td><td>7,5x</td><td>59,8%</td><td>23,4%</td><td>1,5%</td><td>15,8%</td><td><strong>7,4/10</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Ngang ngành 05</div>
+              <h4 class="diagram-title">Đối chiếu Định giá (Fwd P/E) vs. Biên Lợi nhuận EBIT cùng Đối thủ Trực tiếp</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-peers','gsat-peer-comparison.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-peers','gsat-peer-comparison.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-peers"></div>
+        </div>
+      </section>
+
+      <section id="sec-governance" class="section-card">
+        <h2>6. Bộ máy Điều hành, Giao dịch Nội bộ (SEC Form 4) &amp; Phân bổ Vốn</h2>
+        <p>Điều hành bởi Chủ tịch Điều hành James Monroe III (70 tuổi, cổ đông chi phối trong nhóm nội bộ 59,42%), CEO Paul E. Jacobs (63 tuổi) và CFO Rebecca S. Clary (46 tuổi). Đã tạm ngừng họp công bố kết quả kinh doanh và ngừng đưa guidance theo điều khoản chờ hoàn tất sáp nhập vào Amazon năm 2027.</p>
+        <h3>Ban Lãnh đạo Cấp cao (Dữ liệu Hồ sơ Thị trường)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Họ và Tên</th><th>Chức danh</th><th>Tuổi</th><th>Tổng Thù lao Ghi nhận</th></tr></thead>
+            <tbody><tr><td><strong>Mr. James  Monroe III</strong></td><td>Executive Chairman</td><td>70</td><td>$50,0K</td></tr><tr><td><strong>Dr. Paul E. Jacobs Ph.D.</strong></td><td>CEO &amp; Director</td><td>63</td><td>$862,5K</td></tr><tr><td><strong>Ms. Rebecca S. Clary CPA</strong></td><td>VP, CFO &amp; Corporate Secretary</td><td>46</td><td>$581,2K</td></tr><tr><td><strong>Mr. L. Barbee Ponder IV</strong></td><td>General Counsel &amp; VP of Regulatory Affairs</td><td>58</td><td>$446,3K</td></tr><tr><td><strong>Mr. Timothy Evan Taylor</strong></td><td>VP of Finance, Business Operations &amp; Strategy and Director</td><td>43</td><td>$50,0K</td></tr><tr><td><strong>Mr. Matthew S. Grob</strong></td><td>Chief Technology Officer</td><td>59</td><td>N/A</td></tr></tbody>
+          </table>
+        </div>
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Phân bổ Vốn: Cổ tức, Buyback &amp; Pha loãng SBC</h4>
+            <ul>
+              <li><strong>Mua lại CP &amp; Cổ tức:</strong> Không trả cổ tức và không mua lại cổ phiếu quỹ trong thời gian chuẩn bị sáp nhập vào Amazon.</li>
+              <li><strong>Cổ phiếu Thưởng (SBC) &amp; Pha loãng:</strong> Thủ tục quyền chọn/cổ phiếu thưởng nhân viên được xử lý theo điều khoản hợp đồng sáp nhập $90/cp.</li>
+            </ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Giao dịch Nội bộ (SEC Form 4) &amp; Quyền Biểu quyết</h4>
+            <ul>
+              <li><strong>Giao dịch Lãnh đạo gần nhất:</strong> Chủ tịch Điều hành James Monroe III và nhóm Thermo nắm giữ 59,42% tổng cổ phần, cam kết đồng hành hoàn tất sáp nhập.</li>
+              <li><strong>Cấu trúc Quyền biểu quyết:</strong> Tập trung kiểm soát áp đảo từ nhóm Thermo (59,42%) giúp mọi nghị quyết đại hội đồng cổ đông đạt đồng thuận ngay lập tức.</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-risks" class="section-card">
+        <h2>7. Ma trận 6 Rủi ro Trọng yếu &amp; Vấn đề Tồn đọng (Key Overhangs)</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Rủi ro Trọng yếu</th><th>Nhóm</th><th>Xác suất · Tác động</th><th>Phơi nhiễm Định lượng / Cơ chế</th><th>Chỉ báo Giám sát &amp; Phòng thủ</th></tr>
+            </thead>
+            <tbody><tr><td><strong>#1 Rủi ro đổ bể hoặc chậm trễ phê duyệt quốc tế (Pháp/EU)</strong></td><td>M&amp;A &amp; Pháp lý</td><td class="text-warn"><strong>2/5 · 5/5</strong> (Điểm 10)</td><td>Thương vụ chưa đóng trước khi nhận đủ phê duyệt quốc tế; nếu hủy kèo, giá rơi tự do về vùng $50 - $55.</td><td>Đã vượt qua ải khó nhất là FCC Space Bureau ngày 27/10/2026.</td></tr><tr><td><strong>#2 Điều chỉnh giảm giá tối đa $110M theo tiến độ vệ tinh</strong></td><td>Kỹ thuật &amp; Vận hành</td><td class="text-pos"><strong>2/5 · 2/5</strong> (Điểm 4)</td><td>Làm thu hẹp nhẹ spread arbitrage hiện chỉ còn +4,4% tại $86,17.</td><td>Đã phóng thành công loạt HIBLEO-4 đầu tiên trong Q3/2026.</td></tr></tbody>
+          </table>
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Rủi ro 06</div>
+              <h4 class="diagram-title">Bản đồ Phân vùng Rủi ro 2x2 (Xác suất x Mức Tác động Định giá)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-risks','gsat-risk-matrix.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-risks','gsat-risk-matrix.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-risks"></div>
+        </div>
+      </section>
+
+      <section id="sec-13f" class="section-card">
+        <h2>8. Sở hữu Tổ chức, Quỹ lớn &amp; Hồ sơ Form 13F Q3/2026</h2>
+        <p>Cổ đông kiểm soát nắm 59,42%, 30,47% thuộc khối định chế với sự tham gia chuyển dịch mạnh sang các quỹ Merger Arbitrage hậu phê duyệt FCC</p>
+        <div class="f13-kpis">
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Sở hữu Tổ chức</div>
+            <div class="f13-kpi-val">30,47% (Khối quỹ &amp; Arbitrage)</div>
+            <div class="f13-kpi-sub">Tỷ lệ tổ chức nắm giữ trên tổng cp lưu hành</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Nội bộ / Cổ đông Lớn</div>
+            <div class="f13-kpi-val">59,42% (Chủ tịch James Monroe III / Thermo Companies)</div>
+            <div class="f13-kpi-sub">Sở hữu lãnh đạo, gia đình sáng lập &amp; chiến lược</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Cổ đông Tổ chức Hàng đầu</div>
+            <div class="f13-kpi-val" style="font-size:15px;line-height:1.35;">Nhóm Thermo nắm quyền chi phối đảm bảo phiếu bầu sáp nhập; phía tổ chức có sự góp mặt của các quỹ chuyên đánh chênh lệch M&amp;A và ETF công nghệ/viễn thông.</div>
+            <div class="f13-kpi-sub">Các định chế nắm vị thế lõi lớn nhất</div>
+          </div>
+          <div class="f13-kpi">
+            <div class="f13-kpi-label">Tín hiệu Dòng tiền Tổ chức</div>
+            <div class="f13-kpi-val"><span class="f13-badge warn">Chuyển sang Arbitrage / Trần $90</span></div>
+            <div class="f13-kpi-sub">Xu hướng Form 13F / Quỹ ETF &amp; Chủ động</div>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Định chế / Quỹ (Form 13F / Hồ sơ)</th><th>Tỷ lệ</th><th>Số Cổ phiếu</th><th>Giá trị Vị thế</th><th>Biến động QoQ &amp; Kỳ chốt</th></tr></thead>
+            <tbody><tr class="row-highlight"><td><strong>Blackrock Inc.</strong></td><td><strong>2,49%</strong></td><td>3,23M cp</td><td>$278,6M</td><td class="text-neg">-0,06% (2026-09-30)</td></tr><tr><td><strong>Vanguard Capital Management LLC</strong></td><td><strong>1,81%</strong></td><td>2,34M cp</td><td>$201,8M</td><td class="text-pos">+1,06% (2026-09-30)</td></tr><tr><td><strong>Vanguard Portfolio Management LLC</strong></td><td><strong>1,66%</strong></td><td>2,16M cp</td><td>$185,8M</td><td class="text-neg">-1,64% (2026-09-30)</td></tr><tr><td><strong>NORGES BANK</strong></td><td><strong>1,61%</strong></td><td>2,08M cp</td><td>$179,7M</td><td class="text-pos">+100,00% (2026-06-30)</td></tr><tr><td><strong>Balyasny Asset Management LP</strong></td><td><strong>1,22%</strong></td><td>1,58M cp</td><td>$136,3M</td><td class="text-pos">+100,00% (2026-09-30)</td></tr><tr><td><strong>Arrowstreet Capital, Limited Partnership</strong></td><td><strong>1,19%</strong></td><td>1,54M cp</td><td>$132,6M</td><td class="text-pos">+55,21% (2026-09-30)</td></tr><tr><td><strong>Van Eck Associates Corporation</strong></td><td><strong>1,02%</strong></td><td>1,32M cp</td><td>$113,7M</td><td class="text-neg">-7,58% (2026-09-30)</td></tr><tr><td><strong>State Street Corporation</strong></td><td><strong>0,96%</strong></td><td>1,25M cp</td><td>$107,6M</td><td class="text-neg">-3,11% (2026-09-30)</td></tr></tbody>
+          </table>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Sở hữu 07</div>
+              <h4 class="diagram-title">Cơ cấu Cổ đông Tổ chức hàng đầu &amp; Trọng số Nắm giữ</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-13f','gsat-institutional-13f.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-13f','gsat-institutional-13f.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-13f"></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Diễn biến Quỹ Tương hỗ &amp; Tín hiệu Giao dịch Định chế</h4>
+            <ul><li><strong>VANGUARD INDEX FUNDS-Vanguard Total Stock Market Index Fund:</strong> 1,26% (1,64M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Small-Cap Index Fund:</strong> 0,90% (1,17M cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Small-Cap Growth Index Fund:</strong> 0,50% (649,4K cp)</li><li><strong>VANGUARD INDEX FUNDS-Vanguard Extended Market Index Fund:</strong> 0,46% (597,2K cp)</li><li><strong>iShares Trust-iShares U.S. Telecommunications ETF:</strong> 0,27% (352,5K cp)</li><li>Từ sau ngày công bố thương vụ 14/04/2026 ($90/cp) và đặc biệt sau ngày FCC phê duyệt 27/10/2026, dòng tiền đầu cơ tăng trưởng rút dần, nhường chỗ cho các quỹ Merger Arbitrage thu hẹp spread về vùng $86,17.</li><li>Giá mục tiêu của 3 chuyên gia theo dõi đồng thuận ở mức $90,00 - trùng khớp hoàn toàn với mức giá thanh toán tối đa của Amazon.</li><li>Mức rủi ro cổ phiếu AMZN giảm mạnh làm mất giá trị quy đổi (0,3210 AMZN/GSAT) chỉ xảy ra nếu AMZN rớt xuống dưới ~$280/cp.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Hàm ý Cung Cầu &amp; Thanh khoản Tổ chức</h4>
+            <p>Smart money coi GSAT là vị thế arbitrage xác suất cao ~4,4% thay vì cổ phiếu tăng trưởng vệ tinh độc lập như giai đoạn trước thương vụ.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="sec-scenarios" class="section-card">
+        <h2>9. Định giá Tương lai 2026-2030, Định giá Ngược, Stress Test 3 Lớp &amp; Mô phỏng DCF</h2>
+        <p>Định giá theo xác suất Đóng Thương vụ Sáp nhập Amazon ($90,00 trần cho cả tùy chọn tiền mặt 40% lẫn 0,3210 CP AMZN), đối chiếu với nền vận hành độc lập (DT $0,28B, tăng trưởng 18%, biên chuẩn hóa 22%, WACC 9,5%, nợ ròng -$0,08B) để thấy rõ mức sàn nếu thương vụ trục trặc.</p>
+        
+        <h3>9.1. Dự phóng Kịch bản Cơ sở 5 Năm (FY2026E - FY2030E)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Chỉ tiêu Dự phóng (USD / USD)</th><th>FY2026E</th><th>FY2027E</th><th>FY2028E</th><th>FY2029E</th><th>FY2030E</th></tr>
+            </thead>
+            <tbody>
+              <tr><td><strong>Doanh thu Hợp nhất</strong></td><td>$280,0M</td><td><strong>$322,0M</strong></td><td>$360,6M</td><td>$393,1M</td><td><strong>$417,9M</strong></td></tr>
+              <tr><td><strong>Tăng trưởng Doanh thu</strong></td><td class="text-pos">+18,0%</td><td class="text-pos">+15,0%</td><td class="text-pos">+12,0%</td><td class="text-pos">+9,0%</td><td class="text-pos">+6,3%</td></tr>
+              <tr><td><strong>Biên EBIT Dự phóng</strong></td><td>22,0%</td><td>22,0%</td><td>22,0%</td><td>22,0%</td><td>22,0%</td></tr>
+              <tr><td><strong>Lợi nhuận Ròng (NOPAT / Chuẩn hóa)</strong></td><td>$50,5M</td><td><strong>$58,1M</strong></td><td>$65,1M</td><td>$70,9M</td><td><strong>$75,4M</strong></td></tr>
+              <tr><td><strong>Số Cổ phiếu Pha loãng Ước tính</strong></td><td>129,6M</td><td>131,6M</td><td>133,5M</td><td>135,5M</td><td>137,6M</td></tr>
+              <tr class="row-highlight"><td>EPS Dự phóng (USD)</td><td><strong>$0,390</strong></td><td><strong>$0,442</strong></td><td><strong>$0,487</strong></td><td><strong>$0,523</strong></td><td><strong>$0,548</strong></td></tr>
+              <tr><td><strong>Dòng tiền Tự do (FCF / cp)</strong></td><td>$0,351</td><td>$0,397</td><td>$0,438</td><td>$0,471</td><td>$0,493</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3>9.2. Phân bổ 3 Kịch bản Xác suất &amp; Định giá Ngược đến Năm 2030</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Kịch bản (Trọng số)</th><th>EPS FY27E</th><th>P/E 12T</th><th>Mục tiêu 12 Tháng</th><th>LN Ròng 2030E</th><th>Giá cuối 2030E</th><th>Giá trị Hợp lý Hôm nay (Chiết khấu 10%/năm)</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Bear (15%)</strong></td><td>$0,362</td><td>151,9x</td><td class="text-neg"><strong>$55,00 (-36,2%)</strong></td><td>$46,7M</td><td>$59,71</td><td class="text-neg"><strong>$40,78 (-52,7%)</strong></td></tr><tr class="row-highlight"><td><strong>Base (75%)</strong></td><td>$0,442</td><td>203,8x</td><td class="text-pos"><strong>$90,00 (+4,4%)</strong></td><td>$75,4M</td><td>$106,20</td><td class="text-neg"><strong>$72,54 (-15,8%)</strong></td></tr><tr><td><strong>Bull (10%)</strong></td><td>$0,521</td><td>178,5x</td><td class="text-pos"><strong>$93,00 (+7,9%)</strong></td><td>$104,0M</td><td>$129,56</td><td class="text-pos"><strong>$88,49 (+2,7%)</strong></td></tr><tr><td><strong>Kỳ vọng Xác suất (100%)</strong></td><td>-</td><td>-</td><td class="text-neg"><strong>$85,05 (-1,3%)</strong></td><td>$74,0M</td><td>-</td><td class="text-neg"><strong>$69,37 (-19,5%)</strong></td></tr></tbody>
+          </table>
+        </div>
+        <div class="callout callout-warn">
+          <strong>Góc nhìn Định giá Ngược tại $86,17:</strong> Để đạt tỷ suất sinh lời 10%/năm tới cuối 2030 (giá cần đạt <strong>$126,16</strong> tại P/E cuối kỳ <strong>25,8x</strong>), thị giá hiện tại đang ngầm định EPS năm 2030 ở mức <strong>$4,90</strong> (tương đương <strong>$673,8M</strong> lợi nhuận ròng, so với Base Case <strong>$75,4M</strong>). Thị giá hiện tại đã phản ánh kỳ vọng cao: doanh nghiệp cần đạt lợi nhuận 2030E vượt +794% so với Base Case mới mang lại tỷ suất 10%/năm, nhà đầu tư cần biên an toàn chặt hơn trước rủi ro hụt tăng trưởng.
+        </div>
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Định giá Tương lai 2026-2030</div>
+              <h4 class="diagram-title">Quỹ đạo Giá 2026-2030 &amp; Thác Kiểm tra Sức chịu đựng 3 Lớp (GSAT)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-future-val','gsat-future-valuation.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-future-val','gsat-future-valuation.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-future-val"></div>
+        </div>
+    
+        <div class="sim-box">
+          <div class="sim-header">
+            <div>
+              <strong style="font-size:16px;">Bộ Mô phỏng Định giá P/E &amp; DCF Độ nhạy</strong>
+              <div style="font-size:12.5px;color:var(--muted);">Thử nghiệm tác động của Tăng trưởng, Biên EBIT, WACC và Bội số thoát lên Giá trị nội tại</div>
+            </div>
+            <button class="btn" id="btn-sim-reset" type="button">Khôi phục Base Case</button>
+          </div>
+          <div class="sim-tabs">
+            <button class="sim-tab-btn active" data-tab="pane-multiples" type="button">Tab 1: Định giá Theo Bội số (P/E / FCF)</button>
+            <button class="sim-tab-btn" data-tab="pane-dcf" type="button">Tab 2: Chiết khấu Dòng tiền 5Y (DCF) &amp; Heatmap 5x5</button>
+          </div>
+          <div class="sim-presets">
+            <button class="btn" onclick="applySimPreset('bear')" type="button">Kịch bản Bear</button>
+            <button class="btn btn-primary" onclick="applySimPreset('base')" type="button">Kịch bản Base</button>
+            <button class="btn" onclick="applySimPreset('bull')" type="button">Kịch bản Bull</button>
+          </div>
+          <div id="pane-multiples" class="tab-pane active">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Doanh thu Nền (tỷ USD) <span id="lbl-rev"></span></label>
+                <div class="sim-row"><input type="range" id="rng-rev" min="0.2" max="20" step="0.1" value="0.28" /><input type="number" class="sim-num" id="num-rev" step="0.1" value="0.28" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Biên EBIT Mục tiêu (%) <span id="lbl-ebit"></span></label>
+                <div class="sim-row"><input type="range" id="rng-ebit" min="-15" max="65" step="0.5" value="22.0" /><input type="number" class="sim-num" id="num-ebit" step="0.5" value="22.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Thuế suất Hữu hiệu (%) <span id="lbl-tax"></span></label>
+                <div class="sim-row"><input type="range" id="rng-tax" min="0" max="40" step="0.5" value="18.0" /><input type="number" class="sim-num" id="num-tax" step="0.5" value="18.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Bội số P/E Mục tiêu (x) <span id="lbl-pe"></span></label>
+                <div class="sim-row"><input type="range" id="rng-pe" min="5" max="60" step="0.5" value="28.0" /><input type="number" class="sim-num" id="num-pe" step="0.5" value="28.0" /></div>
+              </div>
+            </div>
+          </div>
+          <div id="pane-dcf" class="tab-pane">
+            <div class="sim-grid">
+              <div class="sim-field">
+                <label>Tăng trưởng Doanh thu 5Y CAGR (%) <span id="lbl-growth"></span></label>
+                <div class="sim-row"><input type="range" id="rng-growth" min="-10" max="45" step="0.5" value="18.0" /><input type="number" class="sim-num" id="num-growth" step="0.5" value="18.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Chi phí Vốn WACC (%) <span id="lbl-wacc"></span></label>
+                <div class="sim-row"><input type="range" id="rng-wacc" min="6" max="18" step="0.25" value="9.5" /><input type="number" class="sim-num" id="num-wacc" step="0.25" value="9.5" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Tăng trưởng Vĩnh viễn g (%) <span id="lbl-term"></span></label>
+                <div class="sim-row"><input type="range" id="rng-term" min="1" max="4.5" step="0.1" value="3.0" /><input type="number" class="sim-num" id="num-term" step="0.1" value="3.0" /></div>
+              </div>
+              <div class="sim-field">
+                <label>Số Cổ phiếu Lưu hành (Triệu cp) <span id="lbl-sh"></span></label>
+                <div class="sim-row"><input type="range" id="rng-sh" min="64.8" max="194.4" step="1" value="129.6" /><input type="number" class="sim-num" id="num-sh" step="1" value="129.6" /></div>
+              </div>
+            </div>
+          </div>
+          <div class="sim-kpis">
+            <div class="sim-kpi"><div class="sim-kpi-label">NOPAT Dự phóng (tỷ USD)</div><div class="sim-kpi-val" id="out-nopat">-</div><div class="sim-kpi-sub">EBIT x (1 - Thuế suất)</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý P/E Model</div><div class="sim-kpi-val" id="out-pe-price">-</div><div class="sim-kpi-sub" id="out-pe-vs">So với thị giá hiện tại</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá Hợp lý DCF 5Y</div><div class="sim-kpi-val" id="out-dcf-price">-</div><div class="sim-kpi-sub" id="out-dcf-vs">Bao gồm Tiền ròng -0,08B</div></div>
+            <div class="sim-kpi"><div class="sim-kpi-label">Giá trị Trung bình Cộng (Blend)</div><div class="sim-kpi-val" id="out-blend-price">-</div><div class="sim-kpi-sub" id="out-blend-vs">Biên an toàn thực tế</div></div>
+          </div>
+          <div class="heatmap-box">
+            <div class="heatmap-title">Ma trận Nhạy cảm DCF 5x5 (Chi phí Vốn WACC vs. Biên EBIT Mục tiêu)</div>
+            <div class="table-wrap" style="margin:6px 0 0;">
+              <table class="heatmap-table" id="dcf-heatmap"></table>
+            </div>
+          </div>
+        </div>
+
+        <h3 style="margin-top:24px;">Kiểm tra Sức chịu đựng Định lượng 3 Lớp (3-Layer Stress Test)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr><th>Tầng Kịch bản Sốc</th><th>Giả định Vận hành &amp; Vĩ mô</th><th>Biên EBIT Hàm ý</th><th>Giá Hợp lý</th><th>vs. Thị giá</th><th>Khả năng Sinh tồn Bảng CĐKT</th></tr>
+            </thead>
+            <tbody><tr><td><strong>Tầng 1 - Cơ sở Đóng Deal Amazon năm 2027 (75% xác suất)</strong></td><td>Hoàn tất toàn bộ thủ tục quốc tế và điều kiện phóng vệ tinh không bị khấu trừ.</td><td><strong>M&amp;A $90 Cap</strong></td><td><strong>$90,00</strong></td><td class="text-pos">+4,4%</td><td>Được Amazon bảo trợ toàn diện sau khi FCC đã phê duyệt.</td></tr><tr><td><strong>Tầng 2 - Đóng Deal Trễ cuối 2027 &amp; Khấu trừ đủ $110M mốc kỹ thuật</strong></td><td>Chậm tiến độ phóng vệ tinh trừ tối đa $110M (~$0,85/cp) và tỷ lệ cổ phiếu AMZN biến động nhẹ.</td><td><strong>M&amp;A Adj</strong></td><td><strong>$88,50</strong></td><td class="text-pos">+2,7%</td><td>Vẫn giữ lợi nhuận dương nhẹ nhưng lợi suất năm hóa giảm dưới T-bills.</td></tr><tr><td><strong>Tầng 3 - Sốc Hủy Thương vụ (Deal Break - quay về định giá độc lập)</strong></td><td>Mất sự ủng hộ pháp lý quốc tế buộc hủy hợp đồng; cổ phiếu quay về định giá phổ tần độc lập 53% dưới đỉnh.</td><td><strong>4% - 10%</strong></td><td><strong>$55,00</strong></td><td class="text-neg">-36,2%</td><td>Tiền mặt $330M và hợp đồng Apple vẫn giúp duy trì hoạt động nhưng tổn thất thị giá cực nặng.</td></tr></tbody>
+          </table>
+        </div>
+
+        <h3 style="margin-top:24px;">Khung 3 Kịch bản 12 Tháng &amp; Giá trị Kỳ vọng (EV)</h3>
+        <div class="scen-grid">
+          <div class="scen-card scen-bear">
+            <div class="scen-head"><h4 class="scen-title">Bear Case (Bi quan)</h4><span class="scen-prob">Xác suất 15%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$55,00</span><span class="scen-delta">-36,2% vs. $86,17</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Cơ quan quản lý quốc tế quan trọng (như Pháp) hoặc các rào cản kỹ thuật phức tạp với thỏa thuận Apple khiến thương vụ sáp nhập với Amazon bị hủy bỏ hoặc kéo dài bất định sang 2028. Globalstar phải quay lại định giá độc lập với FCF -$379M -&gt; rơi về vùng đáy 52 tuần $53,67.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Cơ quan viễn thông châu Âu/Pháp mở điều tra sâu hoặc tranh chấp hợp đồng sử dụng mạng với Apple phát sinh.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Xuất hiện thông báo gia hạn thời hạn chấm dứt hợp đồng sáp nhập (outside date) hoặc mất chấp thuận từ đối tác chính.</div>
+          </div>
+          <div class="scen-card scen-base">
+            <div class="scen-head"><h4 class="scen-title">Base Case (Cơ sở)</h4><span class="scen-prob">Xác suất 75%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$90,00</span><span class="scen-delta">+4,4% vs. $86,17</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Sau khi đã có phê duyệt FCC ngày 27/10/2026, Globalstar hoàn tất nốt các thủ tục quốc tế và điều kiện phóng vệ tinh HIBLEO-4 trong năm 2027, đóng sáp nhập vào Amazon đúng mức $90,00 (kết hợp tiền mặt tối đa 40% và cổ phiếu AMZN).</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Nhận chấp thuận cuối cùng tại Pháp/EU và công bố ngày chốt quyền lựa chọn tiền mặt/cổ phiếu (election deadline).</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Thông báo lịch đóng giao dịch (closing date) chính thức trong năm 2027.</div>
+          </div>
+          <div class="scen-card scen-bull">
+            <div class="scen-head"><h4 class="scen-title">Bull Case (Tích cực)</h4><span class="scen-prob">Xác suất 10%</span></div>
+            <div class="scen-price-row"><span class="scen-price">$93,00</span><span class="scen-delta">+7,9% vs. $86,17</span></div>
+            <div class="scen-block"><strong>Giả định cốt lõi</strong>Đóng giao dịch sớm hơn kỳ vọng kèm thị giá AMZN tăng cao khi lựa chọn cổ phiếu quy đổi (nếu không bị khóa cứng tại ngưỡng cap) hoặc tối ưu thuế cho cổ đông chọn cổ phiếu AMZN tăng tiếp sau hợp nhất Amazon Leo.</div>
+            <div class="scen-block"><strong>Chất xúc tác</strong>Đóng giao dịch ngay nửa đầu 2027 mà không bị khấu trừ khoản $110M tiến độ vệ tinh.</div>
+            <div class="scen-block"><strong>Ngưỡng phá vỡ (Break Trigger)</strong>Xác nhận không có điều chỉnh giảm giá mua và hoàn tất sớm.</div>
+          </div>
+        </div>
+
+        <div class="scen-ev-box">
+          <div class="scen-ev-top">
+            <div class="scen-ev-metric">
+              <small>Giá trị Kỳ vọng Có trọng số (Weighted EV)</small>
+              <strong class="text-neg">$85,05</strong>
+              <span>15% × $55,00 + 75% × $90,00 + 10% × $93,00</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Biên Sinh lời Kỳ vọng vs. $86,17</small>
+              <strong class="text-neg">-1,3%</strong>
+              <span>Base Upside: +4,4% | Bear Downside: -36,2%</span>
+            </div>
+            <div class="scen-ev-metric">
+              <small>Tỷ lệ Lợi nhuận / Rủi ro (R:R Ratio)</small>
+              <strong>0,12x</strong>
+              <span>Chuẩn phòng thủ biên an toàn Graham</span>
+            </div>
+          </div>
+          <div class="scen-zones">
+            <div class="scen-zone zone-buy"><strong>Vùng Giải ngân Giá trị (Tích lũy)</strong>$78,00 - $83,50 (chỉ nên mua nếu spread arbitrage nới rộng lên &gt;7% - 12% trong các nhịp rung lắc thị trường chung).</div>
+            <div class="scen-zone zone-hold"><strong>Vùng Nắm giữ (Theo dõi BCTC)</strong>$83,50 - $88,00 (nếu đã nắm giữ từ trước, tiếp tục giữ chờ ngày đóng giao dịch $90,00 để tối ưu lợi suất chênh lệch).</div>
+            <div class="scen-zone zone-trim"><strong>Vùng Chốt lời / Tái cân bằng</strong>&gt; $88,50 (khi spread còn dưới 1,7%, nên chốt lời chủ động để tránh rủi ro đuôi trước ngày đóng chính thức).</div>
+          </div>
+        </div>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Kịch bản 08</div>
+              <h4 class="diagram-title">Football Field 3 Kịch bản Bear / Base / Bull &amp; Giá trị Kỳ vọng EV</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-scenarios','gsat-scenarios.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-scenarios','gsat-scenarios.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-scenarios"></div>
+        </div>
+      </section>
+
+      <section id="sec-legend-audit" class="section-card">
+        <h2>10. Bình luận Độc lập, Tổng hợp 8 Huyền thoại, Phản đề (Munger) &amp; Scuttlebutt</h2>
+        <h3>Bình luận Độc lập &amp; Góc nhìn Khác biệt với Đồng thuận Phố Wall</h3>
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--success);"><h4>Đã vượt ải FCC ngày 27/10/2026: GSAT chuyển hẳn thành công cụ Merger Arbitrage</h4><p>Sự kiện FCC Space Bureau chấp thuận chuyển giấy phép sang Amazon xóa đi nút thắt pháp lý lớn nhất tại Mỹ. Tuy nhiên ở giá $86,17, phần lớn niềm vui đã được thị trường định giá khi spread còn +4,4% đến mức trần $90,00.</p></div><div class="commentary-card" style="border-top-color:var(--warning);"><h4>Cảnh giác rủi ro bất đối xứng: Lời tối đa +4,4% vs Rủi ro hủy kèo -36%</h4><p>Nhà đầu tư mới vào sau khi cổ phiếu đã tiệm cận đỉnh 52 tuần ($87,32) cần hiểu rõ mình đang thu phí bảo hiểm chênh lệch sáp nhập chứ không còn sở hữu quyền tăng giá dài hạn của phổ tần vệ tinh.</p></div>
+        </div>
+        <p>Globalstar (GSAT) ở vùng $86,17 là thương vụ Merger Arbitrage quanh giá thâu tóm $90,00 ($11,57 tỷ) của Amazon, với nút thắt FCC đã được gỡ bỏ ngày 27/10/2026 hướng tới hoàn tất năm 2027. Trọng số kịch bản Weighted EV đạt $85,05 (-1,3% do trừ xác suất rủi ro đuôi 15% về $55, dù kịch bản cơ sở 75% nhận đủ $90,00 là +4,4%). Không còn là cổ phiếu tăng trưởng mở rộng; chỉ nên canh mua cho mục tiêu arbitrage khi spread nới về $78,00 - $83,50.</p>
+
+        <div class="diagram-box">
+          <div class="diagram-head">
+            <div>
+              <div class="diagram-tag">Biểu đồ Tổng kết 09</div>
+              <h4 class="diagram-title">Bảng điểm Hệ sinh thái 8 Huyền thoại (Điểm Trung bình: 6,4/10)</h4>
+            </div>
+            <div class="actions">
+              <button class="btn" onclick="exportSVG('svg-legend','gsat-8-legends-audit.svg')" type="button">Tải SVG</button>
+              <button class="btn btn-primary" onclick="exportPNG('svg-legend','gsat-8-legends-audit.png')" type="button">Xuất PNG 2x</button>
+            </div>
+          </div>
+          <div class="svg-container" id="wrap-legend"></div>
+        </div>
+
+        <div class="commentary-grid">
+          <div class="commentary-card" style="border-top-color:var(--c1);"><h4>Benjamin Graham - Sinh tồn &amp; Bảng CĐKT <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Dựa trên tài sản độc lập (P/B 40,29x, FCF -$379M), GSAT không đạt chuẩn Graham; chỉ hợp lý dưới góc độ Arbitrage sau khi FCC đã phê duyệt kèo $90,00 của Amazon.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Irving Fisher - Dòng tiền &amp; Khiêm tốn <span class="f13-badge neg" style="float:right;">5,5/10</span></h4><p>Chiết khấu dòng tiền độc lập không còn ý nghĩa thực tế khi doanh nghiệp ngừng guidance và giá trị bị chặn trần ở $90,00.</p></div><div class="commentary-card" style="border-top-color:var(--c3);"><h4>Philip Fisher - Scuttlebutt &amp; R&amp;D <span class="f13-badge pos" style="float:right;">7,5/10</span></h4><p>Chủ tịch James Monroe III và CEO Paul Jacobs đã tạo ra bước ngoặt thương mại hóa phổ tần ngoạn mục khi chốt hợp tác Apple rồi bán lại cho Amazon giá $11,57 tỷ.</p></div><div class="commentary-card" style="border-top-color:var(--c4);"><h4>Warren Buffett - Con hào &amp; ROIC <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Phổ tần S/L-band có tính khan hiếm tự nhiên rất cao, nhưng doanh nghiệp vệ tinh thâm dụng vốn cực lớn khiến vị thế hợp nhất vào đại gia hạ tầng Amazon là tất yếu; ở $86,17 spread arbitrage +4,4% không quá hấp dẫn.</p></div><div class="commentary-card" style="border-top-color:var(--c5);"><h4>Charlie Munger - Đảo ngược &amp; Động lực <span class="f13-badge warn" style="float:right;">6,5/10</span></h4><p>Tư duy bất đối xứng nhắc nhở: ở $86,17 phần thưởng tối đa là +$3,83 (+4,4%) trong khi rủi ro nếu đổ bể sáp nhập có thể làm mất -$30/cp; chỉ xứng đáng giải ngân nếu spread rộng hơn.</p></div><div class="commentary-card" style="border-top-color:var(--c6);"><h4>Peter Lynch - Vòng đời &amp; PEG <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Asset Play phổ tần đã tìm thấy người mua $11,57 tỷ; câu chuyện tăng giá nhiều lần đã hoàn tất, phần còn lại chỉ là giao dịch chênh lệch ngắn hạn.</p></div><div class="commentary-card" style="border-top-color:var(--c1);"><h4>Ray Dalio - Chu kỳ Vĩ mô &amp; Tín dụng <span class="f13-badge warn" style="float:right;">7,0/10</span></h4><p>Vận động hiện tại ít tương quan với chu kỳ kinh tế vĩ mô hay lãi suất Fed vì giá cổ phiếu gắn trực tiếp vào hợp đồng sáp nhập với Amazon.</p></div><div class="commentary-card" style="border-top-color:var(--c2);"><h4>Morgan Housel - Trụ vững &amp; Sai số <span class="f13-badge warn" style="float:right;">6,0/10</span></h4><p>Dư địa sai số trên bảng cân đối được Amazon bảo trợ, nhưng cổ đông mua mới tại $86,17 cần nhận thức rõ độ lệch rủi ro/lợi nhuận của chiến lược Merger Arbitrage.</p></div>
+        </div>
+
+        <div class="f13-grid">
+          <div class="f13-card">
+            <h4>Lớp 1: Sự kiện &amp; Số liệu đã Kiểm chứng (Facts)</h4>
+            <ul><li>Tại ngày 13/12/2026, GSAT giao dịch ở $86,17 (52T: $53,67 - $87,32), vốn hóa $11,17 tỷ trên 129,62M cổ phần, Beta 1,471, không trả cổ tức; mục tiêu Phố Wall 3 chuyên gia ở $90,00.</li>
+<li>Ngày 14/04/2026, Amazon công bố thỏa thuận mua lại Globalstar trị giá ~$11,57 tỷ: cổ đông chọn $90,00 tiền mặt/cp (trần 40% tổng giao dịch) hoặc 0,3210 CP AMZN (trần định giá $90/cp), trừ tối đa $110M theo mốc vệ tinh.</li>
+<li>Ngày 27/10/2026, FCC Space Bureau phê duyệt chuyển nhượng giấy phép vệ tinh và trạm mặt đất sang Amazon; giao dịch dự kiến đóng năm 2027 sau các phê duyệt quốc tế (như Pháp); công ty đã tạm ngừng guidance.</li>
+<li>KQKD Q3/2026: Tổng doanh thu $70,9M (-4% YoY; dịch vụ $65,4M, thiết bị IoT $5,5M +31% YoY), Adj EBITDA $30,3M (vs $37,6M), lỗ ròng GAAP -$15,7M (-$0,14/cp).</li>
+<li>Doanh thu TTM $277,70M, OCF $472,76M, FCF -$378,87M, tiền mặt $329,94M vs nợ $409,37M; phóng thành công loạt HIBLEO-4 đầu tiên và nhận phê duyệt C-3 tại Mỹ &amp; Đức; nội bộ nắm 59,42%.</li></ul>
+          </div>
+          <div class="f13-card">
+            <h4>Lớp 2: Giả định &amp; Dự phóng Định giá (Assumptions)</h4>
+            <ul><li>Giả định thương vụ Amazon - Globalstar hoàn tất các phê duyệt quốc tế còn lại và chính thức đóng trong năm 2027.</li>
+<li>Giả định Globalstar đạt các mốc phóng chòm sao vệ tinh HIBLEO-4/C-3 không bị trừ tối đa $110M giá trị sáp nhập.</li>
+<li>Giả định cổ phiếu AMZN duy trì thị giá hợp lý đảm bảo phần thanh toán bằng cổ phiếu (0,3210 CP AMZN) giữ gần mức trần $90,00/cp.</li>
+<li>Giả định không phát sinh tranh chấp pháp lý mới với đối tác hạ tầng lịch sử Apple.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3A: Phản đề - Lý do KHÔNG NÊN MUA (Munger Inversion)</h4>
+            <ul><li>Tỷ lệ Lợi nhuận / Rủi ro bất đối xứng ở vùng giá $86,17: Lợi nhuận trần bị khóa ở $90,00 (+4,4% trong ~6-12 tháng), nhưng nếu thương vụ bị hủy bất ngờ, cổ phiếu có thể mất 35% - 45% về vùng định giá độc lập.</li>
+<li>Chưa phải tiền mặt 100%: Tùy chọn tiền mặt bị giới hạn tối đa 40% toàn thương vụ, phần vượt tỷ lệ buộc nhận cổ phiếu AMZN (có độ trễ thị giá trong ngày chốt).</li>
+<li>Rủi ro điều chỉnh giảm tối đa $110M (~$0,85/cp) gắn với tiến độ kỹ thuật phóng chòm sao vệ tinh thay thế và các giấy phép quốc tế còn lại (Pháp).</li>
+<li>Nếu giao dịch thất bại, nội tại độc lập có lỗ ròng (-24,72% biên ròng), FCF âm (-$378,87M) và P/B 40,29x không thể nâng đỡ vốn hóa $11,17 tỷ.</li></ul>
+          </div>
+          <div class="f13-card f13-warn">
+            <h4>Lớp 3B: Điều kiện Bác bỏ Luận điểm (Falsification Triggers)</h4>
+            <ul><li>Cơ quan quản lý viễn thông Pháp hoặc đối tác chiến lược lớn đệ đơn phản đối làm đình trệ lộ trình hoàn tất sang sau năm 2027.</li>
+<li>Amazon hoặc Globalstar công bố kích hoạt điều khoản chấm dứt sáp nhập (termination clause) hoặc đàm phán lại giảm giá mua.</li>
+<li>Sự cố phóng vệ tinh thuộc loạt HIBLEO-4 / C-3 khiến công ty bị trừ tối đa $110M vào giá thanh toán.</li>
+<li>Giá cổ phiếu AMZN giảm mạnh kéo giá trị phần quy đổi 0,3210 cổ phiếu xuống thấp hơn đáng kể so với kỳ vọng.</li></ul>
+          </div>
+        </div>
+
+        <div class="callout">
+          <strong>Câu hỏi Điều tra Thực địa (Philip Fisher Scuttlebutt Hợp pháp):</strong>
+          <ul style="margin-top:8px;margin-bottom:0;"><li>Theo dõi hồ sơ pháp lý viễn thông tại Pháp (ARCEP / Chính phủ Pháp) về điều kiện chuyển nhượng quyền khai thác phổ tần trạm mặt đất của Globalstar cho Amazon.</li>
+<li>Kiểm tra lịch trình phóng tiếp theo của các vệ tinh HIBLEO-4 và phản hồi kỹ thuật từ Apple về tính liên tục của dịch vụ SOS khẩn cấp qua vệ tinh.</li>
+<li>Tính toán chênh lệch lợi suất năm hóa (annualized arbitrage yield) của GSAT so với lãi suất phi rủi ro T-bills 1 năm và mức độ proration (chia tỷ lệ tiền mặt 40%).</li></ul>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script>
+    const D = {"slug": "gsat", "symbol": "GSAT", "currency": "USD", "finCurrency": "USD", "price": 86.17, "sankey": {"symbol": "GSAT", "finCur": "USD", "mode": "growth_loss", "revB": 0.278, "gpB": 0.168, "ebitB": 0.011, "niB": -0.069, "fcfB": -0.379, "gmPct": 60.6, "omPct": 3.9, "nmPct": -24.7, "fcfPct": -136.4, "segments": [{"name": "Dịch vụ Vệ tinh MSS & Hợp ", "valB": 0.255, "pct": "92,0%", "yoy": "-6% YoY do điều chỉnh bồi hoàn chi phí", "sub": "Adj EBITDA Q3 $30,3M"}, {"name": "Thiết bị IoT Thương mại & ", "valB": 0.022, "pct": "8,0%", "yoy": "+31% YoY", "sub": "Tăng trưởng mạnh nhờ đơn hàng giám sát tài sản/năng lượng"}]}, "futureVal": {"symbol": "GSAT", "currency": "USD", "curPrice": 86.17, "w52Low": 53.67, "ev12m": 85.05, "pBear12m": 55.0, "pBase12m": 90.0, "pBull12m": 93.0, "pBase30": 106.2, "pBull30": 129.56, "stressFloor": 4.81, "stressTitle": "2. Thác Kiểm tra Sức chịu đựng 3 Lớp (EPS FY2027E)", "stressMode": "eps", "stressSteps": [{"label": "Base 27E", "v0": 0.0, "v1": 0.44, "valStr": "$0,442", "sub": "P/E 195,2x", "kind": "base"}, {"label": "A. Chậm Cầu", "v0": 0.42, "v1": 0.44, "valStr": "-$0,026", "sub": "-6% DT", "kind": "warn"}, {"label": "B. Nén Biên", "v0": 0.33, "v1": 0.42, "valStr": "-$0,088", "sub": "-25% EBIT", "kind": "neg"}, {"label": "C. Sốc Vĩ mô", "v0": 0.24, "v1": 0.33, "valStr": "-$0,088", "sub": "-45% EBIT", "kind": "neg"}, {"label": "EPS Sạch", "v0": 0.0, "v1": 0.24, "valStr": "$0,238", "sub": "P/E 361,4x", "kind": "pos"}], "bottomKpis": [{"k": "Kỳ vọng Xác suất (15/75/10)", "v": "$85,05 (-1,3%)", "s": "LN 2030 xác suất $74,0M | PV $69,37", "tone": "neg"}, {"k": "Mục tiêu Base Case 2030E", "v": "$106,20 (+23%)", "s": "LN 2030E $75,4M · Exit P/E 25,8x", "tone": "primary"}, {"k": "Định giá Ngược tại $86,17", "v": "EPS 30E $4,90", "s": "Đòi hỏi LN 2030 $673,8M (10%/năm)", "tone": "warn"}, {"k": "Vùng Sàn Stress Test Tầng 3", "v": "$4,81 (-94%)", "s": "EPS sạch $0,238 | Nén bội số phòng thủ", "tone": "neg"}]}, "segments": [{"name": "Dịch vụ Vệ tinh MSS & Hợp tá", "share": 92.0, "rev": "Q3 DT $65,4M (chiếm ~92% tổng DT)", "yoy": "-6% YoY do điều chỉnh bồi hoàn chi phí", "margin": "Adj EBITDA Q3 $30,3M"}, {"name": "Thiết bị IoT Thương mại & Đầ", "share": 8.0, "rev": "Q3 DT $5,5M (~8% tổng DT)", "yoy": "+31% YoY", "margin": "Tăng trưởng mạnh nhờ đơn hàng giám sát tài sản/năng lượng"}], "bridge": [{"label": "Doanh thu TTM", "val": 277700000.0}, {"label": "Lợi nhuận Gộp", "val": 168277869.0}, {"label": "EBIT Hoạt động", "val": 10774760.0}, {"label": "Lợi nhuận Ròng", "val": -68655771.0}, {"label": "Dòng tiền FCF", "val": -378865984.0}], "quarters": [{"label": "06/2025", "rev": null, "gp": null, "oi": null, "ni": null, "ocf": null, "fcf": null}, {"label": "09/2025", "rev": 73845000.0, "gp": 48217000.0, "oi": 10271000.0, "ni": 1090000.0, "ocf": 236021000.0, "fcf": 116187000.0}, {"label": "12/2025", "rev": 71961000.0, "gp": 44535000.0, "oi": -296000.0, "ni": -11618000.0, "ocf": 175888000.0, "fcf": 459416000.0}, {"label": "03/2026", "rev": 70064000.0, "gp": 44164000.0, "oi": 8234000.0, "ni": -17420000.0, "ocf": 35227000.0, "fcf": -81198000.0}, {"label": "06/2026", "rev": 64772000.0, "gp": 37775000.0, "oi": -4775000.0, "ni": -26539000.0, "ocf": 124540000.0, "fcf": 32639000.0}, {"label": "09/2026", "rev": 70903000.0, "gp": 41805000.0, "oi": 7611000.0, "ni": -15682000.0, "ocf": 137106000.0, "fcf": -19404000.0}], "annuals": [{"label": "FY22", "rev": 148504000.0, "fcf": 23848000.0, "cash": 32082000.0, "debt": 222072000.0}, {"label": "FY23", "rev": 223808000.0, "fcf": -92461000.0, "cash": 56744000.0, "debt": 392548000.0}, {"label": "FY24", "rev": 250349000.0, "fcf": 320286000.0, "cash": 391164000.0, "debt": 541929000.0}, {"label": "FY25", "rev": 272986000.0, "fcf": 513556000.0, "cash": 447471000.0, "debt": 546335000.0}], "peers": [{"symbol": "GSAT", "isTarget": true, "pe": 145.4, "ebitMargin": 3.9, "roe": -21.4}, {"symbol": "SPCX", "isTarget": false, "pe": 47.6, "ebitMargin": 1.8, "roe": null}, {"symbol": "AMZN", "isTarget": false, "pe": null, "ebitMargin": null, "roe": null}, {"symbol": "AAPL", "isTarget": false, "pe": 32.7, "ebitMargin": 33.0, "roe": 142.3}, {"symbol": "TMUS", "isTarget": false, "pe": 11.1, "ebitMargin": 22.7, "roe": 19.4}, {"symbol": "VZ", "isTarget": false, "pe": 9.0, "ebitMargin": 23.4, "roe": 15.8}], "risks": [{"idx": 1, "title": "Rủi ro đổ bể hoặc chậm trễ phê duyệt quốc tế (Pháp/EU)", "category": "M&A & Pháp lý", "prob": 2, "impact": 5}, {"idx": 2, "title": "Điều chỉnh giảm giá tối đa $110M theo tiến độ vệ tinh", "category": "Kỹ thuật & Vận hành", "prob": 2, "impact": 2}], "holders": [{"name": "Blackrock Inc.", "pct": 2.49, "chg": -0.06}, {"name": "Vanguard Capital Managem", "pct": 1.81, "chg": 1.06}, {"name": "Vanguard Portfolio Manag", "pct": 1.66, "chg": -1.64}, {"name": "NORGES BANK", "pct": 1.61, "chg": 100.0}, {"name": "Balyasny Asset Managemen", "pct": 1.22, "chg": 100.0}, {"name": "Arrowstreet Capital, Lim", "pct": 1.19, "chg": 55.21}], "instPctStr": "30,47% (Khối quỹ & Arbitrage)", "insiderPctStr": "59,42% (Chủ tịch James Monroe III / Thermo Companies)", "scenarios": {"price": 86.17, "bear": {"price": 55.0, "prob": 15}, "base": {"price": 90.0, "prob": 75}, "bull": {"price": 93.0, "prob": 10}, "ev": 85.05, "upside": -1.3}, "legends": [{"name": "Graham", "full": "Benjamin Graham", "score": 6.5}, {"name": "Fisher", "full": "Irving Fisher", "score": 5.5}, {"name": "Fisher", "full": "Philip Fisher", "score": 7.5}, {"name": "Buffett", "full": "Warren Buffett", "score": 6.0}, {"name": "Munger", "full": "Charlie Munger", "score": 6.5}, {"name": "Lynch", "full": "Peter Lynch", "score": 6.0}, {"name": "Dalio", "full": "Ray Dalio", "score": 7.0}, {"name": "Housel", "full": "Morgan Housel", "score": 6.0}], "avgScore": 6.4, "simDefaults": {"price": 86.17, "shares": 129.62, "rev": 0.28, "growth": 18.0, "ebit": 22.0, "tax": 18.0, "pe": 28.0, "wacc": 9.5, "termG": 3.0, "netCash": -0.08, "fxToTrade": 1.0, "bearPrice": 55.0, "basePrice": 90.0, "bullPrice": 93.0}};
+
+    function theme() {
+      const dark = document.documentElement.classList.contains("dark");
+      return {
+        dark,
+        bg: dark ? "#0f172a" : "#ffffff",
+        subtle: dark ? "#1e293b" : "#f1f5f9",
+        border: dark ? "#334155" : "#cbd5e1",
+        fg: dark ? "#f8fafc" : "#0f172a",
+        muted: dark ? "#94a3b8" : "#475569",
+        c1: dark ? "#38bdf8" : "#0284c7",
+        c2: dark ? "#10b981" : "#059669",
+        c3: dark ? "#f59e0b" : "#d97706",
+        c4: dark ? "#a78bfa" : "#7c3aed",
+        c5: dark ? "#f472b6" : "#db2777",
+        neg: dark ? "#ef4444" : "#dc2626"
+      };
+    }
+
+    function svgEsc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    }
+
+    function svgWrap(id, w, h, inner, T) {
+      return `<svg id="${id}" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" style="background:${T.bg};font-family:system-ui,-apple-system,sans-serif;">${inner}</svg>`;
+    }
+
+    function fmtNum(v, d) {
+      return Number(v).toLocaleString("vi-VN", { minimumFractionDigits: d, maximumFractionDigits: d });
+    }
+
+    function fmtShortScale(v) {
+      if (v === null || v === undefined) return "N/A";
+      const av = Math.abs(v);
+      const sg = v < 0 ? "-" : "";
+      if (av >= 1e12) return sg + fmtNum(av / 1e12, 1) + "T";
+      if (av >= 1e9) return sg + fmtNum(av / 1e9, 1) + "B";
+      if (av >= 1e6) return sg + fmtNum(av / 1e6, 0) + "M";
+      return sg + fmtNum(av, 1);
+    }
+
+    function fmtCurVal(v, cur) {
+      const sg = v < 0 ? "-" : "";
+      const av = Math.abs(v);
+      const dec = (cur === "KRW" || cur === "JPY") ? 0 : (cur === "GBp" ? (av >= 100 ? 1 : 2) : (av >= 1 ? 2 : 3));
+      const abs = fmtNum(av, dec);
+      return cur === "USD" ? (sg + "$" + abs) : (sg + abs + " " + cur);
+    }
+
+    function drawSegmentsChart() {
+      renderNvdaSankey("wrap-sankey", "svg-sankey", D.sankey, theme());
+    }
+
+    function drawFutureValChart() {
+      renderNvdaFuture("wrap-future-val", "svg-future-val", D.futureVal, theme());
+    }
+
+    function drawQuarterlyChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      const rows = D.quarters.length ? D.quarters : [{ label: "N/A", rev: 0, ni: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.rev, r.ni, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(x); }); });
+      const maxV = Math.max(1, ...vals.map(Math.abs));
+      const pL = 70, pR = 30, pT = 46, pB = 50, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Doanh thu (Cột xanh) vs. Lợi nhuận Ròng (Cột lục) theo Quý (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(34, step * 0.32);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const rv = r.rev || 0;
+        const nv = r.ni || 0;
+        const rh = Math.max(3, (Math.abs(rv) / maxV) * (cH - 18));
+        const nh = Math.max(3, (Math.abs(nv) / maxV) * (cH - 18));
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: Doanh thu ${svgEsc(fmtShortScale(rv))} · FCF ${svgEsc(fmtShortScale(r.fcf))}" x="${cx - bw - 3}" y="${pT + cH - rh}" width="${bw}" height="${rh}" rx="4" fill="${T.c1}"/>`;
+        out += `<text x="${cx - bw * 0.5 - 3}" y="${pT + cH - rh - 6}" text-anchor="middle" fill="${T.c1}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(rv))}</text>`;
+        const nCol = nv >= 0 ? T.c2 : T.neg;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)}: LN ròng ${svgEsc(fmtShortScale(nv))} · OCF ${svgEsc(fmtShortScale(r.ocf))}" x="${cx + 3}" y="${pT + cH - nh}" width="${bw}" height="${nh}" rx="4" fill="${nCol}"/>`;
+        out += `<text x="${cx + bw * 0.5 + 3}" y="${pT + cH - nh - 6}" text-anchor="middle" fill="${nCol}" font-size="10.5" font-weight="700">${svgEsc(fmtShortScale(nv))}</text>`;
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-quarterly").innerHTML = svgWrap("svg-quarterly", W, H, out, T);
+    }
+
+    function drawMarginsChart() {
+      const T = theme();
+      const W = 980, H = 290;
+      const rows = (D.quarters || []).filter(r => r.rev && r.rev !== 0);
+      if (!rows.length) {
+        document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, 140, `<text x="24" y="70" fill="${T.muted}" font-size="13">Chưa có chuỗi biên lợi nhuận quý chi tiết.</text>`, T);
+        return;
+      }
+      const series = [
+        { key: "gm", label: "Biên Gộp (%)", col: T.c1 },
+        { key: "om", label: "Biên EBIT (%)", col: T.c2 },
+        { key: "fm", label: "Biên FCF (%)", col: T.c3 }
+      ];
+      const pts = rows.map(r => ({
+        label: r.label,
+        gm: (r.gp !== null && r.gp !== undefined) ? (r.gp / r.rev) * 100 : null,
+        om: (r.oi !== null && r.oi !== undefined) ? (r.oi / r.rev) * 100 : null,
+        fm: (r.fcf !== null && r.fcf !== undefined) ? (r.fcf / r.rev) * 100 : null
+      }));
+      const allV = [];
+      pts.forEach(p => { [p.gm, p.om, p.fm].forEach(v => { if (v !== null && isFinite(v)) allV.push(Math.max(-60, Math.min(95, v))); }); });
+      const minY = Math.min(0, ...(allV.length ? allV : [0])) - 5;
+      const maxY = Math.max(20, ...(allV.length ? allV : [30])) + 8;
+      const pL = 64, pR = 30, pT = 50, pB = 46, cW = W - pL - pR, cH = H - pT - pB;
+      const yPos = v => pT + ((maxY - Math.max(minY, Math.min(maxY, v))) / Math.max(1, maxY - minY)) * cH;
+      let out = `<text x="24" y="24" fill="${T.fg}" font-size="13.5" font-weight="700">Quỹ đạo Chất lượng Lợi nhuận theo Quý (% Doanh thu)</text>`;
+      series.forEach((s, idx) => {
+        const lx = 580 + idx * 125;
+        out += `<circle cx="${lx}" cy="20" r="5" fill="${s.col}"/><text x="${lx + 10}" y="24" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(s.label)}</text>`;
+      });
+      const yZero = yPos(0);
+      out += `<line x1="${pL}" y1="${yZero}" x2="${W - pR}" y2="${yZero}" stroke="${T.border}" stroke-dasharray="4 4" stroke-width="1.2"/>`;
+      out += `<text x="${pL - 8}" y="${yZero + 4}" text-anchor="end" fill="${T.muted}" font-size="10.5">0%</text>`;
+      const step = rows.length > 1 ? cW / (rows.length - 1) : 0;
+      const xPos = i => rows.length > 1 ? (pL + step * i) : (pL + cW * 0.5);
+      series.forEach(s => {
+        const valid = [];
+        pts.forEach((p, i) => { if (p[s.key] !== null) valid.push({ x: xPos(i), y: yPos(p[s.key]), v: p[s.key], lbl: p.label }); });
+        if (valid.length >= 2) {
+          const dStr = valid.map((pt, idx) => (idx === 0 ? "M" : "L") + pt.x.toFixed(1) + " " + pt.y.toFixed(1)).join(" ");
+          out += `<path d="${dStr}" fill="none" stroke="${s.col}" stroke-width="2.6" stroke-linecap="round"/>`;
+        }
+        valid.forEach(pt => {
+          out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)} · ${svgEsc(s.label)}: ${fmtNum(pt.v, 1)}%" cx="${pt.x}" cy="${pt.y}" r="5" fill="${s.col}" stroke="${T.bg}" stroke-width="2"/>`;
+          out += `<text x="${pt.x}" y="${pt.y - 9}" text-anchor="middle" fill="${s.col}" font-size="10" font-weight="700">${fmtNum(pt.v, 1)}%</text>`;
+        });
+      });
+      pts.forEach((p, i) => {
+        out += `<text x="${xPos(i)}" y="${H - 16}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(p.label)}</text>`;
+      });
+      document.getElementById("wrap-margins").innerHTML = svgWrap("svg-margins", W, H, out, T);
+    }
+
+    function drawCashChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const rows = D.annuals.length ? D.annuals : [{ label: "N/A", cash: 0, debt: 0, fcf: 0 }];
+      const vals = [];
+      rows.forEach(r => { [r.cash, r.debt, r.fcf].forEach(x => { if (x !== null && x !== undefined) vals.push(Math.abs(x)); }); });
+      const maxV = Math.max(1, ...vals);
+      const pL = 60, pR = 30, pT = 46, pB = 48, cW = W - pL - pR, cH = H - pT - pB;
+      let out = `<text x="${pL}" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Tiền mặt (Xanh lục) vs. Tổng Nợ (Cam/Đỏ) vs. FCF (Xanh dương) (${svgEsc(D.finCurrency)})</text>`;
+      out += `<line x1="${pL}" y1="${pT + cH}" x2="${W - pR}" y2="${pT + cH}" stroke="${T.border}" stroke-width="1.5"/>`;
+      const step = cW / rows.length;
+      const bw = Math.min(30, step * 0.22);
+      rows.forEach((r, i) => {
+        const cx = pL + step * i + step * 0.5;
+        const items = [
+          { k: "Tiền mặt", v: r.cash || 0, c: T.c2, dx: -bw * 1.5 - 4 },
+          { k: "Tổng Nợ", v: r.debt || 0, c: T.c3, dx: -bw * 0.5 },
+          { k: "FCF", v: r.fcf || 0, c: (r.fcf || 0) >= 0 ? T.c1 : T.neg, dx: bw * 0.5 + 4 }
+        ];
+        items.forEach(it => {
+          const bh = Math.max(3, (Math.abs(it.v) / maxV) * (cH - 18));
+          out += `<rect class="interactive-node" data-tip="${svgEsc(r.label)} · ${it.k}: ${svgEsc(fmtShortScale(it.v))}" x="${cx + it.dx}" y="${pT + cH - bh}" width="${bw}" height="${bh}" rx="4" fill="${it.c}"/>`;
+          out += `<text x="${cx + it.dx + bw * 0.5}" y="${pT + cH - bh - 5}" text-anchor="middle" fill="${it.c}" font-size="10" font-weight="700">${svgEsc(fmtShortScale(it.v))}</text>`;
+        });
+        out += `<text x="${cx}" y="${pT + cH + 22}" text-anchor="middle" fill="${T.fg}" font-size="11.5" font-weight="600">${svgEsc(r.label)}</text>`;
+      });
+      document.getElementById("wrap-cash").innerHTML = svgWrap("svg-cash", W, H, out, T);
+    }
+
+    function drawPeersChart() {
+      const T = theme();
+      const list = D.peers || [];
+      const W = 980, H = Math.max(240, 66 + list.length * 42);
+      if (!list.length) return;
+      const maxPe = Math.max(15, ...list.map(p => p.pe || 0));
+      const maxEb = Math.max(15, ...list.map(p => Math.abs(p.ebitMargin || 0)));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">So sánh Ngang ngành (${svgEsc(D.symbol)} nổi bật màu Vàng hổ phách): Forward P/E (Trái) vs. Biên EBIT % (Phải)</text>`;
+      out += `<text x="210" y="46" fill="${T.muted}" font-size="11" font-weight="700">FORWARD P/E (x)</text>`;
+      out += `<text x="615" y="46" fill="${T.muted}" font-size="11" font-weight="700">BIÊN EBIT (%)</text>`;
+      list.forEach((p, i) => {
+        const y = 60 + i * 40;
+        const peCol = p.isTarget ? T.c3 : T.c1;
+        const ebCol = p.isTarget ? T.c3 : ((p.ebitMargin || 0) >= 0 ? T.c2 : T.neg);
+        out += `<text x="24" y="${y + 18}" fill="${p.isTarget ? T.c3 : T.fg}" font-size="12.5" font-weight="${p.isTarget ? "800" : "600"}">${svgEsc(p.symbol)}${p.isTarget ? " *" : ""}</text>`;
+        out += `<rect x="210" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.pe !== null) {
+          const pw = Math.max(8, (p.pe / maxPe) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Fwd P/E: ${fmtNum(p.pe, 1)}x" x="210" y="${y + 4}" width="${pw}" height="19" rx="5" fill="${peCol}"/>`;
+          out += `<text x="${218 + pw}" y="${y + 18}" fill="${peCol}" font-size="11.5" font-weight="700">${fmtNum(p.pe, 1)}x</text>`;
+        } else {
+          out += `<text x="218" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+        out += `<rect x="615" y="${y + 4}" width="290" height="19" rx="5" fill="${T.subtle}"/>`;
+        if (p.ebitMargin !== null) {
+          const ew = Math.max(8, (Math.abs(p.ebitMargin) / maxEb) * 290);
+          out += `<rect class="interactive-node" data-tip="${svgEsc(p.symbol)} · Biên EBIT: ${fmtNum(p.ebitMargin, 1)}%" x="615" y="${y + 4}" width="${ew}" height="19" rx="5" fill="${ebCol}"/>`;
+          out += `<text x="${623 + ew}" y="${y + 18}" fill="${ebCol}" font-size="11.5" font-weight="700">${fmtNum(p.ebitMargin, 1)}%</text>`;
+        } else {
+          out += `<text x="623" y="${y + 18}" fill="${T.muted}" font-size="11">N/A</text>`;
+        }
+      });
+      document.getElementById("wrap-peers").innerHTML = svgWrap("svg-peers", W, H, out, T);
+    }
+
+    function drawRisksChart() {
+      const T = theme();
+      const W = 980, H = 340;
+      const list = D.risks || [];
+      const x0 = 70, y0 = 46, qW = 420, qH = 250;
+      let out = `<text x="24" y="25" fill="${T.fg}" font-size="13.5" font-weight="700">Ma trận Phân vùng Rủi ro 2x2: Xác suất (1-5) vs. Mức Tác động Định giá (1-5)</text>`;
+      // 4 Quadrant backgrounds
+      out += `<rect x="${x0}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.c3}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0}" width="${qW / 2}" height="${qH / 2}" fill="${T.neg}" fill-opacity="0.14" stroke="${T.border}"/>`;
+      out += `<rect x="${x0}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c2}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<rect x="${x0 + qW / 2}" y="${y0 + qH / 2}" width="${qW / 2}" height="${qH / 2}" fill="${T.c1}" fill-opacity="0.10" stroke="${T.border}"/>`;
+      out += `<text x="${x0 + qW * 0.75}" y="${y0 + 18}" text-anchor="middle" fill="${T.neg}" font-size="10.5" font-weight="700">VÙNG NGUY HIỂM (CAO x CAO)</text>`;
+      out += `<text x="${x0 + qW * 0.25}" y="${y0 + 18}" text-anchor="middle" fill="${T.c3}" font-size="10.5" font-weight="700">RỦI RO ĐUÔI (ÍT XẢY RA / NẶNG)</text>`;
+      out += `<text x="${x0 + qW / 2}" y="${y0 + qH + 22}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700">Xác suất Xảy ra (1 -> 5)</text>`;
+      out += `<text x="22" y="${y0 + qH / 2}" text-anchor="middle" fill="${T.muted}" font-size="11" font-weight="700" transform="rotate(-90 22 ${y0 + qH / 2})">Mức Tác động (1 -> 5)</text>`;
+      const seen = {};
+      list.forEach((rk, i) => {
+        const key = rk.prob + "_" + rk.impact;
+        const cnt = seen[key] || 0;
+        seen[key] = cnt + 1;
+        const dx = (cnt % 3 - 1) * 18 + (cnt >= 3 ? 9 : 0);
+        const dy = Math.floor(cnt / 3) * 16;
+        const cx = x0 + ((rk.prob - 0.5) / 5) * qW + dx;
+        const cy = y0 + ((5.5 - rk.impact) / 5) * qH + dy;
+        const sev = rk.prob * rk.impact;
+        const col = sev >= 15 ? T.neg : (sev >= 9 ? T.c3 : T.c1);
+        out += `<circle class="interactive-node" data-tip="#${rk.idx} ${svgEsc(rk.title)} (P=${rk.prob}/5, I=${rk.impact}/5)" cx="${cx}" cy="${cy}" r="13" fill="${col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${cx}" y="${cy + 4}" text-anchor="middle" fill="#ffffff" font-size="11" font-weight="800">${rk.idx}</text>`;
+        const ly = 64 + i * 44;
+        out += `<circle cx="535" cy="${ly}" r="10" fill="${col}"/><text x="535" y="${ly + 4}" text-anchor="middle" fill="#ffffff" font-size="10.5" font-weight="800">${rk.idx}</text>`;
+        const shortT = rk.title.length > 52 ? rk.title.slice(0, 50) + "..." : rk.title;
+        out += `<text x="554" y="${ly + 4}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(shortT)}</text>`;
+        out += `<text x="554" y="${ly + 19}" fill="${T.muted}" font-size="10.5">${svgEsc(rk.category)} · P:${rk.prob}/5 · I:${rk.impact}/5 (Điểm ${sev})</text>`;
+      });
+      document.getElementById("wrap-risks").innerHTML = svgWrap("svg-risks", W, H, out, T);
+    }
+
+    function draw13fChart() {
+      const T = theme();
+      const W = 980, H = 310;
+      const list = D.holders.length ? D.holders : [{ name: "Tổng Tổ chức", pct: parseFloat(String(D.instPctStr).replace(",", ".")) || 50, chg: 0 }];
+      const maxP = Math.max(10, ...list.map(h => h.pct));
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Top Cổ đông Tổ chức / Form 13F (${svgEsc(D.symbol)} · Tổng Tổ chức: ${svgEsc(D.instPctStr)} · Nội bộ: ${svgEsc(D.insiderPctStr)})</text>`;
+      list.forEach((h, i) => {
+        const y = 48 + i * 40;
+        const barW = Math.max(8, (h.pct / maxP) * 520);
+        const col = i === 0 ? T.c1 : (i === 1 ? T.c2 : T.c4);
+        out += `<text x="24" y="${y + 18}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(h.name)}</text>`;
+        out += `<rect x="240" y="${y + 4}" width="520" height="20" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(h.name)}: ${fmtNum(h.pct, 2)}% (QoQ: ${fmtNum(h.chg, 2)}%)" x="240" y="${y + 4}" width="${barW}" height="20" rx="5" fill="${col}"/>`;
+        out += `<text x="${248 + barW}" y="${y + 18}" fill="${col}" font-size="11.5" font-weight="700">${fmtNum(h.pct, 2)}%</text>`;
+        const chgCol = h.chg >= 0 ? T.c2 : T.neg;
+        out += `<text x="955" y="${y + 18}" text-anchor="end" fill="${chgCol}" font-size="11.5" font-weight="700">QoQ: ${(h.chg > 0 ? "+" : "") + fmtNum(h.chg, 2)}%</text>`;
+      });
+      document.getElementById("wrap-13f").innerHTML = svgWrap("svg-13f", W, H, out, T);
+    }
+
+    function drawScenariosChart() {
+      const T = theme();
+      const W = 980, H = 260;
+      const sc = D.scenarios;
+      const minV = Math.min(sc.bear.price, sc.price) * 0.78;
+      const maxV = Math.max(sc.bull.price, sc.price) * 1.12;
+      const span = Math.max(1, maxV - minV);
+      const px = v => 70 + ((v - minV) / span) * (W - 140);
+      let out = `<text x="24" y="28" fill="${T.fg}" font-size="13.5" font-weight="700">Phân phối Giá Mục tiêu 3 Kịch bản &amp; Giá trị Kỳ vọng EV (${svgEsc(D.currency)})</text>`;
+      out += `<line x1="70" y1="138" x2="${W - 70}" y2="138" stroke="${T.border}" stroke-width="6" stroke-linecap="round"/>`;
+      out += `<line x1="${px(sc.bear.price)}" y1="138" x2="${px(sc.bull.price)}" y2="138" stroke="${T.c1}" stroke-width="6" stroke-linecap="round"/>`;
+      const pts = [
+        { lbl: "Bear (" + sc.bear.prob + "%)", v: sc.bear.price, c: T.neg, yTxt: 95 },
+        { lbl: "Thị giá", v: sc.price, c: T.muted, yTxt: 192 },
+        { lbl: "EV Trọng số", v: sc.ev, c: T.c3, yTxt: 70 },
+        { lbl: "Base (" + sc.base.prob + "%)", v: sc.base.price, c: T.c1, yTxt: 192 },
+        { lbl: "Bull (" + sc.bull.prob + "%)", v: sc.bull.price, c: T.c2, yTxt: 95 }
+      ];
+      pts.forEach(pt => {
+        const x = px(pt.v);
+        out += `<circle class="interactive-node" data-tip="${svgEsc(pt.lbl)}: ${svgEsc(fmtCurVal(pt.v, D.currency))}" cx="${x}" cy="138" r="8" fill="${pt.c}" stroke="${T.bg}" stroke-width="2.5"/>`;
+        out += `<line x1="${x}" y1="${pt.yTxt < 138 ? pt.yTxt + 18 : 146}" x2="${x}" y2="${pt.yTxt < 138 ? 130 : pt.yTxt - 16}" stroke="${pt.c}" stroke-dasharray="3 3" stroke-width="1.2"/>`;
+        out += `<text x="${x}" y="${pt.yTxt}" text-anchor="middle" fill="${pt.c}" font-size="11.5" font-weight="700">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${x}" y="${pt.yTxt + 15}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="800">${svgEsc(fmtCurVal(pt.v, D.currency))}</text>`;
+      });
+      document.getElementById("wrap-scenarios").innerHTML = svgWrap("svg-scenarios", W, H, out, T);
+    }
+
+    function drawLegendChart() {
+      const T = theme();
+      const W = 980, H = 330;
+      let out = `<text x="24" y="26" fill="${T.fg}" font-size="13.5" font-weight="700">Bảng điểm Độc lập 8 Huyền thoại Đầu tư (Thang 10) · Trung bình: ${fmtNum(D.avgScore, 1)}/10</text>`;
+      D.legends.forEach((lg, i) => {
+        const y = 46 + i * 33;
+        const barW = Math.max(10, (lg.score / 10) * 560);
+        const col = lg.score >= 7.5 ? T.c2 : (lg.score >= 6.0 ? T.c1 : T.c3);
+        out += `<text x="24" y="${y + 16}" fill="${T.fg}" font-size="12" font-weight="600">${svgEsc(lg.full)}</text>`;
+        out += `<rect x="210" y="${y + 3}" width="560" height="17" rx="5" fill="${T.subtle}"/>`;
+        out += `<rect class="interactive-node" data-tip="${svgEsc(lg.full)}: ${fmtNum(lg.score, 1)}/10" x="210" y="${y + 3}" width="${barW}" height="17" rx="5" fill="${col}"/>`;
+        out += `<text x="${220 + barW}" y="${y + 16}" fill="${col}" font-size="12" font-weight="800">${fmtNum(lg.score, 1)} / 10</text>`;
+      });
+      document.getElementById("wrap-legend").innerHTML = svgWrap("svg-legend", W, H, out, T);
+    }
+
+    function bindTooltips() {
+      const tip = document.getElementById("tooltip");
+      document.querySelectorAll(".interactive-node").forEach(el => {
+        el.addEventListener("mousemove", e => {
+          const msg = el.getAttribute("data-tip");
+          if (!msg) return;
+          tip.textContent = msg;
+          tip.style.display = "block";
+          tip.style.left = Math.min(e.clientX + 14, window.innerWidth - 355) + "px";
+          tip.style.top = Math.min(e.clientY + 14, window.innerHeight - 95) + "px";
+        });
+        el.addEventListener("mouseleave", () => { tip.style.display = "none"; });
+      });
+    }
+
+    function renderAllCharts() {
+      drawSegmentsChart();
+      drawQuarterlyChart();
+      drawMarginsChart();
+      drawCashChart();
+      drawPeersChart();
+      drawRisksChart();
+      draw13fChart();
+      drawFutureValChart();
+      drawScenariosChart();
+      drawLegendChart();
+      bindTooltips();
+    }
+
+
+    function ribbonPath(x1, y1a, y1b, x2, y2a, y2b) {
+      const mx = (x1 + x2) / 2;
+      return `M ${x1} ${y1a} C ${mx} ${y1a}, ${mx} ${y2a}, ${x2} ${y2a} L ${x2} ${y2b} C ${mx} ${y2b}, ${mx} ${y1b}, ${x1} ${y1b} Z`;
+    }
+
+    function fmtSankeyB(b, cur) {
+      if (b === null || b === undefined) return "N/A";
+      const av = Math.abs(b);
+      const sg = b < 0 ? "-" : "";
+      const pre = cur === "USD" ? "$" : (cur === "EUR" ? "€" : (cur === "GBP" ? "£" : ""));
+      const suf = (cur === "USD" || cur === "EUR" || cur === "GBP") ? "" : (" " + cur);
+      if (av >= 1000) return sg + pre + fmtNum(av / 1000, 2) + "T" + suf;
+      if (av >= 1) return sg + pre + fmtNum(av, 2) + "B" + suf;
+      return sg + pre + fmtNum(av * 1000, 1) + "M" + suf;
+    }
+
+    function renderNvdaSankey(wrapId, svgId, S, T) {
+      const W = 1080, H = 530;
+      const rev = Math.max(0.05, S.revB || 1);
+      const scale = 290 / rev;
+      const topY = 86;
+      const wBar = 16;
+      const segs = S.segments && S.segments.length ? S.segments : [{ name: S.symbol, valB: rev, pct: "100%", yoy: "", sub: "" }];
+      const segCols = [T.c1, T.c2, T.c3, T.c4, T.c5];
+
+      let out = `<text x="28" y="34" fill="${T.fg}" font-size="16" font-weight="700">${svgEsc(S.symbol)} - DÒNG CHẢY BÁO CÁO THU NHẬP HỢP NHẤT SANKEY (${svgEsc(S.finCur)})</text>`;
+      out += `<text x="28" y="53" fill="${T.muted}" font-size="11.5">Tổng Doanh thu TTM ${svgEsc(fmtSankeyB(rev, S.finCur))} · Biên EBIT ${fmtNum(S.omPct, 1)}% · Biên Ròng ${fmtNum(S.nmPct, 1)}%${S.fcfB !== null ? " · FCF " + svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : ""}</text>`;
+
+      const x1 = 235, x2 = 425;
+      let curY1 = topY + 10, curY2 = topY + 22;
+      const gap = Math.max(6, Math.min(12, 42 / segs.length));
+      segs.forEach((sg, idx) => {
+        const h = Math.max(6, (sg.valB / rev) * 290);
+        const y1a = curY1, y1b = curY1 + h;
+        const y2a = curY2, y2b = curY2 + h;
+        const col = segCols[idx % segCols.length];
+        const tip = `${sg.name}: ${fmtSankeyB(sg.valB, S.finCur)} (${sg.pct}${sg.yoy ? " | " + sg.yoy : ""})${sg.sub ? " - " + sg.sub : ""}`;
+        out += `<path d="${ribbonPath(x1 + wBar, y1a, y1b, x2, y2a, y2b)}" fill="${col}" fill-opacity="0.26" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        out += `<rect x="${x1}" y="${y1a}" width="${wBar}" height="${h}" rx="3" fill="${col}" class="interactive-node" data-tip="${svgEsc(tip)}"/>`;
+        const midY = (y1a + y1b) / 2;
+        out += `<text x="${x1 - 8}" y="${midY - 2}" text-anchor="end" fill="${T.fg}" font-size="11" font-weight="600">${svgEsc(sg.name)}</text>`;
+        out += `<text x="${x1 - 8}" y="${midY + 11}" text-anchor="end" fill="${T.muted}" font-size="10">${svgEsc(fmtSankeyB(sg.valB, S.finCur))} (${svgEsc(sg.pct)})${sg.yoy ? " · " + svgEsc(sg.yoy) : ""}</text>`;
+        curY1 += h + gap;
+        curY2 = y2b;
+      });
+
+      const revTop = topY + 22;
+      const revH = Math.max(24, curY2 - revTop);
+      out += `<rect x="${x2}" y="${revTop}" width="${wBar}" height="${revH}" rx="3" fill="${T.fg}" class="interactive-node" data-tip="Tổng Doanh thu Hợp nhất: ${svgEsc(fmtSankeyB(rev, S.finCur))}"/>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 20}" text-anchor="middle" fill="${T.fg}" font-size="12" font-weight="700">Tổng Doanh thu</text>`;
+      out += `<text x="${x2 + 8}" y="${revTop - 6}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+
+      if (S.mode === "corporate") {
+        const x3 = 620, x4 = 815, x5 = 985;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB));
+        const cogs = Math.max(0.0, rev - gp);
+        const gpH = Math.max(12, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28" class="interactive-node" data-tip="Lợi nhuận Gộp: ${svgEsc(fmtSankeyB(gp, S.finCur))} (Biên ${fmtNum(S.gmPct || 0, 1)}%)"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.26" class="interactive-node" data-tip="Giá vốn Hàng bán: ${svgEsc(fmtSankeyB(cogs, S.finCur))}"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 0, 1)}%)</text>`;
+
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(10, Math.min(gpH, (ebit / gp) * gpH));
+        const opexH = Math.max(8, gpH - ebitH);
+        const opexV = Math.max(0, gp - ebit);
+        const ebitTop = topY;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + ebitH, x4, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.34" class="interactive-node" data-tip="EBIT Hoạt động: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (Biên ${fmtNum(S.omPct, 1)}%)"/>`;
+        if (opexV > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, gpTop + ebitH, gpTop + gpH, x4, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Vận hành (R&amp;D, SG&amp;A): ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+          out += `<rect x="${x4}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+          out += `<text x="${x4 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x4}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">EBIT Hoạt động</text>`;
+        out += `<text x="${x4 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(10, Math.min(ebitH * 1.15, (ni / ebit) * ebitH));
+        const taxH = Math.max(6, Math.abs(ebitH - niH));
+        const netTop = topY;
+        const taxTop = netTop + Math.min(ebitH, niH) + 28;
+        out += `<path d="${ribbonPath(x4 + wBar, ebitTop, ebitTop + Math.min(ebitH, niH), x5, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34" class="interactive-node" data-tip="Lợi nhuận Ròng: ${svgEsc(fmtSankeyB(ni, S.finCur))} (Biên ${fmtNum(S.nmPct, 1)}%)"/>`;
+        out += `<rect x="${x5}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x5 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+
+        const taxDiff = ebit - ni;
+        const taxCol = taxDiff >= 0 ? T.neg : T.c2;
+        const taxLbl = taxDiff >= 0 ? `Thuế &amp; Khác: -${fmtSankeyB(taxDiff, S.finCur)}` : `Thuế/TC Ròng: +${fmtSankeyB(-taxDiff, S.finCur)}`;
+        if (Math.abs(taxDiff) > 0.001) {
+          out += `<path d="${ribbonPath(x4 + wBar, ebitTop + Math.min(ebitH, niH), ebitTop + ebitH, x5, taxTop, taxTop + taxH)}" fill="${taxCol}" fill-opacity="0.22"/>`;
+          out += `<rect x="${x5}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${taxCol}"/>`;
+          out += `<text x="${x5 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${taxCol}" font-size="10.5" font-weight="600">${taxLbl}</text>`;
+        }
+      } else if (S.mode === "bank") {
+        const x3 = 685, x4 = 960;
+        const ebit = Math.max(0.01, S.ebitB);
+        const ebitH = Math.max(18, Math.min(revH, (ebit / rev) * revH));
+        const opexH = Math.max(12, revH - ebitH);
+        const opexV = Math.max(0, rev - ebit);
+        const ebitTop = topY + 4;
+        const opexTop = ebitTop + ebitH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + ebitH, x3, ebitTop, ebitTop + ebitH)}" fill="${T.c2}" fill-opacity="0.32" class="interactive-node" data-tip="Lợi nhuận Trước Thuế / EBIT: ${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)"/>`;
+        out += `<path d="${ribbonPath(x2 + wBar, revTop + ebitH, revTop + revH, x3, opexTop, opexTop + opexH)}" fill="${T.c3}" fill-opacity="0.28" class="interactive-node" data-tip="Chi phí Hoạt động &amp; Dự phòng Tín dụng: ${svgEsc(fmtSankeyB(opexV, S.finCur))}"/>`;
+        out += `<rect x="${x3}" y="${ebitTop}" width="${wBar}" height="${ebitH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Hoạt động / EBT</text>`;
+        out += `<text x="${x3 + 8}" y="${ebitTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(ebit, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+        out += `<rect x="${x3}" y="${opexTop}" width="${wBar}" height="${opexH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x3 + 8}" y="${opexTop + opexH + 15}" text-anchor="middle" fill="${T.c3}" font-size="11" font-weight="700">OpEx &amp; Dự phòng (${svgEsc(fmtSankeyB(opexV, S.finCur))})</text>`;
+
+        const ni = Math.max(0.01, S.niB);
+        const niH = Math.max(14, Math.min(ebitH, (ni / ebit) * ebitH));
+        const taxH = Math.max(8, ebitH - niH);
+        const netTop = topY + 4;
+        const taxTop = netTop + niH + 28;
+        out += `<path d="${ribbonPath(x3 + wBar, ebitTop, ebitTop + niH, x4, netTop, netTop + niH)}" fill="${T.c1}" fill-opacity="0.34"/>`;
+        out += `<rect x="${x4}" y="${netTop}" width="${wBar}" height="${niH}" rx="3" fill="${T.c1}"/>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 - 4}" text-anchor="end" fill="${T.c1}" font-size="12" font-weight="700">Lợi nhuận Ròng</text>`;
+        out += `<text x="${x4 - 8}" y="${netTop + niH / 2 + 10}" text-anchor="end" fill="${T.fg}" font-size="10.5">${svgEsc(fmtSankeyB(ni, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+        if (ebit - ni > 0.001) {
+          out += `<path d="${ribbonPath(x3 + wBar, ebitTop + niH, ebitTop + ebitH, x4, taxTop, taxTop + taxH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x4}" y="${taxTop}" width="${wBar}" height="${taxH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x4 - 8}" y="${taxTop + taxH / 2 + 4}" text-anchor="end" fill="${T.neg}" font-size="10.5" font-weight="600">Thuế &amp; Khác: -${svgEsc(fmtSankeyB(ebit - ni, S.finCur))}</text>`;
+        }
+      } else {
+        // Growth / Loss or Margin Compression mode
+        const x3 = 685, x4 = 960;
+        const gp = Math.max(0.01, Math.min(rev, S.gpB !== null && S.gpB > 0 ? S.gpB : rev * 0.5));
+        const cogs = Math.max(0, rev - gp);
+        const gpH = Math.max(18, (gp / rev) * revH);
+        const cogsH = Math.max(8, revH - gpH);
+        const gpTop = topY + 6;
+        const cogsTop = gpTop + gpH + 34;
+
+        out += `<path d="${ribbonPath(x2 + wBar, revTop, revTop + gpH, x3, gpTop, gpTop + gpH)}" fill="${T.c2}" fill-opacity="0.28"/>`;
+        if (cogs > 0.001) {
+          out += `<path d="${ribbonPath(x2 + wBar, revTop + gpH, revTop + revH, x3, cogsTop, cogsTop + cogsH)}" fill="${T.neg}" fill-opacity="0.24"/>`;
+          out += `<rect x="${x3}" y="${cogsTop}" width="${wBar}" height="${cogsH}" rx="3" fill="${T.neg}"/>`;
+          out += `<text x="${x3 + 8}" y="${cogsTop + cogsH + 15}" text-anchor="middle" fill="${T.neg}" font-size="11" font-weight="700">Giá vốn (${svgEsc(fmtSankeyB(cogs, S.finCur))})</text>`;
+        }
+        out += `<rect x="${x3}" y="${gpTop}" width="${wBar}" height="${gpH}" rx="3" fill="${T.c2}"/>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 20}" text-anchor="middle" fill="${T.c2}" font-size="12" font-weight="700">Lợi nhuận Gộp</text>`;
+        out += `<text x="${x3 + 8}" y="${gpTop - 6}" text-anchor="middle" fill="${T.fg}" font-size="11">${svgEsc(fmtSankeyB(gp, S.finCur))} (${fmtNum(S.gmPct || 50, 1)}%)</text>`;
+
+        const opexTot = Math.max(gp, gp - S.ebitB);
+        const opH = Math.min(250, Math.max(24, gpH * 1.15));
+        out += `<path d="${ribbonPath(x3 + wBar, gpTop, gpTop + gpH, x4, topY + 6, topY + 6 + opH)}" fill="${T.c3}" fill-opacity="0.28"/>`;
+        out += `<rect x="${x4}" y="${topY + 6}" width="${wBar}" height="${opH}" rx="3" fill="${T.c3}"/>`;
+        out += `<text x="${x4 - 8}" y="${topY + 34}" text-anchor="end" fill="${T.c3}" font-size="12" font-weight="700">OpEx Tái đầu tư: ${svgEsc(fmtSankeyB(opexTot, S.finCur))}</text>`;
+        out += `<text x="${x4 - 8}" y="${topY + 54}" text-anchor="end" fill="${T.neg}" font-size="11.5" font-weight="700">EBIT: ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} | LN Ròng: ${svgEsc(fmtSankeyB(S.niB, S.finCur))}</text>`;
+      }
+
+      const sy = 472;
+      out += `<rect x="28" y="${sy}" width="1024" height="40" rx="6" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="44" y="${sy + 24}" fill="${T.fg}" font-size="11.5" font-weight="700">Điểm nhấn ${svgEsc(S.symbol)}:</text>`;
+      out += `<text x="190" y="${sy + 24}" fill="${T.c1}" font-size="11.5" font-weight="600">Doanh thu ${svgEsc(fmtSankeyB(rev, S.finCur))}</text>`;
+      out += `<text x="410" y="${sy + 24}" fill="${T.c2}" font-size="11.5" font-weight="600">EBIT ${svgEsc(fmtSankeyB(S.ebitB, S.finCur))} (${fmtNum(S.omPct, 1)}%)</text>`;
+      out += `<text x="655" y="${sy + 24}" fill="${S.niB >= 0 ? T.c4 : T.neg}" font-size="11.5" font-weight="600">LN Ròng ${svgEsc(fmtSankeyB(S.niB, S.finCur))} (${fmtNum(S.nmPct, 1)}%)</text>`;
+      out += `<text x="900" y="${sy + 24}" fill="${T.muted}" font-size="11.5">FCF: ${S.fcfB !== null ? svgEsc(fmtSankeyB(S.fcfB, S.finCur)) : "N/A"}</text>`;
+
+      const wrap = document.getElementById(wrapId);
+      if (wrap) wrap.innerHTML = svgWrap(svgId, W, H, out, T);
+    }
+
+    function renderNvdaFuture(wrapId, svgId, F, T) {
+      const W = 1080, H = 968;
+      const pctVsCur = p => {
+        if (!isFinite(p) || !isFinite(F.curPrice) || F.curPrice <= 0) return "";
+        const d = ((p / F.curPrice) - 1) * 100;
+        const absS = Math.abs(d).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+        return (d >= 0 ? "+" : "-") + absS + "%";
+      };
+      const cagr4 = p => {
+        if (!isFinite(p) || p <= 0 || !isFinite(F.curPrice) || F.curPrice <= 0) return "";
+        const c = (Math.pow(p / F.curPrice, 0.25) - 1) * 100;
+        const absS = Math.abs(c).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+        return (c >= 0 ? "+" : "-") + absS + "%/năm (4Y CAGR)";
+      };
+
+      let out = `<text x="28" y="36" fill="${T.fg}" font-size="19" font-weight="800">ĐỊNH GIÁ TƯƠNG LAI 2026-2030, ĐỊNH GIÁ NGƯỢC &amp; STRESS TEST 3 LỚP (${svgEsc(F.symbol)})</text>`;
+      out += `<text x="28" y="60" fill="${T.muted}" font-size="13.5">Trên: Quỹ đạo từ Đáy 52W (${svgEsc(fmtCurVal(F.w52Low, F.currency))}) -&gt; Thị giá (${svgEsc(fmtCurVal(F.curPrice, F.currency))}) -&gt; Đích 2027-2030 | Giữa: Thác Stress Test 3 lớp | Dưới: Tóm tắt 4 kịch bản</text>`;
+
+      // Panel 1: Full-width Trajectory
+      const tx = 28, ty = 80, tw = 1024, th = 342;
+      out += `<rect x="${tx}" y="${ty}" width="${tw}" height="${th}" rx="10" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${tx + 20}" y="${ty + 28}" fill="${T.fg}" font-size="15.5" font-weight="800">1. Quỹ đạo 52W -&gt; Thị giá Hiện tại -&gt; Vùng Đích 2027-2030</text>`;
+
+      const pricesAll = [F.w52Low, F.curPrice, F.ev12m, F.pBear12m, F.pBase12m, F.pBase30, F.pBull30, F.stressFloor].filter(v => isFinite(v) && v > 0);
+      const minP = Math.max(0, Math.min(...pricesAll) * 0.85);
+      const maxP = Math.max(...pricesAll) * 1.12;
+      const py = p => ty + 66 + (th - 112) * (1 - (Math.max(minP, Math.min(maxP, p)) - minP) / Math.max(0.01, maxP - minP));
+
+      const pts = [
+        { x: tx + 105, p: F.w52Low, lbl: "Đáy 52W", col: T.muted, desc: "Mức giá thấp nhất trong 52 tuần gần nhất, làm điểm tham chiếu vùng hỗ trợ lịch sử." },
+        { x: tx + 285, p: (F.w52Low + F.curPrice) / 2, lbl: "Tích lũy", col: T.c4, desc: "Vùng cân bằng trung bình giữa đáy 52 tuần và thị giá hiện tại." },
+        { x: tx + 470, p: F.curPrice, lbl: "Hiện tại", col: T.c1, desc: "Thị giá tham chiếu hiện tại trên sàn giao dịch để đo biên an toàn và tỷ suất sinh lời." }
+      ];
+      const splitX = tx + 470;
+      for (let i = 0; i < pts.length - 1; i++) {
+        out += `<line x1="${pts[i].x}" y1="${py(pts[i].p)}" x2="${pts[i + 1].x}" y2="${py(pts[i + 1].p)}" stroke="${T.c1}" stroke-width="3.2"/>`;
+      }
+      pts.forEach((pt, idx) => {
+        const yPt = py(pt.p);
+        const valS = fmtCurVal(pt.p, F.currency);
+        const deltaS = idx < 2 ? pctVsCur(pt.p) : "Điểm neo hiện tại";
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc(pt.lbl)}" data-fv-val="${svgEsc(valS + ' (' + deltaS + ')')}" data-fv-detail="${svgEsc(pt.desc)}">`;
+        out += `<circle cx="${pt.x}" cy="${yPt}" r="18" fill="transparent"/>`;
+        out += `<circle cx="${pt.x}" cy="${yPt}" r="7.5" fill="${pt.col}" stroke="${T.bg}" stroke-width="2"/>`;
+        out += `<text x="${pt.x}" y="${yPt - 14}" text-anchor="middle" fill="${pt.col}" font-size="13.5" font-weight="800">${svgEsc(pt.lbl)}</text>`;
+        out += `<text x="${pt.x}" y="${yPt + 24}" text-anchor="middle" fill="${T.fg}" font-size="12.5" font-weight="700">${svgEsc(valS)}</text>`;
+        out += `</g>`;
+      });
+
+      out += `<line x1="${splitX}" y1="${ty + 42}" x2="${splitX}" y2="${ty + th - 18}" stroke="${T.muted}" stroke-dasharray="5,5" stroke-width="1.5"/>`;
+      const endX = tx + tw - 318;
+      let targets = [
+        { p: F.pBull30, name: "Bull 2030", col: T.c2, detail: "Kịch bản tích cực đến cuối năm 2030: tăng trưởng vượt trội và mở rộng bội số định giá. Tỷ suất hàm ý: " + cagr4(F.pBull30) + "." },
+        { p: F.pBase30, name: "Base 2030", col: T.c1, detail: "Kịch bản cơ sở đến cuối năm 2030 theo mô hình DCF/EPS bình thường hóa. Tỷ suất hàm ý: " + cagr4(F.pBase30) + "." },
+        { p: F.ev12m, name: "EV 12T", col: T.c4, detail: "Giá trị kỳ vọng gia quyền 12 tháng tới từ 3 kịch bản Bear / Base / Bull theo xác suất trọng số." },
+        { p: F.pBear12m, name: "Bear 12T", col: T.c3, detail: "Kịch bản thận trọng 12 tháng tới khi tăng trưởng chững lại hoặc biên lợi nhuận bị nén." },
+        { p: F.stressFloor, name: "Stress T3", col: T.neg, detail: "Vùng sàn kiểm tra sức chịu đựng Tầng 3 (sốc vĩ mô, nén mạnh biên EBIT và bội số P/E phòng thủ)." }
+      ].sort((a, b) => py(a.p) - py(b.p));
+
+      const minY = ty + 48, maxY = ty + th - 48;
+      for (let i = 0; i < targets.length; i++) {
+        let yRaw = Math.max(minY, Math.min(maxY, py(targets[i].p) - 18));
+        if (i > 0 && yRaw < targets[i - 1].pillY + 46) yRaw = targets[i - 1].pillY + 46;
+        targets[i].pillY = yRaw;
+      }
+      for (let i = targets.length - 1; i >= 0; i--) {
+        if (i === targets.length - 1 && targets[i].pillY > maxY) targets[i].pillY = maxY;
+        if (i < targets.length - 1 && targets[i].pillY > targets[i + 1].pillY - 46) targets[i].pillY = targets[i + 1].pillY - 46;
+      }
+
+      targets.forEach(tg => {
+        const yEnd = tg.pillY + 18;
+        const pStr = fmtCurVal(tg.p, F.currency);
+        const pctS = pctVsCur(tg.p);
+        const fullLbl = `${tg.name}: ${pStr} (${pctS})`;
+        out += `<g class="interactive-node fv-item fv-target" data-fv-title="${svgEsc(tg.name)}" data-fv-val="${svgEsc(pStr + ' (' + pctS + ' vs hiện tại)')}" data-fv-detail="${svgEsc(tg.detail)}">`;
+        out += `<line x1="${splitX}" y1="${py(F.curPrice)}" x2="${endX}" y2="${yEnd}" stroke="${tg.col}" stroke-width="2.4" stroke-dasharray="6,4"/>`;
+        out += `<circle cx="${endX}" cy="${yEnd}" r="5" fill="${tg.col}"/>`;
+        out += `<rect x="${endX + 8}" y="${tg.pillY}" width="294" height="36" rx="7" fill="${tg.col}"/>`;
+        out += `<text x="${endX + 20}" y="${tg.pillY + 23}" fill="#ffffff" font-size="13.5" font-weight="800">${svgEsc(fullLbl)}</text>`;
+        out += `</g>`;
+      });
+
+      // Panel 2: Full-width 3-Layer Stress Test Waterfall
+      const sx = 28, sy = 438, sw = 1024, sh = 328;
+      out += `<rect x="${sx}" y="${sy}" width="${sw}" height="${sh}" rx="10" fill="${T.subtle}" stroke="${T.border}"/>`;
+      out += `<text x="${sx + 20}" y="${sy + 28}" fill="${T.fg}" font-size="15.5" font-weight="800">${svgEsc(F.stressTitle)}</text>`;
+
+      const baseS = sy + sh - 56;
+      const plotH = 190;
+      const maxBar = Math.max(0.01, ...F.stressSteps.map(st => Math.max(st.v0, st.v1)));
+      const scS = plotH / maxBar;
+      for (let g = 1; g <= 3; g++) {
+        const gy = baseS - (plotH * g) / 3;
+        out += `<line x1="${sx + 48}" y1="${gy}" x2="${sx + sw - 36}" y2="${gy}" stroke="${T.border}" stroke-dasharray="3,4" stroke-width="1"/>`;
+      }
+      out += `<line x1="${sx + 48}" y1="${baseS}" x2="${sx + sw - 36}" y2="${baseS}" stroke="${T.muted}" stroke-width="1.4"/>`;
+
+      const barW = 116;
+      const colStep = 192;
+      const startBx = sx + 70;
+      F.stressSteps.forEach((st, i) => {
+        const bx = startBx + i * colStep;
+        const top = baseS - Math.max(st.v0, st.v1) * scS;
+        const h = Math.max(14, Math.abs(st.v1 - st.v0) * scS);
+        const col = st.kind === "pos" ? T.c2 : (st.kind === "neg" ? T.neg : (st.kind === "warn" ? T.c3 : T.c1));
+        if (i < F.stressSteps.length - 1) {
+          const nextY = baseS - st.v1 * scS;
+          out += `<line x1="${bx + barW}" y1="${nextY}" x2="${bx + colStep}" y2="${nextY}" stroke="${T.muted}" stroke-dasharray="4,4" stroke-width="1.3"/>`;
+        }
+        const detail = `${st.label} (${st.sub}): Tác động ${st.valStr} trong thác kiểm tra sức chịu đựng 3 lớp từ mức cơ sở xuống mức EPS sạch phòng thủ.`;
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc('Stress Test: ' + st.label)}" data-fv-val="${svgEsc(st.valStr + ' | ' + st.sub)}" data-fv-detail="${svgEsc(detail)}">`;
+        out += `<rect x="${bx - 14}" y="${top - 24}" width="${barW + 28}" height="${h + 74}" fill="transparent"/>`;
+        out += `<rect x="${bx}" y="${top}" width="${barW}" height="${h}" rx="6" fill="${col}"/>`;
+        out += `<text x="${bx + barW / 2}" y="${top - 9}" text-anchor="middle" fill="${col}" font-size="15" font-weight="800">${svgEsc(st.valStr)}</text>`;
+        out += `<text x="${bx + barW / 2}" y="${baseS + 20}" text-anchor="middle" fill="${T.fg}" font-size="13.5" font-weight="700">${svgEsc(st.label)}</text>`;
+        out += `<text x="${bx + barW / 2}" y="${baseS + 39}" text-anchor="middle" fill="${T.muted}" font-size="12.5">${svgEsc(st.sub)}</text>`;
+        out += `</g>`;
+      });
+
+      // Bottom 4 KPI cards in spacious 2x2 grid
+      const kpiStartY = 782;
+      (F.bottomKpis || []).forEach((c, i) => {
+        const row = Math.floor(i / 2);
+        const colIdx = i % 2;
+        const cx = 28 + colIdx * 520;
+        const cy = kpiStartY + row * 90;
+        const col = c.tone === "pos" ? T.c2 : (c.tone === "neg" ? T.neg : (c.tone === "warn" ? T.c3 : T.c1));
+        out += `<g class="interactive-node fv-item" data-fv-title="${svgEsc(c.k)}" data-fv-val="${svgEsc(c.v)}" data-fv-detail="${svgEsc(c.s)}">`;
+        out += `<rect x="${cx}" y="${cy}" width="504" height="78" rx="9" fill="${T.subtle}" stroke="${T.border}"/>`;
+        out += `<text x="${cx + 18}" y="${cy + 23}" fill="${T.muted}" font-size="13" font-weight="700">${svgEsc(c.k)}</text>`;
+        out += `<text x="${cx + 18}" y="${cy + 50}" fill="${col}" font-size="21" font-weight="800">${svgEsc(c.v)}</text>`;
+        out += `<text x="${cx + 18}" y="${cy + 69}" fill="${T.muted}" font-size="12.5">${svgEsc(c.s)}</text>`;
+        out += `</g>`;
+      });
+
+      const wrap = document.getElementById(wrapId);
+      if (!wrap) return;
+
+      const bannerStyle = `margin-bottom:10px;padding:10px 14px;border-radius:8px;border:1px solid ${T.border};background:${T.subtle};color:${T.fg};font-size:13px;line-height:1.45;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;`;
+      const bannerHtml = `<div id="${wrapId}-livebar" class="fv-live-bar" style="${bannerStyle}"><span>Di chuột hoặc nhấp vào từng kịch bản, cột Stress Test hoặc thẻ bên dưới để xem giải thích chi tiết.</span><span style="color:${T.muted};font-size:12px;font-weight:600;">Phóng to 2x (1080x968)</span></div>`;
+      wrap.innerHTML = bannerHtml + svgWrap(svgId, W, H, out, T);
+
+      let richTip = document.getElementById("fv-rich-tip");
+      if (!richTip) {
+        richTip = document.createElement("div");
+        richTip.id = "fv-rich-tip";
+        richTip.style.cssText = "position:fixed;z-index:9999;pointer-events:none;display:none;max-width:390px;background:#0f172a;color:#f8fafc;border:1px solid #38bdf8;border-radius:10px;padding:11px 14px;font-size:13px;line-height:1.45;box-shadow:0 12px 28px rgba(0,0,0,0.55);";
+        document.body.appendChild(richTip);
+      }
+      const liveBar = document.getElementById(wrapId + "-livebar");
+      const allTargets = wrap.querySelectorAll(".fv-target");
+      wrap.querySelectorAll(".fv-item").forEach(item => {
+        const showInfo = ev => {
+          const title = item.getAttribute("data-fv-title") || "";
+          const val = item.getAttribute("data-fv-val") || "";
+          const detail = item.getAttribute("data-fv-detail") || "";
+          if (liveBar) {
+            liveBar.innerHTML = `<span><strong style="color:${T.c1};">${svgEsc(title)}:</strong> <strong>${svgEsc(val)}</strong> - ${svgEsc(detail)}</span>`;
+          }
+          if (item.classList.contains("fv-target")) {
+            allTargets.forEach(t => { t.style.opacity = (t === item) ? "1" : "0.25"; });
+          }
+          if (ev) {
+            richTip.innerHTML = `<div style="font-weight:800;color:#38bdf8;margin-bottom:3px;">${svgEsc(title)}</div><div style="font-weight:700;font-size:14px;margin-bottom:4px;">${svgEsc(val)}</div><div style="color:#cbd5e1;font-size:12.5px;">${svgEsc(detail)}</div>`;
+            richTip.style.display = "block";
+            richTip.style.left = Math.min(window.innerWidth - 405, ev.clientX + 16) + "px";
+            richTip.style.top = Math.min(window.innerHeight - 135, ev.clientY + 16) + "px";
+          }
+        };
+        item.addEventListener("mouseenter", showInfo);
+        item.addEventListener("mousemove", showInfo);
+        item.addEventListener("click", ev => { ev.stopPropagation(); showInfo(null); });
+        item.addEventListener("mouseleave", () => {
+          richTip.style.display = "none";
+          allTargets.forEach(t => { t.style.opacity = "1"; });
+        });
+      });
+    }
+
+
+    function exportSVG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob(['<?xml version="1.0" encoding="UTF-8"?>\n' + xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 1000);
+    }
+
+    function exportPNG(svgId, filename) {
+      const svg = document.getElementById(svgId);
+      if (!svg) return;
+      const w = Number(svg.getAttribute("width")) || 980;
+      const h = Number(svg.getAttribute("height")) || 320;
+      const scale = 2;
+      const xml = new XMLSerializer().serializeToString(svg);
+      const blob = new Blob([xml], { type: "image/svg+xml;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const img = new Image();
+      img.onload = () => {
+        const canvas = document.createElement("canvas");
+        canvas.width = w * scale; canvas.height = h * scale;
+        const ctx = canvas.getContext("2d");
+        ctx.scale(scale, scale);
+        ctx.drawImage(img, 0, 0, w, h);
+        URL.revokeObjectURL(url);
+        canvas.toBlob(pngBlob => {
+          const pUrl = URL.createObjectURL(pngBlob);
+          const a = document.createElement("a");
+          a.href = pUrl; a.download = filename; document.body.appendChild(a); a.click(); a.remove();
+          setTimeout(() => URL.revokeObjectURL(pUrl), 1000);
+        }, "image/png");
+      };
+      img.src = url;
+    }
+
+    function valOf(id) { return parseFloat(document.getElementById(id).value) || 0; }
+    function setPair(rngId, numId, v) {
+      const r = document.getElementById(rngId), n = document.getElementById(numId);
+      if (r) r.value = v;
+      if (n) n.value = v;
+    }
+
+    function calcDcfPrice(rev, ebitDec, taxDec, g, wacc, tg, shM) {
+      const safeWacc = Math.max(tg + 0.01, wacc);
+      const nopat = rev * ebitDec * (1 - taxDec);
+      let pv = 0, currNopat = nopat;
+      for (let yr = 1; yr <= 5; yr++) {
+        currNopat *= (1 + g);
+        const fcf = currNopat * 0.90;
+        pv += fcf / Math.pow(1 + safeWacc, yr);
+      }
+      const tv = (currNopat * 0.90 * (1 + tg)) / (safeWacc - tg);
+      const pvTv = tv / Math.pow(1 + safeWacc, 5);
+      const dcfEquity = Math.max(0, pv + pvTv + D.simDefaults.netCash);
+      return ((dcfEquity * 1000) / shM) * (D.simDefaults.fxToTrade || 1);
+    }
+
+    function renderHeatmap(rev, baseEbitPct, taxDec, g, baseWaccPct, tgPct, shM, curPrice) {
+      const tbl = document.getElementById("dcf-heatmap");
+      if (!tbl) return;
+      const wOffs = [-1.5, -0.75, 0, 0.75, 1.5];
+      const eOffs = [-4, -2, 0, 2, 4];
+      const cols = eOffs.map(d => +(baseEbitPct + d).toFixed(1));
+      let htmlStr = "<thead><tr><th>WACC \\ Biên EBIT</th>" + cols.map(c => `<th>${fmtNum(c, 1)}%</th>`).join("") + "</tr></thead><tbody>";
+      wOffs.forEach((wd, ri) => {
+        const w = Math.max(4.5, +(baseWaccPct + wd).toFixed(2));
+        htmlStr += `<tr><th>WACC ${fmtNum(w, 2)}%</th>`;
+        cols.forEach((eb, ci) => {
+          const p = calcDcfPrice(rev, eb / 100, taxDec, g, w / 100, Math.min((w - 1) / 100, tgPct / 100), shM);
+          const up = ((p / curPrice) - 1) * 100;
+          const cls = (ri === 2 && ci === 2) ? "cell-base" : (up >= 15 ? "cell-pos" : (up >= -10 ? "cell-warn" : "cell-neg"));
+          htmlStr += `<td class="${cls}">${svgEsc(fmtCurVal(p, D.currency))}<br/><span style="font-size:10.5px;">(${(up >= 0 ? "+" : "") + fmtNum(up, 0)}%)</span></td>`;
+        });
+        htmlStr += "</tr>";
+      });
+      htmlStr += "</tbody>";
+      tbl.innerHTML = htmlStr;
+    }
+
+    function updateSim() {
+      const rev = valOf("num-rev");
+      const ebitPct = valOf("num-ebit");
+      const taxPct = valOf("num-tax");
+      const pe = valOf("num-pe");
+      const g = valOf("num-growth") / 100;
+      const waccPct = Math.max(4.0, valOf("num-wacc"));
+      const tgPct = Math.min(waccPct - 1.0, valOf("num-term"));
+      const shM = Math.max(1, valOf("num-sh"));
+
+      const fx = D.simDefaults.fxToTrade || 1;
+      const nopat = rev * (ebitPct / 100) * (1 - taxPct / 100);
+      const peEquity = Math.max(0, nopat * pe);
+      const pePrice = ((peEquity * 1000) / shM) * fx;
+      const dcfPrice = calcDcfPrice(rev, ebitPct / 100, taxPct / 100, g, waccPct / 100, tgPct / 100, shM);
+      const blend = (pePrice + dcfPrice) / 2;
+
+      const curPrice = D.price || 1;
+      const peUpside = ((pePrice / curPrice) - 1) * 100;
+      const dcfUpside = ((dcfPrice / curPrice) - 1) * 100;
+      const blendUpside = ((blend / curPrice) - 1) * 100;
+
+      document.getElementById("out-nopat").textContent = fmtShortScale(nopat * 1e9);
+      document.getElementById("out-pe-price").textContent = fmtCurVal(pePrice, D.currency);
+      document.getElementById("out-pe-vs").textContent = (peUpside >= 0 ? "+" : "") + fmtNum(peUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-dcf-price").textContent = fmtCurVal(dcfPrice, D.currency);
+      document.getElementById("out-dcf-vs").textContent = (dcfUpside >= 0 ? "+" : "") + fmtNum(dcfUpside, 1) + "% vs. thị giá";
+      document.getElementById("out-blend-price").textContent = fmtCurVal(blend, D.currency);
+      document.getElementById("out-blend-vs").textContent = (blendUpside >= 0 ? "+" : "") + fmtNum(blendUpside, 1) + "% biên an toàn";
+
+      renderHeatmap(rev, ebitPct, taxPct / 100, g, waccPct, tgPct, shM, curPrice);
+    }
+
+    function applySimPreset(mode) {
+      const s = D.simDefaults;
+      if (mode === "bear") {
+        setPair("rng-rev", "num-rev", +(s.rev * 0.92).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 0.78).toFixed(1));
+        setPair("rng-pe", "num-pe", +(Math.max(6, s.pe * 0.75)).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth - 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(s.wacc + 1.5).toFixed(2));
+      } else if (mode === "bull") {
+        setPair("rng-rev", "num-rev", +(s.rev * 1.10).toFixed(2));
+        setPair("rng-ebit", "num-ebit", +(s.ebit * 1.15).toFixed(1));
+        setPair("rng-pe", "num-pe", +(s.pe * 1.18).toFixed(1));
+        setPair("rng-growth", "num-growth", +(s.growth + 4).toFixed(1));
+        setPair("rng-wacc", "num-wacc", +(Math.max(6.5, s.wacc - 1.0)).toFixed(2));
+      } else {
+        setPair("rng-rev", "num-rev", s.rev);
+        setPair("rng-ebit", "num-ebit", s.ebit);
+        setPair("rng-tax", "num-tax", s.tax);
+        setPair("rng-pe", "num-pe", s.pe);
+        setPair("rng-growth", "num-growth", s.growth);
+        setPair("rng-wacc", "num-wacc", s.wacc);
+        setPair("rng-term", "num-term", s.termG);
+        setPair("rng-sh", "num-sh", s.shares);
+      }
+      updateSim();
+    }
+
+    document.querySelectorAll(".sim-tab-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".sim-tab-btn").forEach(b => b.classList.remove("active"));
+        document.querySelectorAll(".tab-pane").forEach(p => p.classList.remove("active"));
+        btn.classList.add("active");
+        document.getElementById(btn.getAttribute("data-tab")).classList.add("active");
+      });
+    });
+
+    [["rng-rev","num-rev"],["rng-ebit","num-ebit"],["rng-tax","num-tax"],["rng-pe","num-pe"],
+     ["rng-growth","num-growth"],["rng-wacc","num-wacc"],["rng-term","num-term"],["rng-sh","num-sh"]].forEach(pair => {
+      const r = document.getElementById(pair[0]), n = document.getElementById(pair[1]);
+      if (r && n) {
+        r.addEventListener("input", () => { n.value = r.value; updateSim(); });
+        n.addEventListener("input", () => { r.value = n.value; updateSim(); });
+      }
+    });
+    try {
+      if (localStorage.getItem("tvcp_theme") === "light") {
+        document.documentElement.classList.remove("dark");
+      }
+    } catch (e) {}
+    document.getElementById("btn-sim-reset").addEventListener("click", () => applySimPreset("base"));
+    document.getElementById("btn-theme").addEventListener("click", () => {
+      const isDark = document.documentElement.classList.toggle("dark");
+      try { localStorage.setItem("tvcp_theme", isDark ? "dark" : "light"); } catch (e) {}
+      renderAllCharts();
+    });
+
+    renderAllCharts();
+    updateSim();
+  </script>
+
+<!-- MARKET_PRICE_JS_START -->
+<script>
+(function () {
+  var fallback = {"key": "gsat", "fetchedAtCET": "13/12/2026 20:51 CET", "source": "Yahoo Finance (v8/finance/chart)", "quote": {"key": "gsat", "ticker": "GSAT", "symbol": "GSAT", "exchange": "NASDAQ", "currency": "USD", "price": 86.17, "prevClose": 86.285, "changeAbs": -0.115, "changePct": -0.13, "quoteEpoch": 1797022802, "quoteTimeCET": "11/12/2026 22:00 CET", "quoteTimeLocal": "11/12/2026 16:00 EST", "quoteHourLocal": "16:00 EST", "sessionCode": "CLOSED", "sessionStatus": "Đóng cửa", "week52Low": 53.67, "week52High": 87.32, "basePrice": 86.17, "baseDate": "13/12/2026", "baseLabel": "13/12", "vsBasePct": 0.0}, "googl": null, "abbn": null};
+  function fmtVi(num, dec) {
+    return Number(num).toLocaleString('vi-VN', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtMoney(val, cur, signed) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), Math.abs(n) >= 1 ? 2 : 3);
+    var sign = '';
+    if (signed) { sign = n > 0 ? '+' : (n < 0 ? '-' : ''); } else if (n < 0) { sign = '-'; }
+    return cur === 'USD' ? (sign + '$' + absStr) : (sign + absStr + ' ' + cur);
+  }
+  function fmtPct(val, dec) {
+    var n = Number(val);
+    var absStr = fmtVi(Math.abs(n), dec);
+    return (n > 0 ? '+' : (n < 0 ? '-' : '')) + absStr + '%';
+  }
+  function applyQuote(q, fetchedAt, source) {
+    if (!q) return;
+    var elPrice = document.getElementById('mpb-price');
+    var elChg = document.getElementById('mpb-chg');
+    var elPrev = document.getElementById('mpb-prev');
+    var elDot = document.getElementById('mpb-dot');
+    var elTime = document.getElementById('mpb-time-cet');
+    var elSess = document.getElementById('mpb-session');
+    var el52w = document.getElementById('mpb-52w');
+    var elSync = document.getElementById('mpb-sync');
+    var elBase = document.getElementById('mpb-base');
+    var elVsBase = document.getElementById('mpb-vs-base');
+    if (elPrice) elPrice.textContent = fmtMoney(q.price, q.currency, false);
+    if (elChg) {
+      elChg.textContent = fmtMoney(q.changeAbs, q.currency, true) + ' / ' + fmtPct(q.changePct, 2);
+      elChg.className = 'mpb-pill ' + (Number(q.changePct) >= 0 ? 'pos' : 'neg');
+    }
+    if (elPrev) elPrev.textContent = 'Đóng cửa phiên trước: ' + fmtMoney(q.prevClose, q.currency, false);
+    if (elDot) elDot.className = 'mpb-dot' + (q.sessionCode === 'REGULAR' ? ' live' : '');
+    if (elTime) elTime.textContent = q.quoteTimeCET;
+    if (elSess) elSess.textContent = (q.quoteHourLocal || '') + ' · ' + (q.sessionStatus || 'Chốt phiên') + ' ' + (q.exchange || '');
+    if (el52w && q.week52Low != null && q.week52High != null) el52w.textContent = fmtMoney(q.week52Low, q.currency, false) + ' - ' + fmtMoney(q.week52High, q.currency, false);
+    if (elSync) elSync.textContent = 'Đồng bộ: ' + fetchedAt + ' · ' + (source || 'Yahoo Finance');
+    if (elBase) elBase.textContent = fmtMoney(q.basePrice, q.currency, false) + ' (' + q.baseDate + ')';
+    if (elVsBase) elVsBase.textContent = 'Biến động từ ngày lập: ' + fmtPct(q.vsBasePct, 1) + ' (bảng định giá neo giá nền)';
+  }
+  applyQuote(fallback.quote, fallback.fetchedAtCET, fallback.source);
+  if (window.location.protocol === 'http:' || window.location.protocol === 'https:') {
+    fetch('../data/prices.json?t=' + Date.now(), { cache: 'no-store' })
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (data && data.quotes && data.quotes[fallback.key]) {
+          applyQuote(data.quotes[fallback.key], data.fetchedAtCET, data.source);
+        }
+      })
+      .catch(function () {});
+  }
+})();
+</script>
+<!-- MARKET_PRICE_JS_END -->
+
+<style>@media print{#hub-back-link{display:none!important;}}</style>
+<a id="hub-back-link" href="../index.html" style="position:fixed;bottom:16px;left:16px;z-index:999;padding:8px 14px;border-radius:999px;background:#0f172a;color:#f8fafc;border:1px solid #334155;font:600 12.5px/1 system-ui,sans-serif;text-decoration:none;box-shadow:0 4px 12px rgba(0,0,0,0.22);">&lt;- Thu vien Co phieu</a>
+<!-- SANKEY_8Q_START -->
+<link rel="stylesheet" href="../assets/sankey_8q.css?v=1" />
+<script type="application/json" id="sankey-8q-data">{
+  "slug": "gsat",
+  "symbol": "GSAT",
+  "finCur": "USD",
+  "source": "stockanalysis",
+  "updatedCET": "13/12/2026 20:54 CET",
+  "quarterCount": 8,
+  "ttm": {
+    "label": "TTM (4Q)",
+    "date": "2026-09-30",
+    "mode": "loss",
+    "segSource": "quarterly",
+    "revB": 0.2777,
+    "gpB": 0.1683,
+    "cogsB": 0.1094,
+    "opexB": 0.1575,
+    "ebitB": 0.0108,
+    "niB": -0.0793,
+    "taxOtherB": 0.09,
+    "fcfB": 0.0009,
+    "eps": -0.62,
+    "gmPct": 60.6,
+    "omPct": 3.9,
+    "nmPct": -28.5,
+    "fcfPct": 0.3,
+    "revYoyPct": 5.9,
+    "revQoqPct": null,
+    "ebitYoyPct": 57.9,
+    "niYoyPct": -37.0,
+    "gmYoyBps": -380,
+    "omYoyBps": 130,
+    "nmYoyBps": -643,
+    "segments": [
+      {
+        "name": "Wholesale Capacity Services",
+        "valB": 0.1773,
+        "pct": "63,8%",
+        "yoy": ""
+      },
+      {
+        "name": "SPOT - Subscriber Services",
+        "valB": 0.0351,
+        "pct": "12,6%",
+        "yoy": ""
+      },
+      {
+        "name": "Commercial IoT - Subscriber ",
+        "valB": 0.0294,
+        "pct": "10,6%",
+        "yoy": ""
+      },
+      {
+        "name": "Subscriber Equipment Sales",
+        "valB": 0.0182,
+        "pct": "6,6%",
+        "yoy": ""
+      },
+      {
+        "name": "Duplex - Subscriber Services",
+        "valB": 0.012,
+        "pct": "4,3%",
+        "yoy": ""
+      }
+    ]
+  },
+  "quarters": [
+    {
+      "label": "Q3 2026",
+      "date": "2026-09-30",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.0709,
+      "gpB": 0.0418,
+      "cogsB": 0.0291,
+      "opexB": 0.0342,
+      "ebitB": 0.0076,
+      "niB": -0.0184,
+      "taxOtherB": 0.026,
+      "fcfB": -0.0664,
+      "eps": -0.142,
+      "gmPct": 59.0,
+      "omPct": 10.7,
+      "nmPct": -25.9,
+      "fcfPct": -93.6,
+      "revYoyPct": -4.0,
+      "revQoqPct": 9.5,
+      "ebitYoyPct": -25.9,
+      "niYoyPct": -1059.5,
+      "gmYoyBps": -629,
+      "omYoyBps": -321,
+      "nmYoyBps": -2376,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0446,
+          "pct": "62,9%",
+          "yoy": "-5,8%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0086,
+          "pct": "12,1%",
+          "yoy": "-9,1%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0077,
+          "pct": "10,9%",
+          "yoy": "+12,0%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0055,
+          "pct": "7,8%",
+          "yoy": "+31,0%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0033,
+          "pct": "4,6%",
+          "yoy": "-30,5%"
+        }
+      ]
+    },
+    {
+      "label": "Q2 2026",
+      "date": "2026-06-30",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.0648,
+      "gpB": 0.0378,
+      "cogsB": 0.027,
+      "opexB": 0.0426,
+      "ebitB": -0.0048,
+      "niB": -0.0292,
+      "taxOtherB": 0.0244,
+      "fcfB": 0.0339,
+      "eps": -0.23,
+      "gmPct": 58.3,
+      "omPct": -7.4,
+      "nmPct": -45.1,
+      "fcfPct": 52.3,
+      "revYoyPct": -3.5,
+      "revQoqPct": -7.6,
+      "ebitYoyPct": -212.5,
+      "niYoyPct": -276.2,
+      "gmYoyBps": -646,
+      "omYoyBps": -1372,
+      "nmYoyBps": -6977,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0401,
+          "pct": "61,9%",
+          "yoy": "-5,4%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0086,
+          "pct": "13,3%",
+          "yoy": "-6,7%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0075,
+          "pct": "11,6%",
+          "yoy": "+6,5%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0048,
+          "pct": "7,4%",
+          "yoy": "+21,4%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0027,
+          "pct": "4,2%",
+          "yoy": "-26,2%"
+        }
+      ]
+    },
+    {
+      "label": "Q1 2026",
+      "date": "2026-03-31",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.0701,
+      "gpB": 0.0442,
+      "cogsB": 0.0259,
+      "opexB": 0.0359,
+      "ebitB": 0.0082,
+      "niB": -0.0174,
+      "taxOtherB": 0.0257,
+      "fcfB": -0.0795,
+      "eps": -0.136,
+      "gmPct": 63.0,
+      "omPct": 11.8,
+      "nmPct": -24.9,
+      "fcfPct": -113.5,
+      "revYoyPct": 16.7,
+      "revQoqPct": -2.6,
+      "ebitYoyPct": 337.8,
+      "niYoyPct": 12.6,
+      "gmYoyBps": -23,
+      "omYoyBps": 1757,
+      "nmYoyBps": 833,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0463,
+          "pct": "66,0%",
+          "yoy": "+26,0%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0087,
+          "pct": "12,4%",
+          "yoy": "-7,6%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0075,
+          "pct": "10,6%",
+          "yoy": "+13,2%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0034,
+          "pct": "4,8%",
+          "yoy": "+13,4%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0026,
+          "pct": "3,7%",
+          "yoy": "-25,4%"
+        }
+      ]
+    },
+    {
+      "label": "Q4 2025",
+      "date": "2025-12-31",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.072,
+      "gpB": 0.0445,
+      "cogsB": 0.0274,
+      "opexB": 0.0448,
+      "ebitB": -0.0003,
+      "niB": -0.0143,
+      "taxOtherB": 0.014,
+      "fcfB": 0.1129,
+      "eps": -0.112,
+      "gmPct": 61.9,
+      "omPct": -0.4,
+      "nmPct": -19.9,
+      "fcfPct": 156.9,
+      "revYoyPct": 17.6,
+      "revQoqPct": -2.6,
+      "ebitYoyPct": 93.0,
+      "niYoyPct": 73.0,
+      "gmYoyBps": -218,
+      "omYoyBps": 651,
+      "nmYoyBps": 6656,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0463,
+          "pct": "64,3%",
+          "yoy": "+28,1%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0093,
+          "pct": "12,9%",
+          "yoy": "-8,0%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0068,
+          "pct": "9,4%",
+          "yoy": "+5,0%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0046,
+          "pct": "6,4%",
+          "yoy": "+30,8%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0034,
+          "pct": "4,7%",
+          "yoy": "-24,5%"
+        }
+      ]
+    },
+    {
+      "label": "Q3 2025",
+      "date": "2025-09-30",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.0738,
+      "gpB": 0.0482,
+      "cogsB": 0.0256,
+      "opexB": 0.0379,
+      "ebitB": 0.0103,
+      "niB": -0.0016,
+      "taxOtherB": 0.0119,
+      "fcfB": 0.0225,
+      "eps": -0.012,
+      "gmPct": 65.3,
+      "omPct": 13.9,
+      "nmPct": -2.1,
+      "fcfPct": 30.4,
+      "revYoyPct": 2.1,
+      "revQoqPct": 10.0,
+      "ebitYoyPct": 6.3,
+      "niYoyPct": -121.8,
+      "gmYoyBps": -469,
+      "omYoyBps": 53,
+      "nmYoyBps": -1214,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0473,
+          "pct": "64,1%",
+          "yoy": "+7,9%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0095,
+          "pct": "12,8%",
+          "yoy": "-9,5%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0069,
+          "pct": "9,3%",
+          "yoy": "+3,3%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0047,
+          "pct": "6,4%",
+          "yoy": "-20,6%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0042,
+          "pct": "5,7%",
+          "yoy": "+23,9%"
+        }
+      ]
+    },
+    {
+      "label": "Q2 2025",
+      "date": "2025-06-30",
+      "mode": "corporate",
+      "segSource": "quarterly",
+      "revB": 0.0671,
+      "gpB": 0.0435,
+      "cogsB": 0.0237,
+      "opexB": 0.0392,
+      "ebitB": 0.0042,
+      "niB": 0.0166,
+      "taxOtherB": -0.0123,
+      "fcfB": 0.0795,
+      "eps": 0.13,
+      "gmPct": 64.8,
+      "omPct": 6.3,
+      "nmPct": 24.7,
+      "fcfPct": 118.3,
+      "revYoyPct": 11.2,
+      "revQoqPct": 11.9,
+      "ebitYoyPct": 398.6,
+      "niYoyPct": 234.4,
+      "gmYoyBps": -178,
+      "omYoyBps": 865,
+      "nmYoyBps": 4511,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0424,
+          "pct": "63,1%",
+          "yoy": "+24,4%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0092,
+          "pct": "13,7%",
+          "yoy": "-11,1%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0071,
+          "pct": "10,5%",
+          "yoy": "+5,0%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0039,
+          "pct": "5,9%",
+          "yoy": "+43,0%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0037,
+          "pct": "5,5%",
+          "yoy": "-25,9%"
+        }
+      ]
+    },
+    {
+      "label": "Q1 2025",
+      "date": "2025-03-31",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.06,
+      "gpB": 0.038,
+      "cogsB": 0.0221,
+      "opexB": 0.0414,
+      "ebitB": -0.0035,
+      "niB": -0.0199,
+      "taxOtherB": 0.0165,
+      "fcfB": -0.1381,
+      "eps": -0.16,
+      "gmPct": 63.2,
+      "omPct": -5.8,
+      "nmPct": -33.2,
+      "fcfPct": -230.0,
+      "revYoyPct": 6.3,
+      "revQoqPct": -1.9,
+      "ebitYoyPct": 21.4,
+      "niYoyPct": -25.9,
+      "gmYoyBps": -331,
+      "omYoyBps": 200,
+      "nmYoyBps": -515,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0367,
+          "pct": "61,1%",
+          "yoy": "+17,6%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0094,
+          "pct": "15,6%",
+          "yoy": "-8,5%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0066,
+          "pct": "11,0%",
+          "yoy": "+2,2%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0035,
+          "pct": "5,8%",
+          "yoy": "-27,4%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.003,
+          "pct": "4,9%",
+          "yoy": "-1,7%"
+        }
+      ]
+    },
+    {
+      "label": "Q4 2024",
+      "date": "2024-12-31",
+      "mode": "loss",
+      "segSource": "quarterly",
+      "revB": 0.0612,
+      "gpB": 0.0392,
+      "cogsB": 0.022,
+      "opexB": 0.0434,
+      "ebitB": -0.0042,
+      "niB": -0.0529,
+      "taxOtherB": 0.0487,
+      "fcfB": 0.1928,
+      "eps": -0.419,
+      "gmPct": 64.1,
+      "omPct": -6.9,
+      "nmPct": -86.5,
+      "fcfPct": 315.2,
+      "revYoyPct": 16.7,
+      "revQoqPct": -15.4,
+      "ebitYoyPct": 63.7,
+      "niYoyPct": -198.0,
+      "gmYoyBps": -135,
+      "omYoyBps": 1536,
+      "nmYoyBps": -5263,
+      "segments": [
+        {
+          "name": "Wholesale Capacity Services",
+          "valB": 0.0362,
+          "pct": "59,1%",
+          "yoy": "+40,9%"
+        },
+        {
+          "name": "SPOT - Subscriber Services",
+          "valB": 0.0101,
+          "pct": "16,5%",
+          "yoy": "-3,9%"
+        },
+        {
+          "name": "Commercial IoT - Subscriber ",
+          "valB": 0.0064,
+          "pct": "10,5%",
+          "yoy": "+7,6%"
+        },
+        {
+          "name": "Duplex - Subscriber Services",
+          "valB": 0.0045,
+          "pct": "7,3%",
+          "yoy": "-23,3%"
+        },
+        {
+          "name": "Subscriber Equipment Sales",
+          "valB": 0.0035,
+          "pct": "5,7%",
+          "yoy": "+1,1%"
+        }
+      ]
+    }
+  ]
+}</script>
+<script src="../assets/sankey_8q.js?v=1" data-slug="gsat" defer></script>
+<!-- SANKEY_8Q_END -->
+<!-- GUIDANCE_AUDIT_START -->
+<link rel="stylesheet" href="../assets/guidance_audit.css?v=1" />
+<script type="application/json" id="guidance-audit-data">{
+  "slug": "gsat",
+  "symbol": "GSAT",
+  "name": "Globalstar, Inc.",
+  "finCur": "USD",
+  "priceCur": "USD",
+  "curPrice": 86.17,
+  "subSector": "Thông tin Vệ tinh Quỹ đạo Thấp & Chênh lệch Sáp nhập (LEO Satellite MSS & M&A Arbitrage)",
+  "lynchType": "Asset Play",
+  "updatedCET": "13/12/2026 20:54 CET",
+  "score": 72,
+  "verdictLevel": "high",
+  "verdictLabel": "Khả thi cao (High Visibility)",
+  "demandRegime": "Chững lại / Phân hóa theo chu kỳ",
+  "demandTone": "warn",
+  "runRateStatus": "ahead",
+  "runRateBadge": "Đạt 98,3% mục tiêu năm (Vượt / Đúng tốc độ)",
+  "runRateRatioPct": 98.3,
+  "ttmVsFy0Pct": 96.1,
+  "actuals": {
+    "q0Label": "Q3 2026",
+    "q0RevB": 0.0709,
+    "q0YoyPct": -4.0,
+    "q2YoyPct": 16.7,
+    "runRateRevB": 0.284,
+    "ttmRevB": 0.2777,
+    "ttmGmPct": 60.6,
+    "ttmOmPct": 3.9,
+    "ttmNmPct": -28.5,
+    "ttmFcfB": 0.0009,
+    "ttmFcfPct": 0.3
+  },
+  "consensus": {
+    "source": "stockanalysis_forecast",
+    "fy0Label": "FY2026E",
+    "fy1Label": "FY2027E",
+    "fy0RevB": 0.289,
+    "fy0RevGrowth": 6.0132,
+    "fy1RevB": 0.349,
+    "fy1RevGrowth": 20.6126,
+    "fy0Eps": 0.49288,
+    "fy0EpsGrowth": null,
+    "fy1Eps": 0.59261,
+    "fy1EpsGrowth": 20.2341,
+    "fy0FcfB": null,
+    "fy0GmPct": null,
+    "q1eRevB": 0.076,
+    "q1eRevGrowth": 5.8228,
+    "q1eEps": -0.12,
+    "q1eEpsGrowth": null,
+    "q2eRevB": 0.077,
+    "q2eRevGrowth": 10.3234,
+    "q2eEps": null,
+    "q2eEpsGrowth": null,
+    "analystCount": 4,
+    "targetLow": 62.0,
+    "targetAvg": 78.25,
+    "targetMedian": 90.0,
+    "targetHigh": 90.0,
+    "targetUpsidePct": -9.2
+  },
+  "pillars": {
+    "guidanceAndRunRate": [
+      "Ban lãnh đạo chính thức ngừng công bố dự phóng tài chính hàng quý và ngừng tổ chức cuộc gọi KQKD để tập trung hoàn tất các mốc điều kiện đóng thương vụ bán cho Amazon trong năm 2027.",
+      "Kiểm tra tốc độ thực tế: Doanh thu quý gần nhất (Q3 2026) đạt $70,9M (quy đổi năm run-rate $284,0M), TTM đạt $277,7M. So với kỳ vọng năm FY2026E ($289,0M, +6,0%), run-rate hiện đạt 98,3% (Đạt 98,3% mục tiêu năm (Vượt / Đúng tốc độ)).",
+      "Dự phóng FY2027E đạt $349,0M (+20,6%); biên gộp dự phóng 60,6%."
+    ],
+    "demandOutlook": [
+      "Động lực nhu cầu ngành (Thông tin Vệ tinh Quỹ đạo Thấp & Chênh lệch Sáp nhập (LEO Satellite MSS & M&A Arbitrage) · Asset Play): Doanh thu Q0 tăng -4,0% YoY (so với mức +16,7% YoY cách đây 2 quý), định vị trạng thái 'Chững lại / Phân hóa theo chu kỳ'.",
+      "Quý kế tiếp (Q+1E) kỳ vọng đạt $76,0M (+5,8% YoY) và Q+2E đạt $77,0M (+10,3% YoY), cho phép kiểm chứng độ bền đơn hàng qua từng quý.",
+      "Thái độ ban điều hành & cung cầu: Tập trung hoàn toàn vào lộ trình kỹ thuật (phóng HIBLEO-4, phê duyệt chòm sao C-3) và hoàn thiện hồ sơ pháp lý quốc tế hậu phê duyệt FCC ngày 27/10/2026."
+    ],
+    "marginAndCashReality": [
+      "Chất lượng lợi nhuận thực hiện: Biên EBIT TTM đạt 3,9%, biên ròng -28,5% và FCF TTM đạt $0,9M (biên FCF 0,3%).",
+      "Đệm bảng cân đối kế toán: D/E ở mức 147,7% quyết định khả năng tự tài trợ CapEx/R&D nếu cầu chững lại.",
+      "Tranh luận biên lợi nhuận lớn nhất: Tiến độ cơ quan quản lý viễn thông Pháp và quốc tế có kịp hoàn tất trong nửa đầu năm 2027 không?"
+    ],
+    "conditions": [
+      "Giả định thương vụ Amazon - Globalstar hoàn tất các phê duyệt quốc tế còn lại và chính thức đóng trong năm 2027.",
+      "Giả định Globalstar đạt các mốc phóng chòm sao vệ tinh HIBLEO-4/C-3 không bị trừ tối đa $110M giá trị sáp nhập."
+    ],
+    "risks": [
+      "Cơ quan quản lý viễn thông Pháp hoặc đối tác chiến lược lớn đệ đơn phản đối làm đình trệ lộ trình hoàn tất sang sau năm 2027.",
+      "Amazon hoặc Globalstar công bố kích hoạt điều khoản chấm dứt sáp nhập (termination clause) hoặc đàm phán lại giảm giá mua."
+    ]
+  }
+}</script>
+<script src="../assets/guidance_audit.js?v=1" data-slug="gsat" defer></script>
+<!-- GUIDANCE_AUDIT_END -->
+<!-- CHATBOT_WIDGET_START -->
+<link rel="stylesheet" href="../assets/chatbot.css?v=1" />
+<script src="../assets/chatbot.js?v=1" data-root=".." data-slug="gsat" defer></script>
+<!-- CHATBOT_WIDGET_END -->
+</body>
+</html>

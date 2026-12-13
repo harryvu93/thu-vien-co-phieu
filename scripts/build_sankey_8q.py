@@ -79,6 +79,13 @@ SPECIAL_SA_PATHS = {
     "prx": ["quote/ams/PRX", "quote/otc/PROSY"],
     "inveb": ["quote/sto/INVE.A"],
     "induc": ["quote/sto/INDU.A"],
+    "gsat": ["stocks/gsat"],
+    "vz": ["stocks/vz"],
+    "tmus": ["stocks/tmus"],
+    "tel": ["quote/osl/TEL"],
+    "ericb": ["quote/sto/ERIC.B"],
+    "tel2b": ["quote/sto/TEL2.B"],
+    "telia": ["quote/sto/TELIA"],
 }
 
 SA_SUFFIX_MAP = {
@@ -290,13 +297,14 @@ def load_sec_ticker_map():
 
 
 def extract_sec_series(us_gaap, tags):
-    """Return dict {(fy, fp): (end_date, val)} preferring latest single-quarter (~70-115d) or FY."""
-    out = {}
-    for tag in tags:
+    """Return dict {(fy, fp, end): val} merging across tags, preferring newest end date."""
+    candidates = []
+    for idx, tag in enumerate(tags):
         node = us_gaap.get(tag)
         if not node:
             continue
         items = node.get("units", {}).get("USD") or node.get("units", {}).get("USD/shares") or []
+        cur = {}
         for it in items:
             form = it.get("form")
             if form not in ("10-Q", "10-K", "10-Q/A", "10-K/A"):
@@ -321,12 +329,19 @@ def extract_sec_series(us_gaap, tags):
             key = (str(fy), str(fp), end)
             if fp in ("Q1", "Q2", "Q3"):
                 if dur is not None and 70 <= dur <= 115:
-                    out[key] = val
+                    cur[key] = val
             elif fp == "FY":
                 if dur is not None and dur >= 340:
-                    out[(str(fy), "FY", end)] = val
-        if out:
-            break
+                    cur[(str(fy), "FY", end)] = val
+        if cur:
+            max_end = max(k[2] for k in cur)
+            candidates.append((max_end, -idx, cur))
+    candidates.sort(reverse=True)
+    out = {}
+    for _, _, cur in candidates:
+        for k, v in cur.items():
+            if k not in out:
+                out[k] = v
     return out
 
 

@@ -46,6 +46,7 @@ SLUG_MAP = {
     "PANW": "panw", "CRWD": "crwd", "FTNT": "ftnt", "NET": "net", "ZS": "zs",
     "OKTA": "okta", "CHKP": "chkp", "GEN": "gen", "S": "s", "AKAM": "akam",
     "BRKb": "brkb", "9984": "9984", "BN": "bn", "PRX": "prx", "INVEb": "inveb", "INDUc": "induc",
+    "GSAT": "gsat", "VZ": "vz", "TMUS": "tmus", "TEL": "tel", "ERICb": "ericb", "TEL2b": "tel2b", "TELIA": "telia",
 }
 
 
