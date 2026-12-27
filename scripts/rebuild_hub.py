@@ -269,9 +269,20 @@ def main():
         chg_pct = float(q.get("changePct") or 0.0) if q else 0.0
         scores_by_sym[meta["symbol"]] = {"slug": slug, "score": meta["score"]}
         card_s = item["html"]
+        ev_up_live = float(item["ev_upside"])
+        if q and q.get("price") is not None and float(q["price"]) > 0:
+            ev_m = re.search(r'class="scen-tag scen-ev"[^>]*>.*?EV:\s*(?:[^\d\-]*)([\d.,]+)', card_s)
+            if ev_m:
+                try:
+                    ev_val = float(ev_m.group(1).replace(".", "").replace(",", "."))
+                    ratio = ev_val / float(q["price"])
+                    if 0.25 < ratio < 4.0:
+                        ev_up_live = round((ratio - 1.0) * 100.0, 2)
+                except ValueError:
+                    pass
         # Inject missing sort/filter data-* attributes cleanly onto <article ...>
         extra_attrs = (
-            f' data-sector="{esc(meta["category"])}" data-ev="{item["ev_upside"]:.2f}" '
+            f' data-sector="{esc(meta["category"])}" data-ev="{ev_up_live:.2f}" '
             f'data-score="{meta["score"]:.1f}" data-chg="{chg_pct:.2f}" data-sym="{esc(meta["symbol"])}" data-orig="1"'
         )
         card_s = re.sub(r'data-sector="[^"]*"\s*', "", card_s)
@@ -366,6 +377,8 @@ def main():
     .btn-rot:hover { opacity:0.92; text-decoration:none; }
     .btn-rates { background:linear-gradient(135deg,#d97706,#eab308); color:#0b1120 !important; border:none; font-weight:800; text-decoration:none; }
     .btn-rates:hover { opacity:0.92; text-decoration:none; }
+    .btn-val { background:linear-gradient(135deg,#059669,#0284c7); color:#ffffff !important; border:none; font-weight:700; text-decoration:none; }
+    .btn-val:hover { opacity:0.92; text-decoration:none; }
     .macro-strip {
       background:var(--bg-card); border:1px solid var(--border); border-radius:14px;
       padding:14px 18px; display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;
@@ -406,6 +419,7 @@ def main():
         <span class="brand-title">Thư viện Cổ phiếu 8 Huyền thoại &amp; Form 13F</span>
       </div>
       <div class="top-actions">
+        <a class="btn btn-val" href="./valuation/index.html">Định giá Under/Fair/Over</a>
         <a class="btn btn-macro" href="./macro/index.html">Dashboard Vĩ mô &amp; Danh mục</a>
         <a class="btn btn-rot" href="./rotation/index.html">Sector Rotation (RRG)</a>
         <a class="btn btn-rates" href="./rates/index.html">Lãi suất &amp; M2 vs Vàng</a>
@@ -445,6 +459,7 @@ def main():
         <a class="macro-pill" style="background:rgba(56,189,248,0.16);color:var(--primary,#38bdf8);border-color:var(--primary,#38bdf8);" href="./macro/index.html#portfolio-section">Kiểm tra Danh mục Tôi -&gt;</a>
         <a class="macro-pill" style="background:rgba(124,58,237,0.16);color:#a78bfa;border-color:#7c3aed;" href="./rotation/index.html">Sector Rotation RRG (US &amp; Nordic) -&gt;</a>
         <a class="macro-pill" style="background:rgba(234,179,8,0.16);color:#eab308;border-color:#eab308;" href="./rates/index.html">Lãi suất NHTW &amp; M2 vs Vàng -&gt;</a>
+        <a class="macro-pill" style="background:rgba(16,185,129,0.16);color:#10b981;border-color:#10b981;" href="./valuation/index.html">Bảng Định giá Under / Fair / Over ({total_cnt} Mã) -&gt;</a>
       </div>
     </section>
 
@@ -475,6 +490,11 @@ def main():
         <button class="filter-btn" data-mkt="us" type="button">Mỹ (NYSE / NASDAQ)</button>
         <button class="filter-btn" data-mkt="eu" type="button">Bắc Âu &amp; Châu Âu</button>
         <button class="filter-btn" data-mkt="other" type="button">Châu Á / Canada</button>
+        <span style="width:1px;height:18px;background:var(--border-strong);margin:0 2px;"></span>
+        <button class="filter-btn active" data-val="all" type="button">Tất cả Định giá</button>
+        <button class="filter-btn" data-val="under" type="button">Undervalued (&gt;=+10%)</button>
+        <button class="filter-btn" data-val="fair" type="button">Fair (-5%..+10%)</button>
+        <button class="filter-btn" data-val="over" type="button">Overvalued (&lt;-5%)</button>
         <span id="visible-counter" style="margin-left:auto;font-size:13px;font-weight:700;color:var(--muted);">Hiển thị: {len(cards_html)} mã</span>
       </div>
     </section>
@@ -506,8 +526,10 @@ def main():
       var sectorEl = document.getElementById("sector-filter");
       var sortEl = document.getElementById("sort-select");
       var mktBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn[data-mkt]"));
+      var valBtns = Array.prototype.slice.call(document.querySelectorAll(".filter-btn[data-val]"));
       var visEl = document.getElementById("visible-counter");
       var activeMkt = "all";
+      var activeVal = "all";
 
       function normMkt(raw) {{
         if (!raw) return "us";
@@ -537,7 +559,12 @@ def main():
           var okMkt = (activeMkt === "all" || cmkt === activeMkt);
           var okSec = (sec === "all" || csec === sec);
           var okQ = (!q || txt.indexOf(q) !== -1);
-          var show = okMkt && okSec && okQ;
+          var cev = parseFloat(card.getAttribute("data-ev"));
+          var okVal = (activeVal === "all") ||
+            (activeVal === "under" && !isNaN(cev) && cev >= 10) ||
+            (activeVal === "fair" && !isNaN(cev) && cev >= -5 && cev < 10) ||
+            (activeVal === "over" && !isNaN(cev) && cev < -5);
+          var show = okMkt && okSec && okQ && okVal;
           card.style.display = show ? "" : "none";
           if (show) visCount++;
         }});
@@ -549,6 +576,14 @@ def main():
           mktBtns.forEach(function (x) {{ x.classList.remove("active"); }});
           b.classList.add("active");
           activeMkt = b.getAttribute("data-mkt") || "all";
+          applyFilterAndSort();
+        }});
+      }});
+      valBtns.forEach(function (b) {{
+        b.addEventListener("click", function () {{
+          valBtns.forEach(function (x) {{ x.classList.remove("active"); }});
+          b.classList.add("active");
+          activeVal = b.getAttribute("data-val") || "all";
           applyFilterAndSort();
         }});
       }});

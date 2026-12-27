@@ -110,7 +110,7 @@ def main():
         check_dashes(p.relative_to(ROOT), p.read_text(encoding="utf-8"), errors)
         check_research_json(p, errors)
 
-    for jf in [PROGRESS_PATH, PRICES_PATH, ROOT / "data" / "chat_index.json", ROOT / "data" / "macro_matrix.json", ROOT / "assets" / "chatbot.css", ROOT / "assets" / "chatbot.js"]:
+    for jf in [PROGRESS_PATH, PRICES_PATH, ROOT / "data" / "chat_index.json", ROOT / "data" / "macro_matrix.json", ROOT / "data" / "valuation_screener.json", ROOT / "assets" / "chatbot.css", ROOT / "assets" / "chatbot.js"]:
         if jf.exists():
             check_dashes(jf.relative_to(ROOT), jf.read_text(encoding="utf-8"), errors)
 
@@ -212,6 +212,32 @@ def main():
         for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
             if bad in rhtxt2.lower():
                 errors.append(f"RATES_CDN_ERR: found {bad}")
+
+    # Check Valuation Screener JSON & HTML
+    val_json_p = ROOT / "data" / "valuation_screener.json"
+    if not val_json_p.exists():
+        errors.append("MISSING_JSON: data/valuation_screener.json")
+    else:
+        vj = json.loads(val_json_p.read_text(encoding="utf-8"))
+        v_stocks = vj.get("stocks") or []
+        if len(v_stocks) != expected_stocks:
+            errors.append(f"VAL_JSON_ERR: stocks={len(v_stocks)} expected={expected_stocks}")
+        for vs in v_stocks:
+            if vs.get("tier") not in {"under", "fair", "over"}:
+                errors.append(f"VAL_TIER_ERR({vs.get('slug')}): {vs.get('tier')}")
+                break
+    val_html_p = ROOT / "valuation" / "index.html"
+    if not val_html_p.exists():
+        errors.append("MISSING_HTML: valuation/index.html")
+    else:
+        vhtxt = val_html_p.read_text(encoding="utf-8")
+        check_dashes("valuation/index.html", vhtxt, errors)
+        for req_v in ['id="hub-back-link"', 'CHATBOT_WIDGET_START', 'wrap-val-scatter', 'wrap-sector-val', 'val-under-body', 'val-fair-body', 'val-over-body']:
+            if req_v not in vhtxt:
+                errors.append(f"VAL_HTML_ERR: missing {req_v}")
+        for bad in ["cdn.jsdelivr", "unpkg.com", "cdnjs.cloudflare", "fonts.googleapis.com"]:
+            if bad in vhtxt.lower():
+                errors.append(f"VAL_CDN_ERR: found {bad}")
 
     # Check all completed pages (13 originals + research slugs)
     slugs = sorted(set(PROTECTED_SLUGS) | {p.stem for p in RES_DIR.glob("*.json") if (ROOT / p.stem / "index.html").exists()})

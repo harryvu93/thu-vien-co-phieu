@@ -74,6 +74,7 @@ try {
         @{ Name = 'build_rates_dashboard.py'; Args = @('run', '--with', 'tzdata', '--with', 'yfinance', 'python', 'scripts/build_rates_dashboard.py') },
         @{ Name = 'rebuild_hub.py'; Args = @('run', '--with', 'tzdata', 'python', 'scripts/rebuild_hub.py') },
         @{ Name = 'build_chat_index.py'; Args = @('run', '--with', 'tzdata', 'python', 'scripts/build_chat_index.py') },
+        @{ Name = 'build_valuation_dashboard.py'; Args = @('run', '--with', 'tzdata', 'python', 'scripts/build_valuation_dashboard.py') },
         @{ Name = 'build_macro_dashboard.py'; Args = @('run', '--with', 'tzdata', 'python', 'scripts/build_macro_dashboard.py') }
     )
 
