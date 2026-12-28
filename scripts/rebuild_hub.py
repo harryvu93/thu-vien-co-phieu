@@ -460,6 +460,7 @@ def main():
         <a class="macro-pill" style="background:rgba(124,58,237,0.16);color:#a78bfa;border-color:#7c3aed;" href="./rotation/index.html">Sector Rotation RRG (US &amp; Nordic) -&gt;</a>
         <a class="macro-pill" style="background:rgba(234,179,8,0.16);color:#eab308;border-color:#eab308;" href="./rates/index.html">Lãi suất NHTW &amp; M2 vs Vàng -&gt;</a>
         <a class="macro-pill" style="background:rgba(16,185,129,0.16);color:#10b981;border-color:#10b981;" href="./valuation/index.html">Bảng Định giá Under / Fair / Over ({total_cnt} Mã) -&gt;</a>
+        <a class="macro-pill" style="background:rgba(239,68,68,0.16);color:#ef4444;border-color:#ef4444;" href="./macro/index.html#cuba_caribbean_crisis">Xung đột Cuba &amp; Caribe (28/12)</a>
       </div>
     </section>
 

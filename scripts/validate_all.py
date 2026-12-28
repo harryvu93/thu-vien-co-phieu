@@ -119,7 +119,7 @@ def main():
     mm_path = ROOT / "data" / "macro_matrix.json"
     if mm_path.exists():
         mm = json.loads(mm_path.read_text(encoding="utf-8"))
-        if len(mm.get("scenarios") or []) != 10 or len(mm.get("stocks") or []) != expected_stocks:
+        if len(mm.get("scenarios") or []) != 11 or len(mm.get("stocks") or []) != expected_stocks:
             errors.append(f"MACRO_MATRIX_ERR: scenarios={len(mm.get('scenarios') or [])} stocks={len(mm.get('stocks') or [])} expected={expected_stocks}")
         inds = mm.get("indicators") or []
         if len(inds) != 8:

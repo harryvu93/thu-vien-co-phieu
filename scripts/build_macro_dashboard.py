@@ -410,6 +410,49 @@ SCENARIOS = [
             ],
         },
     },
+    {
+        "id": "cuba_caribbean_crisis",
+        "short": "Xung đột Cuba",
+        "title": "Xung đột Mỹ - Cuba & Khủng hoảng Vùng Caribe (28/12/2026)",
+        "badge": "Địa chính trị Caribe",
+        "summary": "Ngày 28/12/2026 (~02:00 EST), tiêm kích F-35 Lightning II thuộc SOUTHCOM Mỹ thả 32 quả đạn dẫn đường chính xác vào cơ sở quân sự và xưởng tàu hải quân tại Cảng Havana - hành động quân sự trực diện nhất của Mỹ tại Cuba kể từ Vịnh Con Lợn 1961. Sự kiện nối tiếp lệnh phong tỏa nhiên liệu de facto năm 2026 (cắt nguồn dầu Venezuela & gây áp lực Pemex Mexico), khiến FAA tạm đóng không phận Cuba, AAL hủy hàng chục chuyến bay từ Miami, cổ phiếu du thuyền giảm 2%-3% và giá dầu nhích tăng theo phần bù rủi ro.",
+        "dalio_lens": "Cú sốc địa chính trị cận biên Mỹ làm tăng ngay phần bù bảo hiểm vận tải, nhiên liệu và quốc phòng khu vực; nhưng phải tách biệt phản ứng tâm lý ngắn hạn (thị trường mỏng dịp nghỉ lễ) khỏi tác động cung dầu thực tế (~40.000 thùng/ngày).",
+        "analysis": {
+            "transmission": [
+                "1. Kênh Hàng không & Du thuyền Caribe (Tác động trực tiếp nhất): FAA tạm đóng không phận thương mại Cuba buộc AAL hủy hàng chục chuyến từ hub Miami (DAL/UAL chịu áp lực theo), trong khi cổ phiếu du thuyền (RCL, Carnival, NCL) giảm ~2%-3% vì lo ngại bất ổn tuyến hành trình mùa đông cao điểm.",
+                "2. Kênh Quốc phòng, Vũ khí chính xác & ISR (SOUTHCOM): Chiến dịch dùng F-35 Lightning II (LMT) và 32 đạn dẫn đường chính xác củng cố tâm lý phòng thủ và nhu cầu bổ sung đạn dược (RTX, GD) cùng trinh sát/liên lạc chiến trường (PLTR, SPCX).",
+                "3. Kênh Dầu khí, Vận tải biển & Tài sản trú ẩn: Dầu thô nhích tăng vì phần bù rủi ro Vịnh Mexico và chi phí bảo hiểm chiến tranh qua Eo biển Florida/Yucatán (ảnh hưởng tàu LNG/hàng hóa); vàng và USD hưởng lực mua trú ẩn, còn S&P 500 futures giảm ~0,5% và Nasdaq 100 futures giảm >1% trong thanh khoản cuối năm.",
+            ],
+            "regional_split": [
+                {
+                    "region": "Hàng không & Du thuyền Mỹ (AAL, DAL, UAL, RCL, BKNG, ABNB)",
+                    "verdict": "Chịu tác động tiêu cực tức thì do FAA đóng không phận & tâm lý mùa du lịch đông",
+                    "detail": "AAL (hub Miami) chịu đòn trực diện nhất vì hủy chuyến ngay lập tức; RCL và nhóm du thuyền mất 2%-3% vì rủi ro tuyến Caribe mùa cao điểm. Nhóm hàng không Châu Âu (RYAAY, LHAG, FIA1S, NAS) chỉ chịu gián tiếp qua phần bù giá dầu.",
+                },
+                {
+                    "region": "Quốc phòng & An ninh mạng Mỹ (LMT, RTX, GD, PLTR, SPCX, Cyber)",
+                    "verdict": "Hưởng lợi phòng thủ ngắn hạn và nhu cầu bổ sung đạn dược/ISR",
+                    "detail": "LMT trực tiếp gắn với F-35 Lightning II thực hiện không kích; RTX/GD liên quan đến bù đắp kho đạn chính xác; PLTR/SPCX hưởng lợi ISR & vệ tinh SOUTHCOM; nhóm an ninh mạng (PANW, CRWD, FTNT, ZS, NET) có thêm động lực phòng thủ trước nguy cơ trả đũa mạng bất đối xứng.",
+                },
+                {
+                    "region": "Năng lượng, Vận tải & Vàng (XOM, CVX, COP, NEM, LUG, B vs. EU/Châu Á)",
+                    "verdict": "Phần bù rủi ro nhẹ - Không phải cú sốc nguồn cung dầu toàn cầu",
+                    "detail": "Khác với eo biển Hormuz, Cuba là nước nhập khẩu ròng dầu mỏ và chỉ sản xuất ~40.000 thùng/ngày. Do đó đà tăng của dầu/vàng chủ yếu phản ánh tâm lý sợ leo thang lan rộng tại Caribe và chi phí bảo hiểm tàu qua eo biển Florida/Yucatán.",
+                },
+            ],
+            "counter_thesis": [
+                "Không phải cú sốc nguồn cung dầu: Cuba chỉ sản xuất ~40.000 thùng/ngày và vốn đã bị phong tỏa năng lượng trước đó, nên tác động cơ bản lên cân bằng cung-cầu dầu toàn cầu rất nhỏ trừ khi xung đột lan ra toàn vùng Caribe.",
+                "Rào cản chính trị nội bộ & trung gian hòa giải: Nghị sĩ cả hai đảng Mỹ đang chất vấn việc không xin phép Quốc hội (AUMF/War Powers), trong khi CARICOM và Mexico đề nghị làm trung gian - có thể kìm hãm leo thang kéo dài.",
+                "Thanh khoản mỏng dịp lễ cuối năm: Phản ứng đầu phiên (S&P 500 -0,5%, du thuyền -2% đến -3%) dễ bị khuếch đại quá mức trong phiên giao dịch vắng cuối tháng 12.",
+            ],
+            "watch_indicators": [
+                "Thời điểm FAA mở lại không phận thương mại Cuba và số chuyến hủy tại hub Miami của AAL/DAL/UAL",
+                "Phản ứng trả đũa từ Havana hoặc đòn không kích tiếp theo từ SOUTHCOM Mỹ",
+                "Tỷ lệ hủy/đặt mới tour du thuyền Caribe mùa đông (RCL) và phí bảo hiểm chiến tranh qua eo biển Florida/Yucatán",
+                "Phiên bỏ phiếu hoặc tranh luận AUMF / War Powers tại Quốc hội Mỹ và nỗ lực hòa giải từ Mexico/CARICOM",
+            ],
+        },
+    },
 ]
 
 ASIA_INTL_SLUGS = {"tsm", "skhy", "grab", "cnq", "b", "chkp", "9984"}
@@ -711,6 +754,7 @@ COMPANY_OVERRIDES = {
         "inflation_oil_shock": (3, "Vàng là hầm trú ẩn lạm phát hàng đầu; biên gộp ~67% khuếch đại dòng tiền cổ tức 100% FCF."),
         "usd_surge": (2, "Doanh thu USD từ mỏ vàng kết hợp cổ phiếu niêm yết SEK giúp nhà đầu tư Thụy Điển hưởng lợi tỷ giá kép."),
         "credit_recession": (2, "Nhu cầu trú ẩn vàng thường vượt trội thị trường chung trong suy thoái."),
+        "cuba_caribbean_crisis": (1, "Dòng tiền trú ẩn vàng hưởng lực đỡ ban đầu sau vụ không kích Havana 28/12/2026.", "Cần lưu ý đà tăng vàng có thể hạ nhiệt nếu căng thẳng được trung gian hòa giải Mexico/CARICOM kìm giữ."),
     },
     "lumi": {
         "fed_cut": (2, "Lãi suất giảm kích thích giá đồng toàn cầu và hạ chi phí phát triển siêu khu mỏ Vicuña với BHP."),
@@ -753,6 +797,7 @@ COMPANY_OVERRIDES = {
         "geopolitics_nato": (3, "Starshield & hợp đồng phóng quân sự Space Force Mỹ tăng mạnh theo chi tiêu quốc phòng không gian."),
         "us_elections_policy": (2, "Hợp đồng NASA Artemis, cấp phép phóng FAA và phổ tần Starlink nhạy cảm trực diện với chính quyền Mỹ."),
         "ai_capex_slowdown": (-2, "Mảng Super Intelligence mới nổi ($7,56B Q3) phụ thuộc mạnh vào nhu cầu tính toán AI quy mô lớn."),
+        "cuba_caribbean_crisis": (2, "Chiến dịch SOUTHCOM tại Havana (28/12/2026) củng cố vai trò chiến lược của liên lạc vệ tinh Starshield/Starlink.", "Nếu xung đột nhanh chóng hạ nhiệt dưới sức ép Quốc hội Mỹ, động lực định giá thêm sẽ khiêm tốn."),
     },
     "ant": {
         "fed_hike": (-2, "Dòng tiền âm do cam kết compute khổng lồ khiến WACC cao gây áp lực định giá kỳ hạn rất dài."),
@@ -854,6 +899,16 @@ COMPANY_OVERRIDES = {
         "geopolitics_nato": (3, "Nhà thầu F-35 và tên lửa PAC-3/HIMARS/THAAD hưởng lợi trực tiếp với backlog kỷ lục $292B."),
         "us_elections_policy": (1, "Ngân sách quốc phòng Mỹ 2027 là biến số quyết định tốc độ giải ngân và biên hợp đồng."),
         "credit_recession": (2, "71,6% doanh thu từ Chính phủ Mỹ & đồng minh bảo vệ dòng tiền bất chấp suy thoái."),
+        "cuba_caribbean_crisis": (3, "Máy bay F-35 Lightning II (LMT) trực tiếp thực hiện vụ không kích 32 đạn dẫn đường tại Cảng Havana ngày 28/12/2026, thúc đẩy sức cầu phòng thủ và bổ sung đạn dược.", "Số lượng 32 quả đạn trong một đợt không kích nhỏ về mặt doanh thu tuyệt đối; tác động chủ yếu nằm ở tâm lý sẵn sàng chiến đấu và ngân sách."),
+    },
+    "rtx": {
+        "cuba_caribbean_crisis": (2, "Căng thẳng Mỹ-Cuba 28/12/2026 nâng kỳ vọng nhu cầu bổ sung tên lửa/đạn dẫn đường chính xác và hệ thống radar/cảm biến SOUTHCOM.", "Mảng hàng không dân dụng (Collins/Pratt & Whitney) có thể chịu áp lực gián tiếp nếu đường bay Caribe và giá dầu biến động mạnh."),
+    },
+    "gd": {
+        "cuba_caribbean_crisis": (2, "Hoạt động quân sự tại Cảng Havana (28/12/2026) củng cố ưu tiên sẵn sàng hải quân và đạn dược của Lầu Năm Góc.", "Nếu Quốc hội Mỹ siết quyền chiến tranh (AUMF) và xung đột chấm dứt nhanh, phần bù ngắn hạn sẽ thu hẹp."),
+    },
+    "pltr": {
+        "cuba_caribbean_crisis": (2, "Chiến dịch không kích chính xác của SOUTHCOM ngày 28/12/2026 nhấn mạnh giá trị của phần mềm tình báo/tác chiến AI (Maven/AIP) trong quân đội Mỹ.", "Quy mô hợp đồng mới phụ thuộc vào việc xung đột chỉ là đòn răn đe đơn lẻ hay kéo dài."),
     },
     "rhmg": {
         "geopolitics_nato": (3, "Tâm điểm tái vũ trang Châu Âu với mục tiêu 2%-3,5% GDP NATO (đạn pháo 155mm, xe tăng, phòng không, backlog €78B)."),
@@ -867,10 +922,15 @@ COMPANY_OVERRIDES = {
         "fed_hike": (-3, "Tổng nợ ~$37,2B khiến lãi suất cao tiếp tục bóp nghẹt FCF và làm chậm mục tiêu giảm nợ."),
         "inflation_oil_shock": (-3, "Ít phòng hộ nhiên liệu; giá dầu bay vọt lên $4,70/gal kéo AAL lỗ ngay trong Q4."),
         "credit_recession": (-3, "Đòn bẩy nợ cao và nhu cầu bay nội địa/công tác suy giảm sẽ tác động nặng nề."),
+        "cuba_caribbean_crisis": (-3, "Chịu tác động trực diện nhất ngày 28/12/2026: FAA tạm đóng không phận Cuba buộc AAL hủy hàng chục chuyến bay từ hub Miami, cộng rủi ro dầu nhích tăng trên nền đòn bẩy nợ ~$37,2B.", "Nếu FAA sớm mở lại không phận và không có leo thang tiếp theo, gián đoạn sẽ mang tính ngắn hạn."),
     },
     "dal": {
         "inflation_oil_shock": (-2, "Cú sốc dầu đã làm lãi ròng Q3 giảm -47% YoY dù sở hữu nhà máy lọc dầu Trainer hỗ trợ một phần."),
         "credit_recession": (-2, "Chi tiêu thẻ Amex và vé hạng thương gia có thể chậm lại nếu doanh nghiệp cắt ngân sách công tác."),
+        "cuba_caribbean_crisis": (-2, "Chịu áp lực đóng không phận Cuba, gián đoạn tuyến bay Caribe/Florida và phần bù giá nhiên liệu bay tăng nhẹ sau vụ không kích 28/12/2026.", "Phơi nhiễm hub Miami của Delta thấp hơn American Airlines và nhà máy lọc dầu Trainer hỗ trợ một phần chi phí."),
+    },
+    "ual": {
+        "cuba_caribbean_crisis": (-2, "Đóng không phận Cuba ngày 28/12/2026 ảnh hưởng tuyến bay Caribe và làm tăng nhẹ lo ngại giá jet fuel.", "Mạng lưới bay quốc tế xuyên Đại Tây Dương/Thái Bình Dương rộng giúp phân tán tác động khu vực Caribe."),
     },
     "lly": {
         "us_elections_policy": (-2, "Rủi ro áp trần giá thuốc GLP-1/Mounjaro/Zepbound qua cơ chế đàm phán IRA Medicare."),
@@ -915,10 +975,15 @@ COMPANY_OVERRIDES = {
         "inflation_oil_shock": (3, "Lợi nhuận thượng nguồn Permian & Guyana bùng nổ trực tiếp theo giá dầu/khí và biên lọc dầu."),
         "geopolitics_nato": (2, "Rủi ro gián đoạn nguồn cung Trung Đông đẩy phí bảo hiểm địa chính trị vào giá dầu Brent/WTI."),
         "credit_recession": (-2, "Cầu dầu mỏ toàn cầu và biên hóa dầu suy giảm nếu suy thoái công nghiệp kéo dài."),
+        "cuba_caribbean_crisis": (1, "Dầu thô nhích tăng theo phần bù rủi ro Caribe/Vịnh Mexico và chi phí vận tải/bảo hiểm tàu sau vụ không kích Havana 28/12/2026.", "Cơ bản không lớn: Cuba là nước nhập dầu và chỉ sản xuất ~40.000 thùng/ngày nên giá dầu khó bứt mạnh nếu xung đột không lan rộng."),
     },
     "cvx": {
         "inflation_oil_shock": (3, "4M boe/d sản lượng Permian/TCO/Guyana chuyển hóa giá dầu cao thẳng thành FCF và buyback."),
         "geopolitics_nato": (2, "Hưởng lợi phần bù địa chính trị năng lượng dù cần theo dõi rủi ro tại Kazakhstan/Venezuela."),
+        "cuba_caribbean_crisis": (1, "Hưởng lợi nhẹ từ phần bù rủi ro dầu Vịnh Mexico/Caribe sau vụ không kích 28/12/2026.", "Cuba chỉ sản xuất ~40.000 thùng/ngày; đồng thời cần theo dõi tác động lan truyền từ hoạt động của Mỹ tại Venezuela tới khu vực."),
+    },
+    "cop": {
+        "cuba_caribbean_crisis": (1, "Giá dầu nhích lên nhờ phí rủi ro địa chính trị Caribe/Vịnh Mexico hỗ trợ nhẹ FCF thượng nguồn.", "Tác động cung dầu toàn cầu rất nhỏ vì Cuba chỉ khai thác ~40.000 thùng/ngày."),
     },
     "eqnr": {
         "inflation_oil_shock": (3, "85,6% lợi nhuận từ E&P Norway cực nhạy với giá khí đốt Châu Âu và dầu thô Biển Bắc."),
@@ -929,6 +994,7 @@ COMPANY_OVERRIDES = {
         "fed_cut": (2, "Chi phí cơ hội nắm giữ vàng giảm giúp giá vàng bứt phá, tăng mạnh biên trên AISC ~$1.520/oz."),
         "inflation_oil_shock": (2, "Dù giá dầu tăng làm nhích chi phí khai thác, giá vàng trú ẩn lạm phát tăng vượt trội."),
         "credit_recession": (2, "Đệm tiền mặt ròng +$3,24B và tính trú ẩn của vàng giúp vượt trội thị trường suy thoái."),
+        "cuba_caribbean_crisis": (1, "Vàng nhận lực mua trú ẩn an toàn sau vụ không kích Havana 28/12/2026.", "Phản ứng diễn ra trong thanh khoản nghỉ lễ mỏng; đà tăng dễ dịu lại nếu tình hình sớm hạ nhiệt."),
     },
     "fcx": {
         "fed_cut": (2, "Nới lỏng tín dụng toàn cầu và nhu cầu lưới điện/EV hỗ trợ giá đồng ($6+/lb)."),
@@ -947,11 +1013,19 @@ COMPANY_OVERRIDES = {
         "fed_cut": (2, "Giảm chi phí tái cấp vốn khối nợ đóng tàu mới và kích thích chi tiêu giải trí hộ gia đình."),
         "inflation_oil_shock": (-2, "Chi phí nhiên liệu hàng hải và áp lực lạm phát vé du lịch ăn mòn biên Net Yield."),
         "credit_recession": (-2, "Du thuyền cao cấp là khoản chi không thiết yếu dễ bị hoãn nếu kinh tế suy thoái."),
+        "cuba_caribbean_crisis": (-3, "Nhóm du thuyền (RCL, Carnival, NCL) giảm ngay 2%-3% ngày 28/12/2026 do lo ngại xung đột Mỹ-Cuba ảnh hưởng tuyến hành trình Caribe mùa đông cao điểm, tâm lý khách và phí bảo hiểm hàng hải.", "Dù tàu Mỹ vốn không cập cảng Cuba, tâm lý e ngại toàn vùng Caribe vẫn là rủi ro lớn nếu không kích kéo dài."),
+    },
+    "bkng": {
+        "cuba_caribbean_crisis": (-1, "Tâm lý thận trọng ngắn hạn với đặt phòng du lịch khu vực Caribe và Mexico sau vụ không kích 28/12/2026.", "Phần lớn doanh thu của Booking đến từ Châu Âu và Mỹ nên khách có thể chuyển điểm đến thay vì hủy toàn bộ."),
+    },
+    "abnb": {
+        "cuba_caribbean_crisis": (-1, "Gián đoạn tâm lý du lịch mùa đông vùng Caribe/Florida sau sự kiện 28/12/2026.", "Tệp lưu trú nội địa Mỹ và toàn cầu đa dạng giúp hạn chế tác động ròng."),
     },
     "b": {
         "fed_cut": (2, "Lãi suất thực thấp hỗ trợ giá vàng >$4.000/oz và giảm chi phí vốn cho dự án đồng Lumwana."),
         "inflation_oil_shock": (2, "Vàng đóng vai trò phòng vệ lạm phát truyền thống."),
         "geopolitics_nato": (2, "Căng thẳng địa chính trị hỗ trợ vàng dù Barrick cần quản trị rủi ro hoạt động tại Mali/Zambia."),
+        "cuba_caribbean_crisis": (1, "Lực mua vàng trú ẩn an toàn sau căng thẳng Mỹ-Cuba 28/12/2026.", "Biến động ngắn hạn trong kỳ nghỉ lễ cuối năm có thể đảo chiều nếu đối thoại hòa giải sớm mở ra."),
     },
 }
 
@@ -1008,6 +1082,12 @@ def default_caveat_for(st, sc_id, s_val):
         return "Hợp đồng phòng hộ tỷ giá (FX hedging) làm chậm hiệu ứng thực tế 2-4 quý và có thể phát sinh lỗ/lãi định giá lại phái sinh ngắn hạn."
     if sc_id == "crypto_policy":
         return "Biến động thanh khoản M2 toàn cầu và cạnh tranh nén phí giao dịch (fee compression) thường chi phối mạnh không kém khung pháp lý."
+    if sc_id == "cuba_caribbean_crisis":
+        if s_val > 0:
+            return "Nếu Quốc hội Mỹ siết AUMF hoặc trung gian hòa giải Mexico/CARICOM sớm hạ nhiệt xung đột, phần bù địa chính trị sẽ thu hẹp nhanh."
+        if s_val < 0:
+            return "Nếu FAA nhanh chóng mở lại không phận Cuba và xung đột giới hạn ở 1 đợt không kích, tác động thực tế lên cả năm sẽ mang tính ngắn hạn."
+        return "Cuba chỉ chiếm tỷ trọng rất nhỏ trong thương mại toàn cầu; rủi ro chính nằm ở kịch bản leo thang bất ngờ lan rộng sang vùng Caribe/Vịnh Mexico."
     return "Cần theo dõi số liệu biên lợi nhuận và dòng tiền thực tế hàng quý để kiểm chứng mức độ truyền dẫn."
 
 
@@ -1272,6 +1352,28 @@ def default_score_and_reason(st, sc_id, raw, res, orig_m):
         if slug in ("sofi", "v", "ma", "klar", "nvda", "tsla", "amd", "grab"):
             return 1, "Hưởng lợi gián tiếp từ tích hợp thanh toán stablecoin xuyên biên giới hoặc nhu cầu hạ tầng phần cứng/hệ sinh thái.", "Đóng góp từ mảng crypto chỉ chiếm tỷ trọng nhỏ hoặc mang tính thử nghiệm trong tổng cơ cấu lợi nhuận."
         return 0, "Hoạt động kinh doanh cốt lõi không phụ thuộc trực tiếp vào chính sách tài sản số.", "Xu hướng thanh toán blockchain/tokenization mới chỉ tác động dài hạn tới hạ tầng tài chính."
+
+    # 11. cuba_caribbean_crisis
+    if sc_id == "cuba_caribbean_crisis":
+        if slug in ("rcl", "aal"):
+            return -3, "Tác động trực diện từ vụ không kích Havana 28/12/2026: đóng không phận Cuba/hủy chuyến Miami hoặc bất ổn hành trình du thuyền Caribe mùa đông.", "Tác động mang tính sự kiện ngắn hạn nếu xung đột sớm hạ nhiệt."
+        if slug in ("dal", "ual"):
+            return -2, "Đóng không phận Cuba và phần bù giá nhiên liệu bay gây áp lực trực tiếp lên cổ phiếu hàng không Mỹ.", "Mạng lưới bay đa dạng ngoài Caribe giúp giảm chấn đáng kể."
+        if cat == "Hàng không" or slug in ("bkng", "abnb"):
+            return -1, "Chịu tác động gián tiếp từ phần bù giá dầu nhích tăng và tâm lý thận trọng du lịch vùng Caribe mùa đông.", "Hành khách Châu Âu và nội địa Mỹ có thể chuyển điểm đến thay vì hủy toàn bộ kế hoạch."
+        if slug == "lmt":
+            return 3, "F-35 Lightning II trực tiếp thực hiện không kích 32 đạn dẫn đường tại Cảng Havana ngày 28/12/2026.", "Số đạn một đợt nhỏ về doanh thu; tác động chủ yếu là tâm lý sẵn sàng quốc phòng."
+        if slug in ("rtx", "gd", "pltr", "spcx"):
+            return 2, "Củng cố nhu cầu bổ sung đạn dược dẫn đường chính xác, hải quân và ISR/vệ tinh cho SOUTHCOM.", "Mức độ tác động phụ thuộc việc xung đột chỉ là 1 đợt răn đe hay kéo dài."
+        if cat == "Quốc phòng & An ninh":
+            return 1, "Tâm lý phòng thủ hỗ trợ nhẹ nhóm cổ phiếu quốc phòng toàn cầu sau biến cố 28/12/2026.", "Hoạt động quân sự do SOUTHCOM Mỹ dẫn dắt nên lợi ích trực tiếp với nhà thầu Châu Âu hạn chế hơn."
+        if cat == "Năng lượng & Dầu khí":
+            return 1, "Giá dầu nhích tăng nhờ phần bù rủi ro Caribe/Vịnh Mexico và chi phí bảo hiểm tàu qua eo biển Florida/Yucatán.", "Cuba là nước nhập dầu (~40.000 thùng/ngày sản lượng nội địa), nên cú sốc cung dầu thực tế rất nhỏ."
+        if is_gold:
+            return 1, "Vàng hưởng lực mua trú ẩn an toàn sau biến cố địa chính trị 28/12/2026.", "Thanh khoản nghỉ lễ mỏng có thể làm dao động mạnh nếu căng thẳng sớm dịu."
+        if is_cyber:
+            return 1, "Căng thẳng Mỹ-Cuba làm gia tăng cảnh giác đối với tấn công mạng bất đối xứng nhắm vào hạ tầng Mỹ.", "Chủ yếu mang tính tâm lý phòng thủ, ít thay đổi ngay đơn hàng doanh nghiệp."
+        return 0, "Phơi nhiễm doanh thu trực tiếp với Cuba không đáng kể; chỉ chịu tác động tâm lý rủi ro nhẹ trong phiên nghỉ lễ mỏng.", "Cần theo dõi nếu xung đột lan rộng làm gián đoạn vận tải Vịnh Mexico hoặc đẩy giá dầu tăng mạnh."
 
     return 0, "Tác động cân bằng hoặc không trọng yếu.", "Cần theo dõi thêm sự thay đổi trong hướng dẫn biên lợi nhuận của ban điều hành."
 
