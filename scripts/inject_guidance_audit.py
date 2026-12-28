@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 GA_DIR = ROOT / "data" / "guidance_audit"
 NON_STOCK_DIRS = {
-    "macro", "rotation", "rates", "assets", "data",
+    "macro", "rotation", "rates", "valuation", "assets", "data",
     "scripts", "logs", "exports", "reports",
 }
 

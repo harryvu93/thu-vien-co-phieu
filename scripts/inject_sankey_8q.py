@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 S8Q_DIR = ROOT / "data" / "sankey_8q"
 NON_STOCK_DIRS = {
-    "macro", "rotation", "rates", "assets", "data",
+    "macro", "rotation", "rates", "valuation", "assets", "data",
     "scripts", "logs", "exports", "reports",
 }
 
