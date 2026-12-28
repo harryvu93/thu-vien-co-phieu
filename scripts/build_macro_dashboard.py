@@ -103,44 +103,44 @@ SCENARIOS = [
     },
     {
         "id": "trade_war_tariffs",
-        "short": "Thuế quan & Thương chiến",
-        "title": "Chiến tranh Thương mại, Thuế quan (IEEPA/232) & Siết Xuất khẩu",
-        "badge": "Thương mại & Chuỗi cung ứng",
-        "summary": "Áp thuế nhập khẩu 25%-60% và siết kiểm soát công nghệ bán dẫn/AI gây sốc giá vốn, đứt gãy chuỗi cung ứng Á-Âu-Mỹ; đồng thời tạo hàng rào bảo hộ khổng lồ cho sản xuất nội địa Mỹ (thép EAF, năng lượng mặt trời 45X, đất hiếm, antimon chiến lược).",
-        "dalio_lens": "Chiến tranh thương mại biến hiệu quả toàn cầu hóa thành chủ quyền chuỗi cung ứng nội địa: biên lợi nhuận dịch chuyển từ nhà nhập khẩu sang nhà sản xuất bảo hộ.",
+        "short": "Thuế quan & Cấm vận Chip",
+        "title": "Chiến tranh Thương mại, Thuế quan (IEEPA/232) & Đạo luật S. 6088 (Cấm vận Chip 2026)",
+        "badge": "Thương mại & Cấm vận Bán dẫn",
+        "summary": "Tháng 12/2026 đánh dấu bước ngoặt cấm vận bán dẫn: Quốc hội Mỹ thông qua đạo luật lưỡng đảng Export Controls Modernization Act of 2026 (S. 6088, Hạ viện 331-0 ngày 21/12/2026) gộp AI OVERWATCH, MATCH Act, RASA, Chip Security và BLADE Act vào luật liên bang (phạt gấp 4x, thời hiệu 10 năm), trong khi Trung Quốc chỉ gia hạn tạm dừng lệnh cấm xuất khẩu khoáng sản (gallium, germanium, antimon, graphite) sang Mỹ đến 27/01/2027 và cảnh báo trả đũa.",
+        "dalio_lens": "Chiến tranh thương mại biến hiệu quả toàn cầu hóa thành chủ quyền công nghệ và chuỗi cung ứng nội địa: biên lợi nhuận dịch chuyển từ nhà bán thiết bị/chip bị siết sang nhà sản xuất nội địa Mỹ và vật liệu chiến lược.",
         "analysis": {
             "transmission": [
-                "1. Kênh thuế nhập khẩu trực tiếp (COGS shock): Hàng hóa/linh kiện nhập khẩu từ Trung Quốc, ĐNÁ và Châu Âu chịu thuế quan ngay tại cảng Mỹ, ép biên gộp nếu doanh nghiệp không đủ quyền định giá chuyển cho người mua.",
-                "2. Kênh kiểm soát xuất khẩu & trả đũa: Mỹ siết chip AI/thiết bị WFE sang Trung Quốc (NVDA, AMAT, LRCX, AVGO, SKHY); ngược lại Trung Quốc đáp trả bằng hạn chế khoáng sản chiến lược (đất hiếm, antimon) và đơn hàng nội địa.",
-                "3. Kênh bảo hộ nội địa Mỹ: Các nhà sản xuất hoàn toàn nằm trong hàng rào bảo hộ Mỹ (FSLR, NUE, MP, UAMY) tăng mạnh giá bán nội địa và thị phần thay thế hàng nhập khẩu.",
+                "1. Kênh luật hóa cấm vận chip & cloud (S. 6088 - 20-21/12/2026): AI OVERWATCH khóa giấy phép bắt buộc cho GPU/AI accelerator tiên tiến tới Trung Quốc/HK/Macau (bỏ miễn trừ chung); RASA đóng kẽ hở thuê compute đám mây nước ngoài (quy định trong 60 ngày); Chip Security bắt buộc định vị/kiểm tra phần cứng chống buôn lậu (1 năm); BLADE Act xử phạt đánh cắp mô hình AI, tăng mức phạt dân sự gấp 4x.",
+                "2. Kênh thiết bị sản xuất & dịch vụ hậu mãi (MATCH Act): Siết xuất khẩu máy quang khắc DUV immersion, khắc/lắng đọng tiên tiến VÀ cả dịch vụ bảo trì, phụ tùng, cập nhật phần mềm tại các fab Trung Quốc bị hạn chế (SMIC, CXMT, YMTC). Đặt hạn chót 150 ngày cho đồng minh (Hà Lan/ASML, Nhật/TEL, EU) đồng bộ trước khi Mỹ áp hạn chế đơn phương/thứ cấp.",
+                "3. Kênh thuế quan & trả đũa khoáng sản Trung Quốc (hạn 27/01/2027): Thuế IEEPA/232 làm đội giá vốn phần cứng/lắp ráp Á-Mỹ, trong khi MOFCOM chỉ gia hạn tạm dừng lệnh cấm Ga/Ge/Sb/graphite sang Mỹ từ 28/11/2026 đến 27/01/2027 và đe dọa trả đũa sau khi S. 6088 thông qua - tạo cú hích khổng lồ cho UAMY, MP, FSLR, NUE.",
             ],
             "regional_split": [
                 {
-                    "region": "Doanh nghiệp Nội địa & Bảo hộ Mỹ (FSLR, NUE, MP, UAMY vs. AAPL, LULU, AMZN)",
-                    "verdict": "Phân cực cực đại: Thắng tuyệt đối ở nguyên liệu/nội địa - Thiệt nặng ở lắp ráp/bán lẻ Á",
-                    "detail": "FSLR, NUE, MP, UAMY được bảo hộ trực diện bởi thuế chống bán phá giá/232 và hợp đồng chính phủ Mỹ. Ngược lại AAPL, LULU, ANF và các hãng xe Mỹ phụ thuộc linh kiện (GM, F) bị đội giá vốn hoặc đối mặt trả đũa thị phần tại Trung Quốc.",
+                    "region": "Doanh nghiệp Nội địa & Bảo hộ Mỹ (UAMY, MP, FSLR, NUE, INTC vs. AAPL, QCOM)",
+                    "verdict": "Phân cực cực đại: Thắng lớn ở khoáng sản/đúc chip Mỹ - Thiệt nặng ở lắp ráp Á/OEM TQ",
+                    "detail": "UAMY, MP hưởng lợi trực tiếp từ mốc hết hạn tạm dừng khoáng sản Trung Quốc 27/01/2027; INTC được củng cố lý do chiến lược cho Intel Foundry 18A/14A dưới S. 6088; FSLR và NUE được bảo hộ thuế AD/CVD/232. Ngược lại AAPL, QCOM và AMZN bán lẻ gánh rủi ro thuế quan và trả đũa thị phần tại Trung Quốc.",
                 },
                 {
-                    "region": "Châu Âu & Bắc Âu (AIR, VOLVb, ABB, SAND, ATCOb, Banks)",
-                    "verdict": "Chịu thuế gián tiếp ở xuất khẩu xe/máy - Miễn nhiễm ở Ngân hàng & Quốc phòng nội khối",
-                    "detail": "Các hãng công nghiệp xuất khẩu sang Mỹ (VOLVb, AIR, một phần ABB) đối mặt thuế đối ứng và rào cản nội địa hóa; riêng khối ngân hàng Bắc Âu (SHBa, SEBa, NDASE) và bán lẻ nội địa (AXFO, APOTEA) gần như miễn nhiễm trực tiếp nhưng chịu ảnh hưởng nếu tăng trưởng xuất khẩu Đức/Thụy Điển chậm lại.",
+                    "region": "Nhóm Thiết bị WFE & Đồng minh EU/Nhật (LRCX, AMAT, ASML, TEL)",
+                    "verdict": "Chịu sức ép trực diện từ MATCH Act (cả máy mới lẫn bảo trì CSBG/AGS)",
+                    "detail": "Điều khoản MATCH Act trong S. 6088 đánh thẳng vào nguồn thu định kỳ (bảo trì, phụ tùng, phần mềm) và tạo căng thẳng ngoại giao Mỹ-EU-Hà Lan-Nhật vì hạn chót đồng bộ 150 ngày. Các doanh nghiệp công nghiệp Bắc Âu khác (VOLVb, AIR) chịu thuế xuất khẩu gián tiếp còn ngân hàng Bắc Âu (SHBa, SEBa, NDASE) gần như miễn nhiễm trực tiếp.",
                 },
                 {
-                    "region": "Châu Á & Chuỗi Bán dẫn (TSM, SKHY, NVDA, AVGO, LRCX, AMAT)",
-                    "verdict": "Áp lực kép: Siết khách hàng Trung Quốc & Chi phí Fab Mỹ",
-                    "detail": "TSM và SKHY vừa gánh rủi ro giấy phép xuất khẩu công nghệ cao vừa chịu pha loãng biên khi phải xây nhà máy đắt đỏ tại Arizona/Mỹ (chi phí cao hơn Đài Loan/Hàn Quốc).",
+                    "region": "AI Chips, Foundries, Memory & Cloud RASA (NVDA, AMD, AVGO, TSM, SKHY, MU, MSFT, AMZN, GOOG, ORCL, CRWV, NBIS)",
+                    "verdict": "Rủi ro tuân thủ đa tầng: Cấm phần cứng trực tiếp + Kiểm soát cloud từ xa 60 ngày",
+                    "detail": "NVDA/AMD chịu lệnh cấm luật hóa AI OVERWATCH và chi phí kiểm toán định vị Chip Security (1 năm) tại ĐNÁ/Trung Đông/Brazil. TSM/SKHY đối mặt kiểm tra truy xuất wafer-đến-gói chip và rủi ro giấy phép nhà máy Wuxi (BIS VEU). Nhóm Cloud/Neocloud (MSFT, AMZN, GOOG, ORCL, CRWV, NBIS) lần đầu chịu điều tiết trực tiếp từ RASA khi cho khách hàng hạn chế thuê GPU AI ở nước ngoài.",
                 },
             ],
             "counter_thesis": [
-                "Doanh nghiệp đầu ngành có sức mua áp đảo (COST, WMT) không bị thiệt đồng đều: họ đàm phán chia sẻ chi phí với nhà cung cấp và hút khách nhờ nhãn hàng riêng giá rẻ.",
-                "Áp thuế quan làm USD mạnh lên và lạm phát hàng hóa tái bùng phát, có thể kéo Fed phải giữ lãi suất cao lâu hơn, gây hiệu ứng domino thứ cấp lên cổ phiếu tăng trưởng.",
-                "Miễn trừ hoặc đàm phán song phương đột ngột (hoàn thuế IEEPA) có thể khiến nhóm cổ phiếu bảo hộ mất phần bù định giá rất nhanh.",
+                "Phản ứng từ đồng minh và Tổng thống Mỹ: Tổng thống Trump chỉ trích S. 6088 có thể châm ngòi thương chiến và từ chối ký (dù luật tiến tới hiệu lực không cần chữ ký), trong khi Hà Lan/EU/Nhật phản đối tính ngoài lãnh thổ và ASML vận động miễn trừ bảo trì.",
+                "Độ trễ thay thế nội địa & biên độ giá: Các hãng TQ (AMEC/NAURA ~12,4% dry etch toàn cầu 2025) cần thêm 3-5 năm ở node tới hạn, còn nhu cầu AI/HBM phương Tây vẫn có thể bù phần nào công suất bị hụt tại TQ.",
+                "Gia hạn đàm phán khoáng sản đột ngột: Nếu Bắc Kinh tiếp tục gia hạn tạm dừng sau 27/01/2027 (như đã làm ngày 24/11/2026), nhóm cổ phiếu khoáng sản nội địa (UAMY, MP) có thể rung lắc ngắn hạn.",
             ],
             "watch_indicators": [
-                "Biểu thuế Section 232/301, phán quyết IEEPA và danh sách kiểm soát thực thể BIS/Commerce",
-                "Tỷ trọng doanh thu Greater China của NVDA, AAPL, LRCX, AMAT, TSLA",
-                "Giá thép HRC Mỹ, giá pin CadTel ($/W) và giá giao ngay đất hiếm NdPr / Antimon",
-                "Biên lợi nhuận gộp thực tế và cảnh báo chuỗi cung ứng trong báo cáo quý bán lẻ/ô tô",
+                "Mốc hết hạn tạm dừng lệnh cấm gallium/germanium/antimon/graphite của MOFCOM Trung Quốc ngày 27/01/2027",
+                "Quy định thực thi RASA (trong 60 ngày) đối với dịch vụ cloud/remote access của MSFT, AMZN, GOOG, ORCL, CRWV, NBIS",
+                "Hạn chót 150 ngày của MATCH Act buộc Hà Lan (ASML), Nhật (TEL) và EU đồng bộ kiểm soát thiết bị & dịch vụ bảo trì",
+                "Chuẩn định vị/chống buôn lậu Chip Security Act (1 năm) và mức phạt dân sự mới gấp 4x (thời hiệu 10 năm)",
             ],
         },
     },
@@ -584,24 +584,25 @@ def infer_region(st):
 COMPANY_OVERRIDES = {
     "nvda": {
         "fed_hike": (1, "Tiền mặt ròng khổng lồ và biên gộp ~75% giúp miễn nhiễm lãi vay, dù WACC cao giới hạn mở rộng bội số."),
-        "trade_war_tariffs": (-2, "Rủi ro siết kiểm soát xuất khẩu chip AI (Vera Rubin/Blackwell) sang Trung Quốc & Đông Nam Á vẫn là lực cản chính."),
+        "trade_war_tariffs": (-3, "S. 6088 (AI OVERWATCH) luật hóa lệnh cấm xuất khẩu chip AI cao cấp (Blackwell/Vera Rubin) sang Trung Quốc/HK/Macau (bỏ miễn trừ chung), kèm Chip Security định vị phần cứng trong 1 năm và mức phạt gấp 4x (thời hiệu 10 năm).", "Cầu AI tại Mỹ và đồng minh vẫn rất lớn, nhưng rủi ro kiểm toán lô hàng Đài Loan/ĐNÁ và mất hoàn toàn doanh thu data center Trung Quốc đè nặng định giá."),
         "geopolitics_nato": (-2, "Phụ thuộc chuỗi đúc chip tiên tiến và đóng gói CoWoS tại TSMC Đài Loan nếu căng thẳng eo biển leo thang."),
         "ai_capex_slowdown": (-3, "Chịu tác động trực diện nhất nếu Hyperscalers ($107,6B Data Center/quý) chậm giải ngân hoặc chuyển sang ASIC nội bộ."),
     },
     "goog": {
         "fed_hike": (1, "Dòng tiền tự do và tiền mặt lớn bảo vệ bảng cân đối, dù chi phí vốn cao ép thị trường soi kỹ ROI CapEx AI."),
+        "trade_war_tariffs": (-1, "Điều khoản RASA (quy định trong 60 ngày) và Chip Security trong S. 6088 tăng gánh nặng tuân thủ khi khách hàng quốc tế thuê hạ tầng Google Cloud/TPU từ xa.", "Rủi ro trực tiếp nhỏ hơn nhóm phần cứng vì doanh thu quảng cáo và cloud nội địa Mỹ/đồng minh chiếm áp đảo."),
         "us_elections_policy": (-2, "Nhạy cảm trực tiếp với phán quyết phân tách hoặc hạn chế độc quyền Search/AdTech của DOJ Mỹ."),
         "ai_capex_slowdown": (-1, "Cloud/TPU tăng trưởng chậm lại, nhưng giảm áp lực khấu hao khổng lồ lên mảng Search cốt lõi."),
         "usd_surge": (-2, "Hơn 50% doanh thu quảng cáo quốc tế chịu lực cản quy đổi tỷ giá khi DXY tăng mạnh."),
     },
     "amzn": {
         "fed_hike": (-1, "Siêu chu kỳ CapEx ~$220B đưa FCF TTM âm -$42,4B và tổng nợ $173,1B khiến chi phí vốn tăng làm giảm dòng tiền ròng."),
-        "trade_war_tariffs": (-2, "Thuế quan cao lên hàng nhập khẩu Trung Quốc làm tăng giá vốn bên thứ ba và hạ biên lợi nhuận mảng bán lẻ Bắc Mỹ."),
+        "trade_war_tariffs": (-2, "Chịu kép: thuế quan hàng nhập khẩu Trung Quốc đội giá vốn bán lẻ bên thứ ba, đồng thời AWS chịu điều tiết RASA (60 ngày) của S. 6088 về quyền truy cập từ xa vào cụm GPU AI.", "AWS vẫn có vị thế dẫn đầu ở khách hàng doanh nghiệp Mỹ/EU ít dính rủi ro lệnh cấm."),
         "us_elections_policy": (-1, "Áp lực kiện chống độc quyền FTC đối với hệ sinh thái Marketplace/Prime và quy định lao động kho vận."),
         "ai_capex_slowdown": (1, "Nếu toàn ngành hãm CapEx, áp lực đốt tiền hạ tầng giảm nhẹ và AWS giữ biên nhờ khách hàng doanh nghiệp ổn định."),
     },
     "mu": {
-        "trade_war_tariffs": (-2, "Rủi ro trả đũa thương mại Trung Quốc và thuế quan thiết bị cho chuỗi cung ứng bộ nhớ toàn cầu."),
+        "trade_war_tariffs": (-2, "Rủi ro trả đũa thương mại Trung Quốc và mốc hết hạn tạm dừng lệnh cấm khoáng sản (gallium, germanium, antimon, graphite) ngày 27/01/2027 sau khi S. 6088 thông qua.", "Mở rộng nhà máy nội địa Mỹ tại Idaho/NY cùng $134B hợp đồng SCA và nhu cầu HBM4 phương Tây là lá chắn chiến lược dài hạn."),
         "geopolitics_nato": (-1, "Căng thẳng Á Đông tác động tới chuỗi lắp ráp/kiểm thử châu Á dù nhà máy Hiroshima và Idaho đang mở rộng."),
         "ai_capex_slowdown": (-3, "Biên EBIT kỷ lục 74% phụ thuộc hoàn toàn vào chu kỳ HBM4/DRAM AI; nếu CapEx hạ nhiệt sẽ đảo chiều giá bộ nhớ rất nhanh."),
     },
@@ -717,6 +718,7 @@ COMPANY_OVERRIDES = {
         "credit_recession": (-2, "Giá đồng cực nhạy với sản lượng công nghiệp Trung Quốc và suy thoái toàn cầu."),
     },
     "mtrs": {
+        "trade_war_tariffs": (-1, "Rủi ro thuế quan linh kiện công nghiệp xuyên biên giới và chi phí vật liệu đặc chủng khi thương chiến leo thang.", "Bù lại, làn sóng dịch chuyển xây dựng fab bán dẫn và trung tâm dữ liệu về Mỹ/EU hỗ trợ trực tiếp mảng phòng sạch và làm mát Data Center."),
         "ai_capex_slowdown": (-2, "Hạ tầng làm mát trung tâm dữ liệu AI (Data Center Technologies) là động lực tăng trưởng định giá chính."),
         "fed_hike": (-1, "Đòn bẩy nợ ~3,4x EBITDA khiến lãi vay ăn mòn dòng tiền khi lãi suất neo cao."),
         "fed_cut": (2, "Giảm gánh nặng lãi vay trên đòn bẩy 3,4x và kích hoạt đầu tư pin/phòng sạch."),
@@ -769,37 +771,70 @@ COMPANY_OVERRIDES = {
         "credit_recession": (-2, "Sản lượng và spread thép luôn co hẹp nhanh trong pha suy thoái công nghiệp."),
     },
     "mp": {
-        "trade_war_tariffs": (3, "Căng thẳng đất hiếm Mỹ-Trung biến Mountain Pass & nam châm Texas thành tài sản chiến lược được DoD bảo chứng sàn $110/kg."),
+        "trade_war_tariffs": (3, "Căng thẳng đất hiếm Mỹ-Trung sau S. 6088 và mốc hết hạn tạm dừng lệnh cấm khoáng sản 27/01/2027 biến Mountain Pass & nam châm Texas thành tài sản chiến lược được DoD bảo chứng sàn $110/kg.", "Nếu Bắc Kinh bất ngờ gia hạn đình chỉ sau 27/01/2027, kỳ vọng giá đất hiếm ngắn hạn có thể hạ nhiệt."),
         "geopolitics_nato": (3, "Chuỗi cung ứng quốc phòng phương Tây bắt buộc mua đất hiếm ngoài Trung Quốc cho tên lửa/F-35/drone."),
     },
     "uamy": {
-        "trade_war_tariffs": (3, "Lệnh cấm/hạn chế xuất khẩu antimon của Trung Quốc đẩy giá vọt và kích hoạt hợp đồng độc quyền DLA $245M."),
+        "trade_war_tariffs": (3, "Lệnh tạm dừng cấm xuất khẩu antimon Trung Quốc sang Mỹ hết hạn 27/01/2027 đúng lúc MOFCOM đe dọa trả đũa S. 6088 (331-0), củng cố giá antimon và hợp đồng độc quyền DLA $245M.", "Cần theo dõi rủi ro Bắc Kinh gia hạn tạm thời lần nữa hoặc áp lực chốt lời khi định giá phản ánh quá sớm."),
         "geopolitics_nato": (3, "Antimon là nguyên liệu không thể thay thế trong đạn dược và pin quân sự NATO."),
     },
     "tsm": {
-        "trade_war_tariffs": (-2, "Áp lực thuế quan bán dẫn Mỹ và chi phí xây Fab Arizona làm pha loãng biên gộp 3%-4%."),
+        "trade_war_tariffs": (-2, "Chip Security Act (1 năm) trong S. 6088 tăng gánh nặng truy xuất wafer-đến-gói chip cho các lô AI, cộng thuế quan bán dẫn Mỹ và chi phí Fab Arizona pha loãng biên gộp 3%-4%.", "Vị thế độc quyền N2/N3/CoWoS giúp TSMC có quyền chuyển một phần chi phí tuân thủ sang khách hàng lớn."),
         "geopolitics_nato": (-3, "Rủi ro địa chính trị eo biển Đài Loan là yếu tố chiết khấu lớn nhất lên toàn bộ công suất N2/N3/CoWoS."),
         "ai_capex_slowdown": (-3, "HPC chiếm 68% doanh thu: chậm CapEx AI tác động trực tiếp đến công suất N2/N3 và nâng giá CoWoS."),
         "usd_surge": (2, "Doanh thu định giá bằng USD (79% Bắc Mỹ) trong khi phần lớn chi phí vận hành bằng TWD."),
     },
     "aapl": {
-        "trade_war_tariffs": (-3, "Phơi nhiễm nặng nề trước thuế quan Mỹ-Trung vì chuỗi lắp ráp iPhone tại Trung Quốc/Ấn Độ và 17% doanh thu Greater China."),
+        "trade_war_tariffs": (-3, "Phơi nhiễm nặng nề trước thuế quan Mỹ-Trung (IEEPA/232) và nguy cơ Bắc Kinh trả đũa hậu S. 6088 vì chuỗi lắp ráp iPhone tại Trung Quốc/Ấn Độ và ~17% doanh thu Greater China.", "Khả năng đa dạng hóa dần sang Ấn Độ/Việt Nam và hệ sinh thái Dịch vụ biên cao giúp giảm chấn một phần."),
         "us_elections_policy": (-2, "Chịu sức ép chống độc quyền DOJ với hệ sinh thái iOS/App Store và phí Google mặc định."),
         "usd_surge": (-2, "Gần 60% doanh thu ngoài nước Mỹ chịu tác động quy đổi tỷ giá khi đồng USD tăng mạnh."),
     },
     "skhy": {
-        "trade_war_tariffs": (-2, "Siết xuất khẩu HBM và thiết bị sang nhà máy Wuxi (Trung Quốc) tạo bất ổn chuỗi cung ứng."),
+        "trade_war_tariffs": (-2, "Bị kẹp giữa việc BIS thu hồi quy chế VEU tại nhà máy Wuxi (Trung Quốc), điều khoản bảo trì thiết bị MATCH Act trong S. 6088 và quy định truy xuất HBM.", "Sức cầu HBM3E/HBM4 tại Mỹ và các đối tác đồng minh (>50% công suất 2027-2028 có LTA) tạo đệm đỡ mạnh."),
         "geopolitics_nato": (-2, "Nhạy cảm với căng thẳng địa chính trị Đông Á và chuỗi đóng gói AI."),
         "ai_capex_slowdown": (-3, "Doanh thu HBM3E/HBM4 chiếm phần lớn biên EBIT kỷ lục ~80%; rủi ro đảo chiều chu kỳ cực lớn nếu CapEx chững lại."),
         "usd_surge": (2, "Xuất khẩu bộ nhớ tính bằng USD trong khi chi phí sản xuất lõi tại Hàn Quốc bằng KRW."),
     },
     "avgo": {
-        "trade_war_tariffs": (-2, "70,8% doanh thu xuất hóa đơn qua khu vực APAC/chuỗi đóng gói khiến doanh nghiệp nhạy cảm với siết xuất khẩu AI."),
+        "trade_war_tariffs": (-2, "70,8% doanh thu xuất hóa đơn qua APAC/chuỗi đóng gói khiến công ty nhạy cảm với S. 6088 (quy định kiểm tra định vị Chip Security và RASA cho cụm XPU/networking).", "Khách hàng cốt lõi AI XPU phần lớn là hyperscalers Mỹ nên tác động trực tiếp thấp hơn nhóm bán GPU sang TQ."),
         "ai_capex_slowdown": (-3, "Định giá hiện tại đặt cược vào doanh thu AI XPU/Networking ($58B FY26 -> $115B FY27)."),
     },
     "intc": {
-        "trade_war_tariffs": (1, "Áp lực tự chủ đúc chip Mỹ giúp Intel Foundry 18A có thêm lý do chiến lược với các khách hàng Mỹ."),
+        "trade_war_tariffs": (2, "S. 6088 (331-0) củng cố mạnh mệnh lệnh chủ quyền bán dẫn Mỹ, giúp Intel Foundry 18A/14A trở thành lựa chọn chiến lược không thể thiếu cho khách hàng quốc phòng và Big Tech Mỹ.", "Rủi ro trả đũa ngược lại từ Trung Quốc đối với doanh số CPU PC/máy chủ và chi phí thực thi foundry cao vẫn hiện hữu."),
         "us_elections_policy": (-1, "Phụ thuộc vào cấu trúc giải ngân CHIPS Act và cổ phần không biểu quyết 9,9% của Chính phủ Mỹ."),
+    },
+    "lrcx": {
+        "trade_war_tariffs": (-3, "MATCH Act trong S. 6088 (21/12/2026) không chỉ siết máy mới mà còn đánh thẳng vào dịch vụ bảo trì, phụ tùng và cập nhật phần mềm (CSBG) tại fab Trung Quốc hạn chế, cùng hạn chót 150 ngày ép đồng minh. Trung Quốc chiếm 35% DT Q1 FY27.", "Tăng trưởng DRAM/HBM/GAA ngoài TQ và lợi thế công nghệ 3-5 năm trên AMEC/NAURA giúp bù một phần trong trung hạn."),
+    },
+    "amat": {
+        "trade_war_tariffs": (-3, "Chịu tác động kép từ MATCH Act (S. 6088) nhắm vào máy lắng đọng/PVD/CVD mới lẫn mảng dịch vụ định kỳ AGS tại các fab TQ (SMIC/CXMT/YMTC) và rủi ro trả đũa khoáng sản 27/01/2027.", "Độ phủ danh mục rộng ở Mỹ/Đài Loan/Hàn Quốc và chu kỳ GAA/HBM toàn cầu giúp giữ nền lợi nhuận tốt hơn đỉnh chu kỳ cũ."),
+    },
+    "amd": {
+        "trade_war_tariffs": (-2, "Điều khoản AI OVERWATCH trong S. 6088 khóa giấy phép bắt buộc với GPU AI Instinct tới TQ/HK/Macau, cộng chi phí tuân thủ định vị Chip Security (1 năm) và phạt 4x.", "Phụ thuộc doanh thu data center Trung Quốc thấp hơn NVIDIA so với đỉnh cũ; thị phần MI-series ở hyperscaler Mỹ bù đắp tốt."),
+    },
+    "qcom": {
+        "trade_war_tariffs": (-3, "Phơi nhiễm rất lớn với OEM smartphone Trung Quốc và nguy cơ Bắc Kinh trả đũa sau S. 6088 (đẩy nhanh thay thế bằng Kirin nội địa) kèm rủi ro thuế quan IEEPA/232.", "Đa dạng hóa sang ô tô (Snapdragon Digital Chassis) và IoT tại phương Tây giúp giảm dần rủi ro tập trung."),
+    },
+    "mrvl": {
+        "trade_war_tariffs": (-2, "Chuỗi thiết kế ASIC tùy chỉnh và quang học tốc độ cao tại APAC nhạy cảm với Chip Security (kiểm tra chuyển hướng ĐNÁ/TQ) và RASA trong S. 6088.", "Doanh thu AI tăng trưởng mạnh chủ yếu đến từ các hyperscalers Mỹ."),
+    },
+    "dell": {
+        "trade_war_tariffs": (-2, "Máy chủ AI lắp ráp xuyên biên giới chịu trực tiếp chi phí kiểm toán định vị Chip Security (1 năm) tại ĐNÁ/Mỹ Latinh/Trung Đông và thuế quan linh kiện IEEPA/232.", "Năng lực chuỗi cung ứng linh hoạt tại Mỹ/Mexico giúp giữ thị phần khách hàng doanh nghiệp phương Tây."),
+    },
+    "msft": {
+        "trade_war_tariffs": (-1, "Điều khoản RASA (ban hành quy định trong 60 ngày) của S. 6088 tăng yêu cầu KYC và giấy phép khi khách hàng nước ngoài thuê năng lực tính toán AI trên Azure.", "Tác động tài chính trực tiếp khiêm tốn nhờ tệp khách hàng doanh nghiệp Mỹ/EU chiếm đa số."),
+    },
+    "orcl": {
+        "trade_war_tariffs": (-1, "RASA (60 ngày) và Chip Security (1 năm) trong S. 6088 siết việc cho thuê từ xa các cụm GPU OCI đặt tại trung tâm dữ liệu nước ngoài.", "Phần lớn hợp đồng đám mây OCI AI tập trung ở khách hàng Mỹ và chính phủ đồng minh."),
+    },
+    "crwv": {
+        "trade_war_tariffs": (-1, "Là neocloud chuyên thuê/vận hành GPU, CoreWeave chịu yêu cầu KYC và kiểm toán định vị RASA/Chip Security mới của S. 6088 (phạt dân sự tăng 4x).", "Cơ sở khách hàng AI chủ yếu đặt tại Mỹ nên rủi ro đứt gãy doanh thu trực tiếp bị giới hạn."),
+    },
+    "nbis": {
+        "trade_war_tariffs": (-1, "Vận hành hạ tầng GPU AI ngoài Mỹ chịu giám sát gắt gao từ quy định RASA (60 ngày) và Chip Security (1 năm) để ngăn truy cập từ xa của thực thể bị hạn chế.", "Chiến lược tập trung thị trường EU và Mỹ giúp giảm bớt phơi nhiễm trực tiếp tới Trung Quốc."),
+    },
+    "meta": {
+        "trade_war_tariffs": (-1, "Căng thẳng thương chiến Mỹ-Trung hậu S. 6088 làm chậm chi tiêu quảng cáo xuyên biên giới của các nền tảng TMĐT Trung Quốc và tăng tuân thủ cụm AI quốc tế.", "Mảng quảng cáo nội địa Bắc Mỹ/Châu Âu và sức mạnh nhắm mục tiêu AI Advantage giữ biên lợi nhuận cao."),
     },
     "tsla": {
         "fed_cut": (2, "Hạ lãi suất vay mua ô tô là đòn bẩy tức thì cải thiện sức mua EV toàn cầu và giảm chiết khấu tài chính."),
